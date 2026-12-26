@@ -1,0 +1,193 @@
+// Opens the pages of the sample site in a browser and measures them. Names the file, the rule and the page.
+//   node scripts/check-pages.ts [--page /some/address]
+// The pages are /dev/components and every state in apps/web/src/dev/built-states.js.
+import fs from 'node:fs';
+import { SIZES, TABS, addresses, built, each, withSite } from './browser.ts';
+
+const only = process.argv.indexOf('--page');
+const pages = only > 0 ? [process.argv[only + 1]] : [...new Set(['/dev/components', ...Object.values(built).flatMap((p) => Object.values(p)).flatMap(addresses)])];
+const RULES = {
+  opens: 'Every page opens without errors',
+  sideways: 'No sideways scrolling from 360px to 1366px wide',
+  text: 'No text under 14px, except the lens description at 13px',
+  tap: 'Tap targets of at least 44 by 44px, except links inside a sentence or in the Sources list',
+};
+type Rule = keyof typeof RULES;
+type Found = { rule: Rule; classes: string[]; what: string; size: string };
+
+// Which file draws something, from its class. Carotte's classes start with "ct-", and the app's don't.
+const sources = [
+  ...fs.readdirSync('apps/web/src', { recursive: true }).map((f) => 'apps/web/src/' + f).filter((f) => /\.(astro|jsx?|tsx?)$/.test(f)),
+  ...fs.readdirSync('packages/carotte/components/src').map((f) => 'packages/carotte/components/src/' + f),
+].map((file) => ({ file, text: fs.readFileSync(file, 'utf8') }));
+const drawnBy = (classes: string[]) => {
+  for (const c of classes)
+    for (const { file, text } of sources.filter((s) => s.file.includes('carotte/components') === c.startsWith('ct-'))) {
+      const i = text.search(new RegExp(`["'\`\\s]${c}(?![\\w-])`));
+      if (i < 0) continue;
+      const component = c.startsWith('ct-') ? [...text.slice(0, i).matchAll(/^(?:export )?(?:default )?(?:function|const) ([A-Z]\w*)/gm)].at(-1)?.[1] : undefined;
+      return component ? `${file} (${component})` : file;
+    }
+};
+
+// Runs inside the page
+function measure() {
+  const found: { rule: 'text' | 'tap'; classes: string[]; what: string; size: string }[] = [];
+  const shown = (e: Element) => {
+    const r = e.getBoundingClientRect();
+    return r.width > 1 && r.height > 1 && e.checkVisibility({ visibilityProperty: true, opacityProperty: true });
+  };
+  const classes = (e: Element | null) => {
+    const list: string[] = [];
+    for (; e && e !== document.body; e = e.parentElement) list.push(...e.classList);
+    return list;
+  };
+  const words = (s?: string | null) => (s ?? '').replace(/\s+/g, ' ').trim().slice(0, 40);
+
+  // Text, at the size it's drawn. A drawing's text shrinks with the drawing.
+  const text = (e: Element, says: string, style = getComputedStyle(e)) => {
+    const scale = e instanceof SVGGraphicsElement ? Math.hypot(e.getScreenCTM()?.a ?? 1, e.getScreenCTM()?.b ?? 0) : 1;
+    const px = parseFloat(style.fontSize) * scale;
+    // The one exception in docs/spec.md: 13px, on lenses under 194px wide
+    const lens = e.closest('.ct-lens__desc') && e.closest('.ct-lens');
+    const least = lens && lens.getBoundingClientRect().width < 194 ? 13 : 14;
+    if (px < least - 0.05) found.push({ rule: 'text', classes: classes(e), what: `“${says}”`, size: `${px.toFixed(1).replace('.0', '')}px` });
+  };
+  const walk = document.createTreeWalker(document.body, NodeFilter.SHOW_TEXT);
+  while (walk.nextNode()) {
+    const e = walk.currentNode.parentElement!;
+    if (words(walk.currentNode.textContent) && !e.closest('script, style, noscript, select') && shown(e)) text(e, words(walk.currentNode.textContent));
+  }
+  for (const e of document.querySelectorAll<HTMLInputElement>('input:not([type=checkbox], [type=radio], [type=hidden]), textarea, select'))
+    if (shown(e)) text(e, words(e.value || e.placeholder || e.getAttribute('aria-label')));
+  for (const e of document.querySelectorAll('body *'))
+    for (const part of ['::before', '::after']) {
+      const style = getComputedStyle(e, part);
+      if (/^".*[a-z0-9].*"$/i.test(style.content) && shown(e)) text(e, words(style.content.slice(1, -1)), style);
+    }
+
+  // Tap targets, by asking the page what a tap at each point would press. That counts the invisible area around small links.
+  const TARGETS = 'a[href], button, input:not([type=hidden]), select, textarea, summary, [role=button], [role=tab], [role=radio], [role=checkbox], [role=switch], [role=link]';
+  for (const e of document.querySelectorAll<HTMLElement>(TARGETS)) {
+    const label = e.matches('[type=checkbox], [type=radio]') ? (e.closest('label') ?? (e.id ? document.querySelector<HTMLElement>(`label[for="${CSS.escape(e.id)}"]`) : null)) : null;
+    const own = label ?? e;
+    if (!shown(own)) continue;
+    if (e.closest('.ct-sources__list')) continue;
+    const beside = [...(e.parentElement?.childNodes ?? [])].some((n) => n.nodeType === 3 && /[\p{L}\p{N}]/u.test(n.textContent ?? ''));
+    if (e.matches('a') && getComputedStyle(e).display === 'inline' && beside) continue;
+
+    own.scrollIntoView({ block: 'center', inline: 'center', behavior: 'instant' });
+    const presses = (x: number, y: number) => {
+      for (const top of document.elementsFromPoint(x, y)) {
+        if (own.contains(top) || e.contains(top)) return true;
+        if (top.closest(TARGETS)) return false;
+        // Looks under an open panel, such as the map's legend, because it closes
+        let panel: Element | null = top;
+        while (panel && !panel.contains(own) && !/absolute|fixed|sticky/.test(getComputedStyle(panel).position)) panel = panel.parentElement;
+        if (!panel || panel.contains(own)) return false;
+      }
+      return false;
+    };
+    const reach = (x: number, y: number, dx: number, dy: number) => {
+      let i = 0;
+      while (i < 44 && presses(x + dx * (i + 0.5), y + dy * (i + 0.5))) i += 0.5;
+      return i;
+    };
+    const boxes = [...own.getClientRects(), own.getBoundingClientRect()];
+    let best = [0, 0];
+    for (const b of boxes) {
+      const x = b.left + b.width / 2;
+      const y = b.top + b.height / 2;
+      if (!presses(x, y)) continue;
+      const size = [reach(x, y, -1, 0) + reach(x, y, 1, 0), reach(x, y, 0, -1) + reach(x, y, 0, 1)];
+      if (Math.min(...size) > Math.min(...best)) best = size;
+      if (Math.min(...best) >= 43.5) break;
+    }
+    if (Math.min(...best) < 43.5) {
+      const full = own.getBoundingClientRect();
+      const [w, h] = [best[0] >= 43.5 ? Math.max(best[0], full.width) : best[0], best[1]];
+      found.push({ rule: 'tap', classes: classes(e), what: `“${words(e.getAttribute('aria-label') || e.textContent) || e.tagName.toLowerCase()}”`, size: `${Math.round(w)} × ${Math.round(h)}px` });
+    }
+  }
+  return { found, targets: document.querySelectorAll(TARGETS).length };
+}
+
+// Finds what sticks out past the right edge
+function tooWide() {
+  const de = document.documentElement;
+  if (de.scrollWidth <= de.clientWidth) return null;
+  const clipped = (e: Element) => {
+    for (let p = e.parentElement; p && p !== document.body; p = p.parentElement) if (getComputedStyle(p).overflowX !== 'visible') return true;
+    return false;
+  };
+  const e = [...document.querySelectorAll('body *')].filter((e) => e.getBoundingClientRect().right > de.clientWidth + 0.5 && !clipped(e)).at(-1);
+  const list: string[] = [];
+  for (let p: Element | null = e ?? null; p && p !== document.body; p = p.parentElement) list.push(...p.classList);
+  return { by: de.scrollWidth - de.clientWidth, classes: list };
+}
+
+const problems = new Map<string, { file: string; rule: Rule; page: string; what: Set<string>; size: string; widths: Set<number> }>();
+const add = (page: string, width: number, f: Found) => {
+  const file = drawnBy(f.classes) ?? `the page at ${page}`;
+  const key = [file, f.rule, page, f.rule === 'sideways' ? '' : f.classes[0]].join('|');
+  const p = problems.get(key) ?? { file, rule: f.rule, page, what: new Set(), size: f.size, widths: new Set() };
+  p.what.add(f.what);
+  p.widths.add(width);
+  problems.set(key, p);
+};
+const ranges = (widths: Set<number>) => {
+  const all = [...widths].sort((a, b) => a - b);
+  const out: [number, number][] = [];
+  for (const w of all) out.length && out.at(-1)![1] === w - 1 ? (out.at(-1)![1] = w) : out.push([w, w]);
+  return out.map(([a, b]) => (a === b ? `${a}` : `${a} to ${b}`)).join(', ');
+};
+
+let targets = 0;
+await withSite(async (site, browser) => {
+  const jobs = pages.flatMap((page) => [
+    ...SIZES.map((size) => ({ page, size: size as readonly [number, number], from: 0, to: 0 })),
+    // Every width from 360 to 1366, in four parts
+    ...[360, 612, 864, 1116].map((from) => ({ page, size: [from, 800] as const, from, to: Math.min(from + 251, 1366) })),
+  ]);
+  await each(jobs, TABS, async ({ page, size, from, to }) => {
+    const context = await browser.newContext({ viewport: { width: size[0], height: size[1] }, reducedMotion: 'reduce' });
+    const tab = await context.newPage();
+    const errors: string[] = [];
+    tab.on('pageerror', (e) => errors.push(e.message));
+    tab.on('console', (m) => m.type() === 'error' && errors.push(m.text()));
+    const answer = await tab.goto(site + page, { waitUntil: 'networkidle' });
+    await tab.evaluate(() => document.fonts.ready.then(() => new Promise((r) => requestAnimationFrame(() => requestAnimationFrame(r)))));
+    if (!answer?.ok()) errors.push(`The page answers ${answer?.status()}`);
+    for (const e of errors) add(page, size[0], { rule: 'opens', classes: [], what: e.slice(0, 160), size: '' });
+    if (from) {
+      for (let w = from; w <= to; w++) {
+        await tab.setViewportSize({ width: w, height: size[1] });
+        // Two frames, so parts that change with the width have changed
+        await tab.evaluate(() => new Promise((r) => requestAnimationFrame(() => requestAnimationFrame(r))));
+        const wide = await tab.evaluate(tooWide);
+        if (wide) add(page, w, { rule: 'sideways', classes: wide.classes, what: 'It', size: `${wide.by}px` });
+      }
+    } else {
+      const m = await tab.evaluate(measure);
+      targets += m.targets;
+      m.found.forEach((f) => add(page, size[0], f));
+    }
+    await context.close();
+  });
+});
+
+const list = [...problems.values()].sort((a, b) => a.rule.localeCompare(b.rule) || a.file.localeCompare(b.file));
+for (const p of list) {
+  const [first, ...more] = p.what;
+  const which = first + (more.length ? ` and ${more.length} more` : '');
+  const says = {
+    opens: which,
+    sideways: `It sticks out ${p.size} too far`,
+    text: `${which} ${more.length ? 'are' : 'is'} ${p.size}`,
+    tap: `${which} ${more.length ? 'are' : 'is'} ${p.size}`,
+  }[p.rule];
+  console.log(`STOP  ${p.file}: ${RULES[p.rule]}. ${says}, on ${p.page} at ${ranges(p.widths)}px wide`);
+}
+if (!targets) console.log('STOP  scripts/check-pages.ts: nothing was measured');
+console.log(list.length ? `${list.length} to fix` : `${pages.length} ${pages.length === 1 ? 'page passes' : 'pages pass'} at ${SIZES.length} sizes, and at every width from 360 to 1366px`);
+process.exit(list.length || !targets ? 1 : 0);

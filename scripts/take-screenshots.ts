@@ -1,0 +1,125 @@
+// Takes screenshots of every built state, and of Carotte's components, in light, dark and high contrast.
+// Saves them in screenshots/, with a page that shows each one beside its picture: screenshots/index.html
+//   node scripts/take-screenshots.ts
+import fs from 'node:fs';
+import path from 'node:path';
+import { TABS, built, each, statePages, withSite } from './browser.ts';
+import { plan } from './plan-screenshots.ts';
+
+const OUT = 'screenshots';
+const THEMES = {
+  light: { colorScheme: 'light', contrast: 'no-preference' },
+  dark: { colorScheme: 'dark', contrast: 'no-preference' },
+  'high-contrast': { colorScheme: 'light', contrast: 'more' },
+} as const;
+type Theme = keyof typeof THEMES;
+const themes = Object.keys(THEMES) as Theme[];
+
+const sizes = new Map<string, [number, number]>();
+for (const folder of ['design', 'approved-screenshots'])
+  for (const f of fs.existsSync(folder) ? fs.readdirSync(folder, { recursive: true }).map(String) : [])
+    if (f.endsWith('.png')) {
+      // A PNG says its size in its first bytes
+      const start = fs.readFileSync(path.join(folder, f));
+      sizes.set(`${folder}/${f.split(path.sep).join('/')}`, [start.readUInt32BE(16), start.readUInt32BE(20)]);
+    }
+const shots = plan(statePages, built, (f) => sizes.get(f));
+
+fs.rmSync(OUT, { recursive: true, force: true });
+fs.mkdirSync(OUT);
+const components: string[] = [];
+const problems: string[] = [];
+await withSite(async (site, browser) => {
+  const open = async (href: string, width: number, height: number, theme: Theme) => {
+    const context = await browser.newContext({ viewport: { width, height }, reducedMotion: 'reduce', ...THEMES[theme] });
+    const tab = await context.newPage();
+    const answer = await tab.goto(site + href, { waitUntil: 'networkidle' });
+    if (!answer?.ok()) {
+      problems.push(`apps/web/src/dev/built-states.js: Every built state opens. ${href} answers ${answer?.status()}`);
+      return { context, tab };
+    }
+    const is = await tab.evaluate(() => document.fonts.ready.then(() => document.documentElement.dataset.theme));
+    if (is !== theme) problems.push(`apps/web/src/layouts/Page.astro: Every page follows the device’s theme. ${href} is ${is}, not ${theme}`);
+    return { context, tab };
+  };
+  const jobs: (() => Promise<void>)[] = [];
+  for (const shot of shots)
+    for (const theme of themes)
+      jobs.push(async () => {
+        // A picture taller than the screen shows the whole page. A shorter one is the size of the screen.
+        const screen = shot.screen === 'desktop' ? 900 : 844;
+        const { context, tab } = await open(shot.href, shot.width, shot.height > screen ? (shot.screen === 'desktop' ? 800 : 664) : shot.height, theme);
+        // The designs have no "Sample content" bar, and with it nothing would line up
+        await tab.addStyleTag({ content: '[data-sample-content] { display: none !important }' });
+        const file = path.join(OUT, `${shot.file}-${theme}.png`);
+        fs.mkdirSync(path.dirname(file), { recursive: true });
+        await tab.screenshot({ path: file, fullPage: true, clip: { x: 0, y: 0, width: shot.width, height: shot.height } });
+        await context.close();
+      });
+  for (const [screen, width, height] of [['desktop', 1280, 800], ['phone', 390, 664]] as const)
+    for (const theme of themes)
+      jobs.push(async () => {
+        const { context, tab } = await open('/dev/components', width, height, theme);
+        fs.mkdirSync(path.join(OUT, 'components'), { recursive: true });
+        for (const part of await tab.locator('.dev-comp').all()) {
+          const id = (await part.getAttribute('id'))!;
+          await part.screenshot({ path: path.join(OUT, 'components', `${id}-${screen}-${theme}.png`) });
+          if (screen === 'desktop' && theme === 'light') components.push(id);
+        }
+        await context.close();
+      });
+  await each(jobs, TABS, (job) => job());
+});
+
+// The page that shows them side by side
+const html = (s: string) => s.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/"/g, '&quot;');
+const figure = (src: string, caption: string, width: number) =>
+  `<figure style="width:${width}px"><figcaption>${html(caption)}</figcaption><a href="${html(src)}"><img src="${html(src)}" alt="" loading="lazy" width="${width}"></a></figure>`;
+const label = { light: 'Light', dark: 'Dark', 'high-contrast': 'High contrast' };
+const wide = { desktop: 620, phone: 300 };
+const parts = [];
+for (const { page } of statePages) {
+  const mine = shots.filter((s) => s.page === page);
+  if (!mine.length) continue;
+  parts.push(`<h2>${html(page)}</h2>`);
+  for (const s of mine) {
+    const approve = s.check === 'First screenshots' && !s.beside ? ' Not drawn, and not approved yet.' : '';
+    parts.push(
+      `<h3>${html(s.state)}, ${s.screen}</h3><p>${html(s.check)}.${approve} ${s.width} × ${s.height}</p><div>` +
+        (s.beside ? figure('../' + s.beside, s.beside, wide[s.screen]) : '') +
+        themes.map((t) => figure(`${s.file}-${t}.png`, label[t], wide[s.screen])).join('') +
+        '</div>',
+    );
+  }
+}
+parts.push('<h2>Components</h2>');
+for (const id of components)
+  parts.push(`<h3 id="${id}">${id}</h3>` + (['desktop', 'phone'] as const).map((screen) => `<div>${themes.map((t) => figure(`components/${id}-${screen}-${t}.png`, `${label[t]}, ${screen}`, wide[screen])).join('')}</div>`).join(''));
+const states = statePages.flatMap((p) => p.states).length;
+const done = new Set(shots.map((s) => s.page + s.state)).size;
+fs.writeFileSync(
+  path.join(OUT, 'index.html'),
+  `<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Screenshots</title>
+<link rel="stylesheet" href="../packages/carotte/build/dist/carotte.css">
+<style>
+  body { margin: 0; padding: 32px; background: var(--surface-page); color: var(--text-primary); font: 16px/1.5 system-ui, sans-serif; }
+  h2 { margin: 48px 0 0; } h3 { margin: 32px 0 0; } p { margin: 0; }
+  div { display: flex; gap: 16px; overflow-x: auto; align-items: flex-start; margin-top: 12px; }
+  figure { flex: none; margin: 0; } figcaption { margin-bottom: 4px; font-size: 14px; } img { display: block; height: auto; border: 1px solid var(--rule-default); }
+  a { color: var(--text-link); }
+</style>
+<h1>Screenshots</h1>
+<p>${done} of ${states} states are built. Each one is beside its picture from design/ or approved-screenshots/, if it has one. Press a picture to see it full size. The “Sample content” bar is left out of the states, because the designs don’t have it.</p>
+${parts.join('\n')}
+</html>
+`,
+);
+const waiting = [...new Set(shots.filter((s) => s.check === 'First screenshots' && !s.beside).map((s) => `${s.page}: ${s.state}`))];
+if (waiting.length) console.log(`LOOK  Not approved yet, so show Richard: ${waiting.join(', ')}`);
+[...new Set(problems)].forEach((p) => console.log('STOP  ' + p));
+console.log(`${done} of ${states} states and ${components.length} components, in light, dark and high contrast. Open screenshots/index.html`);
+process.exit(problems.length ? 1 : 0);

@@ -59,8 +59,8 @@ A long list of majors is shortened. Add `--missing` to see every name.
 ## In the repo
 
 1. Make `npm run build` run `npm run validate` first. Astro by itself doesn't stop on a missing record or a repeated ID. It also prints "File not found" for files that aren't there yet, which is expected until launch.
-2. In the pull request check, pass `--base` with a copy of main's `data/` folder and `--changed` with the changed files.
-3. Add `--testers` once testers start. From then on, removing a major stops the build.
+2. The pull request check, `.github/workflows/check.yml`, passes `--base` with a copy of main's `data/` folder and `--changed` with the changed files.
+3. Add `--testers` there once testers start. From then on, removing a major stops the build.
 4. Run with `--launch` before launch.
 5. Majors have two rules. `major` is the complete one. `majorFile` lets a major through without its later details, and it's what Astro and the check script use.
 

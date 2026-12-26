@@ -5,6 +5,9 @@ const cells = (line) =>
     .slice(1, -1)
     .map((c) => c.trim().replaceAll('`', ''));
 
+// A state with several images can have an address for each one. The list opens the first.
+const first = (address) => (address && typeof address === 'object' ? Object.values(address)[0] : address);
+
 /** [{ page, states: [{ name, check, image, href }] }], in the document's order. `built` says which states open, and where. */
 export function readStates(markdown, built = {}) {
   const pages = markdown
@@ -17,7 +20,7 @@ export function readStates(markdown, built = {}) {
       const states = lines
         .slice(lines.findIndex((l) => l.startsWith('| State |')) + 2)
         .map(cells)
-        .map(([name, check, image]) => ({ name, check, image, href: built[page]?.[name] }));
+        .map(([name, check, image]) => ({ name, check, image, href: first(built[page]?.[name]) }));
       return { page, states };
     });
 

@@ -18,11 +18,16 @@ What changed in Major Eye Test, newest first.
 - Fuller samples: a complete Geology guide, an Italian guide without its optional parts, 60 colleges, jobs, figures, a quote, drawn photos, and saved histories of 0, 1, 2, 3, 12 and 51 tests.
 - A check that refuses samples, example sources and unknown sign-offs in `data/`, and one that looks through the finished live build.
 - A private page at `/dev/states` that lists all 153 states.
+- `npm run check`, which runs every check with one command, and names the file and the rule when something fails.
+- Checks for colors, sideways scrolling, text size and tap targets.
+- Screenshots in light, dark and high contrast, with a page that shows each state beside its picture.
+- A GitHub workflow that runs the same checks on every pull request and every push to `main`.
 
 ### Changed
 
 - The private `/dev` pages are now part of the sample build only.
 - `npm test` runs its files side by side.
+- In `CLAUDE.md`, Carotte wins over the design images where it makes text or tap targets bigger, or draws the majors map differently.
 
 ### Fixed
 
