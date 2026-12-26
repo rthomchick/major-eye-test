@@ -5,6 +5,8 @@ const GROUPS = 6;
 const jobs = [
   ...Array.from({ length: GROUPS }, (_, i) => ['tests/broken.mjs', { GROUP: `${i + 1}/${GROUPS}` }]),
   ['tests/records.mjs'],
+  ['tests/scoring.mjs'],
+  ['tests/history.mjs'],
   ['tests/majors.mjs'],
   ['tests/samples.mjs'],
   ['tests/states.mjs'],

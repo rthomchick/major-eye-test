@@ -31,9 +31,18 @@ export function readTests(raw: string | null) {
   }
   return saved?.format === FORMAT && Array.isArray(saved.tests) ? saved.tests.filter((t: unknown) => savedTest.safeParse(t).success) : [];
 }
+// The highest number in use, counting damaged tests whose number can still be read
+export function lastNumber(raw: string | null): number {
+  try {
+    const { tests } = JSON.parse(raw ?? 'null');
+    return Math.max(0, ...tests.map((t: any) => t?.number).filter((n: any) => Number.isSafeInteger(n) && n < Number.MAX_SAFE_INTEGER));
+  } catch {
+    return 0;
+  }
+}
 // Numbers never go back, and only the newest 50 tests are kept.
-export const addTest = (tests: any[], test: any) =>
-  [...tests, { ...test, number: Math.max(0, ...tests.map((t) => t.number)) + 1 }].slice(-50);
+export const addTest = (tests: any[], test: any, last = 0) =>
+  [...tests, { ...test, number: Math.max(last, ...tests.map((t) => t.number)) + 1 }].slice(-50);
 
 const settings: Record<string, [any, any]> = {
   rounds: [z.union([z.literal(15), z.literal(25), z.literal(40), z.literal('until-done')]), 25],
