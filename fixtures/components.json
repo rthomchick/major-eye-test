@@ -1,0 +1,961 @@
+{
+  "about": "Made-up samples for /dev/components. Nothing here is real, and none of it may go in data/.",
+  "address": "majoreyetest.example",
+  "cite": "A made-up sentence about work, with two sources.",
+  "linkText": [
+    "Your sample interest code is IRA. ",
+    "."
+  ],
+  "breadcrumb": [
+    "Natural Sciences",
+    "Geology"
+  ],
+  "tests": [
+    {
+      "number": 12,
+      "date": "Dec 10",
+      "headline": "Hands-on work and figuring things out",
+      "pickedMost": "Biology",
+      "stats": "25 picks, 27 majors seen",
+      "code": "RIA",
+      "latest": true,
+      "pickedHref": "#"
+    },
+    {
+      "number": 11,
+      "date": "Dec 6",
+      "headline": "Figuring things out and hands-on work",
+      "pickedMost": "Biology",
+      "stats": "25 picks, 28 majors seen",
+      "code": "IRS"
+    },
+    {
+      "number": 10,
+      "date": "Dec 4",
+      "headline": "Figuring things out and organizing",
+      "pickedMost": "Biology",
+      "stats": "40 picks, 43 majors seen",
+      "code": "ICA",
+      "toss": [
+        2
+      ]
+    },
+    {
+      "number": 9,
+      "date": "Dec 2",
+      "headline": "Organizing and figuring things out",
+      "pickedMost": "Industrial & Systems Engineering",
+      "stats": "15 picks, 17 majors seen",
+      "code": "CIR"
+    },
+    {
+      "number": 8,
+      "date": "Nov 29",
+      "headline": "Figuring things out and hands-on work",
+      "pickedMost": "Neuroscience",
+      "stats": "25 picks, 26 majors seen",
+      "code": "RIC"
+    }
+  ],
+  "codes": [
+    {
+      "date": "Nov 26",
+      "code": "ICA"
+    },
+    {
+      "date": "Nov 29",
+      "code": "RIC"
+    },
+    {
+      "date": "Dec 2",
+      "code": "CIR"
+    },
+    {
+      "date": "Dec 4",
+      "code": "ICA"
+    },
+    {
+      "date": "Dec 6",
+      "code": "IRS"
+    },
+    {
+      "date": "Dec 10",
+      "code": "RIA"
+    }
+  ],
+  "picks": [
+    {
+      "name": "Biology",
+      "streak": 5
+    },
+    {
+      "name": "Food Science",
+      "streak": 5
+    },
+    {
+      "name": "Landscape Architecture",
+      "streak": 4
+    },
+    {
+      "name": "Neuroscience",
+      "streak": 3
+    },
+    {
+      "name": "Toy Design",
+      "streak": 3
+    },
+    {
+      "name": "Paleontology",
+      "streak": 3
+    }
+  ],
+  "lenses": [
+    {
+      "name": "Peace & Conflict Studies",
+      "field": "Social Sciences",
+      "description": "Made up: how people settle their differences"
+    },
+    {
+      "name": "Actuarial Science",
+      "field": "Math, Data & Computing",
+      "description": "Made up: using math to measure risk"
+    },
+    {
+      "name": "Toy Design",
+      "field": "Arts, Design & Media",
+      "description": "Made up: inventing things to play with"
+    },
+    {
+      "name": "Hydrology",
+      "field": "Natural Sciences",
+      "description": "Made up: following water above and below ground"
+    },
+    {
+      "name": "Nursing",
+      "field": "Health & Medicine",
+      "description": "Made up: caring for people when they’re sick"
+    },
+    {
+      "name": "Industrial & Systems Engineering",
+      "field": "Engineering & Technology",
+      "description": "Made up: making big systems run smoothly"
+    },
+    {
+      "name": "Italian",
+      "field": "Humanities & Languages",
+      "description": "Made up: a language and the places that speak it"
+    }
+  ],
+  "longLens": {
+    "name": "Teaching English to Speakers of Other Languages (TESOL)",
+    "field": "Education & Public Service",
+    "description": "Made up: helping people learn English"
+  },
+  "letters": [
+    {
+      "letter": "I",
+      "tests": 11,
+      "stable": true
+    },
+    {
+      "letter": "R",
+      "tests": 9,
+      "stable": true
+    },
+    {
+      "letter": "A",
+      "tests": 8,
+      "stable": false
+    }
+  ],
+  "lean": [
+    {
+      "label": "Realistic",
+      "value": 61,
+      "top": true
+    },
+    {
+      "label": "Investigative",
+      "value": 58,
+      "top": true
+    },
+    {
+      "label": "Artistic",
+      "value": 47,
+      "top": true
+    },
+    {
+      "label": "Conventional",
+      "value": 40,
+      "top": false
+    },
+    {
+      "label": "Social",
+      "value": 21,
+      "top": false
+    },
+    {
+      "label": "Enterprising",
+      "value": 14,
+      "top": false
+    }
+  ],
+  "rx": {
+    "date": "Dec 10, 2026",
+    "dates": [
+      "Nov 9",
+      "Dec 10, 2026"
+    ],
+    "text": "Your picks leaned toward two fields: Natural Sciences and Agriculture & Environment. You kept coming back to Biology and Food Science."
+  },
+  "fieldDots": {
+    "rows": [
+      {
+        "field": "Natural Sciences",
+        "picked": 14,
+        "shown": 20
+      },
+      {
+        "field": "Arts, Design & Media",
+        "picked": 6,
+        "shown": 11
+      },
+      {
+        "field": "Agriculture & Environment",
+        "picked": 7,
+        "shown": 10
+      },
+      {
+        "field": "Engineering & Technology",
+        "picked": 3,
+        "shown": 6
+      },
+      {
+        "field": "Social Sciences",
+        "picked": 1,
+        "shown": 1
+      }
+    ],
+    "unpicked": "Health & Medicine; Humanities & Languages; Education & Public Service."
+  },
+  "heat": [
+    {
+      "field": "Natural Sciences",
+      "cells": "8/9 7/8 3/5 25/29 18/27 7/12 8/10 1/1 8/11 13/13 11/15 8/11"
+    },
+    {
+      "field": "Arts, Design & Media",
+      "cells": "5/7 4/7 5/8 4/8 - 6/8 1/6 2/6 1/8 6/9 3/6 3/5"
+    },
+    {
+      "field": "Engineering & Technology",
+      "cells": "2/6 6/8 1/6 1/5 2/6 2/5 7/8 - 6/8 2/5 1/5 2/4"
+    },
+    {
+      "field": "Agriculture & Environment",
+      "cells": "3/4 2/3 - 0/4 - 2/5 0/3 2/4 1/4 0/3 2/5 4/5"
+    },
+    {
+      "field": "Math, Data & Computing",
+      "cells": "3/4 0/4 1/5 1/4 1/5 3/5 3/4 2/5 1/5 0/4 1/5 1/5"
+    },
+    {
+      "field": "Social Sciences",
+      "cells": "1/3 - 2/5 0/3 1/4 1/2 0/3 1/4 - 2/4 0/2 1/3"
+    },
+    {
+      "field": "Health & Medicine",
+      "cells": "0/2 1/4 0/3 - 1/5 0/2 2/4 1/3 0/2 - 1/4 0/3"
+    }
+  ],
+  "fieldMajors": [
+    {
+      "name": "Biochemistry",
+      "href": "#",
+      "desc": "Made up: one line about this major",
+      "guide": true
+    },
+    {
+      "name": "Biology",
+      "href": "#",
+      "desc": "Made up: one line about this major",
+      "guide": true
+    },
+    {
+      "name": "Chemistry",
+      "href": "#",
+      "desc": "Made up: one line about this major",
+      "guide": true
+    },
+    {
+      "name": "Forensic Science",
+      "href": "#",
+      "desc": "Made up: one line about this major",
+      "guide": true
+    },
+    {
+      "name": "Geology",
+      "href": "#",
+      "desc": "Made up: one line about this major",
+      "guide": true
+    },
+    {
+      "name": "Marine Biology",
+      "href": "#",
+      "desc": "Made up: one line about this major",
+      "guide": true
+    },
+    {
+      "name": "Microbiology",
+      "href": "#",
+      "desc": "Made up: one line about this major",
+      "guide": true
+    },
+    {
+      "name": "Neuroscience",
+      "href": "#",
+      "desc": "Made up: one line about this major",
+      "guide": true
+    },
+    {
+      "name": "Physics",
+      "href": "#",
+      "desc": "Made up: one line about this major",
+      "guide": true
+    },
+    {
+      "name": "Astronomy",
+      "href": "#",
+      "desc": "Made up: one line about this major",
+      "guide": false
+    },
+    {
+      "name": "Hydrology",
+      "href": "#",
+      "desc": "Made up: one line about this major",
+      "guide": false
+    },
+    {
+      "name": "Oceanography",
+      "href": "#",
+      "desc": "Made up: one line about this major",
+      "guide": false
+    }
+  ],
+  "fieldCounts": {
+    "SCI": 28,
+    "CMP": 20,
+    "ENG": 30,
+    "HLTH": 31,
+    "BUS": 29,
+    "SOC": 26,
+    "HUM": 41,
+    "ARTS": 37,
+    "EDU": 21,
+    "AGR": 27
+  },
+  "banner": {
+    "name": "Geology",
+    "lede": "A made-up line about reading the rocks.",
+    "facts": [
+      352,
+      3683,
+      "-31%"
+    ],
+    "credit": "Example Photographer"
+  },
+  "quote": {
+    "quote": "Made-up words about looking closely at the world.",
+    "by": "Example Person, marine biologist, on a first dive as a student, in 1985. ",
+    "source": "Example interview"
+  },
+  "video": {
+    "title": "Made-up video title",
+    "credit": "Example Studio",
+    "note": "A made-up note about the video."
+  },
+  "tags": {
+    "inCollege": [
+      "Field trips",
+      "Labs",
+      "Small classes",
+      "Mapping software",
+      "Maps",
+      "Hiking"
+    ],
+    "atWork": [
+      "Field sites",
+      "Offices",
+      "Labs",
+      "Reports",
+      "Teams",
+      "Travel"
+    ]
+  },
+  "sliders": [
+    {
+      "step": 1,
+      "note": "A made-up note about this slider."
+    },
+    {
+      "step": 2,
+      "note": "A made-up note about this slider."
+    },
+    {
+      "step": 3,
+      "note": "A made-up note about this slider."
+    },
+    {
+      "step": 4,
+      "note": "A made-up note about this slider."
+    },
+    {
+      "step": 5,
+      "note": "A made-up note about this slider."
+    }
+  ],
+  "day": {
+    "title": "A made-up day",
+    "stops": [
+      {
+        "time": "6:30 am",
+        "title": "Breakfast",
+        "text": "Made up: pack water and a notebook."
+      },
+      {
+        "time": "8 am",
+        "title": "Field work",
+        "text": "Made up: measure layers and sketch a map."
+      },
+      {
+        "time": "12 pm",
+        "title": "Lunch",
+        "text": "Made up: sandwiches with a view."
+      },
+      {
+        "time": "3 pm",
+        "title": "Lab",
+        "text": "Made up: compare notes with your team."
+      },
+      {
+        "time": "7 pm",
+        "title": "Write it up",
+        "text": "Made up: explain what you found."
+      }
+    ]
+  },
+  "fit": [
+    {
+      "type": "Investigative",
+      "step": 5,
+      "text": "A made-up sentence about how this type shows up."
+    },
+    {
+      "type": "Realistic",
+      "step": 4,
+      "text": "A made-up sentence about how this type shows up."
+    },
+    {
+      "type": "Conventional",
+      "step": 3,
+      "text": "A made-up sentence about how this type shows up."
+    },
+    {
+      "type": "Artistic",
+      "step": 2,
+      "text": "A made-up sentence about how this type shows up."
+    },
+    {
+      "type": "Enterprising",
+      "step": 2,
+      "text": "A made-up sentence about how this type shows up."
+    },
+    {
+      "type": "Social",
+      "step": 1,
+      "text": "A made-up sentence about how this type shows up."
+    }
+  ],
+  "shape": {
+    "major": [
+      0.8,
+      0.9,
+      0.25,
+      0.2,
+      0.25,
+      0.45
+    ],
+    "you": [
+      0.35,
+      0.85,
+      0.8,
+      0.6,
+      0.25,
+      0.3
+    ],
+    "types": [
+      "I",
+      "A",
+      "S"
+    ]
+  },
+  "love": [
+    "You like made-up reasons.",
+    "You’d rather be outdoors than in a lecture hall.",
+    "You like maps."
+  ],
+  "twice": [
+    "You want to skip chemistry.",
+    "Long days outdoors don’t appeal to you."
+  ],
+  "figures": [
+    {
+      "value": "$60,000",
+      "kind": "pay",
+      "cite": 1
+    },
+    {
+      "value": "7 in 10",
+      "kind": "jobs",
+      "cite": 2
+    },
+    {
+      "value": "Nearly half",
+      "kind": "degree",
+      "cite": 3
+    }
+  ],
+  "group": "earth science",
+  "pay": {
+    "median": 90000,
+    "low": 60000,
+    "high": 150000,
+    "all": 50000,
+    "max": 210000,
+    "cite": 1
+  },
+  "payHourly": {
+    "median": 32.5,
+    "low": 18.25,
+    "high": 60,
+    "all": 24,
+    "max": 80,
+    "hourly": true,
+    "cite": 1
+  },
+  "payNoRange": {
+    "median": 90000,
+    "all": 50000,
+    "max": 210000,
+    "cite": 1
+  },
+  "payOver": {
+    "median": 210000,
+    "low": 90000,
+    "high": 239200,
+    "all": 50000,
+    "max": 239200,
+    "over": "high",
+    "cite": 1
+  },
+  "payOverMedian": {
+    "median": 239200,
+    "low": 90000,
+    "all": 50000,
+    "max": 239200,
+    "over": "median",
+    "cite": 1
+  },
+  "hires": [
+    {
+      "name": "Made-up engineering firms",
+      "pct": 27
+    },
+    {
+      "name": "Made-up consulting firms",
+      "pct": 17
+    },
+    {
+      "name": "State government",
+      "pct": 14
+    }
+  ],
+  "jobs": [
+    "Geoscientist",
+    "Hydrologist",
+    "Geological technician",
+    "Environmental scientist",
+    "Cartographer"
+  ],
+  "jobText": "Made up: what someone in this job does all day.",
+  "jobLine": "Made up: the guide’s own line about this job.",
+  "license": "Usually no license is needed. Rules vary by state.",
+  "aiRows": [
+    {
+      "career": "Geoscientist",
+      "growth": "+5%",
+      "level": 1
+    },
+    {
+      "career": "Hydrologist",
+      "growth": "+1.5%",
+      "level": 2
+    },
+    {
+      "career": "Geological technician",
+      "growth": "+3.6%",
+      "level": 3
+    },
+    {
+      "career": "Environmental scientist",
+      "growth": "+6%",
+      "level": 4
+    },
+    {
+      "career": "Cartographer",
+      "growth": "+2%",
+      "level": null
+    }
+  ],
+  "growthYear": 2035,
+  "stat": {
+    "value": "3.8%",
+    "all": "4.2%"
+  },
+  "steps": [
+    {
+      "when": "Now, in high school",
+      "title": "Made-up first step",
+      "body": "A made-up line about what to do."
+    },
+    {
+      "when": "In college",
+      "title": "Made-up second step",
+      "body": "A made-up line about what to do."
+    },
+    {
+      "when": "When you graduate",
+      "title": "Made-up third step",
+      "body": "A made-up line about what to do."
+    }
+  ],
+  "pathway": [
+    "Made-up 9th and 10th grade",
+    "Made-up 11th grade",
+    "Made-up 12th grade",
+    "Made-up first year"
+  ],
+  "pathwayItems": [
+    "Take math",
+    "Take chemistry"
+  ],
+  "ready": {
+    "major": "geology",
+    "answer": "A made-up sentence about how you get in.",
+    "summary": "A made-up summary of what to do on this route.",
+    "check": "A made-up line about where to check.",
+    "traits": [
+      {
+        "title": "Math",
+        "text": "Made up: take math every year.",
+        "cite": 1
+      },
+      {
+        "title": "Lab science",
+        "text": "Made up: take chemistry or physics.",
+        "cite": 2
+      }
+    ]
+  },
+  "checklist": [
+    {
+      "tier": "Expected",
+      "note": "A made-up note.",
+      "items": [
+        {
+          "name": "Math every year",
+          "kind": "Class",
+          "why": "A made-up reason."
+        },
+        {
+          "name": "Chemistry",
+          "kind": "Class",
+          "why": "A made-up reason."
+        }
+      ]
+    },
+    {
+      "tier": "Helps a lot",
+      "note": "A made-up note.",
+      "items": [
+        {
+          "name": "Physics",
+          "kind": "Class",
+          "why": "A made-up reason."
+        },
+        {
+          "name": "Hiking",
+          "kind": "Class",
+          "why": "A made-up reason."
+        }
+      ]
+    },
+    {
+      "tier": "Nice to have",
+      "note": "A made-up note.",
+      "items": [
+        {
+          "name": "Rock club",
+          "kind": "Class",
+          "why": "A made-up reason."
+        }
+      ]
+    }
+  ],
+  "colleges": [
+    {
+      "name": "Example State University",
+      "city": "Springfield",
+      "state": "CA",
+      "x": 80,
+      "y": 250,
+      "grads": 141,
+      "rate": "62%",
+      "type": "public"
+    },
+    {
+      "name": "Example Mountain College",
+      "city": "Granite",
+      "state": "CO",
+      "x": 330,
+      "y": 290,
+      "grads": 98,
+      "rate": "81%",
+      "type": "nonprofit"
+    },
+    {
+      "name": "Example Tech",
+      "city": "Lakeside",
+      "state": "TX",
+      "x": 450,
+      "y": 490,
+      "grads": 61,
+      "rate": "open",
+      "type": "public"
+    },
+    {
+      "name": "Example Coast College",
+      "city": "Harbor",
+      "state": "ME",
+      "x": 920,
+      "y": 90,
+      "grads": 24,
+      "rate": "none",
+      "type": "nonprofit"
+    },
+    {
+      "name": "Example Closed College",
+      "city": "Dayton",
+      "state": "OH",
+      "x": 705,
+      "y": 265,
+      "grads": "withheld",
+      "rate": "closed",
+      "type": "forprofit"
+    },
+    {
+      "name": "Example Northern University",
+      "city": "Pinewood",
+      "state": "MN",
+      "x": 525,
+      "y": 140,
+      "grads": 12,
+      "rate": "74%",
+      "type": "public"
+    },
+    {
+      "name": "Example Island College",
+      "city": "Ponce",
+      "state": "PR",
+      "x": null,
+      "y": null,
+      "grads": 7,
+      "rate": "open",
+      "type": "nonprofit"
+    }
+  ],
+  "map": {
+    "center": {
+      "name": "Geology",
+      "inText": "geology",
+      "field": "Natural Sciences",
+      "description": "Made up: one line about geology.",
+      "code": "RI",
+      "guide": true
+    },
+    "inner": [
+      {
+        "name": "Environmental Science",
+        "size": 0.5,
+        "guide": true,
+        "fit": false,
+        "code": "IR"
+      },
+      {
+        "name": "Agronomy & Crop Science",
+        "size": 0.45,
+        "guide": false,
+        "fit": false,
+        "code": "IR"
+      },
+      {
+        "name": "Environmental Engineering",
+        "size": 0.55,
+        "guide": true,
+        "fit": true,
+        "code": "IR"
+      },
+      {
+        "name": "Oceanography",
+        "size": 0.8,
+        "guide": false,
+        "fit": false,
+        "code": "IR"
+      },
+      {
+        "name": "Paleontology",
+        "size": 0.75,
+        "guide": false,
+        "fit": false,
+        "code": "IR"
+      },
+      {
+        "name": "Geophysics",
+        "size": 0.8,
+        "guide": false,
+        "fit": false,
+        "code": "IR"
+      },
+      {
+        "name": "Hydrology",
+        "size": 0.85,
+        "guide": false,
+        "fit": false,
+        "code": "IR"
+      },
+      {
+        "name": "Geographic Information Science (GIS)",
+        "size": 0.5,
+        "guide": false,
+        "fit": true,
+        "code": "IR"
+      }
+    ],
+    "outer": [
+      {
+        "name": "Biology",
+        "parent": 3,
+        "guide": true
+      },
+      {
+        "name": "Biotechnology",
+        "parent": 3,
+        "guide": false
+      },
+      {
+        "name": "Ecology & Evolutionary Biology",
+        "parent": 3,
+        "guide": false
+      },
+      {
+        "name": "Entomology",
+        "parent": 4,
+        "guide": false
+      },
+      {
+        "name": "Forensic Science",
+        "parent": 4,
+        "guide": true
+      },
+      {
+        "name": "Genetics",
+        "parent": 4,
+        "guide": false
+      },
+      {
+        "name": "Marine Biology",
+        "parent": 5,
+        "guide": true
+      },
+      {
+        "name": "Microbiology",
+        "parent": 5,
+        "guide": true
+      },
+      {
+        "name": "Molecular & Cell Biology",
+        "parent": 5,
+        "guide": false
+      },
+      {
+        "name": "Natural Sciences (General)",
+        "parent": 6,
+        "guide": false
+      },
+      {
+        "name": "Neuroscience",
+        "parent": 6,
+        "guide": true
+      },
+      {
+        "name": "Physiology",
+        "parent": 6,
+        "guide": false
+      }
+    ]
+  },
+  "ask": [
+    "A made-up question?",
+    "Another made-up question?",
+    "A third made-up question?"
+  ],
+  "sources": [
+    {
+      "title": "Made-up handbook",
+      "href": "#",
+      "org": "Example Bureau"
+    },
+    {
+      "title": "Made-up study",
+      "href": "#",
+      "org": "Example University"
+    },
+    {
+      "title": "Made-up report",
+      "href": "#"
+    }
+  ],
+  "prose": {
+    "h2": "A made-up section",
+    "h3": "A made-up step",
+    "p": "A made-up paragraph, long enough to show how running text wraps on a phone and on a wide screen.",
+    "li": [
+      "A made-up point",
+      "Another made-up point"
+    ],
+    "row": "A made-up row",
+    "card": "A made-up highlighted card.",
+    "note": "A made-up small note."
+  },
+  "questions": [
+    {
+      "q": "A made-up question, closed?",
+      "a": "A made-up answer."
+    },
+    {
+      "q": "A made-up question, open?",
+      "a": "A made-up answer, in a short paragraph."
+    }
+  ],
+  "shot": "A made-up screen"
+}

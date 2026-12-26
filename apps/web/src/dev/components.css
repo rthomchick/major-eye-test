@@ -1,0 +1,27 @@
+/* Only for the private /dev/components page */
+.dev-intro { padding-top: var(--space-40); }
+.dev-intro p { max-width: 68ch; }
+.dev-index { display: flex; flex-wrap: wrap; gap: 0 var(--space-16); margin: 0; padding: 0; list-style: none; }
+.dev-index a { display: inline-flex; align-items: center; min-height: var(--tap-min); min-width: var(--tap-min); }
+.dev-group { margin-top: var(--space-64); }
+.dev-comp { padding: var(--space-32) 0; border-bottom: 1px solid var(--rule-default); }
+.dev-comp h3 { margin: 0; }
+.dev-note { margin: var(--space-6) 0 0; max-width: 68ch; color: var(--text-secondary); }
+.dev-state { margin-top: var(--space-24); }
+.dev-label { margin: 0 0 var(--space-10); color: var(--text-secondary); }
+.dev-row { display: flex; flex-wrap: wrap; align-items: center; gap: var(--space-16); }
+.dev-card { padding: var(--space-24); background: var(--surface-card); border: 1px solid var(--rule-default); border-radius: var(--radius-lg); }
+.dev-pair { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 280px), 1fr)); gap: var(--space-20); }
+.dev-tile { width: 232px; }
+.dev-tile--test { width: 200px; }
+.dev-sheet { position: relative; height: 620px; overflow: hidden; border: 1px solid var(--rule-default); }
+.dev-lenses { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 260px), 1fr)); gap: var(--space-32); padding: var(--space-24); background: var(--lens-housing); border-radius: var(--radius-lg); }
+.dev-tip { min-height: 220px; }
+@media (max-width: 799.98px) { .dev-menu { min-height: 330px; } }
+@media (max-width: 600px) { .dev-card { padding: var(--space-16); } }
+
+/* StateIcon takes its symbol's color from the box it sits in. Here, that's the page. */
+.dev-icons { --ct-icon-knockout: var(--surface-page); }
+
+/* Keeps open examples from covering the live feedback sheet */
+.dev-sheet, .dev-menu, .dev-tip { isolation: isolate; }

@@ -1,0 +1,10 @@
+/* What every page starts from. Everything else comes from Carotte. */
+body {
+  margin: 0;
+  background: var(--surface-page);
+  color: var(--text-primary);
+}
+
+/* Tells the browser which colors to use for its own parts, such as checkboxes and scroll bars */
+:root { color-scheme: light; }
+:root[data-theme='dark'] { color-scheme: dark; }

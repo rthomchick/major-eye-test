@@ -1,11 +1,19 @@
 {
-  "name": "major-eye-test-schema",
+  "name": "major-eye-test",
   "private": true,
   "type": "module",
   "engines": {
-    "node": ">=22.18"
+    "node": ">=22.23.4"
   },
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ],
   "scripts": {
+    "dev": "npm run dev --workspace=web",
+    "build": "npm run validate && npm run build --workspace=web",
+    "start": "npm run start --workspace=web",
+    "types": "npm run types --workspace=web",
     "validate": "node scripts/check.ts",
     "validate:samples": "node scripts/check.ts --data fixtures --launch",
     "test": "node tests/broken.mjs && node tests/records.mjs"
