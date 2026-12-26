@@ -23,6 +23,8 @@ What changed in Major Eye Test, newest first.
 - Screenshots in light, dark and high contrast, with a page that shows each state beside its picture.
 - A GitHub workflow that runs the same checks on every pull request and every push to `main`.
 - The scoring rules, in one module that the browser, the server and the simulation will share. Tests check it against all the worked examples.
+- The rules that choose each major, with Undo, in the same module as scoring. Tests replay every matchup in the worked examples.
+- `npm run simulate`, which has the baseline's 6,000 made-up students take tests with the app's own rules and compares the scores with the baseline. `npm run check` runs it too.
 - The history module, the only code that reads or writes saved tests and settings in the browser.
 
 ### Changed
