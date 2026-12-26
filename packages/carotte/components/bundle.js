@@ -161,16 +161,16 @@
     return useRef(waking).current;
   }
   var PHONE = "(max-width: 600px)";
-  function usePhone(layout) {
+  function usePhone(layout, query = PHONE) {
     const auto = isAuto(layout);
     const [narrow, setNarrow] = useState(false);
     useLayoutEffect(() => {
       if (!auto || !window.matchMedia) return void 0;
-      const q = window.matchMedia(PHONE), set = () => setNarrow(q.matches);
+      const q = window.matchMedia(query), set = () => setNarrow(q.matches);
       set();
       q.addEventListener("change", set);
       return () => q.removeEventListener("change", set);
-    }, [auto]);
+    }, [auto, query]);
     return auto ? narrow : layout === "phone";
   }
   var isAuto = (layout) => layout == null || layout === "auto";
@@ -1533,6 +1533,8 @@
   var TYPES = ["public", "nonprofit", "forprofit"];
   function CollegeMap({ schools = [], outlines, zoom, label, typeLabels = [], keyLabel, off, selected, onSelect, className }) {
     const svg = useRef(null);
+    const phone = usePhone();
+    const pin = phone ? 40 : 28, num = phone ? 50 : 33;
     const [over, setOver] = useState(null);
     if (!outlines) return null;
     const all = schools.map((s, i) => {
@@ -1589,8 +1591,8 @@
       /* @__PURE__ */ import_react.default.createElement("path", { className: "ct-cmap__land", d: outlines.nation }),
       /* @__PURE__ */ import_react.default.createElement("path", { className: "ct-cmap__lines", d: outlines.borders }),
       dots.map((s) => /* @__PURE__ */ import_react.default.createElement("circle", { key: s.id, cx: s.x, cy: s.y, r: r(s), className: cx("ct-cmap__dot", `is-${TYPES.includes(s.type) ? s.type : "public"}`), style: { strokeWidth: 1.2 * k } })),
-      pins.map((s) => /* @__PURE__ */ import_react.default.createElement("g", { key: s.id, className: "ct-cmap__pin" }, /* @__PURE__ */ import_react.default.createElement("circle", { cx: s.x, cy: s.y, r: 23 * k, style: { strokeWidth: 4 * k } }), /* @__PURE__ */ import_react.default.createElement("text", { x: s.x, y: s.y, dy: ".35em", textAnchor: "middle", style: { fontSize: 26 * k } }, s.n))),
-      lit ? /* @__PURE__ */ import_react.default.createElement("circle", { cx: lit.x, cy: lit.y, r: Math.max(r(lit), lit.n <= 5 ? 23 * k : 0) + 7 * k, className: "ct-cmap__ring", style: { strokeWidth: 5 * k } }) : null
+      pins.map((s) => /* @__PURE__ */ import_react.default.createElement("g", { key: s.id, className: "ct-cmap__pin" }, /* @__PURE__ */ import_react.default.createElement("circle", { cx: s.x, cy: s.y, r: pin * k, style: { strokeWidth: 4 * k } }), /* @__PURE__ */ import_react.default.createElement("text", { x: s.x, y: s.y, dy: ".35em", textAnchor: "middle", style: { fontSize: num * k } }, s.n))),
+      lit ? /* @__PURE__ */ import_react.default.createElement("circle", { cx: lit.x, cy: lit.y, r: Math.max(r(lit), lit.n <= 5 ? pin * k : 0) + 7 * k, className: "ct-cmap__ring", style: { strokeWidth: 5 * k } }) : null
     ), lit ? /* @__PURE__ */ import_react.default.createElement("span", { className: cx("ct-cmap__tip", parseFloat(pct(lit).left) > 65 ? "is-left" : parseFloat(pct(lit).left) < 35 && "is-right"), "aria-hidden": "true", style: pct(lit) }, lit.name) : null), typeLabels.length || keyLabel ? /* @__PURE__ */ import_react.default.createElement("div", { className: "ct-cmap__key" }, typeLabels.map((t, i) => /* @__PURE__ */ import_react.default.createElement("span", { key: t }, /* @__PURE__ */ import_react.default.createElement("i", { className: `is-${TYPES[i]}` }), t)), keyLabel ? /* @__PURE__ */ import_react.default.createElement("span", { className: "ct-cmap__size" }, keyLabel) : null) : null, off ? /* @__PURE__ */ import_react.default.createElement("p", { className: "ct-cmap__off" }, off) : null);
   }
   function SchoolList({ schools = [], sort, state, near, filters = [], onClear, sortLabel = "Most graduates in this major", stateLabel = "All states", fold, open = false, moreLabel, onMore, message, note, status, map, children, className }) {
@@ -1628,8 +1630,17 @@
     return [name.slice(0, best), name.slice(best + 1)];
   }
   var inText = (m) => m.inText || m.name;
+  function wrapTo(name, max) {
+    const lines = [];
+    name.split(" ").forEach((w) => {
+      const l = lines[lines.length - 1];
+      if (l && (l + " " + w).length <= max) lines[lines.length - 1] = l + " " + w;
+      else lines.push(w);
+    });
+    return lines;
+  }
   function MajorMap({ center, level = 2, inner = [], outer = [], yourCode, selected: selProp, onSelect, onCenter, onBack, backLabel, legendOpen = false, layout, className }) {
-    const phone = usePhone(layout);
+    const phone = usePhone(layout, "(max-width: 860px)");
     const H1 = `h${level}`, H2 = `h${level + 1}`, H3 = `h${level + 2}`;
     const [own2, setOwn] = useState(null);
     useEffect(() => {
@@ -1647,12 +1658,13 @@
       lastCenter.current = center.name;
       moved.current = true;
     }
-    const W = 860, H = 620, cx0 = 430, cy0 = 312, R1 = 150, R2 = 262;
+    const W = 860, H = 620, R2 = 262;
+    const cx0 = phone ? 160 : 430, cy0 = phone ? 250 : 312, R1 = 150, RX = phone ? 102 : R1, RY = phone ? 210 : R1;
     const ang = (i, n) => (-90 + 360 / n * i) * Math.PI / 180;
     const pos = (a, r) => [cx0 + r * Math.cos(a), cy0 + r * Math.sin(a)];
     const innerPts = inner.map((m, i) => {
       var _a;
-      return { ...m, a: ang(i, inner.length), xy: pos(ang(i, inner.length), R1), r: 11 + ((_a = m.size) != null ? _a : 0.6) * 7, i: i + 1 };
+      return { ...m, a: ang(i, inner.length), xy: [cx0 + RX * Math.cos(ang(i, inner.length)), cy0 + RY * Math.sin(ang(i, inner.length))], r: 11 + ((_a = m.size) != null ? _a : 0.6) * 7, i: i + 1 };
     });
     const kids = {};
     outer.forEach((o) => {
@@ -1680,6 +1692,7 @@
       }
     };
     const C = (r, cls, dx = 0, dy = 0) => /* @__PURE__ */ import_react.default.createElement("circle", { cx: dx, cy: dy, r, className: cls, style: { r: `${r}px`, cx: `${dx}px`, cy: `${dy}px` } });
+    const hit = (n) => Math.max(n.r + 10, phone ? 22.5 : 30);
     const node = (n) => {
       const [x, y] = n.xy;
       const on = sel === n.name;
@@ -1705,11 +1718,22 @@
               }
             }
           },
-          /* @__PURE__ */ import_react.default.createElement("g", { className: "ct-mmap__pop" }, C(n.r + 10, "ct-mmap__hit"), n.fit ? C(n.r + 5, "ct-mmap__fit") : null, C(n.r + 4, "ct-mmap__ring"), C(n.r, "ct-mmap__dot"), n.guide ? C(3.6, "ct-mmap__gd", n.r * 0.72, -n.r * 0.72) : null)
+          /* @__PURE__ */ import_react.default.createElement("g", { className: "ct-mmap__pop" }, C(hit(n), "ct-mmap__hit"), n.fit ? C(n.r + 5, "ct-mmap__fit") : null, C(n.r + 4, "ct-mmap__ring"), C(n.r, "ct-mmap__dot"), n.guide ? C(3.6, "ct-mmap__gd", n.r * 0.72, -n.r * 0.72) : null)
         )
       );
     };
+    const isTall = (n) => n.i === 1 && wrapTo(n.name, 14).length > 3;
+    const lift = innerPts.some(isTall) ? 16 * wrapTo(innerPts[0].name, 14).length + 6 : 0;
+    const phoneLabel = (n) => {
+      const [x, y] = n.xy, lines = wrapTo(n.name, 14);
+      const half = Math.max(...lines.map((t) => t.length)) * (n.isCenter ? 4.4 : 4);
+      const tx = Math.min(Math.max(x, half + 2), 318 - half);
+      const ty = isTall(n) ? y - n.r - 10 - 16 * (lines.length - 1) : y + n.r + (n.isCenter ? lines.length > 2 ? 64 : 50 : 18);
+      return /* @__PURE__ */ import_react.default.createElement("text", { key: `l${center.name}|${n.name}`, x: tx, y: ty, textAnchor: "middle", className: cx("ct-mmap__lab", n.isCenter ? "is-center" : "is-inner"), style: { "--i": n.i } }, lines.map((t, i) => /* @__PURE__ */ import_react.default.createElement("tspan", { key: i, x: tx, dy: i ? 16 : 0 }, t)));
+    };
+    const last = innerPts.reduce((m, n) => Math.max(m, n.xy[1] + n.r + 18 + 16 * wrapTo(n.name, 14).length), 0);
     const label = (n) => {
+      if (phone) return phoneLabel(n);
       const [x, y] = n.xy;
       const cls = cx("ct-mmap__lab", n.isCenter && "is-center", !n.isCenter && !n.from && "is-inner", n.from && "is-outer");
       const st = { "--i": n.i };
@@ -1723,15 +1747,15 @@
         const lines2 = wrap2(n.name, 16);
         const extra = (lines2.length - 1) * 16;
         const y0 = anchor === "middle" ? Math.sin(n.a) > 0 ? y + dy : y + dy - extra : y + dy - extra / 2;
-        return /* @__PURE__ */ import_react.default.createElement("text", { key: k, x: x + dx, y: y0, textAnchor: anchor, className: cls, style: st }, lines2.map((t, i) => /* @__PURE__ */ import_react.default.createElement("tspan", { key: i, x: x + dx, dy: i ? 16 : 0 }, t)));
+        return /* @__PURE__ */ import_react.default.createElement("text", { key: k, x: x + dx, y: y0, textAnchor: anchor, className: cls, style: st }, lines2.map((t, i) => /* @__PURE__ */ import_react.default.createElement("tspan", { key: i, x: x + dx, dy: i ? "1.15em" : 0 }, t)));
       }
       const words = n.name.split(" ");
       const lines = n.name.length > 16 && words.length > 1 ? [words.slice(0, Math.ceil(words.length / 2)).join(" "), words.slice(Math.ceil(words.length / 2)).join(" ")] : [n.name];
-      return /* @__PURE__ */ import_react.default.createElement("text", { key: k, x, y: y + n.r + 18, textAnchor: "middle", className: cls, style: st }, lines.map((t, i) => /* @__PURE__ */ import_react.default.createElement("tspan", { key: i, x, dy: i ? 16 : 0 }, t)));
+      return /* @__PURE__ */ import_react.default.createElement("text", { key: k, x, y: y + n.r + 18, textAnchor: "middle", className: cls, style: st }, lines.map((t, i) => /* @__PURE__ */ import_react.default.createElement("tspan", { key: i, x, dy: i ? "1.15em" : 0 }, t)));
     };
     return /* @__PURE__ */ import_react.default.createElement("div", { className: cx("ct-mmap", phone && "ct-mmap--phone", className), onKeyDown: onKey }, /* @__PURE__ */ import_react.default.createElement("div", { className: "ct-mmap__bar" }, /* @__PURE__ */ import_react.default.createElement(H1, null, say("map.title", { major: inText(center) }))), /* @__PURE__ */ import_react.default.createElement("div", { className: "ct-mmap__box", ref: draw }, /* @__PURE__ */ import_react.default.createElement("svg", { onClick: (e) => {
       if (sel && !e.target.closest(".ct-mmap__node")) pick(null);
-    }, viewBox: phone ? `${cx0 - 245} ${cy0 - 185} 490 ${H - 220}` : `0 0 ${W} ${H}`, role: "group", "aria-label": say("map.label", { major: inText(center) }), "data-moved": moved.current ? "" : void 0 }, phone ? null : /* @__PURE__ */ import_react.default.createElement("circle", { cx: cx0, cy: cy0, r: R2, className: "ct-mmap__orbit" }), /* @__PURE__ */ import_react.default.createElement("circle", { cx: cx0, cy: cy0, r: R1, className: "ct-mmap__orbit is-inner" }), /* @__PURE__ */ import_react.default.createElement("circle", { cx: cx0, cy: cy0, r: centerR + 30, className: "ct-mmap__halo" }), innerPts.map((n) => /* @__PURE__ */ import_react.default.createElement("line", { key: `e${center.name}|${n.name}`, x1: cx0, y1: cy0, x2: n.xy[0], y2: n.xy[1], pathLength: "1", style: { "--i": n.i }, className: cx("ct-mmap__edge is-inner", sel === n.name && "is-hot") })), outerPts.map((n) => /* @__PURE__ */ import_react.default.createElement("line", { key: `e${center.name}|${n.name}`, x1: n.from[0], y1: n.from[1], x2: n.xy[0], y2: n.xy[1], pathLength: "1", style: { "--i": n.i }, className: cx("ct-mmap__edge", sel === n.name && "is-hot") })), all.map(node), all.map(label)), /* @__PURE__ */ import_react.default.createElement(
+    }, viewBox: phone ? `0 ${10 - lift} 320 ${Math.ceil(last) + lift}` : `0 0 ${W} ${H}`, role: "group", "aria-label": say("map.label", { major: inText(center) }), "data-moved": moved.current ? "" : void 0 }, phone ? null : /* @__PURE__ */ import_react.default.createElement("circle", { cx: cx0, cy: cy0, r: R2, className: "ct-mmap__orbit" }), /* @__PURE__ */ import_react.default.createElement("ellipse", { cx: cx0, cy: cy0, rx: RX, ry: RY, className: "ct-mmap__orbit is-inner" }), /* @__PURE__ */ import_react.default.createElement("circle", { cx: cx0, cy: cy0, r: centerR + 30, className: "ct-mmap__halo" }), innerPts.map((n) => /* @__PURE__ */ import_react.default.createElement("line", { key: `e${center.name}|${n.name}`, x1: cx0, y1: cy0, x2: n.xy[0], y2: n.xy[1], pathLength: "1", style: { "--i": n.i }, className: cx("ct-mmap__edge is-inner", sel === n.name && "is-hot") })), outerPts.map((n) => /* @__PURE__ */ import_react.default.createElement("line", { key: `e${center.name}|${n.name}`, x1: n.from[0], y1: n.from[1], x2: n.xy[0], y2: n.xy[1], pathLength: "1", style: { "--i": n.i }, className: cx("ct-mmap__edge", sel === n.name && "is-hot") })), all.map(node), all.map(label)), /* @__PURE__ */ import_react.default.createElement(
       "button",
       {
         type: "button",

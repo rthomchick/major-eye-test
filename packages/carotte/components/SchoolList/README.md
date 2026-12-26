@@ -13,7 +13,7 @@ The admission rate covers first-year applicants to the whole college, not transf
 - **Menus:** Sort by and State are the browser's own menus under a drawn button, so they work by keyboard and touch. More filters opens rows of chips. Clear filters shows when `onClear` is set.
 - **A college:** `admitted` is a rate, “85%”, and makes a sentence. `admission` replaces it with your words: “Open admission”, “Admission rate not published”, “No longer open”. `grads` can be “Withheld”. With no `href`, the name is plain text.
 - **Messages:** `message` takes the list's place (loading, failed, no matches), `note` goes under the list, and `status` is only read aloud.
-- **The map:** a dot for each college, sized by graduates and colored by type, with the first five numbered like the list. Pointing at a dot or a college lights up the other. `zoom` shows one state. With the whole list open, the map stays beside it; set `--map-top` to the height of the page's pinned bars.
+- **The map:** a dot for each college, sized by graduates and colored by type, with the first five numbered like the list. The numbers stay 14px or more on every screen. Pointing at a dot or a college lights up the other. `zoom` shows one state. With the whole list open, the map stays beside it; set `--map-top` to the height of the page's pinned bars.
 
 On phones the two menus run full width, Near me and More filters share a row, and each college’s figures sit under its name.
 

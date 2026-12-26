@@ -586,7 +586,7 @@ padding: var(--space-2);
 | `--measure` | 70ch | Maximum width of a body paragraph; a lead paragraph stops at 40ch. |
 | `--tap-min` | 44px | Smallest height and width of anything tappable. |
 | `--control-lg` | 52px | Height of primary and secondary buttons and of phone-menu rows. |
-| `--control-sm` | 40px | Height of chips. |
+| `--control-sm` | 44px | Height of chips, the same as tap-min. |
 | `--header-height` | 68px | Height of the global header on desktop. |
 
 ## Breakpoint

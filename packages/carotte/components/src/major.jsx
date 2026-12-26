@@ -439,6 +439,8 @@ const TYPES = ['public', 'nonprofit', 'forprofit'];
  * It repeats the list for people who can see and point at it, so to a screen reader it's one picture with a label. */
 export function CollegeMap({ schools = [], outlines, zoom, label, typeLabels = [], keyLabel, off, selected, onSelect, className }) {
   const svg = useRef(null);
+  const phone = usePhone();
+  const pin = phone ? 40 : 28, num = phone ? 50 : 33; // numbers stay 14px or more as the map shrinks
   const [over, setOver] = useState(null);
   if (!outlines) return null;
   const all = schools.map((s, i) => ({ ...s, n: i + 1, id: s.id ?? s.name })).filter((s) => s.x != null && s.y != null);
@@ -473,8 +475,8 @@ export function CollegeMap({ schools = [], outlines, zoom, label, typeLabels = [
           onClick={(e) => { const s = near(e); if (onSelect) onSelect(s ? s.id : null); }}>
           <path className="ct-cmap__land" d={outlines.nation} /><path className="ct-cmap__lines" d={outlines.borders} />
           {dots.map((s) => <circle key={s.id} cx={s.x} cy={s.y} r={r(s)} className={cx('ct-cmap__dot', `is-${TYPES.includes(s.type) ? s.type : 'public'}`)} style={{ strokeWidth: 1.2 * k }} />)}
-          {pins.map((s) => <g key={s.id} className="ct-cmap__pin"><circle cx={s.x} cy={s.y} r={23 * k} style={{ strokeWidth: 4 * k }} /><text x={s.x} y={s.y} dy=".35em" textAnchor="middle" style={{ fontSize: 26 * k }}>{s.n}</text></g>)}
-          {lit ? <circle cx={lit.x} cy={lit.y} r={Math.max(r(lit), lit.n <= 5 ? 23 * k : 0) + 7 * k} className="ct-cmap__ring" style={{ strokeWidth: 5 * k }} /> : null}
+          {pins.map((s) => <g key={s.id} className="ct-cmap__pin"><circle cx={s.x} cy={s.y} r={pin * k} style={{ strokeWidth: 4 * k }} /><text x={s.x} y={s.y} dy=".35em" textAnchor="middle" style={{ fontSize: num * k }}>{s.n}</text></g>)}
+          {lit ? <circle cx={lit.x} cy={lit.y} r={Math.max(r(lit), lit.n <= 5 ? pin * k : 0) + 7 * k} className="ct-cmap__ring" style={{ strokeWidth: 5 * k }} /> : null}
         </svg>
         {lit ? <span className={cx('ct-cmap__tip', parseFloat(pct(lit).left) > 65 ? 'is-left' : parseFloat(pct(lit).left) < 35 && 'is-right')} aria-hidden="true" style={pct(lit)}>{lit.name}</span> : null}
       </div>
@@ -557,8 +559,13 @@ function wrap2(name, max) {
 // Each major has a `name` for labels and titles, and `inText` for sentences, where most names are lowercase: “related to geology”.
 // `level` is the heading level of the map's title; the names inside follow it.
 const inText = (m) => m.inText || m.name;
+function wrapTo(name, max) {
+  const lines = [];
+  name.split(' ').forEach((w) => { const l = lines[lines.length - 1]; if (l && (l + ' ' + w).length <= max) lines[lines.length - 1] = l + ' ' + w; else lines.push(w); });
+  return lines;
+}
 export function MajorMap({ center, level = 2, inner = [], outer = [], yourCode, selected: selProp, onSelect, onCenter, onBack, backLabel, legendOpen = false, layout, className }) {
-  const phone = usePhone(layout);
+  const phone = usePhone(layout, '(max-width: 860px)');
   const H1 = `h${level}`, H2 = `h${level + 1}`, H3 = `h${level + 2}`;
   const [own, setOwn] = useState(null);
   // A new major in the middle starts with nothing selected.
@@ -571,10 +578,12 @@ export function MajorMap({ center, level = 2, inner = [], outer = [], yourCode, 
   // wait for the majors that stay to glide to their new places (data-moved in the CSS).
   const lastCenter = useRef(center && center.name), moved = useRef(false);
   if (center && lastCenter.current !== center.name) { lastCenter.current = center.name; moved.current = true; }
-  const W = 860, H = 620, cx0 = 430, cy0 = 312, R1 = 150, R2 = 262;
+  const W = 860, H = 620, R2 = 262;
+  // Phones: a tall oval drawn at the screen's own size, so names are 14px or more and each has room.
+  const cx0 = phone ? 160 : 430, cy0 = phone ? 250 : 312, R1 = 150, RX = phone ? 102 : R1, RY = phone ? 210 : R1;
   const ang = (i, n) => (-90 + (360 / n) * i) * Math.PI / 180;
   const pos = (a, r) => [cx0 + r * Math.cos(a), cy0 + r * Math.sin(a)];
-  const innerPts = inner.map((m, i) => ({ ...m, a: ang(i, inner.length), xy: pos(ang(i, inner.length), R1), r: 11 + (m.size ?? 0.6) * 7, i: i + 1 }));
+  const innerPts = inner.map((m, i) => ({ ...m, a: ang(i, inner.length), xy: [cx0 + RX * Math.cos(ang(i, inner.length)), cy0 + RY * Math.sin(ang(i, inner.length))], r: 11 + (m.size ?? 0.6) * 7, i: i + 1 }));
   const kids = {}; outer.forEach((o) => { (kids[o.parent] = kids[o.parent] || []).push(o); });
   const outerPts = [];
   if (!phone) Object.keys(kids).forEach((pi) => {
@@ -589,6 +598,7 @@ export function MajorMap({ center, level = 2, inner = [], outer = [], yourCode, 
   // Each major is placed with a translate, so when the map is centered somewhere else the
   // majors that stay glide to their new places. Sizes are set as styles too, so they ease.
   const C = (r, cls, dx = 0, dy = 0) => <circle cx={dx} cy={dy} r={r} className={cls} style={{ r: `${r}px`, cx: `${dx}px`, cy: `${dy}px` }} />;
+  const hit = (n) => Math.max(n.r + 10, phone ? 22.5 : 30); // 44px or more to press
   const node = (n) => {
     const [x, y] = n.xy; const on = sel === n.name;
     const at = `translate(${x.toFixed(1)}px, ${y.toFixed(1)}px)`;
@@ -597,7 +607,7 @@ export function MajorMap({ center, level = 2, inner = [], outer = [], yourCode, 
       <g key={n.name} className={cx('ct-mmap__node', n.isCenter && 'is-center', n.isCenter && sel && 'is-back', on && 'is-sel')} transform={`translate(${x.toFixed(1)} ${y.toFixed(1)})`} style={{ transform: at, '--i': n.i }} tabIndex={n.isCenter && !sel ? undefined : 0} role={n.isCenter && !sel ? undefined : 'button'} aria-label={n.isCenter ? (sel ? say('map.backTo', { major: n.name }) : undefined) : n.guide || n.fit ? say(n.guide ? (n.fit ? 'map.hasGuideFit' : 'map.hasGuide') : 'map.isFit', { major: n.name }) : n.name} aria-pressed={n.isCenter ? undefined : on}
         onClick={() => pick(n.isCenter || on ? null : n.name)} onKeyDown={(e) => { if ((!n.isCenter || sel) && (e.key === 'Enter' || e.key === ' ')) { e.preventDefault(); pick(n.isCenter || on ? null : n.name); } }}>
         <g className="ct-mmap__pop">
-          {C(n.r + 10, 'ct-mmap__hit')}
+          {C(hit(n), 'ct-mmap__hit')}
           {n.fit ? C(n.r + 5, 'ct-mmap__fit') : null}
           {C(n.r + 4, 'ct-mmap__ring')}
           {C(n.r, 'ct-mmap__dot')}
@@ -606,7 +616,20 @@ export function MajorMap({ center, level = 2, inner = [], outer = [], yourCode, 
       </g>
     );
   };
+  // Phone names: lines of up to 14 characters, kept inside the drawing.
+  const isTall = (n) => n.i === 1 && wrapTo(n.name, 14).length > 3;
+  const lift = innerPts.some(isTall) ? 16 * wrapTo(innerPts[0].name, 14).length + 6 : 0;
+  const phoneLabel = (n) => {
+    const [x, y] = n.xy, lines = wrapTo(n.name, 14);
+    const half = Math.max(...lines.map((t) => t.length)) * (n.isCenter ? 4.4 : 4);
+    const tx = Math.min(Math.max(x, half + 2), 318 - half);
+    // A name of four lines at the top goes above its circle, clear of the names on either side.
+    const ty = isTall(n) ? y - n.r - 10 - 16 * (lines.length - 1) : y + n.r + (n.isCenter ? (lines.length > 2 ? 64 : 50) : 18);
+    return <text key={`l${center.name}|${n.name}`} x={tx} y={ty} textAnchor="middle" className={cx('ct-mmap__lab', n.isCenter ? 'is-center' : 'is-inner')} style={{ '--i': n.i }}>{lines.map((t, i) => <tspan key={i} x={tx} dy={i ? 16 : 0}>{t}</tspan>)}</text>;
+  };
+  const last = innerPts.reduce((m, n) => Math.max(m, n.xy[1] + n.r + 18 + 16 * wrapTo(n.name, 14).length), 0);
   const label = (n) => {
+    if (phone) return phoneLabel(n);
     const [x, y] = n.xy; const cls = cx('ct-mmap__lab', n.isCenter && 'is-center', !n.isCenter && !n.from && 'is-inner', n.from && 'is-outer');
     const st = { '--i': n.i }; const k = `l${center.name}|${n.name}`;
     if (n.isCenter) return <text key={k} x={x} y={y + n.r + 50} textAnchor="middle" className={cls} style={st}>{n.name}</text>;
@@ -615,19 +638,19 @@ export function MajorMap({ center, level = 2, inner = [], outer = [], yourCode, 
       const dx = anchor === 'start' ? 13 : anchor === 'end' ? -13 : 0; const dy = anchor === 'middle' ? (Math.sin(n.a) > 0 ? 22 : -14) : 5;
       const lines = wrap2(n.name, 16); const extra = (lines.length - 1) * 16;
       const y0 = anchor === 'middle' ? (Math.sin(n.a) > 0 ? y + dy : y + dy - extra) : y + dy - extra / 2;
-      return <text key={k} x={x + dx} y={y0} textAnchor={anchor} className={cls} style={st}>{lines.map((t, i) => <tspan key={i} x={x + dx} dy={i ? 16 : 0}>{t}</tspan>)}</text>;
+      return <text key={k} x={x + dx} y={y0} textAnchor={anchor} className={cls} style={st}>{lines.map((t, i) => <tspan key={i} x={x + dx} dy={i ? '1.15em' : 0}>{t}</tspan>)}</text>;
     }
     const words = n.name.split(' '); const lines = n.name.length > 16 && words.length > 1 ? [words.slice(0, Math.ceil(words.length / 2)).join(' '), words.slice(Math.ceil(words.length / 2)).join(' ')] : [n.name];
-    return <text key={k} x={x} y={y + n.r + 18} textAnchor="middle" className={cls} style={st}>{lines.map((t, i) => <tspan key={i} x={x} dy={i ? 16 : 0}>{t}</tspan>)}</text>;
+    return <text key={k} x={x} y={y + n.r + 18} textAnchor="middle" className={cls} style={st}>{lines.map((t, i) => <tspan key={i} x={x} dy={i ? '1.15em' : 0}>{t}</tspan>)}</text>;
   };
   return (
     <div className={cx('ct-mmap', phone && 'ct-mmap--phone', className)} onKeyDown={onKey}>
       <div className="ct-mmap__bar"><H1>{say('map.title', { major: inText(center) })}</H1></div>
       <div className="ct-mmap__box" ref={draw}>
-        {/* On phones only the inner ring shows, and the drawing is cropped to it so names stay readable. */}
-        <svg onClick={(e) => { if (sel && !e.target.closest('.ct-mmap__node')) pick(null); }} viewBox={phone ? `${cx0 - 245} ${cy0 - 185} 490 ${H - 220}` : `0 0 ${W} ${H}`} role="group" aria-label={say('map.label', { major: inText(center) })} data-moved={moved.current ? '' : undefined}>
+        {/* On phones only the inner ring shows, and the drawing is redrawn as a tall oval so names stay readable. */}
+        <svg onClick={(e) => { if (sel && !e.target.closest('.ct-mmap__node')) pick(null); }} viewBox={phone ? `0 ${10 - lift} 320 ${Math.ceil(last) + lift}` : `0 0 ${W} ${H}`} role="group" aria-label={say('map.label', { major: inText(center) })} data-moved={moved.current ? '' : undefined}>
           {phone ? null : <circle cx={cx0} cy={cy0} r={R2} className="ct-mmap__orbit" />}
-          <circle cx={cx0} cy={cy0} r={R1} className="ct-mmap__orbit is-inner" />
+          <ellipse cx={cx0} cy={cy0} rx={RX} ry={RY} className="ct-mmap__orbit is-inner" />
           <circle cx={cx0} cy={cy0} r={centerR + 30} className="ct-mmap__halo" />
           {/* Links are keyed by the major in the middle: after a move they are drawn again from the middle out. */}
           {innerPts.map((n) => <line key={`e${center.name}|${n.name}`} x1={cx0} y1={cy0} x2={n.xy[0]} y2={n.xy[1]} pathLength="1" style={{ '--i': n.i }} className={cx('ct-mmap__edge is-inner', (sel === n.name) && 'is-hot')} />)}

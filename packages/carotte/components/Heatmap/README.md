@@ -18,7 +18,7 @@ Each cell’s share (picked ÷ shown) is binned into five steps (decided Dec 17:
 
 ## Accessibility
 
-A real table with row and column headers. Each cell is a button with a hidden “Picked 8 of 9” label. Tab reaches the chart once; arrow keys, Home and End move between cells; the tooltip repeats it for sighted readers and is hidden from screen readers.
+A real table with row and column headers. Each cell is a button, at least 44 × 44px (Richard, Dec 25), with its color drawn as a shorter bar inside, and a hidden “Picked 8 of 9” label. Tab reaches the chart once; arrow keys, Home and End move between cells; the tooltip repeats it for sighted readers and is hidden from screen readers.
 
 Source: My results canvas (`.heat`).
 
