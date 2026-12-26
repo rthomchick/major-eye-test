@@ -15,17 +15,17 @@ const RULES = {
 type Rule = keyof typeof RULES;
 type Found = { rule: Rule; classes: string[]; what: string; size: string };
 
-// Which file draws something, from its class: the app's own files first, then Carotte's
+// Which file draws something, from its class. Carotte's classes start with "ct-", and the app's don't.
 const sources = [
   ...fs.readdirSync('apps/web/src', { recursive: true }).map((f) => 'apps/web/src/' + f).filter((f) => /\.(astro|jsx?|tsx?)$/.test(f)),
   ...fs.readdirSync('packages/carotte/components/src').map((f) => 'packages/carotte/components/src/' + f),
 ].map((file) => ({ file, text: fs.readFileSync(file, 'utf8') }));
 const drawnBy = (classes: string[]) => {
   for (const c of classes)
-    for (const { file, text } of sources) {
+    for (const { file, text } of sources.filter((s) => s.file.includes('carotte/components') === c.startsWith('ct-'))) {
       const i = text.search(new RegExp(`["'\`\\s]${c}(?![\\w-])`));
       if (i < 0) continue;
-      const component = file.includes('carotte') ? [...text.slice(0, i).matchAll(/^(?:export )?(?:default )?(?:function|const) ([A-Z]\w*)/gm)].at(-1)?.[1] : undefined;
+      const component = c.startsWith('ct-') ? [...text.slice(0, i).matchAll(/^(?:export )?(?:default )?(?:function|const) ([A-Z]\w*)/gm)].at(-1)?.[1] : undefined;
       return component ? `${file} (${component})` : file;
     }
 };
@@ -183,7 +183,7 @@ for (const p of list) {
   const says = {
     opens: which,
     sideways: `It sticks out ${p.size} too far`,
-    text: `${which} is ${p.size}`,
+    text: `${which} ${more.length ? 'are' : 'is'} ${p.size}`,
     tap: `${which} ${more.length ? 'are' : 'is'} ${p.size}`,
   }[p.rule];
   console.log(`STOP  ${p.file}: ${RULES[p.rule]}. ${says}, on ${p.page} at ${ranges(p.widths)}px wide`);

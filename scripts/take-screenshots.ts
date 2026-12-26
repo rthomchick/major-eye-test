@@ -34,7 +34,10 @@ await withSite(async (site, browser) => {
     const context = await browser.newContext({ viewport: { width, height }, reducedMotion: 'reduce', ...THEMES[theme] });
     const tab = await context.newPage();
     const answer = await tab.goto(site + href, { waitUntil: 'networkidle' });
-    if (!answer?.ok()) problems.push(`apps/web/src/dev/built-states.js: Every built state opens. ${href} answers ${answer?.status()}`);
+    if (!answer?.ok()) {
+      problems.push(`apps/web/src/dev/built-states.js: Every built state opens. ${href} answers ${answer?.status()}`);
+      return { context, tab };
+    }
     const is = await tab.evaluate(() => document.fonts.ready.then(() => document.documentElement.dataset.theme));
     if (is !== theme) problems.push(`apps/web/src/layouts/Page.astro: Every page follows the device’s theme. ${href} is ${is}, not ${theme}`);
     return { context, tab };
@@ -117,6 +120,6 @@ ${parts.join('\n')}
 );
 const waiting = [...new Set(shots.filter((s) => s.check === 'First screenshots' && !s.beside).map((s) => `${s.page}: ${s.state}`))];
 if (waiting.length) console.log(`LOOK  Not approved yet, so show Richard: ${waiting.join(', ')}`);
-problems.forEach((p) => console.log('STOP  ' + p));
+[...new Set(problems)].forEach((p) => console.log('STOP  ' + p));
 console.log(`${done} of ${states} states and ${components.length} components, in light, dark and high contrast. Open screenshots/index.html`);
 process.exit(problems.length ? 1 : 0);

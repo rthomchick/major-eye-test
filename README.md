@@ -27,10 +27,21 @@ There are no product pages yet, so the home page says "not found".
 
 `npm run dev` shows the sample version. If you change something in `fixtures/` or `data/`, start it again.
 
+## Check everything
+
+1. Run `npx playwright install chromium` once. The checks open the pages in their own copy of this browser.
+2. Run `npm run check`. It takes about a minute, and each failure names the file and the rule.
+3. Open `screenshots/index.html` to see each built state beside its picture.
+
+It runs both builds, the types, the tests, the content rules and the color rule. Then it opens the pages and measures scrolling, text size and tap targets. For now, the pages are `/dev/components` and any state listed in `apps/web/src/dev/built-states.js`.
+
+GitHub runs the same command on every pull request and every push to `main`. On a pull request, it also compares `data/` with `main`. A lost file or detail stops it. A lost major shows a warning, until testers start.
+
 ## Commands
 
 | Command | What it does |
 |---|---|
+| `npm run check` | Runs every check, and takes the screenshots |
 | `npm run dev` | Runs the site on your computer, with the samples and the private `/dev` pages |
 | `npm run build` | Checks `data/`, makes the live build, then looks through it for samples |
 | `npm run build:samples` | Makes the sample build |
@@ -50,7 +61,8 @@ There are no product pages yet, so the home page says "not found".
 | `packages/carotte/` | The Carotte design system |
 | `data/` | Real content, including every word the site shows |
 | `fixtures/` | Made-up samples, never shown on the live site. Its README says which sample shows what |
-| `schema/`, `scripts/` | The content rules, and the checker that runs them |
+| `schema/`, `scripts/` | The content rules, and the checks |
+| `screenshots/` | What the last check took. It's made again each time, and isn't in Git |
 | `docs/`, `design/` | What to build, and how it looks |
 
 `CLAUDE.md` lists which document answers which question.
