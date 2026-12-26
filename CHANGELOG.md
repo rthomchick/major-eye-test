@@ -36,3 +36,4 @@ What changed in Major Eye Test, newest first.
 ### Fixed
 
 - Notes on `/dev/components` use Carotte's quieter text color, as intended.
+- The worked examples now say correctly when the note about too few fields shows. It was wrong in 45 results.
