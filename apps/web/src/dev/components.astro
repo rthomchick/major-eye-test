@@ -1,0 +1,9 @@
+---
+import Page from '../layouts/Page.astro';
+import Components from './Components.jsx';
+import './components.css';
+---
+
+<Page title="Components (private)" hidden>
+  <Components client:load />
+</Page>

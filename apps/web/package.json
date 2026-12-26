@@ -1,0 +1,27 @@
+{
+  "name": "web",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "ASTRO_TELEMETRY_DISABLED=1 astro dev",
+    "build": "ASTRO_TELEMETRY_DISABLED=1 astro build",
+    "start": "node dist/server/entry.mjs",
+    "types": "ASTRO_TELEMETRY_DISABLED=1 astro check"
+  },
+  "devDependencies": {
+    "@astrojs/check": "0.9.12",
+    "@types/node": "26.6.12",
+    "@types/react": "18.3.33",
+    "@types/react-dom": "18.3.7",
+    "typescript": "6.0.3"
+  },
+  "dependencies": {
+    "@astrojs/node": "11.2.2",
+    "@astrojs/react": "7.1.11",
+    "@fontsource/atkinson-hyperlegible": "6.0.0",
+    "@fontsource/zilla-slab": "6.0.0",
+    "astro": "7.5.3",
+    "react": "18.3.1",
+    "react-dom": "18.3.1"
+  }
+}

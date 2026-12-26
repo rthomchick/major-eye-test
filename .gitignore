@@ -1,0 +1,22 @@
+# Installed packages
+node_modules/
+
+# Keys and passwords. .env.example, with blank values, is the only one that belongs in Git.
+.env
+.env.*
+!.env.example
+
+# Built files
+dist/
+.astro/
+
+# Original photos. Only the cropped copies go in Git.
+photos-src/
+
+# Screenshots the checks take. approved-screenshots/ is separate, and does go in Git.
+screenshots/
+
+# Copies of the project that Claude Code works in
+.claude/worktrees/
+
+.DS_Store

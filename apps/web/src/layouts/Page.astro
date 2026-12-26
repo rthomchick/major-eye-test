@@ -1,0 +1,46 @@
+---
+// The shell of every page: fonts, Carotte's styles, the theme and the icons.
+import '../styles/fonts.css';
+// Carotte's stylesheets, in the order its README gives
+import '../../../../packages/carotte/build/dist/carotte.css';
+import '../../../../packages/carotte/build/dist/carotte-foundations.css';
+import '../../../../packages/carotte/components/bundle.css';
+import '../styles/page.css';
+
+interface Props {
+  title: string;
+  /** Keeps the page out of search results. */
+  hidden?: boolean;
+}
+const { title, hidden = false } = Astro.props;
+---
+
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>{title}</title>
+    {hidden && <meta name="robots" content="noindex" />}
+    <script is:inline>
+      // Follows the device's theme: high contrast, then dark, otherwise light. It runs before the page is drawn, so nothing flashes.
+      (function () {
+        var contrast = matchMedia('(prefers-contrast: more)');
+        var dark = matchMedia('(prefers-color-scheme: dark)');
+        function follow() {
+          document.documentElement.dataset.theme = contrast.matches ? 'high-contrast' : dark.matches ? 'dark' : 'light';
+        }
+        follow();
+        contrast.addEventListener('change', follow);
+        dark.addEventListener('change', follow);
+      })();
+    </script>
+    <link rel="icon" href="/favicon.ico" sizes="32x32" />
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+    <link rel="manifest" href="/site.webmanifest" />
+  </head>
+  <body class="ct-type-body">
+    <slot />
+  </body>
+</html>
