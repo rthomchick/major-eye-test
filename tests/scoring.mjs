@@ -41,12 +41,8 @@ is(
 // Every result in the file
 const s = scoringFor(majors);
 const four = (x) => Math.round(x * 1e4) / 1e4;
-// Counted from the examples' own catalog, not by the app
-const tooFew = (fields) =>
-  TYPES.some((t) => Object.values(examples.catalog).filter((m) => fields.includes(fieldOf.get(m.field)) && m.types.includes(t)).length < 5);
 let matched = 0,
-  compared = 0,
-  noteDiffers = 0;
+  compared = 0;
 const compare = (who, tests, fields, want) => {
   const all = tests.flat();
   const code = s.interestCode(all);
@@ -77,10 +73,8 @@ const compare = (who, tests, fields, want) => {
     close: [tests.map((t) => s.closeCalls(t).map((c) => c.round)), want.close],
     median: [tests.map(s.medianTime), want.median],
     fit: [s.strongFits(code.letters).toSorted(), names(want.fit).toSorted()],
-    // The file always says no here, even for one field. Richard chose the spec's rule on Dec 26, 2026.
-    few: [s.tooFewFields(fields), tooFew(fields)],
+    few: [s.tooFewFields(fields), want.few],
   };
-  if (want.few !== tooFew(fields)) noteDiffers++;
   const missed = Object.keys(want).filter((k) => !pairs[k]);
   if (missed.length) is(`${who}: every result is compared`, missed, []);
   for (const [k, [saw, should]] of Object.entries(pairs)) {
@@ -96,13 +90,7 @@ for (const student of [examples.theo, ...examples.students]) {
   compare(`${student.name}, first test`, tests.slice(0, 1), fields[0], student.firstTestResults);
 }
 for (const e of examples.edges) compare(e.name, [rounds(e.picks)], FIELDS, e.results);
-console.log(
-  `${matched === compared ? '  ok ' : ' BAD '} Scoring   ${matched} of ${compared} results are right: ${matched - noteDiffers} match the examples file, and ${noteDiffers} match the spec where the file is wrong`,
-);
-if (noteDiffers)
-  console.log(
-    `LOOK tests/test-rules/examples/test-rules-examples.json: “few” is wrong in ${noteDiffers} results. The tests use the spec’s rule for the “too few fields” note until the file is corrected.`,
-  );
+console.log(`${matched === compared ? '  ok ' : ' BAD '} Scoring   ${matched} of ${compared} results match the examples file`);
 
 // A small made-up catalog, for the rules the examples don't cover
 const made = (id, types, field = 'SCI', inTheTest = true) => ({
