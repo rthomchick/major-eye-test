@@ -200,8 +200,9 @@ a.ct-wordmark:focus-visible { outline: 3px solid var(--focus-ring); outline-offs
 .ct-crumb ol { list-style: none; margin: 0 auto; padding: 0; display: flex; align-items: center; min-width: 0; white-space: nowrap; max-width: var(--content-max, 1180px); }
 .ct-crumb a { color: var(--crumb-link); text-underline-offset: 3px; }
 /* Links that stand alone keep their look and get a 44px area to press. */
-.ct-crumb a, .ct-picks__main > .ct-majorlink { position: relative; }
-.ct-crumb a::after, .ct-picks__main > .ct-majorlink::after { content: ""; position: absolute; left: 50%; top: 50%; width: 100%; min-width: var(--tap-min, 44px); height: var(--tap-min, 44px); transform: translate(-50%, -50%); }
+.ct-crumb a, .ct-picks__main > .ct-majorlink, a.ct-schools__name, .ct-infotip__pop > a { position: relative; }
+.ct-picks__main > .ct-majorlink, a.ct-schools__name, .ct-infotip__pop > a { display: block; width: fit-content; }
+.ct-crumb a::after, .ct-picks__main > .ct-majorlink::after, a.ct-schools__name::after, .ct-infotip__pop > a::after { content: ""; position: absolute; left: 50%; top: 50%; width: 100%; min-width: var(--tap-min, 44px); height: 100%; min-height: var(--tap-min, 44px); transform: translate(-50%, -50%); }
 .ct-crumb a:hover { color: var(--text-primary); }
 .ct-crumb a:focus-visible { outline: 3px solid var(--focus-ring); outline-offset: 2px; }
 .ct-crumb__sep { color: var(--crumb-separator); padding: 0 8px; }
@@ -722,7 +723,7 @@ button.ct-heat__c { width: 100%; padding: 0; font: inherit; cursor: pointer; scr
 .ct-heat__key > span:first-child { margin-right: 4px; }
 .ct-heat__key > span:nth-of-type(2) { margin: 0 16px 0 4px; }
 @media (max-width: 600px) { .ct-heat__key { gap: 4px 3px; } .ct-heat__key .ct-heat__c { width: 18px; } .ct-heat__grid { min-width: 766px; } .ct-heat__lc { width: 172px; } }
-.ct-heat__key > span:last-child { margin-left: 2px; }
+.ct-heat__key > .ct-heat__none { display: inline-flex; align-items: center; gap: 6px; }
 
 /* ---------- Handout ---------- */
 .ct-handout { background: var(--handout-bg); border-radius: 0 0 var(--radius-lg, 16px) var(--radius-lg, 16px); padding: 22px 40px 26px; font-family: var(--font-body); }
@@ -1236,6 +1237,8 @@ button.ct-heat__c { width: 100%; padding: 0; font: inherit; cursor: pointer; scr
   .ct-codestrip__row { gap: 4px; }
   .ct-codestrip__row li { padding: 8px 2px; }
   .ct-codestrip__row small { font-size: .875rem; line-height: 1.2; }
+  /* Six tests or more: every date takes two lines, so they match. */
+  .ct-codestrip__row:has(li:nth-child(6)) small { word-spacing: 100vw; }
   .ct-codestrip__row b { font-size: 1.1rem; }
   .ct-unlock { padding: 22px 0; }
   .ct-unlocknote { padding: 14px 16px; }
