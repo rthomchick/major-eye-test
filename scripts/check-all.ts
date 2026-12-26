@@ -18,6 +18,7 @@ const live: Step = { name: 'Live build, with no samples or private pages', run: 
 const types: Step = { name: 'Types', run: npm('types') };
 const sample: Step = { name: 'Sample build', run: npm('build:samples') };
 const pages: Step = { name: 'Pages: scrolling, text size and tap targets', run: node('scripts/check-pages.ts'), needs: sample };
+const simulation: Step = { name: 'Simulation: 6,000 made-up students, compared with the baseline', run: npm('simulate') };
 const shots: Step = { name: 'Screenshots', run: node('scripts/take-screenshots.ts'), needs: sample };
 
 const results: Result[] = [];
@@ -46,6 +47,7 @@ console.log('Checking everything. This takes about a minute.\n');
 // The builds and the types check share Astro's folder, so they take turns. The rest runs beside them.
 await Promise.all([inTurn(live, types, sample), inTurn(data, ...(extra.includes('--base') ? [main] : []), samples, tokens), run(tests)]);
 await Promise.all([run(pages), run(shots)]);
+await run(simulation); // alone, because it uses most of the computer
 
 // The lines that say what's wrong. If there are none, the end of the output.
 const important = (r: Result) => {

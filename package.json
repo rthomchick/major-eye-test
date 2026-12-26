@@ -15,6 +15,7 @@
     "majors": "node scripts/make-majors.ts",
     "build": "npm run validate && CONTENT= npm run build --workspace=web && node scripts/check-live-build.ts",
     "build:samples": "node scripts/make-samples.ts && node scripts/check.ts --data .samples --quiet && CONTENT=samples npm run build --workspace=web",
+    "simulate": "node scripts/simulate.ts",
     "start": "npm run start --workspace=web",
     "start:samples": "npm run start:samples --workspace=web",
     "types": "npm run types --workspace=web",

@@ -33,7 +33,7 @@ There are no product pages yet, so the home page says "not found".
 2. Run `npm run check`. It takes about a minute, and each failure names the file and the rule.
 3. Open `screenshots/index.html` to see each built state beside its picture.
 
-It runs both builds, the types, the tests, the content rules and the color rule. Then it opens the pages and measures scrolling, text size and tap targets. For now, the pages are `/dev/components` and any state listed in `apps/web/src/dev/built-states.js`.
+It runs both builds, the types, the tests, the simulation, the content rules and the color rule. Then it opens the pages and measures scrolling, text size and tap targets. For now, the pages are `/dev/components` and any state listed in `apps/web/src/dev/built-states.js`.
 
 GitHub runs the same command on every pull request and every push to `main`. On a pull request, it also compares `data/` with `main`. A lost file or detail stops it. A lost major shows a warning, until testers start.
 
@@ -48,6 +48,7 @@ GitHub runs the same command on every pull request and every push to `main`. On 
 | `npm start` | Serves the last live build |
 | `npm run start:samples` | Serves the last sample build |
 | `npm run majors` | Makes `data/majors.json` from `docs/major-descriptions.csv`. Run it after the sheet changes |
+| `npm run simulate` | Has 6,000 made-up students take tests with the app's own rules, and compares the scores with the baseline in `docs/spec.md` |
 | `npm run types` | Checks the code for mistakes |
 | `npm run validate` | Checks the real content in `data/`, and lists what's still missing. Refuses samples and unknown sign-offs |
 | `npm run validate:samples` | Checks the made-up samples in `fixtures/` |
