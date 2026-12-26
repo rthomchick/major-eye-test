@@ -22,11 +22,14 @@ What changed in Major Eye Test, newest first.
 - Checks for colors, sideways scrolling, text size and tap targets.
 - Screenshots in light, dark and high contrast, with a page that shows each state beside its picture.
 - A GitHub workflow that runs the same checks on every pull request and every push to `main`.
+- The scoring rules, in one module that the browser, the server and the simulation will share. Tests check it against all the worked examples.
+- The history module, the only code that reads or writes saved tests and settings in the browser.
 
 ### Changed
 
 - The private `/dev` pages are now part of the sample build only.
 - `npm test` runs its files side by side.
+- A new test never takes the number of a damaged one, as long as that number can still be read.
 - If the browser gets stuck on a screenshot, `npm run check` tries once more on a fresh page. If that fails too, it names the component.
 - In `CLAUDE.md`, Carotte wins over the design images where it makes text or tap targets bigger, or draws the majors map differently.
 
