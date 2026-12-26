@@ -3,6 +3,7 @@
 //   node scripts/take-screenshots.ts
 import fs from 'node:fs';
 import path from 'node:path';
+import type { Page } from 'playwright';
 import { TABS, built, each, statePages, withSite } from './browser.ts';
 import { plan } from './plan-screenshots.ts';
 
@@ -38,9 +39,38 @@ await withSite(async (site, browser) => {
       problems.push(`apps/web/src/dev/built-states.js: Every built state opens. ${href} answers ${answer?.status()}`);
       return { context, tab };
     }
+    // Images further down the page wait until someone scrolls to them, so load them all now
+    await tab.evaluate(() =>
+      Promise.all(
+        [...document.images].map((img) => {
+          img.loading = 'eager';
+          img.decoding = 'sync';
+          return img.decode().catch(() => {});
+        }),
+      ),
+    );
     const is = await tab.evaluate(() => document.fonts.ready.then(() => document.documentElement.dataset.theme));
     if (is !== theme) problems.push(`apps/web/src/layouts/Page.astro: Every page follows the device’s theme. ${href} is ${is}, not ${theme}`);
     return { context, tab };
+  };
+  // Sometimes the browser gets stuck on a page and never finishes a picture. Then a fresh page gets one more try.
+  type Opened = Awaited<ReturnType<typeof open>>;
+  const take = async (what: string, opened: Opened, reopen: () => Promise<Opened>, picture: (tab: Page) => Promise<unknown>) => {
+    try {
+      await picture(opened.tab);
+      return { opened, ok: true };
+    } catch {
+      await opened.context.close();
+      const fresh = await reopen();
+      try {
+        await picture(fresh.tab);
+        console.log(`LOOK  Needed a second try for a screenshot: ${what}`);
+        return { opened: fresh, ok: true };
+      } catch (error) {
+        problems.push(`${what}: Every screenshot can be taken. It failed twice. ${(error as Error).message.split('\n')[0]}`);
+        return { opened: fresh, ok: false };
+      }
+    }
   };
   const jobs: (() => Promise<void>)[] = [];
   for (const shot of shots)
@@ -48,25 +78,41 @@ await withSite(async (site, browser) => {
       jobs.push(async () => {
         // A picture taller than the screen shows the whole page. A shorter one is the size of the screen.
         const screen = shot.screen === 'desktop' ? 900 : 844;
-        const { context, tab } = await open(shot.href, shot.width, shot.height > screen ? (shot.screen === 'desktop' ? 800 : 664) : shot.height, theme);
-        // The designs have no "Sample content" bar, and with it nothing would line up
-        await tab.addStyleTag({ content: '[data-sample-content] { display: none !important }' });
+        const start = async () => {
+          const opened = await open(shot.href, shot.width, shot.height > screen ? (shot.screen === 'desktop' ? 800 : 664) : shot.height, theme);
+          // The designs have no "Sample content" bar, and with it nothing would line up
+          await opened.tab.addStyleTag({ content: '[data-sample-content] { display: none !important }' });
+          return opened;
+        };
         const file = path.join(OUT, `${shot.file}-${theme}.png`);
         fs.mkdirSync(path.dirname(file), { recursive: true });
-        await tab.screenshot({ path: file, fullPage: true, clip: { x: 0, y: 0, width: shot.width, height: shot.height } });
-        await context.close();
+        const { opened } = await take(`${shot.href} (${shot.page}: ${shot.state}), ${shot.screen}, ${theme}`, await start(), start, (tab) =>
+          tab.screenshot({ path: file, fullPage: true, clip: { x: 0, y: 0, width: shot.width, height: shot.height } }),
+        );
+        await opened.context.close();
       });
   for (const [screen, width, height] of [['desktop', 1280, 800], ['phone', 390, 664]] as const)
     for (const theme of themes)
       jobs.push(async () => {
-        const { context, tab } = await open('/dev/components', width, height, theme);
+        const start = () => open('/dev/components', width, height, theme);
+        let opened = await start();
         fs.mkdirSync(path.join(OUT, 'components'), { recursive: true });
-        for (const part of await tab.locator('.dev-comp').all()) {
-          const id = (await part.getAttribute('id'))!;
-          await part.screenshot({ path: path.join(OUT, 'components', `${id}-${screen}-${theme}.png`) });
-          if (screen === 'desktop' && theme === 'light') components.push(id);
+        const ids = await opened.tab.locator('.dev-comp').evaluateAll((parts) => parts.map((part) => part.id));
+        if (screen === 'desktop' && theme === 'light') components.push(...ids);
+        for (const id of ids) {
+          const result = await take(`apps/web/src/dev/Components.jsx (${id}), ${screen}, ${theme}`, opened, start, async (tab) => {
+            // Cut from a picture of the whole page, because a picture of one part first waits for the page to redraw
+            const clip = await tab.locator(`[id="${id}"]`).evaluate((el) => {
+              const box = el.getBoundingClientRect();
+              const [x, y] = [Math.floor(box.left + scrollX), Math.floor(box.top + scrollY)];
+              return { x, y, width: Math.ceil(box.right + scrollX) - x, height: Math.ceil(box.bottom + scrollY) - y };
+            });
+            await tab.screenshot({ path: path.join(OUT, 'components', `${id}-${screen}-${theme}.png`), fullPage: true, clip });
+          });
+          opened = result.opened;
+          if (!result.ok) break; // The rest would fail the same way, 30 seconds at a time
         }
-        await context.close();
+        await opened.context.close();
       });
   await each(jobs, TABS, (job) => job());
 });
