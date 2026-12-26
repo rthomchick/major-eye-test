@@ -27,6 +27,7 @@ What changed in Major Eye Test, newest first.
 
 - The private `/dev` pages are now part of the sample build only.
 - `npm test` runs its files side by side.
+- If the browser gets stuck on a screenshot, `npm run check` tries once more on a fresh page. If that fails too, it names the component.
 - In `CLAUDE.md`, Carotte wins over the design images where it makes text or tap targets bigger, or draws the majors map differently.
 
 ### Fixed

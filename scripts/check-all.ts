@@ -50,7 +50,7 @@ await Promise.all([run(pages), run(shots)]);
 // The lines that say what's wrong. If there are none, the end of the output.
 const important = (r: Result) => {
   const lines = r.out.split('\n').filter((l) => l.trim() && !/^npm (error|warn)/.test(l));
-  const wrong = lines.filter((l) => /^\s*(STOP|BAD)\b|\berror\b.*ts\(|\[[A-Z_]*ERROR\]|\[\w+Error\]|^\s*\w*Error:|Could not resolve|Cannot find module/.test(l));
+  const wrong = lines.filter((l) => /^\s*(STOP|BAD)\b|\berror\b.*ts\(|\[[A-Z_]*ERROR\]|\[\w+Error\]|^\s*\w*Error:|Could not resolve|Cannot find module|Timeout [\d.]+ms exceeded/.test(l));
   // Astro calls each file that a later stage supplies "not found". The content check already lists those.
   const real = wrong.filter((l) => !/\[file-loader\] File not found/.test(l));
   return [...new Set(real.length ? real : lines.slice(-20))].map((l) => '  ' + l.trim().slice(0, 600));
