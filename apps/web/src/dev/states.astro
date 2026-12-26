@@ -1,0 +1,44 @@
+---
+// The private /dev/states page: every state in docs/state-checks.md, by page. A state opens once its page is built.
+import list from '../../../../docs/state-checks.md?raw';
+import Page from '../layouts/Page.astro';
+import built from './built-states.js';
+import { readStates } from './states.js';
+import './components.css';
+
+type State = { name: string; check: string; image: string; href?: string };
+const pages: { page: string; states: State[] }[] = readStates(list, built);
+const states = pages.flatMap((p) => p.states);
+const open = states.filter((s) => s.href).length;
+const anchor = (name: string) => name.toLowerCase().replaceAll(' ', '-');
+---
+
+<Page title="States (private)" hidden>
+  <main class="ct-page dev-states">
+    <div class="dev-intro">
+      <h1 class="ct-type-page-title">States</h1>
+      <p>Every state in <code>docs/state-checks.md</code>, by page. A state opens once its page is built. {open} of {states.length} are built.</p>
+      <ul class="dev-index">
+        {pages.map((p) => <li><a class="ct-link" href={`#${anchor(p.page)}`}>{p.page} ({p.states.length})</a></li>)}
+      </ul>
+    </div>
+    {pages.map((p) => (
+      <section id={anchor(p.page)}>
+        <h2 class="ct-type-section-title">{p.page}</h2>
+        <table>
+          <thead><tr><th scope="col">State</th><th scope="col">Built?</th><th scope="col">How to check</th><th scope="col">Image in design/</th></tr></thead>
+          <tbody>
+            {p.states.map((s) => (
+              <tr>
+                <th scope="row">{s.name}</th>
+                <td>{s.href ? <a class="ct-link" href={s.href} aria-label={`Open ${p.page}: ${s.name}`}>Open</a> : 'Not built yet'}</td>
+                <td>{s.check}</td>
+                <td>{s.image || 'None'}</td>
+              </tr>
+            ))}
+          </tbody>
+        </table>
+      </section>
+    ))}
+  </main>
+</Page>

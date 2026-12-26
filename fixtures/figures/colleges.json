@@ -44,6 +44,899 @@
       "size": "not-reported",
       "openAdmission": "not-reported",
       "stillOpen": false
+    },
+    {
+      "id": "999101",
+      "name": "Example Aspen University",
+      "city": "Aspen Falls",
+      "state": "AL",
+      "position": {
+        "latitude": 32.514,
+        "longitude": -87.133
+      },
+      "type": "public",
+      "size": "20000-plus",
+      "admissionRate": 18,
+      "openAdmission": false,
+      "website": "https://www.example.edu/aspen",
+      "stillOpen": true
+    },
+    {
+      "id": "999102",
+      "name": "Example Birch College",
+      "city": "Birch Springs",
+      "state": "AK",
+      "position": {
+        "latitude": 61.814,
+        "longitude": -149.217
+      },
+      "type": "private-nonprofit",
+      "size": "under-1000",
+      "admissionRate": 55.1,
+      "openAdmission": false,
+      "website": "https://www.example.edu/birch",
+      "stillOpen": true
+    },
+    {
+      "id": "999103",
+      "name": "Example Cedar State University",
+      "city": "Cedar City",
+      "state": "AZ",
+      "position": {
+        "latitude": 33.671,
+        "longitude": -112.15
+      },
+      "type": "public",
+      "size": "1000-4999",
+      "admissionRate": 92.2,
+      "openAdmission": false,
+      "website": "https://www.example.edu/cedar",
+      "stillOpen": true
+    },
+    {
+      "id": "999104",
+      "name": "Example Dogwood Institute",
+      "city": "Dogwood Grove",
+      "state": "AR",
+      "position": {
+        "latitude": 34.729,
+        "longitude": -92.233
+      },
+      "type": "private-nonprofit",
+      "size": "5000-9999",
+      "admissionRate": 50.3,
+      "openAdmission": false,
+      "website": "https://www.example.edu/dogwood",
+      "stillOpen": true
+    },
+    {
+      "id": "999105",
+      "name": "Example Elm College",
+      "city": "Elm Falls",
+      "state": "CO",
+      "position": {
+        "latitude": 39.086,
+        "longitude": -105.167
+      },
+      "type": "private-for-profit",
+      "size": "10000-19999",
+      "openAdmission": true,
+      "website": "https://www.example.edu/elm",
+      "stillOpen": true
+    },
+    {
+      "id": "999106",
+      "name": "Example Fern University",
+      "city": "Fern Springs",
+      "state": "CT",
+      "position": {
+        "latitude": 41.886,
+        "longitude": -72.45
+      },
+      "type": "public",
+      "size": "20000-plus",
+      "admissionRate": 45.5,
+      "openAdmission": false,
+      "website": "https://www.example.edu/fern",
+      "stillOpen": true
+    },
+    {
+      "id": "999107",
+      "name": "Example Granite College",
+      "city": "Granite City",
+      "state": "DC",
+      "position": {
+        "latitude": 38.9,
+        "longitude": -77.03
+      },
+      "type": "private-nonprofit",
+      "size": "under-1000",
+      "admissionRate": 82.6,
+      "openAdmission": false,
+      "website": "https://www.example.edu/granite",
+      "stillOpen": true
+    },
+    {
+      "id": "999108",
+      "name": "Example Harbor State University",
+      "city": "Harbor Grove",
+      "state": "FL",
+      "position": {
+        "latitude": 28.4,
+        "longitude": -81.267
+      },
+      "type": "public",
+      "size": "1000-4999",
+      "openAdmission": "not-reported",
+      "website": "https://www.example.edu/harbor",
+      "stillOpen": true
+    },
+    {
+      "id": "999109",
+      "name": "Example Iris Institute",
+      "city": "Iris Falls",
+      "state": "GA",
+      "position": {
+        "latitude": 32.757,
+        "longitude": -83.6
+      },
+      "type": "private-nonprofit",
+      "size": "5000-9999",
+      "admissionRate": 77.8,
+      "openAdmission": false,
+      "website": "https://www.example.edu/iris",
+      "stillOpen": true
+    },
+    {
+      "id": "999110",
+      "name": "Example Juniper College",
+      "city": "Juniper Springs",
+      "state": "HI",
+      "position": {
+        "latitude": 21.114,
+        "longitude": -158.233
+      },
+      "type": "private-for-profit",
+      "size": "10000-19999",
+      "admissionRate": 35.9,
+      "openAdmission": false,
+      "website": "https://www.example.edu/juniper",
+      "stillOpen": true
+    },
+    {
+      "id": "999111",
+      "name": "Example Kestrel University",
+      "city": "Kestrel City",
+      "state": "ID",
+      "position": {
+        "latitude": 44.014,
+        "longitude": -115.417
+      },
+      "type": "public",
+      "size": "20000-plus",
+      "admissionRate": 72,
+      "openAdmission": false,
+      "website": "https://www.example.edu/kestrel",
+      "stillOpen": true
+    },
+    {
+      "id": "999112",
+      "name": "Example Laurel College",
+      "city": "Laurel Grove",
+      "state": "IL",
+      "position": {
+        "latitude": 40.071,
+        "longitude": -89.45
+      },
+      "type": "private-nonprofit",
+      "size": "under-1000",
+      "admissionRate": 30.1,
+      "openAdmission": false,
+      "website": "https://www.example.edu/laurel",
+      "stillOpen": true
+    },
+    {
+      "id": "999113",
+      "name": "Example Maple University of Science, Technology & the Arts at Lakeside",
+      "city": "Maple Falls",
+      "state": "IN",
+      "position": {
+        "latitude": 39.829,
+        "longitude": -86.033
+      },
+      "type": "public",
+      "size": "1000-4999",
+      "admissionRate": 67.2,
+      "openAdmission": false,
+      "website": "https://www.example.edu/maple",
+      "stillOpen": true
+    },
+    {
+      "id": "999114",
+      "name": "Example Nettle Institute",
+      "city": "Nettle Springs",
+      "state": "IA",
+      "position": {
+        "latitude": 41.786,
+        "longitude": -93.667
+      },
+      "type": "private-nonprofit",
+      "size": "5000-9999",
+      "openAdmission": true,
+      "website": "https://www.example.edu/nettle",
+      "stillOpen": true
+    },
+    {
+      "id": "999115",
+      "name": "Example Oak College",
+      "city": "Oak City",
+      "state": "KS",
+      "position": {
+        "latitude": 38.786,
+        "longitude": -98.05
+      },
+      "type": "private-for-profit",
+      "size": "10000-19999",
+      "admissionRate": 62.4,
+      "openAdmission": false,
+      "website": "https://www.example.edu/oak",
+      "stillOpen": true
+    },
+    {
+      "id": "999116",
+      "name": "Example Pine University",
+      "city": "Pine Grove",
+      "state": "KY",
+      "position": {
+        "latitude": 37.643,
+        "longitude": -85.383
+      },
+      "type": "public",
+      "size": "20000-plus",
+      "admissionRate": 20.5,
+      "openAdmission": false,
+      "website": "https://www.example.edu/pine",
+      "stillOpen": true
+    },
+    {
+      "id": "999117",
+      "name": "Example Quartz College",
+      "city": "Quartz Falls",
+      "state": "LA",
+      "position": {
+        "latitude": 31,
+        "longitude": -91.767
+      },
+      "type": "private-nonprofit",
+      "size": "under-1000",
+      "admissionRate": 57.6,
+      "openAdmission": false,
+      "website": "https://www.example.edu/quartz",
+      "stillOpen": true
+    },
+    {
+      "id": "999118",
+      "name": "Example Redwood State University",
+      "city": "Redwood Springs",
+      "state": "ME",
+      "position": {
+        "latitude": 44.857,
+        "longitude": -69.3
+      },
+      "type": "public",
+      "size": "1000-4999",
+      "admissionRate": 94.7,
+      "openAdmission": false,
+      "website": "https://www.example.edu/redwood",
+      "stillOpen": true
+    },
+    {
+      "id": "999119",
+      "name": "Example Sage Institute",
+      "city": "Sage City",
+      "state": "MD",
+      "position": {
+        "latitude": 39.114,
+        "longitude": -77.133
+      },
+      "type": "private-nonprofit",
+      "size": "5000-9999",
+      "openAdmission": "not-reported",
+      "website": "https://www.example.edu/sage",
+      "stillOpen": true
+    },
+    {
+      "id": "999120",
+      "name": "Example Thistle College",
+      "city": "Thistle Grove",
+      "state": "MA",
+      "position": {
+        "latitude": 42.514,
+        "longitude": -71.917
+      },
+      "type": "private-for-profit",
+      "size": "10000-19999",
+      "admissionRate": 89.9,
+      "openAdmission": false,
+      "website": "https://www.example.edu/thistle",
+      "stillOpen": true
+    },
+    {
+      "id": "999121",
+      "name": "Example Umber University",
+      "city": "Umber Falls",
+      "state": "MI",
+      "position": {
+        "latitude": 43.371,
+        "longitude": -84.85
+      },
+      "type": "public",
+      "size": "20000-plus",
+      "admissionRate": 47,
+      "openAdmission": false,
+      "website": "https://www.example.edu/umber",
+      "stillOpen": true
+    },
+    {
+      "id": "999122",
+      "name": "Example Violet College",
+      "city": "Violet Springs",
+      "state": "MN",
+      "position": {
+        "latitude": 45.729,
+        "longitude": -94.133
+      },
+      "type": "private-nonprofit",
+      "size": "under-1000",
+      "admissionRate": 84.1,
+      "openAdmission": false,
+      "website": "https://www.example.edu/violet",
+      "stillOpen": true
+    },
+    {
+      "id": "999123",
+      "name": "Example Willow State University",
+      "city": "Willow City",
+      "state": "MS",
+      "position": {
+        "latitude": 32.486,
+        "longitude": -89.867
+      },
+      "type": "public",
+      "size": "1000-4999",
+      "openAdmission": true,
+      "stillOpen": true
+    },
+    {
+      "id": "999124",
+      "name": "Example Yarrow Institute",
+      "city": "Yarrow Grove",
+      "state": "MO",
+      "position": {
+        "latitude": 38.686,
+        "longitude": -92.25
+      },
+      "type": "private-nonprofit",
+      "size": "5000-9999",
+      "admissionRate": 79.3,
+      "openAdmission": false,
+      "website": "https://www.example.edu/yarrow",
+      "stillOpen": true
+    },
+    {
+      "id": "999125",
+      "name": "Example Amber College",
+      "city": "Amber Falls",
+      "state": "MT",
+      "position": {
+        "latitude": 47.043,
+        "longitude": -110.083
+      },
+      "type": "private-for-profit",
+      "size": "10000-19999",
+      "admissionRate": 37.4,
+      "openAdmission": false,
+      "website": "https://www.example.edu/amber",
+      "stillOpen": true
+    },
+    {
+      "id": "999126",
+      "name": "Example Basalt University",
+      "city": "Basalt Springs",
+      "state": "NE",
+      "position": {
+        "latitude": 41.4,
+        "longitude": -99.367
+      },
+      "type": "public",
+      "size": "20000-plus",
+      "admissionRate": 74.5,
+      "openAdmission": false,
+      "website": "https://www.example.edu/basalt",
+      "stillOpen": true
+    },
+    {
+      "id": "999127",
+      "name": "Example Canyon College",
+      "city": "Canyon City",
+      "state": "NV",
+      "position": {
+        "latitude": 39.257,
+        "longitude": -116.6
+      },
+      "type": "private-nonprofit",
+      "size": "under-1000",
+      "admissionRate": 32.6,
+      "openAdmission": false,
+      "website": "https://www.example.edu/canyon",
+      "stillOpen": true
+    },
+    {
+      "id": "999128",
+      "name": "Example Delta State University",
+      "city": "Delta Grove",
+      "state": "NH",
+      "position": {
+        "latitude": 43.214,
+        "longitude": -71.833
+      },
+      "type": "public",
+      "size": "1000-4999",
+      "admissionRate": 69.7,
+      "openAdmission": false,
+      "website": "https://www.example.edu/delta",
+      "stillOpen": true
+    },
+    {
+      "id": "999129",
+      "name": "Example Ember Institute",
+      "city": "Ember Falls",
+      "state": "NJ",
+      "position": {
+        "latitude": 40.314,
+        "longitude": -74.517
+      },
+      "type": "private-nonprofit",
+      "size": "5000-9999",
+      "admissionRate": 27.8,
+      "openAdmission": false,
+      "website": "https://www.example.edu/ember",
+      "stillOpen": true
+    },
+    {
+      "id": "999130",
+      "name": "Example Falcon College",
+      "city": "Falcon Springs",
+      "state": "NM",
+      "position": {
+        "latitude": 34.571,
+        "longitude": -106.45
+      },
+      "type": "private-for-profit",
+      "size": "10000-19999",
+      "openAdmission": "not-reported",
+      "website": "https://www.example.edu/falcon",
+      "stillOpen": true
+    },
+    {
+      "id": "999131",
+      "name": "Example Garnet University",
+      "city": "Garnet City",
+      "state": "NY",
+      "position": {
+        "latitude": 42.729,
+        "longitude": -75.433
+      },
+      "type": "public",
+      "size": "not-reported",
+      "admissionRate": 22,
+      "openAdmission": false,
+      "website": "https://www.example.edu/garnet",
+      "stillOpen": true
+    },
+    {
+      "id": "999132",
+      "name": "Example Heron College",
+      "city": "Heron Grove",
+      "state": "NC",
+      "position": {
+        "latitude": 35.386,
+        "longitude": -79.567
+      },
+      "type": "private-nonprofit",
+      "size": "under-1000",
+      "openAdmission": true,
+      "website": "https://www.example.edu/heron",
+      "stillOpen": true
+    },
+    {
+      "id": "999133",
+      "name": "Example Indigo State University",
+      "city": "Indigo Falls",
+      "state": "ND",
+      "position": {
+        "latitude": 47.686,
+        "longitude": -100.25
+      },
+      "type": "public",
+      "size": "1000-4999",
+      "admissionRate": 96.2,
+      "openAdmission": false,
+      "website": "https://www.example.edu/indigo",
+      "stillOpen": true
+    },
+    {
+      "id": "999134",
+      "name": "Example Jasper Institute",
+      "city": "Jasper Springs",
+      "state": "OK",
+      "position": {
+        "latitude": 35.743,
+        "longitude": -97.483
+      },
+      "type": "private-nonprofit",
+      "size": "5000-9999",
+      "admissionRate": 54.3,
+      "openAdmission": false,
+      "website": "https://www.example.edu/jasper",
+      "stillOpen": true
+    },
+    {
+      "id": "999135",
+      "name": "Example Kelp College",
+      "city": "Kelp City",
+      "state": "OR",
+      "position": {
+        "latitude": 43.9,
+        "longitude": -120.267
+      },
+      "type": "private-for-profit",
+      "size": "10000-19999",
+      "admissionRate": 91.4,
+      "openAdmission": false,
+      "website": "https://www.example.edu/kelp",
+      "stillOpen": true
+    },
+    {
+      "id": "999136",
+      "name": "Example Lichen University",
+      "city": "Lichen Grove",
+      "state": "PA",
+      "position": {
+        "latitude": 40.657,
+        "longitude": -77.7
+      },
+      "type": "public",
+      "size": "20000-plus",
+      "admissionRate": 49.5,
+      "openAdmission": false,
+      "website": "https://www.example.edu/lichen",
+      "stillOpen": true
+    },
+    {
+      "id": "999137",
+      "name": "Example Meadow College",
+      "city": "Meadow Falls",
+      "state": "SC",
+      "position": {
+        "latitude": 33.614,
+        "longitude": -81.233
+      },
+      "type": "private-nonprofit",
+      "size": "under-1000",
+      "admissionRate": 86.6,
+      "openAdmission": false,
+      "website": "https://www.example.edu/meadow",
+      "stillOpen": true
+    },
+    {
+      "id": "999138",
+      "name": "Example Nutmeg State University",
+      "city": "Nutmeg Springs",
+      "state": "SD",
+      "position": {
+        "latitude": 44.614,
+        "longitude": -100.217
+      },
+      "type": "public",
+      "size": "1000-4999",
+      "admissionRate": 44.7,
+      "openAdmission": false,
+      "website": "https://www.example.edu/nutmeg",
+      "stillOpen": true
+    },
+    {
+      "id": "999139",
+      "name": "Example Opal Institute",
+      "city": "Opal City",
+      "state": "TN",
+      "position": {
+        "latitude": 35.971,
+        "longitude": -86.65
+      },
+      "type": "private-nonprofit",
+      "size": "5000-9999",
+      "admissionRate": 81.8,
+      "openAdmission": false,
+      "website": "https://www.example.edu/opal",
+      "stillOpen": true
+    },
+    {
+      "id": "999140",
+      "name": "Example Prairie College",
+      "city": "Prairie Grove",
+      "state": "TX",
+      "position": {
+        "latitude": 31.129,
+        "longitude": -98.333
+      },
+      "type": "private-for-profit",
+      "size": "10000-19999",
+      "admissionRate": 39.9,
+      "openAdmission": false,
+      "website": "https://www.example.edu/prairie",
+      "stillOpen": true
+    },
+    {
+      "id": "999141",
+      "name": "Example Quail University",
+      "city": "Quail Falls",
+      "state": "UT",
+      "position": {
+        "latitude": 39.186,
+        "longitude": -111.667
+      },
+      "type": "public",
+      "size": "20000-plus",
+      "openAdmission": "not-reported",
+      "website": "https://www.example.edu/quail",
+      "stillOpen": true
+    },
+    {
+      "id": "999142",
+      "name": "Example Ridge College",
+      "city": "Ridge Springs",
+      "state": "VT",
+      "position": {
+        "latitude": 44.386,
+        "longitude": -72.45
+      },
+      "type": "private-nonprofit",
+      "size": "under-1000",
+      "admissionRate": 34.1,
+      "openAdmission": false,
+      "website": "https://www.example.edu/ridge",
+      "stillOpen": false
+    },
+    {
+      "id": "999143",
+      "name": "Example Summit State University",
+      "city": "Summit City",
+      "state": "VA",
+      "position": {
+        "latitude": 37.743,
+        "longitude": -78.683
+      },
+      "type": "public",
+      "size": "1000-4999",
+      "admissionRate": 71.2,
+      "openAdmission": false,
+      "website": "https://www.example.edu/summit",
+      "stillOpen": true
+    },
+    {
+      "id": "999144",
+      "name": "Example Tundra Institute",
+      "city": "Tundra Grove",
+      "state": "WA",
+      "position": {
+        "latitude": 47.3,
+        "longitude": -120.067
+      },
+      "type": "private-nonprofit",
+      "size": "5000-9999",
+      "admissionRate": 29.3,
+      "openAdmission": false,
+      "website": "https://www.example.edu/tundra",
+      "stillOpen": true
+    },
+    {
+      "id": "999145",
+      "name": "Example Upland College",
+      "city": "Upland Falls",
+      "state": "WV",
+      "position": {
+        "latitude": 38.557,
+        "longitude": -80.6
+      },
+      "type": "private-for-profit",
+      "size": "10000-19999",
+      "admissionRate": 66.4,
+      "openAdmission": false,
+      "website": "https://www.example.edu/upland",
+      "stillOpen": true
+    },
+    {
+      "id": "999146",
+      "name": "Example Valley University",
+      "city": "Valley Springs",
+      "state": "WI",
+      "position": {
+        "latitude": 44.214,
+        "longitude": -90.133
+      },
+      "type": "public",
+      "size": "20000-plus",
+      "admissionRate": 24.5,
+      "openAdmission": false,
+      "website": "https://www.example.edu/valley",
+      "stillOpen": true
+    },
+    {
+      "id": "999147",
+      "name": "Example Walnut College",
+      "city": "Walnut City",
+      "state": "WY",
+      "position": {
+        "latitude": 43.214,
+        "longitude": -107.417
+      },
+      "type": "private-nonprofit",
+      "size": "under-1000",
+      "admissionRate": 61.6,
+      "openAdmission": false,
+      "website": "https://www.example.edu/walnut",
+      "stillOpen": true
+    },
+    {
+      "id": "999148",
+      "name": "Example Agate State University",
+      "city": "Agate Grove",
+      "state": "CA",
+      "position": {
+        "latitude": 36.671,
+        "longitude": -119.85
+      },
+      "type": "public",
+      "size": "1000-4999",
+      "admissionRate": 19.7,
+      "openAdmission": false,
+      "website": "https://www.example.edu/agate",
+      "stillOpen": true
+    },
+    {
+      "id": "999149",
+      "name": "Example Bluff Institute",
+      "city": "Bluff Falls",
+      "state": "CA",
+      "position": {
+        "latitude": 36.529,
+        "longitude": -119.433
+      },
+      "type": "private-nonprofit",
+      "size": "5000-9999",
+      "admissionRate": 56.8,
+      "openAdmission": false,
+      "website": "https://www.example.edu/bluff",
+      "stillOpen": true
+    },
+    {
+      "id": "999150",
+      "name": "Example Copper College",
+      "city": "Copper Springs",
+      "state": "OH",
+      "position": {
+        "latitude": 40.086,
+        "longitude": -82.867
+      },
+      "type": "private-for-profit",
+      "size": "10000-19999",
+      "openAdmission": true,
+      "website": "https://www.example.edu/copper",
+      "stillOpen": true
+    },
+    {
+      "id": "999151",
+      "name": "Example Dune University",
+      "city": "Dune City",
+      "state": "TX",
+      "position": {
+        "latitude": 31.486,
+        "longitude": -98.25
+      },
+      "type": "public",
+      "size": "20000-plus",
+      "admissionRate": 51,
+      "openAdmission": false,
+      "website": "https://www.example.edu/dune",
+      "stillOpen": true
+    },
+    {
+      "id": "999152",
+      "name": "Example Echo College",
+      "city": "Echo Grove",
+      "state": "TX",
+      "position": {
+        "latitude": 31.343,
+        "longitude": -98.583
+      },
+      "type": "private-nonprofit",
+      "size": "under-1000",
+      "openAdmission": "not-reported",
+      "website": "https://www.example.edu/echo",
+      "stillOpen": true
+    },
+    {
+      "id": "999153",
+      "name": "Example Fjord State University",
+      "city": "Fjord Falls",
+      "state": "NY",
+      "position": {
+        "latitude": 42.8,
+        "longitude": -75.267
+      },
+      "type": "public",
+      "size": "1000-4999",
+      "admissionRate": 46.2,
+      "openAdmission": false,
+      "website": "https://www.example.edu/fjord",
+      "stillOpen": true
+    },
+    {
+      "id": "999154",
+      "name": "Example Glacier Institute",
+      "city": "Glacier Springs",
+      "state": "NY",
+      "position": {
+        "latitude": 42.657,
+        "longitude": -75.6
+      },
+      "type": "private-nonprofit",
+      "size": "5000-9999",
+      "admissionRate": 83.3,
+      "openAdmission": false,
+      "website": "https://www.example.edu/glacier",
+      "stillOpen": true
+    },
+    {
+      "id": "999155",
+      "name": "Example Hazel College",
+      "city": "Hazel City",
+      "state": "FL",
+      "position": {
+        "latitude": 28.114,
+        "longitude": -81.933
+      },
+      "type": "private-for-profit",
+      "size": "10000-19999",
+      "admissionRate": 41.4,
+      "openAdmission": false,
+      "website": "https://www.example.edu/hazel",
+      "stillOpen": true
+    },
+    {
+      "id": "999156",
+      "name": "Example Inlet University",
+      "city": "Inlet Grove",
+      "state": "PR",
+      "type": "public",
+      "size": "20000-plus",
+      "admissionRate": 78.5,
+      "openAdmission": false,
+      "website": "https://www.example.edu/inlet",
+      "stillOpen": true
+    },
+    {
+      "id": "999157",
+      "name": "Example Jade College",
+      "city": "Jade Falls",
+      "state": "GU",
+      "type": "private-nonprofit",
+      "size": "under-1000",
+      "admissionRate": 36.6,
+      "openAdmission": false,
+      "website": "https://www.example.edu/jade",
+      "stillOpen": true
     }
   ]
 }

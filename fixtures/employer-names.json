@@ -1,6 +1,22 @@
 [
   {
-    "blsName": "State government, excluding education and hospitals",
-    "name": "State government"
+    "blsName": "Made-up state agencies, excluding schools",
+    "name": "Made-up state agencies"
+  },
+  {
+    "blsName": "Made-up engineering services firms",
+    "name": "Made-up engineering firms"
+  },
+  {
+    "blsName": "Made-up local government, except hospitals",
+    "name": "Made-up city and county offices"
+  },
+  {
+    "blsName": "Made-up oil and gas companies",
+    "name": "Made-up energy companies"
+  },
+  {
+    "blsName": "Made-up elementary and secondary schools",
+    "name": "Made-up schools"
   }
 ]

@@ -8,3 +8,13 @@ body {
 /* Tells the browser which colors to use for its own parts, such as checkboxes and scroll bars */
 :root { color-scheme: light; }
 :root[data-theme='dark'] { color-scheme: dark; }
+
+/* Only on the sample site, at the top of every page */
+.sample-bar {
+  margin: 0;
+  padding: var(--space-6) var(--space-16);
+  background: var(--surface-inverse);
+  color: var(--text-on-inverse);
+  text-align: center;
+}
+@media print { .sample-bar { border: 1px solid; } }

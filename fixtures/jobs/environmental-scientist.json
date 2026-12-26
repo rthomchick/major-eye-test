@@ -1,0 +1,38 @@
+{
+  "blsCode": "19-2041",
+  "name": "Environmental scientist",
+  "description": {
+    "text": "Made-up line about the work. They test soil, air and water, and plan how to clean up pollution.[a]",
+    "proof": {
+      "a": {
+        "source": "example-association",
+        "passage": "Made-up passage."
+      }
+    }
+  },
+  "howToStart": {
+    "text": "Made-up line about starting out. Lab experience counts as much as classes.[a]",
+    "proof": {
+      "a": {
+        "source": "example-university",
+        "passage": "Made-up passage."
+      }
+    }
+  },
+  "license": {
+    "text": "Made-up license line. Usually no license is needed, and rules vary by state.[a]",
+    "proof": {
+      "a": {
+        "source": "example-agency",
+        "passage": "Made-up passage."
+      }
+    }
+  },
+  "mostlySelfEmployed": false,
+  "artOrDesign": false,
+  "signOff": {
+    "name": "Example Reviewer",
+    "date": "2026-12-23",
+    "version": "ae536adb6865"
+  }
+}

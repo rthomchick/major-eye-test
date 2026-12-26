@@ -1,12 +1,12 @@
 [
   {
     "id": "animal-behavior",
-    "colleges": 3,
+    "colleges": 10,
     "graduates": {
-      "2018-19": 160,
-      "2023-24": 148
+      "2018-19": 298,
+      "2023-24": 317
     },
-    "growth": -7.5,
+    "growth": 6.4,
     "codesUsed": [
       "99.0000"
     ],
@@ -14,12 +14,12 @@
   },
   {
     "id": "geology",
-    "colleges": 3,
+    "colleges": 49,
     "graduates": {
-      "2018-19": 160,
-      "2023-24": 148
+      "2018-19": 1969,
+      "2023-24": 1528
     },
-    "growth": -7.5,
+    "growth": -22.4,
     "codesUsed": [
       "99.0012"
     ],
@@ -40,12 +40,12 @@
   },
   {
     "id": "microbiology",
-    "colleges": 3,
+    "colleges": 26,
     "graduates": {
-      "2018-19": 160,
-      "2023-24": 148
+      "2018-19": 969,
+      "2023-24": 881
     },
-    "growth": -7.5,
+    "growth": -9.1,
     "codesUsed": [
       "99.0016"
     ],
@@ -53,12 +53,12 @@
   },
   {
     "id": "horticulture",
-    "colleges": 3,
+    "colleges": 14,
     "graduates": {
-      "2018-19": 160,
-      "2023-24": 148
+      "2018-19": 449,
+      "2023-24": 506
     },
-    "growth": -7.5,
+    "growth": 12.7,
     "codesUsed": [
       "99.0043"
     ],
@@ -66,12 +66,12 @@
   },
   {
     "id": "studio-art",
-    "colleges": 3,
+    "colleges": 60,
     "graduates": {
-      "2018-19": 160,
-      "2023-24": 148
+      "2018-19": 1977,
+      "2023-24": 2064
     },
-    "growth": -7.5,
+    "growth": 4.4,
     "codesUsed": [
       "99.0087"
     ],
@@ -79,12 +79,12 @@
   },
   {
     "id": "music-education",
-    "colleges": 3,
+    "colleges": 34,
     "graduates": {
-      "2018-19": 160,
-      "2023-24": 148
+      "2018-19": 1010,
+      "2023-24": 1017
     },
-    "growth": -7.5,
+    "growth": 0.7,
     "codesUsed": [
       "99.0134"
     ],
@@ -92,12 +92,12 @@
   },
   {
     "id": "industrial-and-systems-engineering",
-    "colleges": 3,
+    "colleges": 20,
     "graduates": {
-      "2018-19": 160,
-      "2023-24": 148
+      "2018-19": 2264,
+      "2023-24": 1918
     },
-    "growth": -7.5,
+    "growth": -15.3,
     "codesUsed": [
       "99.0161"
     ],
@@ -105,12 +105,12 @@
   },
   {
     "id": "mechanical-engineering",
-    "colleges": 3,
+    "colleges": 44,
     "graduates": {
-      "2018-19": 160,
-      "2023-24": 148
+      "2018-19": 6025,
+      "2023-24": 6543
     },
-    "growth": -7.5,
+    "growth": 8.6,
     "codesUsed": [
       "99.0164"
     ],
@@ -118,12 +118,12 @@
   },
   {
     "id": "italian",
-    "colleges": 3,
+    "colleges": 4,
     "graduates": {
-      "2018-19": 160,
-      "2023-24": 148
+      "2018-19": 243,
+      "2023-24": 209
     },
-    "growth": -7.5,
+    "growth": -14,
     "codesUsed": [
       "99.0224"
     ],

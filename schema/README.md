@@ -9,11 +9,12 @@ The [content schema doc](../docs/content-schema.md) explains every field and rul
 | Path | What it is |
 | --- | --- |
 | `schema/` | The rules, one file per group of content types. TypeScript with Zod. |
-| `schema/astro-content-config.txt` | How Astro reads the content. In the app, it becomes `apps/web/src/content.config.ts`. |
+| `schema/astro-content-config.txt` | How Astro reads the content. The app's version is `apps/web/src/content.config.ts`, which can also read the samples. |
 | `scripts/check.ts` | The check script. Reads all of `data/` and lists what to fix and what's still missing. |
+| `scripts/check-copies.ts` | Refuses samples, example sources and unlisted reviewers in `data/`. `npm run validate` runs it first. |
 | `tests/broken.mjs` | Breaks the samples 93 ways, warns 9 ways and leaves things out 13 ways. Each has to give the right message. |
 | `tests/records.mjs` | Tests saved tests, settings and feedback notes |
-| `fixtures/` | One complete set of samples, with 11 majors, one published guide and one draft |
+| `fixtures/` | One complete set of samples, with 11 majors, two published guides and one draft. [Its README](../fixtures/README.md) says what each one shows. |
 | `data/reviewers.json` | The real list of people who can sign off guides and jobs |
 | `packages/carotte/components/src/text.jsx` | A copy of Carotte's texts, so the check script can run here. In the repo, it reads Carotte's own file. |
 
@@ -21,7 +22,7 @@ The [content schema doc](../docs/content-schema.md) explains every field and rul
 
 ## Commands
 
-Needs Node 22.18 or newer.
+Needs Node 22.23.4 or newer, because Astro does.
 
 ```sh
 npm install
@@ -65,7 +66,6 @@ A long list of majors is shortened. Add `--missing` to see every name.
 
 ## Not written yet
 
-- The check that keeps samples and unlisted reviewers out of `data/`
 - The script that opens every web link before a guide is published, and once a year
 - The scripts that fill in `data/figures/`, crop photos and draw the map
 - The real content

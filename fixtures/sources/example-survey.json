@@ -1,0 +1,11 @@
+{
+  "title": "Made-up survey of graduates",
+  "organization": "Example Research Center",
+  "link": "https://example.org/survey",
+  "kind": "research",
+  "covers": {
+    "area": "country"
+  },
+  "date": "2025",
+  "lastChecked": "2026-12-23"
+}

@@ -4,8 +4,9 @@
   "type": "module",
   "scripts": {
     "dev": "ASTRO_TELEMETRY_DISABLED=1 astro dev",
-    "build": "ASTRO_TELEMETRY_DISABLED=1 astro build",
+    "build": "ASTRO_TELEMETRY_DISABLED=1 astro build --force",
     "start": "node dist/server/entry.mjs",
+    "start:samples": "node dist-samples/server/entry.mjs",
     "types": "ASTRO_TELEMETRY_DISABLED=1 astro check"
   },
   "devDependencies": {

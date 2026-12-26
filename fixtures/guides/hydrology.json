@@ -2,13 +2,24 @@
   "status": "draft",
   "lastChecked": "2026-12-23",
   "tagline": {
-    "text": "Made-up tagline",
+    "text": "Made-up tagline about following water",
     "proof": [
       {
         "source": "example-association",
         "passage": "Made-up passage."
       }
     ]
+  },
+  "whatItsLike": {
+    "overview": {
+      "text": "Made-up overview. This draft stops here on purpose.[a]",
+      "proof": {
+        "a": {
+          "source": "example-association",
+          "passage": "Made-up passage."
+        }
+      }
+    }
   },
   "careers": {
     "jobs": [

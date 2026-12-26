@@ -2,7 +2,7 @@
   "blsCode": "19-2043",
   "name": "Hydrologist",
   "description": {
-    "text": "Made-up line about the work.[a]",
+    "text": "Made-up line about the work. They measure rivers and groundwater, then explain what the numbers mean for nearby towns.[a]",
     "proof": {
       "a": {
         "source": "example-association",
@@ -10,11 +10,20 @@
       }
     }
   },
-  "license": {
-    "text": "Usually no license is needed. Rules vary by state.[a]",
+  "howToStart": {
+    "text": "Made-up line about starting out. New graduates often begin by collecting samples outdoors.[a]",
     "proof": {
       "a": {
-        "source": "example-association",
+        "source": "example-university",
+        "passage": "Made-up passage."
+      }
+    }
+  },
+  "license": {
+    "text": "Made-up license line. Usually no license is needed, and rules vary by state.[a]",
+    "proof": {
+      "a": {
+        "source": "example-agency",
         "passage": "Made-up passage."
       }
     }
@@ -24,6 +33,6 @@
   "signOff": {
     "name": "Example Reviewer",
     "date": "2026-12-23",
-    "version": "de45535df0f0"
+    "version": "5a9b9c082346"
   }
 }

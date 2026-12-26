@@ -8,7 +8,11 @@ node_modules/
 
 # Built files
 dist/
+dist-samples/
 .astro/
+
+# The sample build's content, made again each time from data/ and fixtures/
+.samples/
 
 # Original photos. Only the cropped copies go in Git.
 photos-src/

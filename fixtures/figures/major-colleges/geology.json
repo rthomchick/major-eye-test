@@ -3,15 +3,199 @@
   "colleges": [
     {
       "college": "999001",
-      "graduates": 141
+      "graduates": 185
     },
     {
       "college": "999002",
-      "graduates": 7
+      "graduates": 16
     },
     {
       "college": "999003",
       "graduates": "withheld"
+    },
+    {
+      "college": "999102",
+      "graduates": 142
+    },
+    {
+      "college": "999103",
+      "graduates": 128
+    },
+    {
+      "college": "999104",
+      "graduates": 115
+    },
+    {
+      "college": "999105",
+      "graduates": 104
+    },
+    {
+      "college": "999106",
+      "graduates": 93
+    },
+    {
+      "college": "999107",
+      "graduates": 84
+    },
+    {
+      "college": "999108",
+      "graduates": 75
+    },
+    {
+      "college": "999109",
+      "graduates": 68
+    },
+    {
+      "college": "999110",
+      "graduates": 61
+    },
+    {
+      "college": "999111",
+      "graduates": "withheld"
+    },
+    {
+      "college": "999112",
+      "graduates": 50
+    },
+    {
+      "college": "999113",
+      "graduates": 45
+    },
+    {
+      "college": "999114",
+      "graduates": 40
+    },
+    {
+      "college": "999115",
+      "graduates": 36
+    },
+    {
+      "college": "999116",
+      "graduates": 32
+    },
+    {
+      "college": "999117",
+      "graduates": 29
+    },
+    {
+      "college": "999118",
+      "graduates": 26
+    },
+    {
+      "college": "999119",
+      "graduates": 24
+    },
+    {
+      "college": "999120",
+      "graduates": 21
+    },
+    {
+      "college": "999121",
+      "graduates": "withheld"
+    },
+    {
+      "college": "999122",
+      "graduates": 17
+    },
+    {
+      "college": "999123",
+      "graduates": 16
+    },
+    {
+      "college": "999124",
+      "graduates": 14
+    },
+    {
+      "college": "999125",
+      "graduates": 13
+    },
+    {
+      "college": "999126",
+      "graduates": 11
+    },
+    {
+      "college": "999127",
+      "graduates": 10
+    },
+    {
+      "college": "999128",
+      "graduates": 9
+    },
+    {
+      "college": "999129",
+      "graduates": 8
+    },
+    {
+      "college": "999130",
+      "graduates": 7
+    },
+    {
+      "college": "999131",
+      "graduates": "withheld"
+    },
+    {
+      "college": "999132",
+      "graduates": 6
+    },
+    {
+      "college": "999133",
+      "graduates": 5
+    },
+    {
+      "college": "999134",
+      "graduates": 5
+    },
+    {
+      "college": "999135",
+      "graduates": 4
+    },
+    {
+      "college": "999136",
+      "graduates": 4
+    },
+    {
+      "college": "999137",
+      "graduates": 4
+    },
+    {
+      "college": "999138",
+      "graduates": 3
+    },
+    {
+      "college": "999139",
+      "graduates": 3
+    },
+    {
+      "college": "999140",
+      "graduates": 3
+    },
+    {
+      "college": "999141",
+      "graduates": "withheld"
+    },
+    {
+      "college": "999142",
+      "graduates": 2
+    },
+    {
+      "college": "999143",
+      "graduates": 2
+    },
+    {
+      "college": "999144",
+      "graduates": 2
+    },
+    {
+      "college": "999145",
+      "graduates": 2
+    },
+    {
+      "college": "999146",
+      "graduates": 2
+    },
+    {
+      "college": "999147",
+      "graduates": 2
     }
   ]
 }

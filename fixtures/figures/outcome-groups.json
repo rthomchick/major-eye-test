@@ -4,10 +4,10 @@
     "newYorkFed": "nyfed-outcomes"
   },
   "whoWasCounted": {
-    "pay": "Made up",
-    "inCollegeJobs": "Made up",
-    "graduateDegree": "Made up",
-    "unemployment": "Made up"
+    "pay": "Made-up line about who was counted for pay.",
+    "inCollegeJobs": "Made-up line about who was counted for jobs.",
+    "graduateDegree": "Made-up line about who was counted for graduate degrees.",
+    "unemployment": "Made-up line about who was counted for unemployment."
   },
   "collegeScorecard": [
     {
@@ -24,6 +24,10 @@
       "inCollegeJobs": 60,
       "graduateDegree": 45,
       "unemployment": 4
+    },
+    {
+      "id": "nyfed-foreign-languages",
+      "inCollegeJobs": 48
     }
   ]
 }

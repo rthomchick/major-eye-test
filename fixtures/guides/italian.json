@@ -1,0 +1,275 @@
+{
+  "status": "published",
+  "lastChecked": "2026-12-23",
+  "tagline": {
+    "text": "Made-up tagline about learning a language and its stories",
+    "proof": [
+      {
+        "source": "example-association",
+        "passage": "Made-up passage."
+      }
+    ]
+  },
+  "whatItsLike": {
+    "overview": {
+      "text": "Made-up overview. You learn to speak, read and write Italian, then study films, books and history in the language.[a]",
+      "proof": {
+        "a": {
+          "source": "example-association",
+          "passage": "Made-up passage."
+        }
+      }
+    },
+    "firstYearCourses": {
+      "courses": [
+        "Beginning Italian"
+      ],
+      "proof": [
+        {
+          "source": "example-university",
+          "passage": "Made-up passage."
+        }
+      ]
+    },
+    "inCollege": {
+      "tags": [
+        "Conversation"
+      ],
+      "proof": [
+        {
+          "source": "example-university",
+          "passage": "Made-up passage."
+        }
+      ]
+    },
+    "atWork": {
+      "tags": [
+        "Classrooms"
+      ],
+      "proof": [
+        {
+          "source": "example-association",
+          "passage": "Made-up passage."
+        }
+      ]
+    },
+    "sliders": [
+      {
+        "pair": "indoors-to-outdoors",
+        "step": 1,
+        "note": "Made-up note. Classes meet inside.",
+        "reason": "Made-up reason."
+      },
+      {
+        "pair": "light-math-to-math-heavy",
+        "step": 1,
+        "note": "Made-up note. Math is a small part.",
+        "reason": "Made-up reason."
+      },
+      {
+        "pair": "solo-work-to-team-work",
+        "step": 3,
+        "note": "Made-up note. You read alone and talk together.",
+        "reason": "Made-up reason."
+      },
+      {
+        "pair": "close-up-detail-to-big-picture",
+        "step": 3,
+        "note": "Made-up note. Single words and whole cultures both count.",
+        "reason": "Made-up reason."
+      },
+      {
+        "pair": "set-path-to-build-your-own-path",
+        "step": 4,
+        "note": "Made-up note. You choose most of your classes.",
+        "reason": "Made-up reason."
+      }
+    ],
+    "dayInTheLife": {
+      "title": "Made-up day on campus",
+      "stops": [
+        {
+          "time": "10 am",
+          "activity": "Conversation class",
+          "detail": "Made-up detail. Practice ordering a meal."
+        },
+        {
+          "time": "3 pm",
+          "activity": "Film club",
+          "detail": "Made-up detail. Watch and discuss a movie."
+        }
+      ]
+    }
+  },
+  "whoItFits": {
+    "interestScores": {
+      "R": {
+        "score": 1,
+        "sentence": "Made-up line. There’s little work with tools.",
+        "reason": "Made-up reason."
+      },
+      "I": {
+        "score": 3,
+        "sentence": "Made-up line. You study how language works.",
+        "reason": "Made-up reason."
+      },
+      "A": {
+        "score": 5,
+        "sentence": "Made-up line. Books, music and film are at the center.",
+        "reason": "Made-up reason."
+      },
+      "S": {
+        "score": 4,
+        "sentence": "Made-up line. You talk with people all day.",
+        "reason": "Made-up reason."
+      },
+      "E": {
+        "score": 2,
+        "sentence": "Made-up line. Some graduates work in travel.",
+        "reason": "Made-up reason."
+      },
+      "C": {
+        "score": 2,
+        "sentence": "Made-up line. Grammar has rules to follow.",
+        "reason": "Made-up reason."
+      }
+    },
+    "loveIt": [
+      "You like talking with new people."
+    ],
+    "thinkTwice": [
+      "You’d rather not speak in front of a class."
+    ]
+  },
+  "careers": {
+    "jobs": [
+      {
+        "job": "translator"
+      },
+      {
+        "job": "high-school-teacher"
+      }
+    ],
+    "whatAiChanges": {
+      "writtenFor": "probablyNot",
+      "text": "Made-up lines about AI. Software can draft a lesson, but a teacher leads the class.[a]",
+      "proof": {
+        "a": {
+          "source": "example-survey",
+          "passage": "Made-up passage."
+        }
+      }
+    },
+    "beforeFirstJob": [
+      {
+        "when": "Now",
+        "title": "Made-up step",
+        "text": "Made-up advice. Keep practicing with other speakers."
+      },
+      {
+        "when": "In college",
+        "title": "Made-up step",
+        "text": "Made-up advice. Keep practicing with other speakers."
+      },
+      {
+        "when": "When you graduate",
+        "title": "Made-up step",
+        "text": "Made-up advice. Keep practicing with other speakers."
+      }
+    ]
+  },
+  "getReady": {
+    "howYouGetIn": {
+      "text": "Made-up answer. You can usually start with no experience.[a]",
+      "proof": {
+        "a": {
+          "source": "example-association",
+          "passage": "Made-up passage."
+        }
+      }
+    },
+    "whereToCheck": "Made-up tip. Look for the language department’s page.",
+    "whatToDo": {
+      "highSchool": {
+        "text": "Made-up advice. Study any language you can."
+      },
+      "communityCollege": {
+        "text": "Made-up advice. Finish a year of a language first."
+      }
+    },
+    "collegesLookFor": {
+      "everyone": [
+        {
+          "title": "Any language",
+          "text": "Made-up detail. A year or more helps.",
+          "proof": [
+            {
+              "source": "example-university",
+              "passage": "Made-up passage."
+            }
+          ]
+        }
+      ]
+    },
+    "pathway": {
+      "highSchool": {
+        "grades9And10": {
+          "title": "Made-up step: explore",
+          "items": [
+            "Try a language class"
+          ]
+        },
+        "grade11": {
+          "title": "Made-up step: go further",
+          "items": [
+            "Keep the same language"
+          ]
+        },
+        "grade12": {
+          "title": "Made-up step: get set",
+          "items": [
+            "Take a placement test"
+          ]
+        },
+        "firstYearOfCollege": {
+          "title": "Made-up step: begin",
+          "items": [
+            "Join a conversation group"
+          ]
+        }
+      },
+      "communityCollege": {
+        "atCommunityCollege": {
+          "title": "Made-up step: build the base",
+          "items": [
+            "Take a language class"
+          ]
+        },
+        "beforeTransfer": {
+          "title": "Made-up step: plan the move",
+          "items": [
+            "Check which credits transfer"
+          ]
+        },
+        "afterTransfer": {
+          "title": "Made-up step: settle in",
+          "items": [
+            "Ask about studying abroad"
+          ]
+        }
+      }
+    },
+    "tips": [
+      {
+        "question": "No Italian class near you?",
+        "answer": "Made-up answer. Start with Spanish or French.",
+        "for": "both"
+      }
+    ]
+  },
+  "signOff": {
+    "name": "Example Reviewer",
+    "date": "2026-12-23",
+    "version": "3c96bc789c1c"
+  }
+}

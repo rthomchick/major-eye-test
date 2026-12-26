@@ -2,7 +2,7 @@
   "blsCode": "19-2042",
   "name": "Geoscientist",
   "description": {
-    "text": "Made-up line about the work.[a]",
+    "text": "Made-up line about the work. They study rock layers to find water, metals and safe places to build.[a]",
     "proof": {
       "a": {
         "source": "example-association",
@@ -10,11 +10,20 @@
       }
     }
   },
-  "license": {
-    "text": "Usually no license is needed. Rules vary by state.[a]",
+  "howToStart": {
+    "text": "Made-up line about starting out. A summer of field work helps you stand out.[a]",
     "proof": {
       "a": {
-        "source": "example-association",
+        "source": "example-university",
+        "passage": "Made-up passage."
+      }
+    }
+  },
+  "license": {
+    "text": "Made-up license line. Some states ask for a license to sign public reports.[a]",
+    "proof": {
+      "a": {
+        "source": "example-agency",
         "passage": "Made-up passage."
       }
     }
@@ -24,6 +33,6 @@
   "signOff": {
     "name": "Example Reviewer",
     "date": "2026-12-23",
-    "version": "1294d95b5293"
+    "version": "7241f0f491a9"
   }
 }

@@ -12,3 +12,18 @@ What changed in Major Eye Test, newest first.
 - Carotte's icons for browser tabs and phone home screens.
 - A private page at `/dev/components` that shows every Carotte component in every state. The live build leaves it out.
 - Made-up samples for that page, in `fixtures/components.json`.
+- The 290 real majors, in `data/majors.json`, made from `docs/major-descriptions.csv` by a script that can run again.
+- Astro reads and checks the content through the schema.
+- Two builds: the live one, which reads only `data/`, and a sample one with a "Sample content" bar.
+- Fuller samples: a complete Geology guide, an Italian guide without its optional parts, 60 colleges, jobs, figures, a quote, drawn photos, and saved histories of 0, 1, 2, 3, 12 and 51 tests.
+- A check that refuses samples, example sources and unknown sign-offs in `data/`, and one that looks through the finished live build.
+- A private page at `/dev/states` that lists all 153 states.
+
+### Changed
+
+- The private `/dev` pages are now part of the sample build only.
+- `npm test` runs its files side by side.
+
+### Fixed
+
+- Notes on `/dev/components` use Carotte's quieter text color, as intended.

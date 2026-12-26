@@ -1,0 +1,12 @@
+{
+  "title": "Made-up degree requirements",
+  "organization": "Example State University",
+  "link": "https://example.org/university",
+  "kind": "college",
+  "covers": {
+    "area": "college",
+    "name": "Example State University"
+  },
+  "date": "2026-08",
+  "lastChecked": "2026-12-23"
+}

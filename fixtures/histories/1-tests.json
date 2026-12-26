@@ -1,0 +1,32 @@
+{
+ "madeUp": "Made-up student with 1 test",
+ "format": 1,
+ "tests": [
+  {
+   "number": 1,
+   "finished": "2026-12-08T22:15:00Z",
+   "setup": {
+    "rounds": 15,
+    "fields": ["SCI", "CMP", "ENG", "HLTH", "BUS", "SOC", "HUM", "ARTS", "EDU", "AGR"],
+    "showDescriptions": true
+   },
+   "rounds": [
+    { "a": "medical-humanities", "b": "homeland-security", "pick": "a", "ms": 2200 },
+    { "a": "medical-humanities", "b": "studio-art", "pick": "a", "ms": 2300 },
+    { "a": "medical-humanities", "b": "finance", "pick": "a", "ms": 2700 },
+    { "a": "medical-humanities", "b": "soil-science", "pick": "a", "ms": 7200 },
+    { "a": "medical-humanities", "b": "music-therapy", "pick": "b", "ms": 4300 },
+    { "a": "information-systems", "b": "music-therapy", "pick": "b", "ms": 3700 },
+    { "a": "nursing", "b": "music-therapy", "pick": "a", "ms": 3000 },
+    { "a": "nursing", "b": "american-studies", "pick": "a", "ms": 4400 },
+    { "a": "nursing", "b": "aviation-professional-pilot", "pick": "a", "ms": 2100 },
+    { "a": "nursing", "b": "health-sciences", "pick": "b", "ms": 2400 },
+    { "a": "asian-american-studies", "b": "health-sciences", "pick": "b", "ms": 2700 },
+    { "a": "peace-and-conflict-studies", "b": "health-sciences", "pick": "b", "ms": 3600 },
+    { "a": "nutrition-and-dietetics", "b": "health-sciences", "pick": "a", "ms": 3000 },
+    { "a": "nutrition-and-dietetics", "b": "latin-american-studies", "pick": "a", "ms": 3200 },
+    { "a": "nutrition-and-dietetics", "b": "biophysics", "pick": "a", "ms": 3000 }
+   ]
+  }
+ ]
+}

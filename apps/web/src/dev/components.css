@@ -6,9 +6,9 @@
 .dev-group { margin-top: var(--space-64); }
 .dev-comp { padding: var(--space-32) 0; border-bottom: 1px solid var(--rule-default); }
 .dev-comp h3 { margin: 0; }
-.dev-note { margin: var(--space-6) 0 0; max-width: 68ch; color: var(--text-secondary); }
+.dev-note { margin: var(--space-6) 0 0; max-width: 68ch; color: var(--text-muted); }
 .dev-state { margin-top: var(--space-24); }
-.dev-label { margin: 0 0 var(--space-10); color: var(--text-secondary); }
+.dev-label { margin: 0 0 var(--space-10); color: var(--text-muted); }
 .dev-row { display: flex; flex-wrap: wrap; align-items: center; gap: var(--space-16); }
 .dev-card { padding: var(--space-24); background: var(--surface-card); border: 1px solid var(--rule-default); border-radius: var(--radius-lg); }
 .dev-pair { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 280px), 1fr)); gap: var(--space-20); }
@@ -25,3 +25,17 @@
 
 /* Keeps open examples from covering the live feedback sheet */
 .dev-sheet, .dev-menu, .dev-tip { isolation: isolate; }
+
+/* /dev/states */
+.dev-states { padding-bottom: var(--space-64); }
+.dev-states section { margin-top: var(--space-40); }
+.dev-states table { width: 100%; border-collapse: collapse; }
+.dev-states th, .dev-states td { padding: var(--space-10) var(--space-16) var(--space-10) 0; border-bottom: 1px solid var(--rule-default); text-align: left; vertical-align: top; overflow-wrap: anywhere; }
+.dev-states td .ct-link { display: inline-flex; align-items: center; min-width: var(--tap-min); min-height: var(--tap-min); }
+.dev-states tbody th { width: 24%; }
+.dev-states td:nth-child(2), .dev-states td:nth-child(3) { width: 15%; }
+@media (max-width: 799.98px) {
+  .dev-states thead { display: none; }
+  .dev-states tr { display: block; padding: var(--space-10) 0; border-bottom: 1px solid var(--rule-default); }
+  .dev-states tbody th, .dev-states tbody td:nth-child(n) { display: block; width: auto; padding: var(--space-6) 0 0; border: 0; }
+}

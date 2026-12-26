@@ -1,0 +1,12 @@
+{
+  "title": "Made-up guide to licenses",
+  "organization": "Example State Agency",
+  "link": "https://example.org/agency",
+  "kind": "official",
+  "covers": {
+    "area": "state",
+    "name": "Example State"
+  },
+  "date": "none",
+  "lastChecked": "2026-12-23"
+}

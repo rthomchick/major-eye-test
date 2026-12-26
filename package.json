@@ -10,13 +10,16 @@
     "packages/*"
   ],
   "scripts": {
-    "dev": "npm run dev --workspace=web",
-    "build": "npm run validate && npm run build --workspace=web",
+    "dev": "node scripts/make-samples.ts && CONTENT=samples npm run dev --workspace=web",
+    "majors": "node scripts/make-majors.ts",
+    "build": "npm run validate && CONTENT= npm run build --workspace=web && node scripts/check-live-build.ts",
+    "build:samples": "node scripts/make-samples.ts && node scripts/check.ts --data .samples --quiet && CONTENT=samples npm run build --workspace=web",
     "start": "npm run start --workspace=web",
+    "start:samples": "npm run start:samples --workspace=web",
     "types": "npm run types --workspace=web",
-    "validate": "node scripts/check.ts",
+    "validate": "node scripts/check-copies.ts && node scripts/check.ts",
     "validate:samples": "node scripts/check.ts --data fixtures --launch",
-    "test": "node tests/broken.mjs && node tests/records.mjs"
+    "test": "node tests/all.mjs"
   },
   "dependencies": {
     "zod": "4.6.7"
