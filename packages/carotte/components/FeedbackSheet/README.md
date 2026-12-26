@@ -4,7 +4,7 @@ The feedback form, grown up out of the feedback bar into a sheet over the page.
 
 ## Use
 
-Give feedback grows the bar upward into this sheet: 78% of the screen on desktop, 82% on phones, over a scrim. The header and the Cancel / Send feedback footer stay put; the questions scroll between them. Send feedback stays disabled until something is answered. After sending, the sheet shrinks to a short thanks with a button back to the page. `waiting` shows the same small sheet for answers that couldn't be sent and are saved to send later (Dec 24).
+Give feedback grows the bar upward into this sheet: 78% of the screen on desktop, 82% on phones, over a scrim. The header and the Cancel / Send feedback footer stay put; the questions scroll between them. On phones, a message such as “We couldn’t send your answers” takes its own line above the buttons. Send feedback stays disabled until something is answered. After sending, the sheet shrinks to a short thanks with a button back to the page. `waiting` shows the same small sheet for answers that couldn't be sent and are saved to send later (Dec 24).
 
 `dataHref` adds the privacy lines after the questions, with their link to the data statement.
 

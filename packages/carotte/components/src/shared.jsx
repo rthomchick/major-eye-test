@@ -36,15 +36,15 @@ function useFromServer() {
 // The one phone rule: 600px wide and under. The styles use the same number (see bundle.css).
 // Most components need only the styles; this is for a drawing that can't be done twice, like MajorMap.
 export const PHONE = '(max-width: 600px)';
-export function usePhone(layout) {
+export function usePhone(layout, query = PHONE) {
   const auto = isAuto(layout);
   const [narrow, setNarrow] = useState(false);
   useLayoutEffect(() => {
     if (!auto || !window.matchMedia) return undefined;
-    const q = window.matchMedia(PHONE), set = () => setNarrow(q.matches);
+    const q = window.matchMedia(query), set = () => setNarrow(q.matches);
     set(); q.addEventListener('change', set);
     return () => q.removeEventListener('change', set);
-  }, [auto]);
+  }, [auto, query]);
   return auto ? narrow : layout === 'phone';
 }
 // No layout given: the screen decides. 'phone' and 'desktop' force one, for boards and previews.

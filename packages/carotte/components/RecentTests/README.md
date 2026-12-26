@@ -4,7 +4,7 @@ Test history: past tests as a row of cards that scrolls sideways, with round arr
 
 ## Use
 
-Top of My results. Cards are 232px wide and snap as they scroll. The arrows sit outside the content column and hide below 1180px, where the row scrolls by touch. A fade shows at each end that has more. The arrows show only while there is something to scroll to.
+Top of My results. Cards are 232px wide and snap as they scroll. The arrows sit outside the content column, tuck in closer up to 1320px so the page never scrolls sideways, and hide below 1180px, where the row scrolls by touch. A fade shows at each end that has more. The arrows show only while there is something to scroll to.
 
 The scrolling row itself is a CardRow.
 

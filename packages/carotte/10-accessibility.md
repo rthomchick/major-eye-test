@@ -5,7 +5,7 @@ The audience is every high school and community college student, on any device, 
 ## Floors
 
 - Text: at least 4.5:1 on its surface. Large text (24px and up, or bold 19px and up) and marks that carry meaning: at least 3:1. The high-contrast theme raises these to 7:1 and 4.5:1.
-- Tap targets: at least `tap-min` (44px) in both directions.
+- Tap targets: at least `tap-min` (44px) in both directions, except links inside a sentence or a source list. A small link or mark can keep its look and get a larger area to press.
 - Focus: the `focus-ring` on every interactive element, never removed.
 - Color is never the only cue.
 - Body text is never under 14px. One exception (Rick, Dec 19): the lens description is 13px on phone lenses under 194px across.

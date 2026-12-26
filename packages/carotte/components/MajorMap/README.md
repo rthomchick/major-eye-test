@@ -20,7 +20,9 @@ The major in the middle is the subject of the map. It sits on a `viz-focus` disc
 
 Outer-ring names longer than 16 characters wrap onto two lines at the space nearest the middle, so they stay clear of the map's edge.
 
-**Phones**: only the inner ring shows. At phone width the outer ring's names shrink too small to read and crowd the edge, so the drawing is cropped to the inner ring and fills the width, between Reset and Legend. The legend drops “Outer ring: less closely related”. The side panel leaves out interest code and math, but keeps the “Select a major on the map” line. Pages that describe the outer ring in their intro should hide that sentence on phones.
+**Phones**: only the inner ring shows. At phone width the outer ring's names shrink too small to read and crowd the edge, so the inner ring is drawn as a tall oval at the screen's own size, between Reset and Legend. Names are 14px or more, in lines of up to 14 characters (Richard, Dec 25). This drawing is used up to 860px wide. The legend drops “Outer ring: less closely related”. The side panel leaves out interest code and math, but keeps the “Select a major on the map” line. Pages that describe the outer ring in their intro should hide that sentence on phones.
+
+**From 861px to 1279px**: both rings show, the side panel sits under the map, and names are drawn larger as the map shrinks, so they stay 14px or more.
 
 ## Tokens
 
@@ -28,7 +30,7 @@ Outer-ring names longer than 16 characters wrap onto two lines at the space near
 
 ## Accessibility
 
-Every major is a focusable button with a label that includes “has a guide” and “strong fit”. Enter or Space selects it. The side panel is a polite live region.
+Each major has at least 44px to press, more than its circle shows. Every major is a focusable button with a label that includes “has a guide” and “strong fit”. Enter or Space selects it. The side panel is a polite live region.
 
 Source: Major canvas (Keep exploring, `.kxm`).
 
