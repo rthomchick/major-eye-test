@@ -3,9 +3,13 @@ import os from 'os';
 import fs from 'fs';
 import path from 'path';
 import { spawnSync } from 'child_process';
-const T = path.join(os.tmpdir(), 'met-broken');
+// GROUP=2/6 runs every sixth test, starting with the second. tests/all.mjs runs the groups side by side.
+const [group, groups] = (process.env.GROUP ?? '1/1').split('/').map(Number);
+const T = fs.mkdtempSync(path.join(os.tmpdir(), 'met-broken-'));
+process.on('exit', () => fs.rmSync(T, { recursive: true, force: true }));
 let good = 0,
   bad = 0,
+  all = 0,
   n = 0;
 const J = (f) => JSON.parse(fs.readFileSync(path.join(T, f), 'utf8')),
   W = (f, o) => fs.writeFileSync(path.join(T, f), JSON.stringify(o, null, 2));
@@ -29,6 +33,7 @@ const G = 'guides/geology.json',
     sign(G);
   };
 export function run(area, label, breakIt, want, args = [], level = 'STOP') {
+  if (all++ % groups !== group - 1) return;
   n++;
   fs.rmSync(T, { recursive: true, force: true });
   fs.cpSync(process.env.DATA ?? 'fixtures', T, { recursive: true });
@@ -408,7 +413,7 @@ run(
   }),
   /no plain name in app-text/,
 );
-const LK = 'figures/major-colleges/geology.json';
+const LK = 'figures/major-colleges/hydrology.json'; // three colleges: 141, 7 and withheld
 run(
   'College',
   'withheld count typed as 0',
@@ -420,7 +425,7 @@ run(
 run(
   'College',
   'banner and list disagree',
-  one('figures/majors.json', g0, (f) => {
+  one('figures/majors.json', 'hydrology', (f) => {
     f.colleges = 4;
   }),
   /banner says 4 colleges, but the list has 3/,
@@ -704,6 +709,7 @@ run(
   ed('figures/jobs.json', (l) => {
     l.forEach((f) => {
       f.growth = -6;
+      f.aiRating = 'High';
     });
   }),
   /now says “might”, so it’s hidden/,

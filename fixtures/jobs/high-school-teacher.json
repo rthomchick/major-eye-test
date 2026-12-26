@@ -1,0 +1,29 @@
+{
+  "blsCode": "25-2031",
+  "name": "High school teacher",
+  "description": {
+    "text": "Made-up line about the work. They plan lessons, teach classes and help students practice.[a]",
+    "proof": {
+      "a": {
+        "source": "example-association",
+        "passage": "Made-up passage."
+      }
+    }
+  },
+  "license": {
+    "text": "Made-up license line. Public schools ask for a state teaching license.[a]",
+    "proof": {
+      "a": {
+        "source": "example-agency",
+        "passage": "Made-up passage."
+      }
+    }
+  },
+  "mostlySelfEmployed": false,
+  "artOrDesign": false,
+  "signOff": {
+    "name": "Example Reviewer",
+    "date": "2026-12-23",
+    "version": "ba25dcf2d1de"
+  }
+}

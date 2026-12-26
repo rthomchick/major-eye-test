@@ -1,0 +1,84 @@
+{
+ "madeUp": "Made-up student with 3 tests",
+ "format": 1,
+ "tests": [
+  {
+   "number": 1,
+   "finished": "2026-12-08T22:15:00Z",
+   "setup": {
+    "rounds": 15,
+    "fields": ["SCI", "CMP", "ENG", "HLTH", "BUS", "SOC", "HUM", "ARTS", "EDU", "AGR"],
+    "showDescriptions": true
+   },
+   "rounds": [
+    { "a": "medical-humanities", "b": "homeland-security", "pick": "a", "ms": 2200 },
+    { "a": "medical-humanities", "b": "studio-art", "pick": "a", "ms": 2300 },
+    { "a": "medical-humanities", "b": "finance", "pick": "a", "ms": 2700 },
+    { "a": "medical-humanities", "b": "soil-science", "pick": "a", "ms": 7200 },
+    { "a": "medical-humanities", "b": "music-therapy", "pick": "b", "ms": 4300 },
+    { "a": "information-systems", "b": "music-therapy", "pick": "b", "ms": 3700 },
+    { "a": "nursing", "b": "music-therapy", "pick": "a", "ms": 3000 },
+    { "a": "nursing", "b": "american-studies", "pick": "a", "ms": 4400 },
+    { "a": "nursing", "b": "aviation-professional-pilot", "pick": "a", "ms": 2100 },
+    { "a": "nursing", "b": "health-sciences", "pick": "b", "ms": 2400 },
+    { "a": "asian-american-studies", "b": "health-sciences", "pick": "b", "ms": 2700 },
+    { "a": "peace-and-conflict-studies", "b": "health-sciences", "pick": "b", "ms": 3600 },
+    { "a": "nutrition-and-dietetics", "b": "health-sciences", "pick": "a", "ms": 3000 },
+    { "a": "nutrition-and-dietetics", "b": "latin-american-studies", "pick": "a", "ms": 3200 },
+    { "a": "nutrition-and-dietetics", "b": "biophysics", "pick": "a", "ms": 3000 }
+   ]
+  },
+  {
+   "number": 2,
+   "finished": "2026-12-14T21:38:00Z",
+   "setup": {
+    "rounds": 15,
+    "fields": ["SCI", "CMP", "ENG", "HLTH", "BUS", "SOC", "HUM", "ARTS", "EDU", "AGR"],
+    "showDescriptions": true
+   },
+   "rounds": [
+    { "a": "marketing", "b": "esports-management", "pick": "b", "ms": 2900 },
+    { "a": "french", "b": "esports-management", "pick": "a", "ms": 4900 },
+    { "a": "french", "b": "game-art", "pick": "a", "ms": 5600 },
+    { "a": "french", "b": "nutrition-and-dietetics", "pick": "b", "ms": 3700 },
+    { "a": "gerontology", "b": "nutrition-and-dietetics", "pick": "b", "ms": 4400 },
+    { "a": "linguistics", "b": "nutrition-and-dietetics", "pick": "b", "ms": 3500 },
+    { "a": "entomology", "b": "nutrition-and-dietetics", "pick": "b", "ms": 1800 },
+    { "a": "emergency-management", "b": "nutrition-and-dietetics", "pick": "b", "ms": 2300 },
+    { "a": "american-studies", "b": "diagnostic-medical-sonography", "pick": "a", "ms": 5700 },
+    { "a": "american-studies", "b": "russian", "pick": "b", "ms": 5700 },
+    { "a": "surveying-and-geomatics", "b": "russian", "pick": "b", "ms": 3300 },
+    { "a": "chicana-o-and-latina-o-studies", "b": "russian", "pick": "a", "ms": 4200 },
+    { "a": "chicana-o-and-latina-o-studies", "b": "health-sciences", "pick": "b", "ms": 5200 },
+    { "a": "english-literature", "b": "health-sciences", "pick": "b", "ms": 3200 },
+    { "a": "bakery-science-and-management", "b": "health-sciences", "pick": "b", "ms": 4000 }
+   ]
+  },
+  {
+   "number": 3,
+   "finished": "2026-12-20T21:01:00Z",
+   "setup": {
+    "rounds": 15,
+    "fields": ["SCI", "CMP", "ENG", "HLTH", "BUS", "SOC", "HUM", "ARTS", "EDU", "AGR"],
+    "showDescriptions": true
+   },
+   "rounds": [
+    { "a": "information-technology", "b": "cybersecurity", "pick": "b", "ms": 8200 },
+    { "a": "korean", "b": "cybersecurity", "pick": "a", "ms": 4000 },
+    { "a": "korean", "b": "international-development", "pick": "b", "ms": 5000 },
+    { "a": "social-sciences-general", "b": "international-development", "pick": "a", "ms": 4600 },
+    { "a": "social-sciences-general", "b": "gender-and-womens-studies", "pick": "b", "ms": 3600 },
+    { "a": "public-administration", "b": "gender-and-womens-studies", "pick": "b", "ms": 3500 },
+    { "a": "portuguese", "b": "gender-and-womens-studies", "pick": "b", "ms": 2500 },
+    { "a": "legal-studies", "b": "gender-and-womens-studies", "pick": "b", "ms": 3100 },
+    { "a": "occupational-science", "b": "gender-and-womens-studies", "pick": "b", "ms": 4900 },
+    { "a": "construction-management", "b": "cognitive-science", "pick": "b", "ms": 3700 },
+    { "a": "african-studies", "b": "cognitive-science", "pick": "b", "ms": 4500 },
+    { "a": "agricultural-economics-and-agribusiness", "b": "cognitive-science", "pick": "b", "ms": 3400 },
+    { "a": "chicana-o-and-latina-o-studies", "b": "medical-humanities", "pick": "a", "ms": 3900 },
+    { "a": "chicana-o-and-latina-o-studies", "b": "nursing", "pick": "b", "ms": 5800 },
+    { "a": "nutrition-and-dietetics", "b": "nursing", "pick": "a", "ms": 4300 }
+   ]
+  }
+ ]
+}

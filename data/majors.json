@@ -1,0 +1,3772 @@
+[
+  {
+    "id": "animal-behavior",
+    "name": "Animal Behavior",
+    "field": "SCI",
+    "interestTypes": [
+      "I",
+      "R"
+    ],
+    "mathLevel": 2,
+    "testDescription": "Finding out why creatures hunt, hide and play",
+    "longerDescription": "Watch animals in the wild and in labs to learn why birds sing or wolves form packs.",
+    "inTheTest": true
+  },
+  {
+    "id": "astronomy-and-astrophysics",
+    "name": "Astronomy & Astrophysics",
+    "field": "SCI",
+    "interestTypes": [
+      "I",
+      "R"
+    ],
+    "mathLevel": 3,
+    "testDescription": "Studying stars, galaxies and black holes",
+    "longerDescription": "Use telescope images and physics to learn how stars form, burn and die.",
+    "inTheTest": true
+  },
+  {
+    "id": "atmospheric-science-and-meteorology",
+    "name": "Atmospheric Science & Meteorology",
+    "field": "SCI",
+    "interestTypes": [
+      "I",
+      "R"
+    ],
+    "mathLevel": 3,
+    "testDescription": "Forecasting storms and tracking the climate",
+    "longerDescription": "Use satellites, radar and computer models to predict storms, heat waves and drought.",
+    "inTheTest": true
+  },
+  {
+    "id": "biochemistry",
+    "name": "Biochemistry",
+    "field": "SCI",
+    "interestTypes": [
+      "I",
+      "R"
+    ],
+    "mathLevel": 2,
+    "testDescription": "Studying the molecules that keep cells running",
+    "longerDescription": "Work in a lab to learn how proteins, DNA and medicines act inside cells.",
+    "inTheTest": true
+  },
+  {
+    "id": "biology",
+    "name": "Biology",
+    "field": "SCI",
+    "interestTypes": [
+      "I",
+      "R"
+    ],
+    "mathLevel": 2,
+    "testDescription": "Exploring life, from tiny cells to whole forests",
+    "longerDescription": "Use microscopes, lab tests and trips outdoors to study living things of every size.",
+    "inTheTest": true
+  },
+  {
+    "id": "biophysics",
+    "name": "Biophysics",
+    "field": "SCI",
+    "interestTypes": [
+      "I",
+      "R"
+    ],
+    "mathLevel": 3,
+    "testDescription": "Using physical laws to explain living cells",
+    "longerDescription": "Use math and lasers to measure how muscles pull, nerves fire and proteins fold.",
+    "inTheTest": true
+  },
+  {
+    "id": "biotechnology",
+    "name": "Biotechnology",
+    "field": "SCI",
+    "interestTypes": [
+      "I",
+      "R"
+    ],
+    "mathLevel": 2,
+    "testDescription": "Turning living cells into medicines and fuels",
+    "longerDescription": "Learn to edit genes and grow cells to make vaccines, hardier crops and cleaner fuels.",
+    "inTheTest": true
+  },
+  {
+    "id": "chemistry",
+    "name": "Chemistry",
+    "field": "SCI",
+    "interestTypes": [
+      "I",
+      "R"
+    ],
+    "mathLevel": 3,
+    "testDescription": "Mixing, testing and making new substances",
+    "longerDescription": "Run lab tests to learn what things are made of, from batteries to medicines.",
+    "inTheTest": true
+  },
+  {
+    "id": "ecology-and-evolutionary-biology",
+    "name": "Ecology & Evolutionary Biology",
+    "field": "SCI",
+    "interestTypes": [
+      "I",
+      "R"
+    ],
+    "mathLevel": 2,
+    "testDescription": "Tracing how species change and live together",
+    "longerDescription": "Study how species compete, adapt and die out in places like forests and coral reefs.",
+    "inTheTest": true
+  },
+  {
+    "id": "entomology",
+    "name": "Entomology",
+    "field": "SCI",
+    "interestTypes": [
+      "I",
+      "R"
+    ],
+    "mathLevel": 2,
+    "testDescription": "Studying bees, beetles and other insects",
+    "longerDescription": "Learn which insects pollinate crops, which spread disease and how to control pests.",
+    "inTheTest": true
+  },
+  {
+    "id": "forensic-science",
+    "name": "Forensic Science",
+    "field": "SCI",
+    "interestTypes": [
+      "I",
+      "C"
+    ],
+    "mathLevel": 2,
+    "testDescription": "Testing crime scene evidence in a lab",
+    "longerDescription": "Learn to test DNA, fibers and fingerprints, then explain the results in court.",
+    "inTheTest": true
+  },
+  {
+    "id": "genetics",
+    "name": "Genetics",
+    "field": "SCI",
+    "interestTypes": [
+      "I",
+      "C"
+    ],
+    "mathLevel": 2,
+    "testDescription": "Reading DNA to see how traits get passed on",
+    "longerDescription": "Study how DNA shapes eye color, the risk of disease and how well crops grow.",
+    "inTheTest": true
+  },
+  {
+    "id": "geology",
+    "name": "Geology",
+    "field": "SCI",
+    "interestTypes": [
+      "I",
+      "R"
+    ],
+    "mathLevel": 2,
+    "testDescription": "Reading Earth’s history in its rocks",
+    "longerDescription": "Study rocks, volcanoes and earthquakes to find water, metals and safe building sites.",
+    "inTheTest": true
+  },
+  {
+    "id": "geophysics",
+    "name": "Geophysics",
+    "field": "SCI",
+    "interestTypes": [
+      "I",
+      "R"
+    ],
+    "mathLevel": 3,
+    "testDescription": "Using sound waves and gravity to see underground",
+    "longerDescription": "Use earthquake waves and magnetic fields to map what lies deep inside Earth.",
+    "inTheTest": true
+  },
+  {
+    "id": "hydrology",
+    "name": "Hydrology",
+    "field": "SCI",
+    "interestTypes": [
+      "I",
+      "R"
+    ],
+    "mathLevel": 2,
+    "testDescription": "Tracking water through rivers, soil and rock",
+    "longerDescription": "Measure rivers and groundwater to predict floods and protect drinking water.",
+    "inTheTest": true
+  },
+  {
+    "id": "marine-biology",
+    "name": "Marine Biology",
+    "field": "SCI",
+    "interestTypes": [
+      "I",
+      "R"
+    ],
+    "mathLevel": 2,
+    "testDescription": "Studying sea life, from plankton to whales",
+    "longerDescription": "Collect samples from reefs and tide pools to learn how ocean plants and animals live.",
+    "inTheTest": true
+  },
+  {
+    "id": "microbiology",
+    "name": "Microbiology",
+    "field": "SCI",
+    "interestTypes": [
+      "I",
+      "R"
+    ],
+    "mathLevel": 2,
+    "testDescription": "Growing and testing bacteria, viruses and fungi",
+    "longerDescription": "Learn how some germs cause disease and how others help make yogurt and antibiotics.",
+    "inTheTest": true
+  },
+  {
+    "id": "molecular-and-cell-biology",
+    "name": "Molecular & Cell Biology",
+    "field": "SCI",
+    "interestTypes": [
+      "I",
+      "R"
+    ],
+    "mathLevel": 2,
+    "testDescription": "Seeing how genes and proteins run living things",
+    "longerDescription": "Use microscopes to learn how cells grow, divide and sometimes turn into cancer.",
+    "inTheTest": true
+  },
+  {
+    "id": "natural-sciences-general",
+    "name": "Natural Sciences (General)",
+    "field": "SCI",
+    "interestTypes": [
+      "I",
+      "R"
+    ],
+    "mathLevel": 2,
+    "testDescription": "Combining biology, chemistry and physics",
+    "longerDescription": "Take lab classes in several sciences, such as physics and biology, not just one.",
+    "inTheTest": true
+  },
+  {
+    "id": "neuroscience",
+    "name": "Neuroscience",
+    "field": "SCI",
+    "interestTypes": [
+      "I",
+      "R"
+    ],
+    "mathLevel": 2,
+    "testDescription": "Studying how the brain makes thoughts and moods",
+    "longerDescription": "Learn how brain cells send signals, store memories and change after an injury.",
+    "inTheTest": true
+  },
+  {
+    "id": "oceanography",
+    "name": "Oceanography",
+    "field": "SCI",
+    "interestTypes": [
+      "I",
+      "R"
+    ],
+    "mathLevel": 3,
+    "testDescription": "Exploring how the sea moves and shapes climate",
+    "longerDescription": "Use ships, sensors and underwater robots to study currents, waves and the seafloor.",
+    "inTheTest": true
+  },
+  {
+    "id": "paleontology",
+    "name": "Paleontology",
+    "field": "SCI",
+    "interestTypes": [
+      "I",
+      "R"
+    ],
+    "mathLevel": 2,
+    "testDescription": "Digging up fossils to learn about ancient life",
+    "longerDescription": "Dig up, clean and compare fossils to work out how dinosaurs and early mammals lived.",
+    "inTheTest": true
+  },
+  {
+    "id": "physics",
+    "name": "Physics",
+    "field": "SCI",
+    "interestTypes": [
+      "I",
+      "R"
+    ],
+    "mathLevel": 3,
+    "testDescription": "Finding the rules behind motion, light and energy",
+    "longerDescription": "Use math and experiments to explain how things work, from falling objects to lasers.",
+    "inTheTest": true
+  },
+  {
+    "id": "physiology",
+    "name": "Physiology",
+    "field": "SCI",
+    "interestTypes": [
+      "I",
+      "R"
+    ],
+    "mathLevel": 2,
+    "testDescription": "Learning how the heart, lungs and muscles work",
+    "longerDescription": "Study how your organs work together when you run, sleep, heat up or get sick.",
+    "inTheTest": true
+  },
+  {
+    "id": "planetary-science",
+    "name": "Planetary Science",
+    "field": "SCI",
+    "interestTypes": [
+      "I",
+      "R"
+    ],
+    "mathLevel": 3,
+    "testDescription": "Exploring moons, asteroids and other worlds",
+    "longerDescription": "Use photos and rock data from space missions to study Mars, icy moons and asteroids.",
+    "inTheTest": true
+  },
+  {
+    "id": "plant-biology",
+    "name": "Plant Biology",
+    "field": "SCI",
+    "interestTypes": [
+      "I",
+      "R"
+    ],
+    "mathLevel": 2,
+    "testDescription": "Studying how leaves, roots and seeds grow",
+    "longerDescription": "Learn how plants turn sunlight into food, fight off disease and survive dry soil.",
+    "inTheTest": true
+  },
+  {
+    "id": "toxicology",
+    "name": "Toxicology",
+    "field": "SCI",
+    "interestTypes": [
+      "I",
+      "C"
+    ],
+    "mathLevel": 2,
+    "testDescription": "Testing how poisons and chemicals affect the body",
+    "longerDescription": "Test medicines, bug sprays and polluted water to find out how much is safe.",
+    "inTheTest": true
+  },
+  {
+    "id": "zoology",
+    "name": "Zoology",
+    "field": "SCI",
+    "interestTypes": [
+      "I",
+      "R"
+    ],
+    "mathLevel": 2,
+    "testDescription": "Studying animals, from worms to elephants",
+    "longerDescription": "Compare how animals are built, what they eat and how they raise their young.",
+    "inTheTest": true
+  },
+  {
+    "id": "agricultural-economics-and-agribusiness",
+    "name": "Agricultural Economics & Agribusiness",
+    "field": "AGR",
+    "interestTypes": [
+      "E",
+      "C"
+    ],
+    "mathLevel": 2,
+    "testDescription": "Running the money side of farms and food companies",
+    "longerDescription": "Learn how crop prices are set, how farms borrow money and how food gets to stores.",
+    "inTheTest": true
+  },
+  {
+    "id": "agricultural-education",
+    "name": "Agricultural Education",
+    "field": "AGR",
+    "interestTypes": [
+      "S",
+      "R"
+    ],
+    "mathLevel": 1,
+    "testDescription": "Teaching students about farming, food and animals",
+    "longerDescription": "Plan lessons on crops, livestock and farm machines, then practice teaching them.",
+    "inTheTest": true
+  },
+  {
+    "id": "agronomy-and-crop-science",
+    "name": "Agronomy & Crop Science",
+    "field": "AGR",
+    "interestTypes": [
+      "I",
+      "R"
+    ],
+    "mathLevel": 2,
+    "testDescription": "Growing healthier fields of corn, wheat and beans",
+    "longerDescription": "Test seeds, soil and watering methods to help farmers grow more food on less land.",
+    "inTheTest": true
+  },
+  {
+    "id": "animal-science",
+    "name": "Animal Science",
+    "field": "AGR",
+    "interestTypes": [
+      "I",
+      "R"
+    ],
+    "mathLevel": 2,
+    "testDescription": "Learning to feed, breed and care for livestock",
+    "longerDescription": "Study how cows, pigs, horses and pets eat, grow, breed and stay healthy.",
+    "inTheTest": true
+  },
+  {
+    "id": "bakery-science-and-management",
+    "name": "Bakery Science & Management",
+    "field": "AGR",
+    "interestTypes": [
+      "R",
+      "E"
+    ],
+    "mathLevel": 2,
+    "testDescription": "Turning flour, yeast and heat into bread",
+    "longerDescription": "Test doughs and ovens, then learn to run a plant that makes bread for many stores.",
+    "inTheTest": true
+  },
+  {
+    "id": "climate-science",
+    "name": "Climate Science",
+    "field": "AGR",
+    "interestTypes": [
+      "I",
+      "R"
+    ],
+    "mathLevel": 3,
+    "testDescription": "Working out how and why the planet is warming",
+    "longerDescription": "Use ice cores, ocean data and computer models to study past and future climates.",
+    "inTheTest": true
+  },
+  {
+    "id": "conservation-biology",
+    "name": "Conservation Biology",
+    "field": "AGR",
+    "interestTypes": [
+      "I",
+      "R"
+    ],
+    "mathLevel": 2,
+    "testDescription": "Protecting endangered animals and plants",
+    "longerDescription": "Count rare animals, study their habitats and plan how to keep them from dying out.",
+    "inTheTest": true
+  },
+  {
+    "id": "dairy-science",
+    "name": "Dairy Science",
+    "field": "AGR",
+    "interestTypes": [
+      "R",
+      "I"
+    ],
+    "mathLevel": 2,
+    "testDescription": "Caring for cows and turning milk into food",
+    "longerDescription": "Learn to feed and milk cows, keep herds healthy and make cheese and yogurt.",
+    "inTheTest": true
+  },
+  {
+    "id": "environmental-science",
+    "name": "Environmental Science",
+    "field": "AGR",
+    "interestTypes": [
+      "I",
+      "R"
+    ],
+    "mathLevel": 2,
+    "testDescription": "Testing air, soil and water for pollution",
+    "longerDescription": "Take samples from rivers, soil and air to find out where pollution comes from.",
+    "inTheTest": true
+  },
+  {
+    "id": "environmental-studies",
+    "name": "Environmental Studies",
+    "field": "AGR",
+    "interestTypes": [
+      "I",
+      "E"
+    ],
+    "mathLevel": 1,
+    "testDescription": "Exploring how people and nature affect each other",
+    "longerDescription": "Study how laws, money and culture shape problems like water shortages and smog.",
+    "inTheTest": true
+  },
+  {
+    "id": "equine-science",
+    "name": "Equine Science",
+    "field": "AGR",
+    "interestTypes": [
+      "R",
+      "I"
+    ],
+    "mathLevel": 1,
+    "testDescription": "Caring for horses and training them",
+    "longerDescription": "Learn how horses eat, move and heal, and practice handling them in a stable.",
+    "inTheTest": true
+  },
+  {
+    "id": "fermentation-science",
+    "name": "Fermentation Science",
+    "field": "AGR",
+    "interestTypes": [
+      "I",
+      "R"
+    ],
+    "mathLevel": 2,
+    "testDescription": "Using yeast and bacteria to make foods and drinks",
+    "longerDescription": "Learn how yeast and bacteria turn milk into yogurt and cabbage into kimchi.",
+    "inTheTest": true
+  },
+  {
+    "id": "fisheries-and-wildlife",
+    "name": "Fisheries & Wildlife",
+    "field": "AGR",
+    "interestTypes": [
+      "R",
+      "I"
+    ],
+    "mathLevel": 2,
+    "testDescription": "Tracking and protecting wild animals",
+    "longerDescription": "Tag deer, count salmon and use the results to set hunting and fishing rules.",
+    "inTheTest": true
+  },
+  {
+    "id": "food-science",
+    "name": "Food Science",
+    "field": "AGR",
+    "interestTypes": [
+      "I",
+      "R"
+    ],
+    "mathLevel": 2,
+    "testDescription": "Creating and testing what we eat",
+    "longerDescription": "Use chemistry and taste tests to make foods people like that also keep well.",
+    "inTheTest": true
+  },
+  {
+    "id": "forestry",
+    "name": "Forestry",
+    "field": "AGR",
+    "interestTypes": [
+      "R",
+      "I"
+    ],
+    "mathLevel": 2,
+    "testDescription": "Caring for woodlands and the wood they supply",
+    "longerDescription": "Measure trees, plan which to cut or plant and help prevent wildfires.",
+    "inTheTest": true
+  },
+  {
+    "id": "horticulture",
+    "name": "Horticulture",
+    "field": "AGR",
+    "interestTypes": [
+      "R",
+      "I"
+    ],
+    "mathLevel": 1,
+    "testDescription": "Growing fruits, flowers and garden plants",
+    "longerDescription": "Grow plants in greenhouses, orchards and gardens, and learn to fight pests.",
+    "inTheTest": true
+  },
+  {
+    "id": "marine-and-coastal-management",
+    "name": "Marine & Coastal Management",
+    "field": "AGR",
+    "interestTypes": [
+      "I",
+      "E"
+    ],
+    "mathLevel": 2,
+    "testDescription": "Protecting beaches, wetlands and fishing waters",
+    "longerDescription": "Learn how towns plan for rising seas, protect reefs and limit how much is fished.",
+    "inTheTest": true
+  },
+  {
+    "id": "natural-resource-management",
+    "name": "Natural Resource Management",
+    "field": "AGR",
+    "interestTypes": [
+      "I",
+      "E"
+    ],
+    "mathLevel": 2,
+    "testDescription": "Deciding how land and water get used",
+    "longerDescription": "Make plans for forests, rivers and parks that balance wildlife, jobs and visitors.",
+    "inTheTest": true
+  },
+  {
+    "id": "outdoor-recreation-leadership",
+    "name": "Outdoor Recreation Leadership",
+    "field": "AGR",
+    "interestTypes": [
+      "S",
+      "R"
+    ],
+    "mathLevel": 1,
+    "testDescription": "Guiding groups on hikes, climbs and river trips",
+    "longerDescription": "Learn to plan trips, give first aid outdoors and teach climbing and paddling.",
+    "inTheTest": true
+  },
+  {
+    "id": "plant-pathology",
+    "name": "Plant Pathology",
+    "field": "AGR",
+    "interestTypes": [
+      "I",
+      "R"
+    ],
+    "mathLevel": 2,
+    "testDescription": "Finding out what makes crops and trees sick",
+    "longerDescription": "Study the fungi, viruses and insects that harm crops, and test ways to stop them.",
+    "inTheTest": true
+  },
+  {
+    "id": "rangeland-ecology",
+    "name": "Rangeland Ecology",
+    "field": "AGR",
+    "interestTypes": [
+      "R",
+      "I"
+    ],
+    "mathLevel": 2,
+    "testDescription": "Keeping grasslands healthy for herds and wildlife",
+    "longerDescription": "Study how grazing, fire and drought change the land, and plan where cattle can feed.",
+    "inTheTest": true
+  },
+  {
+    "id": "soil-science",
+    "name": "Soil Science",
+    "field": "AGR",
+    "interestTypes": [
+      "I",
+      "R"
+    ],
+    "mathLevel": 2,
+    "testDescription": "Digging into the ground that grows our food",
+    "longerDescription": "Test dirt for nutrients, water and pollution to help farmers and builders use land.",
+    "inTheTest": true
+  },
+  {
+    "id": "sustainability-studies",
+    "name": "Sustainability Studies",
+    "field": "AGR",
+    "interestTypes": [
+      "I",
+      "E"
+    ],
+    "mathLevel": 1,
+    "testDescription": "Finding ways to live without using up the planet",
+    "longerDescription": "Study energy, food and waste, then plan ways for a city or company to use less.",
+    "inTheTest": true
+  },
+  {
+    "id": "turfgrass-management",
+    "name": "Turfgrass Management",
+    "field": "AGR",
+    "interestTypes": [
+      "R",
+      "I"
+    ],
+    "mathLevel": 1,
+    "testDescription": "Growing the grass on golf courses and ball fields",
+    "longerDescription": "Learn to mow, water and repair playing fields, and to treat weeds and disease.",
+    "inTheTest": true
+  },
+  {
+    "id": "urban-agriculture",
+    "name": "Urban Agriculture",
+    "field": "AGR",
+    "interestTypes": [
+      "R",
+      "S"
+    ],
+    "mathLevel": 1,
+    "testDescription": "Growing food in cities",
+    "longerDescription": "Plan rooftop farms, greenhouses and shared gardens that help feed a city.",
+    "inTheTest": true
+  },
+  {
+    "id": "viticulture-and-enology",
+    "name": "Viticulture & Enology",
+    "field": "AGR",
+    "interestTypes": [
+      "R",
+      "I"
+    ],
+    "mathLevel": 2,
+    "testDescription": "Growing grapes and making wine",
+    "longerDescription": "Tend vines through the seasons, then use chemistry to turn the harvest into wine.",
+    "inTheTest": true
+  },
+  {
+    "id": "wildland-fire-management",
+    "name": "Wildland Fire Management",
+    "field": "AGR",
+    "interestTypes": [
+      "R",
+      "I"
+    ],
+    "mathLevel": 1,
+    "testDescription": "Fighting and preventing blazes in forests",
+    "longerDescription": "Learn how wind, slope and dry brush spread fire, and how planned burns can help.",
+    "inTheTest": true
+  },
+  {
+    "id": "advertising",
+    "name": "Advertising",
+    "field": "ARTS",
+    "interestTypes": [
+      "E",
+      "A"
+    ],
+    "mathLevel": 1,
+    "testDescription": "Creating campaigns that get people to notice",
+    "longerDescription": "Study what makes people buy, then plan ads for TV, social media and billboards.",
+    "inTheTest": true
+  },
+  {
+    "id": "animation",
+    "name": "Animation",
+    "field": "ARTS",
+    "interestTypes": [
+      "A",
+      "R"
+    ],
+    "mathLevel": 1,
+    "testDescription": "Bringing drawings and 3D characters to life",
+    "longerDescription": "Draw storyboards, build characters on a computer and make them move frame by frame.",
+    "inTheTest": true
+  },
+  {
+    "id": "architecture",
+    "name": "Architecture",
+    "field": "ARTS",
+    "interestTypes": [
+      "A",
+      "R"
+    ],
+    "mathLevel": 2,
+    "testDescription": "Designing homes, libraries and other buildings",
+    "longerDescription": "Sketch ideas, build models and learn how light, space and materials shape a building.",
+    "inTheTest": true
+  },
+  {
+    "id": "arts-administration",
+    "name": "Arts Administration",
+    "field": "ARTS",
+    "interestTypes": [
+      "E",
+      "A"
+    ],
+    "mathLevel": 1,
+    "testDescription": "Running museums, theaters and orchestras",
+    "longerDescription": "Learn to raise money, plan shows and sell tickets for groups that make art.",
+    "inTheTest": true
+  },
+  {
+    "id": "broadcasting",
+    "name": "Broadcasting",
+    "field": "ARTS",
+    "interestTypes": [
+      "A",
+      "E"
+    ],
+    "mathLevel": 1,
+    "testDescription": "Producing and hosting radio, TV and podcasts",
+    "longerDescription": "Learn to run cameras, read the news on air and edit sound and video.",
+    "inTheTest": true
+  },
+  {
+    "id": "comedy-writing-and-performance",
+    "name": "Comedy Writing & Performance",
+    "field": "ARTS",
+    "interestTypes": [
+      "A",
+      "E"
+    ],
+    "mathLevel": 1,
+    "testDescription": "Making people laugh with sketches and stand-up",
+    "longerDescription": "Write jokes and sketches, test them on a live audience and rewrite what falls flat.",
+    "inTheTest": true
+  },
+  {
+    "id": "comics-and-sequential-art",
+    "name": "Comics & Sequential Art",
+    "field": "ARTS",
+    "interestTypes": [
+      "A",
+      "R"
+    ],
+    "mathLevel": 1,
+    "testDescription": "Telling stories with drawings and speech bubbles",
+    "longerDescription": "Learn to script, draw, ink and letter pages for comics and graphic novels.",
+    "inTheTest": true
+  },
+  {
+    "id": "communication-studies",
+    "name": "Communication Studies",
+    "field": "ARTS",
+    "interestTypes": [
+      "S",
+      "E"
+    ],
+    "mathLevel": 1,
+    "testDescription": "Learning how people talk, listen and persuade",
+    "longerDescription": "Practice speeches and study how friends, teams and leaders get their message across.",
+    "inTheTest": true
+  },
+  {
+    "id": "creative-advertising",
+    "name": "Creative Advertising",
+    "field": "ARTS",
+    "interestTypes": [
+      "A",
+      "E"
+    ],
+    "mathLevel": 1,
+    "testDescription": "Dreaming up ad ideas, slogans and images",
+    "longerDescription": "Team up as a writer or artist to build a portfolio of ads for real or made-up brands.",
+    "inTheTest": true
+  },
+  {
+    "id": "dance",
+    "name": "Dance",
+    "field": "ARTS",
+    "interestTypes": [
+      "A",
+      "R"
+    ],
+    "mathLevel": 1,
+    "testDescription": "Training your body to perform and tell stories",
+    "longerDescription": "Practice ballet, modern and other styles, and create your own pieces for the stage.",
+    "inTheTest": true
+  },
+  {
+    "id": "digital-media",
+    "name": "Digital Media",
+    "field": "ARTS",
+    "interestTypes": [
+      "A",
+      "E"
+    ],
+    "mathLevel": 1,
+    "testDescription": "Making videos, websites and interactive projects",
+    "longerDescription": "Learn to shoot video, design web pages and edit sound for screens of every size.",
+    "inTheTest": true
+  },
+  {
+    "id": "ethnomusicology",
+    "name": "Ethnomusicology",
+    "field": "ARTS",
+    "interestTypes": [
+      "A",
+      "I"
+    ],
+    "mathLevel": 1,
+    "testDescription": "Exploring how songs and sounds live in cultures",
+    "longerDescription": "Learn to play and record music from many places, and ask what it means to people.",
+    "inTheTest": true
+  },
+  {
+    "id": "fashion-design",
+    "name": "Fashion Design",
+    "field": "ARTS",
+    "interestTypes": [
+      "A",
+      "R"
+    ],
+    "mathLevel": 1,
+    "testDescription": "Sketching, cutting and sewing new clothes",
+    "longerDescription": "Learn to draw outfits, make patterns and sew pieces that work on real bodies.",
+    "inTheTest": true
+  },
+  {
+    "id": "film-and-media-studies",
+    "name": "Film & Media Studies",
+    "field": "ARTS",
+    "interestTypes": [
+      "A",
+      "I"
+    ],
+    "mathLevel": 1,
+    "testDescription": "Taking apart movies and shows to see how they work",
+    "longerDescription": "Watch films closely to learn how camera shots, sound and story shape what we feel.",
+    "inTheTest": true
+  },
+  {
+    "id": "film-and-video-production",
+    "name": "Film & Video Production",
+    "field": "ARTS",
+    "interestTypes": [
+      "A",
+      "R"
+    ],
+    "mathLevel": 1,
+    "testDescription": "Shooting, directing and editing movies",
+    "longerDescription": "Make short films with a crew, taking turns on camera, lights, sound and editing.",
+    "inTheTest": true
+  },
+  {
+    "id": "game-art",
+    "name": "Game Art",
+    "field": "ARTS",
+    "interestTypes": [
+      "A",
+      "R"
+    ],
+    "mathLevel": 1,
+    "testDescription": "Drawing the worlds and characters players see",
+    "longerDescription": "Model characters, paint scenes and build 3D objects that work inside a video game.",
+    "inTheTest": true
+  },
+  {
+    "id": "graphic-design",
+    "name": "Graphic Design",
+    "field": "ARTS",
+    "interestTypes": [
+      "A",
+      "C"
+    ],
+    "mathLevel": 1,
+    "testDescription": "Combining type, color and images to share ideas",
+    "longerDescription": "Design logos, posters, book covers and app screens that are clear at a glance.",
+    "inTheTest": true
+  },
+  {
+    "id": "illustration",
+    "name": "Illustration",
+    "field": "ARTS",
+    "interestTypes": [
+      "A",
+      "R"
+    ],
+    "mathLevel": 1,
+    "testDescription": "Drawing pictures for books, ads and magazines",
+    "longerDescription": "Build your drawing and painting skills, then make images that help tell a story.",
+    "inTheTest": true
+  },
+  {
+    "id": "industrial-design",
+    "name": "Industrial Design",
+    "field": "ARTS",
+    "interestTypes": [
+      "A",
+      "R"
+    ],
+    "mathLevel": 1,
+    "testDescription": "Shaping products people use every day",
+    "longerDescription": "Sketch, model and test things like chairs, phones and tools until they work well.",
+    "inTheTest": true
+  },
+  {
+    "id": "interior-design",
+    "name": "Interior Design",
+    "field": "ARTS",
+    "interestTypes": [
+      "A",
+      "R"
+    ],
+    "mathLevel": 1,
+    "testDescription": "Planning rooms that look good and work well",
+    "longerDescription": "Choose layouts, lights, colors and chairs for homes, offices and hospitals.",
+    "inTheTest": true
+  },
+  {
+    "id": "jewelry-and-metalsmithing",
+    "name": "Jewelry & Metalsmithing",
+    "field": "ARTS",
+    "interestTypes": [
+      "R",
+      "A"
+    ],
+    "mathLevel": 1,
+    "testDescription": "Shaping silver, gold and stones by hand",
+    "longerDescription": "Learn to saw, solder, cast and polish metal to make rings, bowls and sculptures.",
+    "inTheTest": true
+  },
+  {
+    "id": "journalism",
+    "name": "Journalism",
+    "field": "ARTS",
+    "interestTypes": [
+      "A",
+      "I"
+    ],
+    "mathLevel": 1,
+    "testDescription": "Finding out what happened and telling the public",
+    "longerDescription": "Interview people, check facts and write or film news stories on a deadline.",
+    "inTheTest": true
+  },
+  {
+    "id": "landscape-architecture",
+    "name": "Landscape Architecture",
+    "field": "ARTS",
+    "interestTypes": [
+      "A",
+      "R"
+    ],
+    "mathLevel": 1,
+    "testDescription": "Designing parks, plazas and gardens",
+    "longerDescription": "Draw plans that use plants, paths and water to make outdoor places people enjoy.",
+    "inTheTest": true
+  },
+  {
+    "id": "media-studies",
+    "name": "Media Studies",
+    "field": "ARTS",
+    "interestTypes": [
+      "I",
+      "A"
+    ],
+    "mathLevel": 1,
+    "testDescription": "Asking how news, TV and apps shape our views",
+    "longerDescription": "Study who makes the news, shows and posts we see, and how they affect our beliefs.",
+    "inTheTest": true
+  },
+  {
+    "id": "music-general",
+    "name": "Music (General)",
+    "field": "ARTS",
+    "interestTypes": [
+      "A",
+      "S"
+    ],
+    "mathLevel": 1,
+    "testDescription": "Playing, reading and studying many styles",
+    "longerDescription": "Take lessons on an instrument or voice, and learn theory, history and ear training.",
+    "inTheTest": true
+  },
+  {
+    "id": "music-composition",
+    "name": "Music Composition",
+    "field": "ARTS",
+    "interestTypes": [
+      "A",
+      "I"
+    ],
+    "mathLevel": 1,
+    "testDescription": "Writing original pieces for bands, films and games",
+    "longerDescription": "Study harmony and rhythm, then write pieces and hear other students play them.",
+    "inTheTest": true
+  },
+  {
+    "id": "music-performance",
+    "name": "Music Performance",
+    "field": "ARTS",
+    "interestTypes": [
+      "A",
+      "E"
+    ],
+    "mathLevel": 1,
+    "testDescription": "Practicing an instrument or voice for the stage",
+    "longerDescription": "Work one on one with a teacher, rehearse in groups and play in front of an audience.",
+    "inTheTest": true
+  },
+  {
+    "id": "music-production-and-audio-engineering",
+    "name": "Music Production & Audio Engineering",
+    "field": "ARTS",
+    "interestTypes": [
+      "A",
+      "R"
+    ],
+    "mathLevel": 1,
+    "testDescription": "Recording, mixing and shaping songs",
+    "longerDescription": "Set up microphones, run a studio and mix tracks until every part can be heard.",
+    "inTheTest": true
+  },
+  {
+    "id": "musical-theatre",
+    "name": "Musical Theatre",
+    "field": "ARTS",
+    "interestTypes": [
+      "A",
+      "E"
+    ],
+    "mathLevel": 1,
+    "testDescription": "Singing, dancing and acting in one show",
+    "longerDescription": "Train your voice, take dance and acting classes and try out for campus shows.",
+    "inTheTest": true
+  },
+  {
+    "id": "photography",
+    "name": "Photography",
+    "field": "ARTS",
+    "interestTypes": [
+      "A",
+      "R"
+    ],
+    "mathLevel": 1,
+    "testDescription": "Using light and a camera to tell a story",
+    "longerDescription": "Learn to light a scene, edit images and print a set of photos for a show.",
+    "inTheTest": true
+  },
+  {
+    "id": "public-relations",
+    "name": "Public Relations",
+    "field": "ARTS",
+    "interestTypes": [
+      "E",
+      "A"
+    ],
+    "mathLevel": 1,
+    "testDescription": "Helping groups earn trust and handle bad news",
+    "longerDescription": "Write press releases, plan events and learn what to say when things go wrong.",
+    "inTheTest": true
+  },
+  {
+    "id": "screenwriting",
+    "name": "Screenwriting",
+    "field": "ARTS",
+    "interestTypes": [
+      "A",
+      "I"
+    ],
+    "mathLevel": 1,
+    "testDescription": "Writing scripts for movies and TV shows",
+    "longerDescription": "Learn to build a plot, write sharp dialogue and revise a script many times.",
+    "inTheTest": true
+  },
+  {
+    "id": "studio-art",
+    "name": "Studio Art",
+    "field": "ARTS",
+    "interestTypes": [
+      "A",
+      "R"
+    ],
+    "mathLevel": 1,
+    "testDescription": "Painting, drawing and sculpting your own work",
+    "longerDescription": "Try many materials, from clay to oil paint, and talk about your work with others.",
+    "inTheTest": true
+  },
+  {
+    "id": "theatre-arts",
+    "name": "Theatre Arts",
+    "field": "ARTS",
+    "interestTypes": [
+      "A",
+      "S"
+    ],
+    "mathLevel": 1,
+    "testDescription": "Acting, directing and putting on plays",
+    "longerDescription": "Rehearse scenes, study plays and work backstage on live shows.",
+    "inTheTest": true
+  },
+  {
+    "id": "theatre-design-and-technology",
+    "name": "Theatre Design & Technology",
+    "field": "ARTS",
+    "interestTypes": [
+      "R",
+      "A"
+    ],
+    "mathLevel": 1,
+    "testDescription": "Building sets, lights, sound and costumes",
+    "longerDescription": "Learn to draw a set, hang lights and run sound for a live audience.",
+    "inTheTest": true
+  },
+  {
+    "id": "toy-design",
+    "name": "Toy Design",
+    "field": "ARTS",
+    "interestTypes": [
+      "A",
+      "R"
+    ],
+    "mathLevel": 1,
+    "testDescription": "Inventing playthings and games for children",
+    "longerDescription": "Sketch ideas, build models and watch children play with them to see what’s fun.",
+    "inTheTest": true
+  },
+  {
+    "id": "user-experience-ux-design",
+    "name": "User Experience (UX) Design",
+    "field": "ARTS",
+    "interestTypes": [
+      "A",
+      "I"
+    ],
+    "mathLevel": 1,
+    "testDescription": "Making apps and websites simple to use",
+    "longerDescription": "Interview people, sketch screens and test them to see where users get stuck.",
+    "inTheTest": true
+  },
+  {
+    "id": "visual-effects",
+    "name": "Visual Effects",
+    "field": "ARTS",
+    "interestTypes": [
+      "A",
+      "R"
+    ],
+    "mathLevel": 1,
+    "testDescription": "Adding dragons, storms and explosions to film",
+    "longerDescription": "Use software to build creatures and scenes, then blend them with real video.",
+    "inTheTest": true
+  },
+  {
+    "id": "accounting",
+    "name": "Accounting",
+    "field": "BUS",
+    "interestTypes": [
+      "C",
+      "E"
+    ],
+    "mathLevel": 2,
+    "testDescription": "Keeping track of where money comes from and goes",
+    "longerDescription": "Learn to record sales, prepare taxes and check that a company’s books are correct.",
+    "inTheTest": true
+  },
+  {
+    "id": "business-administration",
+    "name": "Business Administration",
+    "field": "BUS",
+    "interestTypes": [
+      "E",
+      "C"
+    ],
+    "mathLevel": 2,
+    "testDescription": "Learning how each part of a company works",
+    "longerDescription": "Take classes in money, marketing, law and leadership to see how a company runs.",
+    "inTheTest": true
+  },
+  {
+    "id": "business-analytics",
+    "name": "Business Analytics",
+    "field": "BUS",
+    "interestTypes": [
+      "C",
+      "I"
+    ],
+    "mathLevel": 2,
+    "testDescription": "Using data to help companies decide what to do",
+    "longerDescription": "Learn to find patterns in sales numbers and show them in charts managers can use.",
+    "inTheTest": true
+  },
+  {
+    "id": "business-economics",
+    "name": "Business Economics",
+    "field": "BUS",
+    "interestTypes": [
+      "I",
+      "E"
+    ],
+    "mathLevel": 2,
+    "testDescription": "Studying prices, costs and competition",
+    "longerDescription": "Use math to see how prices, wages and interest rates affect what a company does.",
+    "inTheTest": true
+  },
+  {
+    "id": "culinary-arts",
+    "name": "Culinary Arts",
+    "field": "BUS",
+    "interestTypes": [
+      "R",
+      "E"
+    ],
+    "mathLevel": 1,
+    "testDescription": "Cooking professionally and running a kitchen",
+    "longerDescription": "Practice knife skills, sauces and baking, and learn to plan a menu and control costs.",
+    "inTheTest": true
+  },
+  {
+    "id": "entrepreneurship",
+    "name": "Entrepreneurship",
+    "field": "BUS",
+    "interestTypes": [
+      "E",
+      "A"
+    ],
+    "mathLevel": 2,
+    "testDescription": "Turning an idea into a new company",
+    "longerDescription": "Test an idea with customers, write a plan and learn how to raise money for it.",
+    "inTheTest": true
+  },
+  {
+    "id": "esports-management",
+    "name": "Esports Management",
+    "field": "BUS",
+    "interestTypes": [
+      "E",
+      "C"
+    ],
+    "mathLevel": 1,
+    "testDescription": "Running video game teams, leagues and events",
+    "longerDescription": "Plan tournaments, find sponsors and learn how pro teams and live streams make money.",
+    "inTheTest": true
+  },
+  {
+    "id": "fashion-merchandising",
+    "name": "Fashion Merchandising",
+    "field": "BUS",
+    "interestTypes": [
+      "E",
+      "A"
+    ],
+    "mathLevel": 1,
+    "testDescription": "Choosing, pricing and selling clothes",
+    "longerDescription": "Learn to spot trends, plan what a store will stock and set up displays that sell.",
+    "inTheTest": true
+  },
+  {
+    "id": "finance",
+    "name": "Finance",
+    "field": "BUS",
+    "interestTypes": [
+      "E",
+      "C"
+    ],
+    "mathLevel": 2,
+    "testDescription": "Deciding how to invest, borrow and grow money",
+    "longerDescription": "Study stocks, bonds and loans to judge which choices are worth the risk.",
+    "inTheTest": true
+  },
+  {
+    "id": "financial-planning",
+    "name": "Financial Planning",
+    "field": "BUS",
+    "interestTypes": [
+      "E",
+      "S"
+    ],
+    "mathLevel": 2,
+    "testDescription": "Helping people save, invest and retire",
+    "longerDescription": "Learn to build a budget, plan for retirement and explain taxes to clients.",
+    "inTheTest": true
+  },
+  {
+    "id": "hospitality-and-tourism-management",
+    "name": "Hospitality & Tourism Management",
+    "field": "BUS",
+    "interestTypes": [
+      "E",
+      "S"
+    ],
+    "mathLevel": 1,
+    "testDescription": "Running hotels, restaurants and trips for guests",
+    "longerDescription": "Learn to manage a front desk, plan events and keep guests happy when things go wrong.",
+    "inTheTest": true
+  },
+  {
+    "id": "human-resource-management",
+    "name": "Human Resource Management",
+    "field": "BUS",
+    "interestTypes": [
+      "E",
+      "C"
+    ],
+    "mathLevel": 2,
+    "testDescription": "Hiring, training and supporting a company’s staff",
+    "longerDescription": "Learn to interview fairly, set pay and settle problems between coworkers.",
+    "inTheTest": true
+  },
+  {
+    "id": "international-business",
+    "name": "International Business",
+    "field": "BUS",
+    "interestTypes": [
+      "E",
+      "S"
+    ],
+    "mathLevel": 2,
+    "testDescription": "Buying, selling and working across borders",
+    "longerDescription": "Study trade rules, money and customs in other countries, often with a new language.",
+    "inTheTest": true
+  },
+  {
+    "id": "marketing",
+    "name": "Marketing",
+    "field": "BUS",
+    "interestTypes": [
+      "E",
+      "C"
+    ],
+    "mathLevel": 2,
+    "testDescription": "Learning what people want and how to reach them",
+    "longerDescription": "Survey customers, study how they shop and plan how to price and promote a product.",
+    "inTheTest": true
+  },
+  {
+    "id": "music-business",
+    "name": "Music Business",
+    "field": "BUS",
+    "interestTypes": [
+      "E",
+      "A"
+    ],
+    "mathLevel": 1,
+    "testDescription": "Managing artists, concerts and record deals",
+    "longerDescription": "Learn how songs earn money, how tours are booked and what goes in a contract.",
+    "inTheTest": true
+  },
+  {
+    "id": "nonprofit-management",
+    "name": "Nonprofit Management",
+    "field": "BUS",
+    "interestTypes": [
+      "E",
+      "S"
+    ],
+    "mathLevel": 1,
+    "testDescription": "Running groups that put a cause before profit",
+    "longerDescription": "Learn to raise money, write grants and lead volunteers for a food bank or shelter.",
+    "inTheTest": true
+  },
+  {
+    "id": "operations-management",
+    "name": "Operations Management",
+    "field": "BUS",
+    "interestTypes": [
+      "C",
+      "E"
+    ],
+    "mathLevel": 2,
+    "testDescription": "Making daily work faster and smoother",
+    "longerDescription": "Study how factories, hospitals and stores cut waiting, waste and mistakes.",
+    "inTheTest": true
+  },
+  {
+    "id": "organizational-leadership",
+    "name": "Organizational Leadership",
+    "field": "BUS",
+    "interestTypes": [
+      "E",
+      "S"
+    ],
+    "mathLevel": 1,
+    "testDescription": "Learning to guide teams through change",
+    "longerDescription": "Study what drives people, then practice running meetings and settling fights at work.",
+    "inTheTest": true
+  },
+  {
+    "id": "parks-and-recreation-management",
+    "name": "Parks & Recreation Management",
+    "field": "BUS",
+    "interestTypes": [
+      "E",
+      "S"
+    ],
+    "mathLevel": 1,
+    "testDescription": "Running city pools, camps and community programs",
+    "longerDescription": "Learn to plan sports leagues, hire staff and keep trails and playgrounds open.",
+    "inTheTest": true
+  },
+  {
+    "id": "professional-golf-management",
+    "name": "Professional Golf Management",
+    "field": "BUS",
+    "interestTypes": [
+      "E",
+      "S"
+    ],
+    "mathLevel": 1,
+    "testDescription": "Teaching the game and running a course",
+    "longerDescription": "Practice your swing, learn to give lessons and see how a pro shop makes money.",
+    "inTheTest": true
+  },
+  {
+    "id": "professional-sales",
+    "name": "Professional Sales",
+    "field": "BUS",
+    "interestTypes": [
+      "E",
+      "S"
+    ],
+    "mathLevel": 1,
+    "testDescription": "Listening to buyers and closing deals",
+    "longerDescription": "Practice sales calls, learn to handle a no and find out what a customer really needs.",
+    "inTheTest": true
+  },
+  {
+    "id": "project-management",
+    "name": "Project Management",
+    "field": "BUS",
+    "interestTypes": [
+      "E",
+      "C"
+    ],
+    "mathLevel": 2,
+    "testDescription": "Keeping big jobs on time and on budget",
+    "longerDescription": "Break a big job into steps, assign the work and plan for what could go wrong.",
+    "inTheTest": true
+  },
+  {
+    "id": "real-estate",
+    "name": "Real Estate",
+    "field": "BUS",
+    "interestTypes": [
+      "E",
+      "C"
+    ],
+    "mathLevel": 2,
+    "testDescription": "Buying, selling and managing land and buildings",
+    "longerDescription": "Learn how homes and offices are priced, paid for, rented out and built.",
+    "inTheTest": true
+  },
+  {
+    "id": "risk-management-and-insurance",
+    "name": "Risk Management & Insurance",
+    "field": "BUS",
+    "interestTypes": [
+      "C",
+      "E"
+    ],
+    "mathLevel": 2,
+    "testDescription": "Planning for fires, floods and other losses",
+    "longerDescription": "Use data to judge what could go wrong and decide what a policy should cover and cost.",
+    "inTheTest": true
+  },
+  {
+    "id": "sport-management",
+    "name": "Sport Management",
+    "field": "BUS",
+    "interestTypes": [
+      "E",
+      "C"
+    ],
+    "mathLevel": 1,
+    "testDescription": "Running teams, stadiums and game days",
+    "longerDescription": "Learn how teams sell tickets, sign sponsors and get a stadium ready for fans.",
+    "inTheTest": true
+  },
+  {
+    "id": "supply-chain-management",
+    "name": "Supply Chain Management",
+    "field": "BUS",
+    "interestTypes": [
+      "C",
+      "E"
+    ],
+    "mathLevel": 2,
+    "testDescription": "Getting goods from factories to your door",
+    "longerDescription": "Track parts, trucks, ships and warehouses so products arrive on time.",
+    "inTheTest": true
+  },
+  {
+    "id": "theme-park-and-attraction-management",
+    "name": "Theme Park & Attraction Management",
+    "field": "BUS",
+    "interestTypes": [
+      "E",
+      "C"
+    ],
+    "mathLevel": 1,
+    "testDescription": "Running rides, shows and guest services",
+    "longerDescription": "Learn how parks move crowds, check rides and plan food, staff and events.",
+    "inTheTest": true
+  },
+  {
+    "id": "art-education",
+    "name": "Art Education",
+    "field": "EDU",
+    "interestTypes": [
+      "S",
+      "A"
+    ],
+    "mathLevel": 1,
+    "testDescription": "Teaching drawing, painting and sculpture",
+    "longerDescription": "Make your own art, plan lessons and practice teaching students of different ages.",
+    "inTheTest": true
+  },
+  {
+    "id": "child-life",
+    "name": "Child Life",
+    "field": "EDU",
+    "interestTypes": [
+      "S",
+      "A"
+    ],
+    "mathLevel": 1,
+    "testDescription": "Helping children cope with hospital stays",
+    "longerDescription": "Use play and simple words to prepare children for surgery, shots and long stays.",
+    "inTheTest": true
+  },
+  {
+    "id": "criminal-justice",
+    "name": "Criminal Justice",
+    "field": "EDU",
+    "interestTypes": [
+      "S",
+      "E"
+    ],
+    "mathLevel": 1,
+    "testDescription": "Learning how police, courts and prisons work",
+    "longerDescription": "Follow a case from arrest to sentence, and study how well the system treats people.",
+    "inTheTest": true
+  },
+  {
+    "id": "early-childhood-education",
+    "name": "Early Childhood Education",
+    "field": "EDU",
+    "interestTypes": [
+      "S",
+      "A"
+    ],
+    "mathLevel": 1,
+    "testDescription": "Teaching babies, toddlers and preschoolers",
+    "longerDescription": "Learn how play builds language and social skills, and practice in a real classroom.",
+    "inTheTest": true
+  },
+  {
+    "id": "education-general",
+    "name": "Education (General)",
+    "field": "EDU",
+    "interestTypes": [
+      "S",
+      "I"
+    ],
+    "mathLevel": 1,
+    "testDescription": "Studying how people learn and how teaching works",
+    "longerDescription": "Study how children learn, how classrooms are run and what makes a lesson work.",
+    "inTheTest": true
+  },
+  {
+    "id": "elementary-education",
+    "name": "Elementary Education",
+    "field": "EDU",
+    "interestTypes": [
+      "S",
+      "A"
+    ],
+    "mathLevel": 1,
+    "testDescription": "Teaching children to read, write and do math",
+    "longerDescription": "Plan lessons in reading, math and science, then student-teach in a classroom.",
+    "inTheTest": true
+  },
+  {
+    "id": "emergency-management",
+    "name": "Emergency Management",
+    "field": "EDU",
+    "interestTypes": [
+      "E",
+      "C"
+    ],
+    "mathLevel": 1,
+    "testDescription": "Planning for hurricanes, fires and other disasters",
+    "longerDescription": "Write disaster plans, run practice drills and learn how rescue teams work.",
+    "inTheTest": true
+  },
+  {
+    "id": "fire-science",
+    "name": "Fire Science",
+    "field": "EDU",
+    "interestTypes": [
+      "R",
+      "E"
+    ],
+    "mathLevel": 1,
+    "testDescription": "Learning how blazes start, spread and are stopped",
+    "longerDescription": "Study how buildings burn, how sprinklers work and how to lead a firefighting crew.",
+    "inTheTest": true
+  },
+  {
+    "id": "homeland-security",
+    "name": "Homeland Security",
+    "field": "EDU",
+    "interestTypes": [
+      "E",
+      "C"
+    ],
+    "mathLevel": 1,
+    "testDescription": "Guarding borders, airports and computer networks",
+    "longerDescription": "Study terrorism, storms and cyber threats, and how agencies work together.",
+    "inTheTest": true
+  },
+  {
+    "id": "human-services",
+    "name": "Human Services",
+    "field": "EDU",
+    "interestTypes": [
+      "S",
+      "C"
+    ],
+    "mathLevel": 1,
+    "testDescription": "Connecting people with food, housing and care",
+    "longerDescription": "Learn to interview clients, find local help and support families in a crisis.",
+    "inTheTest": true
+  },
+  {
+    "id": "instructional-design",
+    "name": "Instructional Design",
+    "field": "EDU",
+    "interestTypes": [
+      "S",
+      "I"
+    ],
+    "mathLevel": 1,
+    "testDescription": "Creating online courses and training",
+    "longerDescription": "Turn hard topics into clear lessons with video, practice and quizzes, then test them.",
+    "inTheTest": true
+  },
+  {
+    "id": "intelligence-studies",
+    "name": "Intelligence Studies",
+    "field": "EDU",
+    "interestTypes": [
+      "I",
+      "C"
+    ],
+    "mathLevel": 1,
+    "testDescription": "Piecing together clues about security threats",
+    "longerDescription": "Practice judging sources, spotting patterns and writing short reports for leaders.",
+    "inTheTest": true
+  },
+  {
+    "id": "library-and-information-science",
+    "name": "Library & Information Science",
+    "field": "EDU",
+    "interestTypes": [
+      "C",
+      "S"
+    ],
+    "mathLevel": 1,
+    "testDescription": "Helping people find books, data and answers",
+    "longerDescription": "Learn to organize collections, run programs and teach people to judge what they read.",
+    "inTheTest": true
+  },
+  {
+    "id": "middle-school-education",
+    "name": "Middle School Education",
+    "field": "EDU",
+    "interestTypes": [
+      "S",
+      "I"
+    ],
+    "mathLevel": 1,
+    "testDescription": "Teaching students as they become teenagers",
+    "longerDescription": "Learn how students change at this age, and plan lessons in one or more subjects.",
+    "inTheTest": true
+  },
+  {
+    "id": "music-education",
+    "name": "Music Education",
+    "field": "EDU",
+    "interestTypes": [
+      "S",
+      "A"
+    ],
+    "mathLevel": 1,
+    "testDescription": "Leading student bands, choirs and lessons",
+    "longerDescription": "Learn to play several instruments, conduct a group and plan lessons.",
+    "inTheTest": true
+  },
+  {
+    "id": "paralegal-studies",
+    "name": "Paralegal Studies",
+    "field": "EDU",
+    "interestTypes": [
+      "C",
+      "I"
+    ],
+    "mathLevel": 1,
+    "testDescription": "Helping lawyers get ready for cases",
+    "longerDescription": "Learn to research laws, organize evidence and draft contracts and court papers.",
+    "inTheTest": true
+  },
+  {
+    "id": "physical-and-health-education",
+    "name": "Physical & Health Education",
+    "field": "EDU",
+    "interestTypes": [
+      "S",
+      "R"
+    ],
+    "mathLevel": 1,
+    "testDescription": "Teaching sports, fitness and good habits",
+    "longerDescription": "Learn how bodies move, then plan games and lessons for students of all abilities.",
+    "inTheTest": true
+  },
+  {
+    "id": "public-administration",
+    "name": "Public Administration",
+    "field": "EDU",
+    "interestTypes": [
+      "E",
+      "C"
+    ],
+    "mathLevel": 1,
+    "testDescription": "Running city, state and federal programs",
+    "longerDescription": "Learn how governments plan budgets, hire staff and run services like water and buses.",
+    "inTheTest": true
+  },
+  {
+    "id": "secondary-education",
+    "name": "Secondary Education",
+    "field": "EDU",
+    "interestTypes": [
+      "S",
+      "I"
+    ],
+    "mathLevel": 1,
+    "testDescription": "Teaching one subject to teenagers",
+    "longerDescription": "Study a subject such as history or math, then student-teach in a high school.",
+    "inTheTest": true
+  },
+  {
+    "id": "social-work",
+    "name": "Social Work",
+    "field": "EDU",
+    "interestTypes": [
+      "S",
+      "E"
+    ],
+    "mathLevel": 1,
+    "testDescription": "Helping people through crisis and hard times",
+    "longerDescription": "Learn to listen, find housing or care and speak up for clients who need help.",
+    "inTheTest": true
+  },
+  {
+    "id": "special-education",
+    "name": "Special Education",
+    "field": "EDU",
+    "interestTypes": [
+      "S",
+      "I"
+    ],
+    "mathLevel": 1,
+    "testDescription": "Teaching students with disabilities",
+    "longerDescription": "Learn to write learning plans, adapt lessons and use tools like picture boards.",
+    "inTheTest": true
+  },
+  {
+    "id": "teaching-english-to-speakers-of-other-languages-tesol",
+    "name": "Teaching English to Speakers of Other Languages (TESOL)",
+    "field": "EDU",
+    "interestTypes": [
+      "S",
+      "A"
+    ],
+    "mathLevel": 1,
+    "testDescription": "Helping people learn a new language",
+    "longerDescription": "Study how people pick up a language, then practice teaching grammar and speech.",
+    "inTheTest": true
+  },
+  {
+    "id": "youth-development",
+    "name": "Youth Development",
+    "field": "EDU",
+    "interestTypes": [
+      "S",
+      "E"
+    ],
+    "mathLevel": 1,
+    "testDescription": "Leading camps, clubs and mentoring programs",
+    "longerDescription": "Learn how teenagers grow, and plan after-school activities that build their skills.",
+    "inTheTest": true
+  },
+  {
+    "id": "aerospace-engineering",
+    "name": "Aerospace Engineering",
+    "field": "ENG",
+    "interestTypes": [
+      "I",
+      "R"
+    ],
+    "mathLevel": 3,
+    "testDescription": "Designing planes, rockets and satellites",
+    "longerDescription": "Test wings in wind tunnels and use physics to work out how craft fly and land.",
+    "inTheTest": true
+  },
+  {
+    "id": "agricultural-and-biological-engineering",
+    "name": "Agricultural & Biological Engineering",
+    "field": "ENG",
+    "interestTypes": [
+      "R",
+      "I"
+    ],
+    "mathLevel": 3,
+    "testDescription": "Building better farm machines and water systems",
+    "longerDescription": "Design tractors, drones and irrigation that help grow food with less water and fuel.",
+    "inTheTest": true
+  },
+  {
+    "id": "architectural-engineering",
+    "name": "Architectural Engineering",
+    "field": "ENG",
+    "interestTypes": [
+      "R",
+      "I"
+    ],
+    "mathLevel": 3,
+    "testDescription": "Making buildings strong, warm and well lit",
+    "longerDescription": "Design the beams, heating, wiring and lighting that make a building work.",
+    "inTheTest": true
+  },
+  {
+    "id": "automotive-engineering-technology",
+    "name": "Automotive Engineering Technology",
+    "field": "ENG",
+    "interestTypes": [
+      "R",
+      "I"
+    ],
+    "mathLevel": 2,
+    "testDescription": "Testing engines, brakes and electric cars",
+    "longerDescription": "Take vehicles apart in the lab, then measure and improve how they run.",
+    "inTheTest": true
+  },
+  {
+    "id": "aviation-professional-pilot",
+    "name": "Aviation (Professional Pilot)",
+    "field": "ENG",
+    "interestTypes": [
+      "R",
+      "C"
+    ],
+    "mathLevel": 1,
+    "testDescription": "Learning to fly planes for a living",
+    "longerDescription": "Train in simulators and real planes, and study weather, navigation and flight rules.",
+    "inTheTest": true
+  },
+  {
+    "id": "aviation-management",
+    "name": "Aviation Management",
+    "field": "ENG",
+    "interestTypes": [
+      "E",
+      "C"
+    ],
+    "mathLevel": 1,
+    "testDescription": "Running airports and airlines",
+    "longerDescription": "Learn how airlines plan routes, set schedules and follow safety rules.",
+    "inTheTest": true
+  },
+  {
+    "id": "biomedical-engineering",
+    "name": "Biomedical Engineering",
+    "field": "ENG",
+    "interestTypes": [
+      "I",
+      "R"
+    ],
+    "mathLevel": 3,
+    "testDescription": "Creating medical devices like artificial hearts",
+    "longerDescription": "Combine biology and design to build tools such as implants, sensors and scanners.",
+    "inTheTest": true
+  },
+  {
+    "id": "chemical-engineering",
+    "name": "Chemical Engineering",
+    "field": "ENG",
+    "interestTypes": [
+      "R",
+      "I"
+    ],
+    "mathLevel": 3,
+    "testDescription": "Turning raw materials into useful products",
+    "longerDescription": "Design the tanks, pipes and steps that make fuel, plastic, medicine and food in bulk.",
+    "inTheTest": true
+  },
+  {
+    "id": "civil-engineering",
+    "name": "Civil Engineering",
+    "field": "ENG",
+    "interestTypes": [
+      "R",
+      "I"
+    ],
+    "mathLevel": 3,
+    "testDescription": "Designing bridges, roads and water systems",
+    "longerDescription": "Work out how much weight a bridge can hold and how a city gets clean water.",
+    "inTheTest": true
+  },
+  {
+    "id": "computer-engineering",
+    "name": "Computer Engineering",
+    "field": "ENG",
+    "interestTypes": [
+      "R",
+      "I"
+    ],
+    "mathLevel": 3,
+    "testDescription": "Designing chips and the devices they run",
+    "longerDescription": "Build circuits, then write the code that makes phones, cars and robots respond.",
+    "inTheTest": true
+  },
+  {
+    "id": "construction-management",
+    "name": "Construction Management",
+    "field": "ENG",
+    "interestTypes": [
+      "E",
+      "R"
+    ],
+    "mathLevel": 2,
+    "testDescription": "Leading crews as they build",
+    "longerDescription": "Read blueprints, estimate costs and schedule crews so a building is done on time.",
+    "inTheTest": true
+  },
+  {
+    "id": "electrical-engineering",
+    "name": "Electrical Engineering",
+    "field": "ENG",
+    "interestTypes": [
+      "R",
+      "I"
+    ],
+    "mathLevel": 3,
+    "testDescription": "Designing circuits, chips and power grids",
+    "longerDescription": "Use math and physics to design things like phones, motors and solar power systems.",
+    "inTheTest": true
+  },
+  {
+    "id": "electrical-engineering-technology",
+    "name": "Electrical Engineering Technology",
+    "field": "ENG",
+    "interestTypes": [
+      "R",
+      "I"
+    ],
+    "mathLevel": 2,
+    "testDescription": "Building, wiring and testing circuits",
+    "longerDescription": "Spend lab time wiring boards, fixing faults and programming machine controls.",
+    "inTheTest": true
+  },
+  {
+    "id": "energy-engineering",
+    "name": "Energy Engineering",
+    "field": "ENG",
+    "interestTypes": [
+      "R",
+      "I"
+    ],
+    "mathLevel": 3,
+    "testDescription": "Designing wind, solar and battery systems",
+    "longerDescription": "Work out how to make, store and save power for homes, factories and cities.",
+    "inTheTest": true
+  },
+  {
+    "id": "engineering-general",
+    "name": "Engineering (General)",
+    "field": "ENG",
+    "interestTypes": [
+      "R",
+      "I"
+    ],
+    "mathLevel": 3,
+    "testDescription": "Solving problems with math, science and design",
+    "longerDescription": "Learn the basics of machines, circuits and structures before you focus on one.",
+    "inTheTest": true
+  },
+  {
+    "id": "engineering-management",
+    "name": "Engineering Management",
+    "field": "ENG",
+    "interestTypes": [
+      "E",
+      "I"
+    ],
+    "mathLevel": 3,
+    "testDescription": "Leading technical teams and projects",
+    "longerDescription": "Take math and design classes, then learn to plan budgets, people and schedules.",
+    "inTheTest": true
+  },
+  {
+    "id": "engineering-physics",
+    "name": "Engineering Physics",
+    "field": "ENG",
+    "interestTypes": [
+      "I",
+      "R"
+    ],
+    "mathLevel": 3,
+    "testDescription": "Turning new science into working technology",
+    "longerDescription": "Study light, atoms and electricity, then use them to design sensors and lasers.",
+    "inTheTest": true
+  },
+  {
+    "id": "environmental-engineering",
+    "name": "Environmental Engineering",
+    "field": "ENG",
+    "interestTypes": [
+      "I",
+      "R"
+    ],
+    "mathLevel": 3,
+    "testDescription": "Cleaning up water, air and waste",
+    "longerDescription": "Design systems that treat sewage, filter smoke and make dirty water fit to drink.",
+    "inTheTest": true
+  },
+  {
+    "id": "industrial-and-systems-engineering",
+    "name": "Industrial & Systems Engineering",
+    "field": "ENG",
+    "interestTypes": [
+      "I",
+      "C"
+    ],
+    "mathLevel": 3,
+    "testDescription": "Making factories and hospitals run smoothly",
+    "longerDescription": "Time each step, study the data and redesign the work to cut waste and mistakes.",
+    "inTheTest": true
+  },
+  {
+    "id": "manufacturing-engineering",
+    "name": "Manufacturing Engineering",
+    "field": "ENG",
+    "interestTypes": [
+      "R",
+      "I"
+    ],
+    "mathLevel": 3,
+    "testDescription": "Planning how products get made",
+    "longerDescription": "Design assembly lines, program robots and choose machines to shape metal and plastic.",
+    "inTheTest": true
+  },
+  {
+    "id": "materials-science-and-engineering",
+    "name": "Materials Science & Engineering",
+    "field": "ENG",
+    "interestTypes": [
+      "I",
+      "R"
+    ],
+    "mathLevel": 3,
+    "testDescription": "Inventing stronger, lighter metals and plastics",
+    "longerDescription": "Heat, stretch and break samples to learn why they fail, then design better ones.",
+    "inTheTest": true
+  },
+  {
+    "id": "mechanical-engineering",
+    "name": "Mechanical Engineering",
+    "field": "ENG",
+    "interestTypes": [
+      "R",
+      "I"
+    ],
+    "mathLevel": 3,
+    "testDescription": "Designing engines, robots and other machines",
+    "longerDescription": "Use physics and computer models to design moving parts, then build and test them.",
+    "inTheTest": true
+  },
+  {
+    "id": "mechanical-engineering-technology",
+    "name": "Mechanical Engineering Technology",
+    "field": "ENG",
+    "interestTypes": [
+      "R",
+      "I"
+    ],
+    "mathLevel": 2,
+    "testDescription": "Building and testing machines hands-on",
+    "longerDescription": "Learn to cut metal, run computer-guided tools and test how parts hold up.",
+    "inTheTest": true
+  },
+  {
+    "id": "mining-engineering",
+    "name": "Mining Engineering",
+    "field": "ENG",
+    "interestTypes": [
+      "R",
+      "I"
+    ],
+    "mathLevel": 3,
+    "testDescription": "Planning how to dig up metals and minerals",
+    "longerDescription": "Map what’s underground, design tunnels and learn to protect workers and land.",
+    "inTheTest": true
+  },
+  {
+    "id": "motorsport-engineering",
+    "name": "Motorsport Engineering",
+    "field": "ENG",
+    "interestTypes": [
+      "R",
+      "I"
+    ],
+    "mathLevel": 3,
+    "testDescription": "Making race cars faster and safer",
+    "longerDescription": "Build and tune a car with a team, using track data to find lost seconds.",
+    "inTheTest": true
+  },
+  {
+    "id": "naval-architecture-and-marine-engineering",
+    "name": "Naval Architecture & Marine Engineering",
+    "field": "ENG",
+    "interestTypes": [
+      "R",
+      "I"
+    ],
+    "mathLevel": 3,
+    "testDescription": "Designing ships and submarines",
+    "longerDescription": "Test hull shapes in water tanks and design engines that can run for weeks at sea.",
+    "inTheTest": true
+  },
+  {
+    "id": "nuclear-engineering",
+    "name": "Nuclear Engineering",
+    "field": "ENG",
+    "interestTypes": [
+      "I",
+      "R"
+    ],
+    "mathLevel": 3,
+    "testDescription": "Using the energy inside atoms",
+    "longerDescription": "Study how reactors make power and how radiation is used to treat cancer.",
+    "inTheTest": true
+  },
+  {
+    "id": "occupational-safety-and-health",
+    "name": "Occupational Safety & Health",
+    "field": "ENG",
+    "interestTypes": [
+      "I",
+      "C"
+    ],
+    "mathLevel": 2,
+    "testDescription": "Preventing injuries on the job",
+    "longerDescription": "Inspect worksites, test air and noise and train workers to avoid falls and chemicals.",
+    "inTheTest": true
+  },
+  {
+    "id": "optical-engineering",
+    "name": "Optical Engineering",
+    "field": "ENG",
+    "interestTypes": [
+      "I",
+      "R"
+    ],
+    "mathLevel": 3,
+    "testDescription": "Designing lasers, lenses and cameras",
+    "longerDescription": "Use the physics of light to build telescopes, eye scanners and internet cables.",
+    "inTheTest": true
+  },
+  {
+    "id": "packaging-science",
+    "name": "Packaging Science",
+    "field": "ENG",
+    "interestTypes": [
+      "R",
+      "I"
+    ],
+    "mathLevel": 2,
+    "testDescription": "Creating boxes, bottles and wrappers",
+    "longerDescription": "Drop, crush and chill packages to see what protects food, medicine and phones.",
+    "inTheTest": true
+  },
+  {
+    "id": "petroleum-engineering",
+    "name": "Petroleum Engineering",
+    "field": "ENG",
+    "interestTypes": [
+      "R",
+      "I"
+    ],
+    "mathLevel": 3,
+    "testDescription": "Getting oil and gas out of the ground",
+    "longerDescription": "Study rock layers, plan wells and learn to prevent spills and blowouts.",
+    "inTheTest": true
+  },
+  {
+    "id": "robotics-engineering",
+    "name": "Robotics Engineering",
+    "field": "ENG",
+    "interestTypes": [
+      "R",
+      "I"
+    ],
+    "mathLevel": 3,
+    "testDescription": "Building machines that sense, move and decide",
+    "longerDescription": "Combine motors, sensors and code to make a robot that can do a job on its own.",
+    "inTheTest": true
+  },
+  {
+    "id": "surveying-and-geomatics",
+    "name": "Surveying & Geomatics",
+    "field": "ENG",
+    "interestTypes": [
+      "C",
+      "R"
+    ],
+    "mathLevel": 2,
+    "testDescription": "Measuring land and making exact maps",
+    "longerDescription": "Use drones, lasers and satellite signals to mark property lines and guide builders.",
+    "inTheTest": true
+  },
+  {
+    "id": "art-therapy",
+    "name": "Art Therapy",
+    "field": "HLTH",
+    "interestTypes": [
+      "S",
+      "A"
+    ],
+    "mathLevel": 1,
+    "testDescription": "Using painting and drawing to support healing",
+    "longerDescription": "Study psychology and studio art, and learn how making things can help people in pain.",
+    "inTheTest": true
+  },
+  {
+    "id": "biomedical-sciences",
+    "name": "Biomedical Sciences",
+    "field": "HLTH",
+    "interestTypes": [
+      "I",
+      "R"
+    ],
+    "mathLevel": 2,
+    "testDescription": "Studying how the body works and gets sick",
+    "longerDescription": "Take lab classes in cells, genes and disease, often before medical school.",
+    "inTheTest": true
+  },
+  {
+    "id": "cardiovascular-technology",
+    "name": "Cardiovascular Technology",
+    "field": "HLTH",
+    "interestTypes": [
+      "R",
+      "I"
+    ],
+    "mathLevel": 1,
+    "testDescription": "Testing and scanning the heart",
+    "longerDescription": "Learn to run heart scans, read rhythms and help doctors during procedures.",
+    "inTheTest": true
+  },
+  {
+    "id": "communication-sciences-and-disorders",
+    "name": "Communication Sciences & Disorders",
+    "field": "HLTH",
+    "interestTypes": [
+      "S",
+      "I"
+    ],
+    "mathLevel": 2,
+    "testDescription": "Learning how speech and hearing can go wrong",
+    "longerDescription": "Study how people talk, hear and swallow, and how therapy can help.",
+    "inTheTest": true
+  },
+  {
+    "id": "community-health",
+    "name": "Community Health",
+    "field": "HLTH",
+    "interestTypes": [
+      "S",
+      "E"
+    ],
+    "mathLevel": 1,
+    "testDescription": "Helping neighborhoods prevent illness",
+    "longerDescription": "Plan vaccine clinics, health fairs and classes with the people who live there.",
+    "inTheTest": true
+  },
+  {
+    "id": "dental-hygiene",
+    "name": "Dental Hygiene",
+    "field": "HLTH",
+    "interestTypes": [
+      "S",
+      "R"
+    ],
+    "mathLevel": 1,
+    "testDescription": "Cleaning teeth and checking for gum disease",
+    "longerDescription": "Practice cleaning teeth, taking X-rays and showing patients how to care for them.",
+    "inTheTest": true
+  },
+  {
+    "id": "diagnostic-medical-sonography",
+    "name": "Diagnostic Medical Sonography",
+    "field": "HLTH",
+    "interestTypes": [
+      "R",
+      "I"
+    ],
+    "mathLevel": 1,
+    "testDescription": "Using sound waves to see inside the body",
+    "longerDescription": "Learn to scan hearts, organs and pregnancies, and spot what a doctor should check.",
+    "inTheTest": true
+  },
+  {
+    "id": "environmental-health",
+    "name": "Environmental Health",
+    "field": "HLTH",
+    "interestTypes": [
+      "I",
+      "C"
+    ],
+    "mathLevel": 2,
+    "testDescription": "Finding out how air, water and food make us sick",
+    "longerDescription": "Inspect restaurants, test drinking water and trace what’s making people ill.",
+    "inTheTest": true
+  },
+  {
+    "id": "gerontology",
+    "name": "Gerontology",
+    "field": "HLTH",
+    "interestTypes": [
+      "S",
+      "I"
+    ],
+    "mathLevel": 1,
+    "testDescription": "Learning how people age and supporting them",
+    "longerDescription": "Study memory, health and housing in later life, and how to plan care.",
+    "inTheTest": true
+  },
+  {
+    "id": "global-health",
+    "name": "Global Health",
+    "field": "HLTH",
+    "interestTypes": [
+      "I",
+      "S"
+    ],
+    "mathLevel": 2,
+    "testDescription": "Fighting disease across countries",
+    "longerDescription": "Study why illnesses like malaria spread, and which programs save the most lives.",
+    "inTheTest": true
+  },
+  {
+    "id": "health-care-administration",
+    "name": "Health Care Administration",
+    "field": "HLTH",
+    "interestTypes": [
+      "E",
+      "C"
+    ],
+    "mathLevel": 2,
+    "testDescription": "Running hospitals and clinics",
+    "longerDescription": "Learn to manage staff, budgets and insurance so patients get care on time.",
+    "inTheTest": true
+  },
+  {
+    "id": "health-informatics",
+    "name": "Health Informatics",
+    "field": "HLTH",
+    "interestTypes": [
+      "C",
+      "I"
+    ],
+    "mathLevel": 2,
+    "testDescription": "Organizing medical records and patient data",
+    "longerDescription": "Learn to build and protect the computer systems that doctors and nurses rely on.",
+    "inTheTest": true
+  },
+  {
+    "id": "health-promotion-and-wellness",
+    "name": "Health Promotion & Wellness",
+    "field": "HLTH",
+    "interestTypes": [
+      "S",
+      "E"
+    ],
+    "mathLevel": 1,
+    "testDescription": "Coaching people to eat, move and sleep better",
+    "longerDescription": "Plan fitness programs, workshops and campaigns that help people change their habits.",
+    "inTheTest": true
+  },
+  {
+    "id": "health-sciences",
+    "name": "Health Sciences",
+    "field": "HLTH",
+    "interestTypes": [
+      "S",
+      "I"
+    ],
+    "mathLevel": 2,
+    "testDescription": "Studying the body, medicine and patient care",
+    "longerDescription": "Take classes on the body, disease and ethics as you explore different health jobs.",
+    "inTheTest": true
+  },
+  {
+    "id": "kinesiology-and-exercise-science",
+    "name": "Kinesiology & Exercise Science",
+    "field": "HLTH",
+    "interestTypes": [
+      "I",
+      "R"
+    ],
+    "mathLevel": 2,
+    "testDescription": "Studying how bodies move and get stronger",
+    "longerDescription": "Measure heart rate, strength and balance to see how training changes the body.",
+    "inTheTest": true
+  },
+  {
+    "id": "medical-laboratory-science",
+    "name": "Medical Laboratory Science",
+    "field": "HLTH",
+    "interestTypes": [
+      "I",
+      "C"
+    ],
+    "mathLevel": 2,
+    "testDescription": "Testing blood and other samples for disease",
+    "longerDescription": "Use microscopes and machines to find infections, match blood and check for cancer.",
+    "inTheTest": true
+  },
+  {
+    "id": "music-therapy",
+    "name": "Music Therapy",
+    "field": "HLTH",
+    "interestTypes": [
+      "S",
+      "A"
+    ],
+    "mathLevel": 1,
+    "testDescription": "Using songs and rhythm to help people heal",
+    "longerDescription": "Learn guitar, piano and voice, then use them to ease pain or help patients speak.",
+    "inTheTest": true
+  },
+  {
+    "id": "nuclear-medicine-technology",
+    "name": "Nuclear Medicine Technology",
+    "field": "HLTH",
+    "interestTypes": [
+      "R",
+      "I"
+    ],
+    "mathLevel": 2,
+    "testDescription": "Scanning patients with tiny doses of radiation",
+    "longerDescription": "Learn to give radioactive tracers and run scanners that show how organs are working.",
+    "inTheTest": true
+  },
+  {
+    "id": "nursing",
+    "name": "Nursing",
+    "field": "HLTH",
+    "interestTypes": [
+      "S",
+      "I"
+    ],
+    "mathLevel": 2,
+    "testDescription": "Caring for patients and tracking their health",
+    "longerDescription": "Learn to care for patients, give medicine safely and work with doctors.",
+    "inTheTest": true
+  },
+  {
+    "id": "nutrition-and-dietetics",
+    "name": "Nutrition & Dietetics",
+    "field": "HLTH",
+    "interestTypes": [
+      "S",
+      "I"
+    ],
+    "mathLevel": 2,
+    "testDescription": "Learning how food affects the body",
+    "longerDescription": "Study food chemistry and disease, then plan meals for patients and sports teams.",
+    "inTheTest": true
+  },
+  {
+    "id": "occupational-science",
+    "name": "Occupational Science",
+    "field": "HLTH",
+    "interestTypes": [
+      "S",
+      "I"
+    ],
+    "mathLevel": 2,
+    "testDescription": "Studying how daily activities shape our health",
+    "longerDescription": "Look at how work, play and self-care affect people, often before studying therapy.",
+    "inTheTest": true
+  },
+  {
+    "id": "paramedicine",
+    "name": "Paramedicine",
+    "field": "HLTH",
+    "interestTypes": [
+      "S",
+      "R"
+    ],
+    "mathLevel": 1,
+    "testDescription": "Giving emergency care before the hospital",
+    "longerDescription": "Train to restart hearts, treat injuries and make quick choices in an ambulance.",
+    "inTheTest": true
+  },
+  {
+    "id": "pharmaceutical-sciences",
+    "name": "Pharmaceutical Sciences",
+    "field": "HLTH",
+    "interestTypes": [
+      "I",
+      "R"
+    ],
+    "mathLevel": 2,
+    "testDescription": "Discovering and testing new medicines",
+    "longerDescription": "Learn how a drug is found, tested and made into a pill, and how it acts in the body.",
+    "inTheTest": true
+  },
+  {
+    "id": "prosthetics-and-orthotics",
+    "name": "Prosthetics & Orthotics",
+    "field": "HLTH",
+    "interestTypes": [
+      "R",
+      "S"
+    ],
+    "mathLevel": 2,
+    "testDescription": "Making artificial limbs and braces",
+    "longerDescription": "Measure patients, then design, build and adjust devices that help them move.",
+    "inTheTest": true
+  },
+  {
+    "id": "public-health",
+    "name": "Public Health",
+    "field": "HLTH",
+    "interestTypes": [
+      "I",
+      "S"
+    ],
+    "mathLevel": 2,
+    "testDescription": "Keeping whole communities from getting sick",
+    "longerDescription": "Track outbreaks, study data and plan programs that prevent disease and injury.",
+    "inTheTest": true
+  },
+  {
+    "id": "radiologic-sciences-and-medical-imaging",
+    "name": "Radiologic Sciences & Medical Imaging",
+    "field": "HLTH",
+    "interestTypes": [
+      "R",
+      "C"
+    ],
+    "mathLevel": 1,
+    "testDescription": "Taking X-rays and body scans",
+    "longerDescription": "Learn to position patients, run scanners and limit how much radiation they get.",
+    "inTheTest": true
+  },
+  {
+    "id": "recreational-therapy",
+    "name": "Recreational Therapy",
+    "field": "HLTH",
+    "interestTypes": [
+      "S",
+      "R"
+    ],
+    "mathLevel": 1,
+    "testDescription": "Helping patients recover through sports and play",
+    "longerDescription": "Plan games, art and outings that help people rebuild strength, skills and confidence.",
+    "inTheTest": true
+  },
+  {
+    "id": "respiratory-therapy",
+    "name": "Respiratory Therapy",
+    "field": "HLTH",
+    "interestTypes": [
+      "S",
+      "R"
+    ],
+    "mathLevel": 1,
+    "testDescription": "Helping people who have trouble breathing",
+    "longerDescription": "Learn to test lungs, run breathing machines and treat patients of all ages.",
+    "inTheTest": true
+  },
+  {
+    "id": "veterinary-technology",
+    "name": "Veterinary Technology",
+    "field": "HLTH",
+    "interestTypes": [
+      "R",
+      "I"
+    ],
+    "mathLevel": 1,
+    "testDescription": "Helping vets treat sick and injured animals",
+    "longerDescription": "Practice drawing blood, taking X-rays and helping with animals during surgery.",
+    "inTheTest": true
+  },
+  {
+    "id": "african-american-studies",
+    "name": "African American Studies",
+    "field": "HUM",
+    "interestTypes": [
+      "I",
+      "S"
+    ],
+    "mathLevel": 1,
+    "testDescription": "Exploring Black history, politics and culture",
+    "longerDescription": "Read writers, study music and trace history from slavery to civil rights to today.",
+    "inTheTest": true
+  },
+  {
+    "id": "african-studies",
+    "name": "African Studies",
+    "field": "HUM",
+    "interestTypes": [
+      "I",
+      "A"
+    ],
+    "mathLevel": 1,
+    "testDescription": "Learning about the continent’s peoples and past",
+    "longerDescription": "Study the past, politics and art of places like Ghana, Kenya and Egypt.",
+    "inTheTest": true
+  },
+  {
+    "id": "american-sign-language-and-deaf-studies",
+    "name": "American Sign Language & Deaf Studies",
+    "field": "HUM",
+    "interestTypes": [
+      "S",
+      "A"
+    ],
+    "mathLevel": 1,
+    "testDescription": "Learning a visual language and its culture",
+    "longerDescription": "Practice signing every day, and study Deaf history, art and rights.",
+    "inTheTest": true
+  },
+  {
+    "id": "american-studies",
+    "name": "American Studies",
+    "field": "HUM",
+    "interestTypes": [
+      "I",
+      "A"
+    ],
+    "mathLevel": 1,
+    "testDescription": "Asking what shapes life in the United States",
+    "longerDescription": "Use novels, music, laws and ads to study how the country sees itself.",
+    "inTheTest": true
+  },
+  {
+    "id": "arabic",
+    "name": "Arabic",
+    "field": "HUM",
+    "interestTypes": [
+      "A",
+      "S"
+    ],
+    "mathLevel": 1,
+    "testDescription": "Reading, writing and speaking a major language",
+    "longerDescription": "Learn a new alphabet, practice conversation and study the many cultures that use it.",
+    "inTheTest": true
+  },
+  {
+    "id": "art-history",
+    "name": "Art History",
+    "field": "HUM",
+    "interestTypes": [
+      "A",
+      "I"
+    ],
+    "mathLevel": 1,
+    "testDescription": "Looking closely at paintings and buildings",
+    "longerDescription": "Learn to read a painting or temple for clues about the people who made it.",
+    "inTheTest": true
+  },
+  {
+    "id": "asian-american-studies",
+    "name": "Asian American Studies",
+    "field": "HUM",
+    "interestTypes": [
+      "I",
+      "S"
+    ],
+    "mathLevel": 1,
+    "testDescription": "Exploring families, migration and identity",
+    "longerDescription": "Study how people from China, India and other places helped shape the United States.",
+    "inTheTest": true
+  },
+  {
+    "id": "chicana-o-and-latina-o-studies",
+    "name": "Chicana/o & Latina/o Studies",
+    "field": "HUM",
+    "interestTypes": [
+      "I",
+      "S"
+    ],
+    "mathLevel": 1,
+    "testDescription": "Exploring Latino history, art and politics",
+    "longerDescription": "Study farmworker movements, life near the border, music and books in the U.S.",
+    "inTheTest": true
+  },
+  {
+    "id": "chinese",
+    "name": "Chinese",
+    "field": "HUM",
+    "interestTypes": [
+      "A",
+      "S"
+    ],
+    "mathLevel": 1,
+    "testDescription": "Learning to speak and write in characters",
+    "longerDescription": "Practice Mandarin tones and characters, and study films, history and daily life.",
+    "inTheTest": true
+  },
+  {
+    "id": "classics",
+    "name": "Classics",
+    "field": "HUM",
+    "interestTypes": [
+      "I",
+      "A"
+    ],
+    "mathLevel": 1,
+    "testDescription": "Exploring ancient Greece and Rome",
+    "longerDescription": "Learn Latin or Greek to read myths, plays and speeches in the original words.",
+    "inTheTest": true
+  },
+  {
+    "id": "comparative-literature",
+    "name": "Comparative Literature",
+    "field": "HUM",
+    "interestTypes": [
+      "A",
+      "I"
+    ],
+    "mathLevel": 1,
+    "testDescription": "Reading stories from many countries side by side",
+    "longerDescription": "Compare books, poems and films from places like Mexico, India and France.",
+    "inTheTest": true
+  },
+  {
+    "id": "creative-writing",
+    "name": "Creative Writing",
+    "field": "HUM",
+    "interestTypes": [
+      "A",
+      "I"
+    ],
+    "mathLevel": 1,
+    "testDescription": "Crafting stories, poems and essays",
+    "longerDescription": "Write often, share drafts in small groups and revise with other students’ feedback.",
+    "inTheTest": true
+  },
+  {
+    "id": "digital-humanities",
+    "name": "Digital Humanities",
+    "field": "HUM",
+    "interestTypes": [
+      "I",
+      "C"
+    ],
+    "mathLevel": 1,
+    "testDescription": "Using computers to study books, art and history",
+    "longerDescription": "Learn to map old letters, scan rare books and search thousands of novels at once.",
+    "inTheTest": true
+  },
+  {
+    "id": "east-asian-studies",
+    "name": "East Asian Studies",
+    "field": "HUM",
+    "interestTypes": [
+      "I",
+      "A"
+    ],
+    "mathLevel": 1,
+    "testDescription": "Learning about China, Japan and Korea",
+    "longerDescription": "Learn a language as you study the region’s history, beliefs, films and politics.",
+    "inTheTest": true
+  },
+  {
+    "id": "english-literature",
+    "name": "English Literature",
+    "field": "HUM",
+    "interestTypes": [
+      "A",
+      "I"
+    ],
+    "mathLevel": 1,
+    "testDescription": "Reading novels, plays and poems closely",
+    "longerDescription": "Read writers from Shakespeare to today, and learn to argue what a text means.",
+    "inTheTest": true
+  },
+  {
+    "id": "french",
+    "name": "French",
+    "field": "HUM",
+    "interestTypes": [
+      "A",
+      "S"
+    ],
+    "mathLevel": 1,
+    "testDescription": "Learning a language spoken on many continents",
+    "longerDescription": "Practice speaking and writing, and study books and films from Paris to Senegal.",
+    "inTheTest": true
+  },
+  {
+    "id": "german",
+    "name": "German",
+    "field": "HUM",
+    "interestTypes": [
+      "A",
+      "S"
+    ],
+    "mathLevel": 1,
+    "testDescription": "Learning the language of Berlin and Vienna",
+    "longerDescription": "Practice speaking and writing, and study stories, films and ideas from the region.",
+    "inTheTest": true
+  },
+  {
+    "id": "history",
+    "name": "History",
+    "field": "HUM",
+    "interestTypes": [
+      "I",
+      "C"
+    ],
+    "mathLevel": 1,
+    "testDescription": "Using old letters and records to explain the past",
+    "longerDescription": "Dig through letters, maps and photos to work out what happened and why it mattered.",
+    "inTheTest": true
+  },
+  {
+    "id": "interdisciplinary-studies",
+    "name": "Interdisciplinary Studies",
+    "field": "HUM",
+    "interestTypes": [
+      "I",
+      "A"
+    ],
+    "mathLevel": 1,
+    "testDescription": "Combining subjects to build your own plan",
+    "longerDescription": "Pick subjects that interest you, such as art and biology, and link them in a project.",
+    "inTheTest": true
+  },
+  {
+    "id": "italian",
+    "name": "Italian",
+    "field": "HUM",
+    "interestTypes": [
+      "A",
+      "S"
+    ],
+    "mathLevel": 1,
+    "testDescription": "Learning the language of Rome, Dante and opera",
+    "longerDescription": "Practice speaking and writing, and study Italy’s art, films, food and history.",
+    "inTheTest": true
+  },
+  {
+    "id": "japanese",
+    "name": "Japanese",
+    "field": "HUM",
+    "interestTypes": [
+      "A",
+      "S"
+    ],
+    "mathLevel": 1,
+    "testDescription": "Learning to speak and read in new scripts",
+    "longerDescription": "Learn to read and speak, and study everything from old poems to manga and film.",
+    "inTheTest": true
+  },
+  {
+    "id": "jewish-studies",
+    "name": "Jewish Studies",
+    "field": "HUM",
+    "interestTypes": [
+      "I",
+      "A"
+    ],
+    "mathLevel": 1,
+    "testDescription": "Exploring a people’s texts, history and traditions",
+    "longerDescription": "Read old and new texts, and study Jewish life from the Middle East to New York.",
+    "inTheTest": true
+  },
+  {
+    "id": "korean",
+    "name": "Korean",
+    "field": "HUM",
+    "interestTypes": [
+      "A",
+      "S"
+    ],
+    "mathLevel": 1,
+    "testDescription": "Learning the language of Seoul and K-pop",
+    "longerDescription": "Learn the alphabet, practice speaking and study the country’s films and past.",
+    "inTheTest": true
+  },
+  {
+    "id": "latin-american-studies",
+    "name": "Latin American Studies",
+    "field": "HUM",
+    "interestTypes": [
+      "I",
+      "A"
+    ],
+    "mathLevel": 1,
+    "testDescription": "Exploring the region from Mexico to Argentina",
+    "longerDescription": "Study the region’s past, politics and music as you learn Spanish or Portuguese.",
+    "inTheTest": true
+  },
+  {
+    "id": "liberal-arts",
+    "name": "Liberal Arts",
+    "field": "HUM",
+    "interestTypes": [
+      "A",
+      "I"
+    ],
+    "mathLevel": 1,
+    "testDescription": "Sampling writing, science, history and art",
+    "longerDescription": "Take classes in many subjects, and build skills in writing and clear thinking.",
+    "inTheTest": true
+  },
+  {
+    "id": "linguistics",
+    "name": "Linguistics",
+    "field": "HUM",
+    "interestTypes": [
+      "I",
+      "A"
+    ],
+    "mathLevel": 1,
+    "testDescription": "Studying how language works",
+    "longerDescription": "Record speakers, compare grammars and study how children learn to talk.",
+    "inTheTest": true
+  },
+  {
+    "id": "medical-humanities",
+    "name": "Medical Humanities",
+    "field": "HUM",
+    "interestTypes": [
+      "I",
+      "S"
+    ],
+    "mathLevel": 1,
+    "testDescription": "Exploring illness through stories and ethics",
+    "longerDescription": "Read patients’ stories and debate hard questions, such as who gets a scarce drug.",
+    "inTheTest": true
+  },
+  {
+    "id": "medieval-studies",
+    "name": "Medieval Studies",
+    "field": "HUM",
+    "interestTypes": [
+      "I",
+      "A"
+    ],
+    "mathLevel": 1,
+    "testDescription": "Exploring castles, manuscripts and knights",
+    "longerDescription": "Read old texts, study cathedrals and learn how people lived and ruled long ago.",
+    "inTheTest": true
+  },
+  {
+    "id": "middle-eastern-studies",
+    "name": "Middle Eastern Studies",
+    "field": "HUM",
+    "interestTypes": [
+      "I",
+      "A"
+    ],
+    "mathLevel": 1,
+    "testDescription": "Learning about a region from Egypt to Iran",
+    "longerDescription": "Study the region’s past, faiths and politics as you learn a language like Arabic.",
+    "inTheTest": true
+  },
+  {
+    "id": "museum-studies",
+    "name": "Museum Studies",
+    "field": "HUM",
+    "interestTypes": [
+      "A",
+      "C"
+    ],
+    "mathLevel": 1,
+    "testDescription": "Caring for collections and planning exhibits",
+    "longerDescription": "Learn to protect old objects, write labels and design a show for visitors.",
+    "inTheTest": true
+  },
+  {
+    "id": "native-american-and-indigenous-studies",
+    "name": "Native American & Indigenous Studies",
+    "field": "HUM",
+    "interestTypes": [
+      "I",
+      "S"
+    ],
+    "mathLevel": 1,
+    "testDescription": "Learning from tribal nations, past and present",
+    "longerDescription": "Study Native history, languages, art and law, often with tribal communities.",
+    "inTheTest": true
+  },
+  {
+    "id": "philosophy",
+    "name": "Philosophy",
+    "field": "HUM",
+    "interestTypes": [
+      "I",
+      "A"
+    ],
+    "mathLevel": 1,
+    "testDescription": "Asking big questions about truth and right",
+    "longerDescription": "Read great thinkers and practice building an argument about justice or free will.",
+    "inTheTest": true
+  },
+  {
+    "id": "portuguese",
+    "name": "Portuguese",
+    "field": "HUM",
+    "interestTypes": [
+      "A",
+      "S"
+    ],
+    "mathLevel": 1,
+    "testDescription": "Learning the language of Brazil and Lisbon",
+    "longerDescription": "Practice speaking and writing, and study music and films from Brazil to Angola.",
+    "inTheTest": true
+  },
+  {
+    "id": "religious-studies",
+    "name": "Religious Studies",
+    "field": "HUM",
+    "interestTypes": [
+      "I",
+      "S"
+    ],
+    "mathLevel": 1,
+    "testDescription": "Comparing what people believe and how they worship",
+    "longerDescription": "Read sacred texts and study how faiths such as Islam and Buddhism shape daily life.",
+    "inTheTest": true
+  },
+  {
+    "id": "rhetoric-and-writing",
+    "name": "Rhetoric & Writing",
+    "field": "HUM",
+    "interestTypes": [
+      "A",
+      "E"
+    ],
+    "mathLevel": 1,
+    "testDescription": "Learning how words persuade people",
+    "longerDescription": "Study speeches, ads and essays, then draft and revise arguments of your own.",
+    "inTheTest": true
+  },
+  {
+    "id": "russian",
+    "name": "Russian",
+    "field": "HUM",
+    "interestTypes": [
+      "A",
+      "S"
+    ],
+    "mathLevel": 1,
+    "testDescription": "Learning the language of Tolstoy and Moscow",
+    "longerDescription": "Learn a new alphabet, practice speaking and read stories by writers like Chekhov.",
+    "inTheTest": true
+  },
+  {
+    "id": "spanish",
+    "name": "Spanish",
+    "field": "HUM",
+    "interestTypes": [
+      "A",
+      "S"
+    ],
+    "mathLevel": 1,
+    "testDescription": "Learning a language spoken in many countries",
+    "longerDescription": "Practice speaking and writing, and study books and films from Spain to Chile.",
+    "inTheTest": true
+  },
+  {
+    "id": "technical-and-professional-writing",
+    "name": "Technical & Professional Writing",
+    "field": "HUM",
+    "interestTypes": [
+      "C",
+      "A"
+    ],
+    "mathLevel": 1,
+    "testDescription": "Making hard information clear",
+    "longerDescription": "Write manuals, reports and help pages, then test them to see if readers understand.",
+    "inTheTest": true
+  },
+  {
+    "id": "theology-and-ministry",
+    "name": "Theology & Ministry",
+    "field": "HUM",
+    "interestTypes": [
+      "S",
+      "E"
+    ],
+    "mathLevel": 1,
+    "testDescription": "Studying faith and preparing to serve others",
+    "longerDescription": "Read scripture, study the history of a faith and practice leading worship.",
+    "inTheTest": true
+  },
+  {
+    "id": "translation-and-interpreting",
+    "name": "Translation & Interpreting",
+    "field": "HUM",
+    "interestTypes": [
+      "A",
+      "C"
+    ],
+    "mathLevel": 1,
+    "testDescription": "Carrying meaning from one language to another",
+    "longerDescription": "Practice turning speech and papers into another language for courts and hospitals.",
+    "inTheTest": true
+  },
+  {
+    "id": "actuarial-science",
+    "name": "Actuarial Science",
+    "field": "CMP",
+    "interestTypes": [
+      "C",
+      "I"
+    ],
+    "mathLevel": 3,
+    "testDescription": "Using math to predict risk for insurers",
+    "longerDescription": "Learn how likely accidents, illness and storms are, and what insurance should cost.",
+    "inTheTest": true
+  },
+  {
+    "id": "applied-mathematics",
+    "name": "Applied Mathematics",
+    "field": "CMP",
+    "interestTypes": [
+      "I",
+      "C"
+    ],
+    "mathLevel": 3,
+    "testDescription": "Solving real problems with equations",
+    "longerDescription": "Build equations that show how a disease spreads, a bridge bends or traffic flows.",
+    "inTheTest": true
+  },
+  {
+    "id": "artificial-intelligence",
+    "name": "Artificial Intelligence",
+    "field": "CMP",
+    "interestTypes": [
+      "I",
+      "C"
+    ],
+    "mathLevel": 3,
+    "testDescription": "Teaching computers to learn, see and talk",
+    "longerDescription": "Write programs that learn from examples to spot tumors or answer questions.",
+    "inTheTest": true
+  },
+  {
+    "id": "computational-biology-and-bioinformatics",
+    "name": "Computational Biology & Bioinformatics",
+    "field": "CMP",
+    "interestTypes": [
+      "I",
+      "C"
+    ],
+    "mathLevel": 3,
+    "testDescription": "Using code to study genes and disease",
+    "longerDescription": "Write programs that compare DNA from many people to find the causes of disease.",
+    "inTheTest": true
+  },
+  {
+    "id": "computer-graphics-and-visualization",
+    "name": "Computer Graphics & Visualization",
+    "field": "CMP",
+    "interestTypes": [
+      "I",
+      "A"
+    ],
+    "mathLevel": 3,
+    "testDescription": "Programming 3D worlds and moving images",
+    "longerDescription": "Use math and code to draw light, shadow and motion for games, films and science.",
+    "inTheTest": true
+  },
+  {
+    "id": "computer-science",
+    "name": "Computer Science",
+    "field": "CMP",
+    "interestTypes": [
+      "I",
+      "C"
+    ],
+    "mathLevel": 3,
+    "testDescription": "Writing code and learning how software works",
+    "longerDescription": "Learn to write programs, make them run fast and see how a computer works inside.",
+    "inTheTest": true
+  },
+  {
+    "id": "cybersecurity",
+    "name": "Cybersecurity",
+    "field": "CMP",
+    "interestTypes": [
+      "I",
+      "C"
+    ],
+    "mathLevel": 2,
+    "testDescription": "Stopping hackers and protecting data",
+    "longerDescription": "Learn how attackers break into networks, then practice blocking and tracing them.",
+    "inTheTest": true
+  },
+  {
+    "id": "data-science",
+    "name": "Data Science",
+    "field": "CMP",
+    "interestTypes": [
+      "I",
+      "C"
+    ],
+    "mathLevel": 3,
+    "testDescription": "Finding patterns in huge sets of numbers",
+    "longerDescription": "Use code and statistics to answer questions, such as where a storm may hit.",
+    "inTheTest": true
+  },
+  {
+    "id": "financial-mathematics",
+    "name": "Financial Mathematics",
+    "field": "CMP",
+    "interestTypes": [
+      "I",
+      "C"
+    ],
+    "mathLevel": 3,
+    "testDescription": "Using equations to price stocks and risk",
+    "longerDescription": "Build models that estimate what a loan or stock is worth and how much could be lost.",
+    "inTheTest": true
+  },
+  {
+    "id": "game-design-and-development",
+    "name": "Game Design & Development",
+    "field": "CMP",
+    "interestTypes": [
+      "A",
+      "I"
+    ],
+    "mathLevel": 2,
+    "testDescription": "Building what people play on phones and consoles",
+    "longerDescription": "Work in a team to plan rules, write code and test a game until it’s fun to play.",
+    "inTheTest": true
+  },
+  {
+    "id": "human-computer-interaction",
+    "name": "Human-Computer Interaction",
+    "field": "CMP",
+    "interestTypes": [
+      "I",
+      "A"
+    ],
+    "mathLevel": 2,
+    "testDescription": "Making technology easier for people to use",
+    "longerDescription": "Watch people use apps and gadgets, then design and test better versions.",
+    "inTheTest": true
+  },
+  {
+    "id": "informatics",
+    "name": "Informatics",
+    "field": "CMP",
+    "interestTypes": [
+      "I",
+      "C"
+    ],
+    "mathLevel": 2,
+    "testDescription": "Using technology to organize and share knowledge",
+    "longerDescription": "Build databases and apps that help people in health care, science and business.",
+    "inTheTest": true
+  },
+  {
+    "id": "information-systems",
+    "name": "Information Systems",
+    "field": "CMP",
+    "interestTypes": [
+      "C",
+      "E"
+    ],
+    "mathLevel": 2,
+    "testDescription": "Choosing and running a company’s technology",
+    "longerDescription": "Learn both business and computing, then plan the software a company needs.",
+    "inTheTest": true
+  },
+  {
+    "id": "information-technology",
+    "name": "Information Technology",
+    "field": "CMP",
+    "interestTypes": [
+      "C",
+      "R"
+    ],
+    "mathLevel": 2,
+    "testDescription": "Setting up networks and fixing computer problems",
+    "longerDescription": "Learn to install servers, connect devices and help people when systems go down.",
+    "inTheTest": true
+  },
+  {
+    "id": "mathematics",
+    "name": "Mathematics",
+    "field": "CMP",
+    "interestTypes": [
+      "I",
+      "C"
+    ],
+    "mathLevel": 3,
+    "testDescription": "Solving puzzles with numbers, shapes and logic",
+    "longerDescription": "Study patterns and learn to prove why they’re always true, from primes to curves.",
+    "inTheTest": true
+  },
+  {
+    "id": "operations-research",
+    "name": "Operations Research",
+    "field": "CMP",
+    "interestTypes": [
+      "I",
+      "C"
+    ],
+    "mathLevel": 3,
+    "testDescription": "Using math to find smarter ways to do things",
+    "longerDescription": "Build models that plan airline routes, delivery trucks or hospital staffing.",
+    "inTheTest": true
+  },
+  {
+    "id": "software-engineering",
+    "name": "Software Engineering",
+    "field": "CMP",
+    "interestTypes": [
+      "I",
+      "C"
+    ],
+    "mathLevel": 3,
+    "testDescription": "Building programs that many people rely on",
+    "longerDescription": "Work in teams to plan, write, test and update apps for phones, banks and hospitals.",
+    "inTheTest": true
+  },
+  {
+    "id": "sports-analytics",
+    "name": "Sports Analytics",
+    "field": "CMP",
+    "interestTypes": [
+      "I",
+      "E"
+    ],
+    "mathLevel": 2,
+    "testDescription": "Using data to help teams win",
+    "longerDescription": "Turn game stats and player tracking into advice on plays, trades and training.",
+    "inTheTest": true
+  },
+  {
+    "id": "statistics",
+    "name": "Statistics",
+    "field": "CMP",
+    "interestTypes": [
+      "I",
+      "C"
+    ],
+    "mathLevel": 3,
+    "testDescription": "Using data to test ideas and make predictions",
+    "longerDescription": "Learn to run surveys and experiments, and to tell a real pattern from luck.",
+    "inTheTest": true
+  },
+  {
+    "id": "web-development",
+    "name": "Web Development",
+    "field": "CMP",
+    "interestTypes": [
+      "C",
+      "I"
+    ],
+    "mathLevel": 1,
+    "testDescription": "Building websites and online apps",
+    "longerDescription": "Write the code behind web pages, stores and sign-in forms, then fix what breaks.",
+    "inTheTest": true
+  },
+  {
+    "id": "anthropology",
+    "name": "Anthropology",
+    "field": "SOC",
+    "interestTypes": [
+      "I",
+      "S"
+    ],
+    "mathLevel": 1,
+    "testDescription": "Exploring how people live around the world",
+    "longerDescription": "Spend time with a community, ask questions and learn why its customs make sense.",
+    "inTheTest": true
+  },
+  {
+    "id": "archaeology",
+    "name": "Archaeology",
+    "field": "SOC",
+    "interestTypes": [
+      "I",
+      "R"
+    ],
+    "mathLevel": 1,
+    "testDescription": "Digging up clues about how people once lived",
+    "longerDescription": "Uncover tools, bones and buildings, then test them to learn how old they are.",
+    "inTheTest": true
+  },
+  {
+    "id": "behavioral-economics",
+    "name": "Behavioral Economics",
+    "field": "SOC",
+    "interestTypes": [
+      "I",
+      "E"
+    ],
+    "mathLevel": 2,
+    "testDescription": "Studying why people make odd money choices",
+    "longerDescription": "Run experiments to see why we overspend, put off saving or follow the crowd.",
+    "inTheTest": true
+  },
+  {
+    "id": "cognitive-science",
+    "name": "Cognitive Science",
+    "field": "SOC",
+    "interestTypes": [
+      "I",
+      "R"
+    ],
+    "mathLevel": 2,
+    "testDescription": "Exploring how minds think, learn and remember",
+    "longerDescription": "Use tests, brain scans and computer models to see how people solve problems.",
+    "inTheTest": true
+  },
+  {
+    "id": "criminology",
+    "name": "Criminology",
+    "field": "SOC",
+    "interestTypes": [
+      "I",
+      "S"
+    ],
+    "mathLevel": 2,
+    "testDescription": "Studying why people break the law",
+    "longerDescription": "Use data and interviews to learn what leads to crime and what helps prevent it.",
+    "inTheTest": true
+  },
+  {
+    "id": "disability-studies",
+    "name": "Disability Studies",
+    "field": "SOC",
+    "interestTypes": [
+      "I",
+      "S"
+    ],
+    "mathLevel": 1,
+    "testDescription": "Asking how society includes or shuts people out",
+    "longerDescription": "Study laws, history and art by disabled people, and what makes a place open to all.",
+    "inTheTest": true
+  },
+  {
+    "id": "economics",
+    "name": "Economics",
+    "field": "SOC",
+    "interestTypes": [
+      "I",
+      "C"
+    ],
+    "mathLevel": 2,
+    "testDescription": "Studying how people and countries use money",
+    "longerDescription": "Use graphs and data to learn why prices rise, jobs disappear and countries trade.",
+    "inTheTest": true
+  },
+  {
+    "id": "gender-and-womens-studies",
+    "name": "Gender & Women’s Studies",
+    "field": "SOC",
+    "interestTypes": [
+      "I",
+      "S"
+    ],
+    "mathLevel": 1,
+    "testDescription": "Asking how ideas about identity shape our lives",
+    "longerDescription": "Study how gender affects work, family, law and art, now and in the past.",
+    "inTheTest": true
+  },
+  {
+    "id": "geographic-information-science-gis",
+    "name": "Geographic Information Science (GIS)",
+    "field": "SOC",
+    "interestTypes": [
+      "C",
+      "I"
+    ],
+    "mathLevel": 2,
+    "testDescription": "Making digital maps that solve problems",
+    "longerDescription": "Layer data on maps to plan bus routes, track wildfires or find areas without doctors.",
+    "inTheTest": true
+  },
+  {
+    "id": "geography",
+    "name": "Geography",
+    "field": "SOC",
+    "interestTypes": [
+      "I",
+      "R"
+    ],
+    "mathLevel": 2,
+    "testDescription": "Studying places and how people use them",
+    "longerDescription": "Use maps, data and field trips to learn why cities grow and landscapes change.",
+    "inTheTest": true
+  },
+  {
+    "id": "global-studies",
+    "name": "Global Studies",
+    "field": "SOC",
+    "interestTypes": [
+      "I",
+      "S"
+    ],
+    "mathLevel": 1,
+    "testDescription": "Exploring issues that cross borders",
+    "longerDescription": "Study topics like migration, trade and climate, often with a language or time abroad.",
+    "inTheTest": true
+  },
+  {
+    "id": "human-development-and-family-studies",
+    "name": "Human Development & Family Studies",
+    "field": "SOC",
+    "interestTypes": [
+      "S",
+      "I"
+    ],
+    "mathLevel": 1,
+    "testDescription": "Studying how people grow, from birth to old age",
+    "longerDescription": "Learn how children, couples and older adults change, and what helps families do well.",
+    "inTheTest": true
+  },
+  {
+    "id": "international-development",
+    "name": "International Development",
+    "field": "SOC",
+    "interestTypes": [
+      "S",
+      "E"
+    ],
+    "mathLevel": 1,
+    "testDescription": "Working to reduce poverty worldwide",
+    "longerDescription": "Study what helps people get clean water, health care and work, and what hasn’t.",
+    "inTheTest": true
+  },
+  {
+    "id": "international-relations",
+    "name": "International Relations",
+    "field": "SOC",
+    "interestTypes": [
+      "I",
+      "E"
+    ],
+    "mathLevel": 1,
+    "testDescription": "Studying war, trade and talks between countries",
+    "longerDescription": "Learn how countries make deals, settle fights and work through groups like the UN.",
+    "inTheTest": true
+  },
+  {
+    "id": "legal-studies",
+    "name": "Legal Studies",
+    "field": "SOC",
+    "interestTypes": [
+      "E",
+      "I"
+    ],
+    "mathLevel": 1,
+    "testDescription": "Learning how laws are made and used",
+    "longerDescription": "Read court cases, debate rights and study how the law affects daily life.",
+    "inTheTest": true
+  },
+  {
+    "id": "peace-and-conflict-studies",
+    "name": "Peace & Conflict Studies",
+    "field": "SOC",
+    "interestTypes": [
+      "S",
+      "E"
+    ],
+    "mathLevel": 1,
+    "testDescription": "Learning how fights start and how they end",
+    "longerDescription": "Study wars and protests, and practice helping two sides reach an agreement.",
+    "inTheTest": true
+  },
+  {
+    "id": "philosophy-politics-and-economics-ppe",
+    "name": "Philosophy, Politics & Economics (PPE)",
+    "field": "SOC",
+    "interestTypes": [
+      "I",
+      "E"
+    ],
+    "mathLevel": 2,
+    "testDescription": "Linking ideas about justice, power and money",
+    "longerDescription": "Look at one problem, such as health care, through ethics, government and markets.",
+    "inTheTest": true
+  },
+  {
+    "id": "political-science",
+    "name": "Political Science",
+    "field": "SOC",
+    "interestTypes": [
+      "I",
+      "E"
+    ],
+    "mathLevel": 1,
+    "testDescription": "Studying power, elections and government",
+    "longerDescription": "Learn how laws pass, why people vote and how other countries run theirs.",
+    "inTheTest": true
+  },
+  {
+    "id": "psychology",
+    "name": "Psychology",
+    "field": "SOC",
+    "interestTypes": [
+      "I",
+      "S"
+    ],
+    "mathLevel": 2,
+    "testDescription": "Studying why people think, feel and act as they do",
+    "longerDescription": "Run studies to learn about memory, moods, habits and mental illness.",
+    "inTheTest": true
+  },
+  {
+    "id": "public-policy",
+    "name": "Public Policy",
+    "field": "SOC",
+    "interestTypes": [
+      "I",
+      "E"
+    ],
+    "mathLevel": 2,
+    "testDescription": "Working out which laws and programs help",
+    "longerDescription": "Use data to compare ideas for problems like housing costs and unsafe roads.",
+    "inTheTest": true
+  },
+  {
+    "id": "science-technology-and-society",
+    "name": "Science, Technology & Society",
+    "field": "SOC",
+    "interestTypes": [
+      "I",
+      "S"
+    ],
+    "mathLevel": 1,
+    "testDescription": "Asking how inventions change our lives",
+    "longerDescription": "Study how tools like vaccines, phones and AI are made, and who they help or harm.",
+    "inTheTest": true
+  },
+  {
+    "id": "social-psychology",
+    "name": "Social Psychology",
+    "field": "SOC",
+    "interestTypes": [
+      "I",
+      "S"
+    ],
+    "mathLevel": 2,
+    "testDescription": "Studying how other people change what we do",
+    "longerDescription": "Run experiments to learn why people obey, help strangers or follow a group.",
+    "inTheTest": true
+  },
+  {
+    "id": "social-sciences-general",
+    "name": "Social Sciences (General)",
+    "field": "SOC",
+    "interestTypes": [
+      "I",
+      "S"
+    ],
+    "mathLevel": 1,
+    "testDescription": "Exploring people, money, power and culture",
+    "longerDescription": "Take classes in several subjects, such as politics, psychology and economics.",
+    "inTheTest": true
+  },
+  {
+    "id": "sociology",
+    "name": "Sociology",
+    "field": "SOC",
+    "interestTypes": [
+      "I",
+      "S"
+    ],
+    "mathLevel": 2,
+    "testDescription": "Studying how groups and society shape us",
+    "longerDescription": "Use surveys and interviews to study family, race, work and who gets left out.",
+    "inTheTest": true
+  },
+  {
+    "id": "urban-and-regional-planning",
+    "name": "Urban & Regional Planning",
+    "field": "SOC",
+    "interestTypes": [
+      "I",
+      "E"
+    ],
+    "mathLevel": 2,
+    "testDescription": "Designing better streets, homes and bus lines",
+    "longerDescription": "Use maps and public meetings to decide where homes, parks and trains should go.",
+    "inTheTest": true
+  }
+]

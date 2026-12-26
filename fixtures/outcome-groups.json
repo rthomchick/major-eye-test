@@ -10,5 +10,11 @@
     "from": "new-york-fed",
     "officialName": "Made-up official name",
     "nameInSentence": "earth sciences"
+  },
+  {
+    "id": "nyfed-foreign-languages",
+    "from": "new-york-fed",
+    "officialName": "Made-up official name",
+    "nameInSentence": "foreign language"
   }
 ]

@@ -3,7 +3,7 @@
   "colleges": [
     {
       "college": "999001",
-      "graduates": 141
+      "graduates": 83
     },
     {
       "college": "999002",
@@ -12,6 +12,50 @@
     {
       "college": "999003",
       "graduates": "withheld"
+    },
+    {
+      "college": "999108",
+      "graduates": 64
+    },
+    {
+      "college": "999115",
+      "graduates": 58
+    },
+    {
+      "college": "999122",
+      "graduates": 52
+    },
+    {
+      "college": "999129",
+      "graduates": 47
+    },
+    {
+      "college": "999136",
+      "graduates": 42
+    },
+    {
+      "college": "999143",
+      "graduates": 38
+    },
+    {
+      "college": "999150",
+      "graduates": 34
+    },
+    {
+      "college": "999157",
+      "graduates": 31
+    },
+    {
+      "college": "999107",
+      "graduates": 28
+    },
+    {
+      "college": "999114",
+      "graduates": "withheld"
+    },
+    {
+      "college": "999121",
+      "graduates": 22
     }
   ]
 }

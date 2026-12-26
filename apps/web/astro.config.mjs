@@ -3,9 +3,16 @@ import node from '@astrojs/node';
 import react from '@astrojs/react';
 import devPages from './integrations/dev-pages.mjs';
 
+// CONTENT=samples makes the sample site. Without it, the site reads only data/, and that's the one that can go live.
+const samples = process.env.CONTENT === 'samples';
+
 export default defineConfig({
   adapter: node({ mode: 'standalone' }),
-  integrations: [react(), devPages()],
+  integrations: [react(), devPages({ on: samples })],
+  // Each site has its own folder and its own memory of the content, so a sample can never end up in the live one
+  outDir: samples ? './dist-samples' : './dist',
+  cacheDir: samples ? './.astro/cache-samples' : './.astro/cache-live',
+  vite: { define: { 'import.meta.env.SAMPLES': JSON.stringify(samples) } },
   // No accounts and no cookies, so the server keeps no visitor sessions
   session: false,
   // Astro's own toolbar would sit on top of the feedback bar

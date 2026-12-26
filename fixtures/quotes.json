@@ -10,5 +10,24 @@
       "source": "example-interview",
       "passage": "Made up."
     }
+  },
+  {
+    "id": "major-geology",
+    "words": "Made-up words about a rock that turned out to be far older than anyone in the class guessed.",
+    "name": "Example Geologist",
+    "whoTheyAre": "made-up field geologist",
+    "said": "2004",
+    "setup": "in a talk to new students in 2004",
+    "proof": {
+      "source": "example-recording",
+      "passage": "Made-up passage."
+    },
+    "extraClaim": {
+      "text": "Made-up line about where they studied geology.",
+      "proof": {
+        "source": "example-recording",
+        "passage": "Made-up passage."
+      }
+    }
   }
 ]

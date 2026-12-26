@@ -8,21 +8,39 @@ You need Node 22.23.4 or newer.
 
 1. Run `npm ci` once, to install everything at its locked version.
 2. Run `npm run dev`.
-3. Open <http://localhost:4321/dev/components> to see every component in every state.
+3. Open one of the private pages:
+   - <http://localhost:4321/dev/states> lists every state in `docs/state-checks.md`. A state opens once its page is built.
+   - <http://localhost:4321/dev/components> shows every component in every state.
 
 There are no product pages yet, so the home page says "not found".
+
+## Two builds
+
+| | Live build | Sample build |
+|---|---|---|
+| Command | `npm run build` | `npm run build:samples` |
+| Majors | The 290 real majors | The 290 real majors |
+| Everything else | Only what's in `data/` | Made-up samples from `fixtures/`, for 11 of the majors |
+| "Sample content" bar | No | On every page |
+| Private `/dev` pages | No | Yes |
+| Can go live | Yes | Never |
+
+`npm run dev` shows the sample version. If you change something in `fixtures/` or `data/`, start it again.
 
 ## Commands
 
 | Command | What it does |
 |---|---|
-| `npm run dev` | Runs the site on your computer, with the private `/dev` pages |
-| `npm run build` | Checks `data/`, then makes the live build, without the `/dev` pages |
-| `npm start` | Serves the last build |
+| `npm run dev` | Runs the site on your computer, with the samples and the private `/dev` pages |
+| `npm run build` | Checks `data/`, makes the live build, then looks through it for samples |
+| `npm run build:samples` | Makes the sample build |
+| `npm start` | Serves the last live build |
+| `npm run start:samples` | Serves the last sample build |
+| `npm run majors` | Makes `data/majors.json` from `docs/major-descriptions.csv`. Run it after the sheet changes |
 | `npm run types` | Checks the code for mistakes |
-| `npm run validate` | Checks the real content in `data/` |
+| `npm run validate` | Checks the real content in `data/`, and lists what's still missing. Refuses samples and unknown sign-offs |
 | `npm run validate:samples` | Checks the made-up samples in `fixtures/` |
-| `npm test` | Tests the content checker |
+| `npm test` | Tests the checkers, the samples and the scripts |
 
 ## Where things are
 
@@ -31,7 +49,7 @@ There are no product pages yet, so the home page says "not found".
 | `apps/web/` | The website |
 | `packages/carotte/` | The Carotte design system |
 | `data/` | Real content, including every word the site shows |
-| `fixtures/` | Made-up samples, never shown on the live site |
+| `fixtures/` | Made-up samples, never shown on the live site. Its README says which sample shows what |
 | `schema/`, `scripts/` | The content rules, and the checker that runs them |
 | `docs/`, `design/` | What to build, and how it looks |
 

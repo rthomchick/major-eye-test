@@ -22,8 +22,16 @@
     "aiRating": "High",
     "whoHires": [
       {
-        "employer": "State government, excluding education and hospitals",
+        "employer": "Made-up state agencies, excluding schools",
         "share": 26
+      },
+      {
+        "employer": "Made-up engineering services firms",
+        "share": 21
+      },
+      {
+        "employer": "Made-up local government, except hospitals",
+        "share": 12
       }
     ],
     "sources": {
@@ -40,24 +48,32 @@
     "pay": {
       "per": "year",
       "median": {
-        "amount": 90000
+        "amount": 95000
       },
       "low": {
-        "amount": 60000
+        "amount": 55000
       },
       "high": {
-        "amount": 150000
+        "amount": 180000
       }
     },
     "degreeToStart": "Bachelor’s degree",
     "growth": 5,
-    "openings": 400,
-    "jobsToday": 6300,
+    "openings": 1700,
+    "jobsToday": 25100,
     "aiRating": "High",
     "whoHires": [
       {
-        "employer": "State government, excluding education and hospitals",
-        "share": 26
+        "employer": "Made-up engineering services firms",
+        "share": 28
+      },
+      {
+        "employer": "Made-up oil and gas companies",
+        "share": 19
+      },
+      {
+        "employer": "Made-up state agencies, excluding schools",
+        "share": 11
       }
     ],
     "sources": {
@@ -79,13 +95,147 @@
     },
     "degreeToStart": "Bachelor’s degree",
     "growth": 1.5,
-    "openings": 400,
-    "jobsToday": 6300,
-    "aiRating": "High",
+    "openings": 1200,
+    "jobsToday": 10400,
+    "aiRating": "Moderate",
     "whoHires": [
       {
-        "employer": "State government, excluding education and hospitals",
-        "share": 26
+        "employer": "Made-up engineering services firms",
+        "share": 40
+      }
+    ],
+    "sources": {
+      "pay": "bls-pay",
+      "outlook": "bls-outlook",
+      "aiRating": "bls-ai",
+      "whoHires": "bls-employers"
+    }
+  },
+  {
+    "id": "environmental-scientist",
+    "blsCode": "19-2041",
+    "blsName": "Made up",
+    "pay": {
+      "per": "year",
+      "median": {
+        "amount": 80000
+      },
+      "low": {
+        "amount": 50000
+      },
+      "high": {
+        "amount": 135000
+      }
+    },
+    "degreeToStart": "Bachelor’s degree",
+    "growth": 4.2,
+    "openings": 7300,
+    "jobsToday": 84600,
+    "aiRating": "Moderate",
+    "whoHires": [
+      {
+        "employer": "Made-up engineering services firms",
+        "share": 25
+      },
+      {
+        "employer": "Made-up state agencies, excluding schools",
+        "share": 23
+      },
+      {
+        "employer": "Made-up local government, except hospitals",
+        "share": 14
+      }
+    ],
+    "sources": {
+      "pay": "bls-pay",
+      "outlook": "bls-outlook",
+      "aiRating": "bls-ai",
+      "whoHires": "bls-employers"
+    }
+  },
+  {
+    "id": "mining-engineer",
+    "blsCode": "17-2151",
+    "blsName": "Made up",
+    "pay": {
+      "per": "year",
+      "median": {
+        "amount": 105000
+      },
+      "low": {
+        "amount": 64000
+      },
+      "high": {
+        "amount": 239200,
+        "moreThan": true
+      }
+    },
+    "degreeToStart": "Bachelor’s degree",
+    "growth": -1.4,
+    "openings": 350,
+    "jobsToday": 7100,
+    "aiRating": "Low",
+    "whoHires": [
+      {
+        "employer": "Made-up engineering services firms",
+        "share": 33
+      },
+      {
+        "employer": "Made-up oil and gas companies",
+        "share": 15
+      }
+    ],
+    "sources": {
+      "pay": "bls-pay",
+      "outlook": "bls-outlook",
+      "aiRating": "bls-ai",
+      "whoHires": "bls-employers"
+    }
+  },
+  {
+    "id": "translator",
+    "blsCode": "27-3091",
+    "blsName": "Made up",
+    "pay": {
+      "per": "hour",
+      "median": {
+        "amount": 28
+      }
+    },
+    "degreeToStart": "Bachelor’s degree",
+    "growth": 2.4,
+    "openings": 7100,
+    "jobsToday": 75300,
+    "sources": {
+      "pay": "bls-pay",
+      "outlook": "bls-outlook"
+    }
+  },
+  {
+    "id": "high-school-teacher",
+    "blsCode": "25-2031",
+    "blsName": "Made up",
+    "pay": {
+      "per": "year",
+      "median": {
+        "amount": 65000
+      },
+      "low": {
+        "amount": 47000
+      },
+      "high": {
+        "amount": 104000
+      }
+    },
+    "degreeToStart": "Bachelor’s degree",
+    "growth": -0.6,
+    "openings": 64000,
+    "jobsToday": 1050000,
+    "aiRating": "Moderate",
+    "whoHires": [
+      {
+        "employer": "Made-up elementary and secondary schools",
+        "share": 93
       }
     ],
     "sources": {

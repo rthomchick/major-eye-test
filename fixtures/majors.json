@@ -243,10 +243,10 @@
     "nameInSentence": "Italian",
     "field": "HUM",
     "interestTypes": [
-      "R",
-      "I"
+      "A",
+      "S"
     ],
-    "mathLevel": 2,
+    "mathLevel": 1,
     "testDescription": "Learning the language of Rome, Dante and opera",
     "longerDescription": "Practice speaking and writing, and study Italy’s art, films, food and history.",
     "federalCodes": {
@@ -257,7 +257,7 @@
     },
     "outcomeGroups": {
       "collegeScorecard": "none",
-      "newYorkFed": "none"
+      "newYorkFed": "nyfed-foreign-languages"
     },
     "inTheTest": true
   }

@@ -1,0 +1,29 @@
+{
+  "blsCode": "27-3091",
+  "name": "Translator",
+  "description": {
+    "text": "Made-up line about the work. They turn letters, books and websites from one language into another.[a]",
+    "proof": {
+      "a": {
+        "source": "example-association",
+        "passage": "Made-up passage."
+      }
+    }
+  },
+  "license": {
+    "text": "Made-up license line. Usually no license is needed, and rules vary by state.[a]",
+    "proof": {
+      "a": {
+        "source": "example-agency",
+        "passage": "Made-up passage."
+      }
+    }
+  },
+  "mostlySelfEmployed": true,
+  "artOrDesign": false,
+  "signOff": {
+    "name": "Example Reviewer",
+    "date": "2026-12-23",
+    "version": "f7cee8c79033"
+  }
+}

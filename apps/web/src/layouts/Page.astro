@@ -41,6 +41,7 @@ const { title, hidden = false } = Astro.props;
     <link rel="manifest" href="/site.webmanifest" />
   </head>
   <body class="ct-type-body">
+    {import.meta.env.SAMPLES && <p class="sample-bar" data-sample-content>Sample content</p>}
     <slot />
   </body>
 </html>

@@ -3,15 +3,19 @@
   "colleges": [
     {
       "college": "999001",
-      "graduates": 141
+      "graduates": 68
     },
     {
-      "college": "999002",
-      "graduates": 7
+      "college": "999114",
+      "graduates": 52
     },
     {
-      "college": "999003",
-      "graduates": "withheld"
+      "college": "999127",
+      "graduates": 47
+    },
+    {
+      "college": "999140",
+      "graduates": 42
     }
   ]
 }

@@ -1,8 +1,13 @@
 {
   "status": "published",
   "lastChecked": "2026-12-23",
+  "signOff": {
+    "name": "Example Reviewer",
+    "date": "2026-12-23",
+    "version": "352f5f122744"
+  },
   "tagline": {
-    "text": "Made-up tagline",
+    "text": "Made-up tagline about reading Earth’s story in its rocks",
     "proof": [
       {
         "source": "example-association",
@@ -12,7 +17,7 @@
   },
   "whatItsLike": {
     "overview": {
-      "text": "Made-up fact about geology.[a]",
+      "text": "Made-up overview. Geology students learn how rocks, water and time shape the land. You collect samples outdoors, test them in a lab and draw maps of what lies underground. Later classes let you choose a focus, such as volcanoes, groundwater or fossils.[a]",
       "proof": {
         "a": {
           "source": "example-association",
@@ -20,35 +25,55 @@
         }
       }
     },
+    "video": {
+      "link": "https://example.org/video/geology",
+      "title": "Made-up video about a day in the field",
+      "madeBy": "Example Films",
+      "captionsChecked": true
+    },
     "firstYearCourses": {
       "courses": [
-        "General chemistry"
+        "General chemistry",
+        "Intro to geology",
+        "Calculus",
+        "Earth history"
       ],
       "proof": [
         {
-          "source": "example-association",
+          "source": "example-university",
           "passage": "Made-up passage."
         }
       ]
     },
     "inCollege": {
       "tags": [
-        "Labs"
+        "Field trips",
+        "Rock labs",
+        "Map drawing",
+        "Small classes",
+        "Group projects"
       ],
       "proof": [
         {
-          "source": "example-association",
+          "source": "example-university",
           "passage": "Made-up passage."
         }
       ]
     },
     "atWork": {
       "tags": [
-        "Field sites"
+        "Field sites",
+        "Labs and offices",
+        "Computer models",
+        "Written reports"
       ],
       "proof": [
         {
           "source": "example-association",
+          "passage": "Made-up passage."
+        },
+        {
+          "source": "example-survey",
           "passage": "Made-up passage."
         }
       ]
@@ -56,42 +81,62 @@
     "sliders": [
       {
         "pair": "indoors-to-outdoors",
-        "step": 3,
-        "note": "Made up.",
-        "reason": "Made up."
+        "step": 4,
+        "note": "Made-up note. Trips outside are part of most classes.",
+        "reason": "Made-up reason."
       },
       {
         "pair": "light-math-to-math-heavy",
         "step": 3,
-        "note": "Made up.",
-        "reason": "Made up."
+        "note": "Made-up note. You use some calculus and plenty of measuring.",
+        "reason": "Made-up reason."
       },
       {
         "pair": "solo-work-to-team-work",
-        "step": 3,
-        "note": "Made up.",
-        "reason": "Made up."
+        "step": 4,
+        "note": "Made-up note. Field teams split up the work.",
+        "reason": "Made-up reason."
       },
       {
         "pair": "close-up-detail-to-big-picture",
-        "step": 3,
-        "note": "Made up.",
-        "reason": "Made up."
+        "step": 4,
+        "note": "Made-up note. Small clues explain whole landscapes.",
+        "reason": "Made-up reason."
       },
       {
         "pair": "set-path-to-build-your-own-path",
         "step": 3,
-        "note": "Made up.",
-        "reason": "Made up."
+        "note": "Made-up note. Core classes come first, then you choose.",
+        "reason": "Made-up reason."
       }
     ],
     "dayInTheLife": {
-      "title": "Made-up day",
+      "title": "Made-up day at a field camp",
       "stops": [
         {
-          "time": "9:30 am",
-          "activity": "Class",
-          "detail": "Made up."
+          "time": "7 am",
+          "activity": "Breakfast",
+          "detail": "Made-up detail. Pack water, a hammer and a notebook."
+        },
+        {
+          "time": "8:30 am",
+          "activity": "Hike to the site",
+          "detail": "Made-up detail. Look for the edge of an old lava flow."
+        },
+        {
+          "time": "11 am",
+          "activity": "Map the layers",
+          "detail": "Made-up detail. Sketch and measure what you see."
+        },
+        {
+          "time": "2 pm",
+          "activity": "Collect samples",
+          "detail": "Made-up detail. Label each rock for the lab."
+        },
+        {
+          "time": "6:30 pm",
+          "activity": "Compare notes",
+          "detail": "Made-up detail. Your team agrees on a map."
         }
       ]
     }
@@ -100,40 +145,45 @@
     "interestScores": {
       "R": {
         "score": 4,
-        "sentence": "Made up.",
-        "reason": "Made up."
+        "sentence": "Made-up line. You work with tools, samples and maps.",
+        "reason": "Made-up reason."
       },
       "I": {
         "score": 5,
-        "sentence": "Made up.",
-        "reason": "Made up."
+        "sentence": "Made-up line. You ask how the land came to be.",
+        "reason": "Made-up reason."
       },
       "A": {
         "score": 2,
-        "sentence": "Made up.",
-        "reason": "Made up."
+        "sentence": "Made-up line. Drawing helps, but it isn’t the focus.",
+        "reason": "Made-up reason."
       },
       "S": {
         "score": 1,
-        "sentence": "Made up.",
-        "reason": "Made up."
+        "sentence": "Made-up line. Most of the work is with rocks, not people.",
+        "reason": "Made-up reason."
       },
       "E": {
         "score": 2,
-        "sentence": "Made up.",
-        "reason": "Made up."
+        "sentence": "Made-up line. Some graduates lead projects.",
+        "reason": "Made-up reason."
       },
       "C": {
         "score": 3,
-        "sentence": "Made up.",
-        "reason": "Made up."
+        "sentence": "Made-up line. Careful records matter.",
+        "reason": "Made-up reason."
       }
     },
     "loveIt": [
-      "You like maps."
+      "You’d rather learn outside than at a desk.",
+      "You like solving puzzles with missing pieces.",
+      "You notice the shape of hills and rivers.",
+      "You enjoy working with a small team."
     ],
     "thinkTwice": [
-      "Long days outdoors don’t appeal to you."
+      "Long days in the heat or rain don’t appeal to you.",
+      "You want a set schedule every week.",
+      "You’d like to avoid chemistry."
     ]
   },
   "careers": {
@@ -141,68 +191,140 @@
       {
         "job": "hydrologist",
         "line": {
-          "text": "Half of hydrologists earn over {hydrologist: median pay}."
+          "text": "Made-up line about this job. Hydrologists in the middle earn {hydrologist: median pay}."
         }
       },
       {
-        "job": "geoscientist"
+        "job": "geoscientist",
+        "line": {
+          "text": "Made-up line about this job. It’s the closest match to the major.[a]",
+          "proof": {
+            "a": {
+              "source": "example-survey",
+              "passage": "Made-up passage."
+            }
+          }
+        }
+      },
+      {
+        "job": "environmental-scientist"
+      },
+      {
+        "job": "mining-engineer",
+        "line": {
+          "text": "Made-up line about this job. It may take extra engineering classes."
+        }
       }
     ],
     "whatAiChanges": {
       "writtenFor": "probablyNot",
-      "text": "Made-up fact about AI.[a]",
+      "text": "Made-up lines about AI. Software can sort samples and draft maps. People still choose where to look, and they check the results.[a]",
       "proof": {
         "a": {
-          "source": "example-association",
+          "source": "example-survey",
           "passage": "Made-up passage."
         }
       }
     },
     "beforeFirstJob": [
       {
-        "when": "Now",
-        "title": "Made up",
-        "text": "Made up."
+        "when": "In your first year",
+        "title": "Join a field trip",
+        "text": "Made-up advice. Ask your department which trips are open to new students."
       },
       {
-        "when": "In college",
-        "title": "Made up",
-        "text": "Made up."
+        "when": "In later years",
+        "title": "Find a summer job or internship",
+        "text": "Made-up advice. Look for lab, survey or park work.[a]",
+        "proof": {
+          "a": {
+            "source": "example-association",
+            "passage": "Made-up passage."
+          }
+        }
       },
       {
-        "when": "When you graduate",
-        "title": "Made up",
-        "text": "Made up."
+        "when": "Before you graduate",
+        "title": "Build a portfolio",
+        "text": "Made-up advice. Save your best maps and reports."
       }
     ]
   },
   "getReady": {
     "howYouGetIn": {
-      "text": "Made-up fact about getting in.[a]",
+      "text": "Made-up answer. You usually apply to the college first, and choose geology later.[a]",
       "proof": {
         "a": {
-          "source": "example-association",
+          "source": "example-university",
           "passage": "Made-up passage."
         }
       }
     },
-    "whereToCheck": "Made up.",
+    "whereToCheck": "Made-up tip. Look for the department’s page on each college’s website.",
     "whatToDo": {
       "highSchool": {
-        "text": "Made up."
+        "text": "Made-up advice. Take science and math every year you can."
       },
       "communityCollege": {
-        "text": "Made up."
+        "text": "Made-up advice. Meet a transfer counselor early, and ask which science credits move with you.[a]",
+        "proof": {
+          "a": {
+            "source": "example-university",
+            "passage": "Made-up passage."
+          }
+        }
       }
     },
     "collegesLookFor": {
       "everyone": [
         {
-          "title": "Math",
-          "text": "Made up.",
+          "title": "Science classes",
+          "text": "Made-up detail. Chemistry, physics or Earth science.",
           "proof": [
             {
-              "source": "example-association",
+              "source": "example-university",
+              "passage": "Made-up passage."
+            }
+          ]
+        },
+        {
+          "title": "Math",
+          "text": "Made-up detail. Algebra through precalculus.",
+          "proof": [
+            {
+              "source": "example-university",
+              "passage": "Made-up passage."
+            }
+          ]
+        },
+        {
+          "title": "Curiosity",
+          "text": "Made-up detail. A project or club that shows it.",
+          "proof": [
+            {
+              "source": "example-university",
+              "passage": "Made-up passage."
+            }
+          ]
+        }
+      ],
+      "transfer": [
+        {
+          "title": "Lab credits",
+          "text": "Made-up detail. Science classes with a lab.",
+          "proof": [
+            {
+              "source": "example-university",
+              "passage": "Made-up passage."
+            }
+          ]
+        },
+        {
+          "title": "Calculus",
+          "text": "Made-up detail. Finished before you transfer.",
+          "proof": [
+            {
+              "source": "example-university",
               "passage": "Made-up passage."
             }
           ]
@@ -212,68 +334,94 @@
     "pathway": {
       "highSchool": {
         "grades9And10": {
-          "title": "Made up",
+          "title": "Made-up step: explore",
           "items": [
-            "Take chemistry"
+            "Take biology and algebra",
+            "Visit a park or science museum"
           ]
         },
         "grade11": {
-          "title": "Made up",
+          "title": "Made-up step: go further",
           "items": [
-            "Take chemistry"
+            "Take chemistry",
+            "Join a science club"
           ]
         },
         "grade12": {
-          "title": "Made up",
+          "title": "Made-up step: get set",
           "items": [
-            "Take chemistry"
+            "Take physics or Earth science",
+            "Ask colleges about field trips"
           ]
         },
         "firstYearOfCollege": {
-          "title": "Made up",
+          "title": "Made-up step: begin",
           "items": [
-            "Take chemistry"
+            "Meet your adviser",
+            "Sign up for a field trip"
           ]
         }
       },
       "communityCollege": {
         "atCommunityCollege": {
-          "title": "Made up",
+          "title": "Made-up step: build the base",
           "items": [
-            "Take chemistry"
+            "Take general chemistry",
+            "Take calculus"
           ]
         },
         "beforeTransfer": {
-          "title": "Made up",
+          "title": "Made-up step: plan the move",
           "items": [
-            "Take chemistry"
+            "Check which credits transfer",
+            "Visit the department"
           ]
         },
         "afterTransfer": {
-          "title": "Made up",
+          "title": "Made-up step: settle in",
           "items": [
-            "Take chemistry"
+            "Join a field trip",
+            "Ask about lab jobs"
           ]
         }
       }
     },
     "tips": [
       {
-        "question": "Want a free option?",
-        "answer": "Made up.",
-        "for": "both"
+        "question": "Does your college skip geology?",
+        "answer": "Made-up answer. Take chemistry and calculus now, and start geology after you transfer.",
+        "for": "community-college"
+      },
+      {
+        "question": "No Earth science class at your high school?",
+        "answer": "Made-up answer. Try a free online class or a summer program.",
+        "for": "high-school",
+        "proof": [
+          {
+            "source": "example-association",
+            "passage": "Made-up passage."
+          }
+        ]
+      },
+      {
+        "question": "No physics class?",
+        "answer": "Made-up answer. Ask about taking it at a community college.",
+        "for": "high-school"
       }
     ]
   },
   "relatedMajors": [
     {
       "major": "hydrology",
-      "reason": "Made up."
+      "reason": "Made-up reason. Both follow water through rock."
+    },
+    {
+      "major": "mechanical-engineering",
+      "reason": "Made-up reason. Both use physics to solve problems."
+    },
+    {
+      "major": "microbiology",
+      "reason": "Made-up reason. Both spend time in a lab."
     }
-  ],
-  "signOff": {
-    "name": "Example Reviewer",
-    "date": "2026-12-23",
-    "version": "bd95c4cad7b8"
-  }
+  ]
 }

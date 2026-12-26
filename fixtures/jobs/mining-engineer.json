@@ -1,0 +1,29 @@
+{
+  "blsCode": "17-2151",
+  "name": "Mining engineer",
+  "description": {
+    "text": "Made-up line about the work. They design mines that are safe for workers and for the land around them.[a]",
+    "proof": {
+      "a": {
+        "source": "example-association",
+        "passage": "Made-up passage."
+      }
+    }
+  },
+  "license": {
+    "text": "Made-up license line. Usually no license is needed, and rules vary by state.[a]",
+    "proof": {
+      "a": {
+        "source": "example-agency",
+        "passage": "Made-up passage."
+      }
+    }
+  },
+  "mostlySelfEmployed": false,
+  "artOrDesign": false,
+  "signOff": {
+    "name": "Example Reviewer",
+    "date": "2026-12-23",
+    "version": "9a0acf171111"
+  }
+}
