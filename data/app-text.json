@@ -1,0 +1,1587 @@
+[
+  {
+    "id": "browse.testNumber",
+    "kind": "label",
+    "text": "Test {number}",
+    "when": "In Carotte: PickTestCard"
+  },
+  {
+    "id": "common.viewResults",
+    "kind": "label",
+    "text": "View results",
+    "when": "In Carotte: PickTestCard, TestCard"
+  },
+  {
+    "id": "browse.viewTestResults",
+    "kind": "label",
+    "text": "View results for Test {number}",
+    "when": "In Carotte: PickTestCard"
+  },
+  {
+    "id": "browse.underConstruction",
+    "kind": "label",
+    "text": "Under construction",
+    "when": "In Carotte: FieldGroup"
+  },
+  {
+    "id": "banner.photo",
+    "kind": "label",
+    "text": "Photo:",
+    "when": "In Carotte: Cite"
+  },
+  {
+    "id": "banner.onUnsplash",
+    "kind": "label",
+    "text": "on Unsplash",
+    "when": "In Carotte: Cite"
+  },
+  {
+    "id": "cite.source",
+    "kind": "label",
+    "text": "Source {number}",
+    "when": "In Carotte: Cite"
+  },
+  {
+    "id": "video.play",
+    "kind": "label",
+    "text": "Play video",
+    "when": "In Carotte: VideoFrame"
+  },
+  {
+    "id": "spectrum.far",
+    "kind": "screen-reader",
+    "text": "Far toward {side}",
+    "when": "Slider at either end"
+  },
+  {
+    "id": "spectrum.some",
+    "kind": "screen-reader",
+    "text": "Somewhat toward {side}",
+    "when": "Slider one step from the middle"
+  },
+  {
+    "id": "spectrum.middle",
+    "kind": "screen-reader",
+    "text": "In the middle, between {left} and {right}",
+    "when": "Slider in the middle"
+  },
+  {
+    "id": "fit.outOf",
+    "kind": "label",
+    "text": "{value} out of 5",
+    "when": "In Carotte: FitBars"
+  },
+  {
+    "id": "fit.you",
+    "kind": "label",
+    "text": "you",
+    "when": "In Carotte: FitBars"
+  },
+  {
+    "id": "fit.loveTitle",
+    "kind": "label",
+    "text": "You’ll probably love it if",
+    "when": "In Carotte: FitList"
+  },
+  {
+    "id": "fit.twiceTitle",
+    "kind": "label",
+    "text": "Think twice if",
+    "when": "In Carotte: FitList"
+  },
+  {
+    "id": "interestMap.you",
+    "kind": "label",
+    "text": "You",
+    "when": "In Carotte: InterestMap"
+  },
+  {
+    "id": "interestMap.label",
+    "kind": "label",
+    "text": "Shape of {major} across the six interest types.",
+    "when": "In Carotte: InterestMap"
+  },
+  {
+    "id": "interestMap.labelWithYou",
+    "kind": "label",
+    "text": "Shape of {major} across the six interest types, with yours over it.",
+    "when": "In Carotte: InterestMap"
+  },
+  {
+    "id": "figures.label",
+    "kind": "label",
+    "text": "At a glance",
+    "when": "In Carotte: KeyFigures"
+  },
+  {
+    "id": "salary.median",
+    "kind": "label",
+    "text": "typical yearly pay",
+    "when": "In Carotte: SalaryRange"
+  },
+  {
+    "id": "salary.range",
+    "kind": "label",
+    "text": "Most earn {low} to {high}",
+    "when": "In Carotte: SalaryRange"
+  },
+  {
+    "id": "salary.noRange",
+    "kind": "label",
+    "text": "Range not published for this job",
+    "when": "In Carotte: SalaryRange"
+  },
+  {
+    "id": "salary.keyMedian",
+    "kind": "label",
+    "text": "Typical pay",
+    "when": "In Carotte: SalaryRange"
+  },
+  {
+    "id": "salary.keyRange",
+    "kind": "label",
+    "text": "Middle 80% of earners",
+    "when": "In Carotte: SalaryRange"
+  },
+  {
+    "id": "salary.keyAll",
+    "kind": "label",
+    "text": "All U.S. jobs, {all}",
+    "when": "In Carotte: SalaryRange"
+  },
+  {
+    "id": "salary.readMedian",
+    "kind": "label",
+    "text": "Typical pay {median}.",
+    "when": "In Carotte: SalaryRange"
+  },
+  {
+    "id": "salary.readRange",
+    "kind": "label",
+    "text": "Most earn {low} to {high}.",
+    "when": "In Carotte: SalaryRange"
+  },
+  {
+    "id": "salary.readNoRange",
+    "kind": "label",
+    "text": "Range not published.",
+    "when": "In Carotte: SalaryRange"
+  },
+  {
+    "id": "salary.readAll",
+    "kind": "label",
+    "text": "All U.S. jobs {all}.",
+    "when": "In Carotte: SalaryRange"
+  },
+  {
+    "id": "careers.whoHires",
+    "kind": "label",
+    "text": "Who hires",
+    "when": "In Carotte: WhoHires"
+  },
+  {
+    "id": "careers.tabs",
+    "kind": "label",
+    "text": "Career paths",
+    "when": "In Carotte: CareerPaths"
+  },
+  {
+    "id": "careers.gettingStarted",
+    "kind": "label",
+    "text": "Getting started and outlook",
+    "when": "In Carotte: CareerPaths"
+  },
+  {
+    "id": "ai.career",
+    "kind": "label",
+    "text": "Career",
+    "when": "In Carotte: AIExposureTable"
+  },
+  {
+    "id": "ai.growth",
+    "kind": "label",
+    "text": "Job growth by {year}",
+    "when": "In Carotte: AIExposureTable"
+  },
+  {
+    "id": "ai.growthNoYear",
+    "kind": "label",
+    "text": "Job growth",
+    "when": "In Carotte: AIExposureTable"
+  },
+  {
+    "id": "ai.exposure",
+    "kind": "label",
+    "text": "How much AI can do",
+    "when": "In Carotte: AIExposureTable"
+  },
+  {
+    "id": "ai.level1",
+    "kind": "label",
+    "text": "Low",
+    "when": "In Carotte: AIExposureTable"
+  },
+  {
+    "id": "ai.level2",
+    "kind": "label",
+    "text": "Moderate",
+    "when": "In Carotte: AIExposureTable"
+  },
+  {
+    "id": "ai.level3",
+    "kind": "label",
+    "text": "High",
+    "when": "In Carotte: AIExposureTable"
+  },
+  {
+    "id": "ai.level4",
+    "kind": "label",
+    "text": "Very high",
+    "when": "In Carotte: AIExposureTable"
+  },
+  {
+    "id": "ai.readLevel",
+    "kind": "label",
+    "text": "{level}, {number} of 4",
+    "when": "In Carotte: AIExposureTable"
+  },
+  {
+    "id": "share.copy",
+    "kind": "label",
+    "text": "Copy link",
+    "when": "In Carotte: ShareBand"
+  },
+  {
+    "id": "share.print",
+    "kind": "label",
+    "text": "Print a one-page summary",
+    "when": "In Carotte: ShareBand"
+  },
+  {
+    "id": "ready.label",
+    "kind": "label",
+    "text": "Get ready overview",
+    "when": "In Carotte: GetReadyHero"
+  },
+  {
+    "id": "ready.title",
+    "kind": "label",
+    "text": "Get ready for {major}",
+    "when": "In Carotte: GetReadyHero"
+  },
+  {
+    "id": "ready.varies",
+    "kind": "label",
+    "text": "Varies by college.",
+    "when": "In Carotte: GetReadyHero"
+  },
+  {
+    "id": "ready.lookFor",
+    "kind": "label",
+    "text": "What colleges look for",
+    "when": "In Carotte: GetReadyHero"
+  },
+  {
+    "id": "checklist.done",
+    "kind": "label",
+    "text": "{done} of {total} done",
+    "when": "In Carotte: Checklist"
+  },
+  {
+    "id": "checklist.saved",
+    "kind": "label",
+    "text": "Checkmarks are saved on this device.",
+    "when": "In Carotte: Checklist"
+  },
+  {
+    "id": "schools.sortBy",
+    "kind": "label",
+    "text": "Sort by",
+    "when": "In Carotte: SchoolList"
+  },
+  {
+    "id": "schools.state",
+    "kind": "label",
+    "text": "State",
+    "when": "In Carotte: SchoolList"
+  },
+  {
+    "id": "schools.nearMe",
+    "kind": "label",
+    "text": "Near me",
+    "when": "In Carotte: SchoolList"
+  },
+  {
+    "id": "schools.moreFilters",
+    "kind": "label",
+    "text": "More filters",
+    "when": "In Carotte: SchoolList"
+  },
+  {
+    "id": "schools.graduates",
+    "kind": "label",
+    "text": "graduates in this major",
+    "one": "graduate in this major",
+    "when": "In Carotte: SchoolList"
+  },
+  {
+    "id": "schools.admitted",
+    "kind": "label",
+    "text": "{rate} of first-year applicants admitted",
+    "when": "In Carotte: SchoolList"
+  },
+  {
+    "id": "map.title",
+    "kind": "label",
+    "text": "Map of majors related to {major}",
+    "when": "In Carotte: MajorMap"
+  },
+  {
+    "id": "map.label",
+    "kind": "label",
+    "text": "Majors related to {major}",
+    "when": "In Carotte: MajorMap"
+  },
+  {
+    "id": "map.hasGuide",
+    "kind": "label",
+    "text": "{major}, has a guide",
+    "when": "In Carotte: MajorMap"
+  },
+  {
+    "id": "map.hasGuideFit",
+    "kind": "label",
+    "text": "{major}, has a guide, strong fit for your interest code",
+    "when": "In Carotte: MajorMap"
+  },
+  {
+    "id": "map.isFit",
+    "kind": "label",
+    "text": "{major}, strong fit for your interest code",
+    "when": "In Carotte: MajorMap"
+  },
+  {
+    "id": "map.backTo",
+    "kind": "label",
+    "text": "{major}: back to this major",
+    "when": "In Carotte: MajorMap"
+  },
+  {
+    "id": "map.reset",
+    "kind": "label",
+    "text": "Reset",
+    "when": "In Carotte: MajorMap"
+  },
+  {
+    "id": "map.resetTo",
+    "kind": "label",
+    "text": "Reset: {label}",
+    "when": "In Carotte: MajorMap"
+  },
+  {
+    "id": "map.legend",
+    "kind": "label",
+    "text": "Legend",
+    "when": "In Carotte: MajorMap"
+  },
+  {
+    "id": "map.legendLabel",
+    "kind": "label",
+    "text": "Map legend",
+    "when": "In Carotte: MajorMap"
+  },
+  {
+    "id": "map.legendSize",
+    "kind": "label",
+    "text": "Bigger = closer match",
+    "when": "In Carotte: MajorMap"
+  },
+  {
+    "id": "map.legendGuide",
+    "kind": "label",
+    "text": "Has a guide",
+    "when": "In Carotte: MajorMap"
+  },
+  {
+    "id": "map.legendOuter",
+    "kind": "label",
+    "text": "Outer ring: less closely related",
+    "when": "In Carotte: MajorMap"
+  },
+  {
+    "id": "map.legendFit",
+    "kind": "label",
+    "text": "Dashed ring: strong fit for your interest code ({code})",
+    "when": "In Carotte: MajorMap"
+  },
+  {
+    "id": "map.close",
+    "kind": "label",
+    "text": "Close, back to {major}",
+    "when": "In Carotte: MajorMap"
+  },
+  {
+    "id": "map.centeredOn",
+    "kind": "label",
+    "text": "Centered on",
+    "when": "In Carotte: MajorMap"
+  },
+  {
+    "id": "map.thisMajor",
+    "kind": "label",
+    "text": "This major",
+    "when": "In Carotte: InterestMap, MajorMap"
+  },
+  {
+    "id": "map.relatedTo",
+    "kind": "label",
+    "text": "Related to {major}",
+    "when": "In Carotte: MajorMap"
+  },
+  {
+    "id": "map.howRelates",
+    "kind": "label",
+    "text": "How it relates to {major}",
+    "when": "In Carotte: MajorMap"
+  },
+  {
+    "id": "map.through",
+    "kind": "label",
+    "text": "One step further out, through {major}.",
+    "when": "In Carotte: MajorMap"
+  },
+  {
+    "id": "map.code",
+    "kind": "label",
+    "text": "Interest types",
+    "when": "In Carotte: MajorMap"
+  },
+  {
+    "id": "map.math",
+    "kind": "label",
+    "text": "Math",
+    "when": "In Carotte: MajorMap"
+  },
+  {
+    "id": "map.hint",
+    "kind": "label",
+    "text": "Select a major on the map to see how it relates to {major}.",
+    "when": "In Carotte: MajorMap"
+  },
+  {
+    "id": "map.center",
+    "kind": "label",
+    "text": "Center the map here",
+    "when": "In Carotte: MajorMap"
+  },
+  {
+    "id": "map.read",
+    "kind": "label",
+    "text": "Read the guide",
+    "when": "In Carotte: GuideCard, MajorMap"
+  },
+  {
+    "id": "map.see",
+    "kind": "label",
+    "text": "See this major",
+    "when": "In Carotte: MajorMap"
+  },
+  {
+    "id": "ask.title",
+    "kind": "label",
+    "text": "Ask about {major}",
+    "when": "In Carotte: AskPanel"
+  },
+  {
+    "id": "ask.sub",
+    "kind": "label",
+    "text": "Claude answers from this guide’s sourced content first, and says when it’s going beyond it.",
+    "when": "In Carotte: AskPanel"
+  },
+  {
+    "id": "ask.placeholder",
+    "kind": "label",
+    "text": "Ask anything about {major}…",
+    "when": "In Carotte: AskPanel"
+  },
+  {
+    "id": "ask.question",
+    "kind": "label",
+    "text": "Your question",
+    "when": "In Carotte: AskPanel"
+  },
+  {
+    "id": "ask.send",
+    "kind": "label",
+    "text": "Ask",
+    "when": "In Carotte: AskPanel"
+  },
+  {
+    "id": "sources.title",
+    "kind": "label",
+    "text": "Sources",
+    "when": "In Carotte: SourceList"
+  },
+  {
+    "id": "code.title",
+    "kind": "label",
+    "text": "Your interest code",
+    "when": "In Carotte: InterestCode"
+  },
+  {
+    "id": "code.what",
+    "kind": "label",
+    "text": "What is an interest code?",
+    "when": "In Carotte: InterestCode"
+  },
+  {
+    "id": "code.tossUp",
+    "kind": "label",
+    "text": "(toss-up)",
+    "when": "In Carotte: InterestCode"
+  },
+  {
+    "id": "code.stable",
+    "kind": "label",
+    "text": "Stable",
+    "when": "In Carotte: InterestCode"
+  },
+  {
+    "id": "focus.level1",
+    "kind": "label",
+    "text": "1 test",
+    "when": "In Carotte: InterestCode"
+  },
+  {
+    "id": "focus.level2",
+    "kind": "label",
+    "text": "2–3 tests",
+    "when": "In Carotte: InterestCode"
+  },
+  {
+    "id": "focus.level3",
+    "kind": "label",
+    "text": "4+ tests",
+    "when": "In Carotte: InterestCode"
+  },
+  {
+    "id": "lean.more",
+    "kind": "label",
+    "text": "{type}: {value}%, more than neutral",
+    "when": "In Carotte: LeanMeters"
+  },
+  {
+    "id": "lean.less",
+    "kind": "label",
+    "text": "{type}: {value}%, less than neutral",
+    "when": "In Carotte: LeanMeters"
+  },
+  {
+    "id": "lean.about",
+    "kind": "label",
+    "text": "{type}: {value}%, about neutral",
+    "when": "In Carotte: LeanMeters"
+  },
+  {
+    "id": "lean.top",
+    "kind": "label",
+    "text": "{reading}, in your interest code",
+    "when": "In Carotte: LeanMeters"
+  },
+  {
+    "id": "lean.axisLess",
+    "kind": "label",
+    "text": "Less",
+    "when": "In Carotte: LeanMeters"
+  },
+  {
+    "id": "lean.axisMore",
+    "kind": "label",
+    "text": "More",
+    "when": "In Carotte: LeanMeters"
+  },
+  {
+    "id": "codeStrip.earlier",
+    "kind": "label",
+    "text": "+{number} earlier",
+    "when": "In Carotte: CodeStrip"
+  },
+  {
+    "id": "fields.count",
+    "kind": "label",
+    "text": "{picked} of {shown}",
+    "when": "In Carotte: FieldDots"
+  },
+  {
+    "id": "fields.unpicked",
+    "kind": "label",
+    "text": "Seen but not picked: {fields}",
+    "when": "In Carotte: FieldDots"
+  },
+  {
+    "id": "testCard.number",
+    "kind": "label",
+    "text": "Test {number}",
+    "when": "In Carotte: TestCard"
+  },
+  {
+    "id": "testCard.label",
+    "kind": "label",
+    "text": "Test {number}, {date}",
+    "when": "In Carotte: TestCard"
+  },
+  {
+    "id": "testCard.latest",
+    "kind": "label",
+    "text": "Latest",
+    "when": "In Carotte: TestCard"
+  },
+  {
+    "id": "testCard.pickedMost",
+    "kind": "label",
+    "text": "Picked most:",
+    "when": "In Carotte: TestCard"
+  },
+  {
+    "id": "testCard.code",
+    "kind": "label",
+    "text": "Interest code",
+    "when": "In Carotte: TestCard"
+  },
+  {
+    "id": "common.takeAnother",
+    "kind": "label",
+    "text": "Take another test",
+    "when": "In Carotte: RecentTests, UnlockPanel"
+  },
+  {
+    "id": "history.newer",
+    "kind": "label",
+    "text": "Newer tests",
+    "when": "In Carotte: RecentTests"
+  },
+  {
+    "id": "history.older",
+    "kind": "label",
+    "text": "Older tests",
+    "when": "In Carotte: RecentTests"
+  },
+  {
+    "id": "explored.seen",
+    "kind": "label",
+    "text": "{seen} of {total} majors seen ({percent}%)",
+    "when": "In Carotte: ExploredMeter"
+  },
+  {
+    "id": "explored.label",
+    "kind": "label",
+    "text": "{percent}% of majors seen",
+    "when": "In Carotte: ExploredMeter"
+  },
+  {
+    "id": "heat.less",
+    "kind": "label",
+    "text": "Picked less",
+    "when": "In Carotte: Heatmap"
+  },
+  {
+    "id": "heat.more",
+    "kind": "label",
+    "text": "Picked more",
+    "when": "In Carotte: Heatmap"
+  },
+  {
+    "id": "heat.empty",
+    "kind": "label",
+    "text": "Didn’t come up",
+    "when": "In Carotte: Heatmap"
+  },
+  {
+    "id": "heat.emptyLong",
+    "kind": "label",
+    "text": "Didn’t come up in this test",
+    "when": "In Carotte: Heatmap"
+  },
+  {
+    "id": "heat.test",
+    "kind": "label",
+    "text": "Test",
+    "when": "In Carotte: Heatmap"
+  },
+  {
+    "id": "heat.all",
+    "kind": "label",
+    "text": "All",
+    "when": "In Carotte: Heatmap"
+  },
+  {
+    "id": "heat.cell",
+    "kind": "label",
+    "text": "Test {test}: picked {picked} of {shown}",
+    "when": "In Carotte: Heatmap"
+  },
+  {
+    "id": "heat.picked",
+    "kind": "label",
+    "text": "Picked {picked} of {shown}",
+    "when": "In Carotte: Heatmap"
+  },
+  {
+    "id": "heat.showAll",
+    "kind": "label",
+    "text": "Show all fields",
+    "when": "In Carotte: Heatmap"
+  },
+  {
+    "id": "handout.reviewedWith",
+    "kind": "label",
+    "text": "Reviewed with",
+    "when": "In Carotte: Handout"
+  },
+  {
+    "id": "handout.date",
+    "kind": "label",
+    "text": "Date",
+    "when": "In Carotte: Handout"
+  },
+  {
+    "id": "unlock.label",
+    "kind": "label",
+    "text": "Combined results",
+    "when": "In Carotte: UnlockPanel"
+  },
+  {
+    "id": "unlock.one",
+    "kind": "label",
+    "text": "Take one more test to unlock your combined results.",
+    "when": "In Carotte: UnlockPanel"
+  },
+  {
+    "id": "unlock.many",
+    "kind": "label",
+    "text": "Take {number} more tests to unlock your combined results.",
+    "when": "In Carotte: UnlockPanel"
+  },
+  {
+    "id": "unlock.number0",
+    "kind": "label",
+    "text": "zero",
+    "when": "In Carotte: UnlockPanel"
+  },
+  {
+    "id": "unlock.number2",
+    "kind": "label",
+    "text": "two",
+    "when": "In Carotte: UnlockPanel"
+  },
+  {
+    "id": "unlock.number3",
+    "kind": "label",
+    "text": "three",
+    "when": "In Carotte: UnlockPanel"
+  },
+  {
+    "id": "unlock.number4",
+    "kind": "label",
+    "text": "four",
+    "when": "In Carotte: UnlockPanel"
+  },
+  {
+    "id": "unlock.text",
+    "kind": "label",
+    "text": "With three or more tests, you’ll see which interests hold steady and which majors you keep picking.",
+    "when": "In Carotte: UnlockPanel"
+  },
+  {
+    "id": "header.menu",
+    "kind": "label",
+    "text": "Menu",
+    "when": "In Carotte: GlobalHeader"
+  },
+  {
+    "id": "header.close",
+    "kind": "label",
+    "text": "Close",
+    "when": "In Carotte: GlobalHeader"
+  },
+  {
+    "id": "header.closeMenu",
+    "kind": "label",
+    "text": "Close menu",
+    "when": "In Carotte: GlobalHeader"
+  },
+  {
+    "id": "header.label",
+    "kind": "label",
+    "text": "Main",
+    "when": "In Carotte: GlobalHeader"
+  },
+  {
+    "id": "breadcrumb.label",
+    "kind": "label",
+    "text": "Breadcrumb",
+    "when": "In Carotte: Breadcrumb"
+  },
+  {
+    "id": "sections.label",
+    "kind": "label",
+    "text": "Sections",
+    "when": "In Carotte: SectionNav"
+  },
+  {
+    "id": "feedbackBar.label",
+    "kind": "label",
+    "text": "Feedback",
+    "when": "In Carotte: FeedbackBar"
+  },
+  {
+    "id": "feedbackBar.short",
+    "kind": "label",
+    "text": "Help us improve.",
+    "when": "In Carotte: FeedbackBar"
+  },
+  {
+    "id": "feedbackBar.title",
+    "kind": "label",
+    "text": "Help improve Major Eye Test.",
+    "when": "In Carotte: FeedbackBar"
+  },
+  {
+    "id": "feedbackBar.text",
+    "kind": "label",
+    "text": "What’s working, and what’s confusing?",
+    "when": "In Carotte: FeedbackBar"
+  },
+  {
+    "id": "feedbackBar.give",
+    "kind": "label",
+    "text": "Give feedback",
+    "when": "In Carotte: FeedbackBar"
+  },
+  {
+    "id": "feedback.close",
+    "kind": "label",
+    "text": "Close feedback",
+    "when": "In Carotte: FeedbackSheet"
+  },
+  {
+    "id": "feedback.questions",
+    "kind": "label",
+    "text": "Feedback questions",
+    "when": "In Carotte: FeedbackSheet"
+  },
+  {
+    "id": "feedback.cancel",
+    "kind": "label",
+    "text": "Cancel",
+    "when": "In Carotte: FeedbackSheet"
+  },
+  {
+    "id": "feedback.sending",
+    "kind": "label",
+    "text": "Sending…",
+    "when": "In Carotte: FeedbackSheet"
+  },
+  {
+    "id": "feedback.send",
+    "kind": "label",
+    "text": "Send feedback",
+    "when": "In Carotte: FeedbackSheet"
+  },
+  {
+    "id": "test.roundOf",
+    "kind": "label",
+    "text": "Round {round} of {total}",
+    "when": "In Carotte: GameHead"
+  },
+  {
+    "id": "test.round",
+    "kind": "label",
+    "text": "Round {round}",
+    "when": "In Carotte: GameHead"
+  },
+  {
+    "id": "test.ofNoEnd",
+    "kind": "label",
+    "text": "of ∞",
+    "when": "In Carotte: GameHead"
+  },
+  {
+    "id": "test.untilDone",
+    "kind": "label",
+    "text": "of until you’re done",
+    "when": "In Carotte: GameHead"
+  },
+  {
+    "id": "test.rounds",
+    "kind": "label",
+    "text": "Rounds",
+    "when": "In Carotte: GameHead"
+  },
+  {
+    "id": "lens.beatOne",
+    "kind": "label",
+    "text": "Beat 1 major",
+    "when": "In Carotte: GameNote"
+  },
+  {
+    "id": "lens.beatMany",
+    "kind": "label",
+    "text": "Beat {number} majors in a row",
+    "when": "In Carotte: GameNote"
+  },
+  {
+    "id": "lens.inARow",
+    "kind": "label",
+    "text": "{number} in a row",
+    "when": "In Carotte: GameNote, Lens"
+  },
+  {
+    "id": "lens.newMajor",
+    "kind": "label",
+    "text": "Time for a new major",
+    "when": "In Carotte: Lens"
+  },
+  {
+    "id": "lens.retired",
+    "kind": "label",
+    "text": "{major} beat {number} in a row. Time for a new major.",
+    "when": "In Carotte: Phoropter"
+  },
+  {
+    "id": "start.adjust",
+    "kind": "label",
+    "text": "Adjust",
+    "when": "In Carotte: StartCard"
+  },
+  {
+    "id": "start.done",
+    "kind": "label",
+    "text": "Done",
+    "when": "In Carotte: StartCard"
+  },
+  {
+    "id": "options.rounds",
+    "kind": "label",
+    "text": "How many rounds",
+    "when": "In Carotte: TestOptions"
+  },
+  {
+    "id": "options.fields",
+    "kind": "label",
+    "text": "Fields to include",
+    "when": "In Carotte: TestOptions"
+  },
+  {
+    "id": "options.all",
+    "kind": "label",
+    "text": "All",
+    "when": "In Carotte: StartCard"
+  },
+  {
+    "id": "options.stem",
+    "kind": "label",
+    "text": "STEM",
+    "when": "In Carotte: StartCard"
+  },
+  {
+    "id": "options.notStem",
+    "kind": "label",
+    "text": "Non-STEM",
+    "when": "In Carotte: StartCard"
+  },
+  {
+    "id": "options.descriptions",
+    "kind": "label",
+    "text": "Show a short description under each major",
+    "when": "In Carotte: TestOptions"
+  },
+  {
+    "id": "aiAnswer.probablyNot",
+    "kind": "set-answer",
+    "text": "Probably not.",
+    "when": "Major page, “Will AI take my job?”"
+  },
+  {
+    "id": "aiNext.probablyNot",
+    "kind": "set-answer",
+    "text": "AI will change some of the work, but these jobs are expected to hold steady or grow.",
+    "when": "Major page, “Will AI take my job?”"
+  },
+  {
+    "id": "aiAnswer.dependsSomeShrink",
+    "kind": "set-answer",
+    "text": "It depends on the job.",
+    "when": "Major page, “Will AI take my job?”"
+  },
+  {
+    "id": "aiNext.dependsSomeShrink",
+    "kind": "set-answer",
+    "text": "Some of these jobs are expected to hold steady or grow. Others may shrink.",
+    "when": "Major page, “Will AI take my job?”"
+  },
+  {
+    "id": "aiAnswer.dependsRatings",
+    "kind": "set-answer",
+    "text": "It depends on the job.",
+    "when": "Major page, “Will AI take my job?”"
+  },
+  {
+    "id": "aiNext.dependsRatings",
+    "kind": "set-answer",
+    "text": "All of these jobs may shrink, but AI can do more of the work in some than in others.",
+    "when": "Major page, “Will AI take my job?”"
+  },
+  {
+    "id": "aiAnswer.tooSoon",
+    "kind": "set-answer",
+    "text": "Too soon to tell.",
+    "when": "Major page, “Will AI take my job?”"
+  },
+  {
+    "id": "aiNext.tooSoon",
+    "kind": "set-answer",
+    "text": "There may be fewer of these jobs, but it’s not clear that AI is the reason.",
+    "when": "Major page, “Will AI take my job?”"
+  },
+  {
+    "id": "aiAnswer.might",
+    "kind": "set-answer",
+    "text": "It might.",
+    "when": "Major page, “Will AI take my job?”"
+  },
+  {
+    "id": "aiNext.might",
+    "kind": "set-answer",
+    "text": "There may be fewer of these jobs, and AI can already do a lot of this work.",
+    "when": "Major page, “Will AI take my job?”"
+  },
+  {
+    "id": "degree.bachelorsDegree",
+    "kind": "label",
+    "text": "Bachelor’s degree",
+    "when": "Major page, career details"
+  },
+  {
+    "id": "picks.times",
+    "kind": "built-sentence",
+    "text": "Picked {number} times",
+    "when": "In Carotte: PickList",
+    "one": "Picked 1 time"
+  },
+  {
+    "id": "common.takeTest",
+    "kind": "label",
+    "text": "Take the test",
+    "when": "Header and buttons"
+  },
+  {
+    "id": "common.tryAgain",
+    "kind": "label",
+    "text": "Try again",
+    "when": "After a loading error"
+  },
+  {
+    "id": "common.myResults",
+    "kind": "label",
+    "text": "My results",
+    "when": "Page name and links"
+  },
+  {
+    "id": "common.browseMajors",
+    "kind": "label",
+    "text": "Browse majors",
+    "when": "Page name and links"
+  },
+  {
+    "id": "common.howItWorks",
+    "kind": "label",
+    "text": "How it works",
+    "when": "Page name and links"
+  },
+  {
+    "id": "header.home",
+    "kind": "screen-reader",
+    "text": "Major Eye Test, home",
+    "when": "Screen readers, on the site title"
+  },
+  {
+    "id": "header.resultsCount",
+    "kind": "built-sentence",
+    "text": "My results ({number})",
+    "when": "Header, after the first test"
+  },
+  {
+    "id": "breadcrumb.majors",
+    "kind": "label",
+    "text": "Majors",
+    "when": "Breadcrumb"
+  },
+  {
+    "id": "sections.whoItFits",
+    "kind": "label",
+    "text": "Who it fits",
+    "when": "Section menu, feedback question 4"
+  },
+  {
+    "id": "sections.careers",
+    "kind": "label",
+    "text": "Careers",
+    "when": "Section menu, feedback question 4"
+  },
+  {
+    "id": "route.highSchool",
+    "kind": "label",
+    "text": "High school",
+    "when": "Get ready, feedback question 6"
+  },
+  {
+    "id": "route.communityCollege",
+    "kind": "label",
+    "text": "Community college",
+    "when": "Get ready, feedback question 6"
+  },
+  {
+    "id": "feedback.title",
+    "kind": "label",
+    "text": "Help improve Major Eye Test",
+    "when": "Always"
+  },
+  {
+    "id": "feedback.intro",
+    "kind": "message",
+    "text": "Seven quick questions, about a minute. Every question is optional.",
+    "when": "Always"
+  },
+  {
+    "id": "feedback.closerLook",
+    "kind": "feedback-question",
+    "text": "Did it point you to majors worth a closer look?",
+    "when": "Question 1"
+  },
+  {
+    "id": "feedback.closerLookLow",
+    "kind": "label",
+    "text": "Not at all",
+    "when": "Label at 1"
+  },
+  {
+    "id": "feedback.closerLookHigh",
+    "kind": "label",
+    "text": "Definitely",
+    "when": "Label at 5"
+  },
+  {
+    "id": "feedback.newMajor",
+    "kind": "feedback-question",
+    "text": "Did it show you a major you hadn’t thought about before?",
+    "when": "Question 2"
+  },
+  {
+    "id": "feedback.newMajorYes",
+    "kind": "label",
+    "text": "Yes",
+    "when": "Answer"
+  },
+  {
+    "id": "feedback.newMajorNo",
+    "kind": "label",
+    "text": "No",
+    "when": "Answer"
+  },
+  {
+    "id": "feedback.newMajorNotSure",
+    "kind": "label",
+    "text": "Not sure",
+    "when": "Answer"
+  },
+  {
+    "id": "feedback.easyToUse",
+    "kind": "feedback-question",
+    "text": "How easy was the test to use?",
+    "when": "Question 3"
+  },
+  {
+    "id": "feedback.easyToUseLow",
+    "kind": "label",
+    "text": "Very hard",
+    "when": "Label at 1"
+  },
+  {
+    "id": "feedback.easyToUseHigh",
+    "kind": "label",
+    "text": "Very easy",
+    "when": "Label at 5"
+  },
+  {
+    "id": "feedback.mostUseful",
+    "kind": "feedback-question",
+    "text": "Which part was most useful?",
+    "when": "Question 4"
+  },
+  {
+    "id": "feedback.mostUsefulTest",
+    "kind": "label",
+    "text": "The test itself",
+    "when": "Answer"
+  },
+  {
+    "id": "feedback.mostUsefulLike",
+    "kind": "label",
+    "text": "What a major is like",
+    "when": "Answer"
+  },
+  {
+    "id": "feedback.mostUsefulReady",
+    "kind": "label",
+    "text": "Get ready and where to apply",
+    "when": "Answer"
+  },
+  {
+    "id": "feedback.mostUsefulNotSure",
+    "kind": "label",
+    "text": "Not sure yet",
+    "when": "Answer"
+  },
+  {
+    "id": "feedback.recommend",
+    "kind": "feedback-question",
+    "text": "How likely are you to recommend it to a friend?",
+    "when": "Question 5"
+  },
+  {
+    "id": "feedback.recommendLow",
+    "kind": "label",
+    "text": "Not likely",
+    "when": "Label at 1"
+  },
+  {
+    "id": "feedback.recommendHigh",
+    "kind": "label",
+    "text": "Very likely",
+    "when": "Label at 5"
+  },
+  {
+    "id": "feedback.whereNow",
+    "kind": "feedback-question",
+    "text": "Where are you right now?",
+    "when": "Question 6"
+  },
+  {
+    "id": "feedback.whereNowFourYear",
+    "kind": "label",
+    "text": "Four-year college",
+    "when": "Answer"
+  },
+  {
+    "id": "feedback.whereNowWorking",
+    "kind": "label",
+    "text": "Working or taking a break",
+    "when": "Answer"
+  },
+  {
+    "id": "feedback.whereNowElse",
+    "kind": "label",
+    "text": "Something else",
+    "when": "Answer"
+  },
+  {
+    "id": "feedback.comment",
+    "kind": "feedback-question",
+    "text": "Anything else?",
+    "when": "Question 7"
+  },
+  {
+    "id": "feedback.commentExample",
+    "kind": "message",
+    "text": "Anything confusing, missing or great?",
+    "when": "Comment box is empty"
+  },
+  {
+    "id": "feedback.commentFull",
+    "kind": "built-sentence",
+    "text": "That’s the limit: {number} characters.",
+    "when": "Comment is full"
+  },
+  {
+    "id": "feedback.testerCode",
+    "kind": "label",
+    "text": "Tester code, if you were given one",
+    "when": "Always"
+  },
+  {
+    "id": "feedback.testerCodeExample",
+    "kind": "label",
+    "text": "Like T07",
+    "when": "Code box is empty"
+  },
+  {
+    "id": "feedback.testerCodeError",
+    "kind": "message",
+    "text": "Tester codes can only use letters, numbers, hyphens and underscores.",
+    "when": "Wrong character in the code"
+  },
+  {
+    "id": "feedback.privacy",
+    "kind": "message",
+    "text": "We don’t collect your name or email. Please don’t add anything personal.",
+    "when": "Always"
+  },
+  {
+    "id": "feedback.alsoSent",
+    "kind": "message",
+    "text": "With your answers, we send the page you’re on, your device type, how many tests you’ve taken, your interest code and a random ID.",
+    "when": "Always"
+  },
+  {
+    "id": "feedback.sentTitle",
+    "kind": "message",
+    "text": "Thanks for the feedback!",
+    "when": "Sent"
+  },
+  {
+    "id": "feedback.sentText",
+    "kind": "message",
+    "text": "It helps make Major Eye Test better for the next student.",
+    "when": "Sent"
+  },
+  {
+    "id": "feedback.backToPage",
+    "kind": "label",
+    "text": "Back to the page",
+    "when": "Sent, or saved for later"
+  },
+  {
+    "id": "feedback.waitingTitle",
+    "kind": "message",
+    "text": "We couldn’t send your answers right now.",
+    "when": "Saved to send later"
+  },
+  {
+    "id": "feedback.waitingText",
+    "kind": "message",
+    "text": "They’re saved in this browser and will send the next time you open Major Eye Test.",
+    "when": "Saved to send later"
+  },
+  {
+    "id": "feedback.failed",
+    "kind": "message",
+    "text": "We couldn’t send your answers. Check your connection and try again.",
+    "when": "Can’t send or save"
+  },
+  {
+    "id": "common.storageBlocked",
+    "kind": "message",
+    "text": "This browser is blocking saved data, so the test can’t keep your picks. Allow it in your browser’s settings, or use another browser.",
+    "when": "Home, Test"
+  },
+  {
+    "id": "common.needsScripts",
+    "kind": "message",
+    "text": "This page needs JavaScript. Turn it on in your browser’s settings, then reload the page.",
+    "when": "Home, Test, both results pages"
+  },
+  {
+    "id": "common.fields",
+    "kind": "built-sentence",
+    "text": "{number} fields",
+    "when": "Home, Test result",
+    "one": "1 field"
+  },
+  {
+    "id": "results.allFields",
+    "kind": "label",
+    "text": "All fields",
+    "when": "Card heading"
+  },
+  {
+    "id": "results.picks",
+    "kind": "built-sentence",
+    "text": "{number} picks",
+    "when": "Card heading",
+    "one": "1 pick"
+  },
+  {
+    "id": "results.seen",
+    "kind": "built-sentence",
+    "text": "{number} majors seen",
+    "when": "Card heading",
+    "one": "1 major seen"
+  },
+  {
+    "id": "results.themes",
+    "kind": "built-sentence",
+    "text": "{first} and {second}",
+    "when": "Joins two short phrases about interest types"
+  },
+  {
+    "id": "results.oneField",
+    "kind": "built-sentence",
+    "text": "Your picks leaned toward one field: {field}.",
+    "when": "Test result, one field stands out"
+  },
+  {
+    "id": "results.twoFields",
+    "kind": "built-sentence",
+    "text": "Your picks leaned toward two fields: {fields}.",
+    "when": "Test result, two stand out"
+  },
+  {
+    "id": "results.cameBack",
+    "kind": "built-sentence",
+    "text": "You kept coming back to {majors}.",
+    "when": "Summary"
+  },
+  {
+    "id": "results.codeOrder",
+    "kind": "message",
+    "text": "The strongest comes first. A gray letter is a toss-up.",
+    "when": "Interest code note"
+  },
+  {
+    "id": "results.moreCodes",
+    "kind": "label",
+    "text": "More about interest codes",
+    "when": "Interest code note"
+  },
+  {
+    "id": "results.fewFields",
+    "kind": "message",
+    "text": "This code may say more about the fields you chose than about you. Take a test with all fields to compare.",
+    "when": "Under the interest code, when an interest type belongs to fewer than five majors in the chosen fields. My results checks the fields from all saved tests."
+  },
+  {
+    "id": "results.leanTitle",
+    "kind": "label",
+    "text": "How your picks lean",
+    "when": "Heading"
+  },
+  {
+    "id": "results.neutral",
+    "kind": "message",
+    "text": "The middle line is neutral: picked about as often as not.",
+    "when": "Under the lean bars"
+  },
+  {
+    "id": "results.yourPicks",
+    "kind": "label",
+    "text": "Your picks",
+    "when": "Section heading"
+  },
+  {
+    "id": "results.next",
+    "kind": "label",
+    "text": "What’s next",
+    "when": "Section heading"
+  },
+  {
+    "id": "results.early",
+    "kind": "message",
+    "text": "Early read.",
+    "when": "Eye meter, 1 test"
+  },
+  {
+    "id": "results.clearer",
+    "kind": "message",
+    "text": "Getting clearer.",
+    "when": "Eye meter, 2 or 3 tests"
+  },
+  {
+    "id": "results.sharp",
+    "kind": "message",
+    "text": "Sharp read.",
+    "when": "Eye meter, 4 or more"
+  },
+  {
+    "id": "results.testsIn",
+    "kind": "built-sentence",
+    "text": "{number} tests in.",
+    "when": "Eye meter",
+    "one": "1 test in."
+  },
+  {
+    "id": "results.talkTitle",
+    "kind": "label",
+    "text": "Talk it over",
+    "when": "Heading"
+  },
+  {
+    "id": "results.talkWeek",
+    "kind": "message",
+    "text": "Which of these majors would you want to try for a week, and why?",
+    "when": "Talk it over"
+  },
+  {
+    "id": "results.talkClasses",
+    "kind": "message",
+    "text": "Which classes make time disappear for you, and which do you watch the clock in?",
+    "when": "Talk it over"
+  },
+  {
+    "id": "results.handout",
+    "kind": "label",
+    "text": "Bring this to a counselor, teacher or family member",
+    "when": "Counselor band"
+  },
+  {
+    "id": "results.printFoot",
+    "kind": "built-sentence",
+    "text": "From Major Eye Test: {address}",
+    "when": "Printed pages only"
+  },
+  {
+    "id": "recent.title",
+    "kind": "label",
+    "text": "Recent picks",
+    "when": "My results, Browse majors"
+  },
+  {
+    "id": "recent.times",
+    "kind": "built-sentence",
+    "text": "{number}×",
+    "when": "My results, Browse majors"
+  },
+  {
+    "id": "recent.beatIn",
+    "kind": "built-sentence",
+    "text": "Beat {number} majors in a row in Test {test}, {date}.",
+    "when": "My results, Browse majors"
+  },
+  {
+    "id": "common.majors",
+    "kind": "built-sentence",
+    "text": "{number} majors",
+    "when": "Home, Browse majors",
+    "one": "1 major"
+  },
+  {
+    "id": "feedback.use",
+    "kind": "message",
+    "text": "We use your answers only to make Major Eye Test better, and we delete them within 3 months.",
+    "when": "Always"
+  },
+  {
+    "id": "feedback.dataLink",
+    "kind": "label",
+    "text": "Your data",
+    "when": "Always, a link to the data statement"
+  },
+  {
+    "id": "common.clearFilters",
+    "kind": "label",
+    "text": "Clear filters",
+    "when": "A filter is on (Major, Feedback review)"
+  },
+  {
+    "id": "salary.medianHourly",
+    "kind": "label",
+    "text": "typical hourly pay",
+    "when": "Jobs with hourly pay only"
+  },
+  {
+    "id": "interest.typesIntro",
+    "kind": "message",
+    "text": "Many career counselors sort interests into six types. Your interest code, also called a Holland code, is your top three.",
+    "when": "A major’s page and the interest code note. Its sources are stored with How it works."
+  }
+]

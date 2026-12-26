@@ -1,0 +1,639 @@
+/* Carotte color tokens: generated from build/tokens by style-dictionary.config.mjs. Do not edit by hand. */
+:root, [data-theme="light"] {
+  --gray-50: #f3f8f6; /** oklch(0.975 0.006 170.4). 1.07:1 on white, 1.09:1 on clinic gray, 14.89:1 on gray-950. */
+  --gray-100: #e9eeec; /** oklch(0.945 0.006 170.4). 1.17:1 on white, 1.00:1 on clinic gray, 13.62:1 on gray-950. */
+  --gray-200: #d8e0dd; /** oklch(0.900 0.010 171.8). 1.34:1 on white, 1.15:1 on clinic gray, 11.89:1 on gray-950. */
+  --gray-300: #c1cac6; /** oklch(0.831 0.011 167.7). 1.68:1 on white, 1.43:1 on clinic gray, 9.53:1 on gray-950. */
+  --gray-400: #a6afab; /** oklch(0.746 0.012 167.7). 2.25:1 on white, 1.92:1 on clinic gray, 7.11:1 on gray-950. */
+  --gray-500: #8b9390; /** oklch(0.656 0.010 171.6). 3.15:1 on white, 2.68:1 on clinic gray, 5.08:1 on gray-950. */
+  --gray-600: #717875; /** oklch(0.566 0.010 168.5). 4.52:1 on white, 3.85:1 on clinic gray, 3.53:1 on gray-950. */
+  --gray-700: #585f5d; /** oklch(0.479 0.009 177.0). 6.54:1 on white, 5.58:1 on clinic gray, 2.44:1 on gray-950. */
+  --gray-800: #434947; /** oklch(0.399 0.009 174.0). 9.20:1 on white, 7.84:1 on clinic gray, 1.74:1 on gray-950. */
+  --gray-900: #2e3532; /** oklch(0.321 0.011 168.0). 12.56:1 on white, 10.71:1 on clinic gray, 1.27:1 on gray-950. */
+  --gray-950: #1d2321; /** oklch(0.249 0.009 173.4). 15.97:1 on white, 13.62:1 on clinic gray, 1.00:1 on gray-950. */
+  --gray-975: #131917; /** oklch(0.206 0.010 173.1). 17.81:1 on white, 15.19:1 on clinic gray, 1.11:1 on gray-950. */
+  --navy-50: #f2f7fe; /** oklch(0.974 0.011 256.7). 1.08:1 on white, 1.09:1 on clinic gray, 14.84:1 on gray-950. */
+  --navy-100: #e3eefe; /** oklch(0.946 0.025 257.6). 1.17:1 on white, 1.00:1 on clinic gray, 13.64:1 on gray-950. */
+  --navy-200: #cae0ff; /** oklch(0.900 0.049 256.9). 1.34:1 on white, 1.15:1 on clinic gray, 11.88:1 on gray-950. */
+  --navy-300: #abcaf4; /** oklch(0.831 0.068 256.1). 1.68:1 on white, 1.43:1 on clinic gray, 9.50:1 on gray-950. */
+  --navy-400: #89afe1; /** oklch(0.745 0.084 255.5). 2.26:1 on white, 1.93:1 on clinic gray, 7.06:1 on gray-950. */
+  --navy-500: #6a93ca; /** oklch(0.656 0.094 256.0). 3.16:1 on white, 2.70:1 on clinic gray, 5.05:1 on gray-950. */
+  --navy-600: #4b77b3; /** oklch(0.565 0.106 256.5). 4.58:1 on white, 3.90:1 on clinic gray, 3.49:1 on gray-950. */
+  --navy-700: #335e98; /** oklch(0.480 0.106 256.5). 6.57:1 on white, 5.60:1 on clinic gray, 2.43:1 on gray-950. */
+  --navy-800: #1f487c; /** oklch(0.401 0.099 255.7). 9.23:1 on white, 7.87:1 on clinic gray, 1.73:1 on gray-950. */
+  --navy-900: #0f325f; /** oklch(0.319 0.089 256.4). 12.79:1 on white, 10.91:1 on clinic gray, 1.25:1 on gray-950. */
+  --navy-950: #032146; /** oklch(0.251 0.078 255.6). 16.03:1 on white, 13.67:1 on clinic gray, 1.00:1 on gray-950. */
+  --gold-50: #fef6e5; /** oklch(0.975 0.024 85.8). 1.08:1 on white, 1.09:1 on clinic gray, 14.85:1 on gray-950. */
+  --gold-100: #fdebc5; /** oklch(0.945 0.053 85.6). 1.18:1 on white, 1.00:1 on clinic gray, 13.59:1 on gray-950. */
+  --gold-200: #f3dba8; /** oklch(0.899 0.071 85.7). 1.35:1 on white, 1.15:1 on clinic gray, 11.80:1 on gray-950. */
+  --gold-300: #e3c37d; /** oklch(0.829 0.096 85.8). 1.70:1 on white, 1.45:1 on clinic gray, 9.41:1 on gray-950. */
+  --gold-400: #cca750; /** oklch(0.745 0.114 86.3). 2.28:1 on white, 1.94:1 on clinic gray, 7.01:1 on gray-950. */
+  --gold-500: #b18b28; /** oklch(0.656 0.120 86.5). 3.19:1 on white, 2.72:1 on clinic gray, 5.02:1 on gray-950. */
+  --gold-600: #947006; /** oklch(0.566 0.114 85.8). 4.59:1 on white, 3.91:1 on clinic gray, 3.48:1 on gray-950. */
+  --gold-700: #765901; /** oklch(0.481 0.098 86.4). 6.56:1 on white, 5.60:1 on clinic gray, 2.43:1 on gray-950. */
+  --gold-800: #5b4400; /** oklch(0.400 0.082 86.6). 9.24:1 on white, 7.88:1 on clinic gray, 1.73:1 on gray-950. */
+  --gold-900: #423000; /** oklch(0.321 0.066 85.8). 12.69:1 on white, 10.82:1 on clinic gray, 1.26:1 on gray-950. */
+  --gold-950: #2d1f00; /** oklch(0.250 0.051 84.2). 16.06:1 on white, 13.69:1 on clinic gray, 1.01:1 on gray-950. */
+  --red-50: #fcf5f4; /** oklch(0.975 0.008 27.2). 1.08:1 on white, 1.09:1 on clinic gray, 14.84:1 on gray-950. */
+  --red-100: #fee7e3; /** oklch(0.945 0.026 29.4). 1.18:1 on white, 1.01:1 on clinic gray, 13.50:1 on gray-950. */
+  --red-200: #ffd2cb; /** oklch(0.900 0.052 28.4). 1.37:1 on white, 1.17:1 on clinic gray, 11.66:1 on gray-950. */
+  --red-300: #feb0a6; /** oklch(0.829 0.093 27.3). 1.75:1 on white, 1.50:1 on clinic gray, 9.11:1 on gray-950. */
+  --red-400: #fd8476; /** oklch(0.746 0.150 28.0). 2.40:1 on white, 2.05:1 on clinic gray, 6.65:1 on gray-950. */
+  --red-500: #ee564a; /** oklch(0.655 0.190 27.9). 3.46:1 on white, 2.95:1 on clinic gray, 4.61:1 on gray-950. */
+  --red-600: #ce362e; /** oklch(0.565 0.190 28.0). 5.01:1 on white, 4.27:1 on clinic gray, 3.19:1 on gray-950. */
+  --red-700: #b00d10; /** oklch(0.480 0.190 28.0). 7.21:1 on white, 6.15:1 on clinic gray, 2.21:1 on gray-950. */
+  --red-800: #8a0308; /** oklch(0.400 0.161 27.9). 10.01:1 on white, 8.54:1 on clinic gray, 1.60:1 on gray-950. */
+  --red-900: #630707; /** oklch(0.319 0.123 28.0). 13.43:1 on white, 11.45:1 on clinic gray, 1.19:1 on gray-950. */
+  --red-950: #430706; /** oklch(0.249 0.090 27.6). 16.51:1 on white, 14.08:1 on clinic gray, 1.03:1 on gray-950. */
+  --amber-50: #fdf5ef; /** oklch(0.975 0.012 59.6). 1.08:1 on white, 1.09:1 on clinic gray, 14.82:1 on gray-950. */
+  --amber-100: #fee9d8; /** oklch(0.946 0.032 61.4). 1.18:1 on white, 1.00:1 on clinic gray, 13.59:1 on gray-950. */
+  --amber-200: #ffd5b4; /** oklch(0.901 0.064 60.0). 1.36:1 on white, 1.16:1 on clinic gray, 11.74:1 on gray-950. */
+  --amber-300: #f7b886; /** oklch(0.829 0.098 59.3). 1.73:1 on white, 1.47:1 on clinic gray, 9.25:1 on gray-950. */
+  --amber-400: #e9964c; /** oklch(0.744 0.134 60.0). 2.35:1 on white, 2.00:1 on clinic gray, 6.79:1 on gray-950. */
+  --amber-500: #d37600; /** oklch(0.656 0.154 60.1). 3.30:1 on white, 2.81:1 on clinic gray, 4.84:1 on gray-950. */
+  --amber-600: #ac6008; /** oklch(0.565 0.130 59.9). 4.74:1 on white, 4.04:1 on clinic gray, 3.37:1 on gray-950. */
+  --amber-700: #894c06; /** oklch(0.480 0.110 60.3). 6.77:1 on white, 5.78:1 on clinic gray, 2.36:1 on gray-950. */
+  --amber-800: #6b3902; /** oklch(0.400 0.093 59.5). 9.50:1 on white, 8.10:1 on clinic gray, 1.68:1 on gray-950. */
+  --amber-900: #4e2801; /** oklch(0.321 0.075 59.6). 12.90:1 on white, 11.00:1 on clinic gray, 1.24:1 on gray-950. */
+  --amber-950: #361900; /** oklch(0.250 0.060 58.4). 16.20:1 on white, 13.82:1 on clinic gray, 1.01:1 on gray-950. */
+  --garnet-50: #fef4f7; /** oklch(0.976 0.011 357.0). 1.08:1 on white, 1.09:1 on clinic gray, 14.83:1 on gray-950. */
+  --garnet-100: #fee6ee; /** oklch(0.947 0.028 355.4). 1.18:1 on white, 1.01:1 on clinic gray, 13.52:1 on gray-950. */
+  --garnet-200: #fbd0e0; /** oklch(0.899 0.052 353.9). 1.38:1 on white, 1.18:1 on clinic gray, 11.56:1 on gray-950. */
+  --garnet-300: #f0b4ca; /** oklch(0.831 0.075 355.0). 1.74:1 on white, 1.48:1 on clinic gray, 9.19:1 on gray-950. */
+  --garnet-400: #e091b0; /** oklch(0.745 0.103 354.7). 2.37:1 on white, 2.02:1 on clinic gray, 6.73:1 on gray-950. */
+  --garnet-500: #cd6c95; /** oklch(0.654 0.131 354.6). 3.40:1 on white, 2.90:1 on clinic gray, 4.70:1 on gray-950. */
+  --garnet-600: #af517a; /** oklch(0.564 0.131 354.7). 4.91:1 on white, 4.18:1 on clinic gray, 3.26:1 on gray-950. */
+  --garnet-700: #933861; /** oklch(0.480 0.130 355.1). 7.05:1 on white, 6.01:1 on clinic gray, 2.27:1 on gray-950. */
+  --garnet-800: #73294b; /** oklch(0.400 0.111 354.7). 9.78:1 on white, 8.34:1 on clinic gray, 1.63:1 on gray-950. */
+  --garnet-900: #521d35; /** oklch(0.319 0.084 354.7). 13.24:1 on white, 11.29:1 on clinic gray, 1.21:1 on gray-950. */
+  --garnet-950: #371323; /** oklch(0.249 0.061 354.6). 16.41:1 on white, 13.99:1 on clinic gray, 1.03:1 on gray-950. */
+  --topaz-50: #fef5ed; /** oklch(0.975 0.014 64.3). 1.08:1 on white, 1.09:1 on clinic gray, 14.83:1 on gray-950. */
+  --topaz-100: #fde9d8; /** oklch(0.946 0.031 62.8). 1.18:1 on white, 1.00:1 on clinic gray, 13.56:1 on gray-950. */
+  --topaz-200: #f7d7bd; /** oklch(0.899 0.050 61.2). 1.36:1 on white, 1.16:1 on clinic gray, 11.72:1 on gray-950. */
+  --topaz-300: #eabd98; /** oklch(0.829 0.072 61.0). 1.72:1 on white, 1.46:1 on clinic gray, 9.30:1 on gray-950. */
+  --topaz-400: #d99e6a; /** oklch(0.744 0.098 61.8). 2.32:1 on white, 1.98:1 on clinic gray, 6.88:1 on gray-950. */
+  --topaz-500: #c67d35; /** oklch(0.654 0.125 61.8). 3.29:1 on white, 2.80:1 on clinic gray, 4.86:1 on gray-950. */
+  --topaz-600: #a9620f; /** oklch(0.565 0.125 61.8). 4.73:1 on white, 4.03:1 on clinic gray, 3.38:1 on gray-950. */
+  --topaz-700: #884d03; /** oklch(0.480 0.109 62.2). 6.75:1 on white, 5.76:1 on clinic gray, 2.37:1 on gray-950. */
+  --topaz-800: #693b03; /** oklch(0.400 0.090 62.7). 9.43:1 on white, 8.04:1 on clinic gray, 1.69:1 on gray-950. */
+  --topaz-900: #4d2900; /** oklch(0.321 0.074 62.4). 12.86:1 on white, 10.97:1 on clinic gray, 1.24:1 on gray-950. */
+  --topaz-950: #351a00; /** oklch(0.250 0.058 61.4). 16.16:1 on white, 13.78:1 on clinic gray, 1.01:1 on gray-950. */
+  --amethyst-50: #f8f5fd; /** oklch(0.975 0.011 303.1). 1.08:1 on white, 1.09:1 on clinic gray, 14.81:1 on gray-950. */
+  --amethyst-100: #f1e9fd; /** oklch(0.946 0.028 303.9). 1.18:1 on white, 1.01:1 on clinic gray, 13.55:1 on gray-950. */
+  --amethyst-200: #e6d6fa; /** oklch(0.900 0.051 305.5). 1.37:1 on white, 1.17:1 on clinic gray, 11.69:1 on gray-950. */
+  --amethyst-300: #d2bcef; /** oklch(0.830 0.074 304.5). 1.72:1 on white, 1.47:1 on clinic gray, 9.27:1 on gray-950. */
+  --amethyst-400: #bb9ce1; /** oklch(0.745 0.103 304.6). 2.34:1 on white, 2.00:1 on clinic gray, 6.81:1 on gray-950. */
+  --amethyst-500: #a37bd0; /** oklch(0.655 0.129 304.8). 3.33:1 on white, 2.84:1 on clinic gray, 4.79:1 on gray-950. */
+  --amethyst-600: #8860b3; /** oklch(0.566 0.130 304.8). 4.80:1 on white, 4.10:1 on clinic gray, 3.32:1 on gray-950. */
+  --amethyst-700: #6f4797; /** oklch(0.480 0.129 305.1). 6.94:1 on white, 5.92:1 on clinic gray, 2.30:1 on gray-950. */
+  --amethyst-800: #563577; /** oklch(0.400 0.111 305.0). 9.67:1 on white, 8.25:1 on clinic gray, 1.65:1 on gray-950. */
+  --amethyst-900: #3d2655; /** oklch(0.321 0.084 304.7). 13.07:1 on white, 11.14:1 on clinic gray, 1.22:1 on gray-950. */
+  --amethyst-950: #291939; /** oklch(0.251 0.061 305.5). 16.25:1 on white, 13.85:1 on clinic gray, 1.02:1 on gray-950. */
+  --slate-50: #f1f8fd; /** oklch(0.975 0.010 238.5). 1.07:1 on white, 1.09:1 on clinic gray, 14.90:1 on gray-950. */
+  --slate-100: #def0fd; /** oklch(0.946 0.026 239.1). 1.17:1 on white, 1.00:1 on clinic gray, 13.68:1 on gray-950. */
+  --slate-200: #c6e2f8; /** oklch(0.899 0.042 241.7). 1.34:1 on white, 1.15:1 on clinic gray, 11.89:1 on gray-950. */
+  --slate-300: #a4cdeb; /** oklch(0.829 0.061 240.2). 1.68:1 on white, 1.43:1 on clinic gray, 9.52:1 on gray-950. */
+  --slate-400: #7bb4dc; /** oklch(0.746 0.083 239.9). 2.23:1 on white, 1.90:1 on clinic gray, 7.15:1 on gray-950. */
+  --slate-500: #4e99ca; /** oklch(0.655 0.105 239.7). 3.12:1 on white, 2.66:1 on clinic gray, 5.12:1 on gray-950. */
+  --slate-600: #317dad; /** oklch(0.565 0.105 240.2). 4.50:1 on white, 3.84:1 on clinic gray, 3.55:1 on gray-950. */
+  --slate-700: #0e6492; /** oklch(0.480 0.105 239.8). 6.45:1 on white, 5.50:1 on clinic gray, 2.48:1 on gray-950. */
+  --slate-800: #054d72; /** oklch(0.400 0.088 239.5). 9.09:1 on white, 7.75:1 on clinic gray, 1.76:1 on gray-950. */
+  --slate-900: #063752; /** oklch(0.321 0.068 239.5). 12.53:1 on white, 10.68:1 on clinic gray, 1.27:1 on gray-950. */
+  --slate-950: #062437; /** oklch(0.249 0.050 240.9). 15.97:1 on white, 13.61:1 on clinic gray, 1.00:1 on gray-950. */
+  --aqua-50: #e6fcfd; /** oklch(0.975 0.023 200.1). 1.07:1 on white, 1.10:1 on clinic gray, 14.99:1 on gray-950. */
+  --aqua-100: #d7f4f5; /** oklch(0.947 0.030 199.2). 1.16:1 on white, 1.01:1 on clinic gray, 13.80:1 on gray-950. */
+  --aqua-200: #bfe7e9; /** oklch(0.900 0.042 200.2). 1.33:1 on white, 1.13:1 on clinic gray, 12.04:1 on gray-950. */
+  --aqua-300: #99d4d7; /** oklch(0.831 0.060 200.0). 1.65:1 on white, 1.40:1 on clinic gray, 9.70:1 on gray-950. */
+  --aqua-400: #68bcc1; /** oklch(0.744 0.082 200.6). 2.20:1 on white, 1.87:1 on clinic gray, 7.27:1 on gray-950. */
+  --aqua-500: #21a4aa; /** oklch(0.656 0.105 199.8). 3.02:1 on white, 2.57:1 on clinic gray, 5.29:1 on gray-950. */
+  --aqua-600: #10868b; /** oklch(0.565 0.093 199.6). 4.37:1 on white, 3.73:1 on clinic gray, 3.65:1 on gray-950. */
+  --aqua-700: #036b70; /** oklch(0.480 0.081 200.5). 6.29:1 on white, 5.36:1 on clinic gray, 2.54:1 on gray-950. */
+  --aqua-800: #085255; /** oklch(0.400 0.065 199.3). 8.94:1 on white, 7.62:1 on clinic gray, 1.79:1 on gray-950. */
+  --aqua-900: #043b3d; /** oklch(0.321 0.052 198.8). 12.37:1 on white, 10.54:1 on clinic gray, 1.29:1 on gray-950. */
+  --aqua-950: #012729; /** oklch(0.248 0.041 200.1). 15.87:1 on white, 13.53:1 on clinic gray, 1.01:1 on gray-950. */
+  --peridot-50: #f5fae6; /** oklch(0.976 0.027 118.3). 1.07:1 on white, 1.10:1 on clinic gray, 14.98:1 on gray-950. */
+  --peridot-100: #ebf1d6; /** oklch(0.946 0.036 117.3). 1.16:1 on white, 1.01:1 on clinic gray, 13.76:1 on gray-950. */
+  --peridot-200: #dbe3be; /** oklch(0.900 0.050 117.3). 1.33:1 on white, 1.14:1 on clinic gray, 11.98:1 on gray-950. */
+  --peridot-300: #c3ce99; /** oklch(0.830 0.072 117.5). 1.67:1 on white, 1.42:1 on clinic gray, 9.59:1 on gray-950. */
+  --peridot-400: #a7b56c; /** oklch(0.745 0.098 117.7). 2.22:1 on white, 1.89:1 on clinic gray, 7.20:1 on gray-950. */
+  --peridot-500: #8a9b37; /** oklch(0.656 0.126 118.2). 3.08:1 on white, 2.62:1 on clinic gray, 5.19:1 on gray-950. */
+  --peridot-600: #707f13; /** oklch(0.565 0.125 117.9). 4.44:1 on white, 3.78:1 on clinic gray, 3.60:1 on gray-950. */
+  --peridot-700: #596506; /** oklch(0.480 0.109 117.6). 6.39:1 on white, 5.44:1 on clinic gray, 2.50:1 on gray-950. */
+  --peridot-800: #444e05; /** oklch(0.401 0.090 118.0). 8.98:1 on white, 7.66:1 on clinic gray, 1.78:1 on gray-950. */
+  --peridot-900: #303701; /** oklch(0.319 0.073 117.4). 12.56:1 on white, 10.71:1 on clinic gray, 1.27:1 on gray-950. */
+  --peridot-950: #1f2500; /** oklch(0.250 0.058 118.4). 15.87:1 on white, 13.54:1 on clinic gray, 1.01:1 on gray-950. */
+  --white: #ffffff; /** Chart white: cards, lens faces, the Rx slip. */
+  --black: #000000; /** Eye-chart black: body text and headings. */
+  --duochrome-red: #d8342b; /** The test’s lens A. Reach it only through lens-a. */
+  --duochrome-red-soft: #fbe4e2; /** Tint for lens A. Reach it only through lens-a-soft. */
+  --duochrome-green: #0b6e4f; /** The test’s lens B. Reach it only through lens-b. */
+  --duochrome-green-soft: #dcefe8; /** Tint for lens B. Reach it only through lens-b-soft. */
+  --gunmetal-500: #5a6064; /** Highlight stop of the phoropter knob gradient. */
+  --gunmetal-700: #2a2d30; /** Phoropter housing. */
+  --gunmetal-800: #232628; /** Ring around the phoropter knob. */
+  --gunmetal-900: #1a1c1e; /** Shadow stop of the phoropter knob gradient. */
+  --sheet-scrim: rgba(20, 22, 24, 0.5); /** Scrim behind the open feedback sheet: 50% gunmetal. */
+  --surface-page: var(--gray-100); /** Page background on every page: the exam room. */
+  --surface-card: var(--white); /** Cards, lens faces, the header, footer and sheets. Charts sit here. */
+  --surface-quiet: var(--gray-50); /** Quiet panels inside a card; hover fill of secondary buttons. */
+  --surface-track: var(--gray-200); /** Empty part of meters, gauges and progress bars. */
+  --surface-selected: var(--navy-50); /** Fill of a selected chip, row or option. Pair with rule-strong. */
+  --surface-inverse: var(--gunmetal-700); /** Phoropter housing and dark tooltips. */
+  --text-primary: var(--black); /** Headings and body copy on page, card and quiet surfaces. */
+  --text-muted: var(--gray-800); /** Secondary text: counts, values, helper lines. */
+  --text-soft: var(--gray-700); /** Tertiary text: breadcrumb separators, captions, axis labels. */
+  --text-disabled: var(--gray-500); /** Disabled labels. Exempt from contrast minimums; never the only cue. */
+  --text-on-inverse: var(--white); /** Text and icons on surface-inverse. */
+  --text-link: var(--navy-800); /** Inline links, underlined. Nav links stay text-primary. */
+  --text-link-hover: var(--navy-950); /** Link on hover. */
+  --rule-default: var(--gray-300); /** Card edges and list dividers. Decorative: under 3:1. */
+  --rule-quiet: var(--gray-200); /** Dividers inside a card. */
+  --rule-control: var(--gray-600); /** Borders of inputs, checkboxes and unselected chips: 3:1 or more. */
+  --rule-strong: var(--navy-900); /** Secondary button borders, selected marks, the current-page underline. */
+  --rule-accent: var(--gold-400); /** The gold hairline under the global header. Hardware only. */
+  --action-primary: var(--navy-900); /** Primary button fill, badges, the Latest pill. */
+  --action-primary-hover: var(--navy-800); /** Primary button on hover. */
+  --action-primary-pressed: var(--navy-950); /** Primary button while pressed. */
+  --action-primary-disabled: var(--gray-300); /** Primary button when disabled. */
+  --action-secondary: var(--white); /** Secondary button fill, with a rule-strong border. */
+  --action-secondary-hover: var(--gray-50); /** Secondary button on hover. */
+  --on-action-primary: var(--white); /** Label and icon on action-primary, hover and pressed. */
+  --on-action-disabled: var(--gray-700); /** Label on a disabled button. */
+  --on-action-secondary: var(--navy-900); /** Label of a secondary button. */
+  --on-highlight-tint: var(--gold-900); /** Text on highlight-tint. Give the chip a 1px highlight-fill border on light surfaces. */
+  --focus-ring: var(--navy-700); /** Focus ring on every surface but the phoropter: 3px solid, 3px offset. */
+  --focus-ring-inverse: var(--white); /** Focus ring on surface-inverse: 4px solid, 4px offset. */
+  --highlight-fill: var(--gold-400); /** Marks you: your strength, your top match, your shape on a chart. Fill only, always labeled. */
+  --highlight-line: var(--gold-600); /** Lines and outlines that mark you, such as your dashed outline on the radar. */
+  --highlight-tint: var(--gold-100); /** Fill of the “you” chip. */
+  --feedback-error: var(--red-700); /** Errors and destructive confirms: text, icon and border. Always with an icon. */
+  --feedback-error-tint: var(--red-50); /** Background of an error message. */
+  --feedback-success: var(--navy-800); /** Success, on trial: check icon and words, no green. */
+  --feedback-success-tint: var(--navy-50); /** Background of an inline success message. */
+  --feedback-info: var(--gray-900); /** Info icon and text. */
+  --feedback-info-tint: var(--gray-50); /** Background of an info note. */
+  --feedback-warning-fill: var(--amber-500); /** Fills the warning triangle and its 4px rule. Never text, never a tint. */
+  --feedback-warning-mark: var(--black); /** The mark inside the warning triangle. Warning text is text-primary. */
+  --lens-a: var(--duochrome-red); /** Choice A in the test: lens ring and A tag. Only on the test and on decorative elements such as the favicon. */
+  --lens-a-soft: var(--duochrome-red-soft); /** Tint for choice A. */
+  --lens-b: var(--duochrome-green); /** Choice B in the test: lens ring and B tag. Only on the test and on decorative elements such as the favicon. Green appears nowhere else. */
+  --lens-b-soft: var(--duochrome-green-soft); /** Tint for choice B. */
+  --lens-housing: var(--gunmetal-700); /** The phoropter body. */
+  --lens-face: var(--white); /** The face of each lens. Stays white in dark mode, so lens colors never change. */
+  --lens-kept-bg: var(--gray-100); /** The “Beat N majors in a row” pill inside a lens. Points at the palette because the lens face is white in every theme. */
+  --rx-rim-1: var(--gold-300); /** Rx rim gradient, light stop. The rim turns slowly; still under reduced motion. */
+  --rx-rim-2: var(--gold-500); /** Rx rim gradient, middle stop. */
+  --rx-rim-3: var(--gold-600); /** Rx rim gradient, dark stop. */
+  --viz-cat-1: var(--navy-600); /** Chart series 1 (navy). Assign in order, never cycle; a legend for 2+ series. */
+  --viz-cat-2: var(--gold-600); /** Chart series 2 (gold). Assign in order, never cycle; a legend for 2+ series. */
+  --viz-cat-3: var(--garnet-700); /** Chart series 3 (garnet). Assign in order, never cycle; a legend for 2+ series. */
+  --viz-cat-4: var(--slate-500); /** Chart series 4 (slate). Assign in order, never cycle; a legend for 2+ series. */
+  --viz-cat-5: var(--topaz-700); /** Chart series 5 (topaz). Assign in order, never cycle; a legend for 2+ series. */
+  --viz-cat-6: var(--amethyst-500); /** Chart series 6 (amethyst). Assign in order, never cycle; a legend for 2+ series. */
+  --viz-cat-7: var(--peridot-500); /** Chart series 7 (peridot). Assign in order, never cycle; a legend for 2+ series. */
+  --viz-cat-8: var(--aqua-500); /** Chart series 8 (aqua). Assign in order, never cycle; a legend for 2+ series. */
+  --viz-seq-1: var(--navy-200); /** Sequential bin 1 of 7, low to high. Heatmaps. */
+  --viz-seq-2: var(--navy-300); /** Sequential bin 2 of 7, low to high. Heatmaps. */
+  --viz-seq-3: var(--navy-400); /** Sequential bin 3 of 7, low to high. Heatmaps. */
+  --viz-seq-4: var(--navy-500); /** Sequential bin 4 of 7, low to high. Heatmaps. */
+  --viz-seq-5: var(--navy-600); /** Sequential bin 5 of 7, low to high. Heatmaps. */
+  --viz-seq-6: var(--navy-700); /** Sequential bin 6 of 7, low to high. Heatmaps. */
+  --viz-seq-7: var(--navy-800); /** Sequential bin 7 of 7, low to high. Heatmaps. */
+  --viz-div-neg-3: var(--gold-700); /** Diverging scale: less than typical. */
+  --viz-div-neg-2: var(--gold-500); /** Diverging scale: less than typical. */
+  --viz-div-neg-1: var(--gold-300); /** Diverging scale: less than typical. */
+  --viz-div-mid: var(--gray-200); /** Diverging scale: about typical. */
+  --viz-div-pos-1: var(--navy-300); /** Diverging scale: more than typical. */
+  --viz-div-pos-2: var(--navy-500); /** Diverging scale: more than typical. */
+  --viz-div-pos-3: var(--navy-700); /** Diverging scale: more than typical. */
+  --viz-ink: var(--navy-800); /** The one color of a single-series chart: gauges, meters, progress. */
+  --viz-highlight: var(--gold-400); /** Fill that marks you or your top value on a chart. */
+  --viz-highlight-line: var(--gold-600); /** Line or outline that marks you on a chart. */
+  --viz-context: var(--gray-500); /** Comparison series shown as context, dashed: the typical student. */
+  --viz-track: var(--gray-200); /** Empty part of bars and gauges in charts. */
+  --viz-grid: var(--gray-200); /** Gridlines. Recessive. */
+  --viz-axis: var(--gray-400); /** Axis baselines and ticks. */
+  --viz-focus: var(--navy-200); /** Disc behind the subject of a map or chart: the major in the middle of the major map. Draw the mark on it with a surface-card edge. Not for “you” (that is gold). */
+  --ask-sub: var(--gray-300); /** Second line of the Ask panel. Points at the palette because the panel is dark in every theme. */
+  --ask-suggest-border: var(--gray-500); /** Suggested question border. Points at the palette because the panel is dark in every theme. */
+  --focus-bg: var(--surface-quiet); /** Focus meter panel. */
+  --focus-on: var(--rule-strong); /** Outline around the current focus step. */
+  --lens-ring-a: var(--lens-a); /** Ring and tag of lens A. */
+  --lens-ring-b: var(--lens-b); /** Ring and tag of lens B. */
+  --lens-glass: var(--lens-face); /** Face of each lens. */
+  --lens-body: var(--lens-housing); /** Phoropter housing. */
+  --lens-focus: var(--focus-ring-inverse); /** Focus ring of a lens, drawn on the housing. */
+  --rx-card-bg: var(--surface-card); /** The results card. */
+  --rx-card-rule: var(--rule-strong); /** 3px rule under the Rx header and 2px rules above results sections. */
+  --rx-meta-fg: var(--text-muted); /** Date and counts at the right of the Rx header. */
+  --button-primary-bg: var(--action-primary); /** Primary button fill. */
+  --button-primary-bg-hover: var(--action-primary-hover); /** Primary button fill on hover. */
+  --button-primary-bg-pressed: var(--action-primary-pressed); /** Primary button fill while pressed. */
+  --button-primary-fg: var(--on-action-primary); /** Primary button label and icon. */
+  --button-secondary-bg: var(--action-secondary); /** Secondary button fill. */
+  --button-secondary-bg-hover: var(--action-secondary-hover); /** Secondary button fill on hover. */
+  --button-secondary-fg: var(--on-action-secondary); /** Secondary button label. */
+  --button-secondary-border: var(--rule-strong); /** Secondary button 2px border. */
+  --button-text-fg: var(--text-muted); /** Text button label, underlined. */
+  --button-text-fg-hover: var(--text-primary); /** Text button label on hover. */
+  --button-disabled-bg: var(--action-primary-disabled); /** Disabled primary button fill. */
+  --button-disabled-fg: var(--on-action-disabled); /** Disabled button label. */
+  --chip-bg: var(--surface-card); /** Chip fill. */
+  --chip-fg: var(--text-primary); /** Chip label. */
+  --chip-border: var(--rule-control); /** Chip 1.5px border. */
+  --chip-border-hover: var(--rule-strong); /** Chip border on hover. */
+  --chip-selected-bg: var(--action-primary); /** Selected chip and selected scale step fill. */
+  --chip-selected-fg: var(--on-action-primary); /** Selected chip label. */
+  --segment-border: var(--rule-strong); /** Segmented control 2px outline and dividers. */
+  --segment-fg: var(--text-primary); /** Unselected segment label. */
+  --segment-selected-bg: var(--action-primary); /** Selected segment fill. */
+  --segment-selected-fg: var(--on-action-primary); /** Selected segment label. */
+  --segment-quiet-bg: var(--surface-track); /** Track of the quiet segmented control. */
+  --segment-quiet-selected-bg: var(--surface-card); /** Chosen segment of the quiet segmented control. */
+  --field-bg: var(--surface-card); /** Text field, text area and select fill. */
+  --field-fg: var(--text-primary); /** Typed text. */
+  --field-placeholder: var(--text-soft); /** Placeholder text. */
+  --field-hint: var(--text-soft); /** Hint under a field. */
+  --field-border: var(--rule-control); /** 1.5px border of text fields and text areas. */
+  --field-border-strong: var(--rule-strong); /** 2px border of search fields and selects. */
+  --field-border-focus: var(--focus-ring); /** Field border while focused, under the focus ring. */
+  --field-border-error: var(--feedback-error); /** Field border when its answer has an error. */
+  --checkbox-accent: var(--action-primary); /** Checked fill of checkboxes. */
+  --iconbtn-fg: var(--text-primary); /** Icon button glyph. */
+  --iconbtn-bg-hover: var(--surface-quiet); /** Icon button fill on hover. */
+  --header-bg: var(--surface-card); /** Global header bar and phone menu panel. */
+  --header-fg: var(--text-primary); /** Wordmark and nav links. */
+  --header-mark: var(--rule-strong); /** 3px bar under the current page link (4px at the left of a phone menu row). */
+  --header-divider: var(--rule-quiet); /** Dividers between phone menu rows. */
+  --header-button-bg-open: var(--surface-quiet); /** Fill of the phone Menu button while the menu is open. */
+  --crumb-bg: var(--surface-card); /** Breadcrumb bar. */
+  --crumb-border: var(--rule-default); /** Breadcrumb top and bottom border. */
+  --crumb-link: var(--text-muted); /** Breadcrumb links. */
+  --crumb-separator: var(--text-soft); /** The slashes between breadcrumb items. */
+  --crumb-current: var(--text-primary); /** The current page in the breadcrumb. */
+  --sectionnav-bg: var(--surface-card); /** Section menu bar on a major guide. */
+  --sectionnav-border: var(--rule-default); /** Section menu top and bottom border. */
+  --sectionnav-fg: var(--text-primary); /** Section links. */
+  --sectionnav-mark: var(--rule-strong); /** 3px bar under the current section. */
+  --feedbackbar-bg: var(--surface-card); /** The pinned feedback bar and the sheet it opens. */
+  --feedbackbar-soft: var(--text-muted); /** The second sentence of the feedback bar. */
+  --toast-bg: var(--action-primary-pressed); /** Toast fill. */
+  --toast-fg: var(--on-action-primary); /** Toast text and icon. */
+  --confirm-armed-fg: var(--feedback-error); /** A destructive confirm after the first press: label and icon. */
+  --sheet-bg: var(--surface-card); /** The feedback sheet. */
+  --sheet-rule: var(--rule-default); /** Rules under the sheet header and above its footer. */
+  --progress-track: var(--surface-track); /** Empty part of the round progress bar. */
+  --progress-fill: var(--viz-ink); /** Filled part of the round progress bar. */
+  --badge-solid-bg: var(--action-primary); /** Solid badge fill: Stable, Latest. */
+  --badge-solid-fg: var(--on-action-primary); /** Solid badge text. */
+  --badge-you-bg: var(--highlight-tint); /** The “you” badge fill. */
+  --badge-you-fg: var(--on-highlight-tint); /** The “you” badge text. */
+  --badge-you-border: var(--highlight-fill); /** The “you” badge 1px border. */
+  --badge-outline-border: var(--rule-strong); /** Outlined badge border: Commonly: Direct admission. */
+  --badge-outline-fg: var(--text-primary); /** Outlined badge text. */
+  --popover-bg: var(--surface-card); /** InfoTip note. */
+  --popover-border: var(--rule-default); /** InfoTip note border. */
+  --rxsum-bg: var(--surface-card); /** Inside of the Rx summary. */
+  --rxsum-rim-1: var(--rx-rim-1); /** Rx summary rim, light stop. */
+  --rxsum-rim-2: var(--rx-rim-2); /** Rx summary rim, middle stop. */
+  --rxsum-rim-3: var(--rx-rim-3); /** Rx summary rim, dark stop. */
+  --icode-letter: var(--text-primary); /** Interest code letters. */
+  --icode-tossup: var(--text-disabled); /** A letter that is a toss-up. Always paired with “(toss-up)”. */
+  --lean-track: var(--viz-track); /** Lean meter track. */
+  --lean-top: var(--viz-ink); /** Lean meter fill for the top types. */
+  --lean-rest: var(--rule-control); /** Lean meter fill for the other types. */
+  --lean-neutral: var(--text-soft); /** The neutral middle line of the lean meters. */
+  --codestrip-bg: var(--surface-quiet); /** A test in the code strip. */
+  --codestrip-latest-bg: var(--action-primary); /** The latest test in the code strip. */
+  --codestrip-latest-fg: var(--on-action-primary); /** Text of the latest test in the code strip. */
+  --picks-rule: var(--rule-quiet); /** Rules between pick rows. */
+  --picks-rank: var(--text-soft); /** Rank numbers of the top majors. */
+  --majorlink-underline: var(--rule-default); /** 2px underline of a major name in a list. */
+  --majorlink-underline-hover: var(--rule-strong); /** The underline on hover. */
+  --dots-on: var(--viz-ink); /** A field dot the student picked. */
+  --dots-off: var(--viz-context); /** Ring of a field dot that showed up but wasn’t picked. */
+  --fdots-track: var(--surface-card); /** Inside of the field bar used past 12 dots. */
+  --guidecard-bg: var(--surface-card); /** Guide link card. */
+  --guidecard-bg-hover: var(--surface-quiet); /** Guide link card on hover. */
+  --guidecard-border: var(--rule-strong); /** Guide link card 2px border. */
+  --testcard-bg: var(--surface-card); /** A test card in Recent tests. */
+  --testcard-border: var(--rule-default); /** Test card 1px border. */
+  --testcard-rule: var(--rule-quiet); /** Rule above View results. */
+  --heat-1: var(--viz-seq-3); /** Heatmap bin 1 of 5 (picked least). Five bins since Dec 17; the two lightest sequential steps are left out. */
+  --heat-2: var(--viz-seq-4); /** Heatmap bin 2. */
+  --heat-3: var(--viz-seq-5); /** Heatmap bin 3. */
+  --heat-4: var(--viz-seq-6); /** Heatmap bin 4. */
+  --heat-5: var(--viz-seq-7); /** Heatmap bin 5 (picked most). */
+  --heat-tip-bg: var(--text-primary); /** Heatmap cell tooltip background (inverse). */
+  --heat-tip-fg: var(--surface-card); /** Heatmap cell tooltip text. */
+  --heat-empty: var(--rule-default); /** Dashed box: the field didn’t come up. */
+  --handout-bg: var(--surface-quiet); /** Counselor handout at the foot of a results card. */
+  --handout-line: var(--rule-strong); /** Signature and date lines. */
+  --unlock-bg: var(--surface-quiet); /** Unlock combined results band. */
+  --unlock-border: var(--rule-default); /** Unlock band top and bottom border. */
+  --unlocknote-bg: var(--highlight-tint); /** Combined results unlocked: the note on Test result after the third test. */
+  --unlocknote-fg: var(--on-highlight-tint); /** Combined results unlocked: the note's text. */
+  --unlocknote-border: var(--highlight-fill); /** Combined results unlocked: the note's 1px border. */
+  --unlocknote-mark: var(--highlight-line); /** Combined results unlocked: the glint beside the heading. */
+  --banner-stat-bg: var(--surface-card); /** Figure tiles in the major banner. */
+  --banner-photo-bg: var(--surface-track); /** Major photo, while it loads. */
+  --banner-photo-edge: var(--rule-accent); /** The 6px gold edge under the major photo. */
+  --banner-credit: var(--text-soft); /** Photo credit. */
+  --quote-rule: var(--rule-accent); /** Rule at the left of a pull quote. */
+  --video-bg: var(--surface-inverse); /** Video frame. */
+  --video-fg: var(--text-on-inverse); /** Video controls. */
+  --video-play-bg: var(--lens-face); /** Play button. */
+  --video-play-fg: var(--surface-inverse); /** Play glyph. */
+  --tag-bg: var(--surface-page); /** A tag in a tag card. */
+  --tag-fg: var(--text-primary); /** Tag text. */
+  --spectrum-line: var(--rule-default); /** Spectrum baseline. */
+  --spectrum-tick: var(--viz-axis); /** Spectrum quarter ticks. */
+  --spectrum-marker: var(--viz-ink); /** Where the major sits on a spectrum. */
+  --day-line: var(--rule-default); /** The line down a day timeline. */
+  --day-dot: var(--viz-ink); /** Ring of each time on a day timeline. */
+  --day-dot-fill: var(--surface-card); /** Inside of each ring. */
+  --fitbar-track: var(--viz-track); /** Fit bar track. */
+  --fitbar-fill: var(--viz-ink); /** Fit bar fill. */
+  --imap-housing: var(--lens-housing); /** The dark housing around the interest map. */
+  --imap-rim: var(--viz-ink); /** The navy ring inside the housing. */
+  --imap-glass: var(--surface-card); /** Interest map glass, center. */
+  --imap-glass-edge: var(--surface-selected); /** Interest map glass, edge. */
+  --imap-grid: var(--viz-grid); /** Rings and spokes of the interest map. */
+  --imap-major: var(--viz-ink); /** The major’s shape. */
+  --imap-you: var(--highlight-line); /** Your shape: dashed. */
+  --imap-letter: var(--text-primary); /** Type letters; also the disc behind your letters. */
+  --imap-disc-fg: var(--surface-card); /** A letter on its disc. */
+  --fitlist-love-bg: var(--action-primary); /** Check disc in “You’ll probably love it if…”. */
+  --fitlist-love-fg: var(--on-action-primary); /** Check mark. */
+  --fitlist-twice-ring: var(--rule-strong); /** Ring and ! in “Think twice if…”. */
+  --fitlist-rule: var(--rule-quiet); /** Rules between list items. */
+  --figures-bg: var(--surface-card); /** Key figures panel. */
+  --figures-rule: var(--rule-quiet); /** Dividers in the key figures panel. */
+  --cite-fg: var(--text-soft); /** Source markers, [5]. */
+  --tab-fg: var(--text-muted); /** A tab. */
+  --tab-fg-current: var(--text-primary); /** The current tab. */
+  --tab-mark: var(--rule-strong); /** 3px bar under the current tab. */
+  --tab-rule: var(--rule-default); /** Rule under the tab row. */
+  --salary-track: var(--viz-track); /** Salary bar track. */
+  --salary-range: var(--viz-cat-1); /** Middle 80% of earners. */
+  --salary-median: var(--text-primary); /** Median mark, in the text ink so it stands out on the range in every theme. */
+  --salary-all: var(--viz-context); /** Dashed line: all U.S. jobs. */
+  --hires-bar: var(--viz-cat-1); /** Who hires bars: the share each employer type hires, the same navy as the salary range. */
+  --meter4-on: var(--viz-ink); /** A filled square of the AI exposure meter. */
+  --meter4-off: var(--viz-track); /** An empty square. */
+  --meter4-edge: var(--rule-control); /** Edge of an empty square. */
+  --path-line: var(--viz-seq-3); /** The line of a pathway. Decorative: the steps carry the order. */
+  --path-dot: var(--viz-ink); /** A step on a pathway. */
+  --path-when: var(--text-link); /** When each step happens. */
+  --path-dest-bg: var(--surface-selected); /** The destination step. */
+  --callout-border: var(--rule-strong); /** Outlined stat callout. */
+  --share-bg: var(--surface-selected); /** Talk it over band. */
+  --ready-card-bg: var(--surface-card); /** “A strong student is…” card at the top of Get ready. */
+  --ready-rule: var(--rule-quiet); /** Rules between traits in that card. */
+  --ready-bullet: var(--viz-ink); /** Square bullet beside each trait. */
+  --checklist-box: var(--rule-strong); /** Checklist box. */
+  --checklist-rule: var(--rule-default); /** Rules between checklist groups. */
+  --checklist-count: var(--text-link); /** How many are done. */
+  --checklist-hover: var(--surface-card); /** Checklist item on hover. */
+  --schools-bg: var(--surface-card); /** Where to apply panel. */
+  --schools-rule: var(--rule-quiet); /** Rules between schools. */
+  --schools-num-bg: var(--action-primary); /** School rank disc. */
+  --schools-num-fg: var(--on-action-primary); /** School rank number. */
+  --toolbtn-bg: var(--surface-page); /** Sort and filter buttons. */
+  --toolbtn-bg-hover: var(--surface-track); /** Sort and filter buttons on hover. */
+  --mmap-bg: var(--surface-quiet); /** Major map field. */
+  --mmap-card: var(--surface-card); /** Major map card and side panel. */
+  --mmap-rule: var(--rule-quiet); /** Major map dividers. */
+  --mmap-orbit: var(--rule-default); /** Dotted rings of the map. */
+  --mmap-edge: var(--rule-default); /** Links between majors. */
+  --mmap-edge-hot: var(--rule-strong); /** The link to the selected major. */
+  --mmap-node: var(--viz-ink); /** A major on the map. One color: the map doesn’t color by field. */
+  --mmap-node-edge: var(--surface-card); /** White edge around each major. */
+  --mmap-center-halo: var(--viz-focus); /** Disc behind the major in the middle, so it reads as the subject of the map. */
+  --mmap-guide: var(--text-primary); /** Dot: the major has a full guide. */
+  --mmap-fit: var(--highlight-line); /** Dashed ring: strong fit for your interest code. */
+  --mmap-sel: var(--rule-strong); /** Ring around the selected major. */
+  --mmap-label: var(--text-primary); /** Major names on the map. */
+  --mmap-label-soft: var(--text-muted); /** Names on the outer ring. */
+  --ask-bg: var(--surface-inverse); /** Ask panel. */
+  --ask-fg: var(--text-on-inverse); /** Ask panel text. */
+  --ask-input-bg: var(--surface-card); /** Question box. */
+  --ask-button-bg: var(--text-on-inverse); /** Ask button. */
+  --ask-button-fg: var(--surface-inverse); /** Ask button label. */
+  --eyechart-bg: var(--surface-card); /** Home eye chart card. */
+  --eyechart-ink: var(--text-primary); /** Eye chart letters. */
+  --eyechart-faint: var(--text-muted); /** The smallest line of the eye chart (A OR B). */
+  --startcard-bg: var(--surface-card); /** Start card on Home. */
+  --startcard-label: var(--text-muted); /** Your test / Same as last time. */
+  --options-bg: var(--surface-card); /** Test options panel under Adjust. */
+  --options-preset: var(--text-primary); /** All / STEM / Not STEM preset links. */
+  --options-scope: var(--text-muted); /** Scope line: majors in play and unseen. */
+  --options-note: var(--text-primary); /** Scope warning: pick a field, or add one for fresh majors. */
+  --toc-bg: var(--surface-card); /** On this page menu. */
+  --toc-fg: var(--text-primary); /** Menu title and links. */
+  --toc-current-bg: var(--surface-quiet); /** Fill behind the current section. */
+  --toc-mark: var(--rule-strong); /** 4px bar on the left of the current section. */
+  --question-bg: var(--surface-card); /** A question card under Questions. */
+  --question-fg: var(--text-primary); /** The question and its answer. */
+  --question-icon: var(--text-muted); /** Chevron that turns when the answer opens. */
+  --prose-rule: var(--rule-default); /** 2px rule above each section heading. */
+  --prose-table-rule: var(--rule-quiet); /** Rows of a key table. */
+  --prose-card-bg: var(--surface-card); /** Highlighted card in running text. */
+  --prose-note: var(--text-muted); /** Small note under a section. */
+  --shot-border: var(--rule-default); /** Screenshot 1px outline and the line under its browser bar. */
+  --shot-bar-bg: var(--surface-card); /** Browser bar above a desktop screenshot. */
+  --shot-dot: var(--rule-default); /** The three dots in the browser bar. */
+  --shot-bezel: var(--surface-inverse); /** Phone frame around a phone screenshot. */
+  --shot-caption: var(--text-muted); /** Caption under a screenshot. */
+  --kbd-bg: var(--surface-card); /** A key, such as A or Esc. */
+  --kbd-border: var(--rule-control); /** Key outline, 2px at the bottom. */
+  --pickcard-bg: var(--surface-card); /** A major card in Recent picks. */
+  --pickcard-border: var(--rule-default); /** Pick card 1px outline. */
+  --pickcard-stat: var(--text-muted); /** Picked N times (in a row). */
+  --picktest-bg: var(--surface-quiet); /** The test card that starts Recent picks. */
+  --picktest-border: var(--rule-default); /** Test card 1px outline and the rule above View results. */
+  --picktest-label: var(--text-muted); /** Test 12, Dec 10. */
+  --fieldgroup-rule: var(--rule-strong); /** 3px rule under a field heading in Browse majors. */
+  --fieldgroup-count: var(--text-muted); /** 28 majors / 2 matches beside the heading. */
+  --fieldgroup-item-rule: var(--rule-default); /** Rule under each major. */
+  --fieldgroup-desc: var(--text-muted); /** One-line description of a major. */
+  --promo-bg: var(--surface-quiet); /** First-visit band on Browse majors that points to the test. */
+  --promo-border: var(--rule-default); /** Promo band top and bottom rule; its outline when it isn't full width. */
+  --promo-note: var(--text-muted); /** No sign-up line under the promo button. */
+  --jump-bg: var(--surface-card); /** Jump to a field button and its open list. */
+  --jump-border: var(--rule-strong); /** 2px outline of the button and the list. */
+  --jump-hi-bg: var(--surface-quiet); /** Highlighted field in the open list. */
+  --jump-count: var(--text-muted); /** Number of majors beside each field. */
+  --sources-rule: var(--rule-default); /** Rules above and below Sources. */
+  --sources-fg: var(--text-muted); /** Source list text. */
+  --checklist-box-on: var(--checkbox-accent); /** Checked checklist box. */
+}
+
+/* Paper always gets the light theme. */
+@media not print {
+[data-theme="dark"] {
+  --surface-page: var(--gray-975); /** Page background on every page: the exam room. */
+  --surface-card: var(--gray-950); /** Cards, lens faces, the header, footer and sheets. Charts sit here. */
+  --surface-quiet: var(--gray-900); /** Quiet panels inside a card; hover fill of secondary buttons. */
+  --surface-track: var(--gray-800); /** Empty part of meters, gauges and progress bars. */
+  --surface-selected: var(--navy-950); /** Fill of a selected chip, row or option. Pair with rule-strong. */
+  --surface-inverse: var(--gunmetal-700); /** Phoropter housing and dark tooltips. */
+  --text-primary: var(--gray-50); /** Headings and body copy on page, card and quiet surfaces. */
+  --text-muted: var(--gray-300); /** Secondary text: counts, values, helper lines. */
+  --text-soft: var(--gray-400); /** Tertiary text: breadcrumb separators, captions, axis labels. */
+  --text-disabled: var(--gray-600); /** Disabled labels. Exempt from contrast minimums; never the only cue. */
+  --text-on-inverse: var(--white); /** Text and icons on surface-inverse. */
+  --text-link: var(--navy-300); /** Inline links, underlined. Nav links stay text-primary. */
+  --text-link-hover: var(--navy-200); /** Link on hover. */
+  --rule-default: var(--gray-700); /** Card edges and list dividers. Decorative: under 3:1. */
+  --rule-quiet: var(--gray-800); /** Dividers inside a card. */
+  --rule-control: var(--gray-500); /** Borders of inputs, checkboxes and unselected chips: 3:1 or more. */
+  --rule-strong: var(--navy-300); /** Secondary button borders, selected marks, the current-page underline. */
+  --rule-accent: var(--gold-500); /** The gold hairline under the global header. Hardware only. */
+  --action-primary: var(--navy-300); /** Primary button fill, badges, the Latest pill. */
+  --action-primary-hover: var(--navy-200); /** Primary button on hover. */
+  --action-primary-pressed: var(--navy-400); /** Primary button while pressed. */
+  --action-primary-disabled: var(--gray-800); /** Primary button when disabled. */
+  --action-secondary: var(--gray-950); /** Secondary button fill, with a rule-strong border. */
+  --action-secondary-hover: var(--gray-900); /** Secondary button on hover. */
+  --on-action-primary: var(--navy-950); /** Label and icon on action-primary, hover and pressed. */
+  --on-action-disabled: var(--gray-400); /** Label on a disabled button. */
+  --on-action-secondary: var(--navy-200); /** Label of a secondary button. */
+  --on-highlight-tint: var(--gold-100); /** Text on highlight-tint. Give the chip a 1px highlight-fill border on light surfaces. */
+  --focus-ring: var(--navy-300); /** Focus ring on every surface but the phoropter: 3px solid, 3px offset. */
+  --focus-ring-inverse: var(--white); /** Focus ring on surface-inverse: 4px solid, 4px offset. */
+  --highlight-fill: var(--gold-400); /** Marks you: your strength, your top match, your shape on a chart. Fill only, always labeled. */
+  --highlight-line: var(--gold-300); /** Lines and outlines that mark you, such as your dashed outline on the radar. */
+  --highlight-tint: var(--gold-900); /** Fill of the “you” chip. */
+  --feedback-error: var(--red-400); /** Errors and destructive confirms: text, icon and border. Always with an icon. */
+  --feedback-error-tint: var(--red-950); /** Background of an error message. */
+  --feedback-success: var(--navy-300); /** Success, on trial: check icon and words, no green. */
+  --feedback-success-tint: var(--navy-950); /** Background of an inline success message. */
+  --feedback-info: var(--gray-200); /** Info icon and text. */
+  --feedback-info-tint: var(--gray-900); /** Background of an info note. */
+  --feedback-warning-fill: var(--amber-500); /** Fills the warning triangle and its 4px rule. Never text, never a tint. */
+  --feedback-warning-mark: var(--black); /** The mark inside the warning triangle. Warning text is text-primary. */
+  --lens-a: var(--duochrome-red); /** Choice A in the test: lens ring and A tag. Only on the test and on decorative elements such as the favicon. */
+  --lens-a-soft: var(--duochrome-red-soft); /** Tint for choice A. */
+  --lens-b: var(--duochrome-green); /** Choice B in the test: lens ring and B tag. Only on the test and on decorative elements such as the favicon. Green appears nowhere else. */
+  --lens-b-soft: var(--duochrome-green-soft); /** Tint for choice B. */
+  --lens-housing: var(--gunmetal-700); /** The phoropter body. */
+  --lens-face: var(--white); /** The face of each lens. Stays white in dark mode, so lens colors never change. */
+  --rx-rim-1: var(--gold-300); /** Rx rim gradient, light stop. The rim turns slowly; still under reduced motion. */
+  --rx-rim-2: var(--gold-500); /** Rx rim gradient, middle stop. */
+  --rx-rim-3: var(--gold-600); /** Rx rim gradient, dark stop. */
+  --viz-cat-1: var(--navy-600); /** Chart series 1 (navy). Assign in order, never cycle; a legend for 2+ series. */
+  --viz-cat-2: var(--gold-500); /** Chart series 2 (gold). Assign in order, never cycle; a legend for 2+ series. */
+  --viz-cat-3: var(--garnet-600); /** Chart series 3 (garnet). Assign in order, never cycle; a legend for 2+ series. */
+  --viz-cat-4: var(--slate-500); /** Chart series 4 (slate). Assign in order, never cycle; a legend for 2+ series. */
+  --viz-cat-5: var(--topaz-500); /** Chart series 5 (topaz). Assign in order, never cycle; a legend for 2+ series. */
+  --viz-cat-6: var(--amethyst-500); /** Chart series 6 (amethyst). Assign in order, never cycle; a legend for 2+ series. */
+  --viz-cat-7: var(--peridot-600); /** Chart series 7 (peridot). Assign in order, never cycle; a legend for 2+ series. */
+  --viz-cat-8: var(--aqua-500); /** Chart series 8 (aqua). Assign in order, never cycle; a legend for 2+ series. */
+  --viz-seq-1: var(--navy-900); /** Sequential bin 1 of 7, low to high. Heatmaps. */
+  --viz-seq-2: var(--navy-800); /** Sequential bin 2 of 7, low to high. Heatmaps. */
+  --viz-seq-3: var(--navy-700); /** Sequential bin 3 of 7, low to high. Heatmaps. */
+  --viz-seq-4: var(--navy-600); /** Sequential bin 4 of 7, low to high. Heatmaps. */
+  --viz-seq-5: var(--navy-500); /** Sequential bin 5 of 7, low to high. Heatmaps. */
+  --viz-seq-6: var(--navy-400); /** Sequential bin 6 of 7, low to high. Heatmaps. */
+  --viz-seq-7: var(--navy-300); /** Sequential bin 7 of 7, low to high. Heatmaps. */
+  --viz-div-neg-3: var(--gold-300); /** Diverging scale: less than typical. */
+  --viz-div-neg-2: var(--gold-500); /** Diverging scale: less than typical. */
+  --viz-div-neg-1: var(--gold-700); /** Diverging scale: less than typical. */
+  --viz-div-mid: var(--gray-800); /** Diverging scale: about typical. */
+  --viz-div-pos-1: var(--navy-700); /** Diverging scale: more than typical. */
+  --viz-div-pos-2: var(--navy-500); /** Diverging scale: more than typical. */
+  --viz-div-pos-3: var(--navy-300); /** Diverging scale: more than typical. */
+  --viz-ink: var(--navy-400); /** The one color of a single-series chart: gauges, meters, progress. */
+  --viz-highlight: var(--gold-400); /** Fill that marks you or your top value on a chart. */
+  --viz-highlight-line: var(--gold-300); /** Line or outline that marks you on a chart. */
+  --viz-context: var(--gray-500); /** Comparison series shown as context, dashed: the typical student. */
+  --viz-track: var(--gray-800); /** Empty part of bars and gauges in charts. */
+  --viz-grid: var(--gray-800); /** Gridlines. Recessive. */
+  --viz-axis: var(--gray-600); /** Axis baselines and ticks. */
+  --viz-focus: var(--navy-900); /** Disc behind the subject of a map or chart: the major in the middle of the major map. Draw the mark on it with a surface-card edge. Not for “you” (that is gold). */
+}
+}
+
+[data-theme="high-contrast"] {
+  --surface-page: var(--white); /** Page background on every page: the exam room. */
+  --surface-card: var(--white); /** Cards, lens faces, the header, footer and sheets. Charts sit here. */
+  --surface-quiet: var(--gray-50); /** Quiet panels inside a card; hover fill of secondary buttons. */
+  --surface-track: var(--gray-200); /** Empty part of meters, gauges and progress bars. */
+  --surface-selected: var(--navy-50); /** Fill of a selected chip, row or option. Pair with rule-strong. */
+  --surface-inverse: var(--gunmetal-700); /** Phoropter housing and dark tooltips. */
+  --text-primary: var(--black); /** Headings and body copy on page, card and quiet surfaces. */
+  --text-muted: var(--gray-900); /** Secondary text: counts, values, helper lines. */
+  --text-soft: var(--gray-800); /** Tertiary text: breadcrumb separators, captions, axis labels. */
+  --text-disabled: var(--gray-700); /** Disabled labels. Exempt from contrast minimums; never the only cue. */
+  --text-on-inverse: var(--white); /** Text and icons on surface-inverse. */
+  --text-link: var(--navy-900); /** Inline links, underlined. Nav links stay text-primary. */
+  --text-link-hover: var(--navy-950); /** Link on hover. */
+  --rule-default: var(--gray-700); /** Card edges and list dividers. Decorative: under 3:1. */
+  --rule-quiet: var(--gray-600); /** Dividers inside a card. */
+  --rule-control: var(--gray-900); /** Borders of inputs, checkboxes and unselected chips: 3:1 or more. */
+  --rule-strong: var(--navy-950); /** Secondary button borders, selected marks, the current-page underline. */
+  --rule-accent: var(--gold-700); /** The gold hairline under the global header. Hardware only. */
+  --action-primary: var(--navy-950); /** Primary button fill, badges, the Latest pill. */
+  --action-primary-hover: var(--navy-900); /** Primary button on hover. */
+  --action-primary-pressed: var(--black); /** Primary button while pressed. */
+  --action-primary-disabled: var(--gray-200); /** Primary button when disabled. */
+  --action-secondary: var(--white); /** Secondary button fill, with a rule-strong border. */
+  --action-secondary-hover: var(--gray-50); /** Secondary button on hover. */
+  --on-action-primary: var(--white); /** Label and icon on action-primary, hover and pressed. */
+  --on-action-disabled: var(--gray-800); /** Label on a disabled button. */
+  --on-action-secondary: var(--navy-950); /** Label of a secondary button. */
+  --on-highlight-tint: var(--gold-900); /** Text on highlight-tint. Give the chip a 1px highlight-fill border on light surfaces. */
+  --focus-ring: var(--black); /** Focus ring on every surface but the phoropter: 3px solid, 3px offset. */
+  --focus-ring-inverse: var(--white); /** Focus ring on surface-inverse: 4px solid, 4px offset. */
+  --highlight-fill: var(--gold-400); /** Marks you: your strength, your top match, your shape on a chart. Fill only, always labeled. */
+  --highlight-line: var(--gold-800); /** Lines and outlines that mark you, such as your dashed outline on the radar. */
+  --highlight-tint: var(--gold-100); /** Fill of the “you” chip. */
+  --feedback-error: var(--red-800); /** Errors and destructive confirms: text, icon and border. Always with an icon. */
+  --feedback-error-tint: var(--red-50); /** Background of an error message. */
+  --feedback-success: var(--navy-900); /** Success, on trial: check icon and words, no green. */
+  --feedback-success-tint: var(--navy-50); /** Background of an inline success message. */
+  --feedback-info: var(--gray-950); /** Info icon and text. */
+  --feedback-info-tint: var(--gray-50); /** Background of an info note. */
+  --feedback-warning-fill: var(--amber-500); /** Fills the warning triangle and its 4px rule. Never text, never a tint. */
+  --feedback-warning-mark: var(--black); /** The mark inside the warning triangle. Warning text is text-primary. */
+  --lens-a: var(--duochrome-red); /** Choice A in the test: lens ring and A tag. Only on the test and on decorative elements such as the favicon. */
+  --lens-a-soft: var(--duochrome-red-soft); /** Tint for choice A. */
+  --lens-b: var(--duochrome-green); /** Choice B in the test: lens ring and B tag. Only on the test and on decorative elements such as the favicon. Green appears nowhere else. */
+  --lens-b-soft: var(--duochrome-green-soft); /** Tint for choice B. */
+  --lens-housing: var(--gunmetal-700); /** The phoropter body. */
+  --lens-face: var(--white); /** The face of each lens. Stays white in dark mode, so lens colors never change. */
+  --rx-rim-1: var(--gold-500); /** Rx rim gradient, light stop. The rim turns slowly; still under reduced motion. */
+  --rx-rim-2: var(--gold-700); /** Rx rim gradient, middle stop. */
+  --rx-rim-3: var(--gold-800); /** Rx rim gradient, dark stop. */
+  --viz-cat-1: var(--navy-600); /** Chart series 1 (navy). Assign in order, never cycle; a legend for 2+ series. */
+  --viz-cat-2: var(--gold-600); /** Chart series 2 (gold). Assign in order, never cycle; a legend for 2+ series. */
+  --viz-cat-3: var(--garnet-700); /** Chart series 3 (garnet). Assign in order, never cycle; a legend for 2+ series. */
+  --viz-cat-4: var(--navy-600); /** Chart series 4 (slate). Assign in order, never cycle; a legend for 2+ series. */
+  --viz-cat-5: var(--gold-600); /** Chart series 5 (topaz). Assign in order, never cycle; a legend for 2+ series. */
+  --viz-cat-6: var(--garnet-700); /** Chart series 6 (amethyst). Assign in order, never cycle; a legend for 2+ series. */
+  --viz-cat-7: var(--navy-600); /** Chart series 7 (peridot). Assign in order, never cycle; a legend for 2+ series. */
+  --viz-cat-8: var(--gold-600); /** Chart series 8 (aqua). Assign in order, never cycle; a legend for 2+ series. */
+  --viz-seq-1: var(--navy-200); /** Sequential bin 1 of 7, low to high. Heatmaps. */
+  --viz-seq-2: var(--navy-300); /** Sequential bin 2 of 7, low to high. Heatmaps. */
+  --viz-seq-3: var(--navy-400); /** Sequential bin 3 of 7, low to high. Heatmaps. */
+  --viz-seq-4: var(--navy-500); /** Sequential bin 4 of 7, low to high. Heatmaps. */
+  --viz-seq-5: var(--navy-600); /** Sequential bin 5 of 7, low to high. Heatmaps. */
+  --viz-seq-6: var(--navy-700); /** Sequential bin 6 of 7, low to high. Heatmaps. */
+  --viz-seq-7: var(--navy-800); /** Sequential bin 7 of 7, low to high. Heatmaps. */
+  --viz-div-neg-3: var(--gold-800); /** Diverging scale: less than typical. */
+  --viz-div-neg-2: var(--gold-600); /** Diverging scale: less than typical. */
+  --viz-div-neg-1: var(--gold-400); /** Diverging scale: less than typical. */
+  --viz-div-mid: var(--gray-200); /** Diverging scale: about typical. */
+  --viz-div-pos-1: var(--navy-400); /** Diverging scale: more than typical. */
+  --viz-div-pos-2: var(--navy-600); /** Diverging scale: more than typical. */
+  --viz-div-pos-3: var(--navy-800); /** Diverging scale: more than typical. */
+  --viz-ink: var(--navy-900); /** The one color of a single-series chart: gauges, meters, progress. */
+  --viz-highlight: var(--gold-400); /** Fill that marks you or your top value on a chart. */
+  --viz-highlight-line: var(--gold-800); /** Line or outline that marks you on a chart. */
+  --viz-context: var(--gray-700); /** Comparison series shown as context, dashed: the typical student. */
+  --viz-track: var(--gray-200); /** Empty part of bars and gauges in charts. */
+  --viz-grid: var(--gray-400); /** Gridlines. Recessive. */
+  --viz-axis: var(--gray-900); /** Axis baselines and ticks. */
+  --viz-focus: var(--navy-200); /** Disc behind the subject of a map or chart: the major in the middle of the major map. Draw the mark on it with a surface-card edge. Not for “you” (that is gold). */
+}

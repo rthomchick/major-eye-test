@@ -1,0 +1,263 @@
+{
+  "sections": [
+    {
+      "id": "what",
+      "title": "What it is",
+      "text": [
+        {
+          "paragraph": "Major Eye Test is for high school and community college students who aren’t sure what to study. It has two parts: **the test**, quick A-or-B choices between {majors} majors, and **the major guides**, a page for every major."
+        },
+        {
+          "paragraph": "It’s a starting point for exploring. Its job is to give you good questions and good leads, not to tell you what to be."
+        }
+      ],
+      "order": 1,
+      "shown": true,
+      "screenshot": {
+        "desktop": "how-what-desktop.webp",
+        "phone": "how-what-phone.webp",
+        "description": "Home: the eye chart, your test setup and Start the test"
+      }
+    },
+    {
+      "id": "test",
+      "title": "Take the test",
+      "text": [
+        {
+          "paragraph": "Press **Start the test** to begin with the defaults: 25 rounds across all majors. Select **Adjust** first if you want to change things."
+        },
+        {
+          "paragraph": "Each round shows two majors. Pick the one that looks more interesting *to you*, even if you’re not sure what it involves. Go with your gut; there are no wrong answers."
+        },
+        {
+          "paragraph": "After three picks, **See my results** appears, so you can stop early. Otherwise your results come up when the rounds run out."
+        }
+      ],
+      "order": 2,
+      "shown": true,
+      "screenshot": {
+        "desktop": "how-test-desktop.webp",
+        "phone": "how-test-phone.webp",
+        "description": "A round of the test: two majors in the lenses, Cancel test and Undo below"
+      }
+    },
+    {
+      "id": "results",
+      "title": "Read your results",
+      "text": [
+        {
+          "paragraph": "Your Test result looks like the prescription you get after an eye exam. It shows the majors and fields you picked most, what your picks point to and what to explore next."
+        },
+        {
+          "paragraph": "Many career counselors sort interests into six types. Your interest code, also called a Holland code, is the three types you picked most often when they came up, strongest first. Most people are a mix, so your code describes a blend, not a box."
+        },
+        {
+          "paragraph": "We estimate which types fit each major, so treat your code as a starting point."
+        }
+      ],
+      "order": 3,
+      "shown": true,
+      "screenshot": {
+        "desktop": "how-results-desktop.webp",
+        "phone": "how-results-phone.webp",
+        "description": "Test result: what your picks point to, your interest code and how your picks lean"
+      },
+      "proof": [
+        {
+          "source": "onet-vocational-interests",
+          "passage": "The model was familiar to and preferred by vocational counselors and employment program professionals/directors"
+        },
+        {
+          "source": "journal-of-counseling-psychology-holland",
+          "passage": "typically the first letters of the three RIASEC types the person most resembles"
+        }
+      ]
+    },
+    {
+      "id": "history",
+      "title": "My results",
+      "text": [
+        {
+          "paragraph": "Once you’ve finished a test, **My results** appears at the top of every page. It keeps your test history, and after three or more tests it combines them, laid out like your Test result."
+        },
+        {
+          "paragraph": "Take more tests to see which interests hold steady. Use **Delete all my tests**, at the bottom of the page, to start completely fresh."
+        }
+      ],
+      "order": 4,
+      "shown": true,
+      "screenshot": {
+        "desktop": "how-history-desktop.webp",
+        "phone": "how-history-phone.webp",
+        "description": "My results: your test history, then combined results"
+      }
+    },
+    {
+      "id": "majors",
+      "title": "Browse majors",
+      "text": [
+        {
+          "paragraph": "**Browse majors** lists all {majors} majors by field, with a search box. If you’ve taken the test, **Recent picks** at the top shows the majors you picked most in your recent tests."
+        },
+        {
+          "paragraph": "Every guide is researched, fact-checked and sourced. It covers what the major is like, who it fits, the careers it leads to and how to get ready. If a guide isn’t finished, it’s marked “Under construction”."
+        }
+      ],
+      "order": 5,
+      "shown": true,
+      "screenshot": {
+        "desktop": "how-majors-desktop.webp",
+        "phone": "how-majors-phone.webp",
+        "description": "Browse majors: Recent picks, the search box and the first field"
+      }
+    },
+    {
+      "id": "privacy",
+      "title": "Your data",
+      "text": [
+        {
+          "highlight": "**No sign-ups, no cookies.** Your tests and results stay in your browser."
+        },
+        {
+          "bullets": [
+            "**We collect only feedback,** and only when you choose to send it.",
+            "**We use it only to make Major Eye Test better.**",
+            "**We don’t ask for your name or email.** Please leave personal details out of your comments.",
+            "**We never sell it or share it.** If we publish anything, it’s totals, never one person’s answers.",
+            "**We delete it within 3 months.**"
+          ]
+        },
+        {
+          "paragraph": "**The details**"
+        },
+        {
+          "bullets": [
+            "With your answers, we save the page you were on, your type of device, your interest code, how many tests you’ve taken, a random ID for this browser and your tester code, if you have one.",
+            "The services that run the app store feedback for us. Like most websites, ours also keeps a log of visits, with IP addresses, for 90 days.",
+            "Some guides have a video from another website. If you play it, that site may use cookies or collect information about your visit.",
+            "“Near me” in Where to apply uses your location to sort colleges by distance. Your location stays on your device.",
+            "Using a shared or school computer? Use **Delete all my tests** on My results when you’re done. Clearing your browser data also erases everything.",
+            "Switching devices starts you fresh, because your history stays in this browser."
+          ]
+        }
+      ],
+      "order": 6,
+      "shown": true
+    },
+    {
+      "id": "adults",
+      "title": "For parents and counselors",
+      "text": [
+        {
+          "bullets": [
+            "**Treat results as conversation starters.** The questions on the Test result page are designed for this. Ask what made a pick appealing, not whether it’s practical.",
+            "**One test is a snapshot.** After three or more, My results combines them to show what holds steady.",
+            "**Use the guides together.** The “Think twice if” lists are honest about the hard parts of each major.",
+            "**Where the facts come from:** Pay and job outlook come from the U.S. Bureau of Labor Statistics. What graduates earn comes from the Department of Education’s College Scorecard. How easily recent graduates find jobs comes from the Federal Reserve Bank of New York. College data comes from the U.S. Department of Education’s Integrated Postsecondary Education Data System, through the Urban Institute’s Education Data Portal. Requirements come from accrediting bodies and professional associations. Every number in a guide has a source in its Sources list."
+          ]
+        }
+      ],
+      "order": 7,
+      "shown": true
+    }
+  ],
+  "faqs": [
+    {
+      "id": "is-this-a-career-test",
+      "title": "Is this a career test?",
+      "text": [
+        {
+          "paragraph": "Not quite. It measures what looks interesting to you right now, not your abilities or what you’d be good at. Interest is a strong place to start exploring, but it’s only one part of the picture."
+        }
+      ],
+      "order": 1,
+      "shown": true
+    },
+    {
+      "id": "my-results-surprised-me-is-something-wrong",
+      "title": "My results surprised me. Is something wrong?",
+      "text": [
+        {
+          "paragraph": "Surprises are often the useful part. Open a surprising major’s guide and see whether it holds up. If the result still feels off, take another test with more rounds."
+        }
+      ],
+      "order": 2,
+      "shown": true
+    },
+    {
+      "id": "why-did-a-major-disappear-in-the-middle-of-a-test",
+      "title": "Why did a major disappear in the middle of a test?",
+      "text": [
+        {
+          "paragraph": "You picked it five times in a row, so it made way for a new major. It still counts as a favorite in your results."
+        }
+      ],
+      "order": 3,
+      "shown": true
+    },
+    {
+      "id": "why-do-i-see-majors-ive-never-heard-of",
+      "title": "Why do I see majors I’ve never heard of?",
+      "text": [
+        {
+          "paragraph": "On purpose. You might like a major you’ve never heard of. Each new test favors majors you haven’t seen yet."
+        }
+      ],
+      "order": 4,
+      "shown": true
+    },
+    {
+      "id": "how-does-a-test-choose-its-majors",
+      "title": "How does a test choose its majors?",
+      "text": [
+        {
+          "paragraph": "Your first test starts with a mix from the fields you chose, then shows you more like the ones you pick. From your second test on, about 7 in 10 majors are new to you, until you’ve seen most of them. About 2 in 10 come back on purpose: earlier favorites and close calls, to see whether your picks hold up. The rest are wildcards, chosen at random to shake things up. Later tests usually end with a short playoff between your favorites."
+        }
+      ],
+      "order": 5,
+      "shown": true
+    },
+    {
+      "id": "how-is-my-interest-code-worked-out",
+      "title": "How is my interest code worked out?",
+      "text": [
+        {
+          "paragraph": "We estimate that each major fits two of the six interest types. For each type, we compare how often you picked it with how often it came up."
+        },
+        {
+          "paragraph": "If Social majors came up 20 times and you picked them 14 times, Social gets 70%. Your three highest types make your code, strongest first."
+        },
+        {
+          "paragraph": "If your third letter says **toss-up**, it was close. One more pick for the next type would have caught it."
+        },
+        {
+          "paragraph": "A letter marked **Stable** on My results was in your code in at least 75% of your tests."
+        }
+      ],
+      "order": 6,
+      "shown": true
+    },
+    {
+      "id": "can-i-share-my-results",
+      "title": "Can I share my results?",
+      "text": [
+        {
+          "paragraph": "Yes. Use **Print test result** to print it or save it as a PDF, then share the PDF. Sending a link won’t work, because your results are saved only in your browser."
+        }
+      ],
+      "order": 7,
+      "shown": true
+    },
+    {
+      "id": "where-did-my-tests-go",
+      "title": "Where did my tests go?",
+      "text": [
+        {
+          "paragraph": "They live in the browser where you took them. A different browser, a different device, private browsing or clearing your browser data will start you fresh. Safari can also erase them if you don’t use the app for about a week. The app keeps your newest 50 tests, so older ones drop off."
+        }
+      ],
+      "order": 8,
+      "shown": true
+    }
+  ]
+}

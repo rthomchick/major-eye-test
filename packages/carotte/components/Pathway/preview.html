@@ -1,0 +1,32 @@
+<!-- @dsCard group="Major content" height=640 subtitle="Arrow (Careers) and track with a destination (Get ready)" -->
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:ital,wght@0,400;0,700;1,400&amp;family=Zilla+Slab:wght@500;600;700&amp;display=swap" rel="stylesheet">
+<style>body{margin:0;font-family:var(--font-body);background:var(--surface-page);color:var(--text-primary);font-size:17px;line-height:1.5}.stage{padding:20px 24px;display:flex;flex-direction:column;gap:18px}.row{display:flex;flex-wrap:wrap;gap:14px;align-items:center}.cap{font-size:13px;line-height:1.4;color:var(--text-soft);margin:0 0 6px}.card{background:var(--surface-card);border-radius:16px;padding:20px}</style>
+</head>
+<body>
+<div id="root"></div>
+<script>
+const h = React.createElement, C = window.Carotte, { useState } = React;
+const cap = (t) => h('p', { className: 'cap' }, t);
+
+const GEO = { name: 'Geology', field: 'Natural Sciences', description: 'Rocks, minerals, earthquakes and volcanoes, and Earth’s 4.5-billion-year story.', code: 'RI (Realistic, Investigative)', math: 'Moderate' };
+
+function App() {
+  return h('div', { className: 'stage', style: { maxWidth: 1180 } },
+    h('div', { className: 'card', style: { maxWidth: 760 } }, cap('Arrow'), h('div', { style: { height: 8 } }), h(C.Pathway, { variant: 'arrow', steps: [
+      { when: 'Now, in high school', title: 'Start with the right classes', body: h('p', null, 'Earth science, chemistry and math give you a base.') },
+      { when: 'In college', title: 'Build the skills AI can’t practice for you', body: [h('p', { key: 1 }, h('b', null, 'Get into the field.'), ' Field camp, internships and lab work.'), h('p', { key: 2 }, h('b', null, 'Learn the data tools.'), ' GIS and some coding.')] },
+      { when: 'You graduate, in 4–5 years', title: 'Plan for a license', body: h('p', null, 'Most states license geologists who offer services to the public.') }] })),
+    h('div', { className: 'card' }, cap('Track'), h(C.Pathway, { variant: 'track', steps: [
+      { when: '9th–10th grade', title: 'Build your math and science base', items: ['Get on a math track to calculus', 'Take earth science if offered'] },
+      { when: '11th grade', title: 'Try geology up close', items: ['Take chemistry', 'Try a rock or mineral club'] },
+      { when: '12th grade', title: 'Pick schools with fieldwork', items: ['Take physics and precalculus or calculus', 'Ask colleges about field camp'] },
+      { when: 'First year of college', title: 'Start the major', dest: true, destLabel: 'College starts', items: ['Take physical geology with lab, general chemistry and Calculus I'] }] })));
+}
+ReactDOM.createRoot(document.getElementById('root')).render(h(App));
+</script>
+</body>
+</html>

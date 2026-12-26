@@ -1,0 +1,28 @@
+<!-- @dsCard group="Feedback" height=640 subtitle="Open over the page, with sample questions and the privacy lines" -->
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:ital,wght@0,400;0,700;1,400&amp;family=Zilla+Slab:wght@500;600;700&amp;display=swap" rel="stylesheet">
+<style>body{margin:0;font-family:var(--font-body);background:var(--surface-page);color:var(--text-primary);font-size:17px;line-height:1.5}.stage{padding:20px 24px;display:flex;flex-direction:column;gap:18px}.row{display:flex;flex-wrap:wrap;gap:14px;align-items:center}.cap{font-size:13px;line-height:1.4;color:var(--text-soft);margin:0 0 6px}.card{background:var(--surface-card);border-radius:16px;padding:20px}</style>
+</head>
+<body>
+<div id="root"></div>
+<script>
+const h = React.createElement, C = window.Carotte, { useState } = React;
+const cap = (t) => h('p', { className: 'cap' }, t);
+
+function App() {
+  const [a, setA] = useState(4), [b, setB] = useState(null);
+  return h('div', { style: { position: 'relative', height: 640, overflow: 'hidden' } },
+    h('div', { style: { padding: 24 } }, h('h1', { style: { fontFamily: 'var(--font-display)', margin: 0 } }, 'My results')),
+    h(C.FeedbackSheet, { contained: true, height: 560, canSend: a != null, onClose: () => {}, status: '', dataHref: '#' },
+      h(C.RatingScale, { legend: '1. Did it point you to majors worth a closer look?', value: a, onChange: setA, lowLabel: 'Not at all', highLabel: 'Definitely' }),
+      h(C.ChipGroup, { label: '2. Did it show you a major you hadn’t thought about before?', mode: 'radio' },
+        [['yes', 'Yes'], ['no', 'No'], ['unsure', 'Not sure']].map(([v, l]) => h(C.Chip, { key: v, mode: 'radio', selected: b === v, onClick: () => setB(v) }, l))),
+      h(C.TextField, { label: '7. Anything else? (optional)', multiline: true, rows: 3, placeholder: 'Anything confusing, missing or great?' })));
+}
+ReactDOM.createRoot(document.getElementById('root')).render(h(App));
+</script>
+</body>
+</html>

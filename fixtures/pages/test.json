@@ -1,0 +1,67 @@
+{
+  "tabTitle": "Test | Major Eye Test",
+  "text": [
+    {
+      "id": "question",
+      "kind": "message",
+      "text": "Which looks more interesting?",
+      "when": "Always"
+    },
+    {
+      "id": "pickMore",
+      "kind": "built-sentence",
+      "text": "Pick {number} more to see results",
+      "when": "Fewer than 3 picks",
+      "one": "Pick 1 more to see results"
+    },
+    {
+      "id": "familiar",
+      "kind": "message",
+      "text": "You’ll see a few familiar majors along the way. That’s on purpose.",
+      "when": "Until 3 picks, if the student has picked a major in the chosen fields in an earlier test"
+    },
+    {
+      "id": "playoff",
+      "kind": "message",
+      "text": "Playoff: favorites from your past tests face off.",
+      "when": "The 3 playoff rounds"
+    },
+    {
+      "id": "cancel",
+      "kind": "label",
+      "text": "Cancel test",
+      "when": "Always"
+    },
+    {
+      "id": "discard",
+      "kind": "built-sentence",
+      "text": "Press again to discard your {number} picks",
+      "when": "First press, with picks",
+      "one": "Press again to discard your pick"
+    },
+    {
+      "id": "undo",
+      "kind": "label",
+      "text": "Undo",
+      "when": "Always"
+    },
+    {
+      "id": "seeResults",
+      "kind": "label",
+      "text": "See my results",
+      "when": "3 or more picks"
+    },
+    {
+      "id": "keys",
+      "kind": "message",
+      "text": "Keys: A or left arrow, B or right arrow. Z to undo, Esc to cancel.",
+      "when": "Not on touch screens"
+    },
+    {
+      "id": "newMajor",
+      "kind": "screen-reader",
+      "text": "Round {number}. New major in {side}: {major}.",
+      "when": "Screen readers, after each pick"
+    }
+  ]
+}

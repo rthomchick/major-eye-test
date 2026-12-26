@@ -1,0 +1,29 @@
+{
+  "blsCode": "19-2042",
+  "name": "Geoscientist",
+  "description": {
+    "text": "Made-up line about the work.[a]",
+    "proof": {
+      "a": {
+        "source": "example-association",
+        "passage": "Made-up passage."
+      }
+    }
+  },
+  "license": {
+    "text": "Usually no license is needed. Rules vary by state.[a]",
+    "proof": {
+      "a": {
+        "source": "example-association",
+        "passage": "Made-up passage."
+      }
+    }
+  },
+  "mostlySelfEmployed": false,
+  "artOrDesign": false,
+  "signOff": {
+    "name": "Example Reviewer",
+    "date": "2026-12-23",
+    "version": "1294d95b5293"
+  }
+}

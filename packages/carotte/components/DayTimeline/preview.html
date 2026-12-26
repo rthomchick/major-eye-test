@@ -1,0 +1,25 @@
+<!-- @dsCard group="Major content" height=540 subtitle="A student’s day" -->
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:ital,wght@0,400;0,700;1,400&amp;family=Zilla+Slab:wght@500;600;700&amp;display=swap" rel="stylesheet">
+<style>body{margin:0;font-family:var(--font-body);background:var(--surface-page);color:var(--text-primary);font-size:17px;line-height:1.5}.stage{padding:20px 24px;display:flex;flex-direction:column;gap:18px}.row{display:flex;flex-wrap:wrap;gap:14px;align-items:center}.cap{font-size:13px;line-height:1.4;color:var(--text-soft);margin:0 0 6px}.card{background:var(--surface-card);border-radius:16px;padding:20px}</style>
+</head>
+<body>
+<div id="root"></div>
+<script>
+const h = React.createElement, C = window.Carotte, { useState } = React;
+const cap = (t) => h('p', { className: 'cap' }, t);
+
+const GEO = { name: 'Geology', field: 'Natural Sciences', description: 'Rocks, minerals, earthquakes and volcanoes, and Earth’s 4.5-billion-year story.', code: 'RI (Realistic, Investigative)', math: 'Moderate' };
+
+const DAY = ['A geology major at summer field camp', 'Composite example based on typical field camp programs.', [['6:30', 'Breakfast and pack up', 'Water, rock hammer, compass, field notebook.'], ['7:30', 'Drive to the field area', 'A canyon with tilted rock layers to figure out.'], ['8:00', 'Map the rocks', 'Measure layers and sketch what’s where on a map.'], ['3:00', 'Back at camp', 'Ink the day’s map and compare notes with your team.'], ['7:00', 'Write it up', 'Explain the area’s history in a cross section.']]];
+function App() {
+  return h('div', { className: 'stage', style: { maxWidth: 1180 } },
+    h(C.DayTimeline, { title: DAY[0], note: DAY[1], items: DAY[2].map(([time, title, text]) => ({ time, title, text })) }));
+}
+ReactDOM.createRoot(document.getElementById('root')).render(h(App));
+</script>
+</body>
+</html>

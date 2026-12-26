@@ -1,0 +1,920 @@
+{
+  "tabTitle": "{major} | Major Eye Test",
+  "linkPreview": {
+    "title": "{major} | Major Eye Test",
+    "description": "{tagline}"
+  },
+  "text": [
+    {
+      "id": "factColleges",
+      "kind": "label",
+      "text": "Colleges offering it",
+      "when": "Figure exists"
+    },
+    {
+      "id": "factGraduates",
+      "kind": "label",
+      "text": "Graduates per year",
+      "when": "Figure exists"
+    },
+    {
+      "id": "factGrowth",
+      "kind": "built-sentence",
+      "text": "Growth since {year}",
+      "when": "Figure exists"
+    },
+    {
+      "id": "steady",
+      "kind": "label",
+      "text": "Steady",
+      "when": "Growth within 2% either way"
+    },
+    {
+      "id": "underConstruction",
+      "kind": "message",
+      "text": "This guide is under construction.",
+      "when": "No published guide"
+    },
+    {
+      "id": "menuLike",
+      "kind": "label",
+      "text": "What it’s like",
+      "when": "Always"
+    },
+    {
+      "id": "menuReady",
+      "kind": "label",
+      "text": "Get ready",
+      "when": "Always"
+    },
+    {
+      "id": "menuExplore",
+      "kind": "screen-reader",
+      "text": "Keep exploring",
+      "when": "Screen readers only"
+    },
+    {
+      "id": "likeTitle",
+      "kind": "built-sentence",
+      "text": "What it’s like to major in {major}",
+      "when": "Always"
+    },
+    {
+      "id": "studyFirst",
+      "kind": "label",
+      "text": "What you’ll study first",
+      "when": "No video"
+    },
+    {
+      "id": "typicalCourses",
+      "kind": "built-sentence",
+      "text": "Typical first-year courses: {courses}. Yours may differ.",
+      "when": "Quick fact, and last high school step"
+    },
+    {
+      "id": "jobsCard",
+      "kind": "label",
+      "text": "Jobs it can lead to",
+      "when": "No video"
+    },
+    {
+      "id": "vibeTitle",
+      "kind": "label",
+      "text": "The vibe",
+      "when": "Always"
+    },
+    {
+      "id": "vibeIntro",
+      "kind": "message",
+      "text": "What it feels like to study it, and to do it for a living.",
+      "when": "Always"
+    },
+    {
+      "id": "inCollege",
+      "kind": "label",
+      "text": "In college",
+      "when": "Always"
+    },
+    {
+      "id": "atWork",
+      "kind": "label",
+      "text": "At work",
+      "when": "Always"
+    },
+    {
+      "id": "sliderNote",
+      "kind": "message",
+      "text": "These positions are our estimates, not survey data.",
+      "when": "Always"
+    },
+    {
+      "id": "dayTitle",
+      "kind": "label",
+      "text": "A day in the life",
+      "when": "Always"
+    },
+    {
+      "id": "dayNote",
+      "kind": "message",
+      "text": "An example day, not one student’s real schedule.",
+      "when": "Always"
+    },
+    {
+      "id": "fitTitle",
+      "kind": "built-sentence",
+      "text": "Is {major} a good fit for you?",
+      "when": "Always"
+    },
+    {
+      "id": "shareTwo",
+      "kind": "built-sentence",
+      "text": "You share two of your top types with {major}: {types}. Worth a closer look.",
+      "when": "Both types match"
+    },
+    {
+      "id": "shareOne",
+      "kind": "built-sentence",
+      "text": "You share one of your top types with {major}: {types}.",
+      "when": "One matches"
+    },
+    {
+      "id": "shareNone",
+      "kind": "built-sentence",
+      "text": "You don’t share a top type with {major}. That doesn’t rule it out.",
+      "when": "None match"
+    },
+    {
+      "id": "noTest",
+      "kind": "message",
+      "text": "Take the test to see how your interests line up.",
+      "when": "No saved test"
+    },
+    {
+      "id": "fitIntro",
+      "kind": "message",
+      "text": "How this major lines up with the six interest types that many career counselors use.[a] These scores are our estimates.",
+      "when": "Always",
+      "proof": {
+        "a": {
+          "source": "onet-vocational-interests",
+          "passage": "The model was familiar to and preferred by vocational counselors and employment program professionals/directors"
+        }
+      }
+    },
+    {
+      "id": "typesQuestion",
+      "kind": "message",
+      "text": "What are interest types?",
+      "when": "Always"
+    },
+    {
+      "id": "alignTitle",
+      "kind": "label",
+      "text": "Alignment with your interests",
+      "when": "Always"
+    },
+    {
+      "id": "yourCode",
+      "kind": "built-sentence",
+      "text": "Your current interest code is {code}: {types}. This major leans {majorTypes}.",
+      "when": "Has a test"
+    },
+    {
+      "id": "shapeNoTest",
+      "kind": "built-sentence",
+      "text": "This is the shape for {major}. Take the test to find yours.",
+      "when": "No saved test"
+    },
+    {
+      "id": "seeCode",
+      "kind": "label",
+      "text": "See your interest code in My results",
+      "when": "Has a test"
+    },
+    {
+      "id": "careersTitle",
+      "kind": "label",
+      "text": "Career outlook",
+      "when": "Always"
+    },
+    {
+      "id": "headlineJobs",
+      "kind": "built-sentence",
+      "text": "{amount} recent {group} graduates have jobs that need a college degree.",
+      "when": "Figure is 5% or more"
+    },
+    {
+      "id": "headlineDegree",
+      "kind": "built-sentence",
+      "text": "{amount} adults with a degree in {group} also have a graduate degree.",
+      "when": "Figure is 5% or more"
+    },
+    {
+      "id": "amountTen",
+      "kind": "built-sentence",
+      "text": "about {number} in 10",
+      "when": "5–44%"
+    },
+    {
+      "id": "amountNearlyHalf",
+      "kind": "label",
+      "text": "nearly half of",
+      "when": "45–49%"
+    },
+    {
+      "id": "amountHalf",
+      "kind": "label",
+      "text": "half of",
+      "when": "50%"
+    },
+    {
+      "id": "amountMoreThanHalf",
+      "kind": "label",
+      "text": "more than half of",
+      "when": "51–59%"
+    },
+    {
+      "id": "amountMost",
+      "kind": "label",
+      "text": "most",
+      "when": "60% or more"
+    },
+    {
+      "id": "figurePay",
+      "kind": "built-sentence",
+      "text": "typical pay for {group} graduates, {number} years after graduating",
+      "when": "Figure exists",
+      "one": "typical pay for {group} graduates, 1 year after graduating"
+    },
+    {
+      "id": "figureJobs",
+      "kind": "built-sentence",
+      "text": "of recent {group} graduates have a job that needs a college degree",
+      "when": "Figure exists"
+    },
+    {
+      "id": "figureDegree",
+      "kind": "built-sentence",
+      "text": "of adults with a degree in {group} also have a graduate degree",
+      "when": "Figure exists"
+    },
+    {
+      "id": "figureNote",
+      "kind": "message",
+      "text": "Pay covers working graduates who received federal student aid. It’s what they earned, not what you’ll earn.",
+      "when": "Pay figure exists"
+    },
+    {
+      "id": "agesNote",
+      "kind": "built-sentence",
+      "text": "Recent graduates are ages {recent}. Adults are ages {adults}.",
+      "when": "Those figures exist"
+    },
+    {
+      "id": "pathsTitle",
+      "kind": "label",
+      "text": "Common career paths",
+      "when": "Always"
+    },
+    {
+      "id": "pathsIntro",
+      "kind": "built-sentence",
+      "text": "Common paths after a degree in {major}. Select one to see pay, how to get started and who hires.",
+      "when": "Always"
+    },
+    {
+      "id": "toStart",
+      "kind": "label",
+      "text": "To start",
+      "when": "Always"
+    },
+    {
+      "id": "license",
+      "kind": "label",
+      "text": "License",
+      "when": "Always"
+    },
+    {
+      "id": "growth",
+      "kind": "label",
+      "text": "Growth",
+      "when": "Always"
+    },
+    {
+      "id": "openings",
+      "kind": "label",
+      "text": "Openings",
+      "when": "Always"
+    },
+    {
+      "id": "jobsToday",
+      "kind": "label",
+      "text": "Jobs today",
+      "when": "Always"
+    },
+    {
+      "id": "growthValue",
+      "kind": "built-sentence",
+      "text": "{growth}, {compared}",
+      "when": "Always"
+    },
+    {
+      "id": "growthAbove",
+      "kind": "label",
+      "text": "above average",
+      "when": "Above all U.S. jobs"
+    },
+    {
+      "id": "growthAbout",
+      "kind": "label",
+      "text": "about average",
+      "when": "Same rounded number"
+    },
+    {
+      "id": "growthBelow",
+      "kind": "label",
+      "text": "below average",
+      "when": "Below all U.S. jobs"
+    },
+    {
+      "id": "openingsValue",
+      "kind": "built-sentence",
+      "text": "{number} a year",
+      "when": "Always"
+    },
+    {
+      "id": "aiValue",
+      "kind": "built-sentence",
+      "text": "{level}, compared with other jobs",
+      "when": "Job has a rating"
+    },
+    {
+      "id": "payOver",
+      "kind": "built-sentence",
+      "text": "More than {pay}",
+      "when": "Above the government’s cap"
+    },
+    {
+      "id": "notRated",
+      "kind": "label",
+      "text": "Not rated",
+      "when": "No rating"
+    },
+    {
+      "id": "employeesOnly",
+      "kind": "message",
+      "text": "Pay covers employees only, not people who work for themselves.",
+      "when": "Mostly self-employed job"
+    },
+    {
+      "id": "otherJobs",
+      "kind": "built-sentence",
+      "text": "A degree in {major} can lead to other jobs too.",
+      "when": "Always"
+    },
+    {
+      "id": "payNote",
+      "kind": "built-sentence",
+      "text": "Pay is from {year} and covers everyone in each job, at all ages and experience levels. Growth and openings are for {years}.",
+      "when": "Always"
+    },
+    {
+      "id": "photoCredits",
+      "kind": "built-sentence",
+      "text": "Photos on Unsplash: {names}",
+      "when": "Job photos exist (after testers)"
+    },
+    {
+      "id": "aiTitle",
+      "kind": "message",
+      "text": "Will AI take my job?",
+      "when": "A job has a rating"
+    },
+    {
+      "id": "ratingNote",
+      "kind": "message",
+      "text": "The AI rating compares jobs with each other. It isn’t a forecast that jobs will disappear.",
+      "when": "With the table"
+    },
+    {
+      "id": "artNote",
+      "kind": "message",
+      "text": "These ratings mostly leave out tools that make images and video.",
+      "when": "An art or design job is listed"
+    },
+    {
+      "id": "aiLow",
+      "kind": "label",
+      "text": "AI can help with a little of this work",
+      "when": "Low"
+    },
+    {
+      "id": "aiModerate",
+      "kind": "label",
+      "text": "AI can help with some of this work",
+      "when": "Moderate"
+    },
+    {
+      "id": "aiHigh",
+      "kind": "label",
+      "text": "AI can help with a lot of this work",
+      "when": "High"
+    },
+    {
+      "id": "aiVeryHigh",
+      "kind": "label",
+      "text": "AI can help with more of this work than with most jobs",
+      "when": "Very high"
+    },
+    {
+      "id": "hiredTitle",
+      "kind": "message",
+      "text": "Will I get hired when I graduate?",
+      "when": "Unemployment figure exists"
+    },
+    {
+      "id": "hiredAnswer",
+      "kind": "built-sentence",
+      "text": "Recent {group} graduates find jobs {ease}.",
+      "when": "Unemployment figure exists"
+    },
+    {
+      "id": "easeSame",
+      "kind": "label",
+      "text": "about as easily as most",
+      "when": "Within half a point"
+    },
+    {
+      "id": "easeMore",
+      "kind": "label",
+      "text": "more easily than most",
+      "when": "Lower unemployment"
+    },
+    {
+      "id": "easeLess",
+      "kind": "label",
+      "text": "less easily than most",
+      "when": "Higher unemployment"
+    },
+    {
+      "id": "hiredStat",
+      "kind": "built-sentence",
+      "text": "of recent {group} graduates are unemployed, compared with {all} of all recent graduates.",
+      "when": "Higher unemployment"
+    },
+    {
+      "id": "earlySignal",
+      "kind": "message",
+      "text": "In jobs where AI can do more of the work, fewer young workers are being hired. Researchers call this an early signal, not proof.",
+      "when": "Higher unemployment"
+    },
+    {
+      "id": "stepsTitle",
+      "kind": "label",
+      "text": "What to do before your first job",
+      "when": "Always"
+    },
+    {
+      "id": "shareText",
+      "kind": "message",
+      "text": "Talk it over with a family member, a counselor or someone else you trust.",
+      "when": "Always"
+    },
+    {
+      "id": "linkCopied",
+      "kind": "message",
+      "text": "Link copied.",
+      "when": "After copying"
+    },
+    {
+      "id": "linkFailed",
+      "kind": "message",
+      "text": "We couldn’t copy the link. Copy it from your browser’s address bar.",
+      "when": "Copy fails"
+    },
+    {
+      "id": "checked",
+      "kind": "built-sentence",
+      "text": "Checked {date}. This is changing fast.",
+      "when": "Always"
+    },
+    {
+      "id": "pathTitle",
+      "kind": "built-sentence",
+      "text": "Pathway into {major}",
+      "when": "Always"
+    },
+    {
+      "id": "pathHighSchool",
+      "kind": "message",
+      "text": "Steps from 9th grade into your first year of college.",
+      "when": "High school route"
+    },
+    {
+      "id": "pathTransfer",
+      "kind": "message",
+      "text": "Steps from community college through transfer.",
+      "when": "Community college route"
+    },
+    {
+      "id": "routeLabel",
+      "kind": "screen-reader",
+      "text": "Choose your route",
+      "when": "Screen readers only"
+    },
+    {
+      "id": "grades9And10",
+      "kind": "label",
+      "text": "9th–10th grade",
+      "when": "High school route"
+    },
+    {
+      "id": "grade11",
+      "kind": "label",
+      "text": "11th grade",
+      "when": "High school route"
+    },
+    {
+      "id": "grade12",
+      "kind": "label",
+      "text": "12th grade",
+      "when": "High school route"
+    },
+    {
+      "id": "firstYear",
+      "kind": "label",
+      "text": "First year of college",
+      "when": "High school route"
+    },
+    {
+      "id": "atCollege",
+      "kind": "label",
+      "text": "At community college",
+      "when": "Community college route"
+    },
+    {
+      "id": "beforeTransfer",
+      "kind": "label",
+      "text": "Before you transfer",
+      "when": "Community college route"
+    },
+    {
+      "id": "afterTransfer",
+      "kind": "label",
+      "text": "After you transfer",
+      "when": "Community college route"
+    },
+    {
+      "id": "collegeStarts",
+      "kind": "label",
+      "text": "College starts",
+      "when": "High school route"
+    },
+    {
+      "id": "youTransfer",
+      "kind": "label",
+      "text": "You transfer",
+      "when": "Community college route"
+    },
+    {
+      "id": "tipsTitle",
+      "kind": "label",
+      "text": "If your high school or college doesn’t offer it",
+      "when": "Always"
+    },
+    {
+      "id": "applyTitle",
+      "kind": "label",
+      "text": "Where to apply",
+      "when": "Always"
+    },
+    {
+      "id": "applyIntro",
+      "kind": "built-sentence",
+      "text": "{number} colleges awarded bachelor’s degrees in {major} in {year}.",
+      "when": "Has colleges",
+      "one": "1 college awarded bachelor’s degrees in {major} in {year}."
+    },
+    {
+      "id": "sorted",
+      "kind": "built-sentence",
+      "text": "Sorted by {sort}. This isn’t a quality ranking.",
+      "when": "Has colleges"
+    },
+    {
+      "id": "sortGraduates",
+      "kind": "label",
+      "text": "Most graduates in this major",
+      "when": "Default sort"
+    },
+    {
+      "id": "sortRate",
+      "kind": "label",
+      "text": "Highest admission rate",
+      "when": "Sort menu"
+    },
+    {
+      "id": "sortName",
+      "kind": "label",
+      "text": "A to Z",
+      "when": "Sort menu"
+    },
+    {
+      "id": "sortNear",
+      "kind": "label",
+      "text": "Nearest to you",
+      "when": "Near me is on"
+    },
+    {
+      "id": "nearNote",
+      "kind": "message",
+      "text": "Your location never leaves your device.",
+      "when": "Near me is on"
+    },
+    {
+      "id": "byGraduates",
+      "kind": "label",
+      "text": "graduates",
+      "when": "Default sort"
+    },
+    {
+      "id": "byRate",
+      "kind": "label",
+      "text": "admission rate",
+      "when": "Sort menu"
+    },
+    {
+      "id": "byName",
+      "kind": "label",
+      "text": "name",
+      "when": "Sort menu"
+    },
+    {
+      "id": "byNear",
+      "kind": "label",
+      "text": "distance from you",
+      "when": "Near me is on"
+    },
+    {
+      "id": "allStates",
+      "kind": "label",
+      "text": "All states",
+      "when": "Default"
+    },
+    {
+      "id": "filterType",
+      "kind": "label",
+      "text": "Type of college",
+      "when": "More filters"
+    },
+    {
+      "id": "filterSize",
+      "kind": "label",
+      "text": "Size",
+      "when": "More filters"
+    },
+    {
+      "id": "showAll",
+      "kind": "built-sentence",
+      "text": "Show all {number} colleges",
+      "when": "More than five"
+    },
+    {
+      "id": "showFewer",
+      "kind": "label",
+      "text": "Show fewer colleges",
+      "when": "List is open"
+    },
+    {
+      "id": "matchCount",
+      "kind": "screen-reader",
+      "text": "{number} colleges match.",
+      "when": "Screen readers, after filtering",
+      "one": "1 college matches."
+    },
+    {
+      "id": "noMatch",
+      "kind": "message",
+      "text": "No colleges match. Try another state or clear the filters.",
+      "when": "Nothing matches"
+    },
+    {
+      "id": "withheld",
+      "kind": "label",
+      "text": "Withheld",
+      "when": "Count is hidden"
+    },
+    {
+      "id": "withheldNote",
+      "kind": "message",
+      "text": "“Withheld” means the count is too small for the government to publish.",
+      "when": "One is in the list"
+    },
+    {
+      "id": "openAdmission",
+      "kind": "label",
+      "text": "Open admission",
+      "when": "No rate, open admission"
+    },
+    {
+      "id": "noRate",
+      "kind": "label",
+      "text": "Admission rate not published",
+      "when": "No rate, any other college"
+    },
+    {
+      "id": "closed",
+      "kind": "label",
+      "text": "No longer open",
+      "when": "College has closed"
+    },
+    {
+      "id": "public",
+      "kind": "label",
+      "text": "Public",
+      "when": "College type"
+    },
+    {
+      "id": "nonprofit",
+      "kind": "label",
+      "text": "Private nonprofit",
+      "when": "College type"
+    },
+    {
+      "id": "forProfit",
+      "kind": "label",
+      "text": "Private for-profit",
+      "when": "College type"
+    },
+    {
+      "id": "sizeUnder1000",
+      "kind": "label",
+      "text": "under 1,000 students",
+      "when": "Size"
+    },
+    {
+      "id": "size1000",
+      "kind": "label",
+      "text": "1,000–4,999 students",
+      "when": "Size"
+    },
+    {
+      "id": "size5000",
+      "kind": "label",
+      "text": "5,000–9,999 students",
+      "when": "Size"
+    },
+    {
+      "id": "size10000",
+      "kind": "label",
+      "text": "10,000–19,999 students",
+      "when": "Size"
+    },
+    {
+      "id": "size20000",
+      "kind": "label",
+      "text": "20,000+ students",
+      "when": "Size"
+    },
+    {
+      "id": "mapLabel",
+      "kind": "screen-reader",
+      "text": "Map of colleges offering {major}, with the top five numbered. The list has the same colleges.",
+      "when": "Screen readers only"
+    },
+    {
+      "id": "mapKey",
+      "kind": "label",
+      "text": "Bigger dot, more graduates",
+      "when": "Has a map"
+    },
+    {
+      "id": "offMap",
+      "kind": "built-sentence",
+      "text": "Not on the map: {number} colleges in Puerto Rico or other territories. They’re in the full list.",
+      "when": "Territory colleges exist",
+      "one": "Not on the map: 1 college in Puerto Rico or other territories. It’s in the full list."
+    },
+    {
+      "id": "noReports",
+      "kind": "built-sentence",
+      "text": "No colleges reported bachelor’s degrees in {major} in {year}. It’s usually offered within:",
+      "when": "Has a code, no colleges"
+    },
+    {
+      "id": "noCode",
+      "kind": "built-sentence",
+      "text": "The government doesn’t count {major} separately, so we can’t list colleges. It’s usually offered within:",
+      "when": "No federal code"
+    },
+    {
+      "id": "loading",
+      "kind": "message",
+      "text": "Loading the college list…",
+      "when": "Takes more than a moment"
+    },
+    {
+      "id": "loadFailed",
+      "kind": "message",
+      "text": "We couldn’t load the college list. Check your connection and try again.",
+      "when": "Loading fails"
+    },
+    {
+      "id": "nearFailed",
+      "kind": "message",
+      "text": "We couldn’t get your location. Check your browser’s location setting or sort another way.",
+      "when": "Location refused or fails"
+    },
+    {
+      "id": "exploreTitle",
+      "kind": "label",
+      "text": "More majors to explore",
+      "when": "Always"
+    },
+    {
+      "id": "exploreIntro",
+      "kind": "built-sentence",
+      "text": "Select any major to see how it relates to {major}, and center the map on it to keep exploring.",
+      "when": "Always"
+    },
+    {
+      "id": "exploreRings",
+      "kind": "message",
+      "text": "Closest relatives sit on the inner ring; the outer ring is one step further out.",
+      "when": "Desktop only"
+    },
+    {
+      "id": "sameField",
+      "kind": "built-sentence",
+      "text": "Same field: {field}",
+      "when": "Reason in panel"
+    },
+    {
+      "id": "sameTypes",
+      "kind": "built-sentence",
+      "text": "Same interest types: {types}",
+      "when": "Reason in panel",
+      "one": "Same interest type: {types}"
+    },
+    {
+      "id": "sameSubjects",
+      "kind": "label",
+      "text": "Similar subjects",
+      "when": "Reason in panel"
+    },
+    {
+      "id": "sameMath",
+      "kind": "label",
+      "text": "Both heavy on math",
+      "when": "Reason in panel"
+    },
+    {
+      "id": "mathLight",
+      "kind": "label",
+      "text": "Light",
+      "when": "Desktop panel"
+    },
+    {
+      "id": "mathModerate",
+      "kind": "label",
+      "text": "Moderate",
+      "when": "Desktop panel"
+    },
+    {
+      "id": "mathHeavy",
+      "kind": "label",
+      "text": "Heavy",
+      "when": "Desktop panel"
+    },
+    {
+      "id": "noDate",
+      "kind": "label",
+      "text": "no date",
+      "when": "Source has no date"
+    },
+    {
+      "id": "printJob",
+      "kind": "label",
+      "text": "Job",
+      "when": "Printed one-page summary"
+    },
+    {
+      "id": "printGrowth",
+      "kind": "built-sentence",
+      "text": "Growth by {year}",
+      "when": "Printed one-page summary"
+    },
+    {
+      "id": "printSources",
+      "kind": "built-sentence",
+      "text": "Job figures come from {jobs}. College figures come from {colleges}.",
+      "when": "Printed one-page summary"
+    },
+    {
+      "id": "printFoot",
+      "kind": "built-sentence",
+      "text": "Checked {date}. Full guide and all sources: {address}",
+      "when": "Printed one-page summary"
+    }
+  ]
+}

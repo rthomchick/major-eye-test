@@ -1,0 +1,154 @@
+[
+  {
+    "id": "solo-work-to-team-work",
+    "left": "Solo work",
+    "right": "Team work",
+    "notWith": [
+      "on-your-own-to-with-people-all-day"
+    ]
+  },
+  {
+    "id": "job-after-a-bachelors-to-graduate-school",
+    "left": "Job after a bachelor’s",
+    "right": "Graduate school"
+  },
+  {
+    "id": "light-math-to-math-heavy",
+    "left": "Light math",
+    "right": "Math-heavy"
+  },
+  {
+    "id": "calm-pace-to-fast-pace",
+    "left": "Calm pace",
+    "right": "Fast pace"
+  },
+  {
+    "id": "theory-to-practice",
+    "left": "Theory",
+    "right": "Practice",
+    "notWith": [
+      "reading-and-discussion-to-labs-and-hands-on-work"
+    ]
+  },
+  {
+    "id": "data-and-things-to-people",
+    "left": "Data and things",
+    "right": "People",
+    "notWith": [
+      "on-your-own-to-with-people-all-day"
+    ]
+  },
+  {
+    "id": "following-a-process-to-inventing-your-own",
+    "left": "Following a process",
+    "right": "Inventing your own"
+  },
+  {
+    "id": "on-your-own-to-with-people-all-day",
+    "left": "On your own",
+    "right": "With people all day"
+  },
+  {
+    "id": "light-writing-to-writing-heavy",
+    "left": "Light writing",
+    "right": "Writing-heavy"
+  },
+  {
+    "id": "indoors-to-outdoors",
+    "left": "Indoors",
+    "right": "Outdoors"
+  },
+  {
+    "id": "regular-hours-to-nights-and-weekends",
+    "left": "Regular hours",
+    "right": "Nights and weekends"
+  },
+  {
+    "id": "steady-paycheck-to-mix-of-gigs",
+    "left": "Steady paycheck",
+    "right": "Mix of gigs"
+  },
+  {
+    "id": "at-a-desk-to-on-your-feet",
+    "left": "At a desk",
+    "right": "On your feet"
+  },
+  {
+    "id": "one-subject-to-many-subjects",
+    "left": "One subject",
+    "right": "Many subjects"
+  },
+  {
+    "id": "clear-answers-to-open-questions",
+    "left": "Clear answers",
+    "right": "Open questions"
+  },
+  {
+    "id": "stays-the-same-to-keeps-changing",
+    "left": "Stays the same",
+    "right": "Keeps changing"
+  },
+  {
+    "id": "reading-and-discussion-to-labs-and-hands-on-work",
+    "left": "Reading and discussion",
+    "right": "Labs and hands-on work"
+  },
+  {
+    "id": "technical-to-creative",
+    "left": "Technical",
+    "right": "Creative"
+  },
+  {
+    "id": "behind-the-scenes-to-out-front",
+    "left": "Behind the scenes",
+    "right": "Out front"
+  },
+  {
+    "id": "set-path-to-build-your-own-path",
+    "left": "Set path",
+    "right": "Build your own path"
+  },
+  {
+    "id": "stay-local-to-travel",
+    "left": "Stay local",
+    "right": "Travel"
+  },
+  {
+    "id": "light-coding-to-coding-heavy",
+    "left": "Light coding",
+    "right": "Coding-heavy"
+  },
+  {
+    "id": "quick-results-to-long-projects",
+    "left": "Quick results",
+    "right": "Long projects"
+  },
+  {
+    "id": "predictable-days-to-surprises",
+    "left": "Predictable days",
+    "right": "Surprises",
+    "notWith": [
+      "stays-the-same-to-keeps-changing"
+    ]
+  },
+  {
+    "id": "light-science-to-science-heavy",
+    "left": "Light science",
+    "right": "Science-heavy"
+  },
+  {
+    "id": "memorizing-to-problem-solving",
+    "left": "Memorizing",
+    "right": "Problem solving"
+  },
+  {
+    "id": "close-up-detail-to-big-picture",
+    "left": "Close-up detail",
+    "right": "Big picture"
+  },
+  {
+    "id": "lighter-emotional-load-to-heavier-emotional-load",
+    "left": "Lighter emotional load",
+    "right": "Heavier emotional load"
+  }
+]

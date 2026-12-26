@@ -1,0 +1,38 @@
+[
+  {
+    "id": "R",
+    "name": "Realistic",
+    "definition": "hands-on: building, fixing, working with tools, nature or machines",
+    "shortPhrase": "hands-on work"
+  },
+  {
+    "id": "I",
+    "name": "Investigative",
+    "definition": "curious: researching, solving puzzles, figuring out how things work",
+    "shortPhrase": "figuring things out"
+  },
+  {
+    "id": "A",
+    "name": "Artistic",
+    "definition": "creative: designing, performing, expressing ideas",
+    "shortPhrase": "creative work"
+  },
+  {
+    "id": "S",
+    "name": "Social",
+    "definition": "people-focused: helping, teaching, caring for others",
+    "shortPhrase": "helping people"
+  },
+  {
+    "id": "E",
+    "name": "Enterprising",
+    "definition": "take-charge: leading, persuading, starting things",
+    "shortPhrase": "taking charge"
+  },
+  {
+    "id": "C",
+    "name": "Conventional",
+    "definition": "organized: details, systems, data",
+    "shortPhrase": "organizing things"
+  }
+]

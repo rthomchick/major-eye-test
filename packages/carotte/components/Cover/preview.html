@@ -1,0 +1,58 @@
+<!-- @dsCard height=320 -->
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Carotte cover</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&amp;family=Zilla+Slab:wght@700&amp;display=swap" rel="stylesheet">
+<style>
+  html, body { margin: 0; }
+  .cover { position: relative; width: 960px; height: 320px; overflow: hidden; background: var(--surface-page, #E9EEEC); }
+  .cover svg { position: absolute; inset: 0; display: block; }
+  .chart { fill: var(--surface-card, #FFFFFF); rx: var(--radius-lg, 16px); }
+  .housing { fill: var(--lens-housing, #2A2D30); }
+  .lens { fill: var(--lens-face, #FFFFFF); stroke-width: 14px; }
+  .lens.a { stroke: var(--lens-a, #D8342B); }
+  .lens.b { stroke: var(--lens-b, #0B6E4F); }
+  .duo-a { fill: var(--action-primary, #0F325F); rx: var(--radius-md, 12px); }
+  .duo-b { fill: var(--surface-card, #FFFFFF); rx: var(--radius-md, 12px); }
+  .rim { fill: none; stroke: var(--highlight-fill, #CCA750); stroke-width: 2px; }
+  .row circle { fill: var(--text-primary, #000000); }
+  .words { position: absolute; left: 40px; bottom: 36px; max-width: 440px; }
+  .name { margin: 0; font-family: var(--font-display, "Zilla Slab", Georgia, serif); font-weight: 700; font-size: 112px; line-height: .9; color: var(--text-primary, #000000); }
+  .tag { margin: 16px 0 0; font-family: var(--font-body, "Atkinson Hyperlegible", system-ui, sans-serif); font-size: 14px; line-height: 1.4; color: var(--text-muted, #3E4846); }
+</style>
+</head>
+<body>
+<div class="cover">
+  <svg width="960" height="320" viewBox="0 0 960 320" aria-hidden="true">
+    <!--
+      Blocks: surface-card 208x256 (the chart), lens-housing 136 tall capsule with lens-a and lens-b rings, then action-primary 96x104 (midnight navy) and a surface-card block 160 wide edged by a 2px highlight-fill rim (antique gold).
+      Arrangement: one tall chart slab at the left of the box; the capsule and the duochrome pair stacked to its right, bleeding off the right edge.
+      Pattern: a literal motif built from radii. "The app borrows an eye exam": eye-chart rows that shrink line by line, drawn as discs in text, plus the two ringed lenses.
+      Scales: gaps of space-16 and space-24; row pitches of space-48, 40, 32, 24 and 20; radius-lg on the chart, radius-md on the pair, half-height on the capsule.
+    -->
+    <rect class="chart" x="512" y="32" width="208" height="256"/>
+    <g class="row">
+      <circle cx="616" cy="78" r="24"/>
+      <circle cx="592" cy="134" r="16"/><circle cx="640" cy="134" r="16"/>
+      <circle cx="576" cy="178" r="12"/><circle cx="616" cy="178" r="12"/><circle cx="656" cy="178" r="12"/>
+      <circle cx="568" cy="214" r="8"/><circle cx="600" cy="214" r="8"/><circle cx="632" cy="214" r="8"/><circle cx="664" cy="214" r="8"/>
+      <circle cx="568" cy="242" r="6"/><circle cx="592" cy="242" r="6"/><circle cx="616" cy="242" r="6"/><circle cx="640" cy="242" r="6"/><circle cx="664" cy="242" r="6"/>
+      <circle cx="566" cy="264" r="4"/><circle cx="586" cy="264" r="4"/><circle cx="606" cy="264" r="4"/><circle cx="626" cy="264" r="4"/><circle cx="646" cy="264" r="4"/><circle cx="666" cy="264" r="4"/>
+    </g>
+    <rect class="housing" x="744" y="32" width="296" height="136" rx="68"/>
+    <circle class="lens a" cx="812" cy="100" r="44"/>
+    <circle class="lens b" cx="936" cy="100" r="44"/>
+    <rect class="duo-a" x="744" y="184" width="96" height="104"/>
+    <rect class="duo-b" x="856" y="184" width="160" height="104"/>
+    <rect class="rim" x="857" y="185" width="158" height="102" rx="11"/>
+  </svg>
+  <div class="words">
+    <p class="name">Carotte</p>
+    <p class="tag">The design system behind Major Eye Test.</p>
+  </div>
+</div>
+</body>
+</html>

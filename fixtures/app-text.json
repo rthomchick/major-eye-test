@@ -1,0 +1,1587 @@
+[
+  {
+    "id": "browse.testNumber",
+    "kind": "label",
+    "text": "Test {number}",
+    "when": "Made up"
+  },
+  {
+    "id": "common.viewResults",
+    "kind": "label",
+    "text": "View results",
+    "when": "Made up"
+  },
+  {
+    "id": "browse.viewTestResults",
+    "kind": "label",
+    "text": "View results for Test {number}",
+    "when": "Made up"
+  },
+  {
+    "id": "browse.underConstruction",
+    "kind": "label",
+    "text": "Under construction",
+    "when": "Made up"
+  },
+  {
+    "id": "banner.photo",
+    "kind": "label",
+    "text": "Photo:",
+    "when": "Made up"
+  },
+  {
+    "id": "banner.onUnsplash",
+    "kind": "label",
+    "text": "on Unsplash",
+    "when": "Made up"
+  },
+  {
+    "id": "cite.source",
+    "kind": "label",
+    "text": "Source {number}",
+    "when": "Made up"
+  },
+  {
+    "id": "video.play",
+    "kind": "label",
+    "text": "Play video",
+    "when": "Made up"
+  },
+  {
+    "id": "spectrum.far",
+    "kind": "screen-reader",
+    "text": "Far toward {side}",
+    "when": "Slider at either end"
+  },
+  {
+    "id": "spectrum.some",
+    "kind": "screen-reader",
+    "text": "Somewhat toward {side}",
+    "when": "Slider one step from the middle"
+  },
+  {
+    "id": "spectrum.middle",
+    "kind": "screen-reader",
+    "text": "In the middle, between {left} and {right}",
+    "when": "Slider in the middle"
+  },
+  {
+    "id": "fit.outOf",
+    "kind": "label",
+    "text": "{value} out of 5",
+    "when": "Made up"
+  },
+  {
+    "id": "fit.you",
+    "kind": "label",
+    "text": "you",
+    "when": "Made up"
+  },
+  {
+    "id": "fit.loveTitle",
+    "kind": "label",
+    "text": "You’ll probably love it if",
+    "when": "Made up"
+  },
+  {
+    "id": "fit.twiceTitle",
+    "kind": "label",
+    "text": "Think twice if",
+    "when": "Made up"
+  },
+  {
+    "id": "interestMap.you",
+    "kind": "label",
+    "text": "You",
+    "when": "Made up"
+  },
+  {
+    "id": "interestMap.label",
+    "kind": "label",
+    "text": "Shape of {major} across the six interest types.",
+    "when": "Made up"
+  },
+  {
+    "id": "interestMap.labelWithYou",
+    "kind": "label",
+    "text": "Shape of {major} across the six interest types, with yours over it.",
+    "when": "Made up"
+  },
+  {
+    "id": "figures.label",
+    "kind": "label",
+    "text": "At a glance",
+    "when": "Made up"
+  },
+  {
+    "id": "salary.median",
+    "kind": "label",
+    "text": "typical yearly pay",
+    "when": "Made up"
+  },
+  {
+    "id": "salary.range",
+    "kind": "label",
+    "text": "Most earn {low} to {high}",
+    "when": "Made up"
+  },
+  {
+    "id": "salary.noRange",
+    "kind": "label",
+    "text": "Range not published for this job",
+    "when": "Made up"
+  },
+  {
+    "id": "salary.keyMedian",
+    "kind": "label",
+    "text": "Typical pay",
+    "when": "Made up"
+  },
+  {
+    "id": "salary.keyRange",
+    "kind": "label",
+    "text": "Middle 80% of earners",
+    "when": "Made up"
+  },
+  {
+    "id": "salary.keyAll",
+    "kind": "label",
+    "text": "All U.S. jobs, {all}",
+    "when": "Made up"
+  },
+  {
+    "id": "salary.readMedian",
+    "kind": "label",
+    "text": "Typical pay {median}.",
+    "when": "Made up"
+  },
+  {
+    "id": "salary.readRange",
+    "kind": "label",
+    "text": "Most earn {low} to {high}.",
+    "when": "Made up"
+  },
+  {
+    "id": "salary.readNoRange",
+    "kind": "label",
+    "text": "Range not published.",
+    "when": "Made up"
+  },
+  {
+    "id": "salary.readAll",
+    "kind": "label",
+    "text": "All U.S. jobs {all}.",
+    "when": "Made up"
+  },
+  {
+    "id": "careers.whoHires",
+    "kind": "label",
+    "text": "Who hires",
+    "when": "Made up"
+  },
+  {
+    "id": "careers.tabs",
+    "kind": "label",
+    "text": "Career paths",
+    "when": "Made up"
+  },
+  {
+    "id": "careers.gettingStarted",
+    "kind": "label",
+    "text": "Getting started and outlook",
+    "when": "Made up"
+  },
+  {
+    "id": "ai.career",
+    "kind": "label",
+    "text": "Career",
+    "when": "Made up"
+  },
+  {
+    "id": "ai.growth",
+    "kind": "label",
+    "text": "Job growth by {year}",
+    "when": "Made up"
+  },
+  {
+    "id": "ai.growthNoYear",
+    "kind": "label",
+    "text": "Job growth",
+    "when": "Made up"
+  },
+  {
+    "id": "ai.exposure",
+    "kind": "label",
+    "text": "How much AI can do",
+    "when": "Made up"
+  },
+  {
+    "id": "ai.level1",
+    "kind": "label",
+    "text": "Low",
+    "when": "Made up"
+  },
+  {
+    "id": "ai.level2",
+    "kind": "label",
+    "text": "Moderate",
+    "when": "Made up"
+  },
+  {
+    "id": "ai.level3",
+    "kind": "label",
+    "text": "High",
+    "when": "Made up"
+  },
+  {
+    "id": "ai.level4",
+    "kind": "label",
+    "text": "Very high",
+    "when": "Made up"
+  },
+  {
+    "id": "ai.readLevel",
+    "kind": "label",
+    "text": "{level}, {number} of 4",
+    "when": "Made up"
+  },
+  {
+    "id": "share.copy",
+    "kind": "label",
+    "text": "Copy link",
+    "when": "Made up"
+  },
+  {
+    "id": "share.print",
+    "kind": "label",
+    "text": "Print a one-page summary",
+    "when": "Made up"
+  },
+  {
+    "id": "ready.label",
+    "kind": "label",
+    "text": "Get ready overview",
+    "when": "Made up"
+  },
+  {
+    "id": "ready.title",
+    "kind": "label",
+    "text": "Get ready for {major}",
+    "when": "Made up"
+  },
+  {
+    "id": "ready.varies",
+    "kind": "label",
+    "text": "Varies by college.",
+    "when": "Made up"
+  },
+  {
+    "id": "ready.lookFor",
+    "kind": "label",
+    "text": "What colleges look for",
+    "when": "Made up"
+  },
+  {
+    "id": "checklist.done",
+    "kind": "label",
+    "text": "{done} of {total} done",
+    "when": "Made up"
+  },
+  {
+    "id": "checklist.saved",
+    "kind": "label",
+    "text": "Checkmarks are saved on this device.",
+    "when": "Made up"
+  },
+  {
+    "id": "schools.sortBy",
+    "kind": "label",
+    "text": "Sort by",
+    "when": "Made up"
+  },
+  {
+    "id": "schools.state",
+    "kind": "label",
+    "text": "State",
+    "when": "Made up"
+  },
+  {
+    "id": "schools.nearMe",
+    "kind": "label",
+    "text": "Near me",
+    "when": "Made up"
+  },
+  {
+    "id": "schools.moreFilters",
+    "kind": "label",
+    "text": "More filters",
+    "when": "Made up"
+  },
+  {
+    "id": "schools.graduates",
+    "kind": "label",
+    "text": "graduates in this major",
+    "one": "graduate in this major",
+    "when": "Made up"
+  },
+  {
+    "id": "schools.admitted",
+    "kind": "label",
+    "text": "{rate} of first-year applicants admitted",
+    "when": "Made up"
+  },
+  {
+    "id": "map.title",
+    "kind": "label",
+    "text": "Map of majors related to {major}",
+    "when": "Made up"
+  },
+  {
+    "id": "map.label",
+    "kind": "label",
+    "text": "Majors related to {major}",
+    "when": "Made up"
+  },
+  {
+    "id": "map.hasGuide",
+    "kind": "label",
+    "text": "{major}, has a guide",
+    "when": "Made up"
+  },
+  {
+    "id": "map.hasGuideFit",
+    "kind": "label",
+    "text": "{major}, has a guide, strong fit for your interest code",
+    "when": "Made up"
+  },
+  {
+    "id": "map.isFit",
+    "kind": "label",
+    "text": "{major}, strong fit for your interest code",
+    "when": "Made up"
+  },
+  {
+    "id": "map.backTo",
+    "kind": "label",
+    "text": "{major}: back to this major",
+    "when": "Made up"
+  },
+  {
+    "id": "map.reset",
+    "kind": "label",
+    "text": "Reset",
+    "when": "Made up"
+  },
+  {
+    "id": "map.resetTo",
+    "kind": "label",
+    "text": "Reset: {label}",
+    "when": "Made up"
+  },
+  {
+    "id": "map.legend",
+    "kind": "label",
+    "text": "Legend",
+    "when": "Made up"
+  },
+  {
+    "id": "map.legendLabel",
+    "kind": "label",
+    "text": "Map legend",
+    "when": "Made up"
+  },
+  {
+    "id": "map.legendSize",
+    "kind": "label",
+    "text": "Bigger = closer match",
+    "when": "Made up"
+  },
+  {
+    "id": "map.legendGuide",
+    "kind": "label",
+    "text": "Has a guide",
+    "when": "Made up"
+  },
+  {
+    "id": "map.legendOuter",
+    "kind": "label",
+    "text": "Outer ring: less closely related",
+    "when": "Made up"
+  },
+  {
+    "id": "map.legendFit",
+    "kind": "label",
+    "text": "Dashed ring: strong fit for your interest code ({code})",
+    "when": "Made up"
+  },
+  {
+    "id": "map.close",
+    "kind": "label",
+    "text": "Close, back to {major}",
+    "when": "Made up"
+  },
+  {
+    "id": "map.centeredOn",
+    "kind": "label",
+    "text": "Centered on",
+    "when": "Made up"
+  },
+  {
+    "id": "map.thisMajor",
+    "kind": "label",
+    "text": "This major",
+    "when": "Made up"
+  },
+  {
+    "id": "map.relatedTo",
+    "kind": "label",
+    "text": "Related to {major}",
+    "when": "Made up"
+  },
+  {
+    "id": "map.howRelates",
+    "kind": "label",
+    "text": "How it relates to {major}",
+    "when": "Made up"
+  },
+  {
+    "id": "map.through",
+    "kind": "label",
+    "text": "One step further out, through {major}.",
+    "when": "Made up"
+  },
+  {
+    "id": "map.code",
+    "kind": "label",
+    "text": "Interest types",
+    "when": "Made up"
+  },
+  {
+    "id": "map.math",
+    "kind": "label",
+    "text": "Math",
+    "when": "Made up"
+  },
+  {
+    "id": "map.hint",
+    "kind": "label",
+    "text": "Select a major on the map to see how it relates to {major}.",
+    "when": "Made up"
+  },
+  {
+    "id": "map.center",
+    "kind": "label",
+    "text": "Center the map here",
+    "when": "Made up"
+  },
+  {
+    "id": "map.read",
+    "kind": "label",
+    "text": "Read the guide",
+    "when": "Made up"
+  },
+  {
+    "id": "map.see",
+    "kind": "label",
+    "text": "See this major",
+    "when": "Made up"
+  },
+  {
+    "id": "ask.title",
+    "kind": "label",
+    "text": "Ask about {major}",
+    "when": "Made up"
+  },
+  {
+    "id": "ask.sub",
+    "kind": "label",
+    "text": "Claude answers from this guide’s sourced content first, and says when it’s going beyond it.",
+    "when": "Made up"
+  },
+  {
+    "id": "ask.placeholder",
+    "kind": "label",
+    "text": "Ask anything about {major}…",
+    "when": "Made up"
+  },
+  {
+    "id": "ask.question",
+    "kind": "label",
+    "text": "Your question",
+    "when": "Made up"
+  },
+  {
+    "id": "ask.send",
+    "kind": "label",
+    "text": "Ask",
+    "when": "Made up"
+  },
+  {
+    "id": "sources.title",
+    "kind": "label",
+    "text": "Sources",
+    "when": "Made up"
+  },
+  {
+    "id": "code.title",
+    "kind": "label",
+    "text": "Your interest code",
+    "when": "Made up"
+  },
+  {
+    "id": "code.what",
+    "kind": "label",
+    "text": "What is an interest code?",
+    "when": "Made up"
+  },
+  {
+    "id": "code.tossUp",
+    "kind": "label",
+    "text": "(toss-up)",
+    "when": "Made up"
+  },
+  {
+    "id": "code.stable",
+    "kind": "label",
+    "text": "Stable",
+    "when": "Made up"
+  },
+  {
+    "id": "focus.level1",
+    "kind": "label",
+    "text": "1 test",
+    "when": "Made up"
+  },
+  {
+    "id": "focus.level2",
+    "kind": "label",
+    "text": "2–3 tests",
+    "when": "Made up"
+  },
+  {
+    "id": "focus.level3",
+    "kind": "label",
+    "text": "4+ tests",
+    "when": "Made up"
+  },
+  {
+    "id": "lean.more",
+    "kind": "label",
+    "text": "{type}: {value}%, more than neutral",
+    "when": "Made up"
+  },
+  {
+    "id": "lean.less",
+    "kind": "label",
+    "text": "{type}: {value}%, less than neutral",
+    "when": "Made up"
+  },
+  {
+    "id": "lean.about",
+    "kind": "label",
+    "text": "{type}: {value}%, about neutral",
+    "when": "Made up"
+  },
+  {
+    "id": "lean.top",
+    "kind": "label",
+    "text": "{reading}, in your interest code",
+    "when": "Made up"
+  },
+  {
+    "id": "lean.axisLess",
+    "kind": "label",
+    "text": "Less",
+    "when": "Made up"
+  },
+  {
+    "id": "lean.axisMore",
+    "kind": "label",
+    "text": "More",
+    "when": "Made up"
+  },
+  {
+    "id": "codeStrip.earlier",
+    "kind": "label",
+    "text": "+{number} earlier",
+    "when": "Made up"
+  },
+  {
+    "id": "fields.count",
+    "kind": "label",
+    "text": "{picked} of {shown}",
+    "when": "Made up"
+  },
+  {
+    "id": "fields.unpicked",
+    "kind": "label",
+    "text": "Seen but not picked: {fields}",
+    "when": "Made up"
+  },
+  {
+    "id": "testCard.number",
+    "kind": "label",
+    "text": "Test {number}",
+    "when": "Made up"
+  },
+  {
+    "id": "testCard.label",
+    "kind": "label",
+    "text": "Test {number}, {date}",
+    "when": "Made up"
+  },
+  {
+    "id": "testCard.latest",
+    "kind": "label",
+    "text": "Latest",
+    "when": "Made up"
+  },
+  {
+    "id": "testCard.pickedMost",
+    "kind": "label",
+    "text": "Picked most:",
+    "when": "Made up"
+  },
+  {
+    "id": "testCard.code",
+    "kind": "label",
+    "text": "Interest code",
+    "when": "Made up"
+  },
+  {
+    "id": "common.takeAnother",
+    "kind": "label",
+    "text": "Take another test",
+    "when": "Made up"
+  },
+  {
+    "id": "history.newer",
+    "kind": "label",
+    "text": "Newer tests",
+    "when": "Made up"
+  },
+  {
+    "id": "history.older",
+    "kind": "label",
+    "text": "Older tests",
+    "when": "Made up"
+  },
+  {
+    "id": "explored.seen",
+    "kind": "label",
+    "text": "{seen} of {total} majors seen ({percent}%)",
+    "when": "Made up"
+  },
+  {
+    "id": "explored.label",
+    "kind": "label",
+    "text": "{percent}% of majors seen",
+    "when": "Made up"
+  },
+  {
+    "id": "heat.less",
+    "kind": "label",
+    "text": "Picked less",
+    "when": "Made up"
+  },
+  {
+    "id": "heat.more",
+    "kind": "label",
+    "text": "Picked more",
+    "when": "Made up"
+  },
+  {
+    "id": "heat.empty",
+    "kind": "label",
+    "text": "Didn’t come up",
+    "when": "Made up"
+  },
+  {
+    "id": "heat.emptyLong",
+    "kind": "label",
+    "text": "Didn’t come up in this test",
+    "when": "Made up"
+  },
+  {
+    "id": "heat.test",
+    "kind": "label",
+    "text": "Test",
+    "when": "Made up"
+  },
+  {
+    "id": "heat.all",
+    "kind": "label",
+    "text": "All",
+    "when": "Made up"
+  },
+  {
+    "id": "heat.cell",
+    "kind": "label",
+    "text": "Test {test}: picked {picked} of {shown}",
+    "when": "Made up"
+  },
+  {
+    "id": "heat.picked",
+    "kind": "label",
+    "text": "Picked {picked} of {shown}",
+    "when": "Made up"
+  },
+  {
+    "id": "heat.showAll",
+    "kind": "label",
+    "text": "Show all fields",
+    "when": "Made up"
+  },
+  {
+    "id": "handout.reviewedWith",
+    "kind": "label",
+    "text": "Reviewed with",
+    "when": "Made up"
+  },
+  {
+    "id": "handout.date",
+    "kind": "label",
+    "text": "Date",
+    "when": "Made up"
+  },
+  {
+    "id": "unlock.label",
+    "kind": "label",
+    "text": "Combined results",
+    "when": "Made up"
+  },
+  {
+    "id": "unlock.one",
+    "kind": "label",
+    "text": "Take one more test to unlock your combined results.",
+    "when": "Made up"
+  },
+  {
+    "id": "unlock.many",
+    "kind": "label",
+    "text": "Take {number} more tests to unlock your combined results.",
+    "when": "Made up"
+  },
+  {
+    "id": "unlock.number0",
+    "kind": "label",
+    "text": "zero",
+    "when": "Made up"
+  },
+  {
+    "id": "unlock.number2",
+    "kind": "label",
+    "text": "two",
+    "when": "Made up"
+  },
+  {
+    "id": "unlock.number3",
+    "kind": "label",
+    "text": "three",
+    "when": "Made up"
+  },
+  {
+    "id": "unlock.number4",
+    "kind": "label",
+    "text": "four",
+    "when": "Made up"
+  },
+  {
+    "id": "unlock.text",
+    "kind": "label",
+    "text": "With three or more tests, you’ll see which interests hold steady and which majors you keep picking.",
+    "when": "Made up"
+  },
+  {
+    "id": "header.menu",
+    "kind": "label",
+    "text": "Menu",
+    "when": "Made up"
+  },
+  {
+    "id": "header.close",
+    "kind": "label",
+    "text": "Close",
+    "when": "Made up"
+  },
+  {
+    "id": "header.closeMenu",
+    "kind": "label",
+    "text": "Close menu",
+    "when": "Made up"
+  },
+  {
+    "id": "header.label",
+    "kind": "label",
+    "text": "Main",
+    "when": "Made up"
+  },
+  {
+    "id": "breadcrumb.label",
+    "kind": "label",
+    "text": "Breadcrumb",
+    "when": "Made up"
+  },
+  {
+    "id": "sections.label",
+    "kind": "label",
+    "text": "Sections",
+    "when": "Made up"
+  },
+  {
+    "id": "feedbackBar.label",
+    "kind": "label",
+    "text": "Feedback",
+    "when": "Made up"
+  },
+  {
+    "id": "feedbackBar.short",
+    "kind": "label",
+    "text": "Help us improve.",
+    "when": "Made up"
+  },
+  {
+    "id": "feedbackBar.title",
+    "kind": "label",
+    "text": "Help improve Major Eye Test.",
+    "when": "Made up"
+  },
+  {
+    "id": "feedbackBar.text",
+    "kind": "label",
+    "text": "What’s working, and what’s confusing?",
+    "when": "Made up"
+  },
+  {
+    "id": "feedbackBar.give",
+    "kind": "label",
+    "text": "Give feedback",
+    "when": "Made up"
+  },
+  {
+    "id": "feedback.close",
+    "kind": "label",
+    "text": "Close feedback",
+    "when": "Made up"
+  },
+  {
+    "id": "feedback.questions",
+    "kind": "label",
+    "text": "Feedback questions",
+    "when": "Made up"
+  },
+  {
+    "id": "feedback.cancel",
+    "kind": "label",
+    "text": "Cancel",
+    "when": "Made up"
+  },
+  {
+    "id": "feedback.sending",
+    "kind": "label",
+    "text": "Sending…",
+    "when": "Made up"
+  },
+  {
+    "id": "feedback.send",
+    "kind": "label",
+    "text": "Send feedback",
+    "when": "Made up"
+  },
+  {
+    "id": "test.roundOf",
+    "kind": "label",
+    "text": "Round {round} of {total}",
+    "when": "Made up"
+  },
+  {
+    "id": "test.round",
+    "kind": "label",
+    "text": "Round {round}",
+    "when": "Made up"
+  },
+  {
+    "id": "test.ofNoEnd",
+    "kind": "label",
+    "text": "of ∞",
+    "when": "Made up"
+  },
+  {
+    "id": "test.untilDone",
+    "kind": "label",
+    "text": "of until you’re done",
+    "when": "Made up"
+  },
+  {
+    "id": "test.rounds",
+    "kind": "label",
+    "text": "Rounds",
+    "when": "Made up"
+  },
+  {
+    "id": "lens.beatOne",
+    "kind": "label",
+    "text": "Beat 1 major",
+    "when": "Made up"
+  },
+  {
+    "id": "lens.beatMany",
+    "kind": "label",
+    "text": "Beat {number} majors in a row",
+    "when": "Made up"
+  },
+  {
+    "id": "lens.inARow",
+    "kind": "label",
+    "text": "{number} in a row",
+    "when": "Made up"
+  },
+  {
+    "id": "lens.newMajor",
+    "kind": "label",
+    "text": "Time for a new major",
+    "when": "Made up"
+  },
+  {
+    "id": "lens.retired",
+    "kind": "label",
+    "text": "{major} beat {number} in a row. Time for a new major.",
+    "when": "Made up"
+  },
+  {
+    "id": "start.adjust",
+    "kind": "label",
+    "text": "Adjust",
+    "when": "Made up"
+  },
+  {
+    "id": "start.done",
+    "kind": "label",
+    "text": "Done",
+    "when": "Made up"
+  },
+  {
+    "id": "options.rounds",
+    "kind": "label",
+    "text": "How many rounds",
+    "when": "Made up"
+  },
+  {
+    "id": "options.fields",
+    "kind": "label",
+    "text": "Fields to include",
+    "when": "Made up"
+  },
+  {
+    "id": "options.all",
+    "kind": "label",
+    "text": "All",
+    "when": "Made up"
+  },
+  {
+    "id": "options.stem",
+    "kind": "label",
+    "text": "STEM",
+    "when": "Made up"
+  },
+  {
+    "id": "options.notStem",
+    "kind": "label",
+    "text": "Non-STEM",
+    "when": "Made up"
+  },
+  {
+    "id": "options.descriptions",
+    "kind": "label",
+    "text": "Show a short description under each major",
+    "when": "Made up"
+  },
+  {
+    "id": "aiAnswer.probablyNot",
+    "kind": "set-answer",
+    "text": "Probably not.",
+    "when": "Made up"
+  },
+  {
+    "id": "aiNext.probablyNot",
+    "kind": "set-answer",
+    "text": "AI will change some of the work, but these jobs are expected to hold steady or grow.",
+    "when": "Made up"
+  },
+  {
+    "id": "aiAnswer.dependsSomeShrink",
+    "kind": "set-answer",
+    "text": "It depends on the job.",
+    "when": "Made up"
+  },
+  {
+    "id": "aiNext.dependsSomeShrink",
+    "kind": "set-answer",
+    "text": "Some of these jobs are expected to hold steady or grow. Others may shrink.",
+    "when": "Made up"
+  },
+  {
+    "id": "aiAnswer.dependsRatings",
+    "kind": "set-answer",
+    "text": "It depends on the job.",
+    "when": "Made up"
+  },
+  {
+    "id": "aiNext.dependsRatings",
+    "kind": "set-answer",
+    "text": "All of these jobs may shrink, but AI can do more of the work in some than in others.",
+    "when": "Made up"
+  },
+  {
+    "id": "aiAnswer.tooSoon",
+    "kind": "set-answer",
+    "text": "Too soon to tell.",
+    "when": "Made up"
+  },
+  {
+    "id": "aiNext.tooSoon",
+    "kind": "set-answer",
+    "text": "There may be fewer of these jobs, but it’s not clear that AI is the reason.",
+    "when": "Made up"
+  },
+  {
+    "id": "aiAnswer.might",
+    "kind": "set-answer",
+    "text": "It might.",
+    "when": "Made up"
+  },
+  {
+    "id": "aiNext.might",
+    "kind": "set-answer",
+    "text": "There may be fewer of these jobs, and AI can already do a lot of this work.",
+    "when": "Made up"
+  },
+  {
+    "id": "degree.bachelorsDegree",
+    "kind": "label",
+    "text": "Bachelor’s degree",
+    "when": "Made up"
+  },
+  {
+    "id": "picks.times",
+    "kind": "built-sentence",
+    "text": "Picked {number} times",
+    "when": "Made up",
+    "one": "Picked 1 time"
+  },
+  {
+    "id": "common.takeTest",
+    "kind": "label",
+    "text": "Take the test",
+    "when": "Header and buttons"
+  },
+  {
+    "id": "common.tryAgain",
+    "kind": "label",
+    "text": "Try again",
+    "when": "After a loading error"
+  },
+  {
+    "id": "common.myResults",
+    "kind": "label",
+    "text": "My results",
+    "when": "Page name and links"
+  },
+  {
+    "id": "common.browseMajors",
+    "kind": "label",
+    "text": "Browse majors",
+    "when": "Page name and links"
+  },
+  {
+    "id": "common.howItWorks",
+    "kind": "label",
+    "text": "How it works",
+    "when": "Page name and links"
+  },
+  {
+    "id": "header.home",
+    "kind": "screen-reader",
+    "text": "Major Eye Test, home",
+    "when": "Screen readers, on the site title"
+  },
+  {
+    "id": "header.resultsCount",
+    "kind": "built-sentence",
+    "text": "My results ({number})",
+    "when": "Header, after the first test"
+  },
+  {
+    "id": "breadcrumb.majors",
+    "kind": "label",
+    "text": "Majors",
+    "when": "Breadcrumb"
+  },
+  {
+    "id": "sections.whoItFits",
+    "kind": "label",
+    "text": "Who it fits",
+    "when": "Section menu, feedback question 4"
+  },
+  {
+    "id": "sections.careers",
+    "kind": "label",
+    "text": "Careers",
+    "when": "Section menu, feedback question 4"
+  },
+  {
+    "id": "route.highSchool",
+    "kind": "label",
+    "text": "High school",
+    "when": "Get ready, feedback question 6"
+  },
+  {
+    "id": "route.communityCollege",
+    "kind": "label",
+    "text": "Community college",
+    "when": "Get ready, feedback question 6"
+  },
+  {
+    "id": "feedback.title",
+    "kind": "label",
+    "text": "Help improve Major Eye Test",
+    "when": "Always"
+  },
+  {
+    "id": "feedback.intro",
+    "kind": "message",
+    "text": "Seven quick questions, about a minute. Every question is optional.",
+    "when": "Always"
+  },
+  {
+    "id": "feedback.closerLook",
+    "kind": "feedback-question",
+    "text": "Did it point you to majors worth a closer look?",
+    "when": "Question 1"
+  },
+  {
+    "id": "feedback.closerLookLow",
+    "kind": "label",
+    "text": "Not at all",
+    "when": "Label at 1"
+  },
+  {
+    "id": "feedback.closerLookHigh",
+    "kind": "label",
+    "text": "Definitely",
+    "when": "Label at 5"
+  },
+  {
+    "id": "feedback.newMajor",
+    "kind": "feedback-question",
+    "text": "Did it show you a major you hadn’t thought about before?",
+    "when": "Question 2"
+  },
+  {
+    "id": "feedback.newMajorYes",
+    "kind": "label",
+    "text": "Yes",
+    "when": "Answer"
+  },
+  {
+    "id": "feedback.newMajorNo",
+    "kind": "label",
+    "text": "No",
+    "when": "Answer"
+  },
+  {
+    "id": "feedback.newMajorNotSure",
+    "kind": "label",
+    "text": "Not sure",
+    "when": "Answer"
+  },
+  {
+    "id": "feedback.easyToUse",
+    "kind": "feedback-question",
+    "text": "How easy was the test to use?",
+    "when": "Question 3"
+  },
+  {
+    "id": "feedback.easyToUseLow",
+    "kind": "label",
+    "text": "Very hard",
+    "when": "Label at 1"
+  },
+  {
+    "id": "feedback.easyToUseHigh",
+    "kind": "label",
+    "text": "Very easy",
+    "when": "Label at 5"
+  },
+  {
+    "id": "feedback.mostUseful",
+    "kind": "feedback-question",
+    "text": "Which part was most useful?",
+    "when": "Question 4"
+  },
+  {
+    "id": "feedback.mostUsefulTest",
+    "kind": "label",
+    "text": "The test itself",
+    "when": "Answer"
+  },
+  {
+    "id": "feedback.mostUsefulLike",
+    "kind": "label",
+    "text": "What a major is like",
+    "when": "Answer"
+  },
+  {
+    "id": "feedback.mostUsefulReady",
+    "kind": "label",
+    "text": "Get ready and where to apply",
+    "when": "Answer"
+  },
+  {
+    "id": "feedback.mostUsefulNotSure",
+    "kind": "label",
+    "text": "Not sure yet",
+    "when": "Answer"
+  },
+  {
+    "id": "feedback.recommend",
+    "kind": "feedback-question",
+    "text": "How likely are you to recommend it to a friend?",
+    "when": "Question 5"
+  },
+  {
+    "id": "feedback.recommendLow",
+    "kind": "label",
+    "text": "Not likely",
+    "when": "Label at 1"
+  },
+  {
+    "id": "feedback.recommendHigh",
+    "kind": "label",
+    "text": "Very likely",
+    "when": "Label at 5"
+  },
+  {
+    "id": "feedback.whereNow",
+    "kind": "feedback-question",
+    "text": "Where are you right now?",
+    "when": "Question 6"
+  },
+  {
+    "id": "feedback.whereNowFourYear",
+    "kind": "label",
+    "text": "Four-year college",
+    "when": "Answer"
+  },
+  {
+    "id": "feedback.whereNowWorking",
+    "kind": "label",
+    "text": "Working or taking a break",
+    "when": "Answer"
+  },
+  {
+    "id": "feedback.whereNowElse",
+    "kind": "label",
+    "text": "Something else",
+    "when": "Answer"
+  },
+  {
+    "id": "feedback.comment",
+    "kind": "feedback-question",
+    "text": "Anything else?",
+    "when": "Question 7"
+  },
+  {
+    "id": "feedback.commentExample",
+    "kind": "message",
+    "text": "Anything confusing, missing or great?",
+    "when": "Comment box is empty"
+  },
+  {
+    "id": "feedback.commentFull",
+    "kind": "built-sentence",
+    "text": "That’s the limit: {number} characters.",
+    "when": "Comment is full"
+  },
+  {
+    "id": "feedback.testerCode",
+    "kind": "label",
+    "text": "Tester code, if you were given one",
+    "when": "Always"
+  },
+  {
+    "id": "feedback.testerCodeExample",
+    "kind": "label",
+    "text": "Like T07",
+    "when": "Code box is empty"
+  },
+  {
+    "id": "feedback.testerCodeError",
+    "kind": "message",
+    "text": "Tester codes can only use letters, numbers, hyphens and underscores.",
+    "when": "Wrong character in the code"
+  },
+  {
+    "id": "feedback.privacy",
+    "kind": "message",
+    "text": "We don’t collect your name or email. Please don’t add anything personal.",
+    "when": "Always"
+  },
+  {
+    "id": "feedback.alsoSent",
+    "kind": "message",
+    "text": "With your answers, we send the page you’re on, your device type, how many tests you’ve taken, your interest code and a random ID.",
+    "when": "Always"
+  },
+  {
+    "id": "feedback.sentTitle",
+    "kind": "message",
+    "text": "Thanks for the feedback!",
+    "when": "Sent"
+  },
+  {
+    "id": "feedback.sentText",
+    "kind": "message",
+    "text": "It helps make Major Eye Test better for the next student.",
+    "when": "Sent"
+  },
+  {
+    "id": "feedback.backToPage",
+    "kind": "label",
+    "text": "Back to the page",
+    "when": "Sent, or saved for later"
+  },
+  {
+    "id": "feedback.waitingTitle",
+    "kind": "message",
+    "text": "We couldn’t send your answers right now.",
+    "when": "Saved to send later"
+  },
+  {
+    "id": "feedback.waitingText",
+    "kind": "message",
+    "text": "They’re saved in this browser and will send the next time you open Major Eye Test.",
+    "when": "Saved to send later"
+  },
+  {
+    "id": "feedback.failed",
+    "kind": "message",
+    "text": "We couldn’t send your answers. Check your connection and try again.",
+    "when": "Can’t send or save"
+  },
+  {
+    "id": "common.storageBlocked",
+    "kind": "message",
+    "text": "This browser is blocking saved data, so the test can’t keep your picks. Allow it in your browser’s settings, or use another browser.",
+    "when": "Home, Test"
+  },
+  {
+    "id": "common.needsScripts",
+    "kind": "message",
+    "text": "This page needs JavaScript. Turn it on in your browser’s settings, then reload the page.",
+    "when": "Home, Test, both results pages"
+  },
+  {
+    "id": "common.fields",
+    "kind": "built-sentence",
+    "text": "{number} fields",
+    "when": "Home, Test result",
+    "one": "1 field"
+  },
+  {
+    "id": "results.allFields",
+    "kind": "label",
+    "text": "All fields",
+    "when": "Card heading"
+  },
+  {
+    "id": "results.picks",
+    "kind": "built-sentence",
+    "text": "{number} picks",
+    "when": "Card heading",
+    "one": "1 pick"
+  },
+  {
+    "id": "results.seen",
+    "kind": "built-sentence",
+    "text": "{number} majors seen",
+    "when": "Card heading",
+    "one": "1 major seen"
+  },
+  {
+    "id": "results.themes",
+    "kind": "built-sentence",
+    "text": "{first} and {second}",
+    "when": "Joins two short phrases about interest types"
+  },
+  {
+    "id": "results.oneField",
+    "kind": "built-sentence",
+    "text": "Your picks leaned toward one field: {field}.",
+    "when": "Test result, one field stands out"
+  },
+  {
+    "id": "results.twoFields",
+    "kind": "built-sentence",
+    "text": "Your picks leaned toward two fields: {fields}.",
+    "when": "Test result, two stand out"
+  },
+  {
+    "id": "results.cameBack",
+    "kind": "built-sentence",
+    "text": "You kept coming back to {majors}.",
+    "when": "Summary"
+  },
+  {
+    "id": "results.codeOrder",
+    "kind": "message",
+    "text": "The strongest comes first. A gray letter is a toss-up.",
+    "when": "Interest code note"
+  },
+  {
+    "id": "results.moreCodes",
+    "kind": "label",
+    "text": "More about interest codes",
+    "when": "Interest code note"
+  },
+  {
+    "id": "results.fewFields",
+    "kind": "message",
+    "text": "This code may say more about the fields you chose than about you. Take a test with all fields to compare.",
+    "when": "Under the interest code, when an interest type belongs to fewer than five majors in the chosen fields. My results checks the fields from all saved tests."
+  },
+  {
+    "id": "results.leanTitle",
+    "kind": "label",
+    "text": "How your picks lean",
+    "when": "Heading"
+  },
+  {
+    "id": "results.neutral",
+    "kind": "message",
+    "text": "The middle line is neutral: picked about as often as not.",
+    "when": "Under the lean bars"
+  },
+  {
+    "id": "results.yourPicks",
+    "kind": "label",
+    "text": "Your picks",
+    "when": "Section heading"
+  },
+  {
+    "id": "results.next",
+    "kind": "label",
+    "text": "What’s next",
+    "when": "Section heading"
+  },
+  {
+    "id": "results.early",
+    "kind": "message",
+    "text": "Early read.",
+    "when": "Eye meter, 1 test"
+  },
+  {
+    "id": "results.clearer",
+    "kind": "message",
+    "text": "Getting clearer.",
+    "when": "Eye meter, 2 or 3 tests"
+  },
+  {
+    "id": "results.sharp",
+    "kind": "message",
+    "text": "Sharp read.",
+    "when": "Eye meter, 4 or more"
+  },
+  {
+    "id": "results.testsIn",
+    "kind": "built-sentence",
+    "text": "{number} tests in.",
+    "when": "Eye meter",
+    "one": "1 test in."
+  },
+  {
+    "id": "results.talkTitle",
+    "kind": "label",
+    "text": "Talk it over",
+    "when": "Heading"
+  },
+  {
+    "id": "results.talkWeek",
+    "kind": "message",
+    "text": "Which of these majors would you want to try for a week, and why?",
+    "when": "Talk it over"
+  },
+  {
+    "id": "results.talkClasses",
+    "kind": "message",
+    "text": "Which classes make time disappear for you, and which do you watch the clock in?",
+    "when": "Talk it over"
+  },
+  {
+    "id": "results.handout",
+    "kind": "label",
+    "text": "Bring this to a counselor, teacher or family member",
+    "when": "Counselor band"
+  },
+  {
+    "id": "results.printFoot",
+    "kind": "built-sentence",
+    "text": "From Major Eye Test: {address}",
+    "when": "Printed pages only"
+  },
+  {
+    "id": "recent.title",
+    "kind": "label",
+    "text": "Recent picks",
+    "when": "My results, Browse majors"
+  },
+  {
+    "id": "recent.times",
+    "kind": "built-sentence",
+    "text": "{number}×",
+    "when": "My results, Browse majors"
+  },
+  {
+    "id": "recent.beatIn",
+    "kind": "built-sentence",
+    "text": "Beat {number} majors in a row in Test {test}, {date}.",
+    "when": "My results, Browse majors"
+  },
+  {
+    "id": "common.majors",
+    "kind": "built-sentence",
+    "text": "{number} majors",
+    "when": "Home, Browse majors",
+    "one": "1 major"
+  },
+  {
+    "id": "feedback.use",
+    "kind": "message",
+    "text": "We use your answers only to make Major Eye Test better, and we delete them within 3 months.",
+    "when": "Always"
+  },
+  {
+    "id": "feedback.dataLink",
+    "kind": "label",
+    "text": "Your data",
+    "when": "Always, a link to the data statement"
+  },
+  {
+    "id": "common.clearFilters",
+    "kind": "label",
+    "text": "Clear filters",
+    "when": "A filter is on (Major, Feedback review)"
+  },
+  {
+    "id": "salary.medianHourly",
+    "kind": "label",
+    "text": "typical hourly pay",
+    "when": "Jobs with hourly pay only"
+  },
+  {
+    "id": "interest.typesIntro",
+    "kind": "message",
+    "text": "Many career counselors sort interests into six types. Your interest code, also called a Holland code, is your top three.",
+    "when": "A major’s page and the interest code note. Its sources are stored with How it works."
+  }
+]

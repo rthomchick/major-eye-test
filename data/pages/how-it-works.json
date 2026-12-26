@@ -1,0 +1,39 @@
+{
+  "tabTitle": "How it works | Major Eye Test",
+  "linkPreview": {
+    "title": "How Major Eye Test works",
+    "description": "How the test works, how to read your results and what happens to your data."
+  },
+  "text": [
+    {
+      "id": "title",
+      "kind": "label",
+      "text": "How Major Eye Test works",
+      "when": "Always"
+    },
+    {
+      "id": "intro",
+      "kind": "message",
+      "text": "An eye exam asks “Better with A, or B?” until things come into focus. This does the same with college majors: you pick between two at a time, and a picture of what interests you comes into focus.",
+      "when": "Always"
+    },
+    {
+      "id": "time",
+      "kind": "message",
+      "text": "It takes about 3 minutes. There are no right answers, no sign-up and nothing to grade.",
+      "when": "Always"
+    },
+    {
+      "id": "contents",
+      "kind": "label",
+      "text": "On this page",
+      "when": "Always"
+    },
+    {
+      "id": "faqs",
+      "kind": "label",
+      "text": "FAQs",
+      "when": "Always"
+    }
+  ]
+}

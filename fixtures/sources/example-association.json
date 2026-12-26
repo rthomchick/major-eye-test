@@ -1,0 +1,11 @@
+{
+  "title": "Made-up title",
+  "organization": "Example Association",
+  "link": "https://example.org/one",
+  "kind": "association",
+  "covers": {
+    "area": "country"
+  },
+  "date": "2026-05",
+  "lastChecked": "2026-12-23"
+}

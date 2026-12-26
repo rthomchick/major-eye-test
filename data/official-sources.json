@@ -1,0 +1,485 @@
+[
+  {
+    "organization": "Bureau of Labor Statistics",
+    "website": "https://www.bls.gov",
+    "kind": "official",
+    "useFor": [
+      "What each job involves",
+      "How people start in it",
+      "Licenses in general",
+      "How AI may change a job"
+    ]
+  },
+  {
+    "organization": "O*NET OnLine",
+    "website": "https://www.onetonline.org",
+    "kind": "official",
+    "useFor": [
+      "Daily tasks in a job"
+    ]
+  },
+  {
+    "organization": "CareerOneStop",
+    "website": "https://www.careeronestop.org",
+    "kind": "official",
+    "useFor": [
+      "Which states license a job, and who issues the license"
+    ]
+  },
+  {
+    "organization": "U.S. Office of Personnel Management",
+    "website": "https://www.opm.gov",
+    "kind": "official",
+    "useFor": [
+      "College courses that federal jobs require"
+    ]
+  },
+  {
+    "organization": "Florida's Common Prerequisites Manual",
+    "website": "https://dlss.flvc.org/common-prerequisites-manual",
+    "kind": "official",
+    "useFor": [
+      "First-year and transfer courses by major, Florida only"
+    ]
+  },
+  {
+    "organization": "Texas Higher Education Coordinating Board",
+    "website": "https://www.highered.texas.gov",
+    "kind": "official",
+    "useFor": [
+      "First-year and transfer courses by major, Texas only"
+    ]
+  },
+  {
+    "organization": "University of California admissions",
+    "website": "https://admission.universityofcalifornia.edu",
+    "kind": "college",
+    "useFor": [
+      "Transfer courses by major, University of California only"
+    ]
+  },
+  {
+    "organization": "National Association for College Admission Counseling",
+    "website": "https://www.nacacnet.org",
+    "kind": "association",
+    "useFor": [
+      "What colleges look for in first-year applicants"
+    ]
+  },
+  {
+    "organization": "Council for Higher Education Accreditation",
+    "website": "https://www.chea.org",
+    "kind": "association",
+    "useFor": [
+      "Which group accredits a kind of program"
+    ]
+  },
+  {
+    "organization": "American Chemical Society",
+    "website": "https://www.acs.org",
+    "kind": "association",
+    "useFor": [
+      "What chemistry programs cover"
+    ]
+  },
+  {
+    "organization": "Forensic Science Education Programs Accreditation Commission",
+    "website": "https://www.aafs.org/FEPAC",
+    "kind": "official",
+    "useFor": [
+      "What accredited forensic science programs cover"
+    ]
+  },
+  {
+    "organization": "National Association of State Boards of Geology",
+    "website": "https://asbog.org",
+    "kind": "official",
+    "useFor": [
+      "Geologist licenses by state"
+    ]
+  },
+  {
+    "organization": "ABET",
+    "website": "https://www.abet.org",
+    "kind": "official",
+    "useFor": [
+      "What accredited engineering and computing programs cover"
+    ]
+  },
+  {
+    "organization": "American Statistical Association",
+    "website": "https://www.amstat.org",
+    "kind": "association",
+    "useFor": [
+      "What statistics programs cover"
+    ]
+  },
+  {
+    "organization": "Mathematical Association of America",
+    "website": "https://www.maa.org",
+    "kind": "association",
+    "useFor": [
+      "What math programs cover"
+    ]
+  },
+  {
+    "organization": "Association for Computing Machinery",
+    "website": "https://www.acm.org",
+    "kind": "association",
+    "useFor": [
+      "What computing programs cover"
+    ]
+  },
+  {
+    "organization": "National Council of Examiners for Engineering and Surveying",
+    "website": "https://ncees.org",
+    "kind": "official",
+    "useFor": [
+      "Engineer licenses and exams"
+    ]
+  },
+  {
+    "organization": "National Council of State Boards of Nursing",
+    "website": "https://www.ncsbn.org",
+    "kind": "official",
+    "useFor": [
+      "Nurse licenses and exams"
+    ]
+  },
+  {
+    "organization": "Accreditation Commission for Education in Nursing",
+    "website": "https://www.acenursing.org",
+    "kind": "official",
+    "useFor": [
+      "What accredited nursing programs cover"
+    ]
+  },
+  {
+    "organization": "Accreditation Council for Education in Nutrition and Dietetics",
+    "website": "https://www.eatrightpro.org/acend",
+    "kind": "official",
+    "useFor": [
+      "Steps to become a dietitian, including the graduate degree"
+    ]
+  },
+  {
+    "organization": "Association of University Programs in Health Administration",
+    "website": "https://www.aupha.org",
+    "kind": "association",
+    "useFor": [
+      "What health administration programs cover"
+    ]
+  },
+  {
+    "organization": "National Association of Long Term Care Administrator Boards",
+    "website": "https://www.nabweb.org",
+    "kind": "official",
+    "useFor": [
+      "Nursing home administrator licenses by state"
+    ]
+  },
+  {
+    "organization": "American Speech-Language-Hearing Association",
+    "website": "https://www.asha.org",
+    "kind": "association",
+    "useFor": [
+      "Speech and hearing licenses, and the graduate degree they need"
+    ]
+  },
+  {
+    "organization": "Council on Education for Public Health",
+    "website": "https://ceph.org",
+    "kind": "official",
+    "useFor": [
+      "What accredited public health programs cover"
+    ]
+  },
+  {
+    "organization": "Commission on Accreditation of Allied Health Education Programs",
+    "website": "https://www.caahep.org",
+    "kind": "official",
+    "useFor": [
+      "What accredited exercise science and allied health programs cover"
+    ]
+  },
+  {
+    "organization": "AACSB",
+    "website": "https://www.aacsb.edu",
+    "kind": "official",
+    "useFor": [
+      "What accredited business programs cover"
+    ]
+  },
+  {
+    "organization": "National Association of State Boards of Accountancy",
+    "website": "https://nasba.org",
+    "kind": "official",
+    "useFor": [
+      "CPA licenses by state"
+    ]
+  },
+  {
+    "organization": "Accreditation Commission for Programs in Hospitality Administration",
+    "website": "https://www.acpha-cahm.org",
+    "kind": "official",
+    "useFor": [
+      "What accredited hospitality programs cover"
+    ]
+  },
+  {
+    "organization": "Commission on Sport Management Accreditation",
+    "website": "https://www.cosmaweb.org",
+    "kind": "official",
+    "useFor": [
+      "What accredited sport management programs cover"
+    ]
+  },
+  {
+    "organization": "American Psychological Association",
+    "website": "https://www.apa.org",
+    "kind": "association",
+    "useFor": [
+      "What psychology programs cover"
+    ]
+  },
+  {
+    "organization": "Association of State and Provincial Psychology Boards",
+    "website": "https://asppb.net",
+    "kind": "official",
+    "useFor": [
+      "Psychologist licenses by state"
+    ]
+  },
+  {
+    "organization": "Planning Accreditation Board",
+    "website": "https://www.planningaccreditationboard.org",
+    "kind": "official",
+    "useFor": [
+      "What accredited planning programs cover"
+    ]
+  },
+  {
+    "organization": "American Economic Association",
+    "website": "https://www.aeaweb.org",
+    "kind": "association",
+    "useFor": [
+      "Preparing for graduate school in economics"
+    ]
+  },
+  {
+    "organization": "American Historical Association",
+    "website": "https://www.historians.org",
+    "kind": "association",
+    "useFor": [
+      "What history majors study, and where they work"
+    ]
+  },
+  {
+    "organization": "National Association of Schools of Music",
+    "website": "https://nasm.arts-accredit.org",
+    "kind": "official",
+    "useFor": [
+      "What accredited music programs cover"
+    ]
+  },
+  {
+    "organization": "National Association of Schools of Art and Design",
+    "website": "https://nasad.arts-accredit.org",
+    "kind": "official",
+    "useFor": [
+      "What accredited art and design programs cover"
+    ]
+  },
+  {
+    "organization": "National Architectural Accrediting Board",
+    "website": "https://www.naab.org",
+    "kind": "official",
+    "useFor": [
+      "Which architecture degrees are accredited"
+    ]
+  },
+  {
+    "organization": "National Council of Architectural Registration Boards",
+    "website": "https://www.ncarb.org",
+    "kind": "official",
+    "useFor": [
+      "Architect licenses by state"
+    ]
+  },
+  {
+    "organization": "Accrediting Council on Education in Journalism and Mass Communications",
+    "website": "https://www.acejmc.org",
+    "kind": "official",
+    "useFor": [
+      "What accredited journalism programs cover"
+    ]
+  },
+  {
+    "organization": "Council for the Accreditation of Educator Preparation",
+    "website": "https://www.caepnet.org",
+    "kind": "official",
+    "useFor": [
+      "What accredited teaching programs cover"
+    ]
+  },
+  {
+    "organization": "Association for Advancing Quality in Educator Preparation",
+    "website": "https://www.aaqep.org",
+    "kind": "official",
+    "useFor": [
+      "What accredited teaching programs cover"
+    ]
+  },
+  {
+    "organization": "National Association of State Directors of Teacher Education and Certification",
+    "website": "https://www.nasdtec.net",
+    "kind": "official",
+    "useFor": [
+      "Teaching licenses by state"
+    ]
+  },
+  {
+    "organization": "National Association for the Education of Young Children",
+    "website": "https://www.naeyc.org",
+    "kind": "official",
+    "useFor": [
+      "What accredited early childhood programs cover"
+    ]
+  },
+  {
+    "organization": "Council on Social Work Education",
+    "website": "https://www.cswe.org",
+    "kind": "official",
+    "useFor": [
+      "What accredited social work programs cover"
+    ]
+  },
+  {
+    "organization": "Association of Social Work Boards",
+    "website": "https://www.aswb.org",
+    "kind": "official",
+    "useFor": [
+      "Social work licenses by state"
+    ]
+  },
+  {
+    "organization": "Council for Standards in Human Service Education",
+    "website": "https://www.cshse.org",
+    "kind": "official",
+    "useFor": [
+      "What accredited human services programs cover"
+    ]
+  },
+  {
+    "organization": "Society of American Foresters",
+    "website": "https://www.eforester.org",
+    "kind": "official",
+    "useFor": [
+      "What accredited forestry programs cover"
+    ]
+  },
+  {
+    "organization": "Institute of Food Technologists",
+    "website": "https://www.ift.org",
+    "kind": "association",
+    "useFor": [
+      "What food science programs cover"
+    ]
+  },
+  {
+    "organization": "American Philosophical Association",
+    "website": "https://www.apaonline.org",
+    "kind": "association",
+    "useFor": [
+      "What philosophy majors study, and where they work"
+    ]
+  },
+  {
+    "organization": "Linguistic Society of America",
+    "website": "https://www.lsadc.org",
+    "kind": "association",
+    "useFor": [
+      "What linguistics majors study, and where they work"
+    ]
+  },
+  {
+    "organization": "Modern Language Association",
+    "website": "https://www.mla.org",
+    "kind": "association",
+    "useFor": [
+      "Where English majors work"
+    ]
+  },
+  {
+    "organization": "ACTFL",
+    "website": "https://www.actfl.org",
+    "kind": "association",
+    "useFor": [
+      "What each level of language skill means"
+    ]
+  },
+  {
+    "organization": "Registry of Interpreters for the Deaf",
+    "website": "https://rid.org",
+    "kind": "association",
+    "useFor": [
+      "Certification for sign language interpreters"
+    ]
+  },
+  {
+    "organization": "American Sociological Association",
+    "website": "https://www.asanet.org",
+    "kind": "association",
+    "useFor": [
+      "Where sociology majors work"
+    ]
+  },
+  {
+    "organization": "Academy of Criminal Justice Sciences",
+    "website": "https://www.acjs.org",
+    "kind": "association",
+    "useFor": [
+      "What criminal justice and criminology programs cover"
+    ]
+  },
+  {
+    "organization": "The Wildlife Society",
+    "website": "https://wildlife.org",
+    "kind": "association",
+    "useFor": [
+      "Courses needed for wildlife biologist certification"
+    ]
+  },
+  {
+    "organization": "NOAA Fisheries",
+    "website": "https://www.fisheries.noaa.gov",
+    "kind": "official",
+    "useFor": [
+      "Education and courses for marine science jobs"
+    ]
+  },
+  {
+    "organization": "Ecological Society of America",
+    "website": "https://esa.org",
+    "kind": "association",
+    "useFor": [
+      "Courses and careers in ecology"
+    ]
+  },
+  {
+    "organization": "American Institute of Physics",
+    "website": "https://www.aip.org",
+    "kind": "association",
+    "useFor": [
+      "Where physics majors work"
+    ]
+  },
+  {
+    "organization": "Association of American Medical Colleges",
+    "website": "https://www.aamc.org",
+    "kind": "association",
+    "useFor": [
+      "Courses medical schools ask for"
+    ]
+  }
+]

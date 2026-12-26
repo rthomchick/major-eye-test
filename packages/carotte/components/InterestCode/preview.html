@@ -1,0 +1,31 @@
+<!-- @dsCard group="Results" height=320 subtitle="One test with a toss-up; combined, with Stable" -->
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:ital,wght@0,400;0,700;1,400&amp;family=Zilla+Slab:wght@500;600;700&amp;display=swap" rel="stylesheet">
+<style>body{margin:0;font-family:var(--font-body);background:var(--surface-page);color:var(--text-primary);font-size:17px;line-height:1.5}.stage{padding:20px 24px;display:flex;flex-direction:column;gap:18px}.row{display:flex;flex-wrap:wrap;gap:14px;align-items:center}.cap{font-size:13px;line-height:1.4;color:var(--text-soft);margin:0 0 6px}.card{background:var(--surface-card);border-radius:16px;padding:20px}</style>
+</head>
+<body>
+<div id="root"></div>
+<script>
+const h = React.createElement, C = window.Carotte, { useState } = React;
+const cap = (t) => h('p', { className: 'cap' }, t);
+
+const GEO = { name: 'Geology', field: 'Natural Sciences', description: 'Rocks, minerals, earthquakes and volcanoes, and Earth’s 4.5-billion-year story.', code: 'RI (Realistic, Investigative)', math: 'Moderate' };
+
+function App() {
+  return h('div', { className: 'stage' }, h('div', { className: 'card', style: { display: 'grid', gridTemplateColumns: '1fr 1fr', gap: 40, maxWidth: 1000 } },
+    h(C.InterestCode, { intro: 'Your three strongest interest types:', letters: [
+      { letter: 'C', name: 'Conventional', gloss: 'organizing details and data' },
+      { letter: 'A', name: 'Artistic', gloss: 'creating and designing' },
+      { letter: 'I', name: 'Investigative', gloss: 'researching and figuring things out', tossUp: true }] }),
+    h(C.InterestCode, { intro: 'Your three strongest interest types, across all your tests:', info: 'Career counselors sort interests into six types, called the Holland code.', letters: [
+      { letter: 'I', name: 'Investigative', gloss: 'researching and figuring things out', detail: 'Top 3 in 11 of 12 tests', stable: true },
+      { letter: 'R', name: 'Realistic', gloss: 'building, fixing and working with tools', detail: 'Top 3 in 9 of 12 tests', stable: true },
+      { letter: 'A', name: 'Artistic', gloss: 'creating and designing', detail: 'Top 3 in 8 of 12 tests', stable: true }] })));
+}
+ReactDOM.createRoot(document.getElementById('root')).render(h(App));
+</script>
+</body>
+</html>

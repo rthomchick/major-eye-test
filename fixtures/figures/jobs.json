@@ -1,0 +1,98 @@
+[
+  {
+    "id": "hydrologist",
+    "blsCode": "19-2043",
+    "blsName": "Made up",
+    "pay": {
+      "per": "year",
+      "median": {
+        "amount": 90000
+      },
+      "low": {
+        "amount": 60000
+      },
+      "high": {
+        "amount": 150000
+      }
+    },
+    "degreeToStart": "Bachelor’s degree",
+    "growth": 1.5,
+    "openings": 400,
+    "jobsToday": 6300,
+    "aiRating": "High",
+    "whoHires": [
+      {
+        "employer": "State government, excluding education and hospitals",
+        "share": 26
+      }
+    ],
+    "sources": {
+      "pay": "bls-pay",
+      "outlook": "bls-outlook",
+      "aiRating": "bls-ai",
+      "whoHires": "bls-employers"
+    }
+  },
+  {
+    "id": "geoscientist",
+    "blsCode": "19-2042",
+    "blsName": "Made up",
+    "pay": {
+      "per": "year",
+      "median": {
+        "amount": 90000
+      },
+      "low": {
+        "amount": 60000
+      },
+      "high": {
+        "amount": 150000
+      }
+    },
+    "degreeToStart": "Bachelor’s degree",
+    "growth": 5,
+    "openings": 400,
+    "jobsToday": 6300,
+    "aiRating": "High",
+    "whoHires": [
+      {
+        "employer": "State government, excluding education and hospitals",
+        "share": 26
+      }
+    ],
+    "sources": {
+      "pay": "bls-pay",
+      "outlook": "bls-outlook",
+      "aiRating": "bls-ai",
+      "whoHires": "bls-employers"
+    }
+  },
+  {
+    "id": "geological-technician",
+    "blsCode": "19-4043",
+    "blsName": "Made up",
+    "pay": {
+      "per": "hour",
+      "median": {
+        "amount": 24
+      }
+    },
+    "degreeToStart": "Bachelor’s degree",
+    "growth": 1.5,
+    "openings": 400,
+    "jobsToday": 6300,
+    "aiRating": "High",
+    "whoHires": [
+      {
+        "employer": "State government, excluding education and hospitals",
+        "share": 26
+      }
+    ],
+    "sources": {
+      "pay": "bls-pay",
+      "outlook": "bls-outlook",
+      "aiRating": "bls-ai",
+      "whoHires": "bls-employers"
+    }
+  }
+]

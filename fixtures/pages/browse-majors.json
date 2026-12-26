@@ -1,0 +1,95 @@
+{
+  "tabTitle": "Browse majors | Major Eye Test",
+  "linkPreview": {
+    "title": "Browse majors",
+    "description": "{total} majors across {fields} fields, from Nursing to Toy Design."
+  },
+  "text": [
+    {
+      "id": "intro",
+      "kind": "built-sentence",
+      "text": "{total} majors across {fields} fields, from Nursing to Toy Design.",
+      "when": "Always"
+    },
+    {
+      "id": "promoTitle",
+      "kind": "message",
+      "text": "Not sure where to start? Try Major Eye Test.",
+      "when": "No tests"
+    },
+    {
+      "id": "promoText",
+      "kind": "message",
+      "text": "Bring your interests into focus and get personalized major recommendations.",
+      "when": "No tests"
+    },
+    {
+      "id": "promoNote",
+      "kind": "message",
+      "text": "No sign-up. Takes about 3 minutes.",
+      "when": "No tests"
+    },
+    {
+      "id": "newerPicks",
+      "kind": "screen-reader",
+      "text": "Newer picks",
+      "when": "Arrow name, read aloud"
+    },
+    {
+      "id": "olderPicks",
+      "kind": "screen-reader",
+      "text": "Older picks",
+      "when": "Arrow name, read aloud"
+    },
+    {
+      "id": "search",
+      "kind": "label",
+      "text": "Search by name or interest",
+      "when": "Always"
+    },
+    {
+      "id": "searchHint",
+      "kind": "label",
+      "text": "Try “animals”, “building”, “writing”",
+      "when": "Empty search box"
+    },
+    {
+      "id": "jump",
+      "kind": "label",
+      "text": "Jump to a field",
+      "when": "Always, except phones"
+    },
+    {
+      "id": "jumpPrompt",
+      "kind": "label",
+      "text": "Choose a field",
+      "when": "Always, except phones"
+    },
+    {
+      "id": "matches",
+      "kind": "built-sentence",
+      "text": "{number} matches",
+      "when": "Searching",
+      "one": "1 match"
+    },
+    {
+      "id": "showAll",
+      "kind": "built-sentence",
+      "text": "Show all {number}",
+      "when": "More than nine majors in the field"
+    },
+    {
+      "id": "noMatch",
+      "kind": "built-sentence",
+      "text": "No majors match “{search}”. Try a broader word, like “animals” or “building”.",
+      "when": "Nothing found"
+    },
+    {
+      "id": "found",
+      "kind": "screen-reader",
+      "text": "{number} majors match.",
+      "when": "Read aloud after a search",
+      "one": "1 major matches."
+    }
+  ]
+}

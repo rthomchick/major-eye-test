@@ -1,0 +1,25 @@
+<!-- @dsCard group="Results" height=345 subtitle="Scrolls sideways; arrows show on wide screens" -->
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:ital,wght@0,400;0,700;1,400&amp;family=Zilla+Slab:wght@500;600;700&amp;display=swap" rel="stylesheet">
+<style>body{margin:0;font-family:var(--font-body);background:var(--surface-page);color:var(--text-primary);font-size:17px;line-height:1.5}.stage{padding:20px 24px;display:flex;flex-direction:column;gap:18px}.row{display:flex;flex-wrap:wrap;gap:14px;align-items:center}.cap{font-size:13px;line-height:1.4;color:var(--text-soft);margin:0 0 6px}.card{background:var(--surface-card);border-radius:16px;padding:20px}</style>
+</head>
+<body>
+<div id="root"></div>
+<script>
+const h = React.createElement, C = window.Carotte, { useState } = React;
+const cap = (t) => h('p', { className: 'cap' }, t);
+
+const GEO = { name: 'Geology', field: 'Natural Sciences', description: 'Rocks, minerals, earthquakes and volcanoes, and Earth’s 4.5-billion-year story.', code: 'RI (Realistic, Investigative)', math: 'Moderate' };
+
+const T = [[12,'Dec 10','Hands-on work and figuring things out','Biology','25 picks, 27 majors seen','RIA'],[11,'Dec 6','Figuring things out and hands-on work','Biology','25 picks, 28 majors seen','IRS'],[10,'Dec 4','Figuring things out and organizing things','Biology','40 picks, 43 majors seen','ICA'],[9,'Dec 2','Organizing things and figuring things out','Industrial & Systems Engineering','15 picks, 17 majors seen','CIR'],[8,'Nov 29','Figuring things out and hands-on work','Neuroscience','25 picks, 26 majors seen','RIC']];
+function App() {
+  return h('div', { className: 'stage', style: { maxWidth: 760, paddingLeft: 80, paddingRight: 80 } }, h(C.RecentTests, { count: 12, onTakeAnother: () => {} },
+    T.map((t, i) => h(C.TestCard, { key: t[0], number: t[0], date: t[1], latest: i === 0, headline: t[2], pickedMost: t[3], stats: t[4], code: t[5] }))));
+}
+ReactDOM.createRoot(document.getElementById('root')).render(h(App));
+</script>
+</body>
+</html>

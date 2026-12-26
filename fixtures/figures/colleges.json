@@ -1,0 +1,49 @@
+{
+  "sources": {
+    "directory": "ipeds-directory",
+    "admissions": "ipeds-directory",
+    "stillOpen": "ipeds-directory"
+  },
+  "colleges": [
+    {
+      "id": "999001",
+      "name": "Example State University",
+      "city": "Springfield",
+      "state": "CA",
+      "position": {
+        "latitude": 37.1,
+        "longitude": -120.2
+      },
+      "type": "public",
+      "size": "20000-plus",
+      "admissionRate": 62.4,
+      "openAdmission": false,
+      "website": "https://www.example.edu",
+      "stillOpen": true
+    },
+    {
+      "id": "999002",
+      "name": "Example Island College",
+      "city": "Ponce",
+      "state": "PR",
+      "type": "private-nonprofit",
+      "size": "1000-4999",
+      "openAdmission": true,
+      "stillOpen": true
+    },
+    {
+      "id": "999003",
+      "name": "Example Closed College",
+      "city": "Dayton",
+      "state": "OH",
+      "position": {
+        "latitude": 39.7,
+        "longitude": -84.1
+      },
+      "type": "private-for-profit",
+      "size": "not-reported",
+      "openAdmission": "not-reported",
+      "stillOpen": false
+    }
+  ]
+}

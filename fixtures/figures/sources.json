@@ -1,0 +1,131 @@
+[
+  {
+    "id": "ipeds-completions",
+    "title": "Made-up title",
+    "organization": "U.S. Department of Education",
+    "link": "https://example.gov/ipeds-completions",
+    "kind": "official",
+    "covers": {
+      "area": "country"
+    },
+    "dataYears": [
+      "2018-19",
+      "2023-24"
+    ],
+    "lastChecked": "2026-12-23",
+    "downloaded": "2026-12-23",
+    "apiAddress": "https://educationdata.urban.org/"
+  },
+  {
+    "id": "ipeds-directory",
+    "title": "Made-up title",
+    "organization": "U.S. Department of Education",
+    "link": "https://example.gov/ipeds-directory",
+    "kind": "official",
+    "covers": {
+      "area": "country"
+    },
+    "dataYears": [
+      "2025"
+    ],
+    "lastChecked": "2026-12-23",
+    "fileName": "ipeds-directory.xlsx",
+    "downloaded": "2026-12-23"
+  },
+  {
+    "id": "scorecard-field-of-study",
+    "title": "Made-up title",
+    "organization": "U.S. Department of Education",
+    "link": "https://example.gov/scorecard-field-of-study",
+    "kind": "official",
+    "covers": {
+      "area": "country"
+    },
+    "dataYears": [
+      "2025"
+    ],
+    "lastChecked": "2026-12-23",
+    "fileName": "scorecard-field-of-study.xlsx",
+    "downloaded": "2026-12-23"
+  },
+  {
+    "id": "nyfed-outcomes",
+    "title": "Made-up title",
+    "organization": "Federal Reserve Bank of New York",
+    "link": "https://example.gov/nyfed-outcomes",
+    "kind": "official",
+    "covers": {
+      "area": "country"
+    },
+    "dataYears": [
+      "2025"
+    ],
+    "lastChecked": "2026-12-23",
+    "fileName": "nyfed-outcomes.xlsx",
+    "downloaded": "2026-12-23"
+  },
+  {
+    "id": "bls-pay",
+    "title": "Made-up title",
+    "organization": "U.S. Bureau of Labor Statistics",
+    "link": "https://example.gov/bls-pay",
+    "kind": "official",
+    "covers": {
+      "area": "country"
+    },
+    "dataYears": [
+      "2025"
+    ],
+    "lastChecked": "2026-12-23",
+    "fileName": "bls-pay.xlsx",
+    "downloaded": "2026-12-23"
+  },
+  {
+    "id": "bls-outlook",
+    "title": "Made-up title",
+    "organization": "U.S. Bureau of Labor Statistics",
+    "link": "https://example.gov/bls-outlook",
+    "kind": "official",
+    "covers": {
+      "area": "country"
+    },
+    "dataYears": [
+      "2025"
+    ],
+    "lastChecked": "2026-12-23",
+    "fileName": "bls-outlook.xlsx",
+    "downloaded": "2026-12-23"
+  },
+  {
+    "id": "bls-ai",
+    "title": "Made-up title",
+    "organization": "U.S. Bureau of Labor Statistics",
+    "link": "https://example.gov/bls-ai",
+    "kind": "official",
+    "covers": {
+      "area": "country"
+    },
+    "dataYears": [
+      "2025"
+    ],
+    "lastChecked": "2026-12-23",
+    "fileName": "bls-ai.xlsx",
+    "downloaded": "2026-12-23"
+  },
+  {
+    "id": "bls-employers",
+    "title": "Made-up title",
+    "organization": "U.S. Bureau of Labor Statistics",
+    "link": "https://example.gov/bls-employers",
+    "kind": "official",
+    "covers": {
+      "area": "country"
+    },
+    "dataYears": [
+      "2025"
+    ],
+    "lastChecked": "2026-12-23",
+    "fileName": "bls-employers.xlsx",
+    "downloaded": "2026-12-23"
+  }
+]

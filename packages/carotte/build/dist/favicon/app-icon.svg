@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Major Eye Test app icon: a phoropter with lens A in red and lens B in green" viewBox="0 0 512 512">
+<rect width="512" height="512" fill="#E9EEEC"/>
+<rect x="56" y="147.5" width="400" height="217" rx="108.5" fill="#2A2D30"/>
+<circle cx="164.5" cy="256" r="73" fill="#FFFFFF" stroke="#D8342B" stroke-width="19"/>
+<circle cx="347.5" cy="256" r="73" fill="#FFFFFF" stroke="#0B6E4F" stroke-width="19"/>
+<path transform="translate(-4 0)" fill="#D8342B" d="M208.9 295H177.9V281.3H184.1L181.2 273.4H154.7L151.5 281.3H158.8V295H128.1V281.3H135.1L157.5 230.7H146.7V217H173.4L201.5 281.3H208.9ZM176.9 261.9 168.7 239.9H168L159.3 261.9Z"/>
+<path transform="translate(4 0)" fill="#0B6E4F" d="M377 271.8Q377 281.2 370.7 288.1Q364.4 295 351 295H310V281.3H318.4V230.7H310V217H350.5Q361.2 217 367.7 222Q374.3 227 374.3 235.2Q374.3 241.4 370.6 245.9Q366.8 250.5 360.1 251.6V252Q368.5 253.2 372.8 258.6Q377 264 377 271.8ZM357 239.4Q357 234.2 353.8 232.4Q350.6 230.7 346.3 230.7H334.4V248.9H345.1Q352 248.9 354.5 246.2Q357 243.4 357 239.4ZM359.8 271.2Q359.8 261.4 347.9 261.4H334.4V281.3H346.8Q359.8 281.3 359.8 271.2Z"/>
+</svg>

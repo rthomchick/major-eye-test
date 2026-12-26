@@ -1,0 +1,25 @@
+<!-- @dsCard group="Major content" height=380 subtitle="Love it; think twice" -->
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:ital,wght@0,400;0,700;1,400&amp;family=Zilla+Slab:wght@500;600;700&amp;display=swap" rel="stylesheet">
+<style>body{margin:0;font-family:var(--font-body);background:var(--surface-page);color:var(--text-primary);font-size:17px;line-height:1.5}.stage{padding:20px 24px;display:flex;flex-direction:column;gap:18px}.row{display:flex;flex-wrap:wrap;gap:14px;align-items:center}.cap{font-size:13px;line-height:1.4;color:var(--text-soft);margin:0 0 6px}.card{background:var(--surface-card);border-radius:16px;padding:20px}</style>
+</head>
+<body>
+<div id="root"></div>
+<script>
+const h = React.createElement, C = window.Carotte, { useState } = React;
+const cap = (t) => h('p', { className: 'cap' }, t);
+
+const GEO = { name: 'Geology', field: 'Natural Sciences', description: 'Rocks, minerals, earthquakes and volcanoes, and Earth’s 4.5-billion-year story.', code: 'RI (Realistic, Investigative)', math: 'Moderate' };
+
+function App() {
+  return h('div', { className: 'stage' }, h('div', { style: { display: 'grid', gridTemplateColumns: '1fr 1fr', gap: 22, maxWidth: 1180 } },
+    h(C.FitList, { variant: 'love', items: ['You want to understand earthquakes, volcanoes and mountains.', 'You’d rather spend a science class outdoors than in a lecture hall.', 'You like hiking, camping or exploring national parks.', 'You care about water, natural hazards or the environment.'] }),
+    h(C.FitList, { variant: 'twice', items: ['You want to avoid chemistry and physics; programs expect them early.', 'Long days outdoors in heat, cold or rough terrain don’t appeal to you.', 'You’d rather not spend weeks away at a summer field camp.', 'You want to stay in one office every day.'] })));
+}
+ReactDOM.createRoot(document.getElementById('root')).render(h(App));
+</script>
+</body>
+</html>

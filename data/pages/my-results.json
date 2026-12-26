@@ -1,0 +1,132 @@
+{
+  "tabTitle": "My results | Major Eye Test",
+  "text": [
+    {
+      "id": "saved",
+      "kind": "message",
+      "text": "Your tests are saved only in this browser. If you clear your browser data or switch devices, you’ll start fresh.",
+      "when": "Always"
+    },
+    {
+      "id": "history",
+      "kind": "label",
+      "text": "Test history",
+      "when": "Always"
+    },
+    {
+      "id": "print",
+      "kind": "label",
+      "text": "Print combined results",
+      "when": "Three or more tests"
+    },
+    {
+      "id": "tests",
+      "kind": "built-sentence",
+      "text": "{number} tests",
+      "when": "Card heading"
+    },
+    {
+      "id": "dates",
+      "kind": "built-sentence",
+      "text": "{first} to {last}",
+      "when": "Card heading"
+    },
+    {
+      "id": "pointTo",
+      "kind": "label",
+      "text": "Across your tests, your picks point to:",
+      "when": "Combined"
+    },
+    {
+      "id": "oneField",
+      "kind": "built-sentence",
+      "text": "Across {number} tests, your picks leaned toward one field: {field}.",
+      "when": "One field stands out"
+    },
+    {
+      "id": "twoFields",
+      "kind": "built-sentence",
+      "text": "Across {number} tests, your picks leaned toward two fields: {fields}.",
+      "when": "Two stand out"
+    },
+    {
+      "id": "codeThree",
+      "kind": "label",
+      "text": "Your three strongest interest types, across all your tests:",
+      "when": "Combined, three letters"
+    },
+    {
+      "id": "codeFewer",
+      "kind": "label",
+      "text": "Your strongest interest types, across all your tests:",
+      "when": "Combined, two letters"
+    },
+    {
+      "id": "topThree",
+      "kind": "built-sentence",
+      "text": "Top 3 in {count} of {number} tests",
+      "when": "Under each letter"
+    },
+    {
+      "id": "steady",
+      "kind": "message",
+      "text": "Your first two letters are holding steady.",
+      "when": "Both letters are Stable"
+    },
+    {
+      "id": "neutral",
+      "kind": "message",
+      "text": "Across all your tests. The middle line is neutral: picked about as often as not.",
+      "when": "Combined"
+    },
+    {
+      "id": "topMajors",
+      "kind": "label",
+      "text": "Your top majors",
+      "when": "Combined"
+    },
+    {
+      "id": "pickedIn",
+      "kind": "built-sentence",
+      "text": "Picked in {number} tests.",
+      "when": "Under each top major",
+      "one": "Picked in 1 test."
+    },
+    {
+      "id": "explored",
+      "kind": "label",
+      "text": "How much you’ve explored",
+      "when": "Combined"
+    },
+    {
+      "id": "fieldsTitle",
+      "kind": "label",
+      "text": "Your fields, test by test",
+      "when": "Combined"
+    },
+    {
+      "id": "showAll",
+      "kind": "built-sentence",
+      "text": "Show all {number} fields",
+      "when": "More than five fields"
+    },
+    {
+      "id": "showFewer",
+      "kind": "label",
+      "text": "Show fewer fields",
+      "when": "List is open"
+    },
+    {
+      "id": "delete",
+      "kind": "label",
+      "text": "Delete all my tests",
+      "when": "Always"
+    },
+    {
+      "id": "deleteConfirm",
+      "kind": "label",
+      "text": "Press again to delete all your tests",
+      "when": "First press"
+    }
+  ]
+}

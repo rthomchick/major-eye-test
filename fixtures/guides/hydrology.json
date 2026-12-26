@@ -1,0 +1,23 @@
+{
+  "status": "draft",
+  "lastChecked": "2026-12-23",
+  "tagline": {
+    "text": "Made-up tagline",
+    "proof": [
+      {
+        "source": "example-association",
+        "passage": "Made-up passage."
+      }
+    ]
+  },
+  "careers": {
+    "jobs": [
+      {
+        "job": "hydrologist"
+      },
+      {
+        "job": "geological-technician"
+      }
+    ]
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "name": "major-eye-test-schema",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22.18"
+  },
+  "scripts": {
+    "validate": "node scripts/check.ts",
+    "validate:samples": "node scripts/check.ts --data fixtures --launch",
+    "test": "node tests/broken.mjs && node tests/records.mjs"
+  },
+  "dependencies": {
+    "zod": "4.6.7"
+  }
+}

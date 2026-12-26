@@ -1,0 +1,23 @@
+{
+  "tabTitle": "404: Page not found | Major Eye Test",
+  "text": [
+    {
+      "id": "title",
+      "kind": "label",
+      "text": "404: Page not found",
+      "when": "Always"
+    },
+    {
+      "id": "text",
+      "kind": "message",
+      "text": "The page or resource you asked for isn’t there.",
+      "when": "Always"
+    },
+    {
+      "id": "home",
+      "kind": "label",
+      "text": "Go to the home page",
+      "when": "Always"
+    }
+  ]
+}

@@ -1,0 +1,279 @@
+{
+  "status": "published",
+  "lastChecked": "2026-12-23",
+  "tagline": {
+    "text": "Made-up tagline",
+    "proof": [
+      {
+        "source": "example-association",
+        "passage": "Made-up passage."
+      }
+    ]
+  },
+  "whatItsLike": {
+    "overview": {
+      "text": "Made-up fact about geology.[a]",
+      "proof": {
+        "a": {
+          "source": "example-association",
+          "passage": "Made-up passage."
+        }
+      }
+    },
+    "firstYearCourses": {
+      "courses": [
+        "General chemistry"
+      ],
+      "proof": [
+        {
+          "source": "example-association",
+          "passage": "Made-up passage."
+        }
+      ]
+    },
+    "inCollege": {
+      "tags": [
+        "Labs"
+      ],
+      "proof": [
+        {
+          "source": "example-association",
+          "passage": "Made-up passage."
+        }
+      ]
+    },
+    "atWork": {
+      "tags": [
+        "Field sites"
+      ],
+      "proof": [
+        {
+          "source": "example-association",
+          "passage": "Made-up passage."
+        }
+      ]
+    },
+    "sliders": [
+      {
+        "pair": "indoors-to-outdoors",
+        "step": 3,
+        "note": "Made up.",
+        "reason": "Made up."
+      },
+      {
+        "pair": "light-math-to-math-heavy",
+        "step": 3,
+        "note": "Made up.",
+        "reason": "Made up."
+      },
+      {
+        "pair": "solo-work-to-team-work",
+        "step": 3,
+        "note": "Made up.",
+        "reason": "Made up."
+      },
+      {
+        "pair": "close-up-detail-to-big-picture",
+        "step": 3,
+        "note": "Made up.",
+        "reason": "Made up."
+      },
+      {
+        "pair": "set-path-to-build-your-own-path",
+        "step": 3,
+        "note": "Made up.",
+        "reason": "Made up."
+      }
+    ],
+    "dayInTheLife": {
+      "title": "Made-up day",
+      "stops": [
+        {
+          "time": "9:30 am",
+          "activity": "Class",
+          "detail": "Made up."
+        }
+      ]
+    }
+  },
+  "whoItFits": {
+    "interestScores": {
+      "R": {
+        "score": 4,
+        "sentence": "Made up.",
+        "reason": "Made up."
+      },
+      "I": {
+        "score": 5,
+        "sentence": "Made up.",
+        "reason": "Made up."
+      },
+      "A": {
+        "score": 2,
+        "sentence": "Made up.",
+        "reason": "Made up."
+      },
+      "S": {
+        "score": 1,
+        "sentence": "Made up.",
+        "reason": "Made up."
+      },
+      "E": {
+        "score": 2,
+        "sentence": "Made up.",
+        "reason": "Made up."
+      },
+      "C": {
+        "score": 3,
+        "sentence": "Made up.",
+        "reason": "Made up."
+      }
+    },
+    "loveIt": [
+      "You like maps."
+    ],
+    "thinkTwice": [
+      "Long days outdoors don’t appeal to you."
+    ]
+  },
+  "careers": {
+    "jobs": [
+      {
+        "job": "hydrologist",
+        "line": {
+          "text": "Half of hydrologists earn over {hydrologist: median pay}."
+        }
+      },
+      {
+        "job": "geoscientist"
+      }
+    ],
+    "whatAiChanges": {
+      "writtenFor": "probablyNot",
+      "text": "Made-up fact about AI.[a]",
+      "proof": {
+        "a": {
+          "source": "example-association",
+          "passage": "Made-up passage."
+        }
+      }
+    },
+    "beforeFirstJob": [
+      {
+        "when": "Now",
+        "title": "Made up",
+        "text": "Made up."
+      },
+      {
+        "when": "In college",
+        "title": "Made up",
+        "text": "Made up."
+      },
+      {
+        "when": "When you graduate",
+        "title": "Made up",
+        "text": "Made up."
+      }
+    ]
+  },
+  "getReady": {
+    "howYouGetIn": {
+      "text": "Made-up fact about getting in.[a]",
+      "proof": {
+        "a": {
+          "source": "example-association",
+          "passage": "Made-up passage."
+        }
+      }
+    },
+    "whereToCheck": "Made up.",
+    "whatToDo": {
+      "highSchool": {
+        "text": "Made up."
+      },
+      "communityCollege": {
+        "text": "Made up."
+      }
+    },
+    "collegesLookFor": {
+      "everyone": [
+        {
+          "title": "Math",
+          "text": "Made up.",
+          "proof": [
+            {
+              "source": "example-association",
+              "passage": "Made-up passage."
+            }
+          ]
+        }
+      ]
+    },
+    "pathway": {
+      "highSchool": {
+        "grades9And10": {
+          "title": "Made up",
+          "items": [
+            "Take chemistry"
+          ]
+        },
+        "grade11": {
+          "title": "Made up",
+          "items": [
+            "Take chemistry"
+          ]
+        },
+        "grade12": {
+          "title": "Made up",
+          "items": [
+            "Take chemistry"
+          ]
+        },
+        "firstYearOfCollege": {
+          "title": "Made up",
+          "items": [
+            "Take chemistry"
+          ]
+        }
+      },
+      "communityCollege": {
+        "atCommunityCollege": {
+          "title": "Made up",
+          "items": [
+            "Take chemistry"
+          ]
+        },
+        "beforeTransfer": {
+          "title": "Made up",
+          "items": [
+            "Take chemistry"
+          ]
+        },
+        "afterTransfer": {
+          "title": "Made up",
+          "items": [
+            "Take chemistry"
+          ]
+        }
+      }
+    },
+    "tips": [
+      {
+        "question": "Want a free option?",
+        "answer": "Made up.",
+        "for": "both"
+      }
+    ]
+  },
+  "relatedMajors": [
+    {
+      "major": "hydrology",
+      "reason": "Made up."
+    }
+  ],
+  "signOff": {
+    "name": "Example Reviewer",
+    "date": "2026-12-23",
+    "version": "bd95c4cad7b8"
+  }
+}

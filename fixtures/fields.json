@@ -1,0 +1,62 @@
+[
+  {
+    "id": "SCI",
+    "name": "Natural Sciences",
+    "order": 1,
+    "stem": true
+  },
+  {
+    "id": "CMP",
+    "name": "Math, Data & Computing",
+    "order": 2,
+    "stem": true
+  },
+  {
+    "id": "ENG",
+    "name": "Engineering & Technology",
+    "order": 3,
+    "stem": true
+  },
+  {
+    "id": "HLTH",
+    "name": "Health & Medicine",
+    "order": 4,
+    "stem": true
+  },
+  {
+    "id": "BUS",
+    "name": "Business & Management",
+    "order": 5,
+    "stem": false
+  },
+  {
+    "id": "SOC",
+    "name": "Social Sciences",
+    "order": 6,
+    "stem": false
+  },
+  {
+    "id": "HUM",
+    "name": "Humanities & Languages",
+    "order": 7,
+    "stem": false
+  },
+  {
+    "id": "ARTS",
+    "name": "Arts, Design & Media",
+    "order": 8,
+    "stem": false
+  },
+  {
+    "id": "EDU",
+    "name": "Education & Public Service",
+    "order": 9,
+    "stem": false
+  },
+  {
+    "id": "AGR",
+    "name": "Agriculture & Environment",
+    "order": 10,
+    "stem": true
+  }
+]

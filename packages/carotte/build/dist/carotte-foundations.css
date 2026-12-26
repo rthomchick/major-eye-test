@@ -1,0 +1,90 @@
+/* Carotte foundations: type, spacing, radius, shadow, border, size, breakpoint, z-index, duration and easing.
+   Generated from tokens.json by build/foundations.mjs. Load after carotte.css (the colors). */
+:root, [data-theme="light"], [data-theme="high-contrast"] {
+  --font-display: "Zilla Slab", Georgia, serif;
+  --font-body: "Atkinson Hyperlegible", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  --font-mono: ui-monospace, "SF Mono", Menlo, Consolas, monospace;
+  --space-2: 2px;
+  --space-4: 4px;
+  --space-6: 6px;
+  --space-8: 8px;
+  --space-10: 10px;
+  --space-12: 12px;
+  --space-14: 14px;
+  --space-16: 16px;
+  --space-18: 18px;
+  --space-20: 20px;
+  --space-24: 24px;
+  --space-32: 32px;
+  --space-40: 40px;
+  --space-48: 48px;
+  --space-64: 64px;
+  --gutter: 50px;
+  --gutter-phone: 16px;
+  --radius-sm: 6px;
+  --radius-md: 12px;
+  --radius-lg: 16px;
+  --radius-pill: 99px;
+  --radius-circle: 50%;
+  --shadow-header: 0 1px 0 #CCA750;
+  --shadow-rule-below: 0 1px 0 #C1CAC6;
+  --shadow-rule-above: 0 -1px 0 #C1CAC6;
+  --shadow-raised: 0 1px 0 #C1CAC6, 0 14px 34px rgba(20,30,28,.10);
+  --shadow-control: 0 2px 8px rgba(20,30,28,.12);
+  --shadow-popover: 0 10px 28px rgba(0,0,0,.2);
+  --shadow-sheet: 0 -12px 40px rgba(0,0,0,.22);
+  --shadow-phoropter: inset 0 2px 0 rgba(255,255,255,.08), 0 18px 40px rgba(20,30,28,.22);
+  --shadow-housing: 0 22px 44px -22px rgba(0,0,0,.6);
+  --border-hair: 1px;
+  --border-control: 1.5px;
+  --border-strong: 2px;
+  --border-focus: 3px;
+  --content-max: 1180px;
+  --page-max: 1280px;
+  --measure: 70ch;
+  --tap-min: 44px;
+  --control-lg: 52px;
+  --control-sm: 40px;
+  --header-height: 68px;
+  --bp-phone: 600px;
+  --bp-narrow: 860px;
+  --bp-wide: 1099px;
+  --z-sticky: 5;
+  --z-feedback-bar: 19;
+  --z-header: 20;
+  --z-menu: 25;
+  --z-toast: 30;
+  --z-sheet: 31;
+  --duration-fast: 150ms;
+  --duration-base: 250ms;
+  --duration-slow: 350ms;
+  --duration-draw: 500ms;
+  --duration-stagger: 40ms;
+  --duration-turn: 450ms;
+  --duration-focus: 600ms;
+  --duration-sparkle: 700ms;
+  --duration-pulse: 1400ms;
+  --duration-shimmer: 1600ms;
+  --duration-rim: 3500ms;
+  --ease-standard: cubic-bezier(.2, 0, 0, 1);
+  --ease-enter: cubic-bezier(.2, .8, .2, 1);
+  --ease-exit: cubic-bezier(.4, 0, 1, 1);
+  --ease-linear: linear;
+}
+[data-theme="dark"] {
+  --shadow-header: 0 1px 0 #B18B28;
+  --shadow-rule-below: 0 1px 0 #585F5D;
+  --shadow-rule-above: 0 -1px 0 #585F5D;
+  --shadow-raised: 0 1px 0 #585F5D, 0 14px 34px rgba(0,0,0,.45);
+}
+.ct-type-page-title { font-family: var(--font-display); font-size: 3.7rem; line-height: 1.02; font-weight: 700; }
+.ct-type-chart-letter { font-family: var(--font-display); font-size: 3rem; line-height: 1; font-weight: 700; }
+.ct-type-section-title { font-family: var(--font-display); font-size: 1.75rem; line-height: 1.15; font-weight: 700; }
+.ct-type-subhead { font-family: var(--font-display); font-size: 1.375rem; line-height: 1.15; font-weight: 700; }
+.ct-type-card-title { font-family: var(--font-display); font-size: 1.2rem; line-height: 1.2; font-weight: 700; }
+.ct-type-wordmark { font-family: var(--font-display); font-size: 1.45rem; line-height: 1.1; font-weight: 700; letter-spacing: 0.06em; }
+.ct-type-lead { font-family: var(--font-body); font-size: 1.375rem; line-height: 1.45; font-weight: 400; }
+.ct-type-body { font-family: var(--font-body); font-size: 17px; line-height: 1.55; font-weight: 400; }
+.ct-type-label { font-family: var(--font-body); font-size: 1rem; line-height: 1.3; font-weight: 700; }
+.ct-type-secondary { font-family: var(--font-body); font-size: 0.95rem; line-height: 1.4; font-weight: 400; }
+.ct-type-small { font-family: var(--font-body); font-size: 0.875rem; line-height: 1.4; font-weight: 400; }

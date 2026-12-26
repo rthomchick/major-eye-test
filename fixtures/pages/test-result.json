@@ -1,0 +1,119 @@
+{
+  "tabTitle": "Test result | Major Eye Test",
+  "text": [
+    {
+      "id": "title",
+      "kind": "label",
+      "text": "Test result",
+      "when": "Always"
+    },
+    {
+      "id": "allResults",
+      "kind": "built-sentence",
+      "text": "All results ({number})",
+      "when": "Two or more tests. With one, the link says “My results”."
+    },
+    {
+      "id": "print",
+      "kind": "label",
+      "text": "Print test result",
+      "when": "Always"
+    },
+    {
+      "id": "pointTo",
+      "kind": "label",
+      "text": "Your picks point to:",
+      "when": "Always"
+    },
+    {
+      "id": "pickedOnce",
+      "kind": "built-sentence",
+      "text": "You picked {majors}.",
+      "when": "No major was picked twice"
+    },
+    {
+      "id": "codeThree",
+      "kind": "label",
+      "text": "Your three strongest interest types:",
+      "when": "Three letters"
+    },
+    {
+      "id": "codeFewer",
+      "kind": "label",
+      "text": "Your strongest interest types:",
+      "when": "Two letters"
+    },
+    {
+      "id": "firstLook",
+      "kind": "message",
+      "text": "One test is a first look. Take another to see what holds.",
+      "when": "First test"
+    },
+    {
+      "id": "seeCombined",
+      "kind": "message",
+      "text": "Your combined results are in My results.",
+      "when": "Three or more tests"
+    },
+    {
+      "id": "shortFirst",
+      "kind": "built-sentence",
+      "text": "This test was short: {number} picks. Take a longer one to see more majors.",
+      "when": "First test, under 15 picks"
+    },
+    {
+      "id": "unlockTitle",
+      "kind": "label",
+      "text": "Combined results unlocked",
+      "when": "Third test, first time"
+    },
+    {
+      "id": "unlockText",
+      "kind": "message",
+      "text": "3 tests in. See what holds steady.",
+      "when": "Third test, first time"
+    },
+    {
+      "id": "unlockButton",
+      "kind": "label",
+      "text": "See combined results",
+      "when": "Third test, first time"
+    },
+    {
+      "id": "mostPicked",
+      "kind": "label",
+      "text": "Majors you picked the most",
+      "when": "Always"
+    },
+    {
+      "id": "fieldsTitle",
+      "kind": "label",
+      "text": "Fields you showed interest in",
+      "when": "Always"
+    },
+    {
+      "id": "fieldsNote",
+      "kind": "message",
+      "text": "Each dot is one time a field showed up. Filled means you picked it.",
+      "when": "Always"
+    },
+    {
+      "id": "seenOnce",
+      "kind": "label",
+      "text": "Seen once, too soon to tell",
+      "when": "Field came up once and was picked"
+    },
+    {
+      "id": "exploreTitle",
+      "kind": "label",
+      "text": "Explore your top majors",
+      "when": "Always"
+    },
+    {
+      "id": "exploreText",
+      "kind": "message",
+      "text": "Read what each one is really like, who it fits and where it leads.",
+      "when": "At least one card has a finished guide"
+    }
+  ]
+}

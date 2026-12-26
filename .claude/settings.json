@@ -1,0 +1,21 @@
+{
+  "permissions": {
+    "deny": [
+      "Edit(**/packages/carotte/**)",
+      "Edit(**/design/**)",
+      "Edit(**/docs/**)",
+      "Edit(**/tests/test-rules/**)",
+      "Read(.env)",
+      "Bash(git push origin main *)",
+      "Bash(git push --force *)",
+      "Bash(git push -f *)",
+      "Bash(gh pr merge *)",
+      "Bash(npm run sign-off *)",
+      "Bash(node scripts/sign-off.ts *)"
+    ],
+    "ask": [
+      "Bash(railway *)",
+      "mcp__*"
+    ]
+  }
+}

@@ -1,0 +1,556 @@
+{
+  "manifestVersion": 3,
+  "name": "Carotte",
+  "namespace": "Carotte",
+  "files": [
+    "01-how-carotte-is-organized.md",
+    "02-voice-and-content.md",
+    "03-interface-color.md",
+    "03a-feedback-color.md",
+    "04-meaning-color.md",
+    "04a-color-rules.md",
+    "05-typography.md",
+    "06-layout-and-spacing.md",
+    "07-shape-and-depth.md",
+    "08-motion.md",
+    "09-marks.md",
+    "10-accessibility.md",
+    "11-page-templates.md",
+    "build/dist/carotte-foundations.css",
+    "build/dist/carotte.css",
+    "build/foundations.mjs",
+    "build/style-dictionary.config.mjs",
+    "build/to-carotte.mjs",
+    "build/tokens/components.tokens.json",
+    "build/tokens/meanings.dark.tokens.json",
+    "build/tokens/meanings.high-contrast.tokens.json",
+    "build/tokens/meanings.light.tokens.json",
+    "build/tokens/palette.tokens.json",
+    "build/tokens/roles.dark.tokens.json",
+    "build/tokens/roles.high-contrast.tokens.json",
+    "build/tokens/roles.light.tokens.json",
+    "components/AIExposureTable/README.md",
+    "components/AskPanel/README.md",
+    "components/Badge/README.md",
+    "components/Breadcrumb/README.md",
+    "components/Button/README.md",
+    "components/CardRow/README.md",
+    "components/CareerPaths/README.md",
+    "components/Checkbox/README.md",
+    "components/Checklist/README.md",
+    "components/Chip/README.md",
+    "components/ChipGroup/README.md",
+    "components/Cite/README.md",
+    "components/CodeStrip/README.md",
+    "components/ConfirmButton/README.md",
+    "components/DayTimeline/README.md",
+    "components/ExploredMeter/README.md",
+    "components/EyeChart/README.md",
+    "components/FeedbackBar/README.md",
+    "components/FeedbackSheet/README.md",
+    "components/FieldDots/README.md",
+    "components/FieldError/README.md",
+    "components/FieldGroup/README.md",
+    "components/FitBars/README.md",
+    "components/FitList/README.md",
+    "components/FocusMeter/README.md",
+    "components/GameHead/README.md",
+    "components/GameNote/README.md",
+    "components/GetReadyHero/README.md",
+    "components/GlobalHeader/README.md",
+    "components/GuideCard/README.md",
+    "components/Handout/README.md",
+    "components/Heatmap/README.md",
+    "components/IconButton/README.md",
+    "components/InfoTip/README.md",
+    "components/InlineMessage/README.md",
+    "components/InterestCode/README.md",
+    "components/InterestMap/README.md",
+    "components/JumpMenu/README.md",
+    "components/KeyFigures/README.md",
+    "components/LeanMeters/README.md",
+    "components/Lens/README.md",
+    "components/Link/README.md",
+    "components/MajorBanner/README.md",
+    "components/MajorMap/README.md",
+    "components/Motion/README.md",
+    "components/PageToc/README.md",
+    "components/Pathway/README.md",
+    "components/Phoropter/README.md",
+    "components/PickCard/README.md",
+    "components/PickList/README.md",
+    "components/PickTestCard/README.md",
+    "components/Placeholder/README.md",
+    "components/Prose/README.md",
+    "components/PullQuote/README.md",
+    "components/Question/README.md",
+    "components/QuickFacts/README.md",
+    "components/RatingScale/README.md",
+    "components/RecentTests/README.md",
+    "components/RxCard/README.md",
+    "components/RxSection/README.md",
+    "components/RxSummary/README.md",
+    "components/SalaryRange/README.md",
+    "components/SchoolList/README.md",
+    "components/Screenshot/README.md",
+    "components/SectionNav/README.md",
+    "components/SegmentedControl/README.md",
+    "components/Select/README.md",
+    "components/ShareBand/README.md",
+    "components/SourceList/README.md",
+    "components/Spectrum/README.md",
+    "components/StartCard/README.md",
+    "components/StatCallout/README.md",
+    "components/TagCard/README.md",
+    "components/TestCard/README.md",
+    "components/TestOptions/README.md",
+    "components/TestPromo/README.md",
+    "components/TextField/README.md",
+    "components/Toast/README.md",
+    "components/UnlockNote/README.md",
+    "components/UnlockPanel/README.md",
+    "components/VideoFrame/README.md",
+    "components/WhoHires/README.md",
+    "components/Wordmark/README.md",
+    "components/bundle.css",
+    "components/bundle.js",
+    "components/index.d.ts",
+    "tokens.css"
+  ],
+  "libraries": [
+    {
+      "name": "react",
+      "version": "18",
+      "global": "React"
+    },
+    {
+      "name": "react-dom",
+      "version": "18",
+      "global": "ReactDOM"
+    }
+  ],
+  "components": [
+    {
+      "name": "Button",
+      "group": "Actions",
+      "summary": "A button for the one main action, a second action beside it, or a quiet text action."
+    },
+    {
+      "name": "Link",
+      "group": "Actions",
+      "summary": "An underlined link inside running text."
+    },
+    {
+      "name": "IconButton",
+      "group": "Actions",
+      "summary": "A 44px button that shows only an icon, such as Close or a carousel arrow."
+    },
+    {
+      "name": "Chip",
+      "group": "Actions",
+      "summary": "A pill that toggles on and off, or picks one answer from a set."
+    },
+    {
+      "name": "ChipGroup",
+      "group": "Actions",
+      "summary": "A labeled row of chips that wraps."
+    },
+    {
+      "name": "SegmentedControl",
+      "group": "Actions",
+      "summary": "One choice from a short set, drawn as joined segments."
+    },
+    {
+      "name": "TextField",
+      "group": "Actions",
+      "summary": "A labeled text input, search box or text area, with an optional hint or error."
+    },
+    {
+      "name": "Select",
+      "group": "Actions",
+      "summary": "A labeled native select with a chevron, such as Jump to a field."
+    },
+    {
+      "name": "Checkbox",
+      "group": "Actions",
+      "summary": "A checkbox with its label, such as Show a short description under each major."
+    },
+    {
+      "name": "RatingScale",
+      "group": "Actions",
+      "summary": "A row of numbered pills for a rating, with words at both ends."
+    },
+    {
+      "name": "Wordmark",
+      "group": "Navigation",
+      "summary": "MAJOR EYE TEST set in type; there is no logo file."
+    },
+    {
+      "name": "GlobalHeader",
+      "group": "Navigation",
+      "summary": "The site header: links in a bar on desktop, a Menu button and panel on phones."
+    },
+    {
+      "name": "Breadcrumb",
+      "group": "Navigation",
+      "summary": "Majors / field / major at the top of a major guide; phones drop the field."
+    },
+    {
+      "name": "SectionNav",
+      "group": "Navigation",
+      "summary": "The section menu of a major guide: What it’s like, Who it fits, Careers, Get ready."
+    },
+    {
+      "name": "FeedbackBar",
+      "group": "Navigation",
+      "summary": "The feedback bar pinned to the foot of every page; Give feedback opens the feedback sheet."
+    },
+    {
+      "name": "Toast",
+      "group": "Feedback",
+      "summary": "A short confirmation that floats above the feedback bar, for success only."
+    },
+    {
+      "name": "InlineMessage",
+      "group": "Feedback",
+      "summary": "A message in the page: error, success, info or warning, always with an icon and words."
+    },
+    {
+      "name": "FieldError",
+      "group": "Feedback",
+      "summary": "The line under a field that says what to fix."
+    },
+    {
+      "name": "ConfirmButton",
+      "group": "Feedback",
+      "summary": "A text button that needs two presses for anything that can’t be undone."
+    },
+    {
+      "name": "FeedbackSheet",
+      "group": "Feedback",
+      "summary": "The feedback form, grown up out of the feedback bar into a sheet over the page."
+    },
+    {
+      "name": "Placeholder",
+      "group": "Feedback",
+      "summary": "Gray blocks in the shape of content that is still loading."
+    },
+    {
+      "name": "GameHead",
+      "group": "Test",
+      "summary": "The top of the test: wordmark, round count and progress bar."
+    },
+    {
+      "name": "GameNote",
+      "group": "Test",
+      "summary": "A bold note between the question and the phoropter, such as the playoff note."
+    },
+    {
+      "name": "Lens",
+      "group": "Test",
+      "summary": "One lens of the phoropter: a major the student can pick."
+    },
+    {
+      "name": "Phoropter",
+      "group": "Test",
+      "summary": "The test’s signature object: the gunmetal housing with lens A on the left and lens B on the right."
+    },
+    {
+      "name": "EyeChart",
+      "group": "Home",
+      "summary": "The Home page hero: five lines of display type that shrink like a Snellen chart."
+    },
+    {
+      "name": "StartCard",
+      "group": "Home",
+      "summary": "The test a student is about to start, in one line, with Adjust to open the options."
+    },
+    {
+      "name": "TestOptions",
+      "group": "Home",
+      "summary": "The options under Adjust on Home: how many rounds, which fields, and whether each lens shows a description."
+    },
+    {
+      "name": "PageToc",
+      "group": "Guide",
+      "summary": "The \"On this page\" menu of a long page, such as How it works."
+    },
+    {
+      "name": "Question",
+      "group": "Guide",
+      "summary": "A question that opens in place to show its answer, as under FAQs on How it works."
+    },
+    {
+      "name": "Prose",
+      "group": "Guide",
+      "summary": "Running text for guide pages: section headings with a rule above them, paragraphs, lists, key tables and keys."
+    },
+    {
+      "name": "Screenshot",
+      "group": "Guide",
+      "summary": "A picture of an app page in a section of a guide page: in a browser frame on desktop, in a phone frame on phones."
+    },
+    {
+      "name": "PickCard",
+      "group": "Browse",
+      "summary": "One major in Recent picks: its photo, its name as a link to the guide, and how often it was picked."
+    },
+    {
+      "name": "PickTestCard",
+      "group": "Browse",
+      "summary": "The test the picks after it came from, at the start of Recent picks: its number, date, headline and View results."
+    },
+    {
+      "name": "FieldGroup",
+      "group": "Browse",
+      "summary": "One field in Browse majors: its name and count over a heavy rule, then its majors in three columns, each with a one-line description."
+    },
+    {
+      "name": "JumpMenu",
+      "group": "Browse",
+      "summary": "Jump to a field: a select-style button that opens a list of the fields with their number of majors (or matches, while searching)."
+    },
+    {
+      "name": "TestPromo",
+      "group": "Browse",
+      "summary": "The band on Browse majors that points a first-time visitor to the test."
+    },
+    {
+      "name": "Badge",
+      "group": "Results",
+      "summary": "A small pill that labels something: Stable, Latest, “you”, Commonly: Direct admission."
+    },
+    {
+      "name": "InfoTip",
+      "group": "Results",
+      "summary": "An ⓘ button beside a heading that opens a short note, such as what an interest code is."
+    },
+    {
+      "name": "RxCard",
+      "group": "Results",
+      "summary": "The results card: the Rx mark and title, the test details on the right, and the counselor handout as its footer."
+    },
+    {
+      "name": "RxSection",
+      "group": "Results",
+      "summary": "A section inside the results card, with a 2px rule above its heading."
+    },
+    {
+      "name": "RxSummary",
+      "group": "Results",
+      "summary": "The headline of a set of results, inside the gold rim: what the picks point to."
+    },
+    {
+      "name": "InterestCode",
+      "group": "Results",
+      "summary": "The three letters of an interest code, strongest first, each with its name and what it means."
+    },
+    {
+      "name": "FocusMeter",
+      "group": "Results",
+      "summary": "How sharp the read is: a blurred eye for one test, a softer one for 2–3 tests, a sharp one for 4 or more."
+    },
+    {
+      "name": "LeanMeters",
+      "group": "Results",
+      "summary": "How the picks lean across the six interest types, with a neutral line in the middle."
+    },
+    {
+      "name": "CodeStrip",
+      "group": "Results",
+      "summary": "The interest code from each test in a row, oldest first, with the latest filled navy."
+    },
+    {
+      "name": "PickList",
+      "group": "Results",
+      "summary": "A list of majors with a count on the right: the majors picked most, or the ranked top majors."
+    },
+    {
+      "name": "FieldDots",
+      "group": "Results",
+      "summary": "Fields the student showed interest in: one dot each time a field showed up, filled when they picked it."
+    },
+    {
+      "name": "GuideCard",
+      "group": "Results",
+      "summary": "A large link to a major’s guide: the name, “Read the guide” and an arrow."
+    },
+    {
+      "name": "TestCard",
+      "group": "Results",
+      "summary": "One past test in Test history: its number and date, its headline, what was picked most and its code."
+    },
+    {
+      "name": "RecentTests",
+      "group": "Results",
+      "summary": "Test history: past tests as a row of cards that scrolls sideways, with round arrows at both ends."
+    },
+    {
+      "name": "CardRow",
+      "group": "Browse",
+      "summary": "A row of cards that scrolls sideways, with round arrows at both ends and faded edges while there is more to see."
+    },
+    {
+      "name": "ExploredMeter",
+      "group": "Results",
+      "summary": "How much of the catalog the student has seen, as a sentence and a bar."
+    },
+    {
+      "name": "Heatmap",
+      "group": "Results",
+      "summary": "Your fields, test by test: five navy steps from picked least to picked most, and a dashed box when the field didn’t come up."
+    },
+    {
+      "name": "Handout",
+      "group": "Results",
+      "summary": "The footer of a results card: bring it to a counselor, print it, sign and date it."
+    },
+    {
+      "name": "UnlockPanel",
+      "group": "Results",
+      "summary": "The band on My results before the third test: how many tests are left to unlock combined results."
+    },
+    {
+      "name": "UnlockNote",
+      "group": "Results",
+      "summary": "“Combined results unlocked”: the note on Test result after the third test, the one that unlocks combined results on My results (Rick, Dec 18)."
+    },
+    {
+      "name": "Cite",
+      "group": "Major content",
+      "summary": "A numbered source marker, [5], that jumps to the source list."
+    },
+    {
+      "name": "MajorBanner",
+      "group": "Major content",
+      "summary": "The top of a major guide: its name, a one-line pitch, three figures (Fast Facts) and a photo with a gold edge."
+    },
+    {
+      "name": "PullQuote",
+      "group": "Major content",
+      "summary": "A short quote from someone in the field, with a gold rule and who said it."
+    },
+    {
+      "name": "VideoFrame",
+      "group": "Major content",
+      "summary": "A captioned video in a 16:9 frame, with play, captions and full screen."
+    },
+    {
+      "name": "QuickFacts",
+      "group": "Major content",
+      "summary": "Short facts in white cards, used beside the overview when a major has no video."
+    },
+    {
+      "name": "TagCard",
+      "group": "Major content",
+      "summary": "A white card of tags: what studying or working in the field is like."
+    },
+    {
+      "name": "Spectrum",
+      "group": "Major content",
+      "summary": "Where a major sits between two ends, such as Indoors and Outdoors."
+    },
+    {
+      "name": "DayTimeline",
+      "group": "Major content",
+      "summary": "A day in the life: times down the left and a line of rings."
+    },
+    {
+      "name": "FitBars",
+      "group": "Major content",
+      "summary": "How a major lines up with the six interest types, with “you” on the student’s own types."
+    },
+    {
+      "name": "InterestMap",
+      "group": "Major content",
+      "summary": "The interest map: the major’s shape across the six types in navy, the student’s shape as a dashed gold line, inside a lens."
+    },
+    {
+      "name": "FitList",
+      "group": "Major content",
+      "summary": "“You’ll probably love it if…” with checks, or “Think twice if…” with alerts."
+    },
+    {
+      "name": "KeyFigures",
+      "group": "Major content",
+      "summary": "Three figures at a glance, each with its source, and a caveat under them."
+    },
+    {
+      "name": "SalaryRange",
+      "group": "Major content",
+      "summary": "Pay for a job: the median, the middle 80% of earners, and all U.S. jobs as a dashed line."
+    },
+    {
+      "name": "WhoHires",
+      "group": "Major content",
+      "summary": "Who hires people in a job: industries with their share, as short bars."
+    },
+    {
+      "name": "CareerPaths",
+      "group": "Major content",
+      "summary": "Common career paths as tabs."
+    },
+    {
+      "name": "AIExposureTable",
+      "group": "Major content",
+      "summary": "Will AI take my job: each career’s growth and how much of its work AI can do, as four squares and words."
+    },
+    {
+      "name": "Pathway",
+      "group": "Major content",
+      "summary": "Steps from now to a goal along a line."
+    },
+    {
+      "name": "StatCallout",
+      "group": "Major content",
+      "summary": "One big number with a sentence beside it, in an outlined box."
+    },
+    {
+      "name": "ShareBand",
+      "group": "Major content",
+      "summary": "A tinted band that suggests talking it over, with Copy link (a small Secondary button) and Print a one-page summary (a small Text button)."
+    },
+    {
+      "name": "GetReadyHero",
+      "group": "Major content",
+      "summary": "The top of Get ready: how you get into the major in one sentence, what to do on the selected route, and what colleges look for."
+    },
+    {
+      "name": "Checklist",
+      "group": "Major content",
+      "summary": "Not used (Dec 17): the Get ready checklist was dropped from the guide."
+    },
+    {
+      "name": "SchoolList",
+      "group": "Major content",
+      "summary": "Where to apply: a sort and filter bar, then numbered colleges with graduates and admission rate."
+    },
+    {
+      "name": "MajorMap",
+      "group": "Major content",
+      "summary": "The map of related majors: the major in the middle, its closest relatives on the inner ring, the next step out on the outer ring."
+    },
+    {
+      "name": "AskPanel",
+      "group": "Major content",
+      "summary": "Ask about a major: a question box on the dark panel, with suggested questions."
+    },
+    {
+      "name": "SourceList",
+      "group": "Major content",
+      "summary": "The numbered sources at the end of a guide, folded by default."
+    },
+    {
+      "name": "compactNumber"
+    },
+    {
+      "name": "formatFact"
+    },
+    {
+      "name": "Motion",
+      "group": "Foundations",
+      "summary": "The motion of Major Eye Test, played live: timing tokens, easing curves, each basic pattern, how charts draw in and change, and the marquee moments, with a Pla…"
+    }
+  ],
+  "assetGroups": []
+}

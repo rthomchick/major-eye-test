@@ -1,0 +1,132 @@
+[
+  {
+    "id": "animal-behavior",
+    "colleges": 3,
+    "graduates": {
+      "2018-19": 160,
+      "2023-24": 148
+    },
+    "growth": -7.5,
+    "codesUsed": [
+      "99.0000"
+    ],
+    "source": "ipeds-completions"
+  },
+  {
+    "id": "geology",
+    "colleges": 3,
+    "graduates": {
+      "2018-19": 160,
+      "2023-24": 148
+    },
+    "growth": -7.5,
+    "codesUsed": [
+      "99.0012"
+    ],
+    "source": "ipeds-completions"
+  },
+  {
+    "id": "hydrology",
+    "colleges": 3,
+    "graduates": {
+      "2018-19": 160,
+      "2023-24": 148
+    },
+    "growth": -7.5,
+    "codesUsed": [
+      "99.0014"
+    ],
+    "source": "ipeds-completions"
+  },
+  {
+    "id": "microbiology",
+    "colleges": 3,
+    "graduates": {
+      "2018-19": 160,
+      "2023-24": 148
+    },
+    "growth": -7.5,
+    "codesUsed": [
+      "99.0016"
+    ],
+    "source": "ipeds-completions"
+  },
+  {
+    "id": "horticulture",
+    "colleges": 3,
+    "graduates": {
+      "2018-19": 160,
+      "2023-24": 148
+    },
+    "growth": -7.5,
+    "codesUsed": [
+      "99.0043"
+    ],
+    "source": "ipeds-completions"
+  },
+  {
+    "id": "studio-art",
+    "colleges": 3,
+    "graduates": {
+      "2018-19": 160,
+      "2023-24": 148
+    },
+    "growth": -7.5,
+    "codesUsed": [
+      "99.0087"
+    ],
+    "source": "ipeds-completions"
+  },
+  {
+    "id": "music-education",
+    "colleges": 3,
+    "graduates": {
+      "2018-19": 160,
+      "2023-24": 148
+    },
+    "growth": -7.5,
+    "codesUsed": [
+      "99.0134"
+    ],
+    "source": "ipeds-completions"
+  },
+  {
+    "id": "industrial-and-systems-engineering",
+    "colleges": 3,
+    "graduates": {
+      "2018-19": 160,
+      "2023-24": 148
+    },
+    "growth": -7.5,
+    "codesUsed": [
+      "99.0161"
+    ],
+    "source": "ipeds-completions"
+  },
+  {
+    "id": "mechanical-engineering",
+    "colleges": 3,
+    "graduates": {
+      "2018-19": 160,
+      "2023-24": 148
+    },
+    "growth": -7.5,
+    "codesUsed": [
+      "99.0164"
+    ],
+    "source": "ipeds-completions"
+  },
+  {
+    "id": "italian",
+    "colleges": 3,
+    "graduates": {
+      "2018-19": 160,
+      "2023-24": 148
+    },
+    "growth": -7.5,
+    "codesUsed": [
+      "99.0224"
+    ],
+    "source": "ipeds-completions"
+  }
+]

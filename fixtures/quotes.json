@@ -1,0 +1,14 @@
+[
+  {
+    "id": "field-SCI",
+    "words": "Made-up words about looking closely at the world.",
+    "name": "Example Person",
+    "whoTheyAre": "marine biologist",
+    "said": "1985",
+    "setup": "on her first dive as a student, in 1985",
+    "proof": {
+      "source": "example-interview",
+      "passage": "Made up."
+    }
+  }
+]

@@ -1,0 +1,251 @@
+<!-- @dsCard group="Foundations" height=6780 subtitle="The basics, charts and marquee moments, played live: press Play on any row" -->
+<!doctype html>
+<html lang="en" data-carotte-motion="always">
+<head>
+<meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:ital,wght@0,400;0,700;1,400&amp;family=Zilla+Slab:wght@500;600;700&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0;font-family:var(--font-body);background:var(--surface-page);color:var(--text-primary);font-size:17px;line-height:1.5}
+.stage{padding:20px 24px 28px;display:flex;flex-direction:column;gap:14px;max-width:980px}
+.note{margin:0;font-size:15px;color:var(--text-muted)}
+.row{background:var(--surface-card);border-radius:16px;padding:16px 18px;display:grid;grid-template-columns:230px minmax(0,1fr) auto;gap:18px;align-items:center}
+.row h3{margin:0;font-family:var(--font-display);font-size:1.15rem;line-height:1.2}
+.row .tok{margin:4px 0 0;font-size:13px;line-height:1.4;color:var(--text-soft);font-family:var(--font-mono)}
+.demo{min-height:56px;display:flex;flex-wrap:wrap;gap:14px;align-items:center;position:relative}
+.bars{display:grid;gap:8px;width:100%}
+.bar{display:grid;grid-template-columns:170px minmax(0,1fr);gap:10px;align-items:center;font-size:13px;color:var(--text-muted)}
+.bar span{height:10px;border-radius:5px;background:var(--rule-subtle, #C1CAC6);position:relative;overflow:hidden}
+.bar i{position:absolute;inset:0 auto 0 0;width:0;background:var(--text-primary);border-radius:5px}
+.bar i.go{width:100%}
+.curves{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;width:100%}
+.curve{font-size:13px;color:var(--text-muted)}
+.curve svg{display:block;width:100%;height:64px;background:var(--surface-page);border-radius:8px}
+.track{height:14px;position:relative;margin-top:6px}
+.track b{position:absolute;left:0;top:2px;width:10px;height:10px;border-radius:50%;background:var(--text-primary)}
+.track b.go{left:calc(100% - 10px)}
+.box{position:relative;height:210px;width:100%;border-radius:12px;overflow:hidden;background:var(--surface-page)}
+.mini{position:absolute;inset:0;padding:16px 18px}
+.mini h4{margin:0 0 6px;font-family:var(--font-display);font-size:1.3rem}
+.mini p{margin:0;font-size:15px;color:var(--text-muted)}
+.fade{animation:ct-fade-in var(--duration-base,250ms) var(--ease-standard,ease) both}
+.rm{font-size:14px;margin:0}
+.demo-toast{bottom:14px}
+.step{margin:14px 0 0;font-family:var(--font-display);font-size:1.4rem;line-height:1.2}
+.row.wide{grid-template-columns:minmax(0,1fr) auto}
+.row.wide .demo{grid-column:1 / -1;grid-row:2}
+.row.wide > div:first-child{max-width:62ch}
+.charts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px;width:100%;align-items:start}
+.charts .ct-subhead{margin-top:0}
+@media (max-width:760px){.row{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<div id="root"></div>
+<script>
+const h = React.createElement, C = window.Carotte, { useState, useEffect, useRef } = React;
+const RM = '(prefers-reduced-motion: reduce)';
+function useReduced() {
+  const mq = window.matchMedia ? window.matchMedia(RM) : null;
+  const [r, setR] = useState(!!(mq && mq.matches));
+  useEffect(() => { if (!mq) return; const f = () => setR(mq.matches); mq.addEventListener('change', f); return () => mq.removeEventListener('change', f); }, []);
+  return r;
+}
+const Play = (p) => h(C.Button, { variant: 'secondary', size: 'sm', onClick: p.onClick }, p.children || 'Play');
+const Row = ({ title, tok, children, onPlay, label, wide }) => h('div', { className: wide ? 'row wide' : 'row' },
+  h('div', null, h('h3', null, title), h('p', { className: 'tok' }, tok)),
+  h('div', { className: 'demo' }, children),
+  onPlay ? h(Play, { onClick: onPlay }, label) : h('span'));
+
+// Run fn after the browser has painted the reset state, so a transition restarts.
+const next = (fn) => requestAnimationFrame(() => requestAnimationFrame(fn));
+
+function Durations() {
+  const [go, setGo] = useState(false);
+  const play = () => { setGo(false); next(() => setGo(true)); };
+  const row = (name, v, ease) => h('div', { className: 'bar', key: name }, name + ' · ' + v,
+    h('span', null, h('i', { className: go ? 'go' : '', style: { transition: 'width var(--' + name + ') var(--ease-' + ease + ')' } })));
+  return h(Row, { title: 'Durations', tok: 'duration-fast · base · slow', onPlay: play },
+    h('div', { className: 'bars' }, row('duration-fast', '150ms', 'standard'), row('duration-base', '250ms', 'standard'), row('duration-slow', '350ms', 'standard')));
+}
+
+const CURVES = [['ease-standard', [.2, 0, 0, 1]], ['ease-enter', [.2, .8, .2, 1]], ['ease-exit', [.4, 0, 1, 1]], ['ease-linear', [0, 0, 1, 1]]];
+function Easings() {
+  const [go, setGo] = useState(false);
+  const play = () => { setGo(false); next(() => setGo(true)); };
+  return h(Row, { title: 'Easing', tok: 'Slowed to 1s so the curve shows', onPlay: play },
+    h('div', { className: 'curves' }, CURVES.map(([n, [a, b, c, d]]) => h('div', { className: 'curve', key: n },
+      h('svg', { viewBox: '-4 -4 108 72', preserveAspectRatio: 'none', 'aria-hidden': 'true' },
+        h('path', { d: `M0 64 C${a * 100} ${64 - b * 64} ${c * 100} ${64 - d * 64} 100 0`, fill: 'none', stroke: 'currentColor', strokeWidth: 2.5, vectorEffect: 'non-scaling-stroke' })),
+      h('div', { className: 'track' }, h('b', { className: go ? 'go' : '', style: { transition: 'left 1000ms var(--' + n + ')' } })), n))));
+}
+
+function States() {
+  const [on, setOn] = useState(false), [seg, setSeg] = useState('25');
+  return h(Row, { title: 'State changes', tok: 'duration-fast · ease-standard', label: 'Toggle',
+    onPlay: () => { setOn(!on); setSeg(seg === '25' ? '40' : '25'); } },
+    h(C.Chip, { selected: on, onClick: () => setOn(!on) }, 'Health & Medicine'),
+    h(C.SegmentedControl, { label: 'Rounds', options: [{ value: '15', label: '15' }, { value: '25', label: '25' }, { value: '40', label: '40' }], value: seg, onChange: setSeg }),
+    h(C.Button, { variant: 'primary', size: 'sm' }, 'Hover me'));
+}
+
+function Disclosure() {
+  const [o, setO] = useState(false);
+  return h(Row, { title: 'Disclosure', tok: 'chevron fast · content base, ease-enter · height snaps', label: o ? 'Close' : 'Open', onPlay: () => setO(!o) },
+    h('div', { style: { width: '100%' } }, h(C.Question, { question: 'Why did a major disappear in the middle of a test?', open: o, onToggle: setO },
+      h('p', null, 'You picked it 5 times in a row, so it retired to give others a turn.'))));
+}
+
+function Popovers() {
+  const [tip, setTip] = useState(false), [jump, setJump] = useState(false), [k, setK] = useState(0);
+  const play = () => { setTip(false); setJump(false); next(() => { setTip(true); setJump(true); setK(k + 1); }); };
+  return h(Row, { title: 'Menus and popovers', tok: 'Drop 8px · duration-base · ease-enter; close at once', onPlay: play },
+    h('div', { style: { display: 'flex', gap: 28, alignItems: 'flex-start', width: '100%', minHeight: 230 } },
+      h('div', { style: { width: 260 } }, h(C.JumpMenu, { options: [{ value: 'ns', label: 'Natural Sciences', count: 28 }, { value: 'md', label: 'Math, Data & Computing', count: 20 }, { value: 'hm', label: 'Health & Medicine', count: 30 }], open: jump, onOpenChange: setJump })),
+      h('div', { style: { paddingTop: 8, marginLeft: 150 } }, h(C.InfoTip, { label: 'About the interest code', open: tip, onOpenChange: setTip },
+        h('p', null, 'Three letters for the interest types your picks lean toward most.')))));
+}
+
+function Toasts() {
+  const [v, setV] = useState(false), t = useRef();
+  const play = () => { clearTimeout(t.current); setV(false); next(() => { setV(true); t.current = setTimeout(() => setV(false), 1800); }); };
+  return h(Row, { title: 'Toast', tok: 'In: rise 12px · base · ease-enter. Out: sink · base · ease-exit', onPlay: play },
+    h('div', { className: 'box', style: { height: 120, transform: 'translateZ(0)' } },
+      h('p', { className: 'note', style: { padding: '14px 16px' } }, 'The toast appears near the foot of the page and leaves by itself.'),
+      h(C.Toast, { visible: v, className: 'demo-toast' }, 'Link copied.')));
+}
+
+function Fill() {
+  const [r, setR] = useState(6);
+  return h(Row, { title: 'Progress and meters', tok: 'Fill slides · duration-base · ease-standard', label: 'Next round', onPlay: () => setR(r >= 25 ? 1 : r + 4) },
+    h('div', { style: { width: '100%' } }, h(C.GameHead, { round: r, total: 25 })));
+}
+
+function Sheet() {
+  const [o, setO] = useState(true);
+  return h(Row, { title: 'Feedback sheet', tok: 'Opens: rises · duration-slow · ease-enter. Closes: sinks · duration-base · ease-exit. Scrim fades with it', label: o ? 'Close' : 'Open', onPlay: () => setO(!o) },
+    h('div', { className: 'box', style: { height: 260 } },
+      h('div', { className: 'mini' }, h('h4', null, 'My results'), h('p', null, 'The page behind the sheet. Close it with the button, the X, Cancel or a click on the page.')),
+      h(C.FeedbackSheet, { open: o, contained: true, height: 200, onClose: () => setO(false), status: '' },
+        h('p', { className: 'note' }, '1. Did it point you to majors worth a closer look?'))));
+}
+
+function Pages() {
+  const [p, setP] = useState(0);
+  const pages = [['Browse majors', 'All 283 majors, by field.'], ['How Major Eye Test works', 'An eye exam asks “Better with A, or B?”']];
+  return h(Row, { title: 'Page to page', tok: 'Cross-fade · duration-base · ease-standard (header holds still)', label: 'Next page', onPlay: () => setP(1 - p) },
+    h('div', { className: 'box', style: { height: 120 } }, h('div', { key: p, className: 'mini fade' }, h('h4', null, pages[p][0]), h('p', null, pages[p][1]))));
+}
+
+function Rim() {
+  return h(Row, { title: 'Rx rim', tok: 'One turn every duration-rim (3.5s) · ease-linear · loops' },
+    h('div', { style: { width: '100%' } }, h(C.RxSummary, { headline: 'Figuring things out and hands-on work' }, 'Your picks lean toward majors where you research and build.')));
+}
+
+// ---- Step 2: charts. Each Play remounts the chart, so it draws in again the way it does on first view.
+const LEAN = [{ label: 'Realistic', value: 71, top: true }, { label: 'Investigative', value: 64, top: true }, { label: 'Artistic', value: 38 }, { label: 'Social', value: 47 }];
+const FIT = [[{ type: 'Realistic', value: 82, you: true }, { type: 'Investigative', value: 74, you: true }, { type: 'Conventional', value: 41 }],
+  [{ type: 'Realistic', value: 58, you: true }, { type: 'Investigative', value: 88, you: true }, { type: 'Conventional', value: 26 }]];
+const HEAT = [{ field: 'Earth sciences', cells: [{ picked: 3, shown: 4 }, { picked: 2, shown: 3 }, null, { picked: 4, shown: 4 }], total: 9 },
+  { field: 'Biology', cells: [{ picked: 1, shown: 3 }, { picked: 2, shown: 2 }, { picked: 1, shown: 1 }, null], total: 4 }];
+const HEAT_MORE = [{ field: 'Arts', cells: [null, { picked: 1, shown: 2 }, { picked: 0, shown: 1 }, { picked: 2, shown: 3 }], total: 3 }];
+function Bars() {
+  const [k, setK] = useState(0);
+  return h(Row, { wide: true, title: 'Bars draw in', tok: 'Grow from their baseline · duration-draw (500ms) · ease-enter · 40ms apart (duration-stagger)', onPlay: () => setK(k + 1) },
+    h('div', { className: 'charts', key: k }, h(C.LeanMeters, { rows: LEAN, note: null }), h(C.FitBars, { rows: FIT[0] })));
+}
+function Dots() {
+  const [k, setK] = useState(0);
+  return h(Row, { wide: true, title: 'Dots, cells and squares', tok: 'Pop or fill in · duration-draw · ease-enter · row by row, test by test', onPlay: () => setK(k + 1) },
+    h('div', { className: 'charts', key: k },
+      h(C.FieldDots, { note: null, rows: [{ field: 'Earth sciences', picked: 5, shown: 7 }, { field: 'Biology', picked: 2, shown: 5 }, { field: 'Engineering', picked: 8, shown: 20 }] }),
+      h(C.Heatmap, { title: null, tests: [1, 2, 3, 4], rows: HEAT }),
+      h('div', { style: { gridColumn: '1 / -1' } }, h(C.AIExposureTable, { rows: [{ career: 'Geoscientist', growth: '+5%', level: 2, text: 'Some of the work.' }, { career: 'Surveyor', growth: '+2%', level: 3, text: 'Much of the work.' }] }))));
+}
+function Shapes() {
+  const [k, setK] = useState(0);
+  return h(Row, { wide: true, title: 'Shapes and markers', tok: 'Shape grows from the middle, then yours fades in · range grows from its center, median and the all-jobs line follow · spectrum markers start at the middle and travel out to their value', onPlay: () => setK(k + 1) },
+    h('div', { className: 'charts', key: k },
+      h(C.InterestMap, { major: [0.8, 0.9, 0.3, 0.4, 0.5, 0.6], you: [0.7, 0.6, 0.5, 0.3, 0.4, 0.5], yourTypes: ['R', 'I'], size: 240, majorName: 'Geology' }),
+      h('div', null, h(C.SalaryRange, { median: 101920, low: 59330, high: 181260, all: 49500, big: false }),
+        h(C.Spectrum, { rows: [{ left: 'Indoors', right: 'Outdoors', value: 70 }, { left: 'Theory', right: 'Hands-on', value: 62 }] }))));
+}
+const DAY = [['6:30', 'Breakfast and pack up', 'Water, rock hammer, compass, field notebook.'], ['7:30', 'Drive to the field area', 'A canyon with tilted rock layers to figure out.'], ['8:00', 'Map the rocks', 'Measure layers and sketch what’s where on a map.'], ['3:00', 'Back at camp', 'Ink the day’s map and compare notes with your team.'], ['7:00', 'Write it up', 'Explain the area’s history in a cross section.']].map(([time, title, text]) => ({ time, title, text }));
+function Timeline() {
+  const [k, setK] = useState(0);
+  return h(Row, { wide: true, title: 'A day in the life', tok: 'A build: the line travels stop to stop at an even pace (4 × duration-stagger a stop) · each ring pops in as the line reaches it · its words rise in after · ease-enter', onPlay: () => setK(k + 1) },
+    h('div', { key: k, style: { width: '100%' } }, h(C.DayTimeline, { title: 'A geology major at summer field camp', note: 'Composite example based on typical field camp programs.', items: DAY, layout: 'horizontal' })));
+}
+function Changes() {
+  const [v, setV] = useState(0);
+  return h(Row, { wide: true, title: 'Data changing in place', tok: 'Marks slide to new values · duration-slow (350ms) · ease-standard; new rows draw in. Numbers never count up', label: 'Change data', onPlay: () => setV(1 - v) },
+    h('div', { className: 'charts' }, h(C.FitBars, { rows: FIT[v] }),
+      h(C.Heatmap, { title: null, tests: [1, 2, 3, 4], rows: v ? HEAT.concat(HEAT_MORE) : HEAT })));
+}
+function Hover() {
+  return h(Row, { wide: true, title: 'Values on hover or tap', tok: 'The value appears at once; the outline on the cell fades in · duration-fast · ease-standard' },
+    h('div', { style: { width: '100%' } }, h(C.Heatmap, { title: null, note: 'Hover or tap a cell.', tests: [1, 2, 3, 4], rows: HEAT })));
+}
+const MAPS = { Geology: ['Geophysics', 'Hydrology', 'Mining', 'Oceanography', [['Physics', 0], ['Civil engineering', 2]]],
+  Hydrology: ['Geology', 'Oceanography', 'Ecology', 'Soil science', [['Chemistry', 1], ['Civil engineering', 3]]] };
+const mapFor = (n) => { const m = MAPS[n]; return { center: { name: n, field: 'Earth sciences', home: n === 'Geology' },
+  inner: m.slice(0, 4).map((x, i) => ({ name: x, size: 0.35 + i * 0.15, guide: i % 2 === 0, fit: i === 1, why: ['Shares field work and lab methods.'] })),
+  outer: m[4].map(([x, p]) => ({ name: x, parent: p, why: ['One step further out.'] })) }; };
+function MapRow() {
+  const [at, setAt] = useState('Geology');
+  return h(Row, { wide: true, title: 'Map of majors', tok: 'Draws in from the middle out. Centered somewhere else: majors that stay glide over duration-draw · ease-standard, then links, names and new majors draw in', label: at === 'Geology' ? 'Center on Hydrology' : 'Back to Geology', onPlay: () => setAt(at === 'Geology' ? 'Hydrology' : 'Geology') },
+    h('div', { style: { width: '100%' } }, h(C.MajorMap, { ...mapFor(at), yourCode: 'RIC', onCenter: (n) => { if (MAPS[n]) setAt(n); }, onBack: () => setAt('Geology'), backLabel: 'Back to Geology' })));
+}
+
+// ---- Step 3: marquee moments.
+const POOL = ['Geology', 'Film Studies', 'Nursing', 'Economics', 'Marine Biology', 'Architecture', 'History', 'Marketing', 'Physics', 'Dance', 'Philosophy', 'Chemistry', 'Linguistics', 'Accounting'];
+const FIELDS = ['Natural Sciences', 'Arts, Design & Media', 'Health & Medicine', 'Business & Management', 'Natural Sciences', 'Engineering & Technology', 'Humanities & Languages'];
+function Test() {
+  const [s, setS] = useState({ A: 0, B: 1, next: 2, kA: 0, kB: 0 });
+  const pick = (side) => setS((p) => {
+    const o = side === 'A' ? 'B' : 'A', k = { ...p }; k['k' + side] += 1; k['k' + o] = 0;
+    if (k['k' + side] >= 5) { k[side] = p.next; k[o] = p.next + 1; k.next = p.next + 2; k.kA = 0; k.kB = 0; } else { k[o] = p.next; k.next = p.next + 1; }
+    return k;
+  });
+  const lens = (S) => ({ name: POOL[s[S] % POOL.length], field: FIELDS[s[S] % FIELDS.length], kept: s['k' + S] });
+  return h(Row, { wide: true, title: 'The test: lenses', tok: 'New major turns in from -70° and a blur · duration-turn (450ms) · ease-enter. The one it replaces turns away · base · ease-exit. A kept major clicks into focus · base. Streaks of 3+ and retirements (5 in a row) sparkle · duration-sparkle (700ms). Never holds up a pick', label: 'Keep A', onPlay: () => pick('A') },
+    h('div', { style: { width: '100%', maxWidth: 640, margin: '0 auto' } }, h(C.Phoropter, { a: lens('A'), b: lens('B'), showDescriptions: false, onPick: pick })));
+}
+function Reveal() {
+  const [k, setK] = useState(0);
+  return h(Row, { wide: true, title: 'Results reveal', tok: 'Words in the rim come into focus from an 8px blur · duration-focus (600ms) · ease-enter; then the rim swells once and starts turning while 14 gold glints twinkle around it. Code letters rise into focus one at a time, 160ms apart; then the current eye on the focus meter sharpens to its level', onPlay: () => setK(k + 1) },
+    h('div', { key: k, style: { width: '100%', display: 'grid', gap: 18 } },
+      h(C.RxSummary, { headline: 'Figuring things out and hands-on work' }, 'Your picks lean toward majors where you research, test ideas and build things.'),
+      h(C.InterestCode, { letters: [{ letter: 'I', name: 'Investigative', gloss: 'curious: researching, solving puzzles' }, { letter: 'R', name: 'Realistic', gloss: 'hands-on: building, fixing' }, { letter: 'A', name: 'Artistic', gloss: 'creative: designing, expressing ideas', tossUp: true }] }),
+      h(C.FocusMeter, { level: 2 }, h('b', null, 'Getting clearer.'), ' 3 tests in. Your combined results are in My results.')));
+}
+function Unlock() {
+  const [k, setK] = useState(0);
+  return h(Row, { wide: true, title: 'Combined results unlocked', tok: 'On the third test’s result, once: after the Rx glints start (2 × duration-sparkle), the note’s glint turns in and the button gets the Test complete ring and glints', onPlay: () => setK(k + 1) },
+    h('div', { key: k, style: { width: '100%' } }, h(C.UnlockNote, { href: '#' })));
+}
+function Waiting() {
+  return h(Row, { wide: true, title: 'Waiting', tok: 'A status line pulses while an answer is on its way · duration-pulse (1.4s) · loops. Placeholders shimmer · duration-shimmer (1.6s) · ease-linear · loops' },
+    h('div', { className: 'charts' },
+      h(C.AskPanel, { major: 'Geology', busy: true, suggestions: ['Is it hard to get a job in geology?'] }),
+      h('div', { style: { background: 'var(--surface-card)', borderRadius: 16, padding: 20, display: 'grid', gap: 14 } }, h(C.Placeholder, { lines: 3 }), h(C.Placeholder, { height: 110 }))));
+}
+
+function App() {
+  const reduced = useReduced();
+  return h('div', { className: 'stage' },
+    h('p', { className: 'rm', role: 'status' }, reduced
+      ? 'Reduced motion is on in this browser, so every row jumps straight to its end, charts and results appear finished, nothing turns, sparkles or shimmers, and the rim stands still. That is the rule.'
+      : 'Reduced motion is off. Turn it on in your system settings to see everything stop.'),
+    h('h2', { className: 'step' }, 'Step 1: the basics'),
+    h(Durations), h(Easings), h(States), h(Disclosure), h(Popovers), h(Toasts), h(Fill), h(Sheet), h(Pages), h(Rim),
+    h('h2', { className: 'step' }, 'Step 2: charts'),
+    h('p', { className: 'note' }, 'Charts draw in once, the first time they scroll into view. Press Play to see a row again.'),
+    h(Bars), h(Dots), h(Shapes), h(Timeline), h(Changes), h(Hover), h(MapRow),
+    h('h2', { className: 'step' }, 'Step 3: marquee moments'),
+    h('p', { className: 'note' }, 'The eye-exam feel: lenses turn like a phoropter being dialed, results come into focus. Pick a lens, or press Keep A to build a streak: at 3 the badge sparkles, at 5 the major retires.'),
+    h(Test), h(Reveal), h(Unlock), h(Waiting));
+}
+ReactDOM.createRoot(document.getElementById('root')).render(h(App));
+</script>
+</body>
+</html>

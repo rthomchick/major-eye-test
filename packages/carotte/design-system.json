@@ -1,0 +1,75 @@
+{
+ "v": 3,
+ "assetGroups": {
+  "Favicon": {
+   "name": "Favicon",
+   "tile": "m",
+   "order": [
+    "favicon.svg",
+    "app-icon.svg"
+   ],
+   "files": {
+    "favicon.svg": {
+     "name": "favicon.svg",
+     "blob": "8d65918967ce16da735d5f9392bb2371",
+     "size": 435,
+     "type": "image/svg+xml"
+    },
+    "app-icon.svg": {
+     "name": "app-icon.svg",
+     "blob": "e917daf9260577966d69cfd06189236c",
+     "size": 1211,
+     "type": "image/svg+xml"
+    }
+   }
+  }
+ },
+ "blobs": {},
+ "createdOnFiles": {
+  "at": "2026-12-13T20:48:01Z",
+  "v": 1
+ },
+ "docs": {
+  "readme": "project/README.md",
+  "sections": [
+   "project/01-how-carotte-is-organized.md",
+   "project/02-voice-and-content.md",
+   "project/03-interface-color.md",
+   "project/03a-feedback-color.md",
+   "project/04-meaning-color.md",
+   "project/04a-color-rules.md",
+   "project/05-typography.md",
+   "project/06-layout-and-spacing.md",
+   "project/07-shape-and-depth.md",
+   "project/08-motion.md",
+   "project/09-marks.md",
+   "project/10-accessibility.md",
+   "project/11-page-templates.md"
+  ]
+ },
+ "groups": [
+  "Favicon"
+ ],
+ "lastChange": {
+  "by": "Richard Thomchick",
+  "at": "2026-12-26T01:49:47Z",
+  "via": "Claude",
+  "note": "Career figures: one, two or three share the full width."
+ },
+ "layout": "files",
+ "libraries": [
+  {
+   "global": "React",
+   "name": "react",
+   "version": "18"
+  },
+  {
+   "global": "ReactDOM",
+   "name": "react-dom",
+   "version": "18"
+  }
+ ],
+ "namespace": "Carotte",
+ "sections": {},
+ "title": "Carotte"
+}

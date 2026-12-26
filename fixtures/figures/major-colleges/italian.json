@@ -1,0 +1,17 @@
+{
+  "source": "ipeds-completions",
+  "colleges": [
+    {
+      "college": "999001",
+      "graduates": 141
+    },
+    {
+      "college": "999002",
+      "graduates": 7
+    },
+    {
+      "college": "999003",
+      "graduates": "withheld"
+    }
+  ]
+}

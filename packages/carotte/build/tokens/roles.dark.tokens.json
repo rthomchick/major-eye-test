@@ -1,0 +1,190 @@
+{
+  "surface": {
+    "$type": "color",
+    "page": {
+      "$value": "{gray.975}",
+      "$description": "Page background on every page: the exam room."
+    },
+    "card": {
+      "$value": "{gray.950}",
+      "$description": "Cards, lens faces, the header, footer and sheets. Charts sit here."
+    },
+    "quiet": {
+      "$value": "{gray.900}",
+      "$description": "Quiet panels inside a card; hover fill of secondary buttons."
+    },
+    "track": {
+      "$value": "{gray.800}",
+      "$description": "Empty part of meters, gauges and progress bars."
+    },
+    "selected": {
+      "$value": "{navy.950}",
+      "$description": "Fill of a selected chip, row or option. Pair with rule-strong."
+    },
+    "inverse": {
+      "$value": "{gunmetal.700}",
+      "$description": "Phoropter housing and dark tooltips."
+    }
+  },
+  "text": {
+    "$type": "color",
+    "primary": {
+      "$value": "{gray.50}",
+      "$description": "Headings and body copy on page, card and quiet surfaces."
+    },
+    "muted": {
+      "$value": "{gray.300}",
+      "$description": "Secondary text: counts, values, helper lines."
+    },
+    "soft": {
+      "$value": "{gray.400}",
+      "$description": "Tertiary text: breadcrumb separators, captions, axis labels."
+    },
+    "disabled": {
+      "$value": "{gray.600}",
+      "$description": "Disabled labels. Exempt from contrast minimums; never the only cue."
+    },
+    "on-inverse": {
+      "$value": "{white}",
+      "$description": "Text and icons on surface-inverse."
+    },
+    "link": {
+      "$value": "{navy.300}",
+      "$description": "Inline links, underlined. Nav links stay text-primary."
+    },
+    "link-hover": {
+      "$value": "{navy.200}",
+      "$description": "Link on hover."
+    }
+  },
+  "rule": {
+    "$type": "color",
+    "default": {
+      "$value": "{gray.700}",
+      "$description": "Card edges and list dividers. Decorative: under 3:1."
+    },
+    "quiet": {
+      "$value": "{gray.800}",
+      "$description": "Dividers inside a card."
+    },
+    "control": {
+      "$value": "{gray.500}",
+      "$description": "Borders of inputs, checkboxes and unselected chips: 3:1 or more."
+    },
+    "strong": {
+      "$value": "{navy.300}",
+      "$description": "Secondary button borders, selected marks, the current-page underline."
+    },
+    "accent": {
+      "$value": "{gold.500}",
+      "$description": "The gold hairline under the global header. Hardware only."
+    }
+  },
+  "action": {
+    "$type": "color",
+    "primary": {
+      "$value": "{navy.300}",
+      "$description": "Primary button fill, badges, the Latest pill."
+    },
+    "primary-hover": {
+      "$value": "{navy.200}",
+      "$description": "Primary button on hover."
+    },
+    "primary-pressed": {
+      "$value": "{navy.400}",
+      "$description": "Primary button while pressed."
+    },
+    "primary-disabled": {
+      "$value": "{gray.800}",
+      "$description": "Primary button when disabled."
+    },
+    "secondary": {
+      "$value": "{gray.950}",
+      "$description": "Secondary button fill, with a rule-strong border."
+    },
+    "secondary-hover": {
+      "$value": "{gray.900}",
+      "$description": "Secondary button on hover."
+    }
+  },
+  "on": {
+    "$type": "color",
+    "action-primary": {
+      "$value": "{navy.950}",
+      "$description": "Label and icon on action-primary, hover and pressed."
+    },
+    "action-disabled": {
+      "$value": "{gray.400}",
+      "$description": "Label on a disabled button."
+    },
+    "action-secondary": {
+      "$value": "{navy.200}",
+      "$description": "Label of a secondary button."
+    },
+    "highlight-tint": {
+      "$value": "{gold.100}",
+      "$description": "Text on highlight-tint. Give the chip a 1px highlight-fill border on light surfaces."
+    }
+  },
+  "focus": {
+    "$type": "color",
+    "ring": {
+      "$value": "{navy.300}",
+      "$description": "Focus ring on every surface but the phoropter: 3px solid, 3px offset."
+    },
+    "ring-inverse": {
+      "$value": "{white}",
+      "$description": "Focus ring on surface-inverse: 4px solid, 4px offset."
+    }
+  },
+  "highlight": {
+    "$type": "color",
+    "fill": {
+      "$value": "{gold.400}",
+      "$description": "Marks you: your strength, your top match, your shape on a chart. Fill only, always labeled."
+    },
+    "line": {
+      "$value": "{gold.300}",
+      "$description": "Lines and outlines that mark you, such as your dashed outline on the radar."
+    },
+    "tint": {
+      "$value": "{gold.900}",
+      "$description": "Fill of the “you” chip."
+    }
+  },
+  "feedback": {
+    "$type": "color",
+    "error": {
+      "$value": "{red.400}",
+      "$description": "Errors and destructive confirms: text, icon and border. Always with an icon."
+    },
+    "error-tint": {
+      "$value": "{red.950}",
+      "$description": "Background of an error message."
+    },
+    "success": {
+      "$value": "{navy.300}",
+      "$description": "Success, on trial: check icon and words, no green."
+    },
+    "success-tint": {
+      "$value": "{navy.950}",
+      "$description": "Background of an inline success message."
+    },
+    "info": {
+      "$value": "{gray.200}",
+      "$description": "Info icon and text."
+    },
+    "info-tint": {
+      "$value": "{gray.900}",
+      "$description": "Background of an info note."
+    },
+    "warning-fill": {
+      "$value": "{amber.500}",
+      "$description": "Fills the warning triangle and its 4px rule. Never text, never a tint."
+    },
+    "warning-mark": {
+      "$value": "{black}",
+      "$description": "The mark inside the warning triangle. Warning text is text-primary."
+    }
+  }
+}

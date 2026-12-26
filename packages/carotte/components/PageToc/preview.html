@@ -1,0 +1,21 @@
+<!-- @dsCard group="Guide" height=340 subtitle="The On this page menu, with the current section marked" -->
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:ital,wght@0,400;0,700;1,400&amp;family=Zilla+Slab:wght@500;600;700&amp;display=swap" rel="stylesheet">
+<style>body{margin:0;font-family:var(--font-body);background:var(--surface-page);color:var(--text-primary);font-size:17px;line-height:1.5}.stage{padding:20px 24px;display:flex;flex-direction:column;gap:18px}.cap{font-size:13px;line-height:1.4;color:var(--text-soft);margin:0 0 6px}</style>
+</head>
+<body>
+<div id="root"></div>
+<script>
+const h = React.createElement, C = window.Carotte, { useState } = React;
+const cap = (t) => h('p', { className: 'cap' }, t);
+function App() {
+  const [cur, setCur] = useState('what');
+  return h('div', { className: 'stage', style: { maxWidth: 280 } }, h(C.PageToc, { sections: [{id:'what',label:'What it is'},{id:'test',label:'Take the test'},{id:'results',label:'Read your results'},{id:'privacy',label:'Your data'},{id:'faq',label:'Questions'}], current: cur, onSelect: setCur }));
+}
+ReactDOM.createRoot(document.getElementById('root')).render(h(App));
+</script>
+</body>
+</html>

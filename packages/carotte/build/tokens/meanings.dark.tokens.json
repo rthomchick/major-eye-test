@@ -1,0 +1,167 @@
+{
+  "lens": {
+    "$type": "color",
+    "a": {
+      "$value": "{duochrome.red}",
+      "$description": "Choice A in the test: lens ring and A tag. Only on the test and on decorative elements such as the favicon."
+    },
+    "a-soft": {
+      "$value": "{duochrome.red-soft}",
+      "$description": "Tint for choice A."
+    },
+    "b": {
+      "$value": "{duochrome.green}",
+      "$description": "Choice B in the test: lens ring and B tag. Only on the test and on decorative elements such as the favicon. Green appears nowhere else."
+    },
+    "b-soft": {
+      "$value": "{duochrome.green-soft}",
+      "$description": "Tint for choice B."
+    },
+    "housing": {
+      "$value": "{gunmetal.700}",
+      "$description": "The phoropter body."
+    },
+    "face": {
+      "$value": "{white}",
+      "$description": "The face of each lens. Stays white in dark mode, so lens colors never change."
+    }
+  },
+  "rx": {
+    "$type": "color",
+    "rim-1": {
+      "$value": "{gold.300}",
+      "$description": "Rx rim gradient, light stop. The rim turns slowly; still under reduced motion."
+    },
+    "rim-2": {
+      "$value": "{gold.500}",
+      "$description": "Rx rim gradient, middle stop."
+    },
+    "rim-3": {
+      "$value": "{gold.600}",
+      "$description": "Rx rim gradient, dark stop."
+    }
+  },
+  "viz": {
+    "$type": "color",
+    "cat-1": {
+      "$value": "{navy.600}",
+      "$description": "Chart series 1 (navy). Assign in order, never cycle; a legend for 2+ series."
+    },
+    "cat-2": {
+      "$value": "{gold.500}",
+      "$description": "Chart series 2 (gold). Assign in order, never cycle; a legend for 2+ series."
+    },
+    "cat-3": {
+      "$value": "{garnet.600}",
+      "$description": "Chart series 3 (garnet). Assign in order, never cycle; a legend for 2+ series."
+    },
+    "cat-4": {
+      "$value": "{slate.500}",
+      "$description": "Chart series 4 (slate). Assign in order, never cycle; a legend for 2+ series."
+    },
+    "cat-5": {
+      "$value": "{topaz.500}",
+      "$description": "Chart series 5 (topaz). Assign in order, never cycle; a legend for 2+ series."
+    },
+    "cat-6": {
+      "$value": "{amethyst.500}",
+      "$description": "Chart series 6 (amethyst). Assign in order, never cycle; a legend for 2+ series."
+    },
+    "cat-7": {
+      "$value": "{peridot.600}",
+      "$description": "Chart series 7 (peridot). Assign in order, never cycle; a legend for 2+ series."
+    },
+    "cat-8": {
+      "$value": "{aqua.500}",
+      "$description": "Chart series 8 (aqua). Assign in order, never cycle; a legend for 2+ series."
+    },
+    "seq-1": {
+      "$value": "{navy.900}",
+      "$description": "Sequential bin 1 of 7, low to high. Heatmaps."
+    },
+    "seq-2": {
+      "$value": "{navy.800}",
+      "$description": "Sequential bin 2 of 7, low to high. Heatmaps."
+    },
+    "seq-3": {
+      "$value": "{navy.700}",
+      "$description": "Sequential bin 3 of 7, low to high. Heatmaps."
+    },
+    "seq-4": {
+      "$value": "{navy.600}",
+      "$description": "Sequential bin 4 of 7, low to high. Heatmaps."
+    },
+    "seq-5": {
+      "$value": "{navy.500}",
+      "$description": "Sequential bin 5 of 7, low to high. Heatmaps."
+    },
+    "seq-6": {
+      "$value": "{navy.400}",
+      "$description": "Sequential bin 6 of 7, low to high. Heatmaps."
+    },
+    "seq-7": {
+      "$value": "{navy.300}",
+      "$description": "Sequential bin 7 of 7, low to high. Heatmaps."
+    },
+    "div-neg-3": {
+      "$value": "{gold.300}",
+      "$description": "Diverging scale: less than typical."
+    },
+    "div-neg-2": {
+      "$value": "{gold.500}",
+      "$description": "Diverging scale: less than typical."
+    },
+    "div-neg-1": {
+      "$value": "{gold.700}",
+      "$description": "Diverging scale: less than typical."
+    },
+    "div-mid": {
+      "$value": "{gray.800}",
+      "$description": "Diverging scale: about typical."
+    },
+    "div-pos-1": {
+      "$value": "{navy.700}",
+      "$description": "Diverging scale: more than typical."
+    },
+    "div-pos-2": {
+      "$value": "{navy.500}",
+      "$description": "Diverging scale: more than typical."
+    },
+    "div-pos-3": {
+      "$value": "{navy.300}",
+      "$description": "Diverging scale: more than typical."
+    },
+    "ink": {
+      "$value": "{navy.400}",
+      "$description": "The one color of a single-series chart: gauges, meters, progress."
+    },
+    "highlight": {
+      "$value": "{gold.400}",
+      "$description": "Fill that marks you or your top value on a chart."
+    },
+    "highlight-line": {
+      "$value": "{gold.300}",
+      "$description": "Line or outline that marks you on a chart."
+    },
+    "context": {
+      "$value": "{gray.500}",
+      "$description": "Comparison series shown as context, dashed: the typical student."
+    },
+    "track": {
+      "$value": "{gray.800}",
+      "$description": "Empty part of bars and gauges in charts."
+    },
+    "grid": {
+      "$value": "{gray.800}",
+      "$description": "Gridlines. Recessive."
+    },
+    "axis": {
+      "$value": "{gray.600}",
+      "$description": "Axis baselines and ticks."
+    },
+    "focus": {
+      "$value": "{navy.900}",
+      "$description": "Disc behind the subject of a map or chart: the major in the middle of the major map. Draw the mark on it with a surface-card edge. Not for \u201cyou\u201d (that is gold)."
+    }
+  }
+}

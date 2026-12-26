@@ -1,0 +1,58 @@
+[
+  {
+    "field": "major.name",
+    "place": "Test lens",
+    "device": "both",
+    "limit": "none",
+    "ifTooLong": "wraps",
+    "status": "decided"
+  },
+  {
+    "field": "major.name",
+    "place": "Breadcrumb",
+    "device": "phone",
+    "limit": "none",
+    "ifTooLong": "cut-off",
+    "status": "decided"
+  },
+  {
+    "field": "major.testDescription",
+    "place": "Test lens",
+    "device": "both",
+    "limit": 50,
+    "ifTooLong": "fails-the-check",
+    "status": "decided"
+  },
+  {
+    "field": "major.longerDescription",
+    "place": "Browse, map panel, under-construction banner",
+    "device": "both",
+    "limit": 85,
+    "ifTooLong": "fails-the-check",
+    "status": "decided"
+  },
+  {
+    "field": "quote.words",
+    "place": "What it’s like",
+    "device": "both",
+    "limit": 120,
+    "ifTooLong": "fails-the-check",
+    "status": "decided"
+  },
+  {
+    "field": "feedback.comment",
+    "place": "Feedback form",
+    "device": "both",
+    "limit": 1500,
+    "ifTooLong": "stops-accepting-text",
+    "status": "decided"
+  },
+  {
+    "field": "feedback.testerCode",
+    "place": "Feedback form",
+    "device": "both",
+    "limit": 24,
+    "ifTooLong": "stops-accepting-text",
+    "status": "decided"
+  }
+]

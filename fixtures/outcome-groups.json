@@ -1,0 +1,14 @@
+[
+  {
+    "id": "scorecard-geological-sciences",
+    "from": "college-scorecard",
+    "officialName": "Made-up official name",
+    "nameInSentence": "geological sciences"
+  },
+  {
+    "id": "nyfed-earth-sciences",
+    "from": "new-york-fed",
+    "officialName": "Made-up official name",
+    "nameInSentence": "earth sciences"
+  }
+]

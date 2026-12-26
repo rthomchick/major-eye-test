@@ -1,0 +1,291 @@
+Major,Test description,Longer description,Field,Types,Math level
+Animal Behavior,"Finding out why creatures hunt, hide and play",Watch animals in the wild and in labs to learn why birds sing or wolves form packs.,Natural Sciences,IR,2
+Astronomy & Astrophysics,"Studying stars, galaxies and black holes","Use telescope images and physics to learn how stars form, burn and die.",Natural Sciences,IR,3
+Atmospheric Science & Meteorology,Forecasting storms and tracking the climate,"Use satellites, radar and computer models to predict storms, heat waves and drought.",Natural Sciences,IR,3
+Biochemistry,Studying the molecules that keep cells running,"Work in a lab to learn how proteins, DNA and medicines act inside cells.",Natural Sciences,IR,2
+Biology,"Exploring life, from tiny cells to whole forests","Use microscopes, lab tests and trips outdoors to study living things of every size.",Natural Sciences,IR,2
+Biophysics,Using physical laws to explain living cells,"Use math and lasers to measure how muscles pull, nerves fire and proteins fold.",Natural Sciences,IR,3
+Biotechnology,Turning living cells into medicines and fuels,"Learn to edit genes and grow cells to make vaccines, hardier crops and cleaner fuels.",Natural Sciences,IR,2
+Chemistry,"Mixing, testing and making new substances","Run lab tests to learn what things are made of, from batteries to medicines.",Natural Sciences,IR,3
+Ecology & Evolutionary Biology,Tracing how species change and live together,"Study how species compete, adapt and die out in places like forests and coral reefs.",Natural Sciences,IR,2
+Entomology,"Studying bees, beetles and other insects","Learn which insects pollinate crops, which spread disease and how to control pests.",Natural Sciences,IR,2
+Forensic Science,Testing crime scene evidence in a lab,"Learn to test DNA, fibers and fingerprints, then explain the results in court.",Natural Sciences,IC,2
+Genetics,Reading DNA to see how traits get passed on,"Study how DNA shapes eye color, the risk of disease and how well crops grow.",Natural Sciences,IC,2
+Geology,Reading Earth’s history in its rocks,"Study rocks, volcanoes and earthquakes to find water, metals and safe building sites.",Natural Sciences,IR,2
+Geophysics,Using sound waves and gravity to see underground,Use earthquake waves and magnetic fields to map what lies deep inside Earth.,Natural Sciences,IR,3
+Hydrology,"Tracking water through rivers, soil and rock",Measure rivers and groundwater to predict floods and protect drinking water.,Natural Sciences,IR,2
+Marine Biology,"Studying sea life, from plankton to whales",Collect samples from reefs and tide pools to learn how ocean plants and animals live.,Natural Sciences,IR,2
+Microbiology,"Growing and testing bacteria, viruses and fungi",Learn how some germs cause disease and how others help make yogurt and antibiotics.,Natural Sciences,IR,2
+Molecular & Cell Biology,Seeing how genes and proteins run living things,"Use microscopes to learn how cells grow, divide and sometimes turn into cancer.",Natural Sciences,IR,2
+Natural Sciences (General),"Combining biology, chemistry and physics","Take lab classes in several sciences, such as physics and biology, not just one.",Natural Sciences,IR,2
+Neuroscience,Studying how the brain makes thoughts and moods,"Learn how brain cells send signals, store memories and change after an injury.",Natural Sciences,IR,2
+Oceanography,Exploring how the sea moves and shapes climate,"Use ships, sensors and underwater robots to study currents, waves and the seafloor.",Natural Sciences,IR,3
+Paleontology,Digging up fossils to learn about ancient life,"Dig up, clean and compare fossils to work out how dinosaurs and early mammals lived.",Natural Sciences,IR,2
+Physics,"Finding the rules behind motion, light and energy","Use math and experiments to explain how things work, from falling objects to lasers.",Natural Sciences,IR,3
+Physiology,"Learning how the heart, lungs and muscles work","Study how your organs work together when you run, sleep, heat up or get sick.",Natural Sciences,IR,2
+Planetary Science,"Exploring moons, asteroids and other worlds","Use photos and rock data from space missions to study Mars, icy moons and asteroids.",Natural Sciences,IR,3
+Plant Biology,"Studying how leaves, roots and seeds grow","Learn how plants turn sunlight into food, fight off disease and survive dry soil.",Natural Sciences,IR,2
+Toxicology,Testing how poisons and chemicals affect the body,"Test medicines, bug sprays and polluted water to find out how much is safe.",Natural Sciences,IC,2
+Zoology,"Studying animals, from worms to elephants","Compare how animals are built, what they eat and how they raise their young.",Natural Sciences,IR,2
+Agricultural Economics & Agribusiness,Running the money side of farms and food companies,"Learn how crop prices are set, how farms borrow money and how food gets to stores.",Agriculture & Environment,EC,2
+Agricultural Education,"Teaching students about farming, food and animals","Plan lessons on crops, livestock and farm machines, then practice teaching them.",Agriculture & Environment,SR,1
+Agronomy & Crop Science,"Growing healthier fields of corn, wheat and beans","Test seeds, soil and watering methods to help farmers grow more food on less land.",Agriculture & Environment,IR,2
+Animal Science,"Learning to feed, breed and care for livestock","Study how cows, pigs, horses and pets eat, grow, breed and stay healthy.",Agriculture & Environment,IR,2
+Bakery Science & Management,"Turning flour, yeast and heat into bread","Test doughs and ovens, then learn to run a plant that makes bread for many stores.",Agriculture & Environment,RE,2
+Climate Science,Working out how and why the planet is warming,"Use ice cores, ocean data and computer models to study past and future climates.",Agriculture & Environment,IR,3
+Conservation Biology,Protecting endangered animals and plants,"Count rare animals, study their habitats and plan how to keep them from dying out.",Agriculture & Environment,IR,2
+Dairy Science,Caring for cows and turning milk into food,"Learn to feed and milk cows, keep herds healthy and make cheese and yogurt.",Agriculture & Environment,RI,2
+Environmental Science,"Testing air, soil and water for pollution","Take samples from rivers, soil and air to find out where pollution comes from.",Agriculture & Environment,IR,2
+Environmental Studies,Exploring how people and nature affect each other,"Study how laws, money and culture shape problems like water shortages and smog.",Agriculture & Environment,IE,1
+Equine Science,Caring for horses and training them,"Learn how horses eat, move and heal, and practice handling them in a stable.",Agriculture & Environment,RI,1
+Fermentation Science,Using yeast and bacteria to make foods and drinks,Learn how yeast and bacteria turn milk into yogurt and cabbage into kimchi.,Agriculture & Environment,IR,2
+Fisheries & Wildlife,Tracking and protecting wild animals,"Tag deer, count salmon and use the results to set hunting and fishing rules.",Agriculture & Environment,RI,2
+Food Science,Creating and testing what we eat,Use chemistry and taste tests to make foods people like that also keep well.,Agriculture & Environment,IR,2
+Forestry,Caring for woodlands and the wood they supply,"Measure trees, plan which to cut or plant and help prevent wildfires.",Agriculture & Environment,RI,2
+Horticulture,"Growing fruits, flowers and garden plants","Grow plants in greenhouses, orchards and gardens, and learn to fight pests.",Agriculture & Environment,RI,1
+Marine & Coastal Management,"Protecting beaches, wetlands and fishing waters","Learn how towns plan for rising seas, protect reefs and limit how much is fished.",Agriculture & Environment,IE,2
+Natural Resource Management,Deciding how land and water get used,"Make plans for forests, rivers and parks that balance wildlife, jobs and visitors.",Agriculture & Environment,IE,2
+Outdoor Recreation Leadership,"Guiding groups on hikes, climbs and river trips","Learn to plan trips, give first aid outdoors and teach climbing and paddling.",Agriculture & Environment,SR,1
+Plant Pathology,Finding out what makes crops and trees sick,"Study the fungi, viruses and insects that harm crops, and test ways to stop them.",Agriculture & Environment,IR,2
+Rangeland Ecology,Keeping grasslands healthy for herds and wildlife,"Study how grazing, fire and drought change the land, and plan where cattle can feed.",Agriculture & Environment,RI,2
+Soil Science,Digging into the ground that grows our food,"Test dirt for nutrients, water and pollution to help farmers and builders use land.",Agriculture & Environment,IR,2
+Sustainability Studies,Finding ways to live without using up the planet,"Study energy, food and waste, then plan ways for a city or company to use less.",Agriculture & Environment,IE,1
+Turfgrass Management,Growing the grass on golf courses and ball fields,"Learn to mow, water and repair playing fields, and to treat weeds and disease.",Agriculture & Environment,RI,1
+Urban Agriculture,Growing food in cities,"Plan rooftop farms, greenhouses and shared gardens that help feed a city.",Agriculture & Environment,RS,1
+Viticulture & Enology,Growing grapes and making wine,"Tend vines through the seasons, then use chemistry to turn the harvest into wine.",Agriculture & Environment,RI,2
+Wildland Fire Management,Fighting and preventing blazes in forests,"Learn how wind, slope and dry brush spread fire, and how planned burns can help.",Agriculture & Environment,RI,1
+Advertising,Creating campaigns that get people to notice,"Study what makes people buy, then plan ads for TV, social media and billboards.","Arts, Design & Media",EA,1
+Animation,Bringing drawings and 3D characters to life,"Draw storyboards, build characters on a computer and make them move frame by frame.","Arts, Design & Media",AR,1
+Architecture,"Designing homes, libraries and other buildings","Sketch ideas, build models and learn how light, space and materials shape a building.","Arts, Design & Media",AR,2
+Arts Administration,"Running museums, theaters and orchestras","Learn to raise money, plan shows and sell tickets for groups that make art.","Arts, Design & Media",EA,1
+Broadcasting,"Producing and hosting radio, TV and podcasts","Learn to run cameras, read the news on air and edit sound and video.","Arts, Design & Media",AE,1
+Comedy Writing & Performance,Making people laugh with sketches and stand-up,"Write jokes and sketches, test them on a live audience and rewrite what falls flat.","Arts, Design & Media",AE,1
+Comics & Sequential Art,Telling stories with drawings and speech bubbles,"Learn to script, draw, ink and letter pages for comics and graphic novels.","Arts, Design & Media",AR,1
+Communication Studies,"Learning how people talk, listen and persuade","Practice speeches and study how friends, teams and leaders get their message across.","Arts, Design & Media",SE,1
+Creative Advertising,"Dreaming up ad ideas, slogans and images",Team up as a writer or artist to build a portfolio of ads for real or made-up brands.,"Arts, Design & Media",AE,1
+Dance,Training your body to perform and tell stories,"Practice ballet, modern and other styles, and create your own pieces for the stage.","Arts, Design & Media",AR,1
+Digital Media,"Making videos, websites and interactive projects","Learn to shoot video, design web pages and edit sound for screens of every size.","Arts, Design & Media",AE,1
+Ethnomusicology,Exploring how songs and sounds live in cultures,"Learn to play and record music from many places, and ask what it means to people.","Arts, Design & Media",AI,1
+Fashion Design,"Sketching, cutting and sewing new clothes","Learn to draw outfits, make patterns and sew pieces that work on real bodies.","Arts, Design & Media",AR,1
+Film & Media Studies,Taking apart movies and shows to see how they work,"Watch films closely to learn how camera shots, sound and story shape what we feel.","Arts, Design & Media",AI,1
+Film & Video Production,"Shooting, directing and editing movies","Make short films with a crew, taking turns on camera, lights, sound and editing.","Arts, Design & Media",AR,1
+Game Art,Drawing the worlds and characters players see,"Model characters, paint scenes and build 3D objects that work inside a video game.","Arts, Design & Media",AR,1
+Graphic Design,"Combining type, color and images to share ideas","Design logos, posters, book covers and app screens that are clear at a glance.","Arts, Design & Media",AC,1
+Illustration,"Drawing pictures for books, ads and magazines","Build your drawing and painting skills, then make images that help tell a story.","Arts, Design & Media",AR,1
+Industrial Design,Shaping products people use every day,"Sketch, model and test things like chairs, phones and tools until they work well.","Arts, Design & Media",AR,1
+Interior Design,Planning rooms that look good and work well,"Choose layouts, lights, colors and chairs for homes, offices and hospitals.","Arts, Design & Media",AR,1
+Jewelry & Metalsmithing,"Shaping silver, gold and stones by hand","Learn to saw, solder, cast and polish metal to make rings, bowls and sculptures.","Arts, Design & Media",RA,1
+Journalism,Finding out what happened and telling the public,"Interview people, check facts and write or film news stories on a deadline.","Arts, Design & Media",AI,1
+Landscape Architecture,"Designing parks, plazas and gardens","Draw plans that use plants, paths and water to make outdoor places people enjoy.","Arts, Design & Media",AR,1
+Media Studies,"Asking how news, TV and apps shape our views","Study who makes the news, shows and posts we see, and how they affect our beliefs.","Arts, Design & Media",IA,1
+Music (General),"Playing, reading and studying many styles","Take lessons on an instrument or voice, and learn theory, history and ear training.","Arts, Design & Media",AS,1
+Music Composition,"Writing original pieces for bands, films and games","Study harmony and rhythm, then write pieces and hear other students play them.","Arts, Design & Media",AI,1
+Music Performance,Practicing an instrument or voice for the stage,"Work one on one with a teacher, rehearse in groups and play in front of an audience.","Arts, Design & Media",AE,1
+Music Production & Audio Engineering,"Recording, mixing and shaping songs","Set up microphones, run a studio and mix tracks until every part can be heard.","Arts, Design & Media",AR,1
+Musical Theatre,"Singing, dancing and acting in one show","Train your voice, take dance and acting classes and try out for campus shows.","Arts, Design & Media",AE,1
+Photography,Using light and a camera to tell a story,"Learn to light a scene, edit images and print a set of photos for a show.","Arts, Design & Media",AR,1
+Public Relations,Helping groups earn trust and handle bad news,"Write press releases, plan events and learn what to say when things go wrong.","Arts, Design & Media",EA,1
+Screenwriting,Writing scripts for movies and TV shows,"Learn to build a plot, write sharp dialogue and revise a script many times.","Arts, Design & Media",AI,1
+Studio Art,"Painting, drawing and sculpting your own work","Try many materials, from clay to oil paint, and talk about your work with others.","Arts, Design & Media",AR,1
+Theatre Arts,"Acting, directing and putting on plays","Rehearse scenes, study plays and work backstage on live shows.","Arts, Design & Media",AS,1
+Theatre Design & Technology,"Building sets, lights, sound and costumes","Learn to draw a set, hang lights and run sound for a live audience.","Arts, Design & Media",RA,1
+Toy Design,Inventing playthings and games for children,"Sketch ideas, build models and watch children play with them to see what’s fun.","Arts, Design & Media",AR,1
+User Experience (UX) Design,Making apps and websites simple to use,"Interview people, sketch screens and test them to see where users get stuck.","Arts, Design & Media",AI,1
+Visual Effects,"Adding dragons, storms and explosions to film","Use software to build creatures and scenes, then blend them with real video.","Arts, Design & Media",AR,1
+Accounting,Keeping track of where money comes from and goes,"Learn to record sales, prepare taxes and check that a company’s books are correct.",Business & Management,CE,2
+Business Administration,Learning how each part of a company works,"Take classes in money, marketing, law and leadership to see how a company runs.",Business & Management,EC,2
+Business Analytics,Using data to help companies decide what to do,Learn to find patterns in sales numbers and show them in charts managers can use.,Business & Management,CI,2
+Business Economics,"Studying prices, costs and competition","Use math to see how prices, wages and interest rates affect what a company does.",Business & Management,IE,2
+Culinary Arts,Cooking professionally and running a kitchen,"Practice knife skills, sauces and baking, and learn to plan a menu and control costs.",Business & Management,RE,1
+Entrepreneurship,Turning an idea into a new company,"Test an idea with customers, write a plan and learn how to raise money for it.",Business & Management,EA,2
+Esports Management,"Running video game teams, leagues and events","Plan tournaments, find sponsors and learn how pro teams and live streams make money.",Business & Management,EC,1
+Fashion Merchandising,"Choosing, pricing and selling clothes","Learn to spot trends, plan what a store will stock and set up displays that sell.",Business & Management,EA,1
+Finance,"Deciding how to invest, borrow and grow money","Study stocks, bonds and loans to judge which choices are worth the risk.",Business & Management,EC,2
+Financial Planning,"Helping people save, invest and retire","Learn to build a budget, plan for retirement and explain taxes to clients.",Business & Management,ES,2
+Hospitality & Tourism Management,"Running hotels, restaurants and trips for guests","Learn to manage a front desk, plan events and keep guests happy when things go wrong.",Business & Management,ES,1
+Human Resource Management,"Hiring, training and supporting a company’s staff","Learn to interview fairly, set pay and settle problems between coworkers.",Business & Management,EC,2
+International Business,"Buying, selling and working across borders","Study trade rules, money and customs in other countries, often with a new language.",Business & Management,ES,2
+Marketing,Learning what people want and how to reach them,"Survey customers, study how they shop and plan how to price and promote a product.",Business & Management,EC,2
+Music Business,"Managing artists, concerts and record deals","Learn how songs earn money, how tours are booked and what goes in a contract.",Business & Management,EA,1
+Nonprofit Management,Running groups that put a cause before profit,"Learn to raise money, write grants and lead volunteers for a food bank or shelter.",Business & Management,ES,1
+Operations Management,Making daily work faster and smoother,"Study how factories, hospitals and stores cut waiting, waste and mistakes.",Business & Management,CE,2
+Organizational Leadership,Learning to guide teams through change,"Study what drives people, then practice running meetings and settling fights at work.",Business & Management,ES,1
+Parks & Recreation Management,"Running city pools, camps and community programs","Learn to plan sports leagues, hire staff and keep trails and playgrounds open.",Business & Management,ES,1
+Professional Golf Management,Teaching the game and running a course,"Practice your swing, learn to give lessons and see how a pro shop makes money.",Business & Management,ES,1
+Professional Sales,Listening to buyers and closing deals,"Practice sales calls, learn to handle a no and find out what a customer really needs.",Business & Management,ES,1
+Project Management,Keeping big jobs on time and on budget,"Break a big job into steps, assign the work and plan for what could go wrong.",Business & Management,EC,2
+Real Estate,"Buying, selling and managing land and buildings","Learn how homes and offices are priced, paid for, rented out and built.",Business & Management,EC,2
+Risk Management & Insurance,"Planning for fires, floods and other losses",Use data to judge what could go wrong and decide what a policy should cover and cost.,Business & Management,CE,2
+Sport Management,"Running teams, stadiums and game days","Learn how teams sell tickets, sign sponsors and get a stadium ready for fans.",Business & Management,EC,1
+Supply Chain Management,Getting goods from factories to your door,"Track parts, trucks, ships and warehouses so products arrive on time.",Business & Management,CE,2
+Theme Park & Attraction Management,"Running rides, shows and guest services","Learn how parks move crowds, check rides and plan food, staff and events.",Business & Management,EC,1
+Art Education,"Teaching drawing, painting and sculpture","Make your own art, plan lessons and practice teaching students of different ages.",Education & Public Service,SA,1
+Child Life,Helping children cope with hospital stays,"Use play and simple words to prepare children for surgery, shots and long stays.",Education & Public Service,SA,1
+Criminal Justice,"Learning how police, courts and prisons work","Follow a case from arrest to sentence, and study how well the system treats people.",Education & Public Service,SE,1
+Early Childhood Education,"Teaching babies, toddlers and preschoolers","Learn how play builds language and social skills, and practice in a real classroom.",Education & Public Service,SA,1
+Education (General),Studying how people learn and how teaching works,"Study how children learn, how classrooms are run and what makes a lesson work.",Education & Public Service,SI,1
+Elementary Education,"Teaching children to read, write and do math","Plan lessons in reading, math and science, then student-teach in a classroom.",Education & Public Service,SA,1
+Emergency Management,"Planning for hurricanes, fires and other disasters","Write disaster plans, run practice drills and learn how rescue teams work.",Education & Public Service,EC,1
+Fire Science,"Learning how blazes start, spread and are stopped","Study how buildings burn, how sprinklers work and how to lead a firefighting crew.",Education & Public Service,RE,1
+Homeland Security,"Guarding borders, airports and computer networks","Study terrorism, storms and cyber threats, and how agencies work together.",Education & Public Service,EC,1
+Human Services,"Connecting people with food, housing and care","Learn to interview clients, find local help and support families in a crisis.",Education & Public Service,SC,1
+Instructional Design,Creating online courses and training,"Turn hard topics into clear lessons with video, practice and quizzes, then test them.",Education & Public Service,SI,1
+Intelligence Studies,Piecing together clues about security threats,"Practice judging sources, spotting patterns and writing short reports for leaders.",Education & Public Service,IC,1
+Library & Information Science,"Helping people find books, data and answers","Learn to organize collections, run programs and teach people to judge what they read.",Education & Public Service,CS,1
+Middle School Education,Teaching students as they become teenagers,"Learn how students change at this age, and plan lessons in one or more subjects.",Education & Public Service,SI,1
+Music Education,"Leading student bands, choirs and lessons","Learn to play several instruments, conduct a group and plan lessons.",Education & Public Service,SA,1
+Paralegal Studies,Helping lawyers get ready for cases,"Learn to research laws, organize evidence and draft contracts and court papers.",Education & Public Service,CI,1
+Physical & Health Education,"Teaching sports, fitness and good habits","Learn how bodies move, then plan games and lessons for students of all abilities.",Education & Public Service,SR,1
+Public Administration,"Running city, state and federal programs","Learn how governments plan budgets, hire staff and run services like water and buses.",Education & Public Service,EC,1
+Secondary Education,Teaching one subject to teenagers,"Study a subject such as history or math, then student-teach in a high school.",Education & Public Service,SI,1
+Social Work,Helping people through crisis and hard times,"Learn to listen, find housing or care and speak up for clients who need help.",Education & Public Service,SE,1
+Special Education,Teaching students with disabilities,"Learn to write learning plans, adapt lessons and use tools like picture boards.",Education & Public Service,SI,1
+Teaching English to Speakers of Other Languages (TESOL),Helping people learn a new language,"Study how people pick up a language, then practice teaching grammar and speech.",Education & Public Service,SA,1
+Youth Development,"Leading camps, clubs and mentoring programs","Learn how teenagers grow, and plan after-school activities that build their skills.",Education & Public Service,SE,1
+Aerospace Engineering,"Designing planes, rockets and satellites",Test wings in wind tunnels and use physics to work out how craft fly and land.,Engineering & Technology,IR,3
+Agricultural & Biological Engineering,Building better farm machines and water systems,"Design tractors, drones and irrigation that help grow food with less water and fuel.",Engineering & Technology,RI,3
+Architectural Engineering,"Making buildings strong, warm and well lit","Design the beams, heating, wiring and lighting that make a building work.",Engineering & Technology,RI,3
+Automotive Engineering Technology,"Testing engines, brakes and electric cars","Take vehicles apart in the lab, then measure and improve how they run.",Engineering & Technology,RI,2
+Aviation (Professional Pilot),Learning to fly planes for a living,"Train in simulators and real planes, and study weather, navigation and flight rules.",Engineering & Technology,RC,1
+Aviation Management,Running airports and airlines,"Learn how airlines plan routes, set schedules and follow safety rules.",Engineering & Technology,EC,1
+Biomedical Engineering,Creating medical devices like artificial hearts,"Combine biology and design to build tools such as implants, sensors and scanners.",Engineering & Technology,IR,3
+Chemical Engineering,Turning raw materials into useful products,"Design the tanks, pipes and steps that make fuel, plastic, medicine and food in bulk.",Engineering & Technology,RI,3
+Civil Engineering,"Designing bridges, roads and water systems",Work out how much weight a bridge can hold and how a city gets clean water.,Engineering & Technology,RI,3
+Computer Engineering,Designing chips and the devices they run,"Build circuits, then write the code that makes phones, cars and robots respond.",Engineering & Technology,RI,3
+Construction Management,Leading crews as they build,"Read blueprints, estimate costs and schedule crews so a building is done on time.",Engineering & Technology,ER,2
+Electrical Engineering,"Designing circuits, chips and power grids","Use math and physics to design things like phones, motors and solar power systems.",Engineering & Technology,RI,3
+Electrical Engineering Technology,"Building, wiring and testing circuits","Spend lab time wiring boards, fixing faults and programming machine controls.",Engineering & Technology,RI,2
+Energy Engineering,"Designing wind, solar and battery systems","Work out how to make, store and save power for homes, factories and cities.",Engineering & Technology,RI,3
+Engineering (General),"Solving problems with math, science and design","Learn the basics of machines, circuits and structures before you focus on one.",Engineering & Technology,RI,3
+Engineering Management,Leading technical teams and projects,"Take math and design classes, then learn to plan budgets, people and schedules.",Engineering & Technology,EI,3
+Engineering Physics,Turning new science into working technology,"Study light, atoms and electricity, then use them to design sensors and lasers.",Engineering & Technology,IR,3
+Environmental Engineering,"Cleaning up water, air and waste","Design systems that treat sewage, filter smoke and make dirty water fit to drink.",Engineering & Technology,IR,3
+Industrial & Systems Engineering,Making factories and hospitals run smoothly,"Time each step, study the data and redesign the work to cut waste and mistakes.",Engineering & Technology,IC,3
+Manufacturing Engineering,Planning how products get made,"Design assembly lines, program robots and choose machines to shape metal and plastic.",Engineering & Technology,RI,3
+Materials Science & Engineering,"Inventing stronger, lighter metals and plastics","Heat, stretch and break samples to learn why they fail, then design better ones.",Engineering & Technology,IR,3
+Mechanical Engineering,"Designing engines, robots and other machines","Use physics and computer models to design moving parts, then build and test them.",Engineering & Technology,RI,3
+Mechanical Engineering Technology,Building and testing machines hands-on,"Learn to cut metal, run computer-guided tools and test how parts hold up.",Engineering & Technology,RI,2
+Mining Engineering,Planning how to dig up metals and minerals,"Map what’s underground, design tunnels and learn to protect workers and land.",Engineering & Technology,RI,3
+Motorsport Engineering,Making race cars faster and safer,"Build and tune a car with a team, using track data to find lost seconds.",Engineering & Technology,RI,3
+Naval Architecture & Marine Engineering,Designing ships and submarines,Test hull shapes in water tanks and design engines that can run for weeks at sea.,Engineering & Technology,RI,3
+Nuclear Engineering,Using the energy inside atoms,Study how reactors make power and how radiation is used to treat cancer.,Engineering & Technology,IR,3
+Occupational Safety & Health,Preventing injuries on the job,"Inspect worksites, test air and noise and train workers to avoid falls and chemicals.",Engineering & Technology,IC,2
+Optical Engineering,"Designing lasers, lenses and cameras","Use the physics of light to build telescopes, eye scanners and internet cables.",Engineering & Technology,IR,3
+Packaging Science,"Creating boxes, bottles and wrappers","Drop, crush and chill packages to see what protects food, medicine and phones.",Engineering & Technology,RI,2
+Petroleum Engineering,Getting oil and gas out of the ground,"Study rock layers, plan wells and learn to prevent spills and blowouts.",Engineering & Technology,RI,3
+Robotics Engineering,"Building machines that sense, move and decide","Combine motors, sensors and code to make a robot that can do a job on its own.",Engineering & Technology,RI,3
+Surveying & Geomatics,Measuring land and making exact maps,"Use drones, lasers and satellite signals to mark property lines and guide builders.",Engineering & Technology,CR,2
+Art Therapy,Using painting and drawing to support healing,"Study psychology and studio art, and learn how making things can help people in pain.",Health & Medicine,SA,1
+Biomedical Sciences,Studying how the body works and gets sick,"Take lab classes in cells, genes and disease, often before medical school.",Health & Medicine,IR,2
+Cardiovascular Technology,Testing and scanning the heart,"Learn to run heart scans, read rhythms and help doctors during procedures.",Health & Medicine,RI,1
+Communication Sciences & Disorders,Learning how speech and hearing can go wrong,"Study how people talk, hear and swallow, and how therapy can help.",Health & Medicine,SI,2
+Community Health,Helping neighborhoods prevent illness,"Plan vaccine clinics, health fairs and classes with the people who live there.",Health & Medicine,SE,1
+Dental Hygiene,Cleaning teeth and checking for gum disease,"Practice cleaning teeth, taking X-rays and showing patients how to care for them.",Health & Medicine,SR,1
+Diagnostic Medical Sonography,Using sound waves to see inside the body,"Learn to scan hearts, organs and pregnancies, and spot what a doctor should check.",Health & Medicine,RI,1
+Environmental Health,"Finding out how air, water and food make us sick","Inspect restaurants, test drinking water and trace what’s making people ill.",Health & Medicine,IC,2
+Gerontology,Learning how people age and supporting them,"Study memory, health and housing in later life, and how to plan care.",Health & Medicine,SI,1
+Global Health,Fighting disease across countries,"Study why illnesses like malaria spread, and which programs save the most lives.",Health & Medicine,IS,2
+Health Care Administration,Running hospitals and clinics,"Learn to manage staff, budgets and insurance so patients get care on time.",Health & Medicine,EC,2
+Health Informatics,Organizing medical records and patient data,Learn to build and protect the computer systems that doctors and nurses rely on.,Health & Medicine,CI,2
+Health Promotion & Wellness,"Coaching people to eat, move and sleep better","Plan fitness programs, workshops and campaigns that help people change their habits.",Health & Medicine,SE,1
+Health Sciences,"Studying the body, medicine and patient care","Take classes on the body, disease and ethics as you explore different health jobs.",Health & Medicine,SI,2
+Kinesiology & Exercise Science,Studying how bodies move and get stronger,"Measure heart rate, strength and balance to see how training changes the body.",Health & Medicine,IR,2
+Medical Laboratory Science,Testing blood and other samples for disease,"Use microscopes and machines to find infections, match blood and check for cancer.",Health & Medicine,IC,2
+Music Therapy,Using songs and rhythm to help people heal,"Learn guitar, piano and voice, then use them to ease pain or help patients speak.",Health & Medicine,SA,1
+Nuclear Medicine Technology,Scanning patients with tiny doses of radiation,Learn to give radioactive tracers and run scanners that show how organs are working.,Health & Medicine,RI,2
+Nursing,Caring for patients and tracking their health,"Learn to care for patients, give medicine safely and work with doctors.",Health & Medicine,SI,2
+Nutrition & Dietetics,Learning how food affects the body,"Study food chemistry and disease, then plan meals for patients and sports teams.",Health & Medicine,SI,2
+Occupational Science,Studying how daily activities shape our health,"Look at how work, play and self-care affect people, often before studying therapy.",Health & Medicine,SI,2
+Paramedicine,Giving emergency care before the hospital,"Train to restart hearts, treat injuries and make quick choices in an ambulance.",Health & Medicine,SR,1
+Pharmaceutical Sciences,Discovering and testing new medicines,"Learn how a drug is found, tested and made into a pill, and how it acts in the body.",Health & Medicine,IR,2
+Prosthetics & Orthotics,Making artificial limbs and braces,"Measure patients, then design, build and adjust devices that help them move.",Health & Medicine,RS,2
+Public Health,Keeping whole communities from getting sick,"Track outbreaks, study data and plan programs that prevent disease and injury.",Health & Medicine,IS,2
+Radiologic Sciences & Medical Imaging,Taking X-rays and body scans,"Learn to position patients, run scanners and limit how much radiation they get.",Health & Medicine,RC,1
+Recreational Therapy,Helping patients recover through sports and play,"Plan games, art and outings that help people rebuild strength, skills and confidence.",Health & Medicine,SR,1
+Respiratory Therapy,Helping people who have trouble breathing,"Learn to test lungs, run breathing machines and treat patients of all ages.",Health & Medicine,SR,1
+Veterinary Technology,Helping vets treat sick and injured animals,"Practice drawing blood, taking X-rays and helping with animals during surgery.",Health & Medicine,RI,1
+African American Studies,"Exploring Black history, politics and culture","Read writers, study music and trace history from slavery to civil rights to today.",Humanities & Languages,IS,1
+African Studies,Learning about the continent’s peoples and past,"Study the past, politics and art of places like Ghana, Kenya and Egypt.",Humanities & Languages,IA,1
+American Sign Language & Deaf Studies,Learning a visual language and its culture,"Practice signing every day, and study Deaf history, art and rights.",Humanities & Languages,SA,1
+American Studies,Asking what shapes life in the United States,"Use novels, music, laws and ads to study how the country sees itself.",Humanities & Languages,IA,1
+Arabic,"Reading, writing and speaking a major language","Learn a new alphabet, practice conversation and study the many cultures that use it.",Humanities & Languages,AS,1
+Art History,Looking closely at paintings and buildings,Learn to read a painting or temple for clues about the people who made it.,Humanities & Languages,AI,1
+Asian American Studies,"Exploring families, migration and identity","Study how people from China, India and other places helped shape the United States.",Humanities & Languages,IS,1
+Chicana/o & Latina/o Studies,"Exploring Latino history, art and politics","Study farmworker movements, life near the border, music and books in the U.S.",Humanities & Languages,IS,1
+Chinese,Learning to speak and write in characters,"Practice Mandarin tones and characters, and study films, history and daily life.",Humanities & Languages,AS,1
+Classics,Exploring ancient Greece and Rome,"Learn Latin or Greek to read myths, plays and speeches in the original words.",Humanities & Languages,IA,1
+Comparative Literature,Reading stories from many countries side by side,"Compare books, poems and films from places like Mexico, India and France.",Humanities & Languages,AI,1
+Creative Writing,"Crafting stories, poems and essays","Write often, share drafts in small groups and revise with other students’ feedback.",Humanities & Languages,AI,1
+Digital Humanities,"Using computers to study books, art and history","Learn to map old letters, scan rare books and search thousands of novels at once.",Humanities & Languages,IC,1
+East Asian Studies,"Learning about China, Japan and Korea","Learn a language as you study the region’s history, beliefs, films and politics.",Humanities & Languages,IA,1
+English Literature,"Reading novels, plays and poems closely","Read writers from Shakespeare to today, and learn to argue what a text means.",Humanities & Languages,AI,1
+French,Learning a language spoken on many continents,"Practice speaking and writing, and study books and films from Paris to Senegal.",Humanities & Languages,AS,1
+German,Learning the language of Berlin and Vienna,"Practice speaking and writing, and study stories, films and ideas from the region.",Humanities & Languages,AS,1
+History,Using old letters and records to explain the past,"Dig through letters, maps and photos to work out what happened and why it mattered.",Humanities & Languages,IC,1
+Interdisciplinary Studies,Combining subjects to build your own plan,"Pick subjects that interest you, such as art and biology, and link them in a project.",Humanities & Languages,IA,1
+Italian,"Learning the language of Rome, Dante and opera","Practice speaking and writing, and study Italy’s art, films, food and history.",Humanities & Languages,AS,1
+Japanese,Learning to speak and read in new scripts,"Learn to read and speak, and study everything from old poems to manga and film.",Humanities & Languages,AS,1
+Jewish Studies,"Exploring a people’s texts, history and traditions","Read old and new texts, and study Jewish life from the Middle East to New York.",Humanities & Languages,IA,1
+Korean,Learning the language of Seoul and K-pop,"Learn the alphabet, practice speaking and study the country’s films and past.",Humanities & Languages,AS,1
+Latin American Studies,Exploring the region from Mexico to Argentina,"Study the region’s past, politics and music as you learn Spanish or Portuguese.",Humanities & Languages,IA,1
+Liberal Arts,"Sampling writing, science, history and art","Take classes in many subjects, and build skills in writing and clear thinking.",Humanities & Languages,AI,1
+Linguistics,Studying how language works,"Record speakers, compare grammars and study how children learn to talk.",Humanities & Languages,IA,1
+Medical Humanities,Exploring illness through stories and ethics,"Read patients’ stories and debate hard questions, such as who gets a scarce drug.",Humanities & Languages,IS,1
+Medieval Studies,"Exploring castles, manuscripts and knights","Read old texts, study cathedrals and learn how people lived and ruled long ago.",Humanities & Languages,IA,1
+Middle Eastern Studies,Learning about a region from Egypt to Iran,"Study the region’s past, faiths and politics as you learn a language like Arabic.",Humanities & Languages,IA,1
+Museum Studies,Caring for collections and planning exhibits,"Learn to protect old objects, write labels and design a show for visitors.",Humanities & Languages,AC,1
+Native American & Indigenous Studies,"Learning from tribal nations, past and present","Study Native history, languages, art and law, often with tribal communities.",Humanities & Languages,IS,1
+Philosophy,Asking big questions about truth and right,Read great thinkers and practice building an argument about justice or free will.,Humanities & Languages,IA,1
+Portuguese,Learning the language of Brazil and Lisbon,"Practice speaking and writing, and study music and films from Brazil to Angola.",Humanities & Languages,AS,1
+Religious Studies,Comparing what people believe and how they worship,Read sacred texts and study how faiths such as Islam and Buddhism shape daily life.,Humanities & Languages,IS,1
+Rhetoric & Writing,Learning how words persuade people,"Study speeches, ads and essays, then draft and revise arguments of your own.",Humanities & Languages,AE,1
+Russian,Learning the language of Tolstoy and Moscow,"Learn a new alphabet, practice speaking and read stories by writers like Chekhov.",Humanities & Languages,AS,1
+Spanish,Learning a language spoken in many countries,"Practice speaking and writing, and study books and films from Spain to Chile.",Humanities & Languages,AS,1
+Technical & Professional Writing,Making hard information clear,"Write manuals, reports and help pages, then test them to see if readers understand.",Humanities & Languages,CA,1
+Theology & Ministry,Studying faith and preparing to serve others,"Read scripture, study the history of a faith and practice leading worship.",Humanities & Languages,SE,1
+Translation & Interpreting,Carrying meaning from one language to another,Practice turning speech and papers into another language for courts and hospitals.,Humanities & Languages,AC,1
+Actuarial Science,Using math to predict risk for insurers,"Learn how likely accidents, illness and storms are, and what insurance should cost.","Math, Data & Computing",CI,3
+Applied Mathematics,Solving real problems with equations,"Build equations that show how a disease spreads, a bridge bends or traffic flows.","Math, Data & Computing",IC,3
+Artificial Intelligence,"Teaching computers to learn, see and talk",Write programs that learn from examples to spot tumors or answer questions.,"Math, Data & Computing",IC,3
+Computational Biology & Bioinformatics,Using code to study genes and disease,Write programs that compare DNA from many people to find the causes of disease.,"Math, Data & Computing",IC,3
+Computer Graphics & Visualization,Programming 3D worlds and moving images,"Use math and code to draw light, shadow and motion for games, films and science.","Math, Data & Computing",IA,3
+Computer Science,Writing code and learning how software works,"Learn to write programs, make them run fast and see how a computer works inside.","Math, Data & Computing",IC,3
+Cybersecurity,Stopping hackers and protecting data,"Learn how attackers break into networks, then practice blocking and tracing them.","Math, Data & Computing",IC,2
+Data Science,Finding patterns in huge sets of numbers,"Use code and statistics to answer questions, such as where a storm may hit.","Math, Data & Computing",IC,3
+Financial Mathematics,Using equations to price stocks and risk,Build models that estimate what a loan or stock is worth and how much could be lost.,"Math, Data & Computing",IC,3
+Game Design & Development,Building what people play on phones and consoles,"Work in a team to plan rules, write code and test a game until it’s fun to play.","Math, Data & Computing",AI,2
+Human-Computer Interaction,Making technology easier for people to use,"Watch people use apps and gadgets, then design and test better versions.","Math, Data & Computing",IA,2
+Informatics,Using technology to organize and share knowledge,"Build databases and apps that help people in health care, science and business.","Math, Data & Computing",IC,2
+Information Systems,Choosing and running a company’s technology,"Learn both business and computing, then plan the software a company needs.","Math, Data & Computing",CE,2
+Information Technology,Setting up networks and fixing computer problems,"Learn to install servers, connect devices and help people when systems go down.","Math, Data & Computing",CR,2
+Mathematics,"Solving puzzles with numbers, shapes and logic","Study patterns and learn to prove why they’re always true, from primes to curves.","Math, Data & Computing",IC,3
+Operations Research,Using math to find smarter ways to do things,"Build models that plan airline routes, delivery trucks or hospital staffing.","Math, Data & Computing",IC,3
+Software Engineering,Building programs that many people rely on,"Work in teams to plan, write, test and update apps for phones, banks and hospitals.","Math, Data & Computing",IC,3
+Sports Analytics,Using data to help teams win,"Turn game stats and player tracking into advice on plays, trades and training.","Math, Data & Computing",IE,2
+Statistics,Using data to test ideas and make predictions,"Learn to run surveys and experiments, and to tell a real pattern from luck.","Math, Data & Computing",IC,3
+Web Development,Building websites and online apps,"Write the code behind web pages, stores and sign-in forms, then fix what breaks.","Math, Data & Computing",CI,1
+Anthropology,Exploring how people live around the world,"Spend time with a community, ask questions and learn why its customs make sense.",Social Sciences,IS,1
+Archaeology,Digging up clues about how people once lived,"Uncover tools, bones and buildings, then test them to learn how old they are.",Social Sciences,IR,1
+Behavioral Economics,Studying why people make odd money choices,"Run experiments to see why we overspend, put off saving or follow the crowd.",Social Sciences,IE,2
+Cognitive Science,"Exploring how minds think, learn and remember","Use tests, brain scans and computer models to see how people solve problems.",Social Sciences,IR,2
+Criminology,Studying why people break the law,Use data and interviews to learn what leads to crime and what helps prevent it.,Social Sciences,IS,2
+Disability Studies,Asking how society includes or shuts people out,"Study laws, history and art by disabled people, and what makes a place open to all.",Social Sciences,IS,1
+Economics,Studying how people and countries use money,"Use graphs and data to learn why prices rise, jobs disappear and countries trade.",Social Sciences,IC,2
+Gender & Women’s Studies,Asking how ideas about identity shape our lives,"Study how gender affects work, family, law and art, now and in the past.",Social Sciences,IS,1
+Geographic Information Science (GIS),Making digital maps that solve problems,"Layer data on maps to plan bus routes, track wildfires or find areas without doctors.",Social Sciences,CI,2
+Geography,Studying places and how people use them,"Use maps, data and field trips to learn why cities grow and landscapes change.",Social Sciences,IR,2
+Global Studies,Exploring issues that cross borders,"Study topics like migration, trade and climate, often with a language or time abroad.",Social Sciences,IS,1
+Human Development & Family Studies,"Studying how people grow, from birth to old age","Learn how children, couples and older adults change, and what helps families do well.",Social Sciences,SI,1
+International Development,Working to reduce poverty worldwide,"Study what helps people get clean water, health care and work, and what hasn’t.",Social Sciences,SE,1
+International Relations,"Studying war, trade and talks between countries","Learn how countries make deals, settle fights and work through groups like the UN.",Social Sciences,IE,1
+Legal Studies,Learning how laws are made and used,"Read court cases, debate rights and study how the law affects daily life.",Social Sciences,EI,1
+Peace & Conflict Studies,Learning how fights start and how they end,"Study wars and protests, and practice helping two sides reach an agreement.",Social Sciences,SE,1
+"Philosophy, Politics & Economics (PPE)","Linking ideas about justice, power and money","Look at one problem, such as health care, through ethics, government and markets.",Social Sciences,IE,2
+Political Science,"Studying power, elections and government","Learn how laws pass, why people vote and how other countries run theirs.",Social Sciences,IE,1
+Psychology,"Studying why people think, feel and act as they do","Run studies to learn about memory, moods, habits and mental illness.",Social Sciences,IS,2
+Public Policy,Working out which laws and programs help,Use data to compare ideas for problems like housing costs and unsafe roads.,Social Sciences,IE,2
+"Science, Technology & Society",Asking how inventions change our lives,"Study how tools like vaccines, phones and AI are made, and who they help or harm.",Social Sciences,IS,1
+Social Psychology,Studying how other people change what we do,"Run experiments to learn why people obey, help strangers or follow a group.",Social Sciences,IS,2
+Social Sciences (General),"Exploring people, money, power and culture","Take classes in several subjects, such as politics, psychology and economics.",Social Sciences,IS,1
+Sociology,Studying how groups and society shape us,"Use surveys and interviews to study family, race, work and who gets left out.",Social Sciences,IS,2
+Urban & Regional Planning,"Designing better streets, homes and bus lines","Use maps and public meetings to decide where homes, parks and trains should go.",Social Sciences,IE,2

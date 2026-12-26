@@ -1,0 +1,1305 @@
+/* Carotte — generated from tokens.json */
+:root, [data-theme="light"] {
+  --gray-50: #f3f8f6; /* Palette. oklch(0.975 0.006 170.4). 1.07:1 on white, 1.09:1 on clinic gray, 14.89:1 on gray-950. */
+  --gray-100: #e9eeec; /* Palette. oklch(0.945 0.006 170.4). 1.17:1 on white, 1.00:1 on clinic gray, 13.62:1 on gray-950. */
+  --gray-200: #d8e0dd; /* Palette. oklch(0.900 0.010 171.8). 1.34:1 on white, 1.15:1 on clinic gray, 11.89:1 on gray-950. */
+  --gray-300: #c1cac6; /* Palette. oklch(0.831 0.011 167.7). 1.68:1 on white, 1.43:1 on clinic gray, 9.53:1 on gray-950. */
+  --gray-400: #a6afab; /* Palette. oklch(0.746 0.012 167.7). 2.25:1 on white, 1.92:1 on clinic gray, 7.11:1 on gray-950. */
+  --gray-500: #8b9390; /* Palette. oklch(0.656 0.010 171.6). 3.15:1 on white, 2.68:1 on clinic gray, 5.08:1 on gray-950. */
+  --gray-600: #717875; /* Palette. oklch(0.566 0.010 168.5). 4.52:1 on white, 3.85:1 on clinic gray, 3.53:1 on gray-950. */
+  --gray-700: #585f5d; /* Palette. oklch(0.479 0.009 177.0). 6.54:1 on white, 5.58:1 on clinic gray, 2.44:1 on gray-950. */
+  --gray-800: #434947; /* Palette. oklch(0.399 0.009 174.0). 9.20:1 on white, 7.84:1 on clinic gray, 1.74:1 on gray-950. */
+  --gray-900: #2e3532; /* Palette. oklch(0.321 0.011 168.0). 12.56:1 on white, 10.71:1 on clinic gray, 1.27:1 on gray-950. */
+  --gray-950: #1d2321; /* Palette. oklch(0.249 0.009 173.4). 15.97:1 on white, 13.62:1 on clinic gray, 1.00:1 on gray-950. */
+  --gray-975: #131917; /* Palette. oklch(0.206 0.010 173.1). 17.81:1 on white, 15.19:1 on clinic gray, 1.11:1 on gray-950. */
+  --navy-50: #f2f7fe; /* Palette. oklch(0.974 0.011 256.7). 1.08:1 on white, 1.09:1 on clinic gray, 14.84:1 on gray-950. */
+  --navy-100: #e3eefe; /* Palette. oklch(0.946 0.025 257.6). 1.17:1 on white, 1.00:1 on clinic gray, 13.64:1 on gray-950. */
+  --navy-200: #cae0ff; /* Palette. oklch(0.900 0.049 256.9). 1.34:1 on white, 1.15:1 on clinic gray, 11.88:1 on gray-950. */
+  --navy-300: #abcaf4; /* Palette. oklch(0.831 0.068 256.1). 1.68:1 on white, 1.43:1 on clinic gray, 9.50:1 on gray-950. */
+  --navy-400: #89afe1; /* Palette. oklch(0.745 0.084 255.5). 2.26:1 on white, 1.93:1 on clinic gray, 7.06:1 on gray-950. */
+  --navy-500: #6a93ca; /* Palette. oklch(0.656 0.094 256.0). 3.16:1 on white, 2.70:1 on clinic gray, 5.05:1 on gray-950. */
+  --navy-600: #4b77b3; /* Palette. oklch(0.565 0.106 256.5). 4.58:1 on white, 3.90:1 on clinic gray, 3.49:1 on gray-950. */
+  --navy-700: #335e98; /* Palette. oklch(0.480 0.106 256.5). 6.57:1 on white, 5.60:1 on clinic gray, 2.43:1 on gray-950. */
+  --navy-800: #1f487c; /* Palette. oklch(0.401 0.099 255.7). 9.23:1 on white, 7.87:1 on clinic gray, 1.73:1 on gray-950. */
+  --navy-900: #0f325f; /* Palette. oklch(0.319 0.089 256.4). 12.79:1 on white, 10.91:1 on clinic gray, 1.25:1 on gray-950. */
+  --navy-950: #032146; /* Palette. oklch(0.251 0.078 255.6). 16.03:1 on white, 13.67:1 on clinic gray, 1.00:1 on gray-950. */
+  --gold-50: #fef6e5; /* Palette. oklch(0.975 0.024 85.8). 1.08:1 on white, 1.09:1 on clinic gray, 14.85:1 on gray-950. */
+  --gold-100: #fdebc5; /* Palette. oklch(0.945 0.053 85.6). 1.18:1 on white, 1.00:1 on clinic gray, 13.59:1 on gray-950. */
+  --gold-200: #f3dba8; /* Palette. oklch(0.899 0.071 85.7). 1.35:1 on white, 1.15:1 on clinic gray, 11.80:1 on gray-950. */
+  --gold-300: #e3c37d; /* Palette. oklch(0.829 0.096 85.8). 1.70:1 on white, 1.45:1 on clinic gray, 9.41:1 on gray-950. */
+  --gold-400: #cca750; /* Palette. oklch(0.745 0.114 86.3). 2.28:1 on white, 1.94:1 on clinic gray, 7.01:1 on gray-950. */
+  --gold-500: #b18b28; /* Palette. oklch(0.656 0.120 86.5). 3.19:1 on white, 2.72:1 on clinic gray, 5.02:1 on gray-950. */
+  --gold-600: #947006; /* Palette. oklch(0.566 0.114 85.8). 4.59:1 on white, 3.91:1 on clinic gray, 3.48:1 on gray-950. */
+  --gold-700: #765901; /* Palette. oklch(0.481 0.098 86.4). 6.56:1 on white, 5.60:1 on clinic gray, 2.43:1 on gray-950. */
+  --gold-800: #5b4400; /* Palette. oklch(0.400 0.082 86.6). 9.24:1 on white, 7.88:1 on clinic gray, 1.73:1 on gray-950. */
+  --gold-900: #423000; /* Palette. oklch(0.321 0.066 85.8). 12.69:1 on white, 10.82:1 on clinic gray, 1.26:1 on gray-950. */
+  --gold-950: #2d1f00; /* Palette. oklch(0.250 0.051 84.2). 16.06:1 on white, 13.69:1 on clinic gray, 1.01:1 on gray-950. */
+  --red-50: #fcf5f4; /* Palette. oklch(0.975 0.008 27.2). 1.08:1 on white, 1.09:1 on clinic gray, 14.84:1 on gray-950. */
+  --red-100: #fee7e3; /* Palette. oklch(0.945 0.026 29.4). 1.18:1 on white, 1.01:1 on clinic gray, 13.50:1 on gray-950. */
+  --red-200: #ffd2cb; /* Palette. oklch(0.900 0.052 28.4). 1.37:1 on white, 1.17:1 on clinic gray, 11.66:1 on gray-950. */
+  --red-300: #feb0a6; /* Palette. oklch(0.829 0.093 27.3). 1.75:1 on white, 1.50:1 on clinic gray, 9.11:1 on gray-950. */
+  --red-400: #fd8476; /* Palette. oklch(0.746 0.150 28.0). 2.40:1 on white, 2.05:1 on clinic gray, 6.65:1 on gray-950. */
+  --red-500: #ee564a; /* Palette. oklch(0.655 0.190 27.9). 3.46:1 on white, 2.95:1 on clinic gray, 4.61:1 on gray-950. */
+  --red-600: #ce362e; /* Palette. oklch(0.565 0.190 28.0). 5.01:1 on white, 4.27:1 on clinic gray, 3.19:1 on gray-950. */
+  --red-700: #b00d10; /* Palette. oklch(0.480 0.190 28.0). 7.21:1 on white, 6.15:1 on clinic gray, 2.21:1 on gray-950. */
+  --red-800: #8a0308; /* Palette. oklch(0.400 0.161 27.9). 10.01:1 on white, 8.54:1 on clinic gray, 1.60:1 on gray-950. */
+  --red-900: #630707; /* Palette. oklch(0.319 0.123 28.0). 13.43:1 on white, 11.45:1 on clinic gray, 1.19:1 on gray-950. */
+  --red-950: #430706; /* Palette. oklch(0.249 0.090 27.6). 16.51:1 on white, 14.08:1 on clinic gray, 1.03:1 on gray-950. */
+  --amber-50: #fdf5ef; /* Palette. oklch(0.975 0.012 59.6). 1.08:1 on white, 1.09:1 on clinic gray, 14.82:1 on gray-950. */
+  --amber-100: #fee9d8; /* Palette. oklch(0.946 0.032 61.4). 1.18:1 on white, 1.00:1 on clinic gray, 13.59:1 on gray-950. */
+  --amber-200: #ffd5b4; /* Palette. oklch(0.901 0.064 60.0). 1.36:1 on white, 1.16:1 on clinic gray, 11.74:1 on gray-950. */
+  --amber-300: #f7b886; /* Palette. oklch(0.829 0.098 59.3). 1.73:1 on white, 1.47:1 on clinic gray, 9.25:1 on gray-950. */
+  --amber-400: #e9964c; /* Palette. oklch(0.744 0.134 60.0). 2.35:1 on white, 2.00:1 on clinic gray, 6.79:1 on gray-950. */
+  --amber-500: #d37600; /* Palette. oklch(0.656 0.154 60.1). 3.30:1 on white, 2.81:1 on clinic gray, 4.84:1 on gray-950. */
+  --amber-600: #ac6008; /* Palette. oklch(0.565 0.130 59.9). 4.74:1 on white, 4.04:1 on clinic gray, 3.37:1 on gray-950. */
+  --amber-700: #894c06; /* Palette. oklch(0.480 0.110 60.3). 6.77:1 on white, 5.78:1 on clinic gray, 2.36:1 on gray-950. */
+  --amber-800: #6b3902; /* Palette. oklch(0.400 0.093 59.5). 9.50:1 on white, 8.10:1 on clinic gray, 1.68:1 on gray-950. */
+  --amber-900: #4e2801; /* Palette. oklch(0.321 0.075 59.6). 12.90:1 on white, 11.00:1 on clinic gray, 1.24:1 on gray-950. */
+  --amber-950: #361900; /* Palette. oklch(0.250 0.060 58.4). 16.20:1 on white, 13.82:1 on clinic gray, 1.01:1 on gray-950. */
+  --garnet-50: #fef4f7; /* Palette. oklch(0.976 0.011 357.0). 1.08:1 on white, 1.09:1 on clinic gray, 14.83:1 on gray-950. */
+  --garnet-100: #fee6ee; /* Palette. oklch(0.947 0.028 355.4). 1.18:1 on white, 1.01:1 on clinic gray, 13.52:1 on gray-950. */
+  --garnet-200: #fbd0e0; /* Palette. oklch(0.899 0.052 353.9). 1.38:1 on white, 1.18:1 on clinic gray, 11.56:1 on gray-950. */
+  --garnet-300: #f0b4ca; /* Palette. oklch(0.831 0.075 355.0). 1.74:1 on white, 1.48:1 on clinic gray, 9.19:1 on gray-950. */
+  --garnet-400: #e091b0; /* Palette. oklch(0.745 0.103 354.7). 2.37:1 on white, 2.02:1 on clinic gray, 6.73:1 on gray-950. */
+  --garnet-500: #cd6c95; /* Palette. oklch(0.654 0.131 354.6). 3.40:1 on white, 2.90:1 on clinic gray, 4.70:1 on gray-950. */
+  --garnet-600: #af517a; /* Palette. oklch(0.564 0.131 354.7). 4.91:1 on white, 4.18:1 on clinic gray, 3.26:1 on gray-950. */
+  --garnet-700: #933861; /* Palette. oklch(0.480 0.130 355.1). 7.05:1 on white, 6.01:1 on clinic gray, 2.27:1 on gray-950. */
+  --garnet-800: #73294b; /* Palette. oklch(0.400 0.111 354.7). 9.78:1 on white, 8.34:1 on clinic gray, 1.63:1 on gray-950. */
+  --garnet-900: #521d35; /* Palette. oklch(0.319 0.084 354.7). 13.24:1 on white, 11.29:1 on clinic gray, 1.21:1 on gray-950. */
+  --garnet-950: #371323; /* Palette. oklch(0.249 0.061 354.6). 16.41:1 on white, 13.99:1 on clinic gray, 1.03:1 on gray-950. */
+  --topaz-50: #fef5ed; /* Palette. oklch(0.975 0.014 64.3). 1.08:1 on white, 1.09:1 on clinic gray, 14.83:1 on gray-950. */
+  --topaz-100: #fde9d8; /* Palette. oklch(0.946 0.031 62.8). 1.18:1 on white, 1.00:1 on clinic gray, 13.56:1 on gray-950. */
+  --topaz-200: #f7d7bd; /* Palette. oklch(0.899 0.050 61.2). 1.36:1 on white, 1.16:1 on clinic gray, 11.72:1 on gray-950. */
+  --topaz-300: #eabd98; /* Palette. oklch(0.829 0.072 61.0). 1.72:1 on white, 1.46:1 on clinic gray, 9.30:1 on gray-950. */
+  --topaz-400: #d99e6a; /* Palette. oklch(0.744 0.098 61.8). 2.32:1 on white, 1.98:1 on clinic gray, 6.88:1 on gray-950. */
+  --topaz-500: #c67d35; /* Palette. oklch(0.654 0.125 61.8). 3.29:1 on white, 2.80:1 on clinic gray, 4.86:1 on gray-950. */
+  --topaz-600: #a9620f; /* Palette. oklch(0.565 0.125 61.8). 4.73:1 on white, 4.03:1 on clinic gray, 3.38:1 on gray-950. */
+  --topaz-700: #884d03; /* Palette. oklch(0.480 0.109 62.2). 6.75:1 on white, 5.76:1 on clinic gray, 2.37:1 on gray-950. */
+  --topaz-800: #693b03; /* Palette. oklch(0.400 0.090 62.7). 9.43:1 on white, 8.04:1 on clinic gray, 1.69:1 on gray-950. */
+  --topaz-900: #4d2900; /* Palette. oklch(0.321 0.074 62.4). 12.86:1 on white, 10.97:1 on clinic gray, 1.24:1 on gray-950. */
+  --topaz-950: #351a00; /* Palette. oklch(0.250 0.058 61.4). 16.16:1 on white, 13.78:1 on clinic gray, 1.01:1 on gray-950. */
+  --amethyst-50: #f8f5fd; /* Palette. oklch(0.975 0.011 303.1). 1.08:1 on white, 1.09:1 on clinic gray, 14.81:1 on gray-950. */
+  --amethyst-100: #f1e9fd; /* Palette. oklch(0.946 0.028 303.9). 1.18:1 on white, 1.01:1 on clinic gray, 13.55:1 on gray-950. */
+  --amethyst-200: #e6d6fa; /* Palette. oklch(0.900 0.051 305.5). 1.37:1 on white, 1.17:1 on clinic gray, 11.69:1 on gray-950. */
+  --amethyst-300: #d2bcef; /* Palette. oklch(0.830 0.074 304.5). 1.72:1 on white, 1.47:1 on clinic gray, 9.27:1 on gray-950. */
+  --amethyst-400: #bb9ce1; /* Palette. oklch(0.745 0.103 304.6). 2.34:1 on white, 2.00:1 on clinic gray, 6.81:1 on gray-950. */
+  --amethyst-500: #a37bd0; /* Palette. oklch(0.655 0.129 304.8). 3.33:1 on white, 2.84:1 on clinic gray, 4.79:1 on gray-950. */
+  --amethyst-600: #8860b3; /* Palette. oklch(0.566 0.130 304.8). 4.80:1 on white, 4.10:1 on clinic gray, 3.32:1 on gray-950. */
+  --amethyst-700: #6f4797; /* Palette. oklch(0.480 0.129 305.1). 6.94:1 on white, 5.92:1 on clinic gray, 2.30:1 on gray-950. */
+  --amethyst-800: #563577; /* Palette. oklch(0.400 0.111 305.0). 9.67:1 on white, 8.25:1 on clinic gray, 1.65:1 on gray-950. */
+  --amethyst-900: #3d2655; /* Palette. oklch(0.321 0.084 304.7). 13.07:1 on white, 11.14:1 on clinic gray, 1.22:1 on gray-950. */
+  --amethyst-950: #291939; /* Palette. oklch(0.251 0.061 305.5). 16.25:1 on white, 13.85:1 on clinic gray, 1.02:1 on gray-950. */
+  --slate-50: #f1f8fd; /* Palette. oklch(0.975 0.010 238.5). 1.07:1 on white, 1.09:1 on clinic gray, 14.90:1 on gray-950. */
+  --slate-100: #def0fd; /* Palette. oklch(0.946 0.026 239.1). 1.17:1 on white, 1.00:1 on clinic gray, 13.68:1 on gray-950. */
+  --slate-200: #c6e2f8; /* Palette. oklch(0.899 0.042 241.7). 1.34:1 on white, 1.15:1 on clinic gray, 11.89:1 on gray-950. */
+  --slate-300: #a4cdeb; /* Palette. oklch(0.829 0.061 240.2). 1.68:1 on white, 1.43:1 on clinic gray, 9.52:1 on gray-950. */
+  --slate-400: #7bb4dc; /* Palette. oklch(0.746 0.083 239.9). 2.23:1 on white, 1.90:1 on clinic gray, 7.15:1 on gray-950. */
+  --slate-500: #4e99ca; /* Palette. oklch(0.655 0.105 239.7). 3.12:1 on white, 2.66:1 on clinic gray, 5.12:1 on gray-950. */
+  --slate-600: #317dad; /* Palette. oklch(0.565 0.105 240.2). 4.50:1 on white, 3.84:1 on clinic gray, 3.55:1 on gray-950. */
+  --slate-700: #0e6492; /* Palette. oklch(0.480 0.105 239.8). 6.45:1 on white, 5.50:1 on clinic gray, 2.48:1 on gray-950. */
+  --slate-800: #054d72; /* Palette. oklch(0.400 0.088 239.5). 9.09:1 on white, 7.75:1 on clinic gray, 1.76:1 on gray-950. */
+  --slate-900: #063752; /* Palette. oklch(0.321 0.068 239.5). 12.53:1 on white, 10.68:1 on clinic gray, 1.27:1 on gray-950. */
+  --slate-950: #062437; /* Palette. oklch(0.249 0.050 240.9). 15.97:1 on white, 13.61:1 on clinic gray, 1.00:1 on gray-950. */
+  --aqua-50: #e6fcfd; /* Palette. oklch(0.975 0.023 200.1). 1.07:1 on white, 1.10:1 on clinic gray, 14.99:1 on gray-950. */
+  --aqua-100: #d7f4f5; /* Palette. oklch(0.947 0.030 199.2). 1.16:1 on white, 1.01:1 on clinic gray, 13.80:1 on gray-950. */
+  --aqua-200: #bfe7e9; /* Palette. oklch(0.900 0.042 200.2). 1.33:1 on white, 1.13:1 on clinic gray, 12.04:1 on gray-950. */
+  --aqua-300: #99d4d7; /* Palette. oklch(0.831 0.060 200.0). 1.65:1 on white, 1.40:1 on clinic gray, 9.70:1 on gray-950. */
+  --aqua-400: #68bcc1; /* Palette. oklch(0.744 0.082 200.6). 2.20:1 on white, 1.87:1 on clinic gray, 7.27:1 on gray-950. */
+  --aqua-500: #21a4aa; /* Palette. oklch(0.656 0.105 199.8). 3.02:1 on white, 2.57:1 on clinic gray, 5.29:1 on gray-950. */
+  --aqua-600: #10868b; /* Palette. oklch(0.565 0.093 199.6). 4.37:1 on white, 3.73:1 on clinic gray, 3.65:1 on gray-950. */
+  --aqua-700: #036b70; /* Palette. oklch(0.480 0.081 200.5). 6.29:1 on white, 5.36:1 on clinic gray, 2.54:1 on gray-950. */
+  --aqua-800: #085255; /* Palette. oklch(0.400 0.065 199.3). 8.94:1 on white, 7.62:1 on clinic gray, 1.79:1 on gray-950. */
+  --aqua-900: #043b3d; /* Palette. oklch(0.321 0.052 198.8). 12.37:1 on white, 10.54:1 on clinic gray, 1.29:1 on gray-950. */
+  --aqua-950: #012729; /* Palette. oklch(0.248 0.041 200.1). 15.87:1 on white, 13.53:1 on clinic gray, 1.01:1 on gray-950. */
+  --peridot-50: #f5fae6; /* Palette. oklch(0.976 0.027 118.3). 1.07:1 on white, 1.10:1 on clinic gray, 14.98:1 on gray-950. */
+  --peridot-100: #ebf1d6; /* Palette. oklch(0.946 0.036 117.3). 1.16:1 on white, 1.01:1 on clinic gray, 13.76:1 on gray-950. */
+  --peridot-200: #dbe3be; /* Palette. oklch(0.900 0.050 117.3). 1.33:1 on white, 1.14:1 on clinic gray, 11.98:1 on gray-950. */
+  --peridot-300: #c3ce99; /* Palette. oklch(0.830 0.072 117.5). 1.67:1 on white, 1.42:1 on clinic gray, 9.59:1 on gray-950. */
+  --peridot-400: #a7b56c; /* Palette. oklch(0.745 0.098 117.7). 2.22:1 on white, 1.89:1 on clinic gray, 7.20:1 on gray-950. */
+  --peridot-500: #8a9b37; /* Palette. oklch(0.656 0.126 118.2). 3.08:1 on white, 2.62:1 on clinic gray, 5.19:1 on gray-950. */
+  --peridot-600: #707f13; /* Palette. oklch(0.565 0.125 117.9). 4.44:1 on white, 3.78:1 on clinic gray, 3.60:1 on gray-950. */
+  --peridot-700: #596506; /* Palette. oklch(0.480 0.109 117.6). 6.39:1 on white, 5.44:1 on clinic gray, 2.50:1 on gray-950. */
+  --peridot-800: #444e05; /* Palette. oklch(0.401 0.090 118.0). 8.98:1 on white, 7.66:1 on clinic gray, 1.78:1 on gray-950. */
+  --peridot-900: #303701; /* Palette. oklch(0.319 0.073 117.4). 12.56:1 on white, 10.71:1 on clinic gray, 1.27:1 on gray-950. */
+  --peridot-950: #1f2500; /* Palette. oklch(0.250 0.058 118.4). 15.87:1 on white, 13.54:1 on clinic gray, 1.01:1 on gray-950. */
+  --white: #ffffff; /* Palette. Chart white: cards, lens faces, the Rx slip. */
+  --black: #000000; /* Palette. Eye-chart black: body text and headings. */
+  --duochrome-red: #d8342b; /* Palette. The test’s lens A. Reach it only through lens-a. */
+  --duochrome-red-soft: #fbe4e2; /* Palette. Tint for lens A. Reach it only through lens-a-soft. */
+  --duochrome-green: #0b6e4f; /* Palette. The test’s lens B. Reach it only through lens-b. */
+  --duochrome-green-soft: #dcefe8; /* Palette. Tint for lens B. Reach it only through lens-b-soft. */
+  --gunmetal-500: #5a6064; /* Palette. Highlight stop of the phoropter knob gradient. */
+  --gunmetal-700: #2a2d30; /* Palette. Phoropter housing. */
+  --gunmetal-800: #232628; /* Palette. Ring around the phoropter knob. */
+  --gunmetal-900: #1a1c1e; /* Palette. Shadow stop of the phoropter knob gradient. */
+  --surface-page: var(--gray-100); /* Role. Page background on every page: the exam room. */
+  --surface-card: var(--white); /* Role. Cards, lens faces, the header, footer and sheets. Charts sit here. */
+  --surface-quiet: var(--gray-50); /* Role. Quiet panels inside a card; hover fill of secondary buttons. */
+  --surface-track: var(--gray-200); /* Role. Empty part of meters, gauges and progress bars. */
+  --surface-selected: var(--navy-50); /* Role. Fill of a selected chip, row or option. Pair with rule-strong. */
+  --surface-inverse: var(--gunmetal-700); /* Role. Phoropter housing and dark tooltips. */
+  --text-primary: var(--black); /* Role. Headings and body copy on page, card and quiet surfaces. */
+  --text-muted: var(--gray-800); /* Role. Secondary text: counts, values, helper lines. */
+  --text-soft: var(--gray-700); /* Role. Tertiary text: breadcrumb separators, captions, axis labels. */
+  --text-disabled: var(--gray-500); /* Role. Disabled labels. Exempt from contrast minimums; never the only cue. */
+  --text-on-inverse: var(--white); /* Role. Text and icons on surface-inverse. */
+  --text-link: var(--navy-800); /* Role. Inline links, underlined. Nav links stay text-primary. */
+  --text-link-hover: var(--navy-950); /* Role. Link on hover. */
+  --rule-default: var(--gray-300); /* Role. Card edges and list dividers. Decorative: under 3:1. */
+  --rule-quiet: var(--gray-200); /* Role. Dividers inside a card. */
+  --rule-control: var(--gray-600); /* Role. Borders of inputs, checkboxes and unselected chips: 3:1 or more. */
+  --rule-strong: var(--navy-900); /* Role. Secondary button borders, selected marks, the current-page underline. */
+  --rule-accent: var(--gold-400); /* Role. The gold hairline under the global header. Hardware only. */
+  --action-primary: var(--navy-900); /* Role. Primary button fill, badges, the Latest pill. */
+  --action-primary-hover: var(--navy-800); /* Role. Primary button on hover. */
+  --action-primary-pressed: var(--navy-950); /* Role. Primary button while pressed. */
+  --action-primary-disabled: var(--gray-300); /* Role. Primary button when disabled. */
+  --action-secondary: var(--white); /* Role. Secondary button fill, with a rule-strong border. */
+  --action-secondary-hover: var(--gray-50); /* Role. Secondary button on hover. */
+  --on-action-primary: var(--white); /* Role. Label and icon on action-primary, hover and pressed. */
+  --on-action-disabled: var(--gray-700); /* Role. Label on a disabled button. */
+  --on-action-secondary: var(--navy-900); /* Role. Label of a secondary button. */
+  --on-highlight-tint: var(--gold-900); /* Role. Text on highlight-tint. Give the chip a 1px highlight-fill border on light surfaces. */
+  --focus-ring: var(--navy-700); /* Role. Focus ring on every surface but the phoropter: 3px solid, 3px offset. */
+  --focus-ring-inverse: var(--white); /* Role. Focus ring on surface-inverse: 4px solid, 4px offset. */
+  --highlight-fill: var(--gold-400); /* Role. Marks you: your strength, your top match, your shape on a chart. Fill only, always labeled. */
+  --highlight-line: var(--gold-600); /* Role. Lines and outlines that mark you, such as your dashed outline on the radar. */
+  --highlight-tint: var(--gold-100); /* Role. Fill of the “you” chip. */
+  --feedback-error: var(--red-700); /* Role. Errors and destructive confirms: text, icon and border. Always with an icon. */
+  --feedback-error-tint: var(--red-50); /* Role. Background of an error message. */
+  --feedback-success: var(--navy-800); /* Role. Success, on trial: check icon and words, no green. */
+  --feedback-success-tint: var(--navy-50); /* Role. Background of an inline success message. */
+  --feedback-info: var(--gray-900); /* Role. Info icon and text. */
+  --feedback-info-tint: var(--gray-50); /* Role. Background of an info note. */
+  --feedback-warning-fill: var(--amber-500); /* Role. Fills the warning triangle and its 4px rule. Never text, never a tint. */
+  --feedback-warning-mark: var(--black); /* Role. The mark inside the warning triangle. Warning text is text-primary. */
+  --lens-a: var(--duochrome-red); /* Meaning. Choice A in the test: lens ring and A tag. Only on the test and on decorative elements such as the favicon. */
+  --lens-a-soft: var(--duochrome-red-soft); /* Meaning. Tint for choice A. */
+  --lens-b: var(--duochrome-green); /* Meaning. Choice B in the test: lens ring and B tag. Only on the test and on decorative elements such as the favicon. Green appears nowhere else. */
+  --lens-b-soft: var(--duochrome-green-soft); /* Meaning. Tint for choice B. */
+  --lens-housing: var(--gunmetal-700); /* Meaning. The phoropter body. */
+  --lens-face: var(--white); /* Meaning. The face of each lens. Stays white in dark mode, so lens colors never change. */
+  --rx-rim-1: var(--gold-300); /* Meaning. Rx rim gradient, light stop. The rim turns slowly; still under reduced motion. */
+  --rx-rim-2: var(--gold-500); /* Meaning. Rx rim gradient, middle stop. */
+  --rx-rim-3: var(--gold-600); /* Meaning. Rx rim gradient, dark stop. */
+  --viz-cat-1: var(--navy-600); /* Meaning. Chart series 1 (navy). Assign in order, never cycle; a legend for 2+ series. */
+  --viz-cat-2: var(--gold-600); /* Meaning. Chart series 2 (gold). Assign in order, never cycle; a legend for 2+ series. */
+  --viz-cat-3: var(--garnet-700); /* Meaning. Chart series 3 (garnet). Assign in order, never cycle; a legend for 2+ series. */
+  --viz-cat-4: var(--slate-500); /* Meaning. Chart series 4 (slate). Assign in order, never cycle; a legend for 2+ series. */
+  --viz-cat-5: var(--topaz-700); /* Meaning. Chart series 5 (topaz). Assign in order, never cycle; a legend for 2+ series. */
+  --viz-cat-6: var(--amethyst-500); /* Meaning. Chart series 6 (amethyst). Assign in order, never cycle; a legend for 2+ series. */
+  --viz-cat-7: var(--peridot-500); /* Meaning. Chart series 7 (peridot). Assign in order, never cycle; a legend for 2+ series. */
+  --viz-cat-8: var(--aqua-500); /* Meaning. Chart series 8 (aqua). Assign in order, never cycle; a legend for 2+ series. */
+  --viz-seq-1: var(--navy-200); /* Meaning. Sequential bin 1 of 7, low to high. Heatmaps. */
+  --viz-seq-2: var(--navy-300); /* Meaning. Sequential bin 2 of 7, low to high. Heatmaps. */
+  --viz-seq-3: var(--navy-400); /* Meaning. Sequential bin 3 of 7, low to high. Heatmaps. */
+  --viz-seq-4: var(--navy-500); /* Meaning. Sequential bin 4 of 7, low to high. Heatmaps. */
+  --viz-seq-5: var(--navy-600); /* Meaning. Sequential bin 5 of 7, low to high. Heatmaps. */
+  --viz-seq-6: var(--navy-700); /* Meaning. Sequential bin 6 of 7, low to high. Heatmaps. */
+  --viz-seq-7: var(--navy-800); /* Meaning. Sequential bin 7 of 7, low to high. Heatmaps. */
+  --viz-div-neg-3: var(--gold-700); /* Meaning. Diverging scale: less than typical. */
+  --viz-div-neg-2: var(--gold-500); /* Meaning. Diverging scale: less than typical. */
+  --viz-div-neg-1: var(--gold-300); /* Meaning. Diverging scale: less than typical. */
+  --viz-div-mid: var(--gray-200); /* Meaning. Diverging scale: about typical. */
+  --viz-div-pos-1: var(--navy-300); /* Meaning. Diverging scale: more than typical. */
+  --viz-div-pos-2: var(--navy-500); /* Meaning. Diverging scale: more than typical. */
+  --viz-div-pos-3: var(--navy-700); /* Meaning. Diverging scale: more than typical. */
+  --viz-ink: var(--navy-800); /* Meaning. The one color of a single-series chart: gauges, meters, progress. */
+  --viz-highlight: var(--gold-400); /* Meaning. Fill that marks you or your top value on a chart. */
+  --viz-highlight-line: var(--gold-600); /* Meaning. Line or outline that marks you on a chart. */
+  --viz-context: var(--gray-500); /* Meaning. Comparison series shown as context, dashed: the typical student. */
+  --viz-track: var(--gray-200); /* Meaning. Empty part of bars and gauges in charts. */
+  --viz-grid: var(--gray-200); /* Meaning. Gridlines. Recessive. */
+  --viz-axis: var(--gray-400); /* Meaning. Axis baselines and ticks. */
+  --viz-focus: var(--navy-200); /* Meaning. Disc behind the subject of a map or chart: the major in the middle of the major map. Draw the mark on it with a surface-card edge. Not for “you” (that is gold). */
+  --button-primary-bg: var(--action-primary); /* Component. Primary button fill. */
+  --button-primary-bg-hover: var(--action-primary-hover); /* Component. Primary button fill on hover. */
+  --button-primary-bg-pressed: var(--action-primary-pressed); /* Component. Primary button fill while pressed. */
+  --button-primary-fg: var(--on-action-primary); /* Component. Primary button label and icon. */
+  --button-secondary-bg: var(--action-secondary); /* Component. Secondary button fill. */
+  --button-secondary-bg-hover: var(--action-secondary-hover); /* Component. Secondary button fill on hover. */
+  --button-secondary-fg: var(--on-action-secondary); /* Component. Secondary button label. */
+  --button-secondary-border: var(--rule-strong); /* Component. Secondary button 2px border. */
+  --button-text-fg: var(--text-muted); /* Component. Text button label, underlined. */
+  --button-text-fg-hover: var(--text-primary); /* Component. Text button label on hover. */
+  --button-disabled-bg: var(--action-primary-disabled); /* Component. Disabled primary button fill. */
+  --button-disabled-fg: var(--on-action-disabled); /* Component. Disabled button label. */
+  --chip-bg: var(--surface-card); /* Component. Chip fill. */
+  --chip-fg: var(--text-primary); /* Component. Chip label. */
+  --chip-border: var(--rule-control); /* Component. Chip 1.5px border. */
+  --chip-border-hover: var(--rule-strong); /* Component. Chip border on hover. */
+  --chip-selected-bg: var(--action-primary); /* Component. Selected chip and selected scale step fill. */
+  --chip-selected-fg: var(--on-action-primary); /* Component. Selected chip label. */
+  --segment-border: var(--rule-strong); /* Component. Segmented control 2px outline and dividers. */
+  --segment-fg: var(--text-primary); /* Component. Unselected segment label. */
+  --segment-selected-bg: var(--action-primary); /* Component. Selected segment fill. */
+  --segment-selected-fg: var(--on-action-primary); /* Component. Selected segment label. */
+  --segment-quiet-bg: var(--surface-track); /* Component. Track of the quiet segmented control. */
+  --segment-quiet-selected-bg: var(--surface-card); /* Component. Chosen segment of the quiet segmented control. */
+  --field-bg: var(--surface-card); /* Component. Text field, text area and select fill. */
+  --field-fg: var(--text-primary); /* Component. Typed text. */
+  --field-placeholder: var(--text-soft); /* Component. Placeholder text. */
+  --field-hint: var(--text-soft); /* Component. Hint under a field. */
+  --field-border: var(--rule-control); /* Component. 1.5px border of text fields and text areas. */
+  --field-border-strong: var(--rule-strong); /* Component. 2px border of search fields and selects. */
+  --field-border-focus: var(--focus-ring); /* Component. Field border while focused, under the focus ring. */
+  --field-border-error: var(--feedback-error); /* Component. Field border when its answer has an error. */
+  --checkbox-accent: var(--action-primary); /* Component. Checked fill of checkboxes. */
+  --iconbtn-fg: var(--text-primary); /* Component. Icon button glyph. */
+  --iconbtn-bg-hover: var(--surface-quiet); /* Component. Icon button fill on hover. */
+  --header-bg: var(--surface-card); /* Component. Global header bar and phone menu panel. */
+  --header-fg: var(--text-primary); /* Component. Wordmark and nav links. */
+  --header-mark: var(--rule-strong); /* Component. 3px bar under the current page link (4px at the left of a phone menu row). */
+  --header-divider: var(--rule-quiet); /* Component. Dividers between phone menu rows. */
+  --header-button-bg-open: var(--surface-quiet); /* Component. Fill of the phone Menu button while the menu is open. */
+  --crumb-bg: var(--surface-card); /* Component. Breadcrumb bar. */
+  --crumb-border: var(--rule-default); /* Component. Breadcrumb top and bottom border. */
+  --crumb-link: var(--text-muted); /* Component. Breadcrumb links. */
+  --crumb-separator: var(--text-soft); /* Component. The slashes between breadcrumb items. */
+  --crumb-current: var(--text-primary); /* Component. The current page in the breadcrumb. */
+  --sectionnav-bg: var(--surface-card); /* Component. Section menu bar on a major guide. */
+  --sectionnav-border: var(--rule-default); /* Component. Section menu top and bottom border. */
+  --sectionnav-fg: var(--text-primary); /* Component. Section links. */
+  --sectionnav-mark: var(--rule-strong); /* Component. 3px bar under the current section. */
+  --feedbackbar-bg: var(--surface-card); /* Component. The pinned feedback bar and the sheet it opens. */
+  --feedbackbar-soft: var(--text-muted); /* Component. The second sentence of the feedback bar. */
+  --toast-bg: var(--action-primary-pressed); /* Component. Toast fill. */
+  --toast-fg: var(--on-action-primary); /* Component. Toast text and icon. */
+  --confirm-armed-fg: var(--feedback-error); /* Component. A destructive confirm after the first press: label and icon. */
+  --sheet-bg: var(--surface-card); /* Component. The feedback sheet. */
+  --sheet-rule: var(--rule-default); /* Component. Rules under the sheet header and above its footer. */
+  --sheet-scrim: #14161880; /* Component. Scrim behind the open feedback sheet: 50% gunmetal. */
+  --lens-ring-a: var(--lens-a); /* Component. Ring and tag of lens A. */
+  --lens-ring-b: var(--lens-b); /* Component. Ring and tag of lens B. */
+  --lens-glass: var(--lens-face); /* Component. Face of each lens. */
+  --lens-body: var(--lens-housing); /* Component. Phoropter housing. */
+  --lens-focus: var(--focus-ring-inverse); /* Component. Focus ring of a lens, drawn on the housing. */
+  --lens-kept-bg: var(--gray-100); /* Component. The “Beat N majors in a row” pill inside a lens. Points at the palette because the lens face is white in every theme. */
+  --progress-track: var(--surface-track); /* Component. Empty part of the round progress bar. */
+  --progress-fill: var(--viz-ink); /* Component. Filled part of the round progress bar. */
+  --badge-solid-bg: var(--action-primary); /* Component. Solid badge fill: Stable, Latest. */
+  --badge-solid-fg: var(--on-action-primary); /* Component. Solid badge text. */
+  --badge-you-bg: var(--highlight-tint); /* Component. The “you” badge fill. */
+  --badge-you-fg: var(--on-highlight-tint); /* Component. The “you” badge text. */
+  --badge-you-border: var(--highlight-fill); /* Component. The “you” badge 1px border. */
+  --badge-outline-border: var(--rule-strong); /* Component. Outlined badge border: Commonly: Direct admission. */
+  --badge-outline-fg: var(--text-primary); /* Component. Outlined badge text. */
+  --popover-bg: var(--surface-card); /* Component. InfoTip note. */
+  --popover-border: var(--rule-default); /* Component. InfoTip note border. */
+  --rx-card-bg: var(--surface-card); /* Component. The results card. */
+  --rx-card-rule: var(--rule-strong); /* Component. 3px rule under the Rx header and 2px rules above results sections. */
+  --rx-meta-fg: var(--text-muted); /* Component. Date and counts at the right of the Rx header. */
+  --rxsum-bg: var(--surface-card); /* Component. Inside of the Rx summary. */
+  --rxsum-rim-1: var(--rx-rim-1); /* Component. Rx summary rim, light stop. */
+  --rxsum-rim-2: var(--rx-rim-2); /* Component. Rx summary rim, middle stop. */
+  --rxsum-rim-3: var(--rx-rim-3); /* Component. Rx summary rim, dark stop. */
+  --icode-letter: var(--text-primary); /* Component. Interest code letters. */
+  --icode-tossup: var(--text-disabled); /* Component. A letter that is a toss-up. Always paired with “(toss-up)”. */
+  --focus-bg: var(--surface-quiet); /* Component. Focus meter panel. */
+  --focus-on: var(--rule-strong); /* Component. Outline around the current focus step. */
+  --lean-track: var(--viz-track); /* Component. Lean meter track. */
+  --lean-top: var(--viz-ink); /* Component. Lean meter fill for the top types. */
+  --lean-rest: var(--rule-control); /* Component. Lean meter fill for the other types. */
+  --lean-neutral: var(--text-soft); /* Component. The neutral middle line of the lean meters. */
+  --codestrip-bg: var(--surface-quiet); /* Component. A test in the code strip. */
+  --codestrip-latest-bg: var(--action-primary); /* Component. The latest test in the code strip. */
+  --codestrip-latest-fg: var(--on-action-primary); /* Component. Text of the latest test in the code strip. */
+  --picks-rule: var(--rule-quiet); /* Component. Rules between pick rows. */
+  --picks-rank: var(--text-soft); /* Component. Rank numbers of the top majors. */
+  --majorlink-underline: var(--rule-default); /* Component. 2px underline of a major name in a list. */
+  --majorlink-underline-hover: var(--rule-strong); /* Component. The underline on hover. */
+  --dots-on: var(--viz-ink); /* Component. A field dot the student picked. */
+  --dots-off: var(--viz-context); /* Component. Ring of a field dot that showed up but wasn’t picked. */
+  --fdots-track: var(--surface-card); /* Component. Inside of the field bar used past 12 dots. */
+  --guidecard-bg: var(--surface-card); /* Component. Guide link card. */
+  --guidecard-bg-hover: var(--surface-quiet); /* Component. Guide link card on hover. */
+  --guidecard-border: var(--rule-strong); /* Component. Guide link card 2px border. */
+  --testcard-bg: var(--surface-card); /* Component. A test card in Recent tests. */
+  --testcard-border: var(--rule-default); /* Component. Test card 1px border. */
+  --testcard-rule: var(--rule-quiet); /* Component. Rule above View results. */
+  --heat-1: var(--viz-seq-3); /* Component. Heatmap bin 1 of 5 (picked least). Five bins since Dec 17; the two lightest sequential steps are left out. */
+  --heat-2: var(--viz-seq-4); /* Component. Heatmap bin 2. */
+  --heat-3: var(--viz-seq-5); /* Component. Heatmap bin 3. */
+  --heat-4: var(--viz-seq-6); /* Component. Heatmap bin 4. */
+  --heat-5: var(--viz-seq-7); /* Component. Heatmap bin 5 (picked most). */
+  --heat-tip-bg: var(--text-primary); /* Component. Heatmap cell tooltip background (inverse). */
+  --heat-tip-fg: var(--surface-card); /* Component. Heatmap cell tooltip text. */
+  --heat-empty: var(--rule-default); /* Component. Dashed box: the field didn’t come up. */
+  --handout-bg: var(--surface-quiet); /* Component. Counselor handout at the foot of a results card. */
+  --handout-line: var(--rule-strong); /* Component. Signature and date lines. */
+  --unlock-bg: var(--surface-quiet); /* Component. Unlock combined results band. */
+  --unlock-border: var(--rule-default); /* Component. Unlock band top and bottom border. */
+  --unlocknote-bg: var(--highlight-tint); /* Component. Combined results unlocked: the note on Test result after the third test. */
+  --unlocknote-fg: var(--on-highlight-tint); /* Component. Combined results unlocked: the note's text. */
+  --unlocknote-border: var(--highlight-fill); /* Component. Combined results unlocked: the note's 1px border. */
+  --unlocknote-mark: var(--highlight-line); /* Component. Combined results unlocked: the glint beside the heading. */
+  --banner-stat-bg: var(--surface-card); /* Component. Figure tiles in the major banner. */
+  --banner-photo-bg: var(--surface-track); /* Component. Major photo, while it loads. */
+  --banner-photo-edge: var(--rule-accent); /* Component. The 6px gold edge under the major photo. */
+  --banner-credit: var(--text-soft); /* Component. Photo credit. */
+  --quote-rule: var(--rule-accent); /* Component. Rule at the left of a pull quote. */
+  --video-bg: var(--surface-inverse); /* Component. Video frame. */
+  --video-fg: var(--text-on-inverse); /* Component. Video controls. */
+  --video-play-bg: var(--lens-face); /* Component. Play button. */
+  --video-play-fg: var(--surface-inverse); /* Component. Play glyph. */
+  --tag-bg: var(--surface-page); /* Component. A tag in a tag card. */
+  --tag-fg: var(--text-primary); /* Component. Tag text. */
+  --spectrum-line: var(--rule-default); /* Component. Spectrum baseline. */
+  --spectrum-tick: var(--viz-axis); /* Component. Spectrum quarter ticks. */
+  --spectrum-marker: var(--viz-ink); /* Component. Where the major sits on a spectrum. */
+  --day-line: var(--rule-default); /* Component. The line down a day timeline. */
+  --day-dot: var(--viz-ink); /* Component. Ring of each time on a day timeline. */
+  --day-dot-fill: var(--surface-card); /* Component. Inside of each ring. */
+  --fitbar-track: var(--viz-track); /* Component. Fit bar track. */
+  --fitbar-fill: var(--viz-ink); /* Component. Fit bar fill. */
+  --imap-housing: var(--lens-housing); /* Component. The dark housing around the interest map. */
+  --imap-rim: var(--viz-ink); /* Component. The navy ring inside the housing. */
+  --imap-glass: var(--surface-card); /* Component. Interest map glass, center. */
+  --imap-glass-edge: var(--surface-selected); /* Component. Interest map glass, edge. */
+  --imap-grid: var(--viz-grid); /* Component. Rings and spokes of the interest map. */
+  --imap-major: var(--viz-ink); /* Component. The major’s shape. */
+  --imap-you: var(--highlight-line); /* Component. Your shape: dashed. */
+  --imap-letter: var(--text-primary); /* Component. Type letters; also the disc behind your letters. */
+  --imap-disc-fg: var(--surface-card); /* Component. A letter on its disc. */
+  --fitlist-love-bg: var(--action-primary); /* Component. Check disc in “You’ll probably love it if…”. */
+  --fitlist-love-fg: var(--on-action-primary); /* Component. Check mark. */
+  --fitlist-twice-ring: var(--rule-strong); /* Component. Ring and ! in “Think twice if…”. */
+  --fitlist-rule: var(--rule-quiet); /* Component. Rules between list items. */
+  --figures-bg: var(--surface-card); /* Component. Key figures panel. */
+  --figures-rule: var(--rule-quiet); /* Component. Dividers in the key figures panel. */
+  --cite-fg: var(--text-soft); /* Component. Source markers, [5]. */
+  --tab-fg: var(--text-muted); /* Component. A tab. */
+  --tab-fg-current: var(--text-primary); /* Component. The current tab. */
+  --tab-mark: var(--rule-strong); /* Component. 3px bar under the current tab. */
+  --tab-rule: var(--rule-default); /* Component. Rule under the tab row. */
+  --salary-track: var(--viz-track); /* Component. Salary bar track. */
+  --salary-range: var(--viz-cat-1); /* Component. Middle 80% of earners. */
+  --salary-median: var(--text-primary); /* Component. Median mark, in the text ink so it stands out on the range in every theme. */
+  --salary-all: var(--viz-context); /* Component. Dashed line: all U.S. jobs. */
+  --hires-bar: var(--viz-cat-1); /* Component. Who hires bars: the share each employer type hires, the same navy as the salary range. */
+  --meter4-on: var(--viz-ink); /* Component. A filled square of the AI exposure meter. */
+  --meter4-off: var(--viz-track); /* Component. An empty square. */
+  --meter4-edge: var(--rule-control); /* Component. Edge of an empty square. */
+  --path-line: var(--viz-seq-3); /* Component. The line of a pathway. Decorative: the steps carry the order. */
+  --path-dot: var(--viz-ink); /* Component. A step on a pathway. */
+  --path-when: var(--text-link); /* Component. When each step happens. */
+  --path-dest-bg: var(--surface-selected); /* Component. The destination step. */
+  --callout-border: var(--rule-strong); /* Component. Outlined stat callout. */
+  --share-bg: var(--surface-selected); /* Component. Talk it over band. */
+  --ready-card-bg: var(--surface-card); /* Component. “A strong student is…” card at the top of Get ready. */
+  --ready-rule: var(--rule-quiet); /* Component. Rules between traits in that card. */
+  --ready-bullet: var(--viz-ink); /* Component. Square bullet beside each trait. */
+  --checklist-box: var(--rule-strong); /* Component. Checklist box. */
+  --checklist-box-on: var(--checkbox-accent); /* Component. Checked checklist box. */
+  --checklist-rule: var(--rule-default); /* Component. Rules between checklist groups. */
+  --checklist-count: var(--text-link); /* Component. How many are done. */
+  --checklist-hover: var(--surface-card); /* Component. Checklist item on hover. */
+  --schools-bg: var(--surface-card); /* Component. Where to apply panel. */
+  --schools-rule: var(--rule-quiet); /* Component. Rules between schools. */
+  --schools-num-bg: var(--action-primary); /* Component. School rank disc. */
+  --schools-num-fg: var(--on-action-primary); /* Component. School rank number. */
+  --toolbtn-bg: var(--surface-page); /* Component. Sort and filter buttons. */
+  --toolbtn-bg-hover: var(--surface-track); /* Component. Sort and filter buttons on hover. */
+  --mmap-bg: var(--surface-quiet); /* Component. Major map field. */
+  --mmap-card: var(--surface-card); /* Component. Major map card and side panel. */
+  --mmap-rule: var(--rule-quiet); /* Component. Major map dividers. */
+  --mmap-orbit: var(--rule-default); /* Component. Dotted rings of the map. */
+  --mmap-edge: var(--rule-default); /* Component. Links between majors. */
+  --mmap-edge-hot: var(--rule-strong); /* Component. The link to the selected major. */
+  --mmap-node: var(--viz-ink); /* Component. A major on the map. One color: the map doesn’t color by field. */
+  --mmap-node-edge: var(--surface-card); /* Component. White edge around each major. */
+  --mmap-center-halo: var(--viz-focus); /* Component. Disc behind the major in the middle, so it reads as the subject of the map. */
+  --mmap-guide: var(--text-primary); /* Component. Dot: the major has a full guide. */
+  --mmap-fit: var(--highlight-line); /* Component. Dashed ring: strong fit for your interest code. */
+  --mmap-sel: var(--rule-strong); /* Component. Ring around the selected major. */
+  --mmap-label: var(--text-primary); /* Component. Major names on the map. */
+  --mmap-label-soft: var(--text-muted); /* Component. Names on the outer ring. */
+  --ask-bg: var(--surface-inverse); /* Component. Ask panel. */
+  --ask-fg: var(--text-on-inverse); /* Component. Ask panel text. */
+  --ask-sub: var(--gray-300); /* Component. Second line of the Ask panel. Points at the palette because the panel is dark in every theme. */
+  --ask-input-bg: var(--surface-card); /* Component. Question box. */
+  --ask-button-bg: var(--text-on-inverse); /* Component. Ask button. */
+  --ask-button-fg: var(--surface-inverse); /* Component. Ask button label. */
+  --ask-suggest-border: var(--gray-500); /* Component. Suggested question border. Points at the palette because the panel is dark in every theme. */
+  --eyechart-bg: var(--surface-card); /* Component. Home eye chart card. */
+  --eyechart-ink: var(--text-primary); /* Component. Eye chart letters. */
+  --eyechart-faint: var(--text-muted); /* Component. The smallest line of the eye chart (A OR B). */
+  --startcard-bg: var(--surface-card); /* Component. Start card on Home. */
+  --startcard-label: var(--text-muted); /* Component. Your test / Same as last time. */
+  --options-bg: var(--surface-card); /* Component. Test options panel under Adjust. */
+  --options-preset: var(--text-primary); /* Component. All / STEM / Not STEM preset links. */
+  --options-scope: var(--text-muted); /* Component. Scope line: majors in play and unseen. */
+  --options-note: var(--text-primary); /* Component. Scope warning: pick a field, or add one for fresh majors. */
+  --toc-bg: var(--surface-card); /* Component. On this page menu. */
+  --toc-fg: var(--text-primary); /* Component. Menu title and links. */
+  --toc-current-bg: var(--surface-quiet); /* Component. Fill behind the current section. */
+  --toc-mark: var(--rule-strong); /* Component. 4px bar on the left of the current section. */
+  --question-bg: var(--surface-card); /* Component. A question card under Questions. */
+  --question-fg: var(--text-primary); /* Component. The question and its answer. */
+  --question-icon: var(--text-muted); /* Component. Chevron that turns when the answer opens. */
+  --prose-rule: var(--rule-default); /* Component. 2px rule above each section heading. */
+  --prose-table-rule: var(--rule-quiet); /* Component. Rows of a key table. */
+  --prose-card-bg: var(--surface-card); /* Component. Highlighted card in running text. */
+  --prose-note: var(--text-muted); /* Component. Small note under a section. */
+  --shot-border: var(--rule-default); /* Component. Screenshot 1px outline and the line under its browser bar. */
+  --shot-bar-bg: var(--surface-card); /* Component. Browser bar above a desktop screenshot. */
+  --shot-dot: var(--rule-default); /* Component. The three dots in the browser bar. */
+  --shot-bezel: var(--surface-inverse); /* Component. Phone frame around a phone screenshot. */
+  --shot-caption: var(--text-muted); /* Component. Caption under a screenshot. */
+  --kbd-bg: var(--surface-card); /* Component. A key, such as A or Esc. */
+  --kbd-border: var(--rule-control); /* Component. Key outline, 2px at the bottom. */
+  --pickcard-bg: var(--surface-card); /* Component. A major card in Recent picks. */
+  --pickcard-border: var(--rule-default); /* Component. Pick card 1px outline. */
+  --pickcard-stat: var(--text-muted); /* Component. Picked N times (in a row). */
+  --picktest-bg: var(--surface-quiet); /* Component. The test card that starts Recent picks. */
+  --picktest-border: var(--rule-default); /* Component. Test card 1px outline and the rule above View results. */
+  --picktest-label: var(--text-muted); /* Component. Test 12, Dec 10. */
+  --fieldgroup-rule: var(--rule-strong); /* Component. 3px rule under a field heading in Browse majors. */
+  --fieldgroup-count: var(--text-muted); /* Component. 28 majors / 2 matches beside the heading. */
+  --fieldgroup-item-rule: var(--rule-default); /* Component. Rule under each major. */
+  --fieldgroup-desc: var(--text-muted); /* Component. One-line description of a major. */
+  --promo-bg: var(--surface-quiet); /* Component. First-visit band on Browse majors that points to the test. */
+  --promo-border: var(--rule-default); /* Component. Promo band top and bottom rule; its outline when it isn't full width. */
+  --promo-note: var(--text-muted); /* Component. No sign-up line under the promo button. */
+  --jump-bg: var(--surface-card); /* Component. Jump to a field button and its open list. */
+  --jump-border: var(--rule-strong); /* Component. 2px outline of the button and the list. */
+  --jump-hi-bg: var(--surface-quiet); /* Component. Highlighted field in the open list. */
+  --jump-count: var(--text-muted); /* Component. Number of majors beside each field. */
+  --sources-rule: var(--rule-default); /* Component. Rules above and below Sources. */
+  --sources-fg: var(--text-muted); /* Component. Source list text. */
+  --shadow-header: 0 1px 0 #cca750; /* The gold hairline under the sticky global header (rule-accent). The only gold line in the interface. */
+  --shadow-rule-below: 0 1px 0 #c1cac6; /* Hairline under raised cards (rule-default). Depth is drawn with rules first. */
+  --shadow-rule-above: 0 -1px 0 #c1cac6; /* Hairline above the fixed feedback bar. */
+  --shadow-raised: 0 1px 0 #c1cac6, 0 14px 34px rgba(20,30,28,.10); /* The Rx slip and the home eye chart: the only cards that float. The home chart uses a slightly lighter 0 12px 30px at .08; use this value. */
+  --shadow-control: 0 2px 8px rgba(20,30,28,.12); /* Round buttons that sit over content, such as carousel arrows. */
+  --shadow-popover: 0 10px 28px rgba(0,0,0,.2); /* Menus and legend panels that open over the page. */
+  --shadow-sheet: 0 -12px 40px rgba(0,0,0,.22); /* The feedback sheet and phone bottom sheets rising from the foot of the screen. */
+  --shadow-phoropter: inset 0 2px 0 rgba(255,255,255,.08), 0 18px 40px rgba(20,30,28,.22); /* The phoropter on the Test page: a top highlight and a soft drop. */
+  --shadow-housing: 0 22px 44px -22px rgba(0,0,0,.6); /* Drop shadow under the round lens housing on a major guide. Banner photos use a near-identical 0 22px 44px -26px at .55; use this value. */
+}
+[data-theme="dark"] {
+  --surface-page: var(--gray-975);
+  --surface-card: var(--gray-950);
+  --surface-quiet: var(--gray-900);
+  --surface-track: var(--gray-800);
+  --surface-selected: var(--navy-950);
+  --surface-inverse: var(--gunmetal-700);
+  --text-primary: var(--gray-50);
+  --text-muted: var(--gray-300);
+  --text-soft: var(--gray-400);
+  --text-disabled: var(--gray-600);
+  --text-on-inverse: var(--white);
+  --text-link: var(--navy-300);
+  --text-link-hover: var(--navy-200);
+  --rule-default: var(--gray-700);
+  --rule-quiet: var(--gray-800);
+  --rule-control: var(--gray-500);
+  --rule-strong: var(--navy-300);
+  --rule-accent: var(--gold-500);
+  --action-primary: var(--navy-300);
+  --action-primary-hover: var(--navy-200);
+  --action-primary-pressed: var(--navy-400);
+  --action-primary-disabled: var(--gray-800);
+  --action-secondary: var(--gray-950);
+  --action-secondary-hover: var(--gray-900);
+  --on-action-primary: var(--navy-950);
+  --on-action-disabled: var(--gray-400);
+  --on-action-secondary: var(--navy-200);
+  --on-highlight-tint: var(--gold-100);
+  --focus-ring: var(--navy-300);
+  --focus-ring-inverse: var(--white);
+  --highlight-fill: var(--gold-400);
+  --highlight-line: var(--gold-300);
+  --highlight-tint: var(--gold-900);
+  --feedback-error: var(--red-400);
+  --feedback-error-tint: var(--red-950);
+  --feedback-success: var(--navy-300);
+  --feedback-success-tint: var(--navy-950);
+  --feedback-info: var(--gray-200);
+  --feedback-info-tint: var(--gray-900);
+  --feedback-warning-fill: var(--amber-500);
+  --feedback-warning-mark: var(--black);
+  --lens-a: var(--duochrome-red);
+  --lens-a-soft: var(--duochrome-red-soft);
+  --lens-b: var(--duochrome-green);
+  --lens-b-soft: var(--duochrome-green-soft);
+  --lens-housing: var(--gunmetal-700);
+  --lens-face: var(--white);
+  --rx-rim-1: var(--gold-300);
+  --rx-rim-2: var(--gold-500);
+  --rx-rim-3: var(--gold-600);
+  --viz-cat-1: var(--navy-600);
+  --viz-cat-2: var(--gold-500);
+  --viz-cat-3: var(--garnet-600);
+  --viz-cat-4: var(--slate-500);
+  --viz-cat-5: var(--topaz-500);
+  --viz-cat-6: var(--amethyst-500);
+  --viz-cat-7: var(--peridot-600);
+  --viz-cat-8: var(--aqua-500);
+  --viz-seq-1: var(--navy-900);
+  --viz-seq-2: var(--navy-800);
+  --viz-seq-3: var(--navy-700);
+  --viz-seq-4: var(--navy-600);
+  --viz-seq-5: var(--navy-500);
+  --viz-seq-6: var(--navy-400);
+  --viz-seq-7: var(--navy-300);
+  --viz-div-neg-3: var(--gold-300);
+  --viz-div-neg-2: var(--gold-500);
+  --viz-div-neg-1: var(--gold-700);
+  --viz-div-mid: var(--gray-800);
+  --viz-div-pos-1: var(--navy-700);
+  --viz-div-pos-2: var(--navy-500);
+  --viz-div-pos-3: var(--navy-300);
+  --viz-ink: var(--navy-400);
+  --viz-highlight: var(--gold-400);
+  --viz-highlight-line: var(--gold-300);
+  --viz-context: var(--gray-500);
+  --viz-track: var(--gray-800);
+  --viz-grid: var(--gray-800);
+  --viz-axis: var(--gray-600);
+  --viz-focus: var(--navy-900);
+  --button-primary-bg: var(--action-primary);
+  --button-primary-bg-hover: var(--action-primary-hover);
+  --button-primary-bg-pressed: var(--action-primary-pressed);
+  --button-primary-fg: var(--on-action-primary);
+  --button-secondary-bg: var(--action-secondary);
+  --button-secondary-bg-hover: var(--action-secondary-hover);
+  --button-secondary-fg: var(--on-action-secondary);
+  --button-secondary-border: var(--rule-strong);
+  --button-text-fg: var(--text-muted);
+  --button-text-fg-hover: var(--text-primary);
+  --button-disabled-bg: var(--action-primary-disabled);
+  --button-disabled-fg: var(--on-action-disabled);
+  --chip-bg: var(--surface-card);
+  --chip-fg: var(--text-primary);
+  --chip-border: var(--rule-control);
+  --chip-border-hover: var(--rule-strong);
+  --chip-selected-bg: var(--action-primary);
+  --chip-selected-fg: var(--on-action-primary);
+  --segment-border: var(--rule-strong);
+  --segment-fg: var(--text-primary);
+  --segment-selected-bg: var(--action-primary);
+  --segment-selected-fg: var(--on-action-primary);
+  --segment-quiet-bg: var(--surface-track);
+  --segment-quiet-selected-bg: var(--surface-card);
+  --field-bg: var(--surface-card);
+  --field-fg: var(--text-primary);
+  --field-placeholder: var(--text-soft);
+  --field-hint: var(--text-soft);
+  --field-border: var(--rule-control);
+  --field-border-strong: var(--rule-strong);
+  --field-border-focus: var(--focus-ring);
+  --field-border-error: var(--feedback-error);
+  --checkbox-accent: var(--action-primary);
+  --iconbtn-fg: var(--text-primary);
+  --iconbtn-bg-hover: var(--surface-quiet);
+  --header-bg: var(--surface-card);
+  --header-fg: var(--text-primary);
+  --header-mark: var(--rule-strong);
+  --header-divider: var(--rule-quiet);
+  --header-button-bg-open: var(--surface-quiet);
+  --crumb-bg: var(--surface-card);
+  --crumb-border: var(--rule-default);
+  --crumb-link: var(--text-muted);
+  --crumb-separator: var(--text-soft);
+  --crumb-current: var(--text-primary);
+  --sectionnav-bg: var(--surface-card);
+  --sectionnav-border: var(--rule-default);
+  --sectionnav-fg: var(--text-primary);
+  --sectionnav-mark: var(--rule-strong);
+  --feedbackbar-bg: var(--surface-card);
+  --feedbackbar-soft: var(--text-muted);
+  --toast-bg: var(--action-primary-pressed);
+  --toast-fg: var(--on-action-primary);
+  --confirm-armed-fg: var(--feedback-error);
+  --sheet-bg: var(--surface-card);
+  --sheet-rule: var(--rule-default);
+  --lens-ring-a: var(--lens-a);
+  --lens-ring-b: var(--lens-b);
+  --lens-glass: var(--lens-face);
+  --lens-body: var(--lens-housing);
+  --lens-focus: var(--focus-ring-inverse);
+  --lens-kept-bg: var(--gray-100);
+  --progress-track: var(--surface-track);
+  --progress-fill: var(--viz-ink);
+  --badge-solid-bg: var(--action-primary);
+  --badge-solid-fg: var(--on-action-primary);
+  --badge-you-bg: var(--highlight-tint);
+  --badge-you-fg: var(--on-highlight-tint);
+  --badge-you-border: var(--highlight-fill);
+  --badge-outline-border: var(--rule-strong);
+  --badge-outline-fg: var(--text-primary);
+  --popover-bg: var(--surface-card);
+  --popover-border: var(--rule-default);
+  --rx-card-bg: var(--surface-card);
+  --rx-card-rule: var(--rule-strong);
+  --rx-meta-fg: var(--text-muted);
+  --rxsum-bg: var(--surface-card);
+  --rxsum-rim-1: var(--rx-rim-1);
+  --rxsum-rim-2: var(--rx-rim-2);
+  --rxsum-rim-3: var(--rx-rim-3);
+  --icode-letter: var(--text-primary);
+  --icode-tossup: var(--text-disabled);
+  --focus-bg: var(--surface-quiet);
+  --focus-on: var(--rule-strong);
+  --lean-track: var(--viz-track);
+  --lean-top: var(--viz-ink);
+  --lean-rest: var(--rule-control);
+  --lean-neutral: var(--text-soft);
+  --codestrip-bg: var(--surface-quiet);
+  --codestrip-latest-bg: var(--action-primary);
+  --codestrip-latest-fg: var(--on-action-primary);
+  --picks-rule: var(--rule-quiet);
+  --picks-rank: var(--text-soft);
+  --majorlink-underline: var(--rule-default);
+  --majorlink-underline-hover: var(--rule-strong);
+  --dots-on: var(--viz-ink);
+  --dots-off: var(--viz-context);
+  --fdots-track: var(--surface-card);
+  --guidecard-bg: var(--surface-card);
+  --guidecard-bg-hover: var(--surface-quiet);
+  --guidecard-border: var(--rule-strong);
+  --testcard-bg: var(--surface-card);
+  --testcard-border: var(--rule-default);
+  --testcard-rule: var(--rule-quiet);
+  --heat-1: var(--viz-seq-3);
+  --heat-2: var(--viz-seq-4);
+  --heat-3: var(--viz-seq-5);
+  --heat-4: var(--viz-seq-6);
+  --heat-5: var(--viz-seq-7);
+  --heat-tip-bg: var(--text-primary);
+  --heat-tip-fg: var(--surface-card);
+  --heat-empty: var(--rule-default);
+  --handout-bg: var(--surface-quiet);
+  --handout-line: var(--rule-strong);
+  --unlock-bg: var(--surface-quiet);
+  --unlock-border: var(--rule-default);
+  --unlocknote-bg: var(--highlight-tint);
+  --unlocknote-fg: var(--on-highlight-tint);
+  --unlocknote-border: var(--highlight-fill);
+  --unlocknote-mark: var(--highlight-line);
+  --banner-stat-bg: var(--surface-card);
+  --banner-photo-bg: var(--surface-track);
+  --banner-photo-edge: var(--rule-accent);
+  --banner-credit: var(--text-soft);
+  --quote-rule: var(--rule-accent);
+  --video-bg: var(--surface-inverse);
+  --video-fg: var(--text-on-inverse);
+  --video-play-bg: var(--lens-face);
+  --video-play-fg: var(--surface-inverse);
+  --tag-bg: var(--surface-page);
+  --tag-fg: var(--text-primary);
+  --spectrum-line: var(--rule-default);
+  --spectrum-tick: var(--viz-axis);
+  --spectrum-marker: var(--viz-ink);
+  --day-line: var(--rule-default);
+  --day-dot: var(--viz-ink);
+  --day-dot-fill: var(--surface-card);
+  --fitbar-track: var(--viz-track);
+  --fitbar-fill: var(--viz-ink);
+  --imap-housing: var(--lens-housing);
+  --imap-rim: var(--viz-ink);
+  --imap-glass: var(--surface-card);
+  --imap-glass-edge: var(--surface-selected);
+  --imap-grid: var(--viz-grid);
+  --imap-major: var(--viz-ink);
+  --imap-you: var(--highlight-line);
+  --imap-letter: var(--text-primary);
+  --imap-disc-fg: var(--surface-card);
+  --fitlist-love-bg: var(--action-primary);
+  --fitlist-love-fg: var(--on-action-primary);
+  --fitlist-twice-ring: var(--rule-strong);
+  --fitlist-rule: var(--rule-quiet);
+  --figures-bg: var(--surface-card);
+  --figures-rule: var(--rule-quiet);
+  --cite-fg: var(--text-soft);
+  --tab-fg: var(--text-muted);
+  --tab-fg-current: var(--text-primary);
+  --tab-mark: var(--rule-strong);
+  --tab-rule: var(--rule-default);
+  --salary-track: var(--viz-track);
+  --salary-range: var(--viz-cat-1);
+  --salary-median: var(--text-primary);
+  --salary-all: var(--viz-context);
+  --hires-bar: var(--viz-cat-1);
+  --meter4-on: var(--viz-ink);
+  --meter4-off: var(--viz-track);
+  --meter4-edge: var(--rule-control);
+  --path-line: var(--viz-seq-3);
+  --path-dot: var(--viz-ink);
+  --path-when: var(--text-link);
+  --path-dest-bg: var(--surface-selected);
+  --callout-border: var(--rule-strong);
+  --share-bg: var(--surface-selected);
+  --ready-card-bg: var(--surface-card);
+  --ready-rule: var(--rule-quiet);
+  --ready-bullet: var(--viz-ink);
+  --checklist-box: var(--rule-strong);
+  --checklist-box-on: var(--checkbox-accent);
+  --checklist-rule: var(--rule-default);
+  --checklist-count: var(--text-link);
+  --checklist-hover: var(--surface-card);
+  --schools-bg: var(--surface-card);
+  --schools-rule: var(--rule-quiet);
+  --schools-num-bg: var(--action-primary);
+  --schools-num-fg: var(--on-action-primary);
+  --toolbtn-bg: var(--surface-page);
+  --toolbtn-bg-hover: var(--surface-track);
+  --mmap-bg: var(--surface-quiet);
+  --mmap-card: var(--surface-card);
+  --mmap-rule: var(--rule-quiet);
+  --mmap-orbit: var(--rule-default);
+  --mmap-edge: var(--rule-default);
+  --mmap-edge-hot: var(--rule-strong);
+  --mmap-node: var(--viz-ink);
+  --mmap-node-edge: var(--surface-card);
+  --mmap-center-halo: var(--viz-focus);
+  --mmap-guide: var(--text-primary);
+  --mmap-fit: var(--highlight-line);
+  --mmap-sel: var(--rule-strong);
+  --mmap-label: var(--text-primary);
+  --mmap-label-soft: var(--text-muted);
+  --ask-bg: var(--surface-inverse);
+  --ask-fg: var(--text-on-inverse);
+  --ask-sub: var(--gray-300);
+  --ask-input-bg: var(--surface-card);
+  --ask-button-bg: var(--text-on-inverse);
+  --ask-button-fg: var(--surface-inverse);
+  --ask-suggest-border: var(--gray-500);
+  --eyechart-bg: var(--surface-card);
+  --eyechart-ink: var(--text-primary);
+  --eyechart-faint: var(--text-muted);
+  --startcard-bg: var(--surface-card);
+  --startcard-label: var(--text-muted);
+  --options-bg: var(--surface-card);
+  --options-preset: var(--text-primary);
+  --options-scope: var(--text-muted);
+  --options-note: var(--text-primary);
+  --toc-bg: var(--surface-card);
+  --toc-fg: var(--text-primary);
+  --toc-current-bg: var(--surface-quiet);
+  --toc-mark: var(--rule-strong);
+  --question-bg: var(--surface-card);
+  --question-fg: var(--text-primary);
+  --question-icon: var(--text-muted);
+  --prose-rule: var(--rule-default);
+  --prose-table-rule: var(--rule-quiet);
+  --prose-card-bg: var(--surface-card);
+  --prose-note: var(--text-muted);
+  --shot-border: var(--rule-default);
+  --shot-bar-bg: var(--surface-card);
+  --shot-dot: var(--rule-default);
+  --shot-bezel: var(--surface-inverse);
+  --shot-caption: var(--text-muted);
+  --kbd-bg: var(--surface-card);
+  --kbd-border: var(--rule-control);
+  --pickcard-bg: var(--surface-card);
+  --pickcard-border: var(--rule-default);
+  --pickcard-stat: var(--text-muted);
+  --picktest-bg: var(--surface-quiet);
+  --picktest-border: var(--rule-default);
+  --picktest-label: var(--text-muted);
+  --fieldgroup-rule: var(--rule-strong);
+  --fieldgroup-count: var(--text-muted);
+  --fieldgroup-item-rule: var(--rule-default);
+  --fieldgroup-desc: var(--text-muted);
+  --promo-bg: var(--surface-quiet);
+  --promo-border: var(--rule-default);
+  --promo-note: var(--text-muted);
+  --jump-bg: var(--surface-card);
+  --jump-border: var(--rule-strong);
+  --jump-hi-bg: var(--surface-quiet);
+  --jump-count: var(--text-muted);
+  --sources-rule: var(--rule-default);
+  --sources-fg: var(--text-muted);
+  --shadow-header: 0 1px 0 #b18b28;
+  --shadow-rule-below: 0 1px 0 #585f5d;
+  --shadow-rule-above: 0 -1px 0 #585f5d;
+  --shadow-raised: 0 1px 0 #585f5d, 0 14px 34px rgba(0,0,0,.45);
+}
+[data-theme="high-contrast"] {
+  --surface-page: var(--white);
+  --surface-card: var(--white);
+  --surface-quiet: var(--gray-50);
+  --surface-track: var(--gray-200);
+  --surface-selected: var(--navy-50);
+  --surface-inverse: var(--gunmetal-700);
+  --text-primary: var(--black);
+  --text-muted: var(--gray-900);
+  --text-soft: var(--gray-800);
+  --text-disabled: var(--gray-700);
+  --text-on-inverse: var(--white);
+  --text-link: var(--navy-900);
+  --text-link-hover: var(--navy-950);
+  --rule-default: var(--gray-700);
+  --rule-quiet: var(--gray-600);
+  --rule-control: var(--gray-900);
+  --rule-strong: var(--navy-950);
+  --rule-accent: var(--gold-700);
+  --action-primary: var(--navy-950);
+  --action-primary-hover: var(--navy-900);
+  --action-primary-pressed: var(--black);
+  --action-primary-disabled: var(--gray-200);
+  --action-secondary: var(--white);
+  --action-secondary-hover: var(--gray-50);
+  --on-action-primary: var(--white);
+  --on-action-disabled: var(--gray-800);
+  --on-action-secondary: var(--navy-950);
+  --on-highlight-tint: var(--gold-900);
+  --focus-ring: var(--black);
+  --focus-ring-inverse: var(--white);
+  --highlight-fill: var(--gold-400);
+  --highlight-line: var(--gold-800);
+  --highlight-tint: var(--gold-100);
+  --feedback-error: var(--red-800);
+  --feedback-error-tint: var(--red-50);
+  --feedback-success: var(--navy-900);
+  --feedback-success-tint: var(--navy-50);
+  --feedback-info: var(--gray-950);
+  --feedback-info-tint: var(--gray-50);
+  --feedback-warning-fill: var(--amber-500);
+  --feedback-warning-mark: var(--black);
+  --lens-a: var(--duochrome-red);
+  --lens-a-soft: var(--duochrome-red-soft);
+  --lens-b: var(--duochrome-green);
+  --lens-b-soft: var(--duochrome-green-soft);
+  --lens-housing: var(--gunmetal-700);
+  --lens-face: var(--white);
+  --rx-rim-1: var(--gold-500);
+  --rx-rim-2: var(--gold-700);
+  --rx-rim-3: var(--gold-800);
+  --viz-cat-1: var(--navy-600);
+  --viz-cat-2: var(--gold-600);
+  --viz-cat-3: var(--garnet-700);
+  --viz-cat-4: var(--navy-600);
+  --viz-cat-5: var(--gold-600);
+  --viz-cat-6: var(--garnet-700);
+  --viz-cat-7: var(--navy-600);
+  --viz-cat-8: var(--gold-600);
+  --viz-seq-1: var(--navy-200);
+  --viz-seq-2: var(--navy-300);
+  --viz-seq-3: var(--navy-400);
+  --viz-seq-4: var(--navy-500);
+  --viz-seq-5: var(--navy-600);
+  --viz-seq-6: var(--navy-700);
+  --viz-seq-7: var(--navy-800);
+  --viz-div-neg-3: var(--gold-800);
+  --viz-div-neg-2: var(--gold-600);
+  --viz-div-neg-1: var(--gold-400);
+  --viz-div-mid: var(--gray-200);
+  --viz-div-pos-1: var(--navy-400);
+  --viz-div-pos-2: var(--navy-600);
+  --viz-div-pos-3: var(--navy-800);
+  --viz-ink: var(--navy-900);
+  --viz-highlight: var(--gold-400);
+  --viz-highlight-line: var(--gold-800);
+  --viz-context: var(--gray-700);
+  --viz-track: var(--gray-200);
+  --viz-grid: var(--gray-400);
+  --viz-axis: var(--gray-900);
+  --viz-focus: var(--navy-200);
+  --button-primary-bg: var(--action-primary);
+  --button-primary-bg-hover: var(--action-primary-hover);
+  --button-primary-bg-pressed: var(--action-primary-pressed);
+  --button-primary-fg: var(--on-action-primary);
+  --button-secondary-bg: var(--action-secondary);
+  --button-secondary-bg-hover: var(--action-secondary-hover);
+  --button-secondary-fg: var(--on-action-secondary);
+  --button-secondary-border: var(--rule-strong);
+  --button-text-fg: var(--text-muted);
+  --button-text-fg-hover: var(--text-primary);
+  --button-disabled-bg: var(--action-primary-disabled);
+  --button-disabled-fg: var(--on-action-disabled);
+  --chip-bg: var(--surface-card);
+  --chip-fg: var(--text-primary);
+  --chip-border: var(--rule-control);
+  --chip-border-hover: var(--rule-strong);
+  --chip-selected-bg: var(--action-primary);
+  --chip-selected-fg: var(--on-action-primary);
+  --segment-border: var(--rule-strong);
+  --segment-fg: var(--text-primary);
+  --segment-selected-bg: var(--action-primary);
+  --segment-selected-fg: var(--on-action-primary);
+  --segment-quiet-bg: var(--surface-track);
+  --segment-quiet-selected-bg: var(--surface-card);
+  --field-bg: var(--surface-card);
+  --field-fg: var(--text-primary);
+  --field-placeholder: var(--text-soft);
+  --field-hint: var(--text-soft);
+  --field-border: var(--rule-control);
+  --field-border-strong: var(--rule-strong);
+  --field-border-focus: var(--focus-ring);
+  --field-border-error: var(--feedback-error);
+  --checkbox-accent: var(--action-primary);
+  --iconbtn-fg: var(--text-primary);
+  --iconbtn-bg-hover: var(--surface-quiet);
+  --header-bg: var(--surface-card);
+  --header-fg: var(--text-primary);
+  --header-mark: var(--rule-strong);
+  --header-divider: var(--rule-quiet);
+  --header-button-bg-open: var(--surface-quiet);
+  --crumb-bg: var(--surface-card);
+  --crumb-border: var(--rule-default);
+  --crumb-link: var(--text-muted);
+  --crumb-separator: var(--text-soft);
+  --crumb-current: var(--text-primary);
+  --sectionnav-bg: var(--surface-card);
+  --sectionnav-border: var(--rule-default);
+  --sectionnav-fg: var(--text-primary);
+  --sectionnav-mark: var(--rule-strong);
+  --feedbackbar-bg: var(--surface-card);
+  --feedbackbar-soft: var(--text-muted);
+  --toast-bg: var(--action-primary-pressed);
+  --toast-fg: var(--on-action-primary);
+  --confirm-armed-fg: var(--feedback-error);
+  --sheet-bg: var(--surface-card);
+  --sheet-rule: var(--rule-default);
+  --lens-ring-a: var(--lens-a);
+  --lens-ring-b: var(--lens-b);
+  --lens-glass: var(--lens-face);
+  --lens-body: var(--lens-housing);
+  --lens-focus: var(--focus-ring-inverse);
+  --lens-kept-bg: var(--gray-100);
+  --progress-track: var(--surface-track);
+  --progress-fill: var(--viz-ink);
+  --badge-solid-bg: var(--action-primary);
+  --badge-solid-fg: var(--on-action-primary);
+  --badge-you-bg: var(--highlight-tint);
+  --badge-you-fg: var(--on-highlight-tint);
+  --badge-you-border: var(--highlight-fill);
+  --badge-outline-border: var(--rule-strong);
+  --badge-outline-fg: var(--text-primary);
+  --popover-bg: var(--surface-card);
+  --popover-border: var(--rule-default);
+  --rx-card-bg: var(--surface-card);
+  --rx-card-rule: var(--rule-strong);
+  --rx-meta-fg: var(--text-muted);
+  --rxsum-bg: var(--surface-card);
+  --rxsum-rim-1: var(--rx-rim-1);
+  --rxsum-rim-2: var(--rx-rim-2);
+  --rxsum-rim-3: var(--rx-rim-3);
+  --icode-letter: var(--text-primary);
+  --icode-tossup: var(--text-disabled);
+  --focus-bg: var(--surface-quiet);
+  --focus-on: var(--rule-strong);
+  --lean-track: var(--viz-track);
+  --lean-top: var(--viz-ink);
+  --lean-rest: var(--rule-control);
+  --lean-neutral: var(--text-soft);
+  --codestrip-bg: var(--surface-quiet);
+  --codestrip-latest-bg: var(--action-primary);
+  --codestrip-latest-fg: var(--on-action-primary);
+  --picks-rule: var(--rule-quiet);
+  --picks-rank: var(--text-soft);
+  --majorlink-underline: var(--rule-default);
+  --majorlink-underline-hover: var(--rule-strong);
+  --dots-on: var(--viz-ink);
+  --dots-off: var(--viz-context);
+  --fdots-track: var(--surface-card);
+  --guidecard-bg: var(--surface-card);
+  --guidecard-bg-hover: var(--surface-quiet);
+  --guidecard-border: var(--rule-strong);
+  --testcard-bg: var(--surface-card);
+  --testcard-border: var(--rule-default);
+  --testcard-rule: var(--rule-quiet);
+  --heat-1: var(--viz-seq-3);
+  --heat-2: var(--viz-seq-4);
+  --heat-3: var(--viz-seq-5);
+  --heat-4: var(--viz-seq-6);
+  --heat-5: var(--viz-seq-7);
+  --heat-tip-bg: var(--text-primary);
+  --heat-tip-fg: var(--surface-card);
+  --heat-empty: var(--rule-default);
+  --handout-bg: var(--surface-quiet);
+  --handout-line: var(--rule-strong);
+  --unlock-bg: var(--surface-quiet);
+  --unlock-border: var(--rule-default);
+  --unlocknote-bg: var(--highlight-tint);
+  --unlocknote-fg: var(--on-highlight-tint);
+  --unlocknote-border: var(--highlight-fill);
+  --unlocknote-mark: var(--highlight-line);
+  --banner-stat-bg: var(--surface-card);
+  --banner-photo-bg: var(--surface-track);
+  --banner-photo-edge: var(--rule-accent);
+  --banner-credit: var(--text-soft);
+  --quote-rule: var(--rule-accent);
+  --video-bg: var(--surface-inverse);
+  --video-fg: var(--text-on-inverse);
+  --video-play-bg: var(--lens-face);
+  --video-play-fg: var(--surface-inverse);
+  --tag-bg: var(--surface-page);
+  --tag-fg: var(--text-primary);
+  --spectrum-line: var(--rule-default);
+  --spectrum-tick: var(--viz-axis);
+  --spectrum-marker: var(--viz-ink);
+  --day-line: var(--rule-default);
+  --day-dot: var(--viz-ink);
+  --day-dot-fill: var(--surface-card);
+  --fitbar-track: var(--viz-track);
+  --fitbar-fill: var(--viz-ink);
+  --imap-housing: var(--lens-housing);
+  --imap-rim: var(--viz-ink);
+  --imap-glass: var(--surface-card);
+  --imap-glass-edge: var(--surface-selected);
+  --imap-grid: var(--viz-grid);
+  --imap-major: var(--viz-ink);
+  --imap-you: var(--highlight-line);
+  --imap-letter: var(--text-primary);
+  --imap-disc-fg: var(--surface-card);
+  --fitlist-love-bg: var(--action-primary);
+  --fitlist-love-fg: var(--on-action-primary);
+  --fitlist-twice-ring: var(--rule-strong);
+  --fitlist-rule: var(--rule-quiet);
+  --figures-bg: var(--surface-card);
+  --figures-rule: var(--rule-quiet);
+  --cite-fg: var(--text-soft);
+  --tab-fg: var(--text-muted);
+  --tab-fg-current: var(--text-primary);
+  --tab-mark: var(--rule-strong);
+  --tab-rule: var(--rule-default);
+  --salary-track: var(--viz-track);
+  --salary-range: var(--viz-cat-1);
+  --salary-median: var(--text-primary);
+  --salary-all: var(--viz-context);
+  --hires-bar: var(--viz-cat-1);
+  --meter4-on: var(--viz-ink);
+  --meter4-off: var(--viz-track);
+  --meter4-edge: var(--rule-control);
+  --path-line: var(--viz-seq-3);
+  --path-dot: var(--viz-ink);
+  --path-when: var(--text-link);
+  --path-dest-bg: var(--surface-selected);
+  --callout-border: var(--rule-strong);
+  --share-bg: var(--surface-selected);
+  --ready-card-bg: var(--surface-card);
+  --ready-rule: var(--rule-quiet);
+  --ready-bullet: var(--viz-ink);
+  --checklist-box: var(--rule-strong);
+  --checklist-box-on: var(--checkbox-accent);
+  --checklist-rule: var(--rule-default);
+  --checklist-count: var(--text-link);
+  --checklist-hover: var(--surface-card);
+  --schools-bg: var(--surface-card);
+  --schools-rule: var(--rule-quiet);
+  --schools-num-bg: var(--action-primary);
+  --schools-num-fg: var(--on-action-primary);
+  --toolbtn-bg: var(--surface-page);
+  --toolbtn-bg-hover: var(--surface-track);
+  --mmap-bg: var(--surface-quiet);
+  --mmap-card: var(--surface-card);
+  --mmap-rule: var(--rule-quiet);
+  --mmap-orbit: var(--rule-default);
+  --mmap-edge: var(--rule-default);
+  --mmap-edge-hot: var(--rule-strong);
+  --mmap-node: var(--viz-ink);
+  --mmap-node-edge: var(--surface-card);
+  --mmap-center-halo: var(--viz-focus);
+  --mmap-guide: var(--text-primary);
+  --mmap-fit: var(--highlight-line);
+  --mmap-sel: var(--rule-strong);
+  --mmap-label: var(--text-primary);
+  --mmap-label-soft: var(--text-muted);
+  --ask-bg: var(--surface-inverse);
+  --ask-fg: var(--text-on-inverse);
+  --ask-sub: var(--gray-300);
+  --ask-input-bg: var(--surface-card);
+  --ask-button-bg: var(--text-on-inverse);
+  --ask-button-fg: var(--surface-inverse);
+  --ask-suggest-border: var(--gray-500);
+  --eyechart-bg: var(--surface-card);
+  --eyechart-ink: var(--text-primary);
+  --eyechart-faint: var(--text-muted);
+  --startcard-bg: var(--surface-card);
+  --startcard-label: var(--text-muted);
+  --options-bg: var(--surface-card);
+  --options-preset: var(--text-primary);
+  --options-scope: var(--text-muted);
+  --options-note: var(--text-primary);
+  --toc-bg: var(--surface-card);
+  --toc-fg: var(--text-primary);
+  --toc-current-bg: var(--surface-quiet);
+  --toc-mark: var(--rule-strong);
+  --question-bg: var(--surface-card);
+  --question-fg: var(--text-primary);
+  --question-icon: var(--text-muted);
+  --prose-rule: var(--rule-default);
+  --prose-table-rule: var(--rule-quiet);
+  --prose-card-bg: var(--surface-card);
+  --prose-note: var(--text-muted);
+  --shot-border: var(--rule-default);
+  --shot-bar-bg: var(--surface-card);
+  --shot-dot: var(--rule-default);
+  --shot-bezel: var(--surface-inverse);
+  --shot-caption: var(--text-muted);
+  --kbd-bg: var(--surface-card);
+  --kbd-border: var(--rule-control);
+  --pickcard-bg: var(--surface-card);
+  --pickcard-border: var(--rule-default);
+  --pickcard-stat: var(--text-muted);
+  --picktest-bg: var(--surface-quiet);
+  --picktest-border: var(--rule-default);
+  --picktest-label: var(--text-muted);
+  --fieldgroup-rule: var(--rule-strong);
+  --fieldgroup-count: var(--text-muted);
+  --fieldgroup-item-rule: var(--rule-default);
+  --fieldgroup-desc: var(--text-muted);
+  --promo-bg: var(--surface-quiet);
+  --promo-border: var(--rule-default);
+  --promo-note: var(--text-muted);
+  --jump-bg: var(--surface-card);
+  --jump-border: var(--rule-strong);
+  --jump-hi-bg: var(--surface-quiet);
+  --jump-count: var(--text-muted);
+  --sources-rule: var(--rule-default);
+  --sources-fg: var(--text-muted);
+}
+:root {
+  --space-2: 2px; /* Badge and tag-pill vertical padding; hairline gaps. */
+  --space-4: 4px; /* Gap between dots in a dot row; tight stacks. */
+  --space-6: 6px; /* Small gaps inside compact controls. */
+  --space-8: 8px; /* Gap inside buttons; margin between meter rows. */
+  --space-10: 10px; /* Gap between a meter's label, bar and value. The most-used gap in the canvases. */
+  --space-12: 12px; /* Grid gap between cards; vertical padding of list rows. */
+  --space-14: 14px; /* Horizontal padding of chips and menu buttons. */
+  --space-16: 16px; /* Stat-card padding; default gap between blocks. */
+  --space-18: 18px; /* Card padding, vertical (cards are 18px 20px). */
+  --space-20: 20px; /* Card padding, horizontal; phone-menu row padding. */
+  --space-24: 24px; /* Horizontal padding of large buttons; phoropter housing padding. */
+  --space-32: 32px; /* Gap between a lead paragraph and what follows; column gap in three-column lists. */
+  --space-40: 40px; /* Gap between the two columns of a page banner; Rx slip horizontal padding. */
+  --space-48: 48px; /* Space above a section heading. */
+  --space-64: 64px; /* Gap between the two lenses; space at the foot of a page. */
+  --gutter: 50px; /* Page side padding from 601px up: the left and right edge of the page column, shared by the header, breadcrumb, section menu and every page (the Major guide frame, Dec 18). */
+  --gutter-phone: 16px; /* Page side padding at 600px and below. */
+  --radius-sm: 6px; /* Tiny marks: heatmap cells, checklist boxes. Canvas name: --r-sm. */
+  --radius-md: 12px; /* Buttons, cards, inputs, the toast. Canvas name: --r. */
+  --radius-lg: 16px; /* Large surfaces that hold cards: the Rx slip, banner images, sheet top corners. Canvas name: --r-lg. */
+  --radius-pill: 99px; /* Capsules: badges, chips, tag pills, meter and progress bars. A shape, not a step on the scale. */
+  --radius-circle: 50%; /* Discs: lenses, dots, the round carousel buttons. A shape, not a step on the scale. */
+  --border-hair: 1px; /* List dividers and the breadcrumb bar. */
+  --border-control: 1.5px; /* Chips, inputs and outlined cards. */
+  --border-strong: 2px; /* Buttons, selected chips and cards, dot outlines. */
+  --border-focus: 3px; /* Focus rings (4px on `surface-inverse`), the rule under a field heading, the current-page underline. */
+  --content-max: 1180px; /* Maximum width of page content. */
+  --page-max: 1280px; /* Width of the page frame: content-max plus a gutter on each side. Use the ct-page class rather than this value. */
+  --measure: 70ch; /* Maximum width of a body paragraph; a lead paragraph stops at 40ch. */
+  --tap-min: 44px; /* Smallest height and width of anything tappable. */
+  --control-lg: 52px; /* Height of primary and secondary buttons and of phone-menu rows. */
+  --control-sm: 40px; /* Height of chips. */
+  --header-height: 68px; /* Height of the global header on desktop. */
+  --bp-phone: 600px; /* At this width and below: phone layout, `gutter-phone`, the hamburger menu. */
+  --bp-narrow: 860px; /* At this width and below: two-column heroes and card grids stack or drop to two columns. */
+  --bp-wide: 1099px; /* At this width and below: the section rail on a major guide gives way to the section bar. */
+  --z-sticky: 5; /* The sticky breadcrumb on a major guide. */
+  --z-feedback-bar: 19; /* The fixed feedback bar at the foot of the page. */
+  --z-header: 20; /* The sticky global header. */
+  --z-menu: 25; /* Menus that drop from the header. */
+  --z-toast: 30; /* Toasts. */
+  --z-sheet: 31; /* The feedback sheet and other bottom sheets. */
+  --duration-fast: 150ms; /* State changes on a control: hover, press, selected, armed and current colours; chevrons turning; edge fades on scrolling rows; the lens hover lift. */
+  --duration-base: 250ms; /* Things appearing in place: menus, popovers, the jump list, disclosure content, toasts, the sheet scrim, the page cross-fade, and a progress bar moving. Also the toast and the feedback sheet leaving. */
+  --duration-slow: 350ms; /* Surfaces that travel a long way: the feedback sheet rising from the footer. Also chart marks sliding to new values when the data changes in place. */
+  --duration-draw: 500ms; /* One chart mark drawing in the first time its chart scrolls into view (a bar growing, a dot popping, a link tracing out). Also majors gliding to new places when the map of majors is centered somewhere else. */
+  --duration-stagger: 40ms; /* The gap between one chart mark and the next as a chart draws in, in reading order: row by row, test by test, around the ring. */
+  --duration-turn: 450ms; /* Marquee: a new major's lens turning in during the test, from -70 degrees and a blur to rest. */
+  --duration-focus: 600ms; /* Marquee: results coming into focus from a blur (the words in the gold rim, the interest-code letters rising in). */
+  --duration-sparkle: 700ms; /* Marquee: the gold sparkle on a streak of 3 or more, or a retirement. Plays once. */
+  --duration-pulse: 1400ms; /* One cycle of the opacity pulse on a waiting status line, such as an answer on its way. Loops. */
+  --duration-shimmer: 1600ms; /* One sweep of the shimmer across placeholder blocks while content loads. Loops. */
+  --duration-rim: 3500ms; /* One full turn of the Rx rim on the result summary. Loops; the only endless motion besides the loading pulse and shimmer. It starts once the words inside have come into focus. */
+  --ease-standard: cubic-bezier(.2, 0, 0, 1); /* Changes within the page: state colours, chevrons, bars and meters, the page cross-fade, the phone header sliding back. */
+  --ease-enter: cubic-bezier(.2, .8, .2, 1); /* Things arriving: menus, popovers, disclosure content, toasts, the feedback sheet. */
+  --ease-exit: cubic-bezier(.4, 0, 1, 1); /* Things leaving: a toast fading out, the feedback sheet sinking back into the footer. */
+  --ease-linear: linear; /* Loops only: the Rx rim. */
+  --font-display: "Zilla Slab", Georgia, serif;
+  --font-body: "Atkinson Hyperlegible", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  --font-mono: ui-monospace, "SF Mono", Menlo, Consolas, monospace;
+  --text-page-title: 700 3.7rem/1.02 var(--font-display); /* The h1 of every page. Fluid in the app: clamp(2.4rem, 6vw, 3.7rem); this token is the desktop maximum (59.2px), 38.4px is the phone floor. */
+  --text-chart-letter: 700 3rem/1 var(--font-display); /* Interest-code letters on results and the letters on the home eye chart. A toss-up letter takes `viz-context`. */
+  --text-section-title: 700 1.75rem/1.15 var(--font-display); /* h2: section heads inside a page and field heads on Browse majors. Replaces canvas sizes from 1.75rem to 1.875rem. */
+  --text-subhead: 700 1.375rem/1.15 var(--font-display); /* h3 and the lens A / B tags. Replaces canvas sizes from 22px to 24px. */
+  --text-card-title: 700 1.2rem/1.2 var(--font-display); /* Titles inside cards, lenses and list rows. Replaces canvas sizes from 18px to 1.2rem. */
+  --text-wordmark: 700 1.45rem/1.1 var(--font-display); /* The header wordmark only. 'EYE TEST' is set at 0.66em (never under 14px) with 0.18em tracking. */
+  --text-lead: 400 1.375rem/1.45 var(--font-body); /* One intro paragraph under a page title, 40ch wide at most. Replaces canvas sizes from 1.2rem to 1.45rem. */
+  --text-body: 400 17px/1.55 var(--font-body); /* Default reading text, 70ch wide at most. Bold (700) for row titles such as a major's name in a list. */
+  --text-label: 700 1rem/1.3 var(--font-body); /* Buttons, form labels and the current nav item. Nav items at rest are the same size at 400. */
+  --text-secondary: 400 0.95rem/1.4 var(--font-body); /* Supporting text: meter rows, chips, card paragraphs, breadcrumbs. Replaces canvas sizes from 0.92rem to 0.98rem. */
+  --text-small: 400 0.875rem/1.4 var(--font-body); /* Badges (at 700), tag pills, table heads and fine print. The smallest size in the system: 14px. */
+}
+.page-title {
+  font-family: var(--font-display);
+  font-size: 3.7rem;
+  line-height: 1.02;
+  font-weight: 700;
+  letter-spacing: 0;
+}
+.chart-letter {
+  font-family: var(--font-display);
+  font-size: 3rem;
+  line-height: 1;
+  font-weight: 700;
+  letter-spacing: 0;
+}
+.section-title {
+  font-family: var(--font-display);
+  font-size: 1.75rem;
+  line-height: 1.15;
+  font-weight: 700;
+  letter-spacing: 0;
+}
+.subhead {
+  font-family: var(--font-display);
+  font-size: 1.375rem;
+  line-height: 1.15;
+  font-weight: 700;
+  letter-spacing: 0;
+}
+.card-title {
+  font-family: var(--font-display);
+  font-size: 1.2rem;
+  line-height: 1.2;
+  font-weight: 700;
+  letter-spacing: 0;
+}
+.wordmark {
+  font-family: var(--font-display);
+  font-size: 1.45rem;
+  line-height: 1.1;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+}
+.lead {
+  font-family: var(--font-body);
+  font-size: 1.375rem;
+  line-height: 1.45;
+  font-weight: 400;
+  letter-spacing: 0;
+}
+.body {
+  font-family: var(--font-body);
+  font-size: 17px;
+  line-height: 1.55;
+  font-weight: 400;
+  letter-spacing: 0;
+}
+.label {
+  font-family: var(--font-body);
+  font-size: 1rem;
+  line-height: 1.3;
+  font-weight: 700;
+  letter-spacing: 0;
+}
+.secondary {
+  font-family: var(--font-body);
+  font-size: 0.95rem;
+  line-height: 1.4;
+  font-weight: 400;
+  letter-spacing: 0;
+}
+.small {
+  font-family: var(--font-body);
+  font-size: 0.875rem;
+  line-height: 1.4;
+  font-weight: 400;
+  letter-spacing: 0;
+}

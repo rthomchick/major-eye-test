@@ -1,0 +1,138 @@
+{
+  "tabTitle": "Major Eye Test | Explore college majors",
+  "linkPreview": {
+    "title": "Major Eye Test",
+    "description": "Pick between two college majors at a time, then see what your picks point to. About 3 minutes, no sign-up."
+  },
+  "text": [
+    {
+      "id": "chart",
+      "kind": "label",
+      "text": "MAJOR / EYE TEST / WHICH COLLEGE MAJOR / LOOKS MORE INTERESTING TO YOU / A OR B",
+      "when": "Always"
+    },
+    {
+      "id": "intro",
+      "kind": "message",
+      "text": "Two majors at a time. Pick the one that looks more interesting. Your pick stays and the other one changes. Go with your gut; there are no wrong answers.",
+      "when": "Always"
+    },
+    {
+      "id": "chartLabel",
+      "kind": "screen-reader",
+      "text": "Major Eye Test: which college major looks more interesting to you, A or B?",
+      "when": "Screen readers"
+    },
+    {
+      "id": "yourTest",
+      "kind": "label",
+      "text": "Your test",
+      "when": "First visit, counselor link or changed setup"
+    },
+    {
+      "id": "sameAsLast",
+      "kind": "label",
+      "text": "Same as last time",
+      "when": "Saved test, setup unchanged"
+    },
+    {
+      "id": "summaryAll",
+      "kind": "built-sentence",
+      "text": "{number} rounds, all {total} majors",
+      "when": "All fields"
+    },
+    {
+      "id": "summaryAllOpen",
+      "kind": "built-sentence",
+      "text": "Until you’re done, all {total} majors",
+      "when": "All fields, no set rounds"
+    },
+    {
+      "id": "summaryFields",
+      "kind": "built-sentence",
+      "text": "{number} rounds, {fields} ({majors})",
+      "when": "Some fields"
+    },
+    {
+      "id": "summaryFieldsOpen",
+      "kind": "built-sentence",
+      "text": "Until you’re done, {fields} ({majors})",
+      "when": "Some fields, no set rounds"
+    },
+    {
+      "id": "untilDone",
+      "kind": "label",
+      "text": "Until done",
+      "when": "Rounds button"
+    },
+    {
+      "id": "included",
+      "kind": "built-sentence",
+      "text": "Includes {number} of {total} majors.",
+      "when": "A field is on",
+      "one": "Includes 1 of {total} majors."
+    },
+    {
+      "id": "unseen",
+      "kind": "built-sentence",
+      "text": "{number} you haven’t seen yet.",
+      "when": "Has a saved test",
+      "one": "1 you haven’t seen yet."
+    },
+    {
+      "id": "seenAll",
+      "kind": "message",
+      "text": "You’ve seen them all.",
+      "when": "None are new"
+    },
+    {
+      "id": "addField",
+      "kind": "message",
+      "text": "Add a field to see more new majors.",
+      "when": "Fewer than 18 are new, and a field is off"
+    },
+    {
+      "id": "noFields",
+      "kind": "message",
+      "text": "Pick at least one field.",
+      "when": "No fields on"
+    },
+    {
+      "id": "start",
+      "kind": "label",
+      "text": "Start the test",
+      "when": "Always"
+    },
+    {
+      "id": "time",
+      "kind": "built-sentence",
+      "text": "About {number} minutes.",
+      "when": "Set rounds",
+      "one": "About 1 minute."
+    },
+    {
+      "id": "noTime",
+      "kind": "message",
+      "text": "Stop whenever you like.",
+      "when": "Until done"
+    },
+    {
+      "id": "saved",
+      "kind": "message",
+      "text": "Saved only in this browser.",
+      "when": "Always"
+    },
+    {
+      "id": "canceled",
+      "kind": "message",
+      "text": "Test canceled. Nothing was saved.",
+      "when": "After canceling with picks"
+    },
+    {
+      "id": "deleted",
+      "kind": "message",
+      "text": "All your tests are deleted, and setup is back to the defaults.",
+      "when": "After deleting all tests"
+    }
+  ]
+}

@@ -1,0 +1,264 @@
+[
+  {
+    "id": "animal-behavior",
+    "name": "Animal Behavior",
+    "nameInSentence": "animal behavior",
+    "field": "SCI",
+    "interestTypes": [
+      "R",
+      "I"
+    ],
+    "mathLevel": 2,
+    "testDescription": "Finding out why creatures hunt, hide and play",
+    "longerDescription": "Watch animals in the wild and in labs to learn why birds sing or wolves form packs.",
+    "federalCodes": {
+      "codes2020": [
+        "99.0000"
+      ],
+      "codes2010": "none"
+    },
+    "outcomeGroups": {
+      "collegeScorecard": "none",
+      "newYorkFed": "none"
+    },
+    "inTheTest": true
+  },
+  {
+    "id": "geology",
+    "name": "Geology",
+    "nameInSentence": "geology",
+    "field": "SCI",
+    "interestTypes": [
+      "I",
+      "R"
+    ],
+    "mathLevel": 2,
+    "testDescription": "Reading Earth’s history in its rocks",
+    "longerDescription": "Study rocks, volcanoes and earthquakes to find water, metals and safe building sites.",
+    "federalCodes": {
+      "codes2020": [
+        "99.0012"
+      ],
+      "codes2010": "none"
+    },
+    "outcomeGroups": {
+      "collegeScorecard": "scorecard-geological-sciences",
+      "newYorkFed": "nyfed-earth-sciences"
+    },
+    "inTheTest": true
+  },
+  {
+    "id": "hydrology",
+    "name": "Hydrology",
+    "nameInSentence": "hydrology",
+    "field": "SCI",
+    "interestTypes": [
+      "R",
+      "I"
+    ],
+    "mathLevel": 2,
+    "testDescription": "Tracking water through rivers, soil and rock",
+    "longerDescription": "Measure rivers and groundwater to predict floods and protect drinking water.",
+    "federalCodes": {
+      "codes2020": [
+        "99.0014"
+      ],
+      "codes2010": "none"
+    },
+    "outcomeGroups": {
+      "collegeScorecard": "none",
+      "newYorkFed": "none"
+    },
+    "inTheTest": true
+  },
+  {
+    "id": "microbiology",
+    "name": "Microbiology",
+    "nameInSentence": "microbiology",
+    "field": "SCI",
+    "interestTypes": [
+      "R",
+      "I"
+    ],
+    "mathLevel": 2,
+    "testDescription": "Growing and testing bacteria, viruses and fungi",
+    "longerDescription": "Learn how some germs cause disease and how others help make yogurt and antibiotics.",
+    "federalCodes": {
+      "codes2020": [
+        "99.0016"
+      ],
+      "codes2010": "none"
+    },
+    "outcomeGroups": {
+      "collegeScorecard": "none",
+      "newYorkFed": "none"
+    },
+    "inTheTest": true
+  },
+  {
+    "id": "horticulture",
+    "name": "Horticulture",
+    "nameInSentence": "horticulture",
+    "field": "AGR",
+    "interestTypes": [
+      "R",
+      "I"
+    ],
+    "mathLevel": 2,
+    "testDescription": "Growing fruits, flowers and garden plants",
+    "longerDescription": "Grow plants in greenhouses, orchards and gardens, and learn to fight pests.",
+    "federalCodes": {
+      "codes2020": [
+        "99.0043"
+      ],
+      "codes2010": "none"
+    },
+    "outcomeGroups": {
+      "collegeScorecard": "none",
+      "newYorkFed": "none"
+    },
+    "inTheTest": true
+  },
+  {
+    "id": "studio-art",
+    "name": "Studio Art",
+    "nameInSentence": "studio art",
+    "field": "ARTS",
+    "interestTypes": [
+      "R",
+      "I"
+    ],
+    "mathLevel": 2,
+    "testDescription": "Painting, drawing and sculpting your own work",
+    "longerDescription": "Try many materials, from clay to oil paint, and talk about your work with others.",
+    "federalCodes": {
+      "codes2020": [
+        "99.0087"
+      ],
+      "codes2010": "none"
+    },
+    "outcomeGroups": {
+      "collegeScorecard": "none",
+      "newYorkFed": "none"
+    },
+    "inTheTest": true
+  },
+  {
+    "id": "music-education",
+    "name": "Music Education",
+    "nameInSentence": "music education",
+    "field": "EDU",
+    "interestTypes": [
+      "R",
+      "I"
+    ],
+    "mathLevel": 2,
+    "testDescription": "Leading student bands, choirs and lessons",
+    "longerDescription": "Learn to play several instruments, conduct a group and plan lessons.",
+    "federalCodes": {
+      "codes2020": [
+        "99.0134"
+      ],
+      "codes2010": "none"
+    },
+    "outcomeGroups": {
+      "collegeScorecard": "none",
+      "newYorkFed": "none"
+    },
+    "inTheTest": true
+  },
+  {
+    "id": "industrial-and-systems-engineering",
+    "name": "Industrial & Systems Engineering",
+    "nameInSentence": "industrial & systems engineering",
+    "field": "ENG",
+    "interestTypes": [
+      "R",
+      "I"
+    ],
+    "mathLevel": 2,
+    "testDescription": "Making factories and hospitals run smoothly",
+    "longerDescription": "Time each step, study the data and redesign the work to cut waste and mistakes.",
+    "federalCodes": {
+      "codes2020": [
+        "99.0161"
+      ],
+      "codes2010": "none"
+    },
+    "outcomeGroups": {
+      "collegeScorecard": "none",
+      "newYorkFed": "none"
+    },
+    "inTheTest": true
+  },
+  {
+    "id": "mechanical-engineering",
+    "name": "Mechanical Engineering",
+    "nameInSentence": "mechanical engineering",
+    "field": "ENG",
+    "interestTypes": [
+      "R",
+      "I"
+    ],
+    "mathLevel": 2,
+    "testDescription": "Designing engines, robots and other machines",
+    "longerDescription": "Use physics and computer models to design moving parts, then build and test them.",
+    "federalCodes": {
+      "codes2020": [
+        "99.0164"
+      ],
+      "codes2010": "none"
+    },
+    "outcomeGroups": {
+      "collegeScorecard": "none",
+      "newYorkFed": "none"
+    },
+    "inTheTest": true
+  },
+  {
+    "id": "motorsport-engineering",
+    "name": "Motorsport Engineering",
+    "nameInSentence": "motorsport engineering",
+    "field": "ENG",
+    "interestTypes": [
+      "R",
+      "I"
+    ],
+    "mathLevel": 2,
+    "testDescription": "Making race cars faster and safer",
+    "longerDescription": "Build and tune a car with a team, using track data to find lost seconds.",
+    "federalCodes": "none",
+    "outcomeGroups": {
+      "collegeScorecard": "none",
+      "newYorkFed": "none"
+    },
+    "inTheTest": true,
+    "usuallyOfferedWithin": [
+      "mechanical-engineering"
+    ]
+  },
+  {
+    "id": "italian",
+    "name": "Italian",
+    "nameInSentence": "Italian",
+    "field": "HUM",
+    "interestTypes": [
+      "R",
+      "I"
+    ],
+    "mathLevel": 2,
+    "testDescription": "Learning the language of Rome, Dante and opera",
+    "longerDescription": "Practice speaking and writing, and study Italy’s art, films, food and history.",
+    "federalCodes": {
+      "codes2020": [
+        "99.0224"
+      ],
+      "codes2010": "none"
+    },
+    "outcomeGroups": {
+      "collegeScorecard": "none",
+      "newYorkFed": "none"
+    },
+    "inTheTest": true
+  }
+]

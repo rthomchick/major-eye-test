@@ -1,0 +1,28 @@
+<!-- @dsCard group="Home" height=580 subtitle="Rounds, fields and descriptions, under Adjust" -->
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:ital,wght@0,400;0,700;1,400&amp;family=Zilla+Slab:wght@500;600;700&amp;display=swap" rel="stylesheet">
+<style>body{margin:0;font-family:var(--font-body);background:var(--surface-page);color:var(--text-primary);font-size:17px;line-height:1.5}.stage{padding:20px 24px;display:flex;flex-direction:column;gap:18px}.cap{font-size:13px;line-height:1.4;color:var(--text-soft);margin:0 0 6px}</style>
+</head>
+<body>
+<div id="root"></div>
+<script>
+const h = React.createElement, C = window.Carotte, { useState } = React;
+const cap = (t) => h('p', { className: 'cap' }, t);
+const FIELDS = [['SCI', 'Natural Sciences', 28, 1], ['CMP', 'Math, Data & Computing', 20, 1], ['ENG', 'Engineering & Technology', 30, 1], ['HLTH', 'Health & Medicine', 31, 1], ['BUS', 'Business & Management', 28, 0], ['SOC', 'Social Sciences', 25, 0], ['HUM', 'Humanities & Languages', 39, 0], ['ARTS', 'Arts, Design & Media', 36, 0], ['EDU', 'Education & Public Service', 20, 0], ['AGR', 'Agriculture & Environment', 27, 1]];
+const STEM = ['SCI', 'CMP', 'ENG', 'HLTH', 'AGR'];
+function App() {
+  const [rounds, setRounds] = useState(25), [on, setOn] = useState(Object.fromEntries(FIELDS.map(([id, , , o]) => [id, !!o]))), [desc, setDesc] = useState(true);
+  const fields = FIELDS.map(([id, label, count]) => ({ id, label, count, on: on[id] }));
+  const total = fields.filter((f) => f.on).reduce((n, f) => n + f.count, 0);
+  const preset = (k) => setOn(Object.fromEntries(FIELDS.map(([id]) => [id, k === 'all' || (k === 'stem') === STEM.includes(id)])));
+  return h('div', { className: 'stage', style: { maxWidth: 600 } }, h(C.TestOptions, {
+    rounds, onRounds: setRounds, fields, onField: (id) => setOn({ ...on, [id]: !on[id] }), onPreset: preset,
+    scope: total ? `Includes ${total} of 284 majors.` : 'Pick at least one field.', showDescriptions: desc, onShowDescriptions: setDesc }));
+}
+ReactDOM.createRoot(document.getElementById('root')).render(h(App));
+</script>
+</body>
+</html>

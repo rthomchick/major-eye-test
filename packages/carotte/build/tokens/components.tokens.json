@@ -1,0 +1,1235 @@
+{
+  "button": {
+    "$type": "color",
+    "primary-bg": {
+      "$value": "{action.primary}",
+      "$description": "Primary button fill."
+    },
+    "primary-bg-hover": {
+      "$value": "{action.primary-hover}",
+      "$description": "Primary button fill on hover."
+    },
+    "primary-bg-pressed": {
+      "$value": "{action.primary-pressed}",
+      "$description": "Primary button fill while pressed."
+    },
+    "primary-fg": {
+      "$value": "{on.action-primary}",
+      "$description": "Primary button label and icon."
+    },
+    "secondary-bg": {
+      "$value": "{action.secondary}",
+      "$description": "Secondary button fill."
+    },
+    "secondary-bg-hover": {
+      "$value": "{action.secondary-hover}",
+      "$description": "Secondary button fill on hover."
+    },
+    "secondary-fg": {
+      "$value": "{on.action-secondary}",
+      "$description": "Secondary button label."
+    },
+    "secondary-border": {
+      "$value": "{rule.strong}",
+      "$description": "Secondary button 2px border."
+    },
+    "text-fg": {
+      "$value": "{text.muted}",
+      "$description": "Text button label, underlined."
+    },
+    "text-fg-hover": {
+      "$value": "{text.primary}",
+      "$description": "Text button label on hover."
+    },
+    "disabled-bg": {
+      "$value": "{action.primary-disabled}",
+      "$description": "Disabled primary button fill."
+    },
+    "disabled-fg": {
+      "$value": "{on.action-disabled}",
+      "$description": "Disabled button label."
+    }
+  },
+  "chip": {
+    "$type": "color",
+    "bg": {
+      "$value": "{surface.card}",
+      "$description": "Chip fill."
+    },
+    "fg": {
+      "$value": "{text.primary}",
+      "$description": "Chip label."
+    },
+    "border": {
+      "$value": "{rule.control}",
+      "$description": "Chip 1.5px border."
+    },
+    "border-hover": {
+      "$value": "{rule.strong}",
+      "$description": "Chip border on hover."
+    },
+    "selected-bg": {
+      "$value": "{action.primary}",
+      "$description": "Selected chip and selected scale step fill."
+    },
+    "selected-fg": {
+      "$value": "{on.action-primary}",
+      "$description": "Selected chip label."
+    }
+  },
+  "segment": {
+    "$type": "color",
+    "border": {
+      "$value": "{rule.strong}",
+      "$description": "Segmented control 2px outline and dividers."
+    },
+    "fg": {
+      "$value": "{text.primary}",
+      "$description": "Unselected segment label."
+    },
+    "selected-bg": {
+      "$value": "{action.primary}",
+      "$description": "Selected segment fill."
+    },
+    "selected-fg": {
+      "$value": "{on.action-primary}",
+      "$description": "Selected segment label."
+    },
+    "quiet-bg": {
+      "$value": "{surface.track}",
+      "$description": "Track of the quiet segmented control."
+    },
+    "quiet-selected-bg": {
+      "$value": "{surface.card}",
+      "$description": "Chosen segment of the quiet segmented control."
+    }
+  },
+  "field": {
+    "$type": "color",
+    "bg": {
+      "$value": "{surface.card}",
+      "$description": "Text field, text area and select fill."
+    },
+    "fg": {
+      "$value": "{text.primary}",
+      "$description": "Typed text."
+    },
+    "placeholder": {
+      "$value": "{text.soft}",
+      "$description": "Placeholder text."
+    },
+    "hint": {
+      "$value": "{text.soft}",
+      "$description": "Hint under a field."
+    },
+    "border": {
+      "$value": "{rule.control}",
+      "$description": "1.5px border of text fields and text areas."
+    },
+    "border-strong": {
+      "$value": "{rule.strong}",
+      "$description": "2px border of search fields and selects."
+    },
+    "border-focus": {
+      "$value": "{focus.ring}",
+      "$description": "Field border while focused, under the focus ring."
+    },
+    "border-error": {
+      "$value": "{feedback.error}",
+      "$description": "Field border when its answer has an error."
+    }
+  },
+  "checkbox": {
+    "$type": "color",
+    "accent": {
+      "$value": "{action.primary}",
+      "$description": "Checked fill of checkboxes."
+    }
+  },
+  "iconbtn": {
+    "$type": "color",
+    "fg": {
+      "$value": "{text.primary}",
+      "$description": "Icon button glyph."
+    },
+    "bg-hover": {
+      "$value": "{surface.quiet}",
+      "$description": "Icon button fill on hover."
+    }
+  },
+  "header": {
+    "$type": "color",
+    "bg": {
+      "$value": "{surface.card}",
+      "$description": "Global header bar and phone menu panel."
+    },
+    "fg": {
+      "$value": "{text.primary}",
+      "$description": "Wordmark and nav links."
+    },
+    "mark": {
+      "$value": "{rule.strong}",
+      "$description": "3px bar under the current page link (4px at the left of a phone menu row)."
+    },
+    "divider": {
+      "$value": "{rule.quiet}",
+      "$description": "Dividers between phone menu rows."
+    },
+    "button-bg-open": {
+      "$value": "{surface.quiet}",
+      "$description": "Fill of the phone Menu button while the menu is open."
+    }
+  },
+  "crumb": {
+    "$type": "color",
+    "bg": {
+      "$value": "{surface.card}",
+      "$description": "Breadcrumb bar."
+    },
+    "border": {
+      "$value": "{rule.default}",
+      "$description": "Breadcrumb top and bottom border."
+    },
+    "link": {
+      "$value": "{text.muted}",
+      "$description": "Breadcrumb links."
+    },
+    "separator": {
+      "$value": "{text.soft}",
+      "$description": "The slashes between breadcrumb items."
+    },
+    "current": {
+      "$value": "{text.primary}",
+      "$description": "The current page in the breadcrumb."
+    }
+  },
+  "sectionnav": {
+    "$type": "color",
+    "bg": {
+      "$value": "{surface.card}",
+      "$description": "Section menu bar on a major guide."
+    },
+    "border": {
+      "$value": "{rule.default}",
+      "$description": "Section menu top and bottom border."
+    },
+    "fg": {
+      "$value": "{text.primary}",
+      "$description": "Section links."
+    },
+    "mark": {
+      "$value": "{rule.strong}",
+      "$description": "3px bar under the current section."
+    }
+  },
+  "feedbackbar": {
+    "$type": "color",
+    "bg": {
+      "$value": "{surface.card}",
+      "$description": "The pinned feedback bar and the sheet it opens."
+    },
+    "soft": {
+      "$value": "{text.muted}",
+      "$description": "The second sentence of the feedback bar."
+    }
+  },
+  "toast": {
+    "$type": "color",
+    "bg": {
+      "$value": "{action.primary-pressed}",
+      "$description": "Toast fill."
+    },
+    "fg": {
+      "$value": "{on.action-primary}",
+      "$description": "Toast text and icon."
+    }
+  },
+  "confirm": {
+    "$type": "color",
+    "armed-fg": {
+      "$value": "{feedback.error}",
+      "$description": "A destructive confirm after the first press: label and icon."
+    }
+  },
+  "sheet": {
+    "$type": "color",
+    "bg": {
+      "$value": "{surface.card}",
+      "$description": "The feedback sheet."
+    },
+    "rule": {
+      "$value": "{rule.default}",
+      "$description": "Rules under the sheet header and above its footer."
+    },
+    "scrim": {
+      "$value": "#14161880",
+      "$description": "Scrim behind the open feedback sheet: 50% gunmetal."
+    }
+  },
+  "lens": {
+    "$type": "color",
+    "ring-a": {
+      "$value": "{lens.a}",
+      "$description": "Ring and tag of lens A."
+    },
+    "ring-b": {
+      "$value": "{lens.b}",
+      "$description": "Ring and tag of lens B."
+    },
+    "glass": {
+      "$value": "{lens.face}",
+      "$description": "Face of each lens."
+    },
+    "body": {
+      "$value": "{lens.housing}",
+      "$description": "Phoropter housing."
+    },
+    "focus": {
+      "$value": "{focus.ring-inverse}",
+      "$description": "Focus ring of a lens, drawn on the housing."
+    },
+    "kept-bg": {
+      "$value": "{gray.100}",
+      "$description": "The “Beat N majors in a row” pill inside a lens. Points at the palette because the lens face is white in every theme."
+    }
+  },
+  "progress": {
+    "$type": "color",
+    "track": {
+      "$value": "{surface.track}",
+      "$description": "Empty part of the round progress bar."
+    },
+    "fill": {
+      "$value": "{viz.ink}",
+      "$description": "Filled part of the round progress bar."
+    }
+  },
+  "badge": {
+    "$type": "color",
+    "solid-bg": {
+      "$value": "{action.primary}",
+      "$description": "Solid badge fill: Stable, Latest."
+    },
+    "solid-fg": {
+      "$value": "{on.action-primary}",
+      "$description": "Solid badge text."
+    },
+    "you-bg": {
+      "$value": "{highlight.tint}",
+      "$description": "The “you” badge fill."
+    },
+    "you-fg": {
+      "$value": "{on.highlight-tint}",
+      "$description": "The “you” badge text."
+    },
+    "you-border": {
+      "$value": "{highlight.fill}",
+      "$description": "The “you” badge 1px border."
+    },
+    "outline-border": {
+      "$value": "{rule.strong}",
+      "$description": "Outlined badge border: Commonly: Direct admission."
+    },
+    "outline-fg": {
+      "$value": "{text.primary}",
+      "$description": "Outlined badge text."
+    }
+  },
+  "popover": {
+    "$type": "color",
+    "bg": {
+      "$value": "{surface.card}",
+      "$description": "InfoTip note."
+    },
+    "border": {
+      "$value": "{rule.default}",
+      "$description": "InfoTip note border."
+    }
+  },
+  "rx": {
+    "$type": "color",
+    "card-bg": {
+      "$value": "{surface.card}",
+      "$description": "The results card."
+    },
+    "card-rule": {
+      "$value": "{rule.strong}",
+      "$description": "3px rule under the Rx header and 2px rules above results sections."
+    },
+    "meta-fg": {
+      "$value": "{text.muted}",
+      "$description": "Date and counts at the right of the Rx header."
+    }
+  },
+  "rxsum": {
+    "$type": "color",
+    "bg": {
+      "$value": "{surface.card}",
+      "$description": "Inside of the Rx summary."
+    },
+    "rim-1": {
+      "$value": "{rx.rim-1}",
+      "$description": "Rx summary rim, light stop."
+    },
+    "rim-2": {
+      "$value": "{rx.rim-2}",
+      "$description": "Rx summary rim, middle stop."
+    },
+    "rim-3": {
+      "$value": "{rx.rim-3}",
+      "$description": "Rx summary rim, dark stop."
+    }
+  },
+  "icode": {
+    "$type": "color",
+    "letter": {
+      "$value": "{text.primary}",
+      "$description": "Interest code letters."
+    },
+    "tossup": {
+      "$value": "{text.disabled}",
+      "$description": "A letter that is a toss-up. Always paired with “(toss-up)”."
+    }
+  },
+  "focus": {
+    "$type": "color",
+    "bg": {
+      "$value": "{surface.quiet}",
+      "$description": "Focus meter panel."
+    },
+    "on": {
+      "$value": "{rule.strong}",
+      "$description": "Outline around the current focus step."
+    }
+  },
+  "lean": {
+    "$type": "color",
+    "track": {
+      "$value": "{viz.track}",
+      "$description": "Lean meter track."
+    },
+    "top": {
+      "$value": "{viz.ink}",
+      "$description": "Lean meter fill for the top types."
+    },
+    "rest": {
+      "$value": "{rule.control}",
+      "$description": "Lean meter fill for the other types."
+    },
+    "neutral": {
+      "$value": "{text.soft}",
+      "$description": "The neutral middle line of the lean meters."
+    }
+  },
+  "codestrip": {
+    "$type": "color",
+    "bg": {
+      "$value": "{surface.quiet}",
+      "$description": "A test in the code strip."
+    },
+    "latest-bg": {
+      "$value": "{action.primary}",
+      "$description": "The latest test in the code strip."
+    },
+    "latest-fg": {
+      "$value": "{on.action-primary}",
+      "$description": "Text of the latest test in the code strip."
+    }
+  },
+  "picks": {
+    "$type": "color",
+    "rule": {
+      "$value": "{rule.quiet}",
+      "$description": "Rules between pick rows."
+    },
+    "rank": {
+      "$value": "{text.soft}",
+      "$description": "Rank numbers of the top majors."
+    }
+  },
+  "majorlink": {
+    "$type": "color",
+    "underline": {
+      "$value": "{rule.default}",
+      "$description": "2px underline of a major name in a list."
+    },
+    "underline-hover": {
+      "$value": "{rule.strong}",
+      "$description": "The underline on hover."
+    }
+  },
+  "dots": {
+    "$type": "color",
+    "on": {
+      "$value": "{viz.ink}",
+      "$description": "A field dot the student picked."
+    },
+    "off": {
+      "$value": "{viz.context}",
+      "$description": "Ring of a field dot that showed up but wasn’t picked."
+    }
+  },
+  "fdots": {
+    "$type": "color",
+    "track": {
+      "$value": "{surface.card}",
+      "$description": "Inside of the field bar used past 12 dots."
+    }
+  },
+  "guidecard": {
+    "$type": "color",
+    "bg": {
+      "$value": "{surface.card}",
+      "$description": "Guide link card."
+    },
+    "bg-hover": {
+      "$value": "{surface.quiet}",
+      "$description": "Guide link card on hover."
+    },
+    "border": {
+      "$value": "{rule.strong}",
+      "$description": "Guide link card 2px border."
+    }
+  },
+  "testcard": {
+    "$type": "color",
+    "bg": {
+      "$value": "{surface.card}",
+      "$description": "A test card in Recent tests."
+    },
+    "border": {
+      "$value": "{rule.default}",
+      "$description": "Test card 1px border."
+    },
+    "rule": {
+      "$value": "{rule.quiet}",
+      "$description": "Rule above View results."
+    }
+  },
+  "heat": {
+    "$type": "color",
+    "1": {
+      "$value": "{viz.seq-3}",
+      "$description": "Heatmap bin 1 of 5 (picked least). Five bins since Dec 17; the two lightest sequential steps are left out."
+    },
+    "2": {
+      "$value": "{viz.seq-4}",
+      "$description": "Heatmap bin 2."
+    },
+    "3": {
+      "$value": "{viz.seq-5}",
+      "$description": "Heatmap bin 3."
+    },
+    "4": {
+      "$value": "{viz.seq-6}",
+      "$description": "Heatmap bin 4."
+    },
+    "5": {
+      "$value": "{viz.seq-7}",
+      "$description": "Heatmap bin 5 (picked most)."
+    },
+    "tip-bg": {
+      "$value": "{text.primary}",
+      "$description": "Heatmap cell tooltip background (inverse)."
+    },
+    "tip-fg": {
+      "$value": "{surface.card}",
+      "$description": "Heatmap cell tooltip text."
+    },
+    "empty": {
+      "$value": "{rule.default}",
+      "$description": "Dashed box: the field didn’t come up."
+    }
+  },
+  "handout": {
+    "$type": "color",
+    "bg": {
+      "$value": "{surface.quiet}",
+      "$description": "Counselor handout at the foot of a results card."
+    },
+    "line": {
+      "$value": "{rule.strong}",
+      "$description": "Signature and date lines."
+    }
+  },
+  "unlock": {
+    "$type": "color",
+    "bg": {
+      "$value": "{surface.quiet}",
+      "$description": "Unlock combined results band."
+    },
+    "border": {
+      "$value": "{rule.default}",
+      "$description": "Unlock band top and bottom border."
+    }
+  },
+  "unlocknote": {
+    "$type": "color",
+    "bg": {
+      "$value": "{highlight.tint}",
+      "$description": "Combined results unlocked: the note on Test result after the third test."
+    },
+    "fg": {
+      "$value": "{on.highlight-tint}",
+      "$description": "Combined results unlocked: the note's text."
+    },
+    "border": {
+      "$value": "{highlight.fill}",
+      "$description": "Combined results unlocked: the note's 1px border."
+    },
+    "mark": {
+      "$value": "{highlight.line}",
+      "$description": "Combined results unlocked: the glint beside the heading."
+    }
+  },
+  "banner": {
+    "$type": "color",
+    "stat-bg": {
+      "$value": "{surface.card}",
+      "$description": "Figure tiles in the major banner."
+    },
+    "photo-bg": {
+      "$value": "{surface.track}",
+      "$description": "Major photo, while it loads."
+    },
+    "photo-edge": {
+      "$value": "{rule.accent}",
+      "$description": "The 6px gold edge under the major photo."
+    },
+    "credit": {
+      "$value": "{text.soft}",
+      "$description": "Photo credit."
+    }
+  },
+  "quote": {
+    "$type": "color",
+    "rule": {
+      "$value": "{rule.accent}",
+      "$description": "Rule at the left of a pull quote."
+    }
+  },
+  "video": {
+    "$type": "color",
+    "bg": {
+      "$value": "{surface.inverse}",
+      "$description": "Video frame."
+    },
+    "fg": {
+      "$value": "{text.on-inverse}",
+      "$description": "Video controls."
+    },
+    "play-bg": {
+      "$value": "{lens.face}",
+      "$description": "Play button."
+    },
+    "play-fg": {
+      "$value": "{surface.inverse}",
+      "$description": "Play glyph."
+    }
+  },
+  "tag": {
+    "$type": "color",
+    "bg": {
+      "$value": "{surface.page}",
+      "$description": "A tag in a tag card."
+    },
+    "fg": {
+      "$value": "{text.primary}",
+      "$description": "Tag text."
+    }
+  },
+  "spectrum": {
+    "$type": "color",
+    "line": {
+      "$value": "{rule.default}",
+      "$description": "Spectrum baseline."
+    },
+    "tick": {
+      "$value": "{viz.axis}",
+      "$description": "Spectrum quarter ticks."
+    },
+    "marker": {
+      "$value": "{viz.ink}",
+      "$description": "Where the major sits on a spectrum."
+    }
+  },
+  "day": {
+    "$type": "color",
+    "line": {
+      "$value": "{rule.default}",
+      "$description": "The line down a day timeline."
+    },
+    "dot": {
+      "$value": "{viz.ink}",
+      "$description": "Ring of each time on a day timeline."
+    },
+    "dot-fill": {
+      "$value": "{surface.card}",
+      "$description": "Inside of each ring."
+    }
+  },
+  "fitbar": {
+    "$type": "color",
+    "track": {
+      "$value": "{viz.track}",
+      "$description": "Fit bar track."
+    },
+    "fill": {
+      "$value": "{viz.ink}",
+      "$description": "Fit bar fill."
+    }
+  },
+  "imap": {
+    "$type": "color",
+    "housing": {
+      "$value": "{lens.housing}",
+      "$description": "The dark housing around the interest map."
+    },
+    "rim": {
+      "$value": "{viz.ink}",
+      "$description": "The navy ring inside the housing."
+    },
+    "glass": {
+      "$value": "{surface.card}",
+      "$description": "Interest map glass, center."
+    },
+    "glass-edge": {
+      "$value": "{surface.selected}",
+      "$description": "Interest map glass, edge."
+    },
+    "grid": {
+      "$value": "{viz.grid}",
+      "$description": "Rings and spokes of the interest map."
+    },
+    "major": {
+      "$value": "{viz.ink}",
+      "$description": "The major’s shape."
+    },
+    "you": {
+      "$value": "{highlight.line}",
+      "$description": "Your shape: dashed."
+    },
+    "letter": {
+      "$value": "{text.primary}",
+      "$description": "Type letters; also the disc behind your letters."
+    },
+    "disc-fg": {
+      "$value": "{surface.card}",
+      "$description": "A letter on its disc."
+    }
+  },
+  "fitlist": {
+    "$type": "color",
+    "love-bg": {
+      "$value": "{action.primary}",
+      "$description": "Check disc in “You’ll probably love it if…”."
+    },
+    "love-fg": {
+      "$value": "{on.action-primary}",
+      "$description": "Check mark."
+    },
+    "twice-ring": {
+      "$value": "{rule.strong}",
+      "$description": "Ring and ! in “Think twice if…”."
+    },
+    "rule": {
+      "$value": "{rule.quiet}",
+      "$description": "Rules between list items."
+    }
+  },
+  "figures": {
+    "$type": "color",
+    "bg": {
+      "$value": "{surface.card}",
+      "$description": "Key figures panel."
+    },
+    "rule": {
+      "$value": "{rule.quiet}",
+      "$description": "Dividers in the key figures panel."
+    }
+  },
+  "cite": {
+    "$type": "color",
+    "fg": {
+      "$value": "{text.soft}",
+      "$description": "Source markers, [5]."
+    }
+  },
+  "tab": {
+    "$type": "color",
+    "fg": {
+      "$value": "{text.muted}",
+      "$description": "A tab."
+    },
+    "fg-current": {
+      "$value": "{text.primary}",
+      "$description": "The current tab."
+    },
+    "mark": {
+      "$value": "{rule.strong}",
+      "$description": "3px bar under the current tab."
+    },
+    "rule": {
+      "$value": "{rule.default}",
+      "$description": "Rule under the tab row."
+    }
+  },
+  "salary": {
+    "$type": "color",
+    "track": {
+      "$value": "{viz.track}",
+      "$description": "Salary bar track."
+    },
+    "range": {
+      "$value": "{viz.cat-1}",
+      "$description": "Middle 80% of earners."
+    },
+    "median": {
+      "$value": "{text.primary}",
+      "$description": "Median mark, in the text ink so it stands out on the range in every theme."
+    },
+    "all": {
+      "$value": "{viz.context}",
+      "$description": "Dashed line: all U.S. jobs."
+    }
+  },
+  "hires": {
+    "$type": "color",
+    "bar": {
+      "$value": "{viz.cat-1}",
+      "$description": "Who hires bars: the share each employer type hires, the same navy as the salary range."
+    }
+  },
+  "meter4": {
+    "$type": "color",
+    "on": {
+      "$value": "{viz.ink}",
+      "$description": "A filled square of the AI exposure meter."
+    },
+    "off": {
+      "$value": "{viz.track}",
+      "$description": "An empty square."
+    },
+    "edge": {
+      "$value": "{rule.control}",
+      "$description": "Edge of an empty square."
+    }
+  },
+  "path": {
+    "$type": "color",
+    "line": {
+      "$value": "{viz.seq-3}",
+      "$description": "The line of a pathway. Decorative: the steps carry the order."
+    },
+    "dot": {
+      "$value": "{viz.ink}",
+      "$description": "A step on a pathway."
+    },
+    "when": {
+      "$value": "{text.link}",
+      "$description": "When each step happens."
+    },
+    "dest-bg": {
+      "$value": "{surface.selected}",
+      "$description": "The destination step."
+    }
+  },
+  "callout": {
+    "$type": "color",
+    "border": {
+      "$value": "{rule.strong}",
+      "$description": "Outlined stat callout."
+    }
+  },
+  "share": {
+    "$type": "color",
+    "bg": {
+      "$value": "{surface.selected}",
+      "$description": "Talk it over band."
+    }
+  },
+  "ready": {
+    "$type": "color",
+    "card-bg": {
+      "$value": "{surface.card}",
+      "$description": "“A strong student is…” card at the top of Get ready."
+    },
+    "rule": {
+      "$value": "{rule.quiet}",
+      "$description": "Rules between traits in that card."
+    },
+    "bullet": {
+      "$value": "{viz.ink}",
+      "$description": "Square bullet beside each trait."
+    }
+  },
+  "checklist": {
+    "$type": "color",
+    "box": {
+      "$value": "{rule.strong}",
+      "$description": "Checklist box."
+    },
+    "box-on": {
+      "$value": "{checkbox.accent}",
+      "$description": "Checked checklist box."
+    },
+    "rule": {
+      "$value": "{rule.default}",
+      "$description": "Rules between checklist groups."
+    },
+    "count": {
+      "$value": "{text.link}",
+      "$description": "How many are done."
+    },
+    "hover": {
+      "$value": "{surface.card}",
+      "$description": "Checklist item on hover."
+    }
+  },
+  "schools": {
+    "$type": "color",
+    "bg": {
+      "$value": "{surface.card}",
+      "$description": "Where to apply panel."
+    },
+    "rule": {
+      "$value": "{rule.quiet}",
+      "$description": "Rules between schools."
+    },
+    "num-bg": {
+      "$value": "{action.primary}",
+      "$description": "School rank disc."
+    },
+    "num-fg": {
+      "$value": "{on.action-primary}",
+      "$description": "School rank number."
+    }
+  },
+  "toolbtn": {
+    "$type": "color",
+    "bg": {
+      "$value": "{surface.page}",
+      "$description": "Sort and filter buttons."
+    },
+    "bg-hover": {
+      "$value": "{surface.track}",
+      "$description": "Sort and filter buttons on hover."
+    }
+  },
+  "mmap": {
+    "$type": "color",
+    "bg": {
+      "$value": "{surface.quiet}",
+      "$description": "Major map field."
+    },
+    "card": {
+      "$value": "{surface.card}",
+      "$description": "Major map card and side panel."
+    },
+    "rule": {
+      "$value": "{rule.quiet}",
+      "$description": "Major map dividers."
+    },
+    "orbit": {
+      "$value": "{rule.default}",
+      "$description": "Dotted rings of the map."
+    },
+    "edge": {
+      "$value": "{rule.default}",
+      "$description": "Links between majors."
+    },
+    "edge-hot": {
+      "$value": "{rule.strong}",
+      "$description": "The link to the selected major."
+    },
+    "node": {
+      "$value": "{viz.ink}",
+      "$description": "A major on the map. One color: the map doesn’t color by field."
+    },
+    "node-edge": {
+      "$value": "{surface.card}",
+      "$description": "White edge around each major."
+    },
+    "center-halo": {
+      "$value": "{viz.focus}",
+      "$description": "Disc behind the major in the middle, so it reads as the subject of the map."
+    },
+    "guide": {
+      "$value": "{text.primary}",
+      "$description": "Dot: the major has a full guide."
+    },
+    "fit": {
+      "$value": "{highlight.line}",
+      "$description": "Dashed ring: strong fit for your interest code."
+    },
+    "sel": {
+      "$value": "{rule.strong}",
+      "$description": "Ring around the selected major."
+    },
+    "label": {
+      "$value": "{text.primary}",
+      "$description": "Major names on the map."
+    },
+    "label-soft": {
+      "$value": "{text.muted}",
+      "$description": "Names on the outer ring."
+    }
+  },
+  "ask": {
+    "$type": "color",
+    "bg": {
+      "$value": "{surface.inverse}",
+      "$description": "Ask panel."
+    },
+    "fg": {
+      "$value": "{text.on-inverse}",
+      "$description": "Ask panel text."
+    },
+    "sub": {
+      "$value": "{gray.300}",
+      "$description": "Second line of the Ask panel. Points at the palette because the panel is dark in every theme."
+    },
+    "input-bg": {
+      "$value": "{surface.card}",
+      "$description": "Question box."
+    },
+    "button-bg": {
+      "$value": "{text.on-inverse}",
+      "$description": "Ask button."
+    },
+    "button-fg": {
+      "$value": "{surface.inverse}",
+      "$description": "Ask button label."
+    },
+    "suggest-border": {
+      "$value": "{gray.500}",
+      "$description": "Suggested question border. Points at the palette because the panel is dark in every theme."
+    }
+  },
+  "eyechart": {
+    "$type": "color",
+    "bg": {
+      "$value": "{surface.card}",
+      "$description": "Home eye chart card."
+    },
+    "ink": {
+      "$value": "{text.primary}",
+      "$description": "Eye chart letters."
+    },
+    "faint": {
+      "$value": "{text.muted}",
+      "$description": "The smallest line of the eye chart (A OR B)."
+    }
+  },
+  "startcard": {
+    "$type": "color",
+    "bg": {
+      "$value": "{surface.card}",
+      "$description": "Start card on Home."
+    },
+    "label": {
+      "$value": "{text.muted}",
+      "$description": "Your test / Same as last time."
+    }
+  },
+  "options": {
+    "$type": "color",
+    "bg": {
+      "$value": "{surface.card}",
+      "$description": "Test options panel under Adjust."
+    },
+    "preset": {
+      "$value": "{text.primary}",
+      "$description": "All / STEM / Not STEM preset links."
+    },
+    "scope": {
+      "$value": "{text.muted}",
+      "$description": "Scope line: majors in play and unseen."
+    },
+    "note": {
+      "$value": "{text.primary}",
+      "$description": "Scope warning: pick a field, or add one for fresh majors."
+    }
+  },
+  "toc": {
+    "$type": "color",
+    "bg": {
+      "$value": "{surface.card}",
+      "$description": "On this page menu."
+    },
+    "fg": {
+      "$value": "{text.primary}",
+      "$description": "Menu title and links."
+    },
+    "current-bg": {
+      "$value": "{surface.quiet}",
+      "$description": "Fill behind the current section."
+    },
+    "mark": {
+      "$value": "{rule.strong}",
+      "$description": "4px bar on the left of the current section."
+    }
+  },
+  "question": {
+    "$type": "color",
+    "bg": {
+      "$value": "{surface.card}",
+      "$description": "A question card under Questions."
+    },
+    "fg": {
+      "$value": "{text.primary}",
+      "$description": "The question and its answer."
+    },
+    "icon": {
+      "$value": "{text.muted}",
+      "$description": "Chevron that turns when the answer opens."
+    }
+  },
+  "prose": {
+    "$type": "color",
+    "rule": {
+      "$value": "{rule.default}",
+      "$description": "2px rule above each section heading."
+    },
+    "table-rule": {
+      "$value": "{rule.quiet}",
+      "$description": "Rows of a key table."
+    },
+    "card-bg": {
+      "$value": "{surface.card}",
+      "$description": "Highlighted card in running text."
+    },
+    "note": {
+      "$value": "{text.muted}",
+      "$description": "Small note under a section."
+    }
+  },
+  "shot": {
+    "$type": "color",
+    "border": {
+      "$value": "{rule.default}",
+      "$description": "Screenshot 1px outline and the line under its browser bar."
+    },
+    "bar-bg": {
+      "$value": "{surface.card}",
+      "$description": "Browser bar above a desktop screenshot."
+    },
+    "dot": {
+      "$value": "{rule.default}",
+      "$description": "The three dots in the browser bar."
+    },
+    "bezel": {
+      "$value": "{surface.inverse}",
+      "$description": "Phone frame around a phone screenshot."
+    },
+    "caption": {
+      "$value": "{text.muted}",
+      "$description": "Caption under a screenshot."
+    }
+  },
+  "kbd": {
+    "$type": "color",
+    "bg": {
+      "$value": "{surface.card}",
+      "$description": "A key, such as A or Esc."
+    },
+    "border": {
+      "$value": "{rule.control}",
+      "$description": "Key outline, 2px at the bottom."
+    }
+  },
+  "pickcard": {
+    "$type": "color",
+    "bg": {
+      "$value": "{surface.card}",
+      "$description": "A major card in Recent picks."
+    },
+    "border": {
+      "$value": "{rule.default}",
+      "$description": "Pick card 1px outline."
+    },
+    "stat": {
+      "$value": "{text.muted}",
+      "$description": "Picked N times (in a row)."
+    }
+  },
+  "picktest": {
+    "$type": "color",
+    "bg": {
+      "$value": "{surface.quiet}",
+      "$description": "The test card that starts Recent picks."
+    },
+    "border": {
+      "$value": "{rule.default}",
+      "$description": "Test card 1px outline and the rule above View results."
+    },
+    "label": {
+      "$value": "{text.muted}",
+      "$description": "Test 12, Dec 10."
+    }
+  },
+  "fieldgroup": {
+    "$type": "color",
+    "rule": {
+      "$value": "{rule.strong}",
+      "$description": "3px rule under a field heading in Browse majors."
+    },
+    "count": {
+      "$value": "{text.muted}",
+      "$description": "28 majors / 2 matches beside the heading."
+    },
+    "item-rule": {
+      "$value": "{rule.default}",
+      "$description": "Rule under each major."
+    },
+    "desc": {
+      "$value": "{text.muted}",
+      "$description": "One-line description of a major."
+    }
+  },
+  "promo": {
+    "$type": "color",
+    "bg": {
+      "$value": "{surface.quiet}",
+      "$description": "First-visit band on Browse majors that points to the test."
+    },
+    "border": {
+      "$value": "{rule.default}",
+      "$description": "Promo band top and bottom rule; its outline when it isn't full width."
+    },
+    "note": {
+      "$value": "{text.muted}",
+      "$description": "No sign-up line under the promo button."
+    }
+  },
+  "jump": {
+    "$type": "color",
+    "bg": {
+      "$value": "{surface.card}",
+      "$description": "Jump to a field button and its open list."
+    },
+    "border": {
+      "$value": "{rule.strong}",
+      "$description": "2px outline of the button and the list."
+    },
+    "hi-bg": {
+      "$value": "{surface.quiet}",
+      "$description": "Highlighted field in the open list."
+    },
+    "count": {
+      "$value": "{text.muted}",
+      "$description": "Number of majors beside each field."
+    }
+  },
+  "sources": {
+    "$type": "color",
+    "rule": {
+      "$value": "{rule.default}",
+      "$description": "Rules above and below Sources."
+    },
+    "fg": {
+      "$value": "{text.muted}",
+      "$description": "Source list text."
+    }
+  }
+}

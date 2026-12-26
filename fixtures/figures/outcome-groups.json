@@ -1,0 +1,29 @@
+{
+  "sources": {
+    "collegeScorecard": "scorecard-field-of-study",
+    "newYorkFed": "nyfed-outcomes"
+  },
+  "whoWasCounted": {
+    "pay": "Made up",
+    "inCollegeJobs": "Made up",
+    "graduateDegree": "Made up",
+    "unemployment": "Made up"
+  },
+  "collegeScorecard": [
+    {
+      "id": "scorecard-geological-sciences",
+      "pay": {
+        "amount": 50000,
+        "yearsAfter": 4
+      }
+    }
+  ],
+  "newYorkFed": [
+    {
+      "id": "nyfed-earth-sciences",
+      "inCollegeJobs": 60,
+      "graduateDegree": 45,
+      "unemployment": 4
+    }
+  ]
+}

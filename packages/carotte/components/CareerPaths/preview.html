@@ -1,0 +1,29 @@
+<!-- @dsCard group="Major content" height=545 subtitle="Four paths as tabs; arrow keys move between them" -->
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:ital,wght@0,400;0,700;1,400&amp;family=Zilla+Slab:wght@500;600;700&amp;display=swap" rel="stylesheet">
+<style>body{margin:0;font-family:var(--font-body);background:var(--surface-page);color:var(--text-primary);font-size:17px;line-height:1.5}.stage{padding:20px 24px;display:flex;flex-direction:column;gap:18px}.row{display:flex;flex-wrap:wrap;gap:14px;align-items:center}.cap{font-size:13px;line-height:1.4;color:var(--text-soft);margin:0 0 6px}.card{background:var(--surface-card);border-radius:16px;padding:20px}</style>
+</head>
+<body>
+<div id="root"></div>
+<script>
+const h = React.createElement, C = window.Carotte, { useState } = React;
+const cap = (t) => h('p', { className: 'cap' }, t);
+
+const GEO = { name: 'Geology', field: 'Natural Sciences', description: 'Rocks, minerals, earthquakes and volcanoes, and Earth’s 4.5-billion-year story.', code: 'RI (Realistic, Investigative)', math: 'Moderate' };
+
+const PATHS = [
+  ['Geoscientist', 'Studies rocks, soil, water and the forces that shape the Earth, in the field and at a computer.', [101920, 59330, 200230], [['To start', 'Bachelor’s'], ['License', 'Most states require a license to offer geology services to the public.'], ['Growth', '+5%, above average'], ['Openings', '1,800 a year'], ['AI exposure', 'High, compared with other jobs']], [['Architecture and engineering firms', 27], ['Mining, quarrying, oil and gas', 17], ['Consulting', 14]]],
+  ['Environmental scientist', 'Protects people and nature by finding and cleaning up pollution.', [80060, 50620, 134830], [['To start', 'Bachelor’s'], ['Growth', '+6%, above average'], ['Openings', '7,500 a year'], ['AI exposure', 'Very high, compared with other jobs']], [['Consulting', 26], ['State government', 21], ['Local government', 12]]],
+  ['Hydrologist', 'Tracks where water goes: rivers, groundwater, floods and droughts.', [92010, 59820, 143630], [['To start', 'Bachelor’s; many have a master’s'], ['Growth', '+1.5%, slower than average'], ['Openings', '500 a year']], [['Federal government', 35], ['Consulting', 22], ['State government', 18]]],
+  ['Geological technician', 'Collects samples and runs tests that geoscientists rely on.', [55320, 35450, 92490], [['To start', 'Associate degree or bachelor’s'], ['Growth', '+3.6%, about average'], ['Openings', '1,300 a year']], [['Oil and gas extraction', 30], ['Consulting', 24], ['Federal government', 12]]]];
+function App() {
+  return h('div', { className: 'stage', style: { maxWidth: 1180 } }, h(C.CareerPaths, { paths: PATHS.map(([name, description, s, facts, hires]) => ({ name, description, alt: 'A geologist kneels to examine a rock',
+    salary: { median: s[0], low: s[1], high: s[2], all: 50980, max: 210000, cite: 1 }, facts, hires: hires.map(([n, p]) => ({ name: n, pct: p })), hiresCite: 1 })) }));
+}
+ReactDOM.createRoot(document.getElementById('root')).render(h(App));
+</script>
+</body>
+</html>

@@ -1,0 +1,28 @@
+<!-- @dsCard group="Major content" height=560 subtitle="Checkmarks are saved on the device" -->
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:ital,wght@0,400;0,700;1,400&amp;family=Zilla+Slab:wght@500;600;700&amp;display=swap" rel="stylesheet">
+<style>body{margin:0;font-family:var(--font-body);background:var(--surface-page);color:var(--text-primary);font-size:17px;line-height:1.5}.stage{padding:20px 24px;display:flex;flex-direction:column;gap:18px}.row{display:flex;flex-wrap:wrap;gap:14px;align-items:center}.cap{font-size:13px;line-height:1.4;color:var(--text-soft);margin:0 0 6px}.card{background:var(--surface-card);border-radius:16px;padding:20px}</style>
+</head>
+<body>
+<div id="root"></div>
+<script>
+const h = React.createElement, C = window.Carotte, { useState } = React;
+const cap = (t) => h('p', { className: 'cap' }, t);
+
+const GEO = { name: 'Geology', field: 'Natural Sciences', description: 'Rocks, minerals, earthquakes and volcanoes, and Earth’s 4.5-billion-year story.', code: 'RI (Realistic, Investigative)', math: 'Moderate' };
+
+function App() {
+  const [on, setOn] = useState({ Chemistry: true });
+  return h('div', { className: 'stage', style: { maxWidth: 1180 } }, h(C.Checklist, { checked: on, onToggle: (n, v) => setOn({ ...on, [n]: v }),
+    foot: h('details', null, h('summary', null, 'If your school doesn’t offer something here')), groups: [
+    { tier: 'Expected', note: 'Most programs expect these.', items: [{ name: 'Math every year, reaching precalculus or calculus', kind: 'Class', why: 'Geology programs expect calculus early in college.' }, { name: 'Chemistry', kind: 'Class', why: 'Minerals and rocks are chemistry; college chemistry comes in the first year.' }] },
+    { tier: 'Helps a lot', note: 'Clearly strengthens your preparation.', items: [{ name: 'Physics', kind: 'Class', why: 'Earthquakes, gravity and heat flow all rely on physics.' }, { name: 'Earth or environmental science', kind: 'Class', why: 'A head start on the vocabulary and big ideas.' }, { name: 'Hiking, camping or scouting', kind: 'Activity', why: 'Builds stamina and comfort outdoors.' }] },
+    { tier: 'Nice to have', note: 'Extras if you have the time and access.', items: [{ name: 'Rock and mineral clubs', kind: 'Activity', why: 'Hands-on practice identifying specimens.' }, { name: 'National park or museum programs', kind: 'Activity', why: 'Junior ranger and youth programs teach landscape history.' }] }] }));
+}
+ReactDOM.createRoot(document.getElementById('root')).render(h(App));
+</script>
+</body>
+</html>
