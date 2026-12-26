@@ -16,6 +16,6 @@ Put it inside a heading (`InterestCode` does this when you give it `info`). The 
 
 ## Accessibility
 
-The button has `aria-expanded` and `aria-controls`; the note has `role="note"`. 44px hit area.
+The button has `aria-expanded` and `aria-controls`; the note has `role="note"`. 44px hit area. A link in the note has one too.
 
 Source: My results canvas and Test result canvas (`.ic-btn`, `.ic-pop`).

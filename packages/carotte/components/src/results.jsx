@@ -373,7 +373,7 @@ export function Heatmap({ title = 'Your fields, test by test', note, tests = [],
       {note ? <p className="ct-note ct-heat__note">{note}</p> : null}
       <div className="ct-heat__key" aria-hidden="true">
         <span>{say('heat.less')}</span>{[1, 2, 3, 4, 5].map((n) => <i key={n} className={`ct-heat__c ct-heat__c--${n}`} />)}<span>{say('heat.more')}</span>
-        <i className="ct-heat__c is-empty" /><span>{say('heat.empty')}</span>
+        <span className="ct-heat__none"><i className="ct-heat__c is-empty" />{say('heat.empty')}</span>
       </div>
       <div className="ct-heat__scroll" role="region" aria-label={title} onScroll={onScroll} onKeyDown={onKey} ref={draw}>
         <table className="ct-heat__grid">
