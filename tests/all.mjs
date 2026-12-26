@@ -8,6 +8,8 @@ const jobs = [
   ['tests/majors.mjs'],
   ['tests/samples.mjs'],
   ['tests/states.mjs'],
+  ['tests/tokens.mjs'],
+  ['tests/screenshots.mjs'],
 ];
 const run = ([file, env]) =>
   new Promise((done) => {

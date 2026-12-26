@@ -19,7 +19,7 @@ Richard owns this project. He isn't a developer, so explain choices by what they
 
 ## If they disagree
 
-1. The images in `design/` win on look and layout.
+1. The images in `design/` win on look and layout, except where Carotte makes text or tap targets bigger, or draws the majors map differently. There, Carotte wins until the images are redrawn.
 2. The style guide wins on wording.
 3. The spec wins on data and behavior.
 4. The content models win on fields and missing content.
