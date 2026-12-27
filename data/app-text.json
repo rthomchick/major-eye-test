@@ -254,7 +254,7 @@
   {
     "id": "share.print",
     "kind": "label",
-    "text": "Print a one-page summary",
+    "text": "Print a summary",
     "when": "In Carotte: ShareBand"
   },
   {

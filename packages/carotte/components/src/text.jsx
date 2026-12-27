@@ -44,7 +44,7 @@ export const TEXT = {
   'ai.level4': 'Very high',
   'ai.readLevel': '{level}, {number} of 4',
   'share.copy': 'Copy link',
-  'share.print': 'Print a one-page summary',
+  'share.print': 'Print a summary',
   'ready.label': 'Get ready overview',
   'ready.title': 'Get ready for {major}',
   'ready.varies': 'Varies by college.',

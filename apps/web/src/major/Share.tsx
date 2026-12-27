@@ -1,6 +1,7 @@
-// Copy link and Print a one-page summary. Print does nothing until the printed summary is built.
+// Copy link and Print a summary
 import { useState } from 'react';
 import { ShareBand } from '../carotte.js';
+import { printSummary } from './print-summary.ts';
 import { say } from './words.ts';
 
 export default function Share() {
@@ -14,5 +15,5 @@ export default function Share() {
       setStatus(say('linkFailed'));
     }
   };
-  return <ShareBand onCopy={copy} status={status}>{say('shareText')}</ShareBand>; // prettier-ignore
+  return <ShareBand onCopy={copy} onPrint={printSummary} status={status}>{say('shareText')}</ShareBand>; // prettier-ignore
 }

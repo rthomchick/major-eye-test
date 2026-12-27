@@ -17,6 +17,7 @@ const jobs = [
   ['tests/states.mjs'],
   ['tests/tokens.mjs'],
   ['tests/screenshots.mjs'],
+  ['tests/printed.mjs'],
 ];
 const run = ([file, env]) =>
   new Promise((done) => {

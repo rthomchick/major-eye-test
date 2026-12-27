@@ -29,7 +29,7 @@ What changed in Major Eye Test, newest first.
 - Federal codes for all 290 majors, how each name reads inside a sentence, and “usually offered within” for the 13 majors no college reports. Richard approved them on Dec 26, 2026; the reasons are in `research/majors/major-lists.md`.
 - The rule for how close two majors are, with tests that hold it to ten approved maps. The related-majors map will use it.
 - The Major page, at `/majors/<id>` for all 290 majors: a finished guide, or a page under construction.
-- The header, breadcrumb and feedback bar that every page shares. Give feedback and Print a one-page summary do nothing yet.
+- The header, breadcrumb and feedback bar that every page shares. Give feedback does nothing yet.
 - A private page for each state of the Major page and the shared parts, open from `/dev/states`.
 - A check that uses the pages the way a student would: scrolling, pressing, the keyboard, large text and JavaScript off.
 - `docs-for-builders.md`: how a page gets its text, data and states, and how it's tested.
@@ -44,6 +44,7 @@ What changed in Major Eye Test, newest first.
 - An approval date for photos. A major's photo stays off the site until it has one or its guide is published; its page shows the field's photo until then. Field photos have to have a date.
 - A guide's sign-off now covers its photo. If the photo, its crop or the picture changes later, the build stops until there's a new sign-off.
 - 38 pairs of majors that always count as close on the related-majors map, such as Economics and Finance. Each is on the other's inner ring, with "Similar subjects" as a reason. Richard chose them by judgment on Dec 26, 2026. `research/majors/major-lists.md` lists them.
+- Print a summary, on every finished guide: US Letter paper, black on white. It has the route the student chose and leaves out their interest code. It aims for one page, and a long one goes on to a second with its sections kept whole. A new check prints every finished guide, lists the ones that take two pages, and fails at three.
 
 ### Changed
 

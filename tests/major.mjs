@@ -69,7 +69,7 @@ same(
 // A finished guide
 const geology = page('geology');
 const everyPart = JSON.stringify(geology).replaceAll('More than {pay}', ''); // Carotte fills in that one
-is('a finished guide has every section', Object.keys(geology.guide).join() === 'like,fit,careers,ready');
+is('a finished guide has every section', Object.keys(geology.guide).join() === 'like,fit,careers,ready,summary');
 is('no spot or letter marker is left in the text', !/\{[a-z]|\[[a-z]\]/.test(everyPart), everyPart.match(/.{30}(\{[a-z]|\[[a-z]\]).{30}/)?.[0]);
 const numbers = [...new Set([...everyPart.matchAll(/(?<=[[,])(\d{1,2})(?=[,\]])/g)].map((m) => +m[1]))];
 is('every source marker has an entry in the list', geology.sources.length > 5 && numbers.every((x) => x >= 1 && x <= Math.max(geology.sources.length, 5)), [numbers, geology.sources.length]);
@@ -129,6 +129,20 @@ same('a photo with no date shows once its guide is published', shown('geology', 
   const after = photoFiles(T);
   same('the site leaves out the file of a photo that’s waiting', [before.includes('b5wbCTg4vUI'), after.includes('b5wbCTg4vUI'), after.includes('U8Zq6oXjAr0')], [true, false, true]);
   fs.rmSync(T, { recursive: true });
+}
+
+// The printed summary
+const summary = (id, change) => page(id, change).guide.summary;
+{
+  const s = summary('geology');
+  same('the printed summary has the first three lines of each list', [s.loveIt, s.thinkTwice].map((l) => l.length), [3, 3]);
+  is('and no source numbers or letters, because its source list isn’t on the paper', ![s.overview, s.howYouGetIn, ...Object.values(s.whatToDo)].some((t) => /\[\w\]|undefined/.test(t) || !t), s);
+  same('its jobs have pay, growth and how much AI can do', [s.jobs[0], s.growthYear, s.checked], [{ name: 'Hydrologist', pay: '$90,000', hourly: false, growth: '+2%', ai: 'High' }, '2035', 'December 2026']);
+  same('hourly pay is marked, and so is a job with no rating', (({ pay, hourly, ai }) => [pay, hourly, ai])(summary('italian').jobs[0]), ['$28.00', true, 'Not rated']);
+  same('it names where the figures come from, once each', s.sourcesLine, 'Job figures come from U.S. Bureau of Labor Statistics. College figures come from U.S. Department of Education.');
+  same('with no college figures, it doesn’t name a source for them', summary('geology', (c) => delete c.majorFigures.geology).sourcesLine, 'Job figures come from U.S. Bureau of Labor Statistics.');
+  is('with no jobs rated, it has no AI ratings', !summary('geology', (c) => jobsOf(c).forEach((j) => delete j.aiRating)).rated);
+  same('pay above the government’s cap says so', summary('geology', (c) => (jobsOf(c)[0].pay.median = { amount: 239200, moreThan: true })).jobs[0].pay, 'More than $239,200');
 }
 
 const jobPhotos = (change) => {

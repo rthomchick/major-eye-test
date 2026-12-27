@@ -15,6 +15,8 @@ Everything here is made up, for building and testing. It never reaches the live 
 
 Give every new sample at least one of them.
 
+`long-guide.json` isn't a guide of its own. It has longer text for Geology, to test a printed summary that runs onto a second page.
+
 ## What isn't made up
 
 - The names, fields and descriptions of the 11 majors. Italian also has its real interest types and math level, because its guide has to match them.

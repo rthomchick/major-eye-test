@@ -1,0 +1,35 @@
+/* The printed summary: US Letter, black on white, in the style of the printed Test result. It aims for one page, and a long one goes on to a
+   second. Sizes are in points, as on paper, and nothing is under 11pt. The room it has is measured in major/print-summary.ts, so change the
+   margins in both. */
+@page summary { size: 8.5in 11in; margin: 0.5in; }
+
+.major-summary { display: none; }
+@media print {
+  [data-print='summary'] body { page: summary; display: block; min-height: 0; background: var(--surface-card); }
+  [data-print='summary'] :is(body > :not(main, .sample-bar), .major > :not(.major-summary)) { display: none !important; }
+  [data-print='summary'] .major-summary { display: block; }
+}
+
+.major-summary { color: var(--text-primary); font: 11pt/1.35 var(--font-body); }
+:where(.major-summary) :where(p, ul, dl, dd, h3, h4, table) { margin: 0; padding: 0; }
+.major-summary .ct-rx { padding: 0; border-radius: 0; box-shadow: none; overflow: visible; }
+.major-summary .ct-rx__head { margin-bottom: 8pt; padding-bottom: 8pt; border-bottom: 2pt solid var(--text-primary); }
+.major-summary .ct-rx__title { gap: 9pt; }
+.major-summary .ct-rx__mark { font-size: 32pt; }
+.major-summary .ct-rx__h { font-size: 26pt; }
+.summary-tagline { font: 600 14pt/1.25 var(--font-display); }
+.major-summary dl { display: flex; flex-wrap: wrap; gap: 2pt 24pt; margin: 8pt 0; }
+.major-summary dl div { display: flex; align-items: baseline; gap: 5pt; }
+.major-summary dd { font: 700 15pt/1.2 var(--font-display); }
+.major-summary section { margin-top: 10pt; }
+.major-summary [data-whole] { break-inside: avoid; }
+.major-summary :is(.ct-rx__head, h3, h4) { break-after: avoid; }
+.major-summary h3 { margin-bottom: 3pt; font: 700 14pt/1.2 var(--font-display); }
+.major-summary h4 { margin-top: 5pt; font: 700 11pt/1.35 var(--font-body); }
+.summary-halves { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 0 24pt; }
+.major-summary ul { padding-left: 14pt; }
+.major-summary.is-short [data-third] { display: none; }
+.major-summary table { width: 100%; border-collapse: collapse; }
+.major-summary :is(th, td) { padding: 3pt 10pt 3pt 0; border-bottom: 0.5pt solid var(--text-primary); text-align: left; vertical-align: top; font-weight: 400; }
+.major-summary thead th { border-bottom-width: 1pt; font-weight: 700; vertical-align: bottom; }
+.major-summary footer { margin-top: 12pt; padding-top: 6pt; border-top: 1pt solid var(--text-primary); overflow-wrap: anywhere; }
