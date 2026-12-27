@@ -40,20 +40,25 @@ function places() {
 // Runs inside the page: swaps in each map and measures it, in the drawing's own units
 function measure(maps: { name: string; html: string }[]) {
   const pen = document.createElement('canvas').getContext('2d')!;
+  const inks = new Map<string, TextMetrics>();
   const place = document.querySelector('.ct-mmap')!.parentElement!;
   return maps.map(({ name, html }) => {
     place.innerHTML = html;
-    // Each line's letters, without the blank space above and below them. Line by line, because a short line leaves room beside it.
+    // Each letter by itself, without the blank space around it. Whole lines have empty corners, such as under a word whose first
+    // letters don't hang down, and two of those can meet when no letters do.
     const letters = (e: SVGTextContentElement) => {
       const style = getComputedStyle(e);
-      pen.font = `${style.fontWeight} ${style.fontSize} ${style.fontFamily}`;
-      const m = pen.measureText(e.textContent!);
-      const start = e.getStartPositionOfChar(0);
-      return { left: start.x - m.actualBoundingBoxLeft, right: start.x + m.actualBoundingBoxRight, top: start.y - m.actualBoundingBoxAscent, bottom: start.y + m.actualBoundingBoxDescent };
+      const font = `${style.fontWeight} ${style.fontSize} ${style.fontFamily}`;
+      return [...e.textContent!].map((letter, i) => {
+        const m = inks.get(font + letter) ?? ((pen.font = font), pen.measureText(letter));
+        inks.set(font + letter, m);
+        const start = e.getStartPositionOfChar(i);
+        return { left: start.x - m.actualBoundingBoxLeft, right: start.x + m.actualBoundingBoxRight, top: start.y - m.actualBoundingBoxAscent, bottom: start.y + m.actualBoundingBoxDescent };
+      });
     };
     const labels = [...place.querySelectorAll<SVGTextElement>('.ct-mmap__lab')].map((e) => {
       const lines = [...e.querySelectorAll('tspan')];
-      return { says: lines.map((t) => t.textContent).join(' ') || e.textContent!, lines: (lines.length ? lines : [e]).map(letters) };
+      return { says: lines.map((t) => t.textContent).join(' ') || e.textContent!, letters: (lines.length ? lines : [e]).flatMap(letters) };
     });
     const circles = [...place.querySelectorAll('.ct-mmap__node')].map((e) => {
       const [dot, press] = ['.ct-mmap__dot', '.ct-mmap__hit'].map((part) => e.querySelector(part)!.getBoundingClientRect());
@@ -65,9 +70,9 @@ function measure(maps: { name: string; html: string }[]) {
         const j = i + 1 + k;
         const pair = `“${a.says}” and “${b.says}”`;
         const shared = Math.max(
-          ...a.lines.flatMap((p) => b.lines.map((q) => Math.min(p.right - q.left, q.right - p.left, p.bottom - q.top, q.bottom - p.top))),
+          ...a.letters.flatMap((p) => b.letters.map((q) => Math.min(p.right - q.left, q.right - p.left, p.bottom - q.top, q.bottom - p.top))),
         );
-        // Up to 1px is only the empty corners of two lines, such as under a word whose first letters don’t hang down
+        // Computers draw letters up to a pixel apart, so sharing one is only a near miss
         if (shared > 1) found.push({ rule: 'names', pair, by: shared });
         const [c, d] = [circles[i], circles[j]];
         const covered = c.press + d.press - Math.hypot(c.x - d.x, c.y - d.y);
@@ -105,7 +110,7 @@ await withSite(async (site, browser) => {
         if (!bad.length) continue;
         bad.forEach((m) => failing.add(m.name));
         const worst = bad.flatMap((m) => m.found.filter((f) => f.rule === rule).map((f) => ({ ...f, on: m.name }))).sort((a, b) => b.by - a.by)[0];
-        stops.push(`STOP  packages/carotte/components/src/major.jsx (MajorMap): ${RULES[rule]}. ${bad.length} of ${maps.length} maps fail at ${width}px wide. The worst is ${worst.pair}, by ${worst.by.toFixed(0)}px, on the map for ${worst.on}`);
+        stops.push(`STOP  packages/carotte/components/src/major.jsx (MajorMap): ${RULES[rule]}. ${bad.length} of ${maps.length} maps fail at ${width}px wide. The worst is ${worst.pair}, by ${worst.by.toFixed(1)}px, on the map for ${worst.on}`);
       }
     }),
   );
