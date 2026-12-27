@@ -42,6 +42,7 @@ What changed in Major Eye Test, newest first.
 - `data/closed-colleges.json`, a list kept by hand of colleges that closed before the government's list says so. It has ten, each with its closing date and sources. The site and `npm run colleges` both follow it, so an update can't undo it.
 - "Too few applicants to show a rate", for the colleges with under 20 first-year applicants. They sort with the colleges that have no rate.
 - An approval date for photos. A major's photo stays off the site until it has one or its guide is published; its page shows the field's photo until then. Field photos have to have a date.
+- A guide's sign-off now covers its photo. If the photo, its crop or the picture changes later, the build stops until there's a new sign-off.
 
 ### Changed
 

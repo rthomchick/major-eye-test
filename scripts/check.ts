@@ -7,6 +7,7 @@
 //   --missing                                  name every major that a missing detail affects, not only the first few
 //   --launch                                   the extra checks before launch. Anything still missing stops the build
 //   --fingerprint guides/geology.json          print the version a reviewer signs
+//   --photo-fingerprint geology                print the code for the major's own photo, which goes in the sign-off as “photo”
 //   --data <folder>, --carotte <file>          use other locations
 import fs from 'node:fs';
 import path from 'node:path';
@@ -117,6 +118,20 @@ export const fingerprint = (o: any) => {
 };
 if (arg('fingerprint')) {
   console.log(fingerprint(read(String(arg('fingerprint')))));
+  process.exit();
+}
+
+/** Changes when a major's own photo, its crop center or the picture itself does. Undefined if it has no photo. */
+const photoFingerprint = (id: string, photos: any[]) => {
+  const p = photos.find((x) => x.subject === `major-${id}`);
+  if (!p) return undefined;
+  const picture = path.join(dir, 'images', p.id + '.webp');
+  const hash = createHash('sha256').update(JSON.stringify([p.id, p.cropCenter?.x, p.cropCenter?.y]));
+  if (fs.existsSync(picture)) hash.update(fs.readFileSync(picture));
+  return hash.digest('hex').slice(0, 12);
+};
+if (arg('photo-fingerprint')) {
+  console.log(photoFingerprint(String(arg('photo-fingerprint')), read('photos.json') ?? []) ?? 'This major has no photo of its own');
   process.exit();
 }
 
@@ -588,7 +603,12 @@ if (!stops.length) {
     if (live) {
       gap.forEach((x) => stop(w, `is published, but ${x}`));
       if (!g.signOff) stop(w, 'is published with no sign-off');
-      else if (!signed(g)) stop(w, 'was edited after sign-off');
+      else {
+        if (!signed(g)) stop(w, 'was edited after sign-off');
+        // Taking the photo away is fine: the page goes back to the field's photo
+        const now = photoFingerprint(n, photos);
+        if (now && g.signOff.photo !== now) stop(w, 'has a photo or crop that changed after sign-off, so it needs a new sign-off');
+      }
     } else if (gap.length) warn(w, `unfinished, ${gap.length} to go`);
   }
   // IDs that went away, compared with the version students see now

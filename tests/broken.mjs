@@ -200,6 +200,49 @@ run(
   }),
   /edited after sign-off/,
 );
+const NEW_PHOTO = /has a photo or crop that changed after sign-off, so it needs a new sign-off/;
+const recrop = one('photos.json', 'U8Zq6oXjAr0', (p) => {
+  p.cropCenter.y = 45;
+});
+run('Sign-off', 'the crop changed', recrop, NEW_PHOTO);
+run(
+  'Sign-off',
+  'another photo',
+  one('photos.json', 'U8Zq6oXjAr0', (p) => {
+    p.id = 'another0000';
+    p.page = 'https://unsplash.com/photos/made-up-another0000';
+  }),
+  NEW_PHOTO,
+);
+run('Sign-off', 'another picture under the same ID', () => fs.copyFileSync(path.join(T, 'images/b5wbCTg4vUI.webp'), path.join(T, 'images/U8Zq6oXjAr0.webp')), NEW_PHOTO);
+run(
+  'Sign-off',
+  'a photo that the sign-off never covered',
+  ed(G, (g) => {
+    delete g.signOff.photo;
+  }),
+  NEW_PHOTO,
+);
+run(
+  'Sign-off',
+  'a typo fix can’t cover a new crop',
+  () => {
+    recrop();
+    ed(G, (g) => {
+      g.typoFix = { ...g.signOff };
+      delete g.typoFix.photo;
+    })();
+  },
+  NEW_PHOTO,
+);
+run(
+  'Sign-off',
+  'a typo fix that claims to cover the photo',
+  ed(G, (g) => {
+    g.typoFix = { ...g.signOff };
+  }),
+  /typoFix has an unknown field, photo/,
+);
 run(
   'Guide',
   'no sign-off',

@@ -12,7 +12,7 @@ The [content schema doc](../docs/content-schema.md) explains every field and rul
 | `schema/astro-content-config.txt` | How Astro reads the content. The app's version is `apps/web/src/content.config.ts`, which can also read the samples. |
 | `scripts/check.ts` | The check script. Reads all of `data/` and lists what to fix and what's still missing. |
 | `scripts/check-copies.ts` | Refuses samples, example sources and unlisted reviewers in `data/`. `npm run validate` runs it first. |
-| `tests/broken.mjs` | Breaks the samples 99 ways, warns 10 ways and leaves things out 12 ways. Each has to give the right message. |
+| `tests/broken.mjs` | Breaks the samples 105 ways, warns 10 ways and leaves things out 12 ways. Each has to give the right message. |
 | `tests/records.mjs` | Tests saved tests, settings and feedback notes |
 | `fixtures/` | One complete set of samples, with 11 majors, two published guides and one draft. [Its README](../fixtures/README.md) says what each one shows. |
 | `data/reviewers.json` | The real list of people who can sign off guides and jobs |
@@ -31,6 +31,7 @@ npm test                                          # every broken version should 
 npm run validate                                  # checks data/
 node scripts/check.ts --guide geology             # reports on one guide; the guide skills run this
 node scripts/check.ts --fingerprint guides/geology.json   # the version a reviewer signs
+node scripts/check.ts --photo-fingerprint geology          # the code for the guide's own photo, which goes in the sign-off as "photo"
 ```
 
 The options are listed at the top of `scripts/check.ts`.

@@ -81,6 +81,30 @@ const inside = crop([['-dash0000003']], 'fixtures');
 is('originals can’t be inside the project', inside.code === 1 && /is inside the project/.test(inside.says), inside.says);
 is('the originals never change', fs.readdirSync(originals).every((f) => before[f] === fs.readFileSync(path.join(originals, f)).toString('base64')));
 
+// ---------- A guide's sign-off covers its photo. What gets refused is in tests/broken.mjs ----------
+const guides = path.join(T, 'signed');
+const check = (...more) => spawnSync('node', ['scripts/check.ts', '--data', guides, ...more], { encoding: 'utf8' });
+const change = (f, fn) => {
+  const o = JSON.parse(fs.readFileSync(path.join(guides, f), 'utf8'));
+  fs.writeFileSync(path.join(guides, f), JSON.stringify(fn(o) ?? o, null, 2));
+};
+const fresh = () => (fs.rmSync(guides, { recursive: true, force: true }), fs.cpSync('fixtures', guides, { recursive: true }));
+fresh();
+change('photos.json', (l) => void (l[0].cropCenter.y = 45));
+const refused = check();
+change('guides/geology.json', (g) => void (g.signOff.photo = check('--photo-fingerprint', 'geology').stdout.trim()));
+const signedAgain = check();
+is('a new crop is refused until there’s a new sign-off', refused.status === 1 && signedAgain.status === 0, signedAgain.stdout);
+fresh();
+change('photos.json', (l) => l.filter((p) => p.subject !== 'major-geology'));
+is('taking a photo away needs no new sign-off, because the field’s photo shows', check().status === 0, check().stdout);
+fresh();
+change('photos.json', (l) => void (l[0].photographer.name = 'Someone Else'));
+is('correcting a credit needs no new sign-off', check().status === 0, check().stdout);
+fresh();
+change('photos.json', (l) => void (l.find((p) => p.subject === 'major-microbiology').cropCenter.y = 45));
+is('a major with no published guide can change its photo', check().status === 0, check().stdout);
+
 // ---------- The real photos ----------
 const photos = fs.existsSync('data/photos.json') ? JSON.parse(fs.readFileSync('data/photos.json', 'utf8')) : [];
 for (const p of photos) {

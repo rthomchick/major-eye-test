@@ -54,6 +54,8 @@ A major's photo shows only once it has an `approved` date or its guide is publis
 - `bannerPhoto(id, content)` is for a guide's banner. It falls back to the field's photo.
 - `ownPhoto(id, content)` is for Browse majors and My results. It's undefined if there's no approved photo, and then the card is plain.
 
+**After the sign-off:** a guide's `signOff` has a `photo` code as well as its `version`. The code covers the photo, its crop center and the picture itself. If any of them changes, the build stops until Richard signs off again. A typo fix can't renew it. Get the code with `node scripts/check.ts --photo-fingerprint geology`, and add it only when he signs off. Leave `photo` out if the major has no photo of its own.
+
 Get a picture's address from `virtual:photo-files`, by its Unsplash ID.
 
 ## The student's own results
