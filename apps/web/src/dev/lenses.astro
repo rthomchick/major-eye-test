@@ -1,0 +1,11 @@
+---
+import { loadContent } from '../content.ts';
+import Page from '../layouts/Page.astro';
+import LensLab from './LensLab.tsx';
+
+const { fields } = await loadContent();
+---
+
+<Page title="Lenses (private)" hidden>
+  <main class="ct-page"><LensLab client:load fields={Object.fromEntries(Object.values(fields).map((f) => [f.id, f.name]))} /></main>
+</Page>

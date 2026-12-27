@@ -20,6 +20,7 @@ export function readCatalog(folder) {
       interestTypes: m.interestTypes,
       mathLevel: m.mathLevel,
       description: m.longerDescription,
+      testDescription: m.testDescription,
       inTheTest: m.inTheTest,
       federalCodes: m.federalCodes,
       usuallyOfferedWithin: m.usuallyOfferedWithin,

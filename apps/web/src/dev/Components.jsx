@@ -182,7 +182,7 @@ function RelatedMap(props) {
 
 // A test you can play: pick five times in a row to retire a major
 function PlayPhoropter() {
-  const [r, set] = useState({ a: 0, b: 1, next: 2, round: 1, won: null, streak: 0 });
+  const [r, set] = useState({ a: 0, b: 1, next: 2, round: 1, won: null, streak: 0, retired: undefined });
   const pick = (side) => {
     const same = r.won === side;
     const streakNow = same ? r.streak + 1 : 1;
@@ -191,12 +191,13 @@ function PlayPhoropter() {
     const win = side === 'A' ? 'a' : 'b';
     const fresh = [0, 1, 2, 3].map(at).filter((i) => i !== r[win] && i !== r[lose]);
     const retired = streakNow >= 5;
-    set({ ...r, [lose]: fresh[0], ...(retired ? { [win]: fresh[1] } : {}), next: at(retired ? 2 : 1), round: r.round + 1, won: retired ? null : side, streak: retired ? 0 : streakNow });
+    set({ ...r, [lose]: fresh[0], ...(retired ? { [win]: fresh[1] } : {}), next: at(retired ? 2 : 1), round: r.round + 1, won: retired ? null : side, streak: retired ? 0 : streakNow, retired: retired ? S.lenses[r[win]].name : undefined });
   };
   return (
     <C.Phoropter
       a={{ ...S.lenses[r.a], kept: r.won === 'A' ? r.streak : false }}
       b={{ ...S.lenses[r.b], kept: r.won === 'B' ? r.streak : false }}
+      retired={r.retired}
       round={r.round}
       newMajorText={w('test:newMajor', { number: '{number}', side: '{side}', major: '{major}' })}
       onPick={pick}
