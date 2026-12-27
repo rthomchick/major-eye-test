@@ -112,8 +112,10 @@ is('a major with no guide has its description, colleges and sources', !soon.guid
 is('a draft guide doesn’t show', !page('hydrology').guide);
 is('a switched-off major keeps its whole page', page('geology', (c) => (c.majors.geology.inTheTest = false)).guide.careers.paths.length === 4);
 const none = page('motorsport-engineering').apply;
-is('a major with no code says why, and links to the majors it’s within', /doesn’t count/.test(none.none) && none.within[0].href === '/majors/mechanical-engineering', none);
-is('a major with a code that no college reports says that instead', /^No colleges reported/.test(page('motorsport-engineering', (c) => (c.majors['motorsport-engineering'].federalCodes = { codes2020: ['99.9999'] })).apply.none));
+is('a major with no code says why, and links to the majors it’s within', /doesn’t count/.test(none.none[0]) && none.within[0].href === '/majors/mechanical-engineering', none);
+const unreported = page('motorsport-engineering', (c) => (c.majors['motorsport-engineering'].federalCodes = { codes2020: ['99.9999'] }));
+same('a major with a code that no college reports says that instead, and cites it after the year', unreported.apply.none, ['No colleges reported bachelor’s degrees in motorsport engineering in 2023–24.', 1, ' It’s usually offered within:']);
+is('and that source is in the list', unreported.sources.length === 1 && page('motorsport-engineering').sources.length === 0, unreported.sources);
 is('before the college data arrives, Where to apply is left out', page('geology', (c) => (c.majorColleges = {})).apply === undefined);
 const live = JSON.parse(fs.readFileSync('data/majors.json', 'utf8'));
 const real = { ...sampleContent(), majors: Object.fromEntries(live.map((m) => [m.id, m])), majorFigures: {}, guides: {}, majorColleges: {}, photos: {}, quotes: {}, fields: Object.fromEntries(JSON.parse(fs.readFileSync('data/fields.json', 'utf8')).map((f) => [f.id, f])) };

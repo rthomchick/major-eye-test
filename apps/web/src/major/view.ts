@@ -31,7 +31,7 @@ export function embedded(link: string) {
 }
 
 /** “Where to apply”: a list of colleges, or why there isn't one and the majors to try instead */
-export type Apply = { colleges: College[]; intro: string; markers: number[] } | { none: string; within: { name: string; href: string }[] };
+export type Apply = { colleges: College[]; intro: string; markers: number[] } | { none: Cited; within: { name: string; href: string }[] };
 
 /** Every college that awarded the major, most graduates first */
 export function collegesFor(id: string, c: Content): College[] {
@@ -345,10 +345,14 @@ export function majorView(id: string, c: Content) {
     const within = (major.usuallyOfferedWithin ?? []).map((x: string) => ({ name: c.majors[x].name as string, href: `/majors/${x}` }));
     // The text ends “It’s usually offered within:”, so it needs at least one major to name
     if (!within.length || !major.federalCodes) return undefined;
-    if (major.federalCodes === 'none') return { none: say('noCode', { major: inText }), within };
+    if (major.federalCodes === 'none') return { none: [say('noCode', { major: inText })], within };
     // Until the college data arrives, the page can't know whether any college reports this major, so it leaves this part out
     const anyLink = Object.values(c.majorColleges)[0];
-    return anyLink && { none: say('noReports', { major: inText, year: yearRange(years(anyLink.source)) }), within };
+    if (!anyLink) return undefined;
+    // The source's number goes after the sentence with the year, before “It’s usually offered within:”
+    const year = yearRange(years(anyLink.source));
+    const [first, rest] = say('noReports', { major: inText, year }).split(` ${year}. `);
+    return { none: rest ? [`${first} ${year}.`, cite(anyLink.source), ` ${rest}`] : [first, cite(anyLink.source)], within };
   }
   const whereToApply = apply();
 
