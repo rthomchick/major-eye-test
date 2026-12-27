@@ -17,6 +17,7 @@ import Related from './Related.tsx';
 import SectionMenu from './SectionMenu.tsx';
 import Share from './Share.tsx';
 import Sources from './Sources.tsx';
+import Summary from './Summary.astro';
 import type { MajorView } from './view.ts';
 import { heads, say } from './words.ts';
 import WhereToApply from './WhereToApply.tsx';
@@ -187,5 +188,6 @@ const video = guide?.like.video;
       </div>
       <div class="major-sources"><Sources client:load sources={view.sources} credits={view.credits} /></div>
     </section>
+    {guide && <Summary view={view} guide={guide} />}
   </main>
 </Site>

@@ -150,6 +150,30 @@ check('Copy link: says what to do if copying fails', '/majors/geology', async (t
   await tab.getByRole('button', { name: app('share.copy') }).click();
   await tab.getByText(say('linkFailed')).waitFor({ timeout: 3000 });
 });
+// scripts/check-print.ts checks how the summary prints. These check when it needs to be shorter.
+for (const [screen, viewport] of [['desktop', DESKTOP], ['phone', PHONE]] as const)
+  check(`Printed summary, ${screen}: it drops the third line of each list only when it runs over`, '/majors/geology', async (tab) => {
+    await tab.evaluate(() => (window.print = () => {}));
+    const lines = async () => {
+      await tab.getByRole('button', { name: app('share.print') }).click();
+      await tab.emulateMedia({ media: 'print' });
+      const shown = await tab.locator('[data-summary] li').locator('visible=true').count();
+      const pages = (await tab.pdf({ preferCSSPageSize: true })).toString('latin1').match(/\/Type\s*\/Page\b/g)!.length;
+      await tab.emulateMedia({ media: 'screen' });
+      return `${shown} lines, ${pages} page`;
+    };
+    const first = await lines();
+    must(first === '6 lines, 1 page', `With room to spare, it has ${first}`);
+    // Longer, a line at a time, until three lines no longer fit
+    const grow = (rows: number) => tab.evaluate((rows) => ((document.querySelector('[data-summary] dl + p') as HTMLElement).innerHTML = Array(rows).fill('Made-up line').join('<br>')), rows);
+    let rows = 3;
+    let now = first;
+    while (now === '6 lines, 1 page' && rows < 60) (await grow(++rows), (now = await lines()));
+    must(now === '4 lines, 1 page', `Once it runs over, it has ${now}`);
+    await grow(3);
+    must((await lines()) === first, 'It stayed short after the text fit again');
+    must(!(await tab.locator('[data-summary]').locator('visible=true').count()), 'The summary shows on the screen');
+  }, { viewport }); // prettier-ignore
 check('Route: Community college changes the steps, and the browser remembers it', '/majors/geology', async (tab) => {
   await tab.getByText(app('route.communityCollege'), { exact: true }).first().click();
   await tab.getByText(say('pathTransfer')).waitFor({ timeout: 3000 });

@@ -128,7 +128,7 @@ export function majorView(id: string, c: Content) {
   const tagline: string = guide ? guide.tagline.text : major.longerDescription;
 
   const typeName = (t: string): string => c.interestTypes[t].name;
-  const sections = guide ? { like: like(guide), fit: fit(guide), careers: careers(guide), ready: ready(guide) } : undefined;
+  const sections = guide ? { like: like(guide), fit: fit(guide), careers: careers(guide), ready: ready(guide), summary: summary(guide) } : undefined;
 
   // ---------- What it's like ----------
   function like(g: any) {
@@ -334,6 +334,38 @@ export function majorView(id: string, c: Content) {
         },
       },
     }; // prettier-ignore
+  }
+
+  // ---------- The printed summary: docs/page-models/major.md, part 9 ----------
+  function summary(g: any) {
+    // The page's source list isn't on the paper, so neither are the numbers that point to it
+    const plain = (w: Written) => cited(w).filter((part) => typeof part === 'string').join('').trim(); // prettier-ignore
+    const jobs = jobsOf(g);
+    const rated = jobs.some((j) => j.figures.aiRating);
+    const from = (ids: string[]) => listOf([...new Set(ids.map((s) => source(s).organization as string))]);
+    const jobSources = jobs.flatMap(({ figures: { sources: s, aiRating } }) => [s.pay, s.outlook, ...(aiRating ? [s.aiRating] : [])]);
+    const sourcesLine = figures
+      ? say('printSources', { jobs: from(jobSources), colleges: from([figures.source]) })
+      : // With no college figures, only its first sentence is true
+        say.template('printSources').split('{jobs}.')[0] + from(jobSources) + '.';
+    return {
+      overview: plain(g.whatItsLike.overview),
+      loveIt: g.whoItFits.loveIt.slice(0, 3) as string[],
+      thinkTwice: g.whoItFits.thinkTwice.slice(0, 3) as string[],
+      growthYear: lastYear(years(jobs[0].figures.sources.outlook)),
+      rated,
+      jobs: jobs.map(({ name, figures: { pay, growth, aiRating } }) => ({
+        name,
+        pay: pay.median.moreThan ? say('payOver', { pay: money(pay.median.amount, pay.per) }) : money(pay.median.amount, pay.per),
+        hourly: pay.per === 'hour',
+        growth: signed(growth),
+        ai: aiRating ? app(`ai.level${LEVELS.indexOf(aiRating) + 1}`) : say('notRated'),
+      })),
+      howYouGetIn: plain(g.getReady.howYouGetIn),
+      whatToDo: { 'high-school': plain(g.getReady.whatToDo.highSchool), 'community-college': plain(g.getReady.whatToDo.communityCollege) },
+      sourcesLine,
+      checked: monthOf(g.lastChecked),
+    };
   }
 
   // ---------- Where to apply ----------

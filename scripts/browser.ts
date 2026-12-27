@@ -33,10 +33,9 @@ export const SIZES = [
 // How many tabs to use at once. The page checks and the screenshots run side by side, and leave some of the computer free.
 export const TABS = Math.max(2, Math.floor(os.availableParallelism() * 0.4));
 
-/** Starts the finished sample site and a browser, runs `work`, then stops both. `args` go to the browser. */
-export async function withSite(work: (site: string, browser: import('playwright').Browser) => Promise<void>, args: string[] = []) {
-  const entry = 'apps/web/dist-samples/server/entry.mjs';
-  if (!fs.existsSync(entry)) throw new Error('There’s no sample build to open. Run “npm run build:samples” first.');
+/** Starts a finished site, the sample one unless told otherwise, and a browser. Runs `work`, then stops both. `args` go to the browser. */
+export async function withSite(work: (site: string, browser: import('playwright').Browser) => Promise<void>, args: string[] = [], entry = 'apps/web/dist-samples/server/entry.mjs') {
+  if (!fs.existsSync(entry)) throw new Error(`There’s no build to open at ${entry}. Run “npm run build:samples” or “npm run build” first.`);
   if (!fs.existsSync(chromium.executablePath()) && !process.env.CI) {
     throw new Error('The checks need their own copy of the Chromium browser. Run “npx playwright install chromium” once.');
   }
