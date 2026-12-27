@@ -337,6 +337,7 @@
       "prosthetics-and-orthotics"
     ],
     "computer-science": [
+      "computer-engineering",
       "computer-graphics-and-visualization",
       "artificial-intelligence",
       "informatics",
@@ -352,7 +353,6 @@
       "computational-biology-and-bioinformatics",
       "operations-research",
       "game-design-and-development",
-      "computer-engineering",
       "actuarial-science",
       "human-computer-interaction",
       "sports-analytics",
@@ -360,7 +360,9 @@
     ],
     "psychology": [
       "social-psychology",
+      "neuroscience",
       "behavioral-economics",
+      "social-work",
       "sociology",
       "criminology",
       "anthropology",
@@ -376,9 +378,7 @@
       "urban-and-regional-planning",
       "philosophy-politics-and-economics-ppe",
       "political-science",
-      "human-development-and-family-studies",
-      "international-relations",
-      "archaeology"
+      "human-development-and-family-studies"
     ],
     "mechanical-engineering": [
       "mechanical-engineering-technology",

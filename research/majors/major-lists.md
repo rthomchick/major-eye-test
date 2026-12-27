@@ -501,10 +501,11 @@ Every other major is simply lowercase. “(General)” is dropped.
 | The same math level | 1 |
 | Math one level apart | ½ |
 | A subject word in their names, from the list below | 4 |
+| Being one of the 38 pairs that always count as close, listed below | 8 |
 
 Codes starting with 30, the government’s mixed group, don’t earn the 2 points. A major with no code borrows the codes of the majors it’s offered within. Ties go to closer codes, then to the major with more graduates. Graduate counts arrived on Dec 27, 2026.
 
-## The 20 closest, without subject words
+## The 20 closest, without subject words or pairs
 
 | Major | Inner ring | Outer ring |
 |---|---|---|
@@ -519,14 +520,62 @@ Codes starting with 30, the government’s mixed group, don’t earn the 2 point
 | Toy Design | Interior Design; Illustration; Fashion Design; Industrial Design; Comics & Sequential Art; Game Art; Graphic Design; Studio Art | Film & Video Production; Dance; Music Production & Audio Engineering; Photography; Visual Effects; Theatre Arts; Music (General); Music Performance; Film & Media Studies; Musical Theatre; Music Composition; Theatre Design & Technology |
 | Interdisciplinary Studies | Philosophy; Linguistics; Classics; American Studies; East Asian Studies; Jewish Studies; Latin American Studies; Middle Eastern Studies | African Studies; Medieval Studies; English Literature; Liberal Arts; History; Creative Writing; Art History; Religious Studies; African American Studies; Comparative Literature; Chicana/o & Latina/o Studies; Medical Humanities |
 
-## The 20 closest as approved, where subject words change them
+## The 20 closest as approved, where subject words or pairs change them
 
 | Major | Inner ring | Outer ring |
 |---|---|---|
-| Computer Science | Computer Graphics & Visualization; Artificial Intelligence; Informatics; Information Technology; Cybersecurity; Web Development; Mathematics; Statistics | Applied Mathematics; Software Engineering; Data Science; Financial Mathematics; Computational Biology & Bioinformatics; Operations Research; Game Design & Development; Computer Engineering; Actuarial Science; Human-Computer Interaction; Sports Analytics; User Experience (UX) Design |
+| Computer Science | Computer Engineering; Computer Graphics & Visualization; Artificial Intelligence; Informatics; Information Technology; Cybersecurity; Web Development; Mathematics | Statistics; Applied Mathematics; Software Engineering; Data Science; Financial Mathematics; Computational Biology & Bioinformatics; Operations Research; Game Design & Development; Actuarial Science; Human-Computer Interaction; Sports Analytics; User Experience (UX) Design |
+| Psychology | Social Psychology; Neuroscience; Behavioral Economics; Social Work; Sociology; Criminology; Anthropology; Social Sciences (General) | Global Studies; Gender & Women’s Studies; Science, Technology & Society; Disability Studies; Economics; Cognitive Science; Geography; Public Policy; Urban & Regional Planning; Philosophy, Politics & Economics (PPE); Political Science; Human Development & Family Studies |
 | Mechanical Engineering | Mechanical Engineering Technology; Electrical Engineering; Civil Engineering; Computer Engineering; Chemical Engineering; Engineering (General); Agricultural & Biological Engineering; Architectural Engineering | Robotics Engineering; Petroleum Engineering; Manufacturing Engineering; Naval Architecture & Marine Engineering; Mining Engineering; Energy Engineering; Biomedical Engineering; Aerospace Engineering; Environmental Engineering; Materials Science & Engineering; Engineering Physics; Nuclear Engineering |
 | Studio Art | Comics & Sequential Art; Game Art; Art History; Jewelry & Metalsmithing; Film & Video Production; Interior Design; Illustration; Dance | Fashion Design; Music Production & Audio Engineering; Industrial Design; Photography; Toy Design; Visual Effects; Graphic Design; Theatre Arts; Music (General); Music Performance; Film & Media Studies; Musical Theatre |
 | Music Education | Art Education; Secondary Education; Physical & Health Education; Elementary Education; Early Childhood Education; Teaching English to Speakers of Other Languages (TESOL); Special Education; Education (General) | Middle School Education; Instructional Design; Music Therapy; Agricultural Education; Music (General); Child Life; Criminal Justice; Social Work; Human Services; Music Performance; Music Production & Audio Engineering; Music Business |
+
+## Pairs that always count as close
+
+Richard chose these 38 pairs by judgment on Dec 26, 2026. They don't come from a data source. Codes, fields and names miss some majors that students would expect to see together, such as Economics and Finance.
+
+Each pair adds 8 points, in both directions, and counts as having similar subjects. The rest of the rule stays the same, including how ties are broken. The list is `ALWAYS_CLOSE` in `apps/web/src/related-majors.ts`.
+
+| Major | Always close to |
+|---|---|
+| Economics | Finance |
+| Finance | Actuarial Science |
+| Political Science | Public Administration |
+| Public Policy | Public Administration |
+| Paralegal Studies | Legal Studies |
+| Criminal Justice | Criminology |
+| Criminal Justice | Forensic Science |
+| Social Work | Psychology |
+| Social Work | Sociology |
+| Marketing | Advertising |
+| Marketing | Public Relations |
+| International Business | International Relations |
+| Hospitality & Tourism Management | Culinary Arts |
+| Early Childhood Education | Human Development & Family Studies |
+| Special Education | Communication Sciences & Disorders |
+| Kinesiology & Exercise Science | Physical & Health Education |
+| Nutrition & Dietetics | Food Science |
+| Neuroscience | Psychology |
+| Biochemistry | Pharmaceutical Sciences |
+| Microbiology | Medical Laboratory Science |
+| Biomedical Engineering | Biomedical Sciences |
+| Chemistry | Chemical Engineering |
+| Physics | Mathematics |
+| Plant Biology | Horticulture |
+| Zoology | Animal Science |
+| Animal Science | Veterinary Technology |
+| Oceanography | Marine & Coastal Management |
+| Atmospheric Science & Meteorology | Climate Science |
+| Computer Science | Computer Engineering |
+| Artificial Intelligence | Robotics Engineering |
+| Information Systems | Business Analytics |
+| Human-Computer Interaction | User Experience (UX) Design |
+| Animation | Computer Graphics & Visualization |
+| Architecture | Architectural Engineering |
+| Architecture | Urban & Regional Planning |
+| Supply Chain Management | Industrial & Systems Engineering |
+| Screenwriting | Creative Writing |
+| Art History | Museum Studies |
 
 ## Subject words
 
