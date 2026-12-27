@@ -1,13 +1,17 @@
 // Tests what the Major page works out: its figures, set answers, sources, colleges and the student's match. How it looks is checked elsewhere.
 import fs from 'node:fs';
+import os from 'node:os';
+import path from 'node:path';
 import us from '../packages/carotte/components/us-map.mjs';
 import { readCatalog } from '../apps/web/integrations/catalog.mjs';
+import { photoFiles } from '../apps/web/integrations/photo-files.mjs';
 import { filtered, NO_FILTERS, schoolRow, sorted } from '../apps/web/src/major/colleges.ts';
 import { amount, bannerGrowth, compared, ease, lastYear, money, signed } from '../apps/web/src/major/figures.ts';
 import { placeOnMap } from '../apps/web/src/major/place-on-map.ts';
 import { relatedMap } from '../apps/web/src/major/related.ts';
 import { resultFor } from '../apps/web/src/major/result.ts';
 import { embedded, majorView } from '../apps/web/src/major/view.ts';
+import { ownPhoto } from '../apps/web/src/photos.ts';
 import { wordsFrom } from '../apps/web/src/words.ts';
 import { testRules } from '../apps/web/src/test-rules/index.ts';
 import { aiAnswer } from '../schema/ai-answer.ts';
@@ -99,6 +103,33 @@ same('under 100 graduates, growth waits for Richard’s yes', [banner(small).len
 same('a bigger major’s growth can be hidden, and its counts stay', banner((c) => (c.majors.geology.showGrowth = false)), ['Colleges offering it', 'Graduates per year']);
 same('with no figures, the banner has none', banner((c) => delete c.majorFigures.geology), []);
 is('a major with no photo or quote uses its field’s', (() => { const x = page('geology', (c) => { delete c.photos['major-geology']; delete c.quotes['major-geology']; }); return x.photo && x.guide.like.quote; })()); // prettier-ignore
+
+// Photos wait for approval. Microbiology has no guide, Hydrology's is a draft and Geology's is published.
+const waiting = (id) => (c) => { c.photos[`major-${id}`] = { ...c.photos['major-geology'], id: 'waiting0000', subject: `major-${id}`, approved: undefined }; }; // prettier-ignore
+const shown = (id, change) => {
+  const p = page(id, change).photo;
+  return p && [p.image, p.credit];
+};
+const field = ['madeupfiel0', 'Example Person'];
+same('a photo waiting for approval doesn’t show; the field’s photo and credit do', [shown('microbiology', waiting('microbiology')), shown('hydrology', waiting('hydrology'))], [field, field]);
+same('a photo with an approval date shows, with no guide', shown('microbiology'), ['b5wbCTg4vUI', 'Guy Grandjean']);
+same('a photo with no date shows once its guide is published', shown('geology', waiting('geology')), ['waiting0000', 'Valentin Lacoste']);
+{
+  const x = page('microbiology', (c) => (waiting('microbiology')(c), delete c.photos['field-SCI']));
+  same('a waiting photo with no field photo leaves no photo and no credit', [x.photo, x.credits], [undefined, []]);
+  const c = sampleContent();
+  waiting('hydrology')(c);
+  same('other pages get a major’s own approved photo, and never its field’s', [ownPhoto('microbiology', c)?.id, ownPhoto('hydrology', c), ownPhoto('italian', c)], ['b5wbCTg4vUI', undefined, undefined]);
+
+  const T = fs.mkdtempSync(path.join(os.tmpdir(), 'met-photo-files-'));
+  fs.cpSync('fixtures', T, { recursive: true });
+  const list = JSON.parse(fs.readFileSync(path.join(T, 'photos.json'), 'utf8'));
+  const before = photoFiles(T);
+  fs.writeFileSync(path.join(T, 'photos.json'), JSON.stringify(list.map((p) => (p.subject.startsWith('major-') ? { ...p, approved: undefined } : p))));
+  const after = photoFiles(T);
+  same('the site leaves out the file of a photo that’s waiting', [before.includes('b5wbCTg4vUI'), after.includes('b5wbCTg4vUI'), after.includes('U8Zq6oXjAr0')], [true, false, true]);
+  fs.rmSync(T, { recursive: true });
+}
 
 const jobPhotos = (change) => {
   const { careers } = page('geology', change).guide;

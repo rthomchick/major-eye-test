@@ -42,7 +42,19 @@ Every page sits inside `src/layouts/Site.astro`. It adds the header, the feedbac
 
 **Closed colleges:** the government's list can be a year or more behind. When a college closes, add it to `data/closed-colleges.json` with its federal ID, its name as the government has it, its closing date and a source. Use a year and month if no source gives the day. The site follows the list on the next build, without running `npm run colleges`. Add a college only in its last month or later, because its pages say "No longer open" right away.
 
-**Photos:** add the approved photo to `data/photos.json`, then run `npm run photos -- --from <folder>`. Keep originals outside the project, with the Unsplash ID in each name.
+**Photos:** Claude picks, downloads and crops every photo. Richard approves a major's photo when he signs off its guide, and the ten field photos once, as a set.
+
+1. Download the photo with the free download on its own Unsplash page. If the page blocks it, stop and say so. Don't work around it, and don't ask Richard to download it.
+2. Keep the original outside the project, with the Unsplash ID in its name.
+3. Add it to `data/photos.json`. Copy the photographer and links from Unsplash. Leave out `approved`, unless Richard has already approved the photo. Field photos can't go in without it.
+4. Run `npm run photos -- --from <folder>`.
+
+A major's photo shows only once it has an `approved` date or its guide is published. Until then, the banner has the field's photo, and the build leaves the waiting picture out of the site. That rule is in `src/photos.ts`, and no page should repeat it:
+
+- `bannerPhoto(id, content)` is for a guide's banner. It falls back to the field's photo.
+- `ownPhoto(id, content)` is for Browse majors and My results. It's undefined if there's no approved photo, and then the card is plain.
+
+Get a picture's address from `virtual:photo-files`, by its Unsplash ID.
 
 ## The student's own results
 

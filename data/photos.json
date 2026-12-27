@@ -7,8 +7,12 @@
       "name": "Valentin Lacoste",
       "profile": "https://unsplash.com/@valentinlacoste"
     },
-    "cropCenter": { "x": 50, "y": 50 },
+    "cropCenter": {
+      "x": 50,
+      "y": 50
+    },
     "downloaded": "2026-12-27",
-    "license": "Unsplash License"
+    "license": "Unsplash License",
+    "approved": "2026-12-20"
   }
 ]

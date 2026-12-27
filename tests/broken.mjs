@@ -529,6 +529,14 @@ run(
 );
 run(
   'Photo',
+  'a field photo with no approval date',
+  ed('photos.json', (l) => {
+    delete l.find((p) => p.subject === 'field-SCI').approved;
+  }),
+  /madeupfiel0: approved is missing/,
+);
+run(
+  'Photo',
   'a field photo missing at launch',
   ed('photos.json', (l) => l.filter((p) => p.subject !== 'field-HUM')),
   /field-HUM before launch/,

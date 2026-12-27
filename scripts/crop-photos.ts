@@ -1,4 +1,4 @@
-// Crops each approved photo in data/photos.json for the site: 1200 by 800 pixels, WebP, under 250 KB, saved in data/images/.
+// Crops each photo in data/photos.json for the site: 1200 by 800 pixels, WebP, under 250 KB, saved in data/images/.
 //   npm run photos -- --from <folder>      the folder that holds the photos as downloaded from Unsplash. It has to be outside this project
 //   --only <Unsplash ID>                   crop one photo
 //   --photos <file>, --to <folder>         use other locations
@@ -32,7 +32,7 @@ else {
   const inside = path.relative(fs.realpathSync('.'), fs.realpathSync(from));
   if (!inside.startsWith('..') && !path.isAbsolute(inside)) stops.push(`${from} is inside the project. Originals stay outside it, because the project is public`);
 }
-if (!fs.existsSync(list)) stops.push(`There’s no ${list} yet. It lists the approved photos`);
+if (!fs.existsSync(list)) stops.push(`There’s no ${list} yet. It lists the photos to crop`);
 if (stops.length) quit();
 
 type Photo = { id: string; subject: string; cropCenter: { x: number; y: number } };

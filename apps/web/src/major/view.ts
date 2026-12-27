@@ -3,6 +3,7 @@
 import { aiAnswer, type AiAnswer } from '../../../../schema/ai-answer.ts';
 import { app } from '../app-words.ts';
 import type { Content } from '../content.ts';
+import { bannerPhoto } from '../photos.ts';
 import { listOf, startCase } from '../words.ts';
 import { sorted, type College } from './colleges.ts';
 import { amount, bannerGrowth, compared, ease, lastYear, money, monthOf, percent, signed, yearRange } from './figures.ts';
@@ -111,7 +112,7 @@ export function majorView(id: string, c: Content) {
 
   // ---------- Banner ----------
   const figures = c.majorFigures[id];
-  const photo = c.photos[`major-${id}`] ?? c.photos[`field-${major.field}`];
+  const photo = bannerPhoto(id, c);
   const credit = (p: any) => ({ credit: p.photographer.name, creditHref: unsplash(p.photographer.profile), photoHref: unsplash(p.page) });
   const credits: ReturnType<typeof credit>[] = photo ? [credit(photo)] : [];
   const stats: { label: string; value: string | number }[] = [];

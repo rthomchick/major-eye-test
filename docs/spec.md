@@ -148,7 +148,7 @@ The table lists the data the app needs and the rules already decided. Fields, li
 | Guides (89) | Claude drafts and checks the claims, then a named person signs off (see Content) | Written new for this app. The build fails if a guide points to a source, a figure or a related major that doesn’t exist |
 | Career and outcome figures | BLS, New York Fed and College Scorecard files, downloaded by hand once a year | See Career numbers and Outcome figures below |
 | Fast Facts | IPEDS bachelor’s completions for two years | See Part 2 of Guide hero banner |
-| Photos | Unsplash. The guide researcher suggests; Richard approves, then downloads by hand | See Part 3 of Guide hero banner |
+| Photos | Unsplash. Claude picks, downloads and crops each one. Richard approves it as part of the guide (Richard, Dec 27) | See Part 3 of Guide hero banner |
 
 **IPEDS details the build must handle:** program codes are integers (`03.0104` is queried as `30104`); `award_level=7` is bachelor's; suppressed counts (−3) show as "withheld", not zero; Puerto Rico and territories are listed but not mapped. Those 14 majors show an empty state that points to the majors they’re usually offered within.
 
@@ -620,18 +620,19 @@ Every banner shows the same three facts, in this order, all from federal IPEDS b
 
 ### Part 3: Photo pipeline
 
-Each major gets one Unsplash photo, cropped to 3:2 at build time for both desktop and phone and served from the repo with a credit. The guide researcher suggests each photo, and Richard approves it before it’s used (Richard, Dec 23). Nothing is picked at runtime.
+Each major gets one Unsplash photo, cropped to 3:2 at build time for both desktop and phone and served from the repo with a credit. Claude picks, downloads and crops each photo, and Richard approves it as part of the guide (Richard, Dec 27). Nothing is picked at runtime.
 
 **Choosing a photo**
 
-- Look for landscape photos under the free Unsplash License only, never Unsplash+ (Richard, Dec 20). The Unsplash connector can help with searching; nothing is downloaded through it.
+- Look for landscape photos under the free Unsplash License only, never Unsplash+ (Richard, Dec 20). The Unsplash connector can help with searching. Photos are downloaded from their own pages on unsplash.com.
 - Show people doing the work where possible (a lab, a field site, a rehearsal), not objects or stock poses. No identifiable minors as the subject, no close-ups of recognizable faces, no prominent logos (Richard, Dec 20), no text in the image.
 - The photo must still read when cropped to 3:2; reject panoramas and tall shots.
 - Record each choice in a photo record: which major, field or career it’s for, the Unsplash ID and page, the photographer and their profile link, the center of the crop, the download date and the license. Career photos also store alt text. Each record is one photo (Richard, Dec 21). The fields are in [Photo, Quote and Source](content-models.md). File names are in the [content schema](content-schema.md).
 
 **Download and crop**
 
-- Richard downloads each approved photo by hand from unsplash.com, under the Unsplash License (Richard, Dec 20). Originals go in a backed-up folder outside Git, named by Unsplash ID.
+- Claude downloads each photo with the free download on its unsplash.com page, under the Unsplash License (Richard, Dec 27). If the page blocks it, Claude stops and says so. It doesn’t work around the block or ask Richard to download the photo. Originals go in a backed-up folder outside Git, with the Unsplash ID in each name.
+- A major’s photo stays off the live site until its guide is signed off. Until then, the page shows the field’s photo. Changing the photo or its crop later needs a new sign-off. The 6 photos already chosen count as approved (Richard, Dec 27).
 - A build script reads the originals from that folder and makes one 1200×800 WebP crop of each, around its crop center, at quality about 78. Commit only the WebP crops.
 - Serve with `width`/`height` attributes to prevent layout shift; `loading="eager"` and `fetchpriority="high"` on the hero only.
 
@@ -651,7 +652,7 @@ Each major gets one Unsplash photo, cropped to 3:2 at build time for both deskto
 | Music Education | Samuel Sianipar | `4TNd3hsW3PM` |
 | Studio Art | Cat Guffin | `0Ip-dmYYIcI` |
 
-Order (Richard, Dec 20): the 10 field photos and these 6 first, downloaded by hand. Then the guides going to testers, then the rest by field. It’s a goal, not a gate: a missing photo never holds up a guide. Career photos, one per job, wait until after the tester round; a career panel without one closes up, with no gray box.
+Order (Richard, Dec 20): the 10 field photos and these 6 first. Field photos don’t belong to a guide, so Richard approves all 10 once, as a set (Richard, Dec 27). Then the guides going to testers, then the rest by field. It’s a goal, not a gate: a missing photo never holds up a guide. Career photos, one per job, wait until after the tester round; a career panel without one closes up, with no gray box.
 
 ## Acceptance criteria and test plan
 

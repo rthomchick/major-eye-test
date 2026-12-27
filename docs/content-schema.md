@@ -35,7 +35,7 @@ Written text and script-filled figures live in separate files, joined by ID. Tha
 | `slider-pairs.json` | The 28 slider pairs | Richard |
 | `outcome-groups.json` | Each group’s official name and its name in a sentence | Claude drafts, Richard approves |
 | `quotes.json` | Picked quotes only | Guide researcher suggests, Richard picks |
-| `photos.json` | Approved photos only | Guide researcher suggests, Richard approves |
+| `photos.json` | Approved photos, and photos waiting for their guide’s sign-off | Claude picks, Richard approves with the guide |
 | `sources/<source-id>.json` | One web page per file | Guide researcher |
 | `app-text.json` | Shared labels, messages and built sentences | Claude drafts, Richard approves |
 | `pages/<page>.json` | The browser tab title, link preview and text for one page. There are eight. | Claude drafts, Richard approves |
@@ -511,7 +511,7 @@ All four are required.
 
 # 7. Photo, Quote and Source
 
-Photos and quotes are optional for every major. The guide researcher suggests photos, and only the ones Richard approves go in the file. Sources are how a reviewer checks a claim without redoing the research.
+Photos and quotes are optional for every major. Claude picks photos, and Richard approves each one as part of its guide. A photo can be in the file before it’s approved, but it stays off the live site until then. Sources are how a reviewer checks a claim without redoing the research.
 
 ## Photo: `photos.json`
 
@@ -523,6 +523,7 @@ Photos and quotes are optional for every major. The guide researcher suggests ph
 | `photographer` | Name and profile link | Yes |
 | `cropCenter` | One point, as percentages from the left and top | Yes |
 | `downloaded`, `license` | The only license allowed is “Unsplash License” | Yes |
+| `approved` | The date Richard approved it. A photo picked for a guide leaves this out, because the guide’s sign-off approves it. | Field photos and the six chosen before the build |
 | `description` | For screen readers | Job photos only |
 
 ```json
@@ -536,7 +537,8 @@ Photos and quotes are optional for every major. The guide researcher suggests ph
   },
   "cropCenter": { "x": 50, "y": 40 },
   "downloaded": "2026-12-23",
-  "license": "Unsplash License"
+  "license": "Unsplash License",
+  "approved": "2026-12-20"
 }
 ```
 

@@ -41,9 +41,11 @@ What changed in Major Eye Test, newest first.
 - Growth shows for the 19 majors with under 100 graduates in 2018–19. Richard decided this on Dec 27, 2026.
 - `data/closed-colleges.json`, a list kept by hand of colleges that closed before the government's list says so. It has ten, each with its closing date and sources. The site and `npm run colleges` both follow it, so an update can't undo it.
 - "Too few applicants to show a rate", for the colleges with under 20 first-year applicants. They sort with the colleges that have no rate.
+- An approval date for photos. A major's photo stays off the site until it has one or its guide is published; its page shows the field's photo until then. Field photos have to have a date.
 
 ### Changed
 
+- Claude now picks, downloads and crops every photo, and Richard approves it with the guide. The spec, content models and content schema say so (Richard, Dec 27).
 - Growth no longer shows for seven majors that include a federal code that was new in 2020. `research/majors/major-lists.md` has the reason.
 
 - College lists cite the government file that says which colleges have open admission.

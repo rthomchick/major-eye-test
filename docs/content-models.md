@@ -546,11 +546,11 @@ Figures for a group of related majors, because these sources rarely cover one ma
 
 # 8. Photo, Quote and Source
 
-The guide researcher suggests photos and Richard approves them. Richard picks quotes. Both are optional for every major. Sources are how a reviewer checks a claim without redoing the research.
+Claude picks photos, and Richard approves each one as part of its guide. Richard picks quotes. Both are optional for every major. Sources are how a reviewer checks a claim without redoing the research.
 
 ## Photo
 
-One record per approved Unsplash photo. The guide researcher follows the photo rules in the spec. Job photos wait until after the tester round.
+One record per Unsplash photo. A major’s photo is approved when its guide is signed off. The ten field photos are approved once, as a set. Until a photo is approved, it stays off the live site. The guide researcher follows the photo rules in the spec. Job photos wait until after the tester round.
 
 | Field | Required | Filled by | Decided in |
 | --- | --- | --- | --- |
@@ -558,7 +558,8 @@ One record per approved Unsplash photo. The guide researcher follows the photo r
 | **Unsplash ID and page** | Yes | Skill, approved by Richard | Spec |
 | **Photographer and profile link** | Yes | Skill, approved by Richard | Spec |
 | **Crop center** | Yes | Skill, approved by Richard | Spec |
-| **Download date and license** | Yes | Richard, when he downloads it | Spec |
+| **Download date and license** | Yes | Claude, when it downloads the photo | Spec |
+| **Approval date** | Field photos and the six chosen before the build | Claude, after Richard approves | Spec |
 | **Description for screen readers** | Job photos only | Claude, approved by Richard, after the tester round | Spec, Models (who drafts) |
 
 | Photo of | Where it appears | If missing |
@@ -770,7 +771,7 @@ Four skills produce the guides, working on one guide or one job at a time. The f
 | Skill | What it does |
 | --- | --- |
 | **Planner** | Checks that a major is ready, picks its jobs, proposes new ones and lists the questions to research |
-| **Researcher** | Finds a source and a passage for each fact. Suggests photos, quotes and videos. |
+| **Researcher** | Finds a source and a passage for each fact. Picks a photo, and suggests quotes and videos. |
 | **Drafter** | Writes the guide or the job’s text from that evidence only, then runs the checks |
 | **Checker** | Opens every source, compares it with the text and writes a report. Never edits the guide. |
 
@@ -786,7 +787,7 @@ If the checker finds problems, there’s one round of fixes and a recheck. Anyth
 | **Job** | The planner uses an approved job if one fits. If not, it proposes one. Once Richard approves it, the drafter writes its description, license rule and how to start. |
 | **Source** | The researcher adds the sources it uses. Each fact keeps the passage that proves it. |
 | **Quote** | The researcher suggests candidates and the checker confirms them. Richard picks. |
-| **Photo** | The researcher suggests a photo and a crop center. Richard approves and downloads it. Job photos wait until after the tester round. |
+| **Photo** | The researcher picks a photo and a crop center. The session running the skills downloads and crops it before the review. Richard approves it with the guide. Job photos wait until after the tester round. |
 | **Slider pair** | The drafter picks five from the approved list, then adds a step, a note and a reason |
 | **Major, Field, Interest type** | Read only. The skills flag mistakes. |
 | **College, Outcome group** | Read only |
