@@ -26,6 +26,8 @@ What changed in Major Eye Test, newest first.
 - The rules that choose each major, with Undo, in the same module as scoring. Tests replay every matchup in the worked examples.
 - `npm run simulate`, which has the baseline's 6,000 made-up students take tests with the app's own rules and compares the scores with the baseline. `npm run check` runs it too.
 - The history module, the only code that reads or writes saved tests and settings in the browser.
+- Federal codes for all 290 majors, how each name reads inside a sentence, and “usually offered within” for the 13 majors no college reports. Richard approved them on Dec 26, 2026; the reasons are in `research/majors/major-lists.md`.
+- The rule for how close two majors are, with tests that hold it to ten approved maps. The related-majors map will use it.
 
 ### Changed
 
