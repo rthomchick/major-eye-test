@@ -238,5 +238,37 @@
     },
     "downloaded": "2026-12-23",
     "license": "Unsplash License"
+  },
+  {
+    "id": "madeupjob00",
+    "subject": "job-hydrologist",
+    "page": "https://unsplash.com/photos/made-up-madeupjob00",
+    "photographer": {
+      "name": "Example Photographer",
+      "profile": "https://unsplash.com/@made-up"
+    },
+    "cropCenter": {
+      "x": 50,
+      "y": 40
+    },
+    "downloaded": "2026-12-23",
+    "license": "Unsplash License",
+    "description": "Made-up description. A drawing of hills in blue-green."
+  },
+  {
+    "id": "madeupjob01",
+    "subject": "job-geoscientist",
+    "page": "https://unsplash.com/photos/made-up-madeupjob01",
+    "photographer": {
+      "name": "Example Person",
+      "profile": "https://unsplash.com/@made-up"
+    },
+    "cropCenter": {
+      "x": 50,
+      "y": 40
+    },
+    "downloaded": "2026-12-23",
+    "license": "Unsplash License",
+    "description": "Made-up description. A drawing of hills in orange and brown."
   }
 ]

@@ -27,6 +27,7 @@ Give every new sample at least one of them.
 | To see | Use |
 |---|---|
 | A complete guide, with a video, a quote, a photo and four jobs | Geology |
+| A job with a photo | Hydrologist and Geoscientist, in Geology. The other sample jobs have none |
 | A guide with gaps: no video, quote, photo or related majors, some outcome figures missing, and a job with no pay range, employers or AI rating | Italian |
 | Under construction, with a half-written draft | Hydrology |
 | Under construction, with no guide at all | Microbiology |

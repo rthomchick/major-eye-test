@@ -99,6 +99,13 @@ same('under 100 graduates, growth waits for Richard’s yes', [banner(small).len
 same('with no figures, the banner has none', banner((c) => delete c.majorFigures.geology), []);
 is('a major with no photo or quote uses its field’s', (() => { const x = page('geology', (c) => { delete c.photos['major-geology']; delete c.quotes['major-geology']; }); return x.photo && x.guide.like.quote; })()); // prettier-ignore
 
+const jobPhotos = (change) => {
+  const { careers } = page('geology', change).guide;
+  return [careers.paths.map((p) => Boolean(p.image && p.alt)), careers.photoCredits];
+};
+same('two jobs have a photo and a description of it, and are credited', jobPhotos(), [[true, true, false, false], 'Photos on Unsplash: Example Photographer and Example Person']);
+same('with no job photos, there are no credits', jobPhotos((c) => Object.keys(c.photos).forEach((k) => k.startsWith('job-') && delete c.photos[k])), [[false, false, false, false], undefined]);
+
 // Under construction
 const soon = page('microbiology');
 is('a major with no guide has its description, colleges and sources', !soon.guide && soon.tagline.length > 10 && soon.apply.colleges.length > 5 && soon.sources.length > 0);
