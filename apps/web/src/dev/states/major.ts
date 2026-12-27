@@ -1,0 +1,78 @@
+// The Major page's private states: /dev/states/major/<name>. Each one is the real page, with sample content changed as the state needs.
+import type { Content } from '../../content.ts';
+import type { Step } from './steps.ts';
+
+type Part = 'what-its-like' | 'who-it-fits' | 'careers' | 'get-ready' | 'keep-exploring';
+export type MajorState = {
+  major?: string;
+  tests?: number;
+  /** The drawing shows one part of the page, so the state does too */
+  only?: Part;
+  change?: (c: Content) => void;
+  steps?: Step[];
+  colleges?: 'waits' | 'fails';
+  location?: 'fails';
+};
+const fed = (c: Content) => c.outcomeFigures.newYorkFed.find((g: any) => g.id === c.majors.geology.outcomeGroups.newYorkFed);
+const firstJob = (c: Content) => c.jobFigures[c.guides.geology.careers.jobs[0].job];
+const showAll: Step = { press: '.ct-schools button', saying: 'Show all' };
+
+export const majorStates: Record<string, MajorState> = {
+  'no-test': { only: 'who-it-fits' },
+  'one-test': { tests: 1, only: 'who-it-fits' },
+  'three-tests': { tests: 3, only: 'who-it-fits' },
+  video: { tests: 1, only: 'what-its-like' },
+  'no-video': { tests: 1, only: 'what-its-like', change: (c) => delete c.guides.geology.whatItsLike.video },
+  top: { tests: 1 },
+  'no-quote-or-photo': { major: 'italian', tests: 1 },
+  'no-quote': { major: 'italian', tests: 1, only: 'what-its-like' },
+  'no-banner-figures': { tests: 1, change: (c) => delete c.majorFigures.geology },
+  'outcome-missing': {
+    tests: 1,
+    only: 'careers',
+    change: (c) => {
+      delete fed(c).graduateDegree;
+      delete fed(c).unemployment;
+    },
+  },
+  'outcomes-missing': { tests: 1, only: 'careers', change: (c) => delete c.majors.geology.outcomeGroups },
+  'no-pay-range': {
+    tests: 1,
+    only: 'careers',
+    change: (c) => {
+      delete firstJob(c).pay.low;
+      delete firstJob(c).pay.high;
+    },
+  },
+  'no-employers': { tests: 1, only: 'careers', change: (c) => delete firstJob(c).whoHires },
+  'some-not-rated': { tests: 1, only: 'careers', change: (c) => delete firstJob(c).aiRating },
+  'none-rated': { tests: 1, only: 'careers', change: (c) => c.guides.geology.careers.jobs.forEach((j: any) => delete c.jobFigures[j.job].aiRating) },
+  // Two jobs now shrink, so the set answer isn't the one the guide's text was written for
+  'ai-text-old': {
+    tests: 1,
+    only: 'careers',
+    change: (c) => c.guides.geology.careers.jobs.slice(0, 2).forEach((j: any) => (c.jobFigures[j.job].growth = -6)),
+  },
+  'high-school': { tests: 1, only: 'get-ready' },
+  'community-college': { tests: 1, only: 'get-ready', steps: [{ press: '[role=radio], .ct-seg button, .ct-seg label', saying: 'Community college' }] },
+  'colleges-loading': { major: 'microbiology', colleges: 'waits', steps: [showAll] },
+  'colleges-failed': { major: 'microbiology', colleges: 'fails', steps: [showAll] },
+  'colleges-no-match': {
+    major: 'microbiology',
+    steps: [{ pick: '.ct-schools select:has(option[value=AK])', value: 'AK' }, { press: '.ct-schools button', saying: 'More filters' }, { press: '.ct-schools button', saying: 'Public' }],
+  },
+  'colleges-location-refused': { major: 'microbiology', location: 'fails', steps: [{ press: '.ct-schools button', saying: 'Near me' }] },
+  'colleges-all': { tests: 1, only: 'get-ready', steps: [showAll] },
+  'few-colleges': { major: 'italian', tests: 1, only: 'get-ready' },
+  'no-code': { major: 'motorsport-engineering' },
+  'none-reported': { major: 'motorsport-engineering', change: (c) => (c.majors['motorsport-engineering'].federalCodes = { codes2020: ['99.9999'] }) },
+  'map-major': { tests: 1, only: 'keep-exploring', steps: [{ press: '.ct-mmap__node[aria-label^=Hydrology]' }] },
+  'map-legend': { tests: 1, only: 'keep-exploring', steps: [{ press: '.ct-mmap button', saying: 'Legend' }] },
+  'interest-types': { tests: 1, only: 'who-it-fits', steps: [{ press: '.major-more' }] },
+  'first-job': { tests: 1, only: 'careers' },
+  'second-job': { tests: 1, only: 'careers', steps: [{ press: '.ct-paths [role=tab]:nth-of-type(2)' }] },
+  sources: { tests: 1, only: 'keep-exploring' },
+  'sources-folded': { tests: 1, only: 'keep-exploring', steps: [{ press: '.ct-sources__acc' }] },
+  'under-construction': { major: 'microbiology', tests: 1 },
+  'no-scripts': { tests: 1 },
+};

@@ -1,0 +1,168 @@
+// Tests what the Major page works out: its figures, set answers, sources, colleges and the student's match. How it looks is checked elsewhere.
+import fs from 'node:fs';
+import us from '../packages/carotte/components/us-map.mjs';
+import { readCatalog } from '../apps/web/integrations/catalog.mjs';
+import { filtered, NO_FILTERS, schoolRow, sorted } from '../apps/web/src/major/colleges.ts';
+import { amount, bannerGrowth, compared, ease, lastYear, money, signed } from '../apps/web/src/major/figures.ts';
+import { placeOnMap } from '../apps/web/src/major/place-on-map.ts';
+import { relatedMap } from '../apps/web/src/major/related.ts';
+import { resultFor } from '../apps/web/src/major/result.ts';
+import { embedded, majorView } from '../apps/web/src/major/view.ts';
+import { wordsFrom } from '../apps/web/src/words.ts';
+import { testRules } from '../apps/web/src/test-rules/index.ts';
+import { aiAnswer } from '../schema/ai-answer.ts';
+import { history, sampleContent } from './helpers/content.mjs';
+let good = 0,
+  n = 0;
+const is = (what, ok, saw = '') => {
+  n++;
+  if (ok) good++;
+  console.log(ok ? '  ok ' : ' BAD ', 'Major page ', what, ok ? '' : JSON.stringify(saw)?.slice(0, 600));
+};
+const same = (what, saw, want) => is(what, JSON.stringify(saw) === JSON.stringify(want), saw);
+const refuses = (what, why, run) => {
+  let said = 'nothing';
+  try {
+    run();
+  } catch (e) {
+    said = e.message;
+  }
+  is(what, why.test(said), said);
+};
+/** The page for one major, after changing a copy of the samples */
+const page = (id, change = () => {}) => {
+  const c = sampleContent();
+  change(c);
+  return majorView(id, c);
+};
+const words = (parts) => parts.filter((p) => typeof p === 'string').join('');
+const jobsOf = (c) => c.guides.geology.careers.jobs.map((j) => c.jobFigures[j.job]);
+const fed = (c) => c.outcomeFigures.newYorkFed.find((g) => g.id === c.majors.geology.outcomeGroups.newYorkFed);
+
+// Words
+const say = wordsFrom([{ id: 'x', text: '{number} colleges', one: '1 college' }, { id: 'y', text: 'Hi {name}' }], 'a list');
+same('text fills in its blanks', [say('x', { number: 1234 }), say('x', { number: 1 }), say('y', { name: 'Ada' })], ['1,234 colleges', '1 college', 'Hi Ada']);
+refuses('a name that isn’t in the list stops the build', /no text named “z” in a list/, () => say('z'));
+refuses('a blank with nothing to fill it stops the build', /needs a value for \{name\}/, () => say('y'));
+
+// Figures
+same('growth is a whole percent with its sign', [5.4, -5.5, 0.3, -0.4, 0].map(signed), ['+5%', '−6%', '0%', '0%', '0%']);
+same('the banner says Steady within 2% either way', [2.4, -2.4, 2.6, -31].map(bannerGrowth), ['Steady', 'Steady', '+3%', '−31%']);
+same('growth is compared by the numbers students see', [compared(3.4, 3.1), compared(3.6, 3.1), compared(2.4, 3.1)], ['about average', 'above average', 'below average']);
+same('shares get the right words', [4, 5, 44, 45, 49, 50, 51, 59, 60].map(amount), [undefined, 'about 1 in 10', 'about 4 in 10', 'nearly half of', 'nearly half of', 'half of', 'more than half of', 'more than half of', 'most']);
+same('finding a job is “about as easily” within half a point', [ease(4.7, 4.2), ease(3.7, 4.2), ease(3.6, 4.2), ease(4.8, 4.2)], ['about as easily as most', 'about as easily as most', 'more easily than most', 'less easily than most']);
+same('pay is in whole dollars a year, or dollars and cents an hour', [money(90000), money(24.5, 'hour')], ['$90,000', '$24.50']);
+same('a span of years ends where it says', [lastYear('2025-35'), lastYear('2018-19'), lastYear('2025')], ['2035', '2019', '2025']);
+
+// The AI answer
+const job = (growth, aiRating) => ({ growth, aiRating });
+same(
+  'each set AI answer comes from the ratings and the growth',
+  [[], [job(-2.4, 'High'), job(3, 'Low')], [job(-3, 'High'), job(3, 'Low')], [job(-3, 'High'), job(-4, 'Low')], [job(-3, 'Low'), job(-3, 'Moderate')], [job(-3, 'High'), job(-9, 'Very high')]].map(aiAnswer),
+  [null, 'probablyNot', 'dependsSomeShrink', 'dependsRatings', 'tooSoon', 'might'],
+);
+
+// A finished guide
+const geology = page('geology');
+const everyPart = JSON.stringify(geology).replaceAll('More than {pay}', ''); // Carotte fills in that one
+is('a finished guide has every section', Object.keys(geology.guide).join() === 'like,fit,careers,ready');
+is('no spot or letter marker is left in the text', !/\{[a-z]|\[[a-z]\]/.test(everyPart), everyPart.match(/.{30}(\{[a-z]|\[[a-z]\]).{30}/)?.[0]);
+const numbers = [...new Set([...everyPart.matchAll(/(?<=[[,])(\d{1,2})(?=[,\]])/g)].map((m) => +m[1]))];
+is('every source marker has an entry in the list', geology.sources.length > 5 && numbers.every((x) => x >= 1 && x <= Math.max(geology.sources.length, 5)), [numbers, geology.sources.length]);
+is('sources are listed once each', new Set(geology.sources.map((s) => s.href)).size === geology.sources.length, geology.sources);
+is('a source with no date says so', page('geology', (c) => (c.sources['onet-vocational-interests'].date = 'none')).sources.some((s) => /, no date$/.test(s.org)));
+is('the interest bars go strongest first', geology.guide.fit.rows.every((r, i, a) => !i || a[i - 1].step >= r.step), geology.guide.fit.rows);
+same('a video takes the place of the quick facts', [!!geology.guide.like.video, geology.guide.like.quickFacts], [true, undefined]);
+is('with no video there are three quick facts', page('geology', (c) => delete c.guides.geology.whatItsLike.video).guide.like.quickFacts.length === 3);
+is('first-year courses are also in the last high school step', /^Typical first-year courses: /.test(geology.guide.ready.routes['high-school'].steps.at(-1).items.at(-1)[0]));
+same('YouTube and Vimeo links become players that set no cookies', [embedded('https://www.youtube.com/watch?v=abcdefghijk'), embedded('https://youtu.be/abcdefghijk'), embedded('https://vimeo.com/123')], ['https://www.youtube-nocookie.com/embed/abcdefghijk', 'https://www.youtube-nocookie.com/embed/abcdefghijk', 'https://player.vimeo.com/video/123']);
+
+// What hides when something is missing
+const careers = (change) => page('geology', change).guide.careers;
+let less = careers((c) => delete fed(c).inCollegeJobs);
+is('a missing outcome figure takes its card, sentence and ages note with it', less.outlook.length === 2 && !/need a college degree/.test(less.headline) && !/ages/.test(less.outlookNote), less);
+less = careers((c) => delete c.majors.geology.outcomeGroups);
+is('with no outcome figures, only the heading is left', !less.outlook.length && !less.headline && !less.outlookNote && !less.hired && less.paths.length === 4, less);
+is('a share under 5% keeps its card but gets no sentence', careers((c) => (fed(c).graduateDegree = 4)).headline.split('.').length === 2);
+is('a job with no rating says Not rated, and the rest still answer', (() => { const x = careers((c) => delete jobsOf(c)[0].aiRating); return x.ai && x.ai.rows[0].level === undefined && words(x.paths[0].facts.at(-1)[1]) === 'Not rated'; })()); // prettier-ignore
+is('with no ratings, the AI part goes', !careers((c) => jobsOf(c).forEach((j) => delete j.aiRating)).ai);
+less = careers((c) => jobsOf(c).forEach((j) => (j.growth = -9)));
+is('new data that changes the answer hides the text written for the old one', less.ai.answer !== geology.guide.careers.ai.answer && geology.guide.careers.ai.changes && !less.ai.changes, less.ai);
+is('a job with no pay range, or no employers, still shows', (() => { const x = careers((c) => { const f = jobsOf(c)[0]; delete f.pay.low; delete f.pay.high; delete f.whoHires; }).paths[0]; return x.salary.low === undefined && x.salary.median > 0 && !x.hires && !x.hiresCite; })()); // prettier-ignore
+is('a job above the government’s cap says so in a sentence', /earn more than \$/.test(words(page('geology', (c) => { jobsOf(c)[0].pay.median.moreThan = true; }).guide.careers.paths[0].line)), geology.guide.careers.paths[0].line); // prettier-ignore
+
+// The banner
+const banner = (change) => page('geology', change).stats.map((s) => s.label);
+same('the banner has three figures', banner(), ['Colleges offering it', 'Graduates per year', 'Growth since 2019']);
+const small = (c) => (c.majorFigures.geology.graduates['2018-19'] = 60);
+same('under 100 graduates, growth waits for Richard’s yes', [banner(small).length, banner((c) => (small(c), (c.majors.geology.showGrowth = true))).length], [2, 3]);
+same('with no figures, the banner has none', banner((c) => delete c.majorFigures.geology), []);
+is('a major with no photo or quote uses its field’s', (() => { const x = page('geology', (c) => { delete c.photos['major-geology']; delete c.quotes['major-geology']; }); return x.photo && x.guide.like.quote; })()); // prettier-ignore
+
+// Under construction
+const soon = page('microbiology');
+is('a major with no guide has its description, colleges and sources', !soon.guide && soon.tagline.length > 10 && soon.apply.colleges.length > 5 && soon.sources.length > 0);
+is('a draft guide doesn’t show', !page('hydrology').guide);
+is('a switched-off major keeps its whole page', page('geology', (c) => (c.majors.geology.inTheTest = false)).guide.careers.paths.length === 4);
+const none = page('motorsport-engineering').apply;
+is('a major with no code says why, and links to the majors it’s within', /doesn’t count/.test(none.none) && none.within[0].href === '/majors/mechanical-engineering', none);
+is('a major with a code that no college reports says that instead', /^No colleges reported/.test(page('motorsport-engineering', (c) => (c.majors['motorsport-engineering'].federalCodes = { codes2020: ['99.9999'] })).apply.none));
+is('before the college data arrives, Where to apply is left out', page('geology', (c) => (c.majorColleges = {})).apply === undefined);
+const live = JSON.parse(fs.readFileSync('data/majors.json', 'utf8'));
+const real = { ...sampleContent(), majors: Object.fromEntries(live.map((m) => [m.id, m])), majorFigures: {}, guides: {}, majorColleges: {}, photos: {}, quotes: {}, fields: Object.fromEntries(JSON.parse(fs.readFileSync('data/fields.json', 'utf8')).map((f) => [f.id, f])) };
+is(`all ${live.length} real majors have a page`, live.length === 290 && live.every((m) => majorView(m.id, real).name === m.name));
+
+// Colleges
+const list = geology.apply.colleges;
+const names = (a) => a.map((c) => c.name);
+is('colleges start with the most graduates, and withheld counts go last', sorted(list, 'graduates').every((c, i, a) => !i || (a[i - 1].graduates ?? 0) >= (c.graduates ?? 0)));
+const made = [{ name: 'B', rate: 40 }, { name: 'A' }, { name: 'C', open: true }, { name: 'D', rate: 90 }, { name: 'E', rate: 99, closed: true }];
+same('highest admission rate starts with open admission and ends with unpublished rates and closed colleges', names(sorted(made, 'rate')), ['C', 'D', 'B', 'A', 'E']);
+same('A to Z', names(sorted(made, 'name')), ['A', 'B', 'C', 'D', 'E']);
+const from = { latitude: 40, longitude: -100 };
+same('nearest first, and one with no place last', names(sorted([{ name: 'far', latitude: 45, longitude: -70 }, { name: 'nowhere' }, { name: 'near', latitude: 41, longitude: -99 }], 'near', from)), ['near', 'far', 'nowhere']);
+is('filters narrow by state, type and size together', filtered(list, { ...NO_FILTERS, state: 'CA', types: ['public'] }).every((c) => c.state === 'CA' && c.type === 'public') && filtered(list, { ...NO_FILTERS, state: 'CA', types: ['private-for-profit'] }).length === 0);
+const row = (more) => schoolRow({ id: 'x', name: 'X', city: 'Y', state: 'CA', type: 'public', size: '1000-4999', website: 'https://x.edu', graduates: 5, ...more });
+same('a closed college is plain text and says so', [row({ closed: true, rate: 50 }).href, row({ closed: true, rate: 50 }).admission, row({ closed: true, rate: 50 }).admitted], [undefined, 'No longer open', undefined]);
+same('a college shows its rate, open admission, or that the rate isn’t published', [row({ rate: 50 }).admitted, row({ open: true }).admission, row({}).admission], ['50%', 'Open admission', 'Admission rate not published']);
+same('a withheld count says Withheld', schoolRow({ ...made[0], type: 'public', size: 'x', city: '', state: '' }).grads, 'Withheld');
+
+// Places on the map, against the boxes Carotte drew around each state
+const PLACES = { WA: [47.61, -122.33], CA: [34.05, -118.24], TX: [31.5, -97.1], FL: [27.95, -82.46], ME: [44.8, -68.78], CO: [39.74, -104.99], MN: [44.98, -93.27], AK: [61.22, -149.9], HI: [21.31, -157.86] };
+const off = Object.entries(PLACES).filter(([s, [latitude, longitude]]) => {
+  const { x, y } = placeOnMap({ latitude, longitude });
+  const [l, t, w, h] = us.states[s];
+  return !(x >= l - 2 && x <= l + w + 2 && y >= t - 2 && y <= t + h + 2);
+});
+is('cities land inside their own states on Carotte’s map', !off.length, off.map(([s]) => [s, us.states[s]]));
+same('Puerto Rico isn’t on the map', placeOnMap({ latitude: 18.4, longitude: -66.1 }), {});
+
+// The student's match. The scoring itself is tested in scoring.mjs.
+const catalog = readCatalog('fixtures');
+const rules = testRules(live);
+same('with no tests there’s no match', resultFor(['I', 'R'], [], rules), undefined);
+for (const count of [1, 2, 3, 12]) {
+  const tests = history(count);
+  const used = count < 3 ? tests.slice(-1) : tests;
+  const want = rules.interestCode(used.flatMap((t) => t.rounds)).letters;
+  same(`with ${count} tests, the code is from ${count < 3 ? 'the latest' : 'all of them'}`, resultFor(['I', 'R'], tests, rules).letters, want);
+}
+const { letters } = resultFor([], history(1), rules);
+const outside = ['R', 'I', 'A', 'S', 'E', 'C'].find((t) => !letters.includes(t));
+same('shared types are counted, in the major’s order', [[letters[1], letters[0]], [outside, letters[0]], [outside, outside]].map((t) => resultFor(t, history(1), rules).shared), [[letters[1], letters[0]], [letters[0]], []]);
+
+// The map of related majors
+const content = sampleContent();
+const mapFor = relatedMap(
+  [...catalog, ...readCatalog('data').filter((m) => !catalog.some((x) => x.id === m.id))],
+  { fields: Object.fromEntries(Object.values(content.fields).map((f) => [f.id, f.name])), types: Object.fromEntries(Object.values(content.interestTypes).map((t) => [t.id, t.name])) },
+);
+const map = mapFor('geology', 'geology', ['I', 'R', 'A']);
+same('eight majors on the inner ring and twelve on the outer', [map.inner.length, map.outer.length], [8, 12]);
+is('a guide’s hand-picked majors come first and show their reason', map.inner.slice(0, 3).map((m) => m.id).join() === 'hydrology,mechanical-engineering,microbiology' && map.inner.slice(0, 3).every((m) => /^Made-up reason/.test(m.why[0])), map.inner);
+is('every other major shows why it’s there', [...map.inner, ...map.outer].every((m) => m.why.length > 0), [...map.inner, ...map.outer].filter((m) => !m.why.length));
+is('each outer major hangs off an inner one', map.outer.every((m) => m.parent >= 0 && m.parent < 8));
+is('majors that share both types with the student are marked', map.inner.every((m) => m.fit === catalog.concat(live).find((x) => x.id === m.id).interestTypes.every((t) => 'IRA'.includes(t))));
+is('centered on another major, the map isn’t home', !mapFor('biology', 'geology').center.home && map.center.home);
+console.log(`\n${good} of ${n} came out right`);
+process.exitCode = good === n ? 0 : 1;

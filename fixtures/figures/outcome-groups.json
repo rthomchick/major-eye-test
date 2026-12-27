@@ -5,8 +5,8 @@
   },
   "whoWasCounted": {
     "pay": "Made-up line about who was counted for pay.",
-    "inCollegeJobs": "Made-up line about who was counted for jobs.",
-    "graduateDegree": "Made-up line about who was counted for graduate degrees.",
+    "inCollegeJobs": "21 to 28",
+    "graduateDegree": "30 to 60",
     "unemployment": "Made-up line about who was counted for unemployment."
   },
   "collegeScorecard": [

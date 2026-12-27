@@ -4,13 +4,21 @@ import fs from 'node:fs';
 import net from 'node:net';
 import os from 'node:os';
 import { chromium } from 'playwright';
-import builtStates from '../apps/web/src/dev/built-states.js';
+import builtStates, { realPages as real } from '../apps/web/src/dev/built-states.js';
 import { readStates } from '../apps/web/src/dev/states.js';
 
 type Address = string | Record<string, string>;
 export const built: Record<string, Record<string, Address>> = builtStates;
 export const statePages = readStates(fs.readFileSync('docs/state-checks.md', 'utf8'), built);
 export const addresses = (a: Address): string[] => (typeof a === 'string' ? [a] : Object.values(a));
+
+// Pages that states don't cover in full: each real page, as a student sees it
+export const realPages = real;
+
+/** A state called “JavaScript off” opens with it off */
+export const scriptsOff = (state: string) => state.startsWith('JavaScript off');
+/** Private state pages press buttons to get ready, then say so */
+export const staged = (tab: import('playwright').Page) => tab.waitForSelector('html:not([data-staged="getting ready"])', { state: 'attached', timeout: 10_000 });
 
 // The page sizes in docs/spec.md, "Phones, tablets and Chromebooks"
 export const SIZES = [

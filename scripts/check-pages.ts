@@ -1,11 +1,17 @@
 // Opens the pages of the sample site in a browser and measures them. Names the file, the rule and the page.
 //   node scripts/check-pages.ts [--page /some/address]
-// The pages are /dev/components and every state in apps/web/src/dev/built-states.js.
+// The pages are /dev/components, and every state and real page in apps/web/src/dev/built-states.js.
 import fs from 'node:fs';
-import { SIZES, TABS, addresses, built, each, withSite } from './browser.ts';
+import { SIZES, TABS, addresses, built, each, realPages, scriptsOff, staged, withSite } from './browser.ts';
 
 const only = process.argv.indexOf('--page');
-const pages = only > 0 ? [process.argv[only + 1]] : [...new Set(['/dev/components', ...Object.values(built).flatMap((p) => Object.values(p)).flatMap(addresses)])];
+const states = Object.values(built).flatMap((p) => Object.entries(p));
+const off = new Set(states.flatMap(([name, a]) => (scriptsOff(name) ? addresses(a) : [])));
+const pages = only > 0 ? [process.argv[only + 1]] : [...new Set(['/dev/components', ...realPages, ...states.flatMap(([, a]) => addresses(a))])];
+// Real pages are measured at every width from 360 to 1366px. Private states reuse their parts, so those get every 40th width, and each side
+// of the widths where Carotte's layout changes.
+const everyWidth = new Set(only > 0 ? pages : ['/dev/components', ...realPages]);
+const EDGES = [600, 601, 799, 800, 860, 861, 1366];
 const RULES = {
   opens: 'Every page opens without errors',
   sideways: 'No sideways scrolling from 360px to 1366px wide',
@@ -144,34 +150,41 @@ const ranges = (widths: Set<number>) => {
 
 let targets = 0;
 await withSite(async (site, browser) => {
+  // Each page opens twice, once as a phone and once as a computer, then changes size. Slowest first, so no tab waits at the end.
   const jobs = pages.flatMap((page) => [
-    ...SIZES.map((size) => ({ page, size: size as readonly [number, number], from: 0, to: 0 })),
-    // Every width from 360 to 1366, in four parts
-    ...[360, 612, 864, 1116].map((from) => ({ page, size: [from, 800] as const, from, to: Math.min(from + 251, 1366) })),
+    { page, sizes: SIZES.filter(([w]) => w < 864), from: 360, to: 863 },
+    { page, sizes: SIZES.filter(([w]) => w >= 864), from: 864, to: 1366 },
   ]);
-  await each(jobs, TABS, async ({ page, size, from, to }) => {
-    const context = await browser.newContext({ viewport: { width: size[0], height: size[1] }, reducedMotion: 'reduce' });
+  jobs.sort((a, b) => Number(everyWidth.has(b.page)) - Number(everyWidth.has(a.page)));
+  // Most of the time goes to waiting for the page to redraw, not to work, so more tabs than usual don't slow the computer down
+  await each(jobs, TABS * 3, async ({ page, sizes, from, to }) => {
+    const context = await browser.newContext({ viewport: { width: sizes[0][0], height: sizes[0][1] }, reducedMotion: 'reduce', javaScriptEnabled: !off.has(page) });
     const tab = await context.newPage();
     const errors: string[] = [];
     tab.on('pageerror', (e) => errors.push(e.message));
     tab.on('console', (m) => m.type() === 'error' && errors.push(m.text()));
     const answer = await tab.goto(site + page, { waitUntil: 'networkidle' });
-    await tab.evaluate(() => document.fonts.ready.then(() => new Promise((r) => requestAnimationFrame(() => requestAnimationFrame(r)))));
+    if (!off.has(page)) await staged(tab).catch(() => errors.push('Its state never got ready'));
+    await tab.evaluate(() => document.fonts.ready.then(() => undefined));
     if (!answer?.ok()) errors.push(`The page answers ${answer?.status()}`);
-    for (const e of errors) add(page, size[0], { rule: 'opens', classes: [], what: e.slice(0, 160), size: '' });
-    if (from) {
-      for (let w = from; w <= to; w++) {
-        await tab.setViewportSize({ width: w, height: size[1] });
-        // Two frames, so parts that change with the width have changed
-        await tab.evaluate(() => new Promise((r) => requestAnimationFrame(() => requestAnimationFrame(r))));
-        const wide = await tab.evaluate(tooWide);
-        if (wide) add(page, w, { rule: 'sideways', classes: wide.classes, what: 'It', size: `${wide.by}px` });
-      }
-    } else {
+    // Two frames, so parts that change with the width have changed. With JavaScript off, nothing changes later, and the page never answers.
+    const settle = async () => off.has(page) || tab.evaluate(() => new Promise((r) => requestAnimationFrame(() => requestAnimationFrame(r))));
+    for (const [width, height] of sizes) {
+      await tab.setViewportSize({ width, height });
+      await tab.evaluate(() => window.scrollTo({ top: 0, behavior: 'instant' })); // measuring scrolls, which moves the header out
+      await settle();
       const m = await tab.evaluate(measure);
       targets += m.targets;
-      m.found.forEach((f) => add(page, size[0], f));
+      m.found.forEach((f) => add(page, width, f));
     }
+    for (let w = from; w <= to; w++) {
+      if (!everyWidth.has(page) && w % 40 && !EDGES.includes(w)) continue;
+      await tab.setViewportSize({ width: w, height: 800 });
+      await settle();
+      const wide = await tab.evaluate(tooWide);
+      if (wide) add(page, w, { rule: 'sideways', classes: wide.classes, what: 'It', size: `${wide.by}px` });
+    }
+    for (const e of errors) add(page, sizes[0][0], { rule: 'opens', classes: [], what: e.slice(0, 160), size: '' });
     await context.close();
   });
 });
@@ -189,5 +202,5 @@ for (const p of list) {
   console.log(`STOP  ${p.file}: ${RULES[p.rule]}. ${says}, on ${p.page} at ${ranges(p.widths)}px wide`);
 }
 if (!targets) console.log('STOP  scripts/check-pages.ts: nothing was measured');
-console.log(list.length ? `${list.length} to fix` : `${pages.length} ${pages.length === 1 ? 'page passes' : 'pages pass'} at ${SIZES.length} sizes, and at every width from 360 to 1366px`);
+console.log(list.length ? `${list.length} to fix` : `${pages.length} ${pages.length === 1 ? 'page passes' : 'pages pass'} at ${SIZES.length} sizes, and don’t scroll sideways from 360 to 1366px`);
 process.exit(list.length || !targets ? 1 : 0);

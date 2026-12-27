@@ -28,8 +28,16 @@ What changed in Major Eye Test, newest first.
 - The history module, the only code that reads or writes saved tests and settings in the browser.
 - Federal codes for all 290 majors, how each name reads inside a sentence, and “usually offered within” for the 13 majors no college reports. Richard approved them on Dec 26, 2026; the reasons are in `research/majors/major-lists.md`.
 - The rule for how close two majors are, with tests that hold it to ten approved maps. The related-majors map will use it.
+- The Major page, at `/majors/<id>` for all 290 majors: a finished guide, or a page under construction.
+- The header, breadcrumb and feedback bar that every page shares. Give feedback and Print a one-page summary do nothing yet.
+- A private page for each state of the Major page and the shared parts, open from `/dev/states`.
+- A check that uses the pages the way a student would: scrolling, pressing, the keyboard, large text and JavaScript off.
+- `docs-for-builders.md`: how a page gets its text, data and states, and how it's tested.
 
 ### Changed
+
+- A state with no drawing now gets a screenshot of its whole page.
+- Private state pages are checked for sideways scrolling at every 40th width and wherever the layout changes. Real pages are still checked at every width.
 
 - The private `/dev` pages are now part of the sample build only.
 - `npm test` runs its files side by side.

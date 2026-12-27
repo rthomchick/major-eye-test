@@ -2,6 +2,7 @@
 // Astro checks each file, but it doesn't stop on a missing record or a repeated ID, so scripts/check.ts has to run first.
 import { defineCollection } from 'astro:content';
 import { file, glob } from 'astro/loaders';
+import { z } from 'zod';
 import * as M from '../../../schema/major.ts';
 import { guideFile } from '../../../schema/guide.ts'; // lets unfinished guides through, so one draft can't stop the whole site
 import * as J from '../../../schema/job.ts';
@@ -15,6 +16,12 @@ const list = (name: string, schema: any, key?: string) =>
   defineCollection({ loader: file(`${base}/${name}.json`, key ? { parser: (t: string) => JSON.parse(t)[key] } : undefined), schema });
 const folder = (name: string, schema: any) => defineCollection({ loader: glob({ base: `${base}/${name}`, pattern: '*.json' }), schema });
 
+// A file that's one record, not a list. It gets the ID “all”.
+const one = (name: string, schema: any, pick = (all: any) => all) =>
+  defineCollection({ loader: file(`${base}/${name}.json`, { parser: (t: string) => ({ all: pick(JSON.parse(t)) }) }), schema });
+// Employer names have no ID of their own, so they're numbered
+const numbered = (t: string) => JSON.parse(t).map((x: any, i: number) => ({ id: String(i), ...x }));
+
 export const collections = {
   majors: list('majors', M.majorFile),
   majorFigures: list('figures/majors', M.majorFigures),
@@ -24,8 +31,12 @@ export const collections = {
   guides: folder('guides', guideFile),
   jobs: folder('jobs', J.job),
   jobFigures: list('figures/jobs', J.jobFigures),
+  employerNames: defineCollection({ loader: file(`${base}/employer-names.json`, { parser: numbered }), schema: J.employerName.extend({ id: z.string() }) }),
+  comparisons: one('figures/comparisons', J.comparisons),
+  outcomeFigures: one('figures/outcome-groups', C.outcomeFigures),
   outcomeGroups: list('outcome-groups', C.outcomeGroup),
   colleges: list('figures/colleges', C.college, 'colleges'),
+  collegeSources: one('figures/colleges', C.colleges.shape.sources, (all) => all.sources),
   majorColleges: folder('figures/major-colleges', C.majorColleges),
   photos: list('photos', P.photo),
   quotes: list('quotes', P.quote),

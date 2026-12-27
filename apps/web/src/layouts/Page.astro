@@ -9,10 +9,12 @@ import '../styles/page.css';
 
 interface Props {
   title: string;
+  /** For link previews and search results */
+  description?: string;
   /** Keeps the page out of search results. */
   hidden?: boolean;
 }
-const { title, hidden = false } = Astro.props;
+const { title, description, hidden = false } = Astro.props;
 ---
 
 <!doctype html>
@@ -21,6 +23,10 @@ const { title, hidden = false } = Astro.props;
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>{title}</title>
+    {description && <meta name="description" content={description} />}
+    <meta property="og:title" content={title} />
+    {description && <meta property="og:description" content={description} />}
+    <slot name="head" />
     {hidden && <meta name="robots" content="noindex" />}
     <script is:inline>
       // Follows the device's theme: high contrast, then dark, otherwise light. It runs before the page is drawn, so nothing flashes.
