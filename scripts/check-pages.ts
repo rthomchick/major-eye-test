@@ -84,6 +84,9 @@ function measure() {
 
     own.scrollIntoView({ block: 'center', inline: 'center', behavior: 'instant' });
     const presses = (x: number, y: number) => {
+      // Usually it's the target itself on top. Asking for only the top one is much quicker than asking for everything under the point.
+      const first = document.elementFromPoint(x, y);
+      if (first && (own.contains(first) || e.contains(first))) return true;
       for (const top of document.elementsFromPoint(x, y)) {
         if (own.contains(top) || e.contains(top)) return true;
         if (top.closest(TARGETS)) return false;
@@ -94,10 +97,11 @@ function measure() {
       }
       return false;
     };
+    // How far a tap can land from the middle, both ways together. It stops at 44px, which is enough to pass.
     const reach = (x: number, y: number, dx: number, dy: number) => {
-      let i = 0;
-      while (i < 44 && presses(x + dx * (i + 0.5), y + dy * (i + 0.5))) i += 0.5;
-      return i;
+      let total = 0;
+      for (const way of [-1, 1]) for (let i = 0; total < 44 && presses(x + way * dx * (i + 0.5), y + way * dy * (i + 0.5)); i += 0.5) total += 0.5;
+      return total;
     };
     const boxes = [...own.getClientRects(), own.getBoundingClientRect()];
     let best = [0, 0];
@@ -105,13 +109,13 @@ function measure() {
       const x = b.left + b.width / 2;
       const y = b.top + b.height / 2;
       if (!presses(x, y)) continue;
-      const size = [reach(x, y, -1, 0) + reach(x, y, 1, 0), reach(x, y, 0, -1) + reach(x, y, 0, 1)];
+      const size = [reach(x, y, 1, 0), reach(x, y, 0, 1)];
       if (Math.min(...size) > Math.min(...best)) best = size;
       if (Math.min(...best) >= 43.5) break;
     }
     if (Math.min(...best) < 43.5) {
       const full = own.getBoundingClientRect();
-      const [w, h] = [best[0] >= 43.5 ? Math.max(best[0], full.width) : best[0], best[1]];
+      const [w, h] = [full.width, full.height].map((whole, i) => (best[i] >= 43.5 ? Math.max(best[i], whole) : best[i]));
       found.push({ rule: 'tap', classes: classes(e), what: `“${words(e.getAttribute('aria-label') || e.textContent) || e.tagName.toLowerCase()}”`, size: `${Math.round(w)} × ${Math.round(h)}px` });
     }
   }
@@ -132,6 +136,30 @@ function tooWide() {
   return { by: de.scrollWidth - de.clientWidth, classes: list };
 }
 
+// Runs inside the page: measures until two measurements in a row agree. A slow computer can still be starting the page's parts, or
+// redrawing them for a new size, and would report problems that aren't real.
+async function untilSteady(read: () => unknown) {
+  const frames = () => new Promise((r) => requestAnimationFrame(() => requestAnimationFrame(r)));
+  const until = Date.now() + 60_000;
+  while (document.querySelector('astro-island[ssr]')) {
+    if (Date.now() > until) return { result: read(), trouble: 'Some of its parts never started' };
+    await frames();
+  }
+  const again = async () => {
+    window.scrollTo({ top: 0, behavior: 'instant' }); // measuring scrolls, which moves the header out
+    await frames();
+    return read();
+  };
+  // Counted in tries, not seconds, because one measurement can take a slow computer a long time
+  let last = await again();
+  for (let tries = 0; tries < 20; tries++) {
+    const next = await again();
+    if (JSON.stringify(next) === JSON.stringify(last)) return { result: next };
+    last = next;
+  }
+  return { result: last, trouble: 'It never stopped changing' };
+}
+
 const problems = new Map<string, { file: string; rule: Rule; page: string; what: Set<string>; size: string; widths: Set<number> }>();
 const add = (page: string, width: number, f: Found) => {
   const file = drawnBy(f.classes) ?? `the page at ${page}`;
@@ -150,15 +178,29 @@ const ranges = (widths: Set<number>) => {
 
 let targets = 0;
 await withSite(async (site, browser) => {
-  // Each page opens twice, once as a phone and once as a computer, then changes size. Slowest first, so no tab waits at the end.
-  const jobs = pages.flatMap((page) => [
-    { page, sizes: SIZES.filter(([w]) => w < 864), from: 360, to: 863 },
-    { page, sizes: SIZES.filter(([w]) => w >= 864), from: 864, to: 1366 },
-  ]);
-  jobs.sort((a, b) => Number(everyWidth.has(b.page)) - Number(everyWidth.has(a.page)));
+  // Each page opens as a phone and as a computer, then changes size. A page measured at every width shares its sizes out between more tabs,
+  // because /dev/components alone would keep one busy for two minutes.
+  type Size = (typeof SIZES)[number];
+  const jobs = pages.flatMap((page) =>
+    [
+      { sizes: SIZES.filter(([w]) => w < 864), from: 360, to: 863 },
+      { sizes: SIZES.filter(([w]) => w >= 864), from: 864, to: 1366 },
+    ].flatMap(({ sizes, from, to }): { page: string; start: Size; sizes: Size[]; from: number; to: number }[] => {
+      if (!everyWidth.has(page)) return [{ page, start: sizes[0], sizes, from, to }];
+      const half = Math.floor((from + to) / 2);
+      return [
+        ...sizes.map((size) => ({ page, start: size, sizes: [size], from: 1, to: 0 })),
+        { page, start: sizes[0], sizes: [], from, to: half },
+        { page, start: sizes[0], sizes: [], from: half + 1, to },
+      ];
+    }),
+  );
+  // Slowest first, so no tab waits at the end
+  const slow = (page: string) => Number(page === '/dev/components') * 2 + Number(everyWidth.has(page));
+  jobs.sort((a, b) => slow(b.page) - slow(a.page));
   // Most of the time goes to waiting for the page to redraw, not to work, so more tabs than usual don't slow the computer down
-  await each(jobs, TABS * 3, async ({ page, sizes, from, to }) => {
-    const context = await browser.newContext({ viewport: { width: sizes[0][0], height: sizes[0][1] }, reducedMotion: 'reduce', javaScriptEnabled: !off.has(page) });
+  await each(jobs, TABS * 3, async ({ page, start, sizes, from, to }) => {
+    const context = await browser.newContext({ viewport: { width: start[0], height: start[1] }, reducedMotion: 'reduce', javaScriptEnabled: !off.has(page) });
     const tab = await context.newPage();
     const errors: string[] = [];
     tab.on('pageerror', (e) => errors.push(e.message));
@@ -167,24 +209,29 @@ await withSite(async (site, browser) => {
     if (!off.has(page)) await staged(tab).catch(() => errors.push('Its state never got ready'));
     await tab.evaluate(() => document.fonts.ready.then(() => undefined));
     if (!answer?.ok()) errors.push(`The page answers ${answer?.status()}`);
-    // Two frames, so parts that change with the width have changed. With JavaScript off, nothing changes later, and the page never answers.
-    const settle = async () => off.has(page) || tab.evaluate(() => new Promise((r) => requestAnimationFrame(() => requestAnimationFrame(r))));
+    const steady = async <T>(width: number, read: () => T): Promise<T> => {
+      // With JavaScript off, nothing changes later, and the page never answers, so once is enough
+      if (off.has(page)) {
+        await tab.evaluate(() => window.scrollTo({ top: 0, behavior: 'instant' }));
+        return tab.evaluate(read);
+      }
+      const { result, trouble } = (await tab.evaluate(`(${untilSteady})(${read})`)) as { result: T; trouble?: string };
+      if (trouble) errors.push(`${trouble} at ${width}px wide`);
+      return result;
+    };
     for (const [width, height] of sizes) {
       await tab.setViewportSize({ width, height });
-      await tab.evaluate(() => window.scrollTo({ top: 0, behavior: 'instant' })); // measuring scrolls, which moves the header out
-      await settle();
-      const m = await tab.evaluate(measure);
+      const m = await steady(width, measure);
       targets += m.targets;
       m.found.forEach((f) => add(page, width, f));
     }
     for (let w = from; w <= to; w++) {
       if (!everyWidth.has(page) && w % 40 && !EDGES.includes(w)) continue;
       await tab.setViewportSize({ width: w, height: 800 });
-      await settle();
-      const wide = await tab.evaluate(tooWide);
+      const wide = await steady(w, tooWide);
       if (wide) add(page, w, { rule: 'sideways', classes: wide.classes, what: 'It', size: `${wide.by}px` });
     }
-    for (const e of errors) add(page, sizes[0][0], { rule: 'opens', classes: [], what: e.slice(0, 160), size: '' });
+    for (const e of errors) add(page, start[0], { rule: 'opens', classes: [], what: e.slice(0, 160), size: '' });
     await context.close();
   });
 });

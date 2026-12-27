@@ -68,10 +68,11 @@ To see them, run `npm run dev` and open `/dev/states`.
 |---|---|---|
 | What the page works out | `tests/<page>.mjs`, listed in `tests/all.mjs` | `node tests/major.mjs` |
 | What happens when it's used: scrolling, pressing, the keyboard, large text, JavaScript off | `scripts/check-behavior.ts` | `node scripts/check-behavior.ts copy link` |
+| The related-majors map, for all 290 majors | `scripts/check-map.ts` | `node scripts/check-map.ts geology` |
 | Scrolling sideways, text size, tap targets, at every page size | `scripts/check-pages.ts`, by itself | `node scripts/check-pages.ts --page /majors/geology` |
 | How each state looks, in three themes | `scripts/take-screenshots.ts`, by itself | Open `screenshots/index.html` |
 
-- The last three open the finished sample site, so run `npm run build:samples` first.
+- The last four open the finished sample site, so run `npm run build:samples` first.
 - "Automatic test" states go in the first or second row.
 - "First screenshots" states wait for Richard. Save one in `approved-screenshots/` only after he approves it.
 - `npm run check` runs everything. Show Richard its output, and each changed state beside its picture.
