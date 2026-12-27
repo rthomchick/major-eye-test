@@ -568,6 +568,18 @@ Codes starting with 30, the government’s mixed group, don’t earn the 2 point
 | theatre | Musical Theatre; Theatre Arts; Theatre Design & Technology |
 | writing | Comedy Writing & Performance; Creative Writing; Rhetoric & Writing; Technical & Professional Writing |
 
-# 5. Growth for small majors
+# 5. When growth shows
 
 19 majors had under 100 graduates in 2018–19. Richard decided on Dec 27, 2026 to show “Growth since 2019” for all of them. It’s `showGrowth` in `data/majors.json`.
+
+Growth is hidden for seven other majors. Each one includes a federal code that was new in 2020, so its 2023–24 count covers programs that its 2018–19 count couldn’t. That would mix a change in the codes with a change in students. Their college and graduate counts still show. Richard decided this on Dec 27, 2026. It’s `showGrowth: false` in `data/majors.json`.
+
+| Major | Code that was new in 2020 |
+|---|---|
+| Computer Engineering | 14.4701 |
+| Criminal Justice | 43.0100 |
+| Game Design & Development | 11.0204 |
+| Jewelry & Metalsmithing | 50.0714 |
+| Risk Management & Insurance | 52.0215 |
+| Statistics | 27.0601 |
+| Theatre Arts | 50.0512 |

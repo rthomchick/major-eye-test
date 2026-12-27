@@ -26,6 +26,7 @@ export const sampleContent = () => {
     colleges: by(colleges.colleges),
     collegeSources: colleges.sources,
     majorColleges: folder('figures/major-colleges'),
+    closedColleges: by(J('closed-colleges.json')),
     photos: by(J('photos.json'), 'subject'),
     quotes: by(J('quotes.json')),
     sources: { ...folder('sources'), ...by(J('figures/sources.json')) },

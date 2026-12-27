@@ -448,6 +448,39 @@ run(
 );
 run(
   'College',
+  'an admission rate in other words',
+  ed('figures/colleges.json', (c) => {
+    c.colleges[0].admissionRate = 'low';
+  }),
+  /isn’t a rate from 0 to 100/,
+);
+run(
+  'Closed',
+  'a college with no source',
+  ed('closed-colleges.json', (l) => {
+    l[0].sources = [];
+  }),
+  /sources is empty/,
+);
+run(
+  'Closed',
+  'a closing date in words',
+  ed('closed-colleges.json', (l) => {
+    l[0].closed = 'May 2026';
+  }),
+  /isn’t a full date, or a year and month/,
+);
+run(
+  'Closed',
+  'a college that closes much later',
+  ed('closed-colleges.json', (l) => {
+    l[0].closed = '2099-05';
+  }),
+  /Add it in its last month/,
+);
+run('Closed', 'the list is missing', () => fs.rmSync(path.join(T, 'closed-colleges.json')), /closed-colleges.json: the file is missing/);
+run(
+  'College',
   'no map position',
   ed('figures/colleges.json', (c) => {
     delete c.colleges[0].position;
@@ -694,6 +727,15 @@ run(
 );
 console.log('\nThese should only warn');
 const V = [[], 'WARN'];
+run(
+  'Closed',
+  'an ID that belongs to another college',
+  ed('closed-colleges.json', (l) => {
+    l[0].id = '999002';
+  }),
+  /Check the ID/,
+  ...V,
+);
 run(
   'Pages',
   'words that are already in App text',

@@ -40,6 +40,8 @@ Every page sits inside `src/layouts/Site.astro`. It adds the header, the feedbac
 - `scripts/college-data.ts` has the rules, the two school years and the six majors' figures. New years need new figures, checked by hand.
 - `showGrowth` in `data/majors.json` is Richard's decision, for majors with under 100 graduates in the first year.
 
+**Closed colleges:** the government's list can be a year or more behind. When a college closes, add it to `data/closed-colleges.json` with its federal ID, its name as the government has it, its closing date and a source. Use a year and month if no source gives the day. The site follows the list on the next build, without running `npm run colleges`. Add a college only in its last month or later, because its pages say "No longer open" right away.
+
 **Photos:** add the approved photo to `data/photos.json`, then run `npm run photos -- --from <folder>`. Keep originals outside the project, with the Unsplash ID in each name.
 
 ## The student's own results

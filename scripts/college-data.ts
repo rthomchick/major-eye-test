@@ -14,6 +14,8 @@ export type Tables = {
   admissions: Row[];
   /** Whether each college has open admission, by college ID */
   openAdmission: Map<number, boolean>;
+  /** Colleges in data/closed-colleges.json, which is kept by hand. The government's list can be a year or more behind. */
+  closed: Set<number>;
 };
 export const NOW = '2023-24';
 export const BEFORE = '2018-19';
@@ -29,6 +31,9 @@ export const SIX: Record<string, { colleges: number; now: number; before: number
   'studio-art': { colleges: 512, now: 9281, before: 8983, growth: 3 },
   horticulture: { colleges: 34, now: 574, before: 521, growth: 10 },
 };
+
+/** With fewer first-year applicants than this, one person more or less changes the rate too much to show (Richard, Dec 27) */
+export const FEWEST_APPLICANTS = 20;
 
 const TYPES: Record<number, string> = { 1: 'public', 2: 'private-nonprofit', 3: 'private-for-profit' };
 const SIZES: Record<number, string> = { 1: 'under-1000', 2: '1000-4999', 3: '5000-9999', 4: '10000-19999', 5: '20000-plus' };
@@ -117,7 +122,6 @@ export function work(majors: Row[], t: Tables) {
       const d = directories.find((list) => list.get(id)?.inst_name)?.get(id);
       if (!d) return problems.push(`College ${id} awarded degrees, but isn’t in the list of colleges`), [];
       if (!TYPES[d.inst_control]) problems.push(`${d.inst_name} (${id}) has no type: ${d.inst_control}`);
-      const a = applicants.get(id);
       const link = website(d.url_school);
       return [
         {
@@ -128,10 +132,10 @@ export function work(majors: Row[], t: Tables) {
           ...(d.latitude && d.longitude ? { position: { latitude: d.latitude, longitude: d.longitude } } : {}),
           type: TYPES[d.inst_control],
           size: SIZES[d.inst_size] ?? 'not-reported',
-          ...(a && a.number_applied > 0 && a.number_admitted >= 0 ? { admissionRate: precise((a.number_admitted / a.number_applied) * 100) } : {}),
+          ...admissionRate(applicants.get(id)),
           openAdmission: t.openAdmission.get(id) ?? 'not-reported',
           ...(link ? { website: link } : {}),
-          stillOpen: directories.at(-1)!.has(id) && !directories.slice(1).some((list) => isClosed(list.get(id))),
+          stillOpen: !t.closed.has(id) && directories.at(-1)!.has(id) && !directories.slice(1).some((list) => isClosed(list.get(id))),
         },
       ];
     });
@@ -155,6 +159,13 @@ export function work(majors: Row[], t: Tables) {
     /** Majors with a code that no college reported */
     unreported: majors.filter((m) => m.federalCodes && m.federalCodes !== 'none' && !lists[m.id]).map((m) => m.id as string),
   };
+}
+
+/** A count the government doesn't have is a negative number */
+function admissionRate(row?: Row) {
+  if (!row || row.number_applied < 0) return {};
+  if (row.number_applied < FEWEST_APPLICANTS) return { admissionRate: 'too-few-applicants' };
+  return row.number_admitted >= 0 ? { admissionRate: precise((row.number_admitted / row.number_applied) * 100) } : {};
 }
 
 /** Marked as closed or no longer active. The newest list leaves these details out for many colleges, so the one before it is read too. */

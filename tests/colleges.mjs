@@ -16,6 +16,7 @@ const is = (what, ok, saw = '') => {
   if (ok) good++;
   console.log(ok ? '  ok ' : ' BAD ', 'Colleges ', what, ok ? '' : typeof saw === 'string' ? saw : JSON.stringify(saw));
 };
+const same = (what, saw, want) => is(what, JSON.stringify(saw) === JSON.stringify(want), saw);
 const J = (f) => JSON.parse(fs.readFileSync(f, 'utf8'));
 const T = fs.mkdtempSync(path.join(os.tmpdir(), 'met-colleges-'));
 process.on('exit', () => fs.rmSync(T, { recursive: true, force: true }));
@@ -104,6 +105,11 @@ async function run(name, { change = () => {}, reply = () => undefined, before, m
 const tables = path.join(T, 'tables');
 const [fine, blocked, retried, down, shape, short, twice, lost, wrong, half, small] = await Promise.all([
   run('fine', {
+    // Kept by hand: closed, though every government list still has it
+    before: (data) => {
+      const f = path.join(data, 'closed-colleges.json');
+      fs.writeFileSync(f, JSON.stringify([...J(f), { id: String(FIRST + 15), name: 'Test College 15', closed: '2026-05', sources: ['https://www.test.edu/'] }]));
+    },
     change: (t) => {
       const code = number('26.0502'); // Microbiology
       const own = t['completions-cip-6/2023'].filter((r) => r.cipcode_6digit === code);
@@ -116,6 +122,8 @@ const [fine, blocked, retried, down, shape, short, twice, lost, wrong, half, sma
       t['directory/2024'][12].currently_active_ipeds = 0;
       t['directory/2023'].splice(13, 1); // a new college, so only the next list has it
       t['directory/2023'][14].state_abbr = 'PR';
+      for (const [i, number_applied, number_admitted] of [[1, 19, 19], [2, 0, -2], [3, 20, 5], [4, -1, -1]])
+        t['admissions-enrollment/2023'].push({ year: 2023, unitid: FIRST + i, number_applied, number_admitted }); // prettier-ignore
     },
   }),
   run('blocked', { reply: () => ({ status: 403, body: 'Access blocked' }), more: ['--tables', tables] }),
@@ -146,8 +154,10 @@ if (fine.code === 0) {
   is('a college with no graduates isn’t listed', !micro.some((c) => c.college === String(FIRST + 500)));
   const college = Object.fromEntries(fine.read('colleges.json').colleges.map((c) => [Number(c.id) - FIRST, c]));
   is('a college is closed if it’s gone from the newest list, has a closing date or isn’t active', [10, 11, 12].every((i) => !college[i].stillOpen) && [0, 9, 13].every((i) => college[i].stillOpen));
+  is('a college in closed-colleges.json is closed, even when the government lists it as open', !college[15].stillOpen && college[16].stillOpen);
   is('a new college gets its details from the next list', college[13].name === 'Test College 13', college[13]);
-  is('admission rates come from applicants, and aren’t made up', college[0].admissionRate === 33.3333 && !('admissionRate' in college[1]), college[0]);
+  is('admission rates come from applicants, and aren’t made up', college[0].admissionRate === 33.3333 && !('admissionRate' in college[5]), college[0]);
+  same('under 20 applicants, there’s no rate. From 20, there is', [1, 2, 3, 4].map((i) => college[i].admissionRate), ['too-few-applicants', 'too-few-applicants', 25, undefined]);
   is('open admission is yes, no or not reported', JSON.stringify([0, 1, 2, 3].map((i) => college[i].openAdmission)) === '[false,true,"not-reported","not-reported"]');
   is('a size that isn’t reported says so', college[0].size === 'not-reported' && college[5].size === '20000-plus');
   is('majors no college reported have no figures', !all['motorsport-engineering'] && !fine.has('major-colleges/motorsport-engineering.json'));
@@ -189,6 +199,11 @@ for (const c of J('data/figures/colleges.json').colleges) {
   (right ? mapped : away).push(`${c.name} (${c.state})`);
 }
 is('every real college is inside its own state on the map, and territories aren’t on it', mapped.length > 2000 && !away.length, away.slice(0, 5));
+
+const colleges = Object.fromEntries(J('data/figures/colleges.json').colleges.map((c) => [c.id, c]));
+const closed = J('data/closed-colleges.json');
+is(`the ${closed.length} real colleges closed by hand are closed in the data`, closed.length >= 10 && closed.every((c) => !colleges[c.id] || (colleges[c.id].name === c.name && !colleges[c.id].stillOpen)));
+is('Sterling College in Vermont is closed, and the one in Kansas is open', !colleges['231095'].stillOpen && colleges['155937'].stillOpen && colleges['155937'].state === 'KS');
 
 console.log(`\n${good} of ${n} came out right`);
 process.exitCode = good === n ? 0 : 1;

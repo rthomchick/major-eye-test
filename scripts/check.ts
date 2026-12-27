@@ -145,6 +145,7 @@ test('figures/comparisons.json', J.comparisons, comparisons);
 const collegeFile = read('figures/colleges.json'),
   colleges = collegeFile ?? { colleges: [] };
 test('figures/colleges.json', C.colleges, collegeFile);
+const closed = list('closed-colleges.json', C.closedCollege);
 const links = folder('figures/major-colleges', C.majorColleges);
 const groups = list('outcome-groups.json', C.outcomeGroup),
   groupFile = read('figures/outcome-groups.json'),
@@ -317,6 +318,13 @@ if (!stops.length) {
     'figures/colleges.json',
     colleges.colleges.map((c: any) => c.id),
   );
+  // A college on this list says “No longer open”, so one that's only planning to close has to wait
+  const soon = new Date(Date.now() + 31 * 864e5).toISOString();
+  for (const c of closed) {
+    if (c.closed > soon) stop(`closed-colleges.json ${c.id}`, `closes on ${c.closed}. Add it in its last month, because its pages will say “No longer open” right away`);
+    const known = colleges.colleges.find((x: any) => x.id === c.id);
+    if (known && known.name !== c.name) warn(`closed-colleges.json ${c.id}`, `is called ${c.name} here, but ${known.name} in the government’s list. Check the ID`);
+  }
   for (const [n, l] of Object.entries<any>(links)) {
     const w = `figures/major-colleges/${n}.json`;
     need(w, 'a major called', mj[n], n);

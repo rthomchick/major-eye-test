@@ -723,6 +723,12 @@
       "when": "No rate, any other college"
     },
     {
+      "id": "tooFewApplicants",
+      "kind": "label",
+      "text": "Too few applicants to show a rate",
+      "when": "Under 20 first-year applicants, no open admission"
+    },
+    {
       "id": "closed",
       "kind": "label",
       "text": "No longer open",

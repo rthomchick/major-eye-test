@@ -150,13 +150,14 @@ const lines = (list: any[], indent = '  ') => `[\n${list.map((x) => indent + JSO
 
 async function main() {
   const majors: Row[] = JSON.parse(fs.readFileSync(path.join(DATA, 'majors.json'), 'utf8'));
+  const closedByHand: Row[] = JSON.parse(fs.readFileSync(path.join(DATA, 'closed-colleges.json'), 'utf8'));
   console.log(`Getting the government’s college data${TABLES ? `, using the tables kept in ${TABLES}` : '. This takes three to five minutes'}`);
   const [degreesNow, degreesBefore, [lists, admissions, open]] = await Promise.all([
     degrees(NOW),
     degrees(BEFORE),
     (async () => [await directories(), await table('admissions-enrollment', first(NOW), ['number_applied', 'number_admitted'], 'sex=99&'), await openAdmission()] as const)(),
   ]);
-  const made = work(majors, { degreesNow, degreesBefore, directories: lists.map((l) => l.rows), admissions, openAdmission: open });
+  const made = work(majors, { degreesNow, degreesBefore, directories: lists.map((l) => l.rows), admissions, openAdmission: open, closed: new Set(closedByHand.map((c) => Number(c.id))) });
   if (made.problems.length) throw new Problem(...made.problems);
 
   const day = new Date(Math.min(...got.map(Number))).toLocaleDateString('en-CA'); // like 2026-12-27
@@ -204,7 +205,11 @@ async function main() {
   const closed = made.colleges.colleges.filter((c: Row) => !c.stillOpen);
   console.log(`\nSaved ${made.figures.length} majors and ${made.colleges.colleges.length.toLocaleString('en-US')} colleges in ${FIGURES}. The six majors in the spec match exactly.`);
   console.log(`\nLOOK  No college reported these, so their pages say so: ${made.unreported.join(', ') || 'none'}`);
-  console.log(`LOOK  ${closed.length} colleges are marked “No longer open”: ${closed.map((c: Row) => `${c.name} (${c.state})`).join('; ') || 'none'}`);
+  const byHand = new Set(closedByHand.map((c) => c.id));
+  const listClosed = (list: Row[]) => list.map((c) => `${c.name} (${c.state})`).join('; ') || 'none';
+  console.log(`LOOK  ${closed.length} colleges are marked “No longer open”`);
+  console.log(`        from closed-colleges.json: ${listClosed(closed.filter((c: Row) => byHand.has(c.id)))}`);
+  console.log(`        from the government’s lists: ${listClosed(closed.filter((c: Row) => !byHand.has(c.id)))}`);
   console.log(`LOOK  ${made.small.length} majors had under 100 graduates in ${BEFORE}. showGrowth in majors.json decides whether their growth shows:`);
   for (const f of made.small) console.log(`        ${f.id}: ${f.graduates[BEFORE]} to ${f.graduates[NOW]}${f.growth === undefined ? '' : `, ${Math.round(f.growth)}%`}`);
 }

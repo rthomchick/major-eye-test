@@ -14,6 +14,8 @@ export type College = {
   graduates?: number;
   /** The share of first-year applicants admitted, to a whole percent */
   rate?: number;
+  /** Too few first-year applicants for a rate to mean anything */
+  tooFew?: true;
   open?: true;
   closed?: true;
   website?: string;
@@ -55,7 +57,7 @@ export function milesApart(a: Place, b: Place) {
   return 7918 * Math.asin(Math.min(1, Math.sqrt(h)));
 }
 
-// Open admission counts as the highest rate. Closed colleges and unpublished rates go last.
+// Open admission counts as the highest rate. Closed colleges, unpublished rates and too few applicants go last.
 const rateOrder = (c: College) => {
   if (c.closed) return -1;
   return c.rate ?? (c.open ? 101 : -1);
@@ -84,6 +86,7 @@ const ROW_TYPES = { public: 'public', 'private-nonprofit': 'nonprofit', 'private
 export function schoolRow(c: College) {
   const about = [say(TYPE_WORDS[c.type]), SIZE_WORDS[c.size] && say(SIZE_WORDS[c.size])].filter(Boolean).join(', ');
   const hasRate = !c.closed && c.rate != null;
+  const noRate = c.open ? 'openAdmission' : c.tooFew ? 'tooFewApplicants' : 'noRate';
   return {
     id: c.id,
     name: c.name,
@@ -91,7 +94,7 @@ export function schoolRow(c: College) {
     place: `${c.city}, ${c.state}. ${startCase(about)}`,
     grads: c.graduates ?? say('withheld'),
     admitted: hasRate ? c.rate + '%' : undefined,
-    admission: c.closed ? say('closed') : hasRate ? undefined : say(c.open ? 'openAdmission' : 'noRate'),
+    admission: c.closed ? say('closed') : hasRate ? undefined : say(noRate),
     type: ROW_TYPES[c.type],
     x: c.x,
     y: c.y,
