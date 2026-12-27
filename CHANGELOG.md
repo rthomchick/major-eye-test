@@ -46,6 +46,7 @@ What changed in Major Eye Test, newest first.
 ### Changed
 
 - Claude now picks, downloads and crops every photo, and Richard approves it with the guide. The spec, content models and content schema say so (Richard, Dec 27).
+- The documents match the college data: closed colleges, too few applicants, when growth shows, and 13 majors with no graduates, not 14.
 - Growth no longer shows for seven majors that include a federal code that was new in 2020. `research/majors/major-lists.md` has the reason.
 
 - College lists cite the government file that says which colleges have open admission.

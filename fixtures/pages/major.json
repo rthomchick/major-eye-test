@@ -726,7 +726,7 @@
       "id": "tooFewApplicants",
       "kind": "label",
       "text": "Too few applicants to show a rate",
-      "when": "Under 20 first-year applicants, no open admission"
+      "when": "Fewer than 20 first-year applicants, no open admission"
     },
     {
       "id": "closed",

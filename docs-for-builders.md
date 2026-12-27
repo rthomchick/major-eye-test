@@ -38,7 +38,7 @@ Every page sits inside `src/layouts/Site.astro`. It adds the header, the feedbac
 
 - As of Dec 27, 2026, the Urban Institute's service blocks this script. The current data was built from tables downloaded that day. Don't disguise the script. Ask them to allow it.
 - `scripts/college-data.ts` has the rules, the two school years and the six majors' figures. New years need new figures, checked by hand.
-- `showGrowth` in `data/majors.json` is Richard's decision, for majors with under 100 graduates in the first year.
+- `showGrowth` in `data/majors.json` is Richard's decision. A major with under 100 graduates in the first year has to have it. `false` hides growth for any major, such as one with a federal code that was new in 2020.
 
 **Closed colleges:** the government's list can be a year or more behind. When a college closes, add it to `data/closed-colleges.json` with its federal ID, its name as the government has it, its closing date and a source. Use a year and month if no source gives the day. The site follows the list on the next build, without running `npm run colleges`. Add a college only in its last month or later, because its pages say "No longer open" right away.
 

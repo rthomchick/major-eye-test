@@ -142,7 +142,7 @@ The table lists the data the app needs and the rules already decided. Fields, li
 | Data | Where it comes from | Rules |
 | --- | --- | --- |
 | Majors catalog (290) | Written by hand: name, field, two-letter interest code, math level (1–3) and two descriptions | 10 fields (`SCI CMP ENG HLTH BUS SOC HUM ARTS EDU AGR`). IDs are slugs that spell "and" even when the name uses "&", and they never change, so saved tests and links never break. Athletic Training isn’t in the catalog, because its bachelor’s programs are being phased out in favor of a master’s degree. Colleges still awarded 697 bachelor’s degrees in it in 2023–24. Once testers start, a major is never deleted. An “In the test” yes-or-no field switches it off instead (Richard, Dec 22; see [Major](content-models.md)) |
-| Federal program codes | Matched by hand and checked against the NCES CIP 2010→2020 crosswalk | 14 majors have no graduates in the federal data (e.g. Esports Management). Every major’s codes still need a final check |
+| Federal program codes | Matched by hand and checked against the NCES CIP 2010→2020 crosswalk | 13 majors have no graduates in the federal data (e.g. Esports Management). Every major’s codes still need a final check |
 | School data | IPEDS 2023–24 bachelor's completions, directory and admissions, via the Urban Institute Education Data API (no key) | About 350 polite requests, 3–5 minutes. The build checks the shape of the API’s answers and keeps the last good files if the API fails |
 | U.S. map | us-atlas | Albers USA paths worked out ahead of time; no map library in the browser |
 | Guides (89) | Claude drafts and checks the claims, then a named person signs off (see Content) | Written new for this app. The build fails if a guide points to a source, a figure or a related major that doesn’t exist |
@@ -150,7 +150,7 @@ The table lists the data the app needs and the rules already decided. Fields, li
 | Fast Facts | IPEDS bachelor’s completions for two years | See Part 2 of Guide hero banner |
 | Photos | Unsplash. Claude picks, downloads and crops each one. Richard approves it as part of the guide (Richard, Dec 27) | See Part 3 of Guide hero banner |
 
-**IPEDS details the build must handle:** program codes are integers (`03.0104` is queried as `30104`); `award_level=7` is bachelor's; suppressed counts (−3) show as "withheld", not zero; Puerto Rico and territories are listed but not mapped. Those 14 majors show an empty state that points to the majors they’re usually offered within.
+**IPEDS details the build must handle:** program codes are integers (`03.0104` is queried as `30104`); `award_level=7` is bachelor's; suppressed counts (−3) show as "withheld", not zero; Puerto Rico and territories are listed but not mapped. Those 13 majors show an empty state that points to the majors they’re usually offered within.
 
 **Guide research standard:** career pay, outlook, employers and AI ratings from BLS data files (see Career numbers below), BLS field-of-degree data (2024) where useful; requirements from accreditors, licensing bodies and university admissions and transfer pages; program examples from the repo's own IPEDS data. Data is annual, so rebuild once a year.
 
@@ -431,7 +431,7 @@ All guide text is written new for this app. The parts below are decided; each pa
 **Where to apply**
 
 - A ranked list and U.S. map of colleges that awarded the major in 2023–24, linked both ways (select a dot to highlight its school). The list shows the top colleges with a “Show all 352 colleges” button. The admission rate is labeled as covering first-year applicants to the whole college, not transfer students (Richard, Dec 22); the map notes schools in Puerto Rico and other territories that are in the list but not on the map.
-- Default sort is graduates in the exact program, labeled “This isn’t a quality ranking.” Other sorts: highest admission rate, with open admission at the top and unpublished rates last; A–Z; Near me (browser location, never sent). Filters: state (map zooms), public or private, size. On phones the two menus run full width.
+- Default sort is graduates in the exact program, labeled “This isn’t a quality ranking.” Other sorts: highest admission rate, with open admission at the top and unpublished rates and colleges with too few applicants last; A–Z; Near me (browser location, never sent). Filters: state (map zooms), public or private, size. On phones the two menus run full width.
 - Majors with no federal code say so and point to the majors they're usually offered within. Known caveat: online mega-universities top the graduates sort for some majors; the ranking note explains it.
 
 **Ask about the major** is in the backlog. The page leaves it out completely.
@@ -598,8 +598,8 @@ Every banner shows the same three facts, in this order, all from federal IPEDS b
 - Use the per-college endpoint, not `/summaries`: the summary endpoint ignores the sex and race filters and returned about 3× the true total in testing (Microbiology 2023: 6,351 vs. 2,117).
 - The 2023–24 totals must match the school data exactly; fail the build if they don't.
 - 2018–19 used the CIP 2010 code set and 2023–24 uses CIP 2020. Map each major's codes back through the NCES CIP 2010→2020 crosswalk before querying 2018, so a renumbered program isn't counted as a drop.
-- The 14 majors with no graduates in the federal data show no Fast Facts; the banner keeps its title and tagline.
-- Majors with fewer than 100 graduates in 2018–19 show "Growth since 2019" only if the change is still meaningful; flag them in the build output for review (small bases swing wildly). A fact without a number is left out and the others close up (Carotte MajorBanner, Fewer figures state).
+- The 13 majors with no graduates in the federal data show no Fast Facts; the banner keeps its title and tagline.
+- Majors with fewer than 100 graduates in 2018–19 show "Growth since 2019" only if the change is still meaningful; flag them in the build output for review (small bases swing wildly). It’s also hidden when a major includes a federal code that was new in 2020, because the two years count different programs (Richard, Dec 27). A fact without a number is left out and the others close up (Carotte MajorBanner, Fewer figures state).
 
 **Build step**
 
@@ -768,7 +768,7 @@ Both are in the build plan, so each instruction lives in one place.
 | Browser-only history | Students lose tests when they clear data or switch devices | Explained in "Your data"; one history module, so accounts can be added later |
 | Online mega-universities top the school list | Misleading "established program" ranking for some majors | Ranking note today; residential-campus filter later |
 | Program code renumbering between CIP 2010 and 2020 | A renamed program looks like a sharp drop in Fast Facts (unchecked for Industrial & Systems Engineering, −18%) | Crosswalk the 2018 codes; flag any major whose code set changed |
-| Small majors | A few dozen graduates make growth swing ±50% | Flag bases under 100 for review before showing |
+| Small majors | A few dozen graduates make growth swing ±50% | Flag bases under 100 for review before showing. Growth is also hidden for majors with a federal code that was new in 2020 |
 | Urban Institute API changes or outages | Builds can't refresh school data or Fast Facts | Committed data files; the build checks response shape and keeps the last good file |
 | Unsplash photo removed by its author | Credit links break | Crops live in the repo; a yearly check re-verifies photo pages |
 

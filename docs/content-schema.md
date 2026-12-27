@@ -34,6 +34,7 @@ Written text and script-filled figures live in separate files, joined by ID. Tha
 | `interest-types.json` | The six interest types | Richard |
 | `slider-pairs.json` | The 28 slider pairs | Richard |
 | `outcome-groups.json` | Each group’s official name and its name in a sentence | Claude drafts, Richard approves |
+| `closed-colleges.json` | Colleges that closed before the federal list says so, each with its closing date and sources | Claude finds, Richard approves |
 | `quotes.json` | Picked quotes only | Guide researcher suggests, Richard picks |
 | `photos.json` | Approved photos, and photos waiting for their guide’s sign-off | Claude picks, Richard approves with the guide |
 | `sources/<source-id>.json` | One web page per file | Guide researcher |
@@ -79,7 +80,7 @@ None of these blocks the schema. Each has a place waiting for it.
 1. The rest of the character limits. Claude Code measures them in the build, and Richard approves them.
 2. The lists that match jobs to BLS codes and majors to outcome groups.
 3. A final check of each major’s federal codes.
-4. “Usually offered within” for the 14 majors with no reported graduates.
+4. “Usually offered within” for the 13 majors with no reported graduates.
 5. Whether College Scorecard’s national pay figure, `EARN_MDN_4YR_NAT`, separates bachelor’s degrees.
 
 # 2. Shared rules
@@ -188,7 +189,7 @@ Every major needs a complete record by launch. Its figures live in a separate fi
 | `longerDescription` | Up to 85 characters | Yes |
 | `federalCodes` | 2020 and 2010 codes, or `"none"` | Yes |
 | `usuallyOfferedWithin` | One or more other majors that colleges do report | When no colleges report this one |
-| `showGrowth` | Yes or no | When it had under 100 graduates in 2018–19 |
+| `showGrowth` | Yes or no | When it had under 100 graduates in 2018–19. Allowed for any major. |
 | `outcomeGroups` | One group each from College Scorecard and the New York Fed, or `"none"` | Yes |
 | `inTheTest` | No switches a major off without deleting it | Yes |
 
@@ -445,12 +446,14 @@ Scripts fill almost everything here once a year. Only the outcome groups’ name
 | `position` | Latitude and longitude. Also runs “Near me”. | Except territories |
 | `type` | `public`, `private-nonprofit` or `private-for-profit` | Yes |
 | `size` | `under-1000`, `1000-4999`, `5000-9999`, `10000-19999`, `20000-plus` or `not-reported` | Yes |
-| `admissionRate` | 0 to 100 | If published |
+| `admissionRate` | 0 to 100, or `too-few-applicants` when fewer than 20 people applied | If published |
 | `openAdmission` | Yes, no or `not-reported` | Yes |
 | `website` | A full link | If published |
 | `stillOpen` | Yes or no | Yes |
 
 The file lists its sources once, for college details, admissions and the newest federal list.
+
+A college in `closed-colleges.json` isn’t open, whatever the federal list says. That file holds each college’s `id`, `name`, `closed` date (a month is enough if no source gives the day) and `sources`.
 
 ```json
 {
