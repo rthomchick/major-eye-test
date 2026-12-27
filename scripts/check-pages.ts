@@ -87,9 +87,9 @@ function measure() {
       for (const top of document.elementsFromPoint(x, y)) {
         if (own.contains(top) || e.contains(top)) return true;
         if (top.closest(TARGETS)) return false;
-        // Looks under an open panel, such as the map's legend, because it closes
+        // Looks under an open panel, such as the map's legend, because it closes. A pinned bar doesn't, so what it covers can't be pressed.
         let panel: Element | null = top;
-        while (panel && !panel.contains(own) && !/absolute|fixed|sticky/.test(getComputedStyle(panel).position)) panel = panel.parentElement;
+        while (panel && !panel.contains(own) && !/absolute|fixed/.test(getComputedStyle(panel).position)) panel = panel.parentElement;
         if (!panel || panel.contains(own)) return false;
       }
       return false;

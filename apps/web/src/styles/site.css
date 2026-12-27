@@ -15,7 +15,9 @@ body { display: flex; flex-direction: column; min-height: 100dvh; }
 
 .site-header { position: sticky; top: 0; z-index: var(--z-header); }
 .site-crumb, .site-menu { position: sticky; z-index: var(--z-sticky); }
-.site-crumb { top: var(--hdr); z-index: calc(var(--z-sticky) + 1); }
+/* Above the header, so its links keep their full height to tap, which reaches a little past the bar. An open menu goes over it. */
+.site-crumb { top: var(--hdr); z-index: calc(var(--z-header) + 1); }
+.site-header:has([aria-expanded="true"]) { z-index: calc(var(--z-header) + 2); }
 .site-menu { top: calc(var(--hdr) + var(--crumb) - 1px); }
 /* Keeps the height it had with its bottom line, so nothing below moves */
 .site-crumb[data-joined] { margin-bottom: 1px; }
@@ -37,7 +39,7 @@ body { display: flex; flex-direction: column; min-height: 100dvh; }
 /* With JavaScript off, a narrow header wraps its links, so it takes too much room to stay pinned */
 @media (scripting: none) and (max-width: 799.98px) {
   :root { --hdr: 0px; }
-  .site-header { position: static; }
+  .site-header { position: relative; }
 }
 
 @media print {
