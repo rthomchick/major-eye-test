@@ -647,18 +647,22 @@ export function MajorMap({ center, level = 2, inner = [], outer = [], yourCode, 
       </g>
     );
   };
-  // Phone names: lines of up to 14 characters, kept inside the drawing.
-  const isTall = (n) => n.i === 1 && wrapTo(n.name, 14).length > 3;
-  const lift = innerPts.some(isTall) ? 16 * wrapTo(innerPts[0].name, 14).length + 6 : 0;
+  // Phone names: lines of up to 14 characters, kept inside the drawing. A name that would take five lines or more gets lines of up to 16.
+  const isLong = (n) => wrapTo(n.name, 14).length > 4;
+  const phoneLines = (n) => wrapTo(n.name, isLong(n) ? 16 : 14);
+  const isTall = (n) => n.i === 1 && phoneLines(n).length > 3;
+  const lift = innerPts.some(isTall) ? 16 * phoneLines(innerPts[0]).length + 6 : 0;
   const phoneLabel = (n) => {
-    const [x, y] = n.xy, lines = wrapTo(n.name, 14);
+    const [x, y] = n.xy, lines = phoneLines(n);
     const half = Math.max(...lines.map((t) => t.length)) * (n.isCenter ? 4.4 : 4);
-    const tx = Math.min(Math.max(x, half + 2), 318 - half);
+    // A long name on the left or right also moves 8 away from the middle, clear of the circle next to it.
+    const aside = isLong(n) ? 8 * Math.sign(Math.round(x - cx0)) : 0;
+    const tx = Math.min(Math.max(x + aside, half + 2), 318 - half);
     // A name of four lines at the top goes above its circle, clear of the names on either side.
     const ty = isTall(n) ? y - n.r - 10 - 16 * (lines.length - 1) : y + n.r + (n.isCenter ? (lines.length > 2 ? 64 : 50) : 18);
     return <text key={`l${center.name}|${n.name}`} x={tx} y={ty} textAnchor="middle" className={cx('ct-mmap__lab', n.isCenter ? 'is-center' : 'is-inner')} style={{ '--i': n.i }}>{lines.map((t, i) => <tspan key={i} x={tx} dy={i ? 16 : 0}>{t}</tspan>)}</text>;
   };
-  const last = innerPts.reduce((m, n) => Math.max(m, n.xy[1] + n.r + 18 + 16 * wrapTo(n.name, 14).length), 0);
+  const last = innerPts.reduce((m, n) => Math.max(m, n.xy[1] + n.r + 18 + 16 * phoneLines(n).length), 0);
   const label = (n) => {
     if (phone) return phoneLabel(n);
     const [x, y] = n.xy; const cls = cx('ct-mmap__lab', n.isCenter && 'is-center', !n.isCenter && !n.from && 'is-inner', n.from && 'is-outer');

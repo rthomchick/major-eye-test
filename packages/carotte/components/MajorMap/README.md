@@ -22,7 +22,7 @@ The outer ring has set places, each far enough from the next for a name and a 44
 
 Names longer than 16 characters wrap onto two lines at the space nearest the middle. An outer-ring name that would still run off the map's edge takes a third line.
 
-**Phones**: only the inner ring shows. At phone width the outer ring's names shrink too small to read and crowd the edge, so the inner ring is drawn as a tall oval at the screen's own size, between Reset and Legend. Names are 14px or more, in lines of up to 14 characters (Richard, Dec 25). This drawing is used up to 860px wide. The legend drops “Outer ring: less closely related”. The side panel leaves out interest code and math, but keeps the “Select a major on the map” line. Pages that describe the outer ring in their intro should hide that sentence on phones.
+**Phones**: only the inner ring shows. At phone width the outer ring's names shrink too small to read and crowd the edge, so the inner ring is drawn as a tall oval at the screen's own size, between Reset and Legend. Names are 14px or more, in lines of up to 14 characters (Richard, Dec 25). A name that would take five lines or more gets lines of up to 16 characters instead. If its circle is on the left or right, the name also sits 8 units farther from the middle, so it stays clear of the names and circles next to it. This drawing is used up to 860px wide. The legend drops “Outer ring: less closely related”. The side panel leaves out interest code and math, but keeps the “Select a major on the map” line. Pages that describe the outer ring in their intro should hide that sentence on phones.
 
 **From 861px to 1279px**: both rings show, the side panel sits under the map, and names are drawn larger as the map shrinks, so they stay 14px or more.
 

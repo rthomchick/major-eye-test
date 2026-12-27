@@ -49,6 +49,7 @@ What changed in Major Eye Test, newest first.
 ### Fixed
 
 - On the desktop map of related majors, names and circles no longer overlap. Each outer major has a place of its own on the ring. (Carotte)
+- On the phone map of related majors, a long name no longer runs into the name next to it. (Carotte)
 - With JavaScript off, the links in the phone header have their full 44px to tap. (Carotte)
 - “Sources” no longer shows a 0 when a major has no sources yet. (Carotte)
 - Notes on `/dev/components` use Carotte's quieter text color, as intended.

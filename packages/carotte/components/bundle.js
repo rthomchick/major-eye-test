@@ -1747,16 +1747,19 @@
         )
       );
     };
-    const isTall = (n) => n.i === 1 && wrapTo(n.name, 14).length > 3;
-    const lift = innerPts.some(isTall) ? 16 * wrapTo(innerPts[0].name, 14).length + 6 : 0;
+    const isLong = (n) => wrapTo(n.name, 14).length > 4;
+    const phoneLines = (n) => wrapTo(n.name, isLong(n) ? 16 : 14);
+    const isTall = (n) => n.i === 1 && phoneLines(n).length > 3;
+    const lift = innerPts.some(isTall) ? 16 * phoneLines(innerPts[0]).length + 6 : 0;
     const phoneLabel = (n) => {
-      const [x, y] = n.xy, lines = wrapTo(n.name, 14);
+      const [x, y] = n.xy, lines = phoneLines(n);
       const half = Math.max(...lines.map((t) => t.length)) * (n.isCenter ? 4.4 : 4);
-      const tx = Math.min(Math.max(x, half + 2), 318 - half);
+      const aside = isLong(n) ? 8 * Math.sign(Math.round(x - cx0)) : 0;
+      const tx = Math.min(Math.max(x + aside, half + 2), 318 - half);
       const ty = isTall(n) ? y - n.r - 10 - 16 * (lines.length - 1) : y + n.r + (n.isCenter ? lines.length > 2 ? 64 : 50 : 18);
       return /* @__PURE__ */ import_react.default.createElement("text", { key: `l${center.name}|${n.name}`, x: tx, y: ty, textAnchor: "middle", className: cx("ct-mmap__lab", n.isCenter ? "is-center" : "is-inner"), style: { "--i": n.i } }, lines.map((t, i) => /* @__PURE__ */ import_react.default.createElement("tspan", { key: i, x: tx, dy: i ? 16 : 0 }, t)));
     };
-    const last = innerPts.reduce((m, n) => Math.max(m, n.xy[1] + n.r + 18 + 16 * wrapTo(n.name, 14).length), 0);
+    const last = innerPts.reduce((m, n) => Math.max(m, n.xy[1] + n.r + 18 + 16 * phoneLines(n).length), 0);
     const label = (n) => {
       if (phone) return phoneLabel(n);
       const [x, y] = n.xy;
