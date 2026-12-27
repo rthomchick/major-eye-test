@@ -92,6 +92,9 @@ export default function WhereToApply({ id, inText, intro, markers, first, number
   const isFiltered = !!filters.state || filters.types.length > 0 || filters.sizes.length > 0;
   const shown = useMemo(() => sorted(filtered(all ?? first, filters), sort, place), [all, first, filters, sort, place]);
   const count = all ? shown.length : number;
+  // While “Show all” waits or fails, the first five stay. Sorted or filtered, five of the whole list could be the wrong answer, so none show.
+  const firstFive = open && !isFiltered && sort === 'graduates';
+  const rows = problem && !firstFive ? [] : shown;
   const message = problem ? (
     <>
       <p className={problem === 'failed' ? 'major-failed' : undefined}>{say(problem === 'failed' ? 'loadFailed' : 'loading')}</p>
@@ -110,7 +113,7 @@ export default function WhereToApply({ id, inText, intro, markers, first, number
       {nearFailed && <p className="major-near" role="alert">{say('nearFailed')}</p>}
       {sort === 'near' && <p className="major-near">{say('nearNote')}</p>}
       <SchoolList
-        schools={problem ? [] : shown.map(schoolRow)}
+        schools={rows.map(schoolRow)}
         sort={{ value: sort, options: sorts.map((s) => ({ value: s, label: say(SORT_WORDS[s][0]) })), onChange: (value) => pickSort(value as Sort) }}
         state={{ value: filters.state, options: [{ value: '', label: say('allStates') }, ...states.map((s) => ({ value: s, label: s }))], onChange: (state: string) => change({ state }) }}
         near={{ on: sort === 'near', onChange: nearMe }}
@@ -127,7 +130,7 @@ export default function WhereToApply({ id, inText, intro, markers, first, number
           setOpen(!open);
         }}
         message={message}
-        note={problem ? undefined : withheldNote(open ? shown : shown.slice(0, FOLD))}
+        note={withheldNote(open ? rows : rows.slice(0, FOLD))}
         status={isFiltered && !problem ? say(shown.length ? 'matchCount' : 'noMatch', { number: shown.length }) : ''}
         map={{
           outlines,

@@ -177,9 +177,23 @@ check('College list: Show all, sorting and filters', '/majors/geology', async (t
   await tab.getByRole('button', { name: say('showFewer') }).count().then((n) => must(n === 0, 'Show fewer is still there with one college'));
   must((await tab.getByText('1 college matches.').count()) > 0, 'Screen readers aren’t told how many match');
 }); // prettier-ignore
+check('College list: while it loads, the first five stay after Show all, but not after sorting or filtering', '/majors/geology', async (tab) => {
+  const waiting = () => tab.getByText(say('loading')).waitFor({ timeout: 4000 });
+  const five = await names(tab);
+  await tab.getByRole('button', { name: `Show all ${all} colleges` }).click();
+  await waiting();
+  must(five.length === 5 && (await names(tab)).join() === five.join(), 'The first five didn’t stay after Show all');
+  must((await tab.locator('.ct-schools__map').first().isVisible()), 'The map went away');
+  await tab.locator('.ct-schools select').first().selectOption('name');
+  must((await names(tab)).length === 0, 'After sorting, it shows colleges that could be the wrong ones');
+  await tab.locator('.ct-schools select').first().selectOption('graduates');
+  await tab.locator('.ct-schools select').nth(1).selectOption('CA');
+  must((await names(tab)).length === 0, 'After filtering, it shows colleges that could be the wrong ones');
+}, { before: (tab) => tab.route('**/colleges.json', () => new Promise(() => {})) }); // prettier-ignore
 check('College list: Try again works after a failure', '/majors/geology', async (tab) => {
   await tab.getByRole('button', { name: `Show all ${all} colleges` }).click();
   await tab.getByText(say('loadFailed')).waitFor({ timeout: 4000 });
+  must((await names(tab)).length === 5, 'The first five didn’t stay after Show all failed');
   await tab.unroute('**/colleges.json');
   await tab.getByRole('button', { name: app('common.tryAgain') }).click();
   await tab.waitForFunction((n) => document.querySelectorAll('.ct-schools__name').length === n, all, { timeout: 4000 }).catch(() => must(false, 'Trying again didn’t load the list'));
