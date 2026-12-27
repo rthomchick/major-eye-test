@@ -20,7 +20,7 @@ const sample: Step = { name: 'Sample build', run: npm('build:samples') };
 const pages: Step = { name: 'Pages: scrolling, text size and tap targets', run: node('scripts/check-pages.ts'), needs: sample };
 const behavior: Step = { name: 'Behavior: scrolling, pressing, keyboard, large text, JavaScript off', run: node('scripts/check-behavior.ts'), needs: sample };
 const map: Step = { name: 'Related-majors map: all 290 majors, with no names or circles overlapping', run: node('scripts/check-map.ts'), needs: sample };
-const print: Step = { name: 'Printed summary: one page for every finished guide, black, 11 point or bigger', run: node('scripts/check-print.ts'), needs: sample };
+const print: Step = { name: 'Printed summary: two pages at most, with sections whole, black, 11 point or bigger', run: node('scripts/check-print.ts'), needs: sample };
 const simulation: Step = { name: 'Simulation: 6,000 made-up students, compared with the baseline', run: npm('simulate') };
 const shots: Step = { name: 'Screenshots', run: node('scripts/take-screenshots.ts'), needs: sample };
 

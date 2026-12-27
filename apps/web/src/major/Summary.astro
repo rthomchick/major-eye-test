@@ -1,5 +1,5 @@
 ---
-// The one-page summary that “Print a one-page summary” prints. It never shows on screen, and the browser's own Print leaves it out.
+// The summary that “Print a summary” prints. It never shows on screen, and the browser's own Print leaves it out.
 // What it has, and in what order: docs/page-models/major.md, part 9. How it prints: print-summary.ts and styles/summary.css.
 import { formatFact, RxCard } from '../carotte.js';
 import { app } from '../app-words.ts';
@@ -24,11 +24,14 @@ const [beforeAddress, afterAddress] = say('printFoot', { date: summary.checked, 
 
 <div class="major-summary" data-summary>
   <RxCard level={2} title={view.name}>
-    <p class="summary-tagline">{view.tagline}</p>
-    {view.stats.length > 0 && <dl>{view.stats.map((s) => <div><dt>{s.label}</dt><dd>{formatFact(s.value)}</dd></div>)}</dl>}
-    <p>{summary.overview}</p>
+    {/* When a summary runs onto a second page, each part marked data-whole stays on one of them */}
+    <div data-whole>
+      <p class="summary-tagline">{view.tagline}</p>
+      {view.stats.length > 0 && <dl>{view.stats.map((s) => <div><dt>{s.label}</dt><dd>{formatFact(s.value)}</dd></div>)}</dl>}
+      <p>{summary.overview}</p>
+    </div>
 
-    <div class="summary-halves">
+    <div class="summary-halves" data-whole>
       {lists.map(({ title, items }) => (
         <section>
           <h3>{title}</h3>
@@ -37,7 +40,7 @@ const [beforeAddress, afterAddress] = say('printFoot', { date: summary.checked, 
       ))}
     </div>
 
-    <section>
+    <section data-whole>
       <h3>{say('pathsTitle')}</h3>
       <table>
         <thead>
@@ -62,27 +65,30 @@ const [beforeAddress, afterAddress] = say('printFoot', { date: summary.checked, 
     </section>
 
     {ai && (
-      <section>
+      <section data-whole>
         <h3>{say('aiTitle')}</h3>
         <p><b>{ai.answer}</b> {ai.next}</p>
       </section>
     )}
 
-    <section>
-      <h3>{app('ready.title', { major: view.inText })}</h3>
-      <p>{summary.howYouGetIn}</p>
-      <p><b>{app('ready.varies')}</b> {ready.check}</p>
-      {Object.entries(ready.routes).map(([route, { label }]) => (
-        <div data-route={route}>
-          <h4>{label}</h4>
-          <p>{summary.whatToDo[route as keyof typeof summary.whatToDo]}</p>
-        </div>
-      ))}
-    </section>
+    {/* The sources and address stay with the last section, so they're never alone on page two */}
+    <div data-whole>
+      <section>
+        <h3>{app('ready.title', { major: view.inText })}</h3>
+        <p>{summary.howYouGetIn}</p>
+        <p><b>{app('ready.varies')}</b> {ready.check}</p>
+        {Object.entries(ready.routes).map(([route, { label }]) => (
+          <div data-route={route}>
+            <h4>{label}</h4>
+            <p>{summary.whatToDo[route as keyof typeof summary.whatToDo]}</p>
+          </div>
+        ))}
+      </section>
 
-    <footer>
-      <p>{summary.sourcesLine}</p>
-      <p>{beforeAddress}<span data-address></span>{afterAddress}</p>
-    </footer>
+      <footer>
+        <p>{summary.sourcesLine}</p>
+        <p>{beforeAddress}<span data-address></span>{afterAddress}</p>
+      </footer>
+    </div>
   </RxCard>
 </div>

@@ -67,9 +67,11 @@ Get a picture's address from `virtual:photo-files`, by its Unsplash ID.
 
 ## Printing
 
-- **Print a one-page summary** marks the page with `data-print="summary"`, then opens the print window. `src/major/print-summary.ts` does that, `Summary.astro` has the content, and `src/styles/summary.css` has the look.
+- **Print a summary** marks the page with `data-print="summary"`, then opens the print window. `src/major/print-summary.ts` does that, `Summary.astro` has the content, and `src/styles/summary.css` has the look.
 - The browser's own Print never sets that mark, so it prints the full page.
-- If the summary runs over, each list drops its third line. If it still runs over, `scripts/check-print.ts` fails. Then ask Richard what to cut. Never make the text smaller than 11 point.
+- It aims for one page. If it runs over, each list drops its third line. If it still runs over, it goes on to a second page.
+- Each part marked `data-whole` stays on one page. Mark any part you add. The sources and address stay with the last section.
+- `scripts/check-print.ts` lists each guide that takes two pages, and fails at three. Then ask Richard what to cut. Never make the text smaller than 11 point.
 - The address at the bottom is the one the page is open at, so it needs no setting.
 - To save the PDFs, run `node scripts/check-print.ts --save <folder>` after a build.
 
@@ -104,7 +106,7 @@ To see them, run `npm run dev` and open `/dev/states`.
 | What happens when it's used: scrolling, pressing, the keyboard, large text, JavaScript off | `scripts/check-behavior.ts` | `node scripts/check-behavior.ts copy link` |
 | The related-majors map, for all 290 majors | `scripts/check-map.ts` | `node scripts/check-map.ts geology` |
 | Scrolling sideways, text size, tap targets, at every page size | `scripts/check-pages.ts`, by itself | `node scripts/check-pages.ts --page /majors/geology` |
-| The printed summary: one page, black, 11 point or bigger, for every finished guide | `scripts/check-print.ts`, by itself | `node scripts/check-print.ts` |
+| The printed summary: two pages at most, sections whole, black, 11 point or bigger | `scripts/check-print.ts`, by itself | `node scripts/check-print.ts` |
 | How each state looks, in three themes | `scripts/take-screenshots.ts`, by itself | Open `screenshots/index.html` |
 
 - The last four open the finished sample site, so run `npm run build:samples` first.

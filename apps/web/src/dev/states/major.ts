@@ -1,5 +1,6 @@
 // The Major page's private states: /dev/states/major/<name>. Each one is the real page, with sample content changed as the state needs.
 import type { Content } from '../../content.ts';
+import long from '../../../../../fixtures/long-guide.json' with { type: 'json' };
 import type { Step } from './steps.ts';
 
 type Part = 'what-its-like' | 'who-it-fits' | 'careers' | 'get-ready' | 'keep-exploring';
@@ -15,6 +16,19 @@ export type MajorState = {
 };
 const fed = (c: Content) => c.outcomeFigures.newYorkFed.find((g: any) => g.id === c.majors.geology.outcomeGroups.newYorkFed);
 const firstJob = (c: Content) => c.jobFigures[c.guides.geology.careers.jobs[0].job];
+/** Gives Geology a fifth job and the longer text, repeated `times` over */
+const longer = (times: number) => (c: Content) => {
+  const text = (s: string) => Array(times).fill(s).join(' ');
+  const g = c.guides.geology;
+  g.tagline.text = long.tagline;
+  g.whatItsLike.overview = { text: text(long.overview) };
+  g.whoItFits.loveIt = long.loveIt.map(text);
+  g.whoItFits.thinkTwice = long.thinkTwice.map(text);
+  g.careers.jobs.push({ job: 'geological-technician' });
+  g.getReady.howYouGetIn = { text: text(long.howYouGetIn) };
+  g.getReady.whereToCheck = long.whereToCheck;
+  g.getReady.whatToDo = { highSchool: { text: text(long.whatToDo.highSchool) }, communityCollege: { text: text(long.whatToDo.communityCollege) } };
+};
 const showAll: Step = { press: '.ct-schools button', saying: 'Show all' };
 
 export const majorStates: Record<string, MajorState> = {
@@ -75,4 +89,7 @@ export const majorStates: Record<string, MajorState> = {
   'sources-folded': { tests: 1, only: 'keep-exploring', steps: [{ press: '.ct-sources__acc' }] },
   'under-construction': { major: 'microbiology', tests: 1 },
   'no-scripts': { tests: 1 },
+  // Opened by scripts/check-print.ts, to see that a long summary prints on two pages and that three are refused
+  'summary-two-pages': { change: longer(1) },
+  'summary-three-pages': { change: longer(5) },
 };

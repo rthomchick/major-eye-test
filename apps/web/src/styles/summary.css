@@ -1,5 +1,6 @@
-/* The one-page printed summary: US Letter, black on white, in the style of the printed Test result. Sizes are in points, as on paper, and
-   nothing is under 11pt. The room it has is measured in major/print-summary.ts, so change the margins in both. */
+/* The printed summary: US Letter, black on white, in the style of the printed Test result. It aims for one page, and a long one goes on to a
+   second. Sizes are in points, as on paper, and nothing is under 11pt. The room it has is measured in major/print-summary.ts, so change the
+   margins in both. */
 @page summary { size: 8.5in 11in; margin: 0.5in; }
 
 .major-summary { display: none; }
@@ -20,7 +21,9 @@
 .major-summary dl { display: flex; flex-wrap: wrap; gap: 2pt 24pt; margin: 8pt 0; }
 .major-summary dl div { display: flex; align-items: baseline; gap: 5pt; }
 .major-summary dd { font: 700 15pt/1.2 var(--font-display); }
-.major-summary section { margin-top: 10pt; break-inside: avoid; }
+.major-summary section { margin-top: 10pt; }
+.major-summary [data-whole] { break-inside: avoid; }
+.major-summary :is(.ct-rx__head, h3, h4) { break-after: avoid; }
 .major-summary h3 { margin-bottom: 3pt; font: 700 14pt/1.2 var(--font-display); }
 .major-summary h4 { margin-top: 5pt; font: 700 11pt/1.35 var(--font-body); }
 .summary-halves { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 0 24pt; }

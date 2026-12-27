@@ -1,4 +1,4 @@
-// Prints the one-page summary instead of the page. The browser's own Print still prints the page, because only this button marks
+// Prints the summary instead of the page. The browser's own Print still prints the page, because only this button marks
 // the page first. Summary.astro has the summary, and styles/summary.css says how it looks on paper.
 import { student } from '../student.ts';
 
@@ -15,7 +15,7 @@ export function printSummary() {
   for (const part of summary.querySelectorAll<HTMLElement>('[data-route]')) part.hidden = part.dataset.route !== route;
   summary.querySelector('[data-address]')!.textContent = location.host + location.pathname;
 
-  // Measured where nobody sees it. If it runs over, each list drops its third line. scripts/check-print.ts makes sure that's enough.
+  // Measured where nobody sees it. If it runs over, each list drops its third line. If that isn't enough, it goes on to a second page.
   summary.classList.remove('is-short');
   summary.style.cssText = `display: block; visibility: hidden; position: absolute; inset: 0 auto auto 0; width: ${WIDTH}`;
   // Only the sample site has a bar above the header. It prints, with 10px under it.

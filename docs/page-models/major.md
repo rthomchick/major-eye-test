@@ -324,7 +324,7 @@ All links open in the same tab. Header, breadcrumb and feedback links are on pag
 | See your interest code in My results | /my-results |
 | Career tabs | Switch the panel in place |
 | Copy link | Copies this page’s address, without a section |
-| Print a one-page summary | Opens the print window (part 9) |
+| Print a summary | Opens the print window (part 9) |
 | High school, Community college | Switches the route in place |
 | College name | The college’s website. Plain text if it’s closed or has no website. |
 | Near me, Sort by, State, More filters | Update the list and map in place |
@@ -355,7 +355,7 @@ All links open in the same tab. Header, breadcrumb and feedback links are on pag
 
 ## 9. Print
 
-**The Print button** prints a one-page summary, in this order. “Typical pay” in its table is `salary.keyMedian`.
+**The Print button** prints a summary, in this order. “Typical pay” in its table is `salary.keyMedian`.
 
 1. Name, tagline and banner figures
 2. Overview
@@ -365,7 +365,7 @@ All links open in the same tab. Header, breadcrumb and feedback links are on pag
 6. How you get in, where to check, and what to do on the chosen route
 7. Sources line, checked date and address
 
-It leaves out the student’s interest code, so it’s safe to hand to anyone. It’s one US Letter page, black on white, in the style of the printed Test result, with text no smaller than 11 point. If it runs over, show two “love it” and two “think twice” lines. If it still runs over, stop and ask Richard.
+It leaves out the student’s interest code, so it’s safe to hand to anyone. It’s on US Letter paper, black on white, in the style of the printed Test result, with text no smaller than 11 point. If it runs over, show two “love it” and two “think twice” lines. If it still runs over, it continues on a second page, with sections kept whole.
 
 **The browser’s own Print** prints the full page, without the pinned bars. Pages under construction have no Print button.
 

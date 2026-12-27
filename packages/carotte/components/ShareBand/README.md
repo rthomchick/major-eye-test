@@ -1,6 +1,6 @@
 # ShareBand
 
-A tinted band that suggests talking it over, with Copy link (a small Secondary button) and Print a one-page summary (a small Text button).
+A tinted band that suggests talking it over, with Copy link (a small Secondary button) and Print a summary (a small Text button).
 
 ## Use
 

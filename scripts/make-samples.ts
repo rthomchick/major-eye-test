@@ -9,7 +9,7 @@ const read = (f: string) => JSON.parse(fs.readFileSync(f, 'utf8'));
 
 fs.rmSync(OUT, { recursive: true, force: true });
 fs.cpSync('fixtures', OUT, { recursive: true });
-for (const f of ['components.json', 'histories', 'README.md']) fs.rmSync(path.join(OUT, f), { recursive: true, force: true }); // not site content
+for (const f of ['components.json', 'histories', 'long-guide.json', 'README.md']) fs.rmSync(path.join(OUT, f), { recursive: true, force: true }); // not site content
 for (const f of REAL_TEXT) {
   fs.rmSync(path.join(OUT, f), { recursive: true, force: true });
   fs.cpSync(path.join('data', f), path.join(OUT, f), { recursive: true });

@@ -1,4 +1,4 @@
-// Copy link and Print a one-page summary
+// Copy link and Print a summary
 import { useState } from 'react';
 import { ShareBand } from '../carotte.js';
 import { printSummary } from './print-summary.ts';

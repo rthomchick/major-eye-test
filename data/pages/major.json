@@ -902,25 +902,25 @@
       "id": "printJob",
       "kind": "label",
       "text": "Job",
-      "when": "Printed one-page summary"
+      "when": "Printed summary"
     },
     {
       "id": "printGrowth",
       "kind": "built-sentence",
       "text": "Growth by {year}",
-      "when": "Printed one-page summary"
+      "when": "Printed summary"
     },
     {
       "id": "printSources",
       "kind": "built-sentence",
       "text": "Job figures come from {jobs}. College figures come from {colleges}.",
-      "when": "Printed one-page summary"
+      "when": "Printed summary"
     },
     {
       "id": "printFoot",
       "kind": "built-sentence",
       "text": "Checked {date}. Full guide and all sources: {address}",
-      "when": "Printed one-page summary"
+      "when": "Printed summary"
     }
   ]
 }
