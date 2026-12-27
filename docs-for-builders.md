@@ -32,6 +32,16 @@ Every page sits inside `src/layouts/Site.astro`. It adds the header, the feedbac
 - If data is missing, leave the part out and close the gap, as the page model says. Never show a stand-in.
 - Source markers: put `cite(id)` where the claim is, working from the top of the page down. That sets the numbers.
 
+## College data and photos
+
+**College data, once a year:** `npm run colleges -- --tables <folder outside the project>`. The folder keeps each table, so a second try doesn't ask for it again. The script stops, and leaves last time's files alone, if anything is missing or the six majors in the spec don't match.
+
+- As of Dec 27, 2026, the Urban Institute's service blocks this script. The current data was built from tables downloaded that day. Don't disguise the script. Ask them to allow it.
+- `scripts/college-data.ts` has the rules, the two school years and the six majors' figures. New years need new figures, checked by hand.
+- `showGrowth` in `data/majors.json` is Richard's decision, for majors with under 100 graduates in the first year.
+
+**Photos:** add the approved photo to `data/photos.json`, then run `npm run photos -- --from <folder>`. Keep originals outside the project, with the Unsplash ID in each name.
+
 ## The student's own results
 
 - Only `src/student.ts` connects a page to saved tests. Call `useTests()` in a part. It's `undefined` until the page has looked, so the first drawing is the same for everyone.

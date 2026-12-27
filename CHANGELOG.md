@@ -34,9 +34,15 @@ What changed in Major Eye Test, newest first.
 - A check that uses the pages the way a student would: scrolling, pressing, the keyboard, large text and JavaScript off.
 - `docs-for-builders.md`: how a page gets its text, data and states, and how it's tested.
 - A check that draws the related-majors map for all 290 majors at 390, 900 and 1280px wide. It fails if two names overlap, or if one major's circle covers another's.
+- Real college data, for the 2023–24 school year: 2,221 colleges, and the ones that award each of 277 majors. Every major's page now has its Where to apply list, map and banner figures. The six majors in the spec match its table exactly.
+- `npm run colleges`, which gets that data once a year. It saves nothing unless every table is whole, the six majors match and the new files pass the project's own check.
+- `npm run photos`, which crops each approved photo to 1200 by 800 from an original kept outside the project.
+- Growth shows for the 19 majors with under 100 graduates in 2018–19. Richard decided this on Dec 27, 2026.
 
 ### Changed
 
+- College lists cite the government file that says which colleges have open admission.
+- The schema no longer expects `figures/us-map.json`, because Carotte has its own state outlines.
 - A state with no drawing now gets a screenshot of its whole page.
 - Private state pages are checked for sideways scrolling at every 40th width and wherever the layout changes. Real pages are still checked at every width.
 - The page check waits until every part of a page has started, then measures until two measurements in a row agree. A slow computer no longer reports small text and tap targets that aren't real.

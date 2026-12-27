@@ -48,7 +48,6 @@ const LATER = new Set([
   'figures/comparisons.json',
   'figures/outcome-groups.json',
   'figures/sources.json',
-  'figures/us-map.json',
 ]);
 // What main has now, so nothing that's already filled in can be lost
 const base = arg('base') ? String(arg('base')) : undefined,
@@ -170,7 +169,6 @@ Object.keys(pageText)
   .forEach((n) => stop(`pages/${n}.json`, 'isn’t one of the pages'));
 const limits = list('character-limits.json', X.characterLimit);
 const guides = folder('guides');
-test('figures/us-map.json', C.usMap, read('figures/us-map.json'));
 for (const [n, g] of Object.entries<any>(guides)) {
   const r = guide.safeParse(g);
   gaps[n] = [];

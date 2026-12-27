@@ -12,7 +12,7 @@ The [content schema doc](../docs/content-schema.md) explains every field and rul
 | `schema/astro-content-config.txt` | How Astro reads the content. The app's version is `apps/web/src/content.config.ts`, which can also read the samples. |
 | `scripts/check.ts` | The check script. Reads all of `data/` and lists what to fix and what's still missing. |
 | `scripts/check-copies.ts` | Refuses samples, example sources and unlisted reviewers in `data/`. `npm run validate` runs it first. |
-| `tests/broken.mjs` | Breaks the samples 93 ways, warns 9 ways and leaves things out 13 ways. Each has to give the right message. |
+| `tests/broken.mjs` | Breaks the samples 93 ways, warns 9 ways and leaves things out 12 ways. Each has to give the right message. |
 | `tests/records.mjs` | Tests saved tests, settings and feedback notes |
 | `fixtures/` | One complete set of samples, with 11 majors, two published guides and one draft. [Its README](../fixtures/README.md) says what each one shows. |
 | `data/reviewers.json` | The real list of people who can sign off guides and jobs |

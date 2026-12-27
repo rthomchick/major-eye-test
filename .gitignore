@@ -14,6 +14,9 @@ dist-samples/
 # The sample build's content, made again each time from data/ and fixtures/
 .samples/
 
+# The college data script's trial copy of data/, if it's stopped partway
+.colleges-*/
+
 # Original photos. Only the cropped copies go in Git.
 photos-src/
 

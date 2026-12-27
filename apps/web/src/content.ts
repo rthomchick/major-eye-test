@@ -19,7 +19,7 @@ export type Content = {
   outcomeGroups: Records;
   outcomeFigures?: any;
   colleges: Records;
-  collegeSources?: { directory: string; admissions: string; stillOpen: string };
+  collegeSources?: { directory: string; admissions: string; stillOpen: string; openAdmission?: string };
   majorColleges: Records;
   /** By subject, such as major-geology */
   photos: Records;

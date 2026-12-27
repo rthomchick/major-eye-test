@@ -777,7 +777,7 @@ run(
 );
 console.log('\nThese should only be listed as missing');
 const L = [[], 'MISSING'];
-for (const f of ['employer-names', 'official-sources', 'photos', 'quotes', 'figures/us-map', 'figures/comparisons'])
+for (const f of ['employer-names', 'official-sources', 'photos', 'quotes', 'figures/comparisons'])
   run(
     'Files',
     `${f} not there yet`,

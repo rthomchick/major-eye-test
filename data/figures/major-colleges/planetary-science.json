@@ -1,0 +1,10 @@
+{
+  "source": "ipeds-completions",
+  "colleges": [
+    {"college":"483124","graduates":26},
+    {"college":"166027","graduates":6},
+    {"college":"110635","graduates":3},
+    {"college":"133881","graduates":1},
+    {"college":"204796","graduates":1}
+  ]
+}

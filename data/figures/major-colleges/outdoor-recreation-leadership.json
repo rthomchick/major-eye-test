@@ -1,0 +1,28 @@
+{
+  "source": "ipeds-completions",
+  "colleges": [
+    {"college":"105589","graduates":16},
+    {"college":"231165","graduates":16},
+    {"college":"169248","graduates":14},
+    {"college":"127185","graduates":13},
+    {"college":"163851","graduates":13},
+    {"college":"199865","graduates":13},
+    {"college":"107141","graduates":8},
+    {"college":"198516","graduates":8},
+    {"college":"239512","graduates":7},
+    {"college":"198066","graduates":6},
+    {"college":"232557","graduates":6},
+    {"college":"199032","graduates":5},
+    {"college":"231095","graduates":5},
+    {"college":"141185","graduates":4},
+    {"college":"141361","graduates":4},
+    {"college":"126669","graduates":3},
+    {"college":"219046","graduates":3},
+    {"college":"230782","graduates":3},
+    {"college":"156213","graduates":2},
+    {"college":"182980","graduates":2},
+    {"college":"196149","graduates":2},
+    {"college":"198808","graduates":2},
+    {"college":"230807","graduates":1}
+  ]
+}

@@ -22,7 +22,7 @@ export const college = z
   })
   .refine((c) => TERRITORIES.includes(c.state) || c.position, { path: ['position'], message: 'is missing' });
 export const colleges = z.strictObject({
-  sources: z.strictObject({ directory: id, admissions: id, stillOpen: id }),
+  sources: z.strictObject({ directory: id, admissions: id, stillOpen: id, openAdmission: id.optional() }),
   colleges: z.array(college).min(1),
 });
 export const majorColleges = z.strictObject({
@@ -52,4 +52,3 @@ export const outcomeFigures = z.strictObject({
     z.strictObject({ id, inCollegeJobs: percent.optional(), graduateDegree: percent.optional(), unemployment: percent.optional() }),
   ),
 });
-export const usMap = z.partialRecord(z.enum(STATES), text); // one outline per state, as an SVG path

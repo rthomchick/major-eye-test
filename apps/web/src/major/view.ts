@@ -339,7 +339,7 @@ export function majorView(id: string, c: Content) {
     const link = c.majorColleges[id];
     if (link) {
       const colleges = collegesFor(id, c);
-      const markers = [cite(link.source), ...(c.collegeSources ? [cite(c.collegeSources.admissions), cite(c.collegeSources.directory), cite(c.collegeSources.stillOpen)] : [])];
+      const markers = [cite(link.source), ...(c.collegeSources ? [cite(c.collegeSources.admissions), cite(c.collegeSources.directory), cite(c.collegeSources.stillOpen), ...(c.collegeSources.openAdmission ? [cite(c.collegeSources.openAdmission)] : [])] : [])];
       return { colleges, intro: say('applyIntro', { number: colleges.length, major: inText, year: yearRange(years(link.source)) }), markers: [...new Set(markers)] };
     }
     const within = (major.usuallyOfferedWithin ?? []).map((x: string) => ({ name: c.majors[x].name as string, href: `/majors/${x}` }));
