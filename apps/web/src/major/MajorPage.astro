@@ -44,6 +44,7 @@ const breadcrumb = [
   { label: view.name },
 ];
 const Heading = guide ? 'h3' : 'h2';
+const video = guide?.like.video;
 ---
 
 <Site title={heads('tabTitle', { major: view.name })} description={heads('previewDescription', { tagline: view.tagline })} current="browse" breadcrumb={breadcrumb} hidden={hidden}>
@@ -65,7 +66,17 @@ const Heading = guide ? 'h3' : 'h2';
                 <PullQuote quote={guide.like.quote.words}>{guide.like.quote.caption + ' '}<a href={guide.like.quote.source.href}>{guide.like.quote.source.title}</a></PullQuote>
               )}
             </div>
-            {guide.like.video ? <VideoFrame client:load {...guide.like.video} /> : <QuickFactCards facts={guide.like.quickFacts!} />}
+            {video ? (
+              <div>
+                <div class="only-with-scripts"><VideoFrame client:load src={video.src} title={video.title} credit={video.credit} /></div>
+                {/* Play needs JavaScript, so without it the title is a link to the video's own page */}
+                <figure class="ct-video only-without-scripts">
+                  <figcaption><b><a class="ct-link major-watch" href={video.link}>{video.title}</a></b><span>{video.credit}</span></figcaption>
+                </figure>
+              </div>
+            ) : (
+              <QuickFactCards facts={guide.like.quickFacts!} />
+            )}
           </div>
           <div class="major-part">
             <h3 class="major-h3">{say('vibeTitle')}</h3>

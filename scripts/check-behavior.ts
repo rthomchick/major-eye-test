@@ -244,6 +244,7 @@ for (const page of ['/majors/geology', '/majors/microbiology'])
   }) }); // prettier-ignore
 check('Video: nothing loads from its site until the student presses Play', '/majors/geology', async (tab, { requests, site }) => {
   must(!(await tab.locator('.ct-video iframe').count()), 'The player is there before Play');
+  must(!(await tab.locator('.major-watch').locator('visible=true').count()), 'The link for JavaScript off shows with it on');
   await tab.route((u) => !u.href.startsWith(site), (r) => r.abort());
   await tab.locator('.ct-video button').first().click();
   must((await tab.locator('.ct-video iframe').getAttribute('src'))!.startsWith(J('fixtures/guides/geology.json').whatItsLike.video.link), 'Play doesn’t open the player');
@@ -258,7 +259,9 @@ check('JavaScript off: everything that can be read shows, and the rest hides', '
   for (const t of guide.getReady.tips) await shows(t.question);
   must((await tab.locator('.ct-schools__name').locator('visible=true').count()) === all, 'The full college list isn’t there');
   must((await tab.locator('.ct-sources__list li').locator('visible=true').count()) > 5, 'Sources are folded');
-  for (const s of ['.ct-mmap', '.ct-imap svg.nothing', '.ct-schools select', '.ct-schools__map', '.major-answer', '.major-more', '.ct-share button', '.major-explores', '.ct-segmented']) await hides(s);
+  for (const s of ['.ct-mmap', '.ct-imap svg.nothing', '.ct-schools select', '.ct-schools__map', '.major-answer', '.major-more', '.ct-share button', '.major-explores', '.ct-segmented', '.ct-video__frame']) await hides(s);
+  const { link, title } = guide.whatItsLike.video;
+  must((await tab.getByRole('link', { name: title }).getAttribute('href', { timeout: 2000 }).catch(() => '')) === link, 'The video’s title isn’t a link to it');
 }, { javaScriptEnabled: false }); // prettier-ignore
 
 // ---------- Keyboard and large text ----------

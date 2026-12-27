@@ -139,7 +139,7 @@ export function majorView(id: string, c: Content) {
       source: { title: source(said.proof.source).title as string, href: source(said.proof.source).link as string },
     };
     if (said) citeAll([said.proof, ...(said.extraClaim ? [said.extraClaim.proof] : [])]);
-    const video = w.video && { src: embedded(w.video.link), title: w.video.title as string, credit: w.video.madeBy as string };
+    const video = w.video && { link: w.video.link as string, src: embedded(w.video.link), title: w.video.title as string, credit: w.video.madeBy as string };
     const quickFacts: { title: string; text: Cited }[] | undefined = video
       ? undefined
       : [

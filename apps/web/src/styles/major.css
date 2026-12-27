@@ -17,6 +17,7 @@
 .major-halves { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: var(--space-32) 64px; align-items: start; }
 .major-overview { font-size: 20px; line-height: 1.55; }
 .major-halves .ct-quote { margin: var(--space-32) 0 0; }
+.major-watch { display: inline-flex; align-items: center; min-height: var(--tap-min); }
 .major-cards { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: var(--space-20); margin-top: var(--space-16); }
 .major .ct-spectrum { margin-top: var(--space-24); }
 .major .ct-day { margin-top: var(--space-16); }
@@ -76,6 +77,10 @@
 .major-tips { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: var(--space-20) var(--space-40); margin: var(--space-12) 0 0; padding: 0; list-style: none; font-size: 16px; }
 .major-tips h5 { margin-bottom: var(--space-4); font: 700 16px/1.4 var(--font-body); }
 .major-other { margin-top: var(--space-32); }
+.major-ready .major-other p { margin-top: var(--space-10); line-height: 1.5; }
+.major-ready .major-other ul { margin: var(--space-12) 0 0; padding-left: var(--space-20); line-height: 1.5; }
+.major-ready .major-other li + li { margin-top: var(--space-8); }
+.major-other .ct-path { margin-top: var(--space-24); }
 
 /* Where to apply */
 .major-apply { padding-top: 56px; }
