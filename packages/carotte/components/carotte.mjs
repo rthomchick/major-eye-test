@@ -1504,6 +1504,36 @@ function wrapTo(name, max) {
   });
   return lines;
 }
+function ringPlaces(r) {
+  const side = [];
+  for (let a = 0.26; a <= Math.PI - 0.26; a += 0.01) {
+    const last = side[side.length - 1];
+    if (last === void 0 || r * (Math.cos(last) - Math.cos(a)) >= 47 && 2 * r * Math.sin((a - last) / 2) >= 52) side.push(a);
+  }
+  return [...side, ...side.map((a) => 2 * Math.PI - a).reverse()].map((a) => a - Math.PI / 2);
+}
+function placeOnRing(list, r) {
+  const places = ringPlaces(r), n = places.length, turn = 2 * Math.PI;
+  const nodes = [...list].sort((a, b) => a.a - b.a);
+  if (!nodes.length || nodes.length > n) return nodes;
+  const at = (k) => places[(k % n + n) % n] + Math.floor(k / n) * turn;
+  let best = null;
+  for (let start = -n; start < n; start++) {
+    let row = Array.from({ length: n }, (_, j) => ({ cost: j ? Infinity : (at(start) - nodes[0].a) ** 2, path: [start] }));
+    for (let m = 1; m < nodes.length; m++) {
+      let before = { cost: Infinity, path: [] };
+      row = row.map((_, j) => {
+        const now = before;
+        if (row[j].cost < before.cost) before = row[j];
+        return { cost: now.cost + (at(start + j) - nodes[m].a) ** 2, path: [...now.path, start + j] };
+      });
+    }
+    row.forEach((x) => {
+      if (!best || x.cost < best.cost) best = x;
+    });
+  }
+  return nodes.map((o, m) => ({ ...o, a: at(best.path[m]) }));
+}
 function MajorMap({ center, level = 2, inner = [], outer = [], yourCode, selected: selProp, onSelect, onCenter, onBack, backLabel, legendOpen = false, layout, className }) {
   const phone = usePhone(layout, "(max-width: 860px)");
   const H1 = `h${level}`, H2 = `h${level + 1}`, H3 = `h${level + 2}`;
@@ -1535,17 +1565,12 @@ function MajorMap({ center, level = 2, inner = [], outer = [], yourCode, selecte
   outer.forEach((o) => {
     (kids[o.parent] = kids[o.parent] || []).push(o);
   });
-  const outerPts = [];
-  if (!phone) Object.keys(kids).forEach((pi) => {
+  const wanted = [];
+  Object.keys(kids).forEach((pi) => {
     const p = innerPts[pi];
-    if (!p) return;
-    const list = kids[pi];
-    const spread = 0.26;
-    list.forEach((o, k) => {
-      const a = p.a + (k - (list.length - 1) / 2) * spread;
-      outerPts.push({ ...o, a, xy: pos(a, R2), r: 6.5, from: p.xy, i: inner.length + 1 + Number(pi) });
-    });
+    if (p) kids[pi].forEach((o, k) => wanted.push({ ...o, a: p.a + (k - (kids[pi].length - 1) / 2) * 0.26, r: 6.5, from: p.xy, i: inner.length + 1 + Number(pi) }));
   });
+  const outerPts = phone ? [] : placeOnRing(wanted, R2).map((o) => ({ ...o, xy: pos(o.a, R2) }));
   const centerR = 34;
   const all = [{ ...center, xy: [cx0, cy0], r: centerR, isCenter: true, i: 0 }, ...innerPts, ...outerPts];
   const cur = all.find((n) => n.name === sel) || all[0];
@@ -1557,7 +1582,7 @@ function MajorMap({ center, level = 2, inner = [], outer = [], yourCode, selecte
     }
   };
   const C = (r, cls, dx = 0, dy = 0) => /* @__PURE__ */ React.createElement("circle", { cx: dx, cy: dy, r, className: cls, style: { r: `${r}px`, cx: `${dx}px`, cy: `${dy}px` } });
-  const hit = (n) => Math.max(n.r + 10, phone ? 22.5 : 30);
+  const hit = (n) => n.from ? 26 : Math.max(n.r + 10, phone ? 22.5 : 30);
   const node = (n) => {
     const [x, y] = n.xy;
     const on = sel === n.name;
@@ -1609,13 +1634,12 @@ function MajorMap({ center, level = 2, inner = [], outer = [], yourCode, selecte
       const anchor = c > 0.25 ? "start" : c < -0.25 ? "end" : "middle";
       const dx = anchor === "start" ? 13 : anchor === "end" ? -13 : 0;
       const dy = anchor === "middle" ? Math.sin(n.a) > 0 ? 22 : -14 : 5;
-      const lines2 = wrap2(n.name, 16);
+      const two = wrap2(n.name, 16), room = (anchor === "start" ? W - x : x) - 13, lines2 = two.some((t) => t.length * 8 > room) ? wrapTo(n.name, 19) : two;
       const extra = (lines2.length - 1) * 16;
       const y0 = anchor === "middle" ? Math.sin(n.a) > 0 ? y + dy : y + dy - extra : y + dy - extra / 2;
       return /* @__PURE__ */ React.createElement("text", { key: k, x: x + dx, y: y0, textAnchor: anchor, className: cls, style: st }, lines2.map((t, i) => /* @__PURE__ */ React.createElement("tspan", { key: i, x: x + dx, dy: i ? "1.15em" : 0 }, t)));
     }
-    const words = n.name.split(" ");
-    const lines = n.name.length > 16 && words.length > 1 ? [words.slice(0, Math.ceil(words.length / 2)).join(" "), words.slice(Math.ceil(words.length / 2)).join(" ")] : [n.name];
+    const lines = wrap2(n.name, 16);
     return /* @__PURE__ */ React.createElement("text", { key: k, x, y: y + n.r + 18, textAnchor: "middle", className: cls, style: st }, lines.map((t, i) => /* @__PURE__ */ React.createElement("tspan", { key: i, x, dy: i ? "1.15em" : 0 }, t)));
   };
   return /* @__PURE__ */ React.createElement("div", { className: cx("ct-mmap", phone && "ct-mmap--phone", className), onKeyDown: onKey }, /* @__PURE__ */ React.createElement("div", { className: "ct-mmap__bar" }, /* @__PURE__ */ React.createElement(H1, null, say("map.title", { major: inText(center) }))), /* @__PURE__ */ React.createElement("div", { className: "ct-mmap__box", ref: draw }, /* @__PURE__ */ React.createElement("svg", { onClick: (e) => {
@@ -1655,7 +1679,7 @@ function SourceList({ sources = [], credits = [], open: openProp, onToggle, clas
   return /* @__PURE__ */ React.createElement("section", { className: cx("ct-sources", className) }, /* @__PURE__ */ React.createElement("button", { type: "button", className: cx("ct-sources__acc", open && "is-open"), "aria-expanded": open, "aria-controls": id, onClick: () => {
     setOwn(!open);
     onToggle && onToggle(!open);
-  } }, /* @__PURE__ */ React.createElement("span", { className: "ct-sources__t" }, /* @__PURE__ */ React.createElement("h2", null, say("sources.title")), /* @__PURE__ */ React.createElement("span", null, sources.length)), /* @__PURE__ */ React.createElement(Icon, { name: "chevron-down", size: 22 })), /* @__PURE__ */ React.createElement("ol", { className: "ct-sources__list", id, hidden: !open }, sources.map((s, i) => /* @__PURE__ */ React.createElement("li", { key: i, id: `source-${i + 1}` }, /* @__PURE__ */ React.createElement("a", { href: s.href }, s.title), s.org ? ` (${s.org})` : ""))), credits.length ? /* @__PURE__ */ React.createElement("ul", { className: "ct-sources__list ct-sources__credits", hidden: !open }, credits.map((c, i) => /* @__PURE__ */ React.createElement("li", { key: i }, /* @__PURE__ */ React.createElement(PhotoCredit, { ...c })))) : null);
+  } }, /* @__PURE__ */ React.createElement("span", { className: "ct-sources__t" }, /* @__PURE__ */ React.createElement("h2", null, say("sources.title")), sources.length ? /* @__PURE__ */ React.createElement("span", null, sources.length) : null), /* @__PURE__ */ React.createElement(Icon, { name: "chevron-down", size: 22 })), /* @__PURE__ */ React.createElement("ol", { className: "ct-sources__list", id, hidden: !open }, sources.map((s, i) => /* @__PURE__ */ React.createElement("li", { key: i, id: `source-${i + 1}` }, /* @__PURE__ */ React.createElement("a", { href: s.href }, s.title), s.org ? ` (${s.org})` : ""))), credits.length ? /* @__PURE__ */ React.createElement("ul", { className: "ct-sources__list ct-sources__credits", hidden: !open }, credits.map((c, i) => /* @__PURE__ */ React.createElement("li", { key: i }, /* @__PURE__ */ React.createElement(PhotoCredit, { ...c })))) : null);
 }
 export {
   AIExposureTable,

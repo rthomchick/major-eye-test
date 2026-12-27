@@ -1282,7 +1282,7 @@ button.ct-heat__c { width: 100%; padding: 0; font: inherit; cursor: pointer; scr
 .ct-mmap--phone .ct-mmap__facts { display: none; }
 /* Between phones and wide screens the panel sits under the map, which keeps its shape, and names grow as the drawing shrinks. */
 @media (max-width: 1279.98px) { .ct-mmap:not(.ct-mmap--phone) .ct-mmap__box { min-height: 0; aspect-ratio: 860 / 620; } }
-@media (max-width: 1100px) { .ct-mmap__lab { font-size: 17px; } .ct-mmap__lab.is-center { font-size: 19px; } .ct-mmap--phone .ct-mmap__lab { font-size: 14px; } .ct-mmap--phone .ct-mmap__lab.is-center { font-size: 16px; } }
+@media (max-width: 1100px) { .ct-mmap__lab { font-size: 16px; } .ct-mmap__lab.is-center { font-size: 18px; } .ct-mmap--phone .ct-mmap__lab { font-size: 14px; } .ct-mmap--phone .ct-mmap__lab.is-center { font-size: 16px; } }
 
 /* ---------- Home: eye chart ---------- */
 .ct-eyechart { display: flex; flex-direction: column; align-items: center; text-align: center; background: var(--eyechart-bg); color: var(--eyechart-ink); box-shadow: var(--shadow-raised); border-radius: var(--radius-lg, 16px); padding: 72px 32px 60px; font-family: var(--font-display); font-weight: 700; line-height: 1; user-select: none; }
@@ -1882,7 +1882,7 @@ a.ct-pickcard__name::after { content: ""; position: absolute; inset: 0; border-r
 @media (scripting: none) and (max-width: 799.98px) {
   .ct-header--auto { height: auto; }
   .ct-header--auto .ct-header__in { flex-wrap: wrap; padding: 14px var(--gutter-phone, 16px) 4px; }
-  .ct-header--auto .ct-header__nav { display: flex; flex-wrap: wrap; width: 100%; margin: 4px -10px 0; }
+  .ct-header--auto .ct-header__nav { display: flex; flex-wrap: wrap; width: 100%; margin: 14px -10px 0; }
   .ct-header--auto .ct-header__link { height: var(--tap-min, 44px); padding: 0 10px; }
   .ct-header--auto .ct-header__menu { display: none; }
 }

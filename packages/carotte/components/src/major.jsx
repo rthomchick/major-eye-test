@@ -564,6 +564,38 @@ function wrapTo(name, max) {
   name.split(' ').forEach((w) => { const l = lines[lines.length - 1]; if (l && (l + ' ' + w).length <= max) lines[lines.length - 1] = l + ' ' + w; else lines.push(w); });
   return lines;
 }
+// The outer ring's places. Down each side, the next one is far enough along for its name and a 44px target,
+// and none is right at the top or bottom, where names would sit side by side. So names and circles never touch.
+function ringPlaces(r) {
+  const side = [];
+  for (let a = 0.26; a <= Math.PI - 0.26; a += 0.01) {
+    const last = side[side.length - 1];
+    if (last === undefined || (r * (Math.cos(last) - Math.cos(a)) >= 47 && 2 * r * Math.sin((a - last) / 2) >= 52)) side.push(a);
+  }
+  return [...side, ...side.map((a) => 2 * Math.PI - a).reverse()].map((a) => a - Math.PI / 2);
+}
+// Puts each major in a place of its own, in the same order around the ring, as near as it can to the angle it wants.
+function placeOnRing(list, r) {
+  const places = ringPlaces(r), n = places.length, turn = 2 * Math.PI;
+  const nodes = [...list].sort((a, b) => a.a - b.a);
+  if (!nodes.length || nodes.length > n) return nodes;
+  const at = (k) => places[((k % n) + n) % n] + Math.floor(k / n) * turn;
+  let best = null;
+  for (let start = -n; start < n; start++) {
+    // row[j]: the cheapest way to place the majors so far, with the last one at start + j
+    let row = Array.from({ length: n }, (_, j) => ({ cost: j ? Infinity : (at(start) - nodes[0].a) ** 2, path: [start] }));
+    for (let m = 1; m < nodes.length; m++) {
+      let before = { cost: Infinity, path: [] };
+      row = row.map((_, j) => {
+        const now = before;
+        if (row[j].cost < before.cost) before = row[j];
+        return { cost: now.cost + (at(start + j) - nodes[m].a) ** 2, path: [...now.path, start + j] };
+      });
+    }
+    row.forEach((x) => { if (!best || x.cost < best.cost) best = x; });
+  }
+  return nodes.map((o, m) => ({ ...o, a: at(best.path[m]) }));
+}
 export function MajorMap({ center, level = 2, inner = [], outer = [], yourCode, selected: selProp, onSelect, onCenter, onBack, backLabel, legendOpen = false, layout, className }) {
   const phone = usePhone(layout, '(max-width: 860px)');
   const H1 = `h${level}`, H2 = `h${level + 1}`, H3 = `h${level + 2}`;
@@ -585,11 +617,10 @@ export function MajorMap({ center, level = 2, inner = [], outer = [], yourCode, 
   const pos = (a, r) => [cx0 + r * Math.cos(a), cy0 + r * Math.sin(a)];
   const innerPts = inner.map((m, i) => ({ ...m, a: ang(i, inner.length), xy: [cx0 + RX * Math.cos(ang(i, inner.length)), cy0 + RY * Math.sin(ang(i, inner.length))], r: 11 + (m.size ?? 0.6) * 7, i: i + 1 }));
   const kids = {}; outer.forEach((o) => { (kids[o.parent] = kids[o.parent] || []).push(o); });
-  const outerPts = [];
-  if (!phone) Object.keys(kids).forEach((pi) => {
-    const p = innerPts[pi]; if (!p) return; const list = kids[pi]; const spread = 0.26;
-    list.forEach((o, k) => { const a = p.a + (k - (list.length - 1) / 2) * spread; outerPts.push({ ...o, a, xy: pos(a, R2), r: 6.5, from: p.xy, i: inner.length + 1 + Number(pi) }); });
-  });
+  // Each one wants to sit beside its relative, and takes the nearest free place on the ring.
+  const wanted = [];
+  Object.keys(kids).forEach((pi) => { const p = innerPts[pi]; if (p) kids[pi].forEach((o, k) => wanted.push({ ...o, a: p.a + (k - (kids[pi].length - 1) / 2) * 0.26, r: 6.5, from: p.xy, i: inner.length + 1 + Number(pi) })); });
+  const outerPts = phone ? [] : placeOnRing(wanted, R2).map((o) => ({ ...o, xy: pos(o.a, R2) }));
   const centerR = 34;
   const all = [{ ...center, xy: [cx0, cy0], r: centerR, isCenter: true, i: 0 }, ...innerPts, ...outerPts];
   const cur = all.find((n) => n.name === sel) || all[0];
@@ -598,7 +629,7 @@ export function MajorMap({ center, level = 2, inner = [], outer = [], yourCode, 
   // Each major is placed with a translate, so when the map is centered somewhere else the
   // majors that stay glide to their new places. Sizes are set as styles too, so they ease.
   const C = (r, cls, dx = 0, dy = 0) => <circle cx={dx} cy={dy} r={r} className={cls} style={{ r: `${r}px`, cx: `${dx}px`, cy: `${dy}px` }} />;
-  const hit = (n) => Math.max(n.r + 10, phone ? 22.5 : 30); // 44px or more to press
+  const hit = (n) => (n.from ? 26 : Math.max(n.r + 10, phone ? 22.5 : 30)); // 44px or more to press
   const node = (n) => {
     const [x, y] = n.xy; const on = sel === n.name;
     const at = `translate(${x.toFixed(1)}px, ${y.toFixed(1)}px)`;
@@ -636,11 +667,12 @@ export function MajorMap({ center, level = 2, inner = [], outer = [], yourCode, 
     if (n.from) {
       const c = Math.cos(n.a); const anchor = c > 0.25 ? 'start' : c < -0.25 ? 'end' : 'middle';
       const dx = anchor === 'start' ? 13 : anchor === 'end' ? -13 : 0; const dy = anchor === 'middle' ? (Math.sin(n.a) > 0 ? 22 : -14) : 5;
-      const lines = wrap2(n.name, 16); const extra = (lines.length - 1) * 16;
+      const two = wrap2(n.name, 16), room = (anchor === 'start' ? W - x : x) - 13, lines = two.some((t) => t.length * 8 > room) ? wrapTo(n.name, 19) : two; // a third line, if two would run off the edge
+      const extra = (lines.length - 1) * 16;
       const y0 = anchor === 'middle' ? (Math.sin(n.a) > 0 ? y + dy : y + dy - extra) : y + dy - extra / 2;
       return <text key={k} x={x + dx} y={y0} textAnchor={anchor} className={cls} style={st}>{lines.map((t, i) => <tspan key={i} x={x + dx} dy={i ? '1.15em' : 0}>{t}</tspan>)}</text>;
     }
-    const words = n.name.split(' '); const lines = n.name.length > 16 && words.length > 1 ? [words.slice(0, Math.ceil(words.length / 2)).join(' '), words.slice(Math.ceil(words.length / 2)).join(' ')] : [n.name];
+    const lines = wrap2(n.name, 16);
     return <text key={k} x={x} y={y + n.r + 18} textAnchor="middle" className={cls} style={st}>{lines.map((t, i) => <tspan key={i} x={x} dy={i ? '1.15em' : 0}>{t}</tspan>)}</text>;
   };
   return (
@@ -727,7 +759,7 @@ export function SourceList({ sources = [], credits = [], open: openProp, onToggl
   return (
     <section className={cx('ct-sources', className)}>
       <button type="button" className={cx('ct-sources__acc', open && 'is-open')} aria-expanded={open} aria-controls={id} onClick={() => { setOwn(!open); onToggle && onToggle(!open); }}>
-        <span className="ct-sources__t"><h2>{say('sources.title')}</h2><span>{sources.length}</span></span><Icon name="chevron-down" size={22} />
+        <span className="ct-sources__t"><h2>{say('sources.title')}</h2>{sources.length ? <span>{sources.length}</span> : null}</span><Icon name="chevron-down" size={22} />
       </button>
       <ol className="ct-sources__list" id={id} hidden={!open}>{sources.map((s, i) => <li key={i} id={`source-${i + 1}`}><a href={s.href}>{s.title}</a>{s.org ? ` (${s.org})` : ''}</li>)}</ol>
       {credits.length ? <ul className="ct-sources__list ct-sources__credits" hidden={!open}>{credits.map((c, i) => <li key={i}><PhotoCredit {...c} /></li>)}</ul> : null}

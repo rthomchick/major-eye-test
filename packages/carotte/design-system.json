@@ -52,9 +52,9 @@
  ],
  "lastChange": {
   "by": "Richard Thomchick",
-  "at": "2026-12-26T08:25:47Z",
+  "at": "2026-12-27T06:06:09Z",
   "via": "Claude",
-  "note": "College names and the link in the interest code note have 44px to press; test history dates match on phones."
+  "note": "Names and circles no longer overlap on the desktop majors map; phone header links have 44px to press with JavaScript off; no zero beside Sources."
  },
  "layout": "files",
  "libraries": [
