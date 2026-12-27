@@ -37,6 +37,7 @@ What changed in Major Eye Test, newest first.
 - Real college data, for the 2023–24 school year: 2,221 colleges, and the ones that award each of 277 majors. Every major's page now has its Where to apply list, map and banner figures. The six majors in the spec match its table exactly.
 - `npm run colleges`, which gets that data once a year. It saves nothing unless every table is whole, the six majors match and the new files pass the project's own check.
 - `npm run photos`, which crops each approved photo to 1200 by 800 from an original kept outside the project.
+- The Geology photo, by Valentin Lacoste on Unsplash, with its credit. Richard approved the crop on Dec 27, 2026.
 - Growth shows for the 19 majors with under 100 graduates in 2018–19. Richard decided this on Dec 27, 2026.
 
 ### Changed
