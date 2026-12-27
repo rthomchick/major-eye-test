@@ -33,8 +33,8 @@ export const SIZES = [
 // How many tabs to use at once. The page checks and the screenshots run side by side, and leave some of the computer free.
 export const TABS = Math.max(2, Math.floor(os.availableParallelism() * 0.4));
 
-/** Starts the finished sample site and a browser, runs `work`, then stops both. */
-export async function withSite(work: (site: string, browser: import('playwright').Browser) => Promise<void>) {
+/** Starts the finished sample site and a browser, runs `work`, then stops both. `args` go to the browser. */
+export async function withSite(work: (site: string, browser: import('playwright').Browser) => Promise<void>, args: string[] = []) {
   const entry = 'apps/web/dist-samples/server/entry.mjs';
   if (!fs.existsSync(entry)) throw new Error('There’s no sample build to open. Run “npm run build:samples” first.');
   if (!fs.existsSync(chromium.executablePath()) && !process.env.CI) {
@@ -48,7 +48,7 @@ export async function withSite(work: (site: string, browser: import('playwright'
   });
   const site = `http://127.0.0.1:${port}`;
   const server = spawn('node', [entry], { env: { ...process.env, HOST: '127.0.0.1', PORT: String(port) }, stdio: 'ignore' });
-  const browser = await chromium.launch();
+  const browser = await chromium.launch({ args });
   try {
     for (let i = 0; ; i++) {
       if (await fetch(site).then(() => true, () => false)) break;

@@ -11,6 +11,10 @@ import { MajorMap, setText } from '../packages/carotte/components/carotte.mjs';
 import { withSite } from './browser.ts';
 
 const WIDTHS = [390, 900, 1280];
+// GitHub's Linux computer seems to round each letter to whole pixels, which phones and Macs don't, so long lines came out wider there. This
+// turns the rounding off, and gives the phone's screen two dots per pixel, the fewest that phones usually have.
+const LETTERS = ['--font-render-hinting=none'];
+const dots = (width: number) => (width < 600 ? 2 : 1);
 const PAGE = 'geology';
 const RULES = {
   names: 'No two names on the map overlap',
@@ -90,7 +94,7 @@ let measured = 0;
 await withSite(async (site, browser) => {
   await Promise.all(
     WIDTHS.map(async (width) => {
-      const tab = await browser.newPage({ viewport: { width, height: 800 }, reducedMotion: 'reduce' });
+      const tab = await browser.newPage({ viewport: { width, height: 800 }, deviceScaleFactor: dots(width), reducedMotion: 'reduce' });
       await tab.goto(`${site}/majors/${PAGE}`, { waitUntil: 'networkidle' });
       await tab.waitForFunction(() => !document.querySelector('astro-island[ssr]'));
       await tab.evaluate(() => document.fonts.ready.then(() => undefined));
@@ -114,7 +118,7 @@ await withSite(async (site, browser) => {
       }
     }),
   );
-});
+}, LETTERS);
 const expected = majors.length * WIDTHS.length;
 if (!expected || measured !== expected) stops.push(`STOP  scripts/check-map.ts: it measured ${measured} maps, not ${expected}`);
 stops.sort().forEach((s) => console.log(s));
