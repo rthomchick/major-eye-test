@@ -1,7 +1,7 @@
-// The closeness rule, held to the ten maps Richard approved on Dec 26, 2026. tests/related-majors.json has those maps,
+// The closeness rule, held to the ten maps Richard approved. He approved new orders for Computer Science and Psychology with the pairs that always count as close. tests/related-majors.json has those maps,
 // and the graduate counts for 2023–24 that broke their ties.
 import fs from 'node:fs';
-import { relatedMajors } from '../apps/web/src/related-majors.ts';
+import { ALWAYS_CLOSE, INNER_RING, relatedMajors, subjectWords, SUBJECT_WORDS } from '../apps/web/src/related-majors.ts';
 const J = (f) => JSON.parse(fs.readFileSync(f, 'utf8'));
 const majors = J('data/majors.json');
 const { graduates, closest: approved } = J('tests/related-majors.json');
@@ -27,6 +27,28 @@ is(
   }),
 );
 
+// The pairs that always count as close
+const names = Object.fromEntries(majors.map((m) => [m.id, m.name]));
+const strangers = ALWAYS_CLOSE.flat().filter((id) => !names[id]);
+is('every major in a pair is real', !strangers.length, strangers.join());
+is('there are 38 different pairs', ALWAYS_CLOSE.length === 38 && new Set(ALWAYS_CLOSE.map((p) => [...p].sort().join())).size === 38 && ALWAYS_CLOSE.every(([a, b]) => a !== b));
+const bothWays = ALWAYS_CLOSE.flatMap(([a, b]) => [[a, b], [b, a]]); // prettier-ignore
+const outside = bothWays.filter(([a, b]) => !closest(a, INNER_RING).some((x) => x.id === b));
+is('each major in a pair is on the other’s inner ring', !outside.length, outside.join(' | '));
+const unlike = bothWays.filter(([a, b]) => !closest(a).find((x) => x.id === b)?.subjects);
+is('and counts as having similar subjects', !unlike.length, unlike.join(' | '));
+
+// The subject words, against the table Richard approved in research/majors/major-lists.md
+const notes = fs.readFileSync('research/majors/major-lists.md', 'utf8');
+const table = (title) => [...(notes.split(`\n## ${title}\n`)[1] ?? '').split(/\n#/)[0].matchAll(/^\| (.+?) \| (.+?) \|$/gm)].slice(1).map((m) => [m[1], m[2]]);
+const inNotes = table('Subject words').map(([word, list]) => `${word}: ${list.split('; ').sort().join('; ')}`);
+const inRule = [...SUBJECT_WORDS].map((word) => `${word}: ${majors.filter((m) => subjectWords(m).has(word)).map((m) => m.name).sort().join('; ')}`); // prettier-ignore
+const differ = [...inNotes.filter((x) => !inRule.includes(x)), ...inRule.filter((x) => !inNotes.includes(x))];
+is(`the ${inRule.length} subject words link the same majors as the table in the notes`, inNotes.length > 30 && !differ.length, differ.join(' | '));
+const naval = majors.find((m) => m.id === 'naval-architecture-and-marine-engineering');
+is('Naval Architecture & Marine Engineering shares no subject word with any major', naval && !majors.some((m) => m !== naval && [...subjectWords(naval)].some((w) => subjectWords(m).has(w))));
+is('the notes list the same pairs', table('Pairs that always count as close').map((x) => x.join()).join('|') === ALWAYS_CLOSE.map((p) => p.map((id) => names[id]).join()).join('|'));
+
 // Small made-up majors, one rule at a time
 const base = { field: 'SCI', interestTypes: ['I', 'R'], mathLevel: 2, federalCodes: { codes2020: ['40.0601'] } };
 const other = { field: 'HUM', interestTypes: ['S', 'E'], mathLevel: 2, federalCodes: { codes2020: ['16.0901'] } };
@@ -43,6 +65,12 @@ const mixed = (c) => ({ federalCodes: { codes2020: [c] } });
 is('the mixed-subjects group doesn’t count', points({ ...base, ...mixed('30.0000') }, { ...other, ...mixed('30.1501') }) === 1);
 is('a shared subject word: 4 more', points({ ...base, name: 'Music Business' }, { ...other, name: 'Music Therapy' }) === 5);
 is('other shared words don’t count', points({ ...base, name: 'Middle School Education' }, { ...other, name: 'Middle Eastern Studies' }) === 1);
+{
+  const [a, b] = ALWAYS_CLOSE[0];
+  const pairPoints = (from, to) => relatedMajors([{ id: a, name: 'Aaa', ...base }, { id: b, name: 'Bbb', ...other }])(from).find((x) => x.id === to); // prettier-ignore
+  is('a pair that always counts as close: 8 more, in both directions', pairPoints(a, b).points === 9 && pairPoints(b, a).points === 9);
+  is('and similar subjects, though nothing else says so', pairPoints(a, b).subjects && !relatedMajors([{ id: 'a', name: 'Aaa', ...base }, { id: 'b', name: 'Bbb', ...other }])('a')[0].subjects);
+}
 is(
   'a major with no code borrows from the majors it’s offered within',
   points(base, { ...other, federalCodes: 'none', usuallyOfferedWithin: ['c'] }, [{ id: 'c', name: 'Ccc', ...base }]) === 5,

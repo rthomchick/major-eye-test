@@ -43,6 +43,7 @@ What changed in Major Eye Test, newest first.
 - "Too few applicants to show a rate", for the colleges with under 20 first-year applicants. They sort with the colleges that have no rate.
 - An approval date for photos. A major's photo stays off the site until it has one or its guide is published; its page shows the field's photo until then. Field photos have to have a date.
 - A guide's sign-off now covers its photo. If the photo, its crop or the picture changes later, the build stops until there's a new sign-off.
+- 38 pairs of majors that always count as close on the related-majors map, such as Economics and Finance. Each is on the other's inner ring, with "Similar subjects" as a reason. Richard chose them by judgment on Dec 26, 2026. `research/majors/major-lists.md` lists them.
 
 ### Changed
 

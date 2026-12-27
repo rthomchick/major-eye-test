@@ -57,7 +57,6 @@ Written text and script-filled figures live in separate files, joined by ID. Tha
 | `major-colleges/<major-id>.json` | The colleges that award one major |
 | `comparisons.json` | All U.S. jobs, and all recent graduates |
 | `sources.json` | Downloaded data files and APIs |
-| `us-map.json` | State outlines |
 
 Photo crops and How it works screenshots go in `data/images/`.
 
@@ -150,10 +149,10 @@ The tagline, courses and tags show their source in the list only, with no marker
 
 ## Sign-off
 
-A sign-off holds a name, a date and a `version`. The version is a fingerprint: a short code worked out from the approved text. If the text changes later, the fingerprint no longer matches and the build stops.
+A sign-off holds a name, a date and a `version`. The version is a fingerprint: a short code worked out from the approved text. If the text changes later, the fingerprint no longer matches and the build stops. If the major has its own photo, the guide’s sign-off also holds a photo code. It covers the photo, its crop center and the picture.
 
-- **A real edit** needs a new sign-off.
-- **A typo fix** adds a `typoFix` note with a name, date and new fingerprint.
+- **A real edit** needs a new sign-off. So does changing a guide’s photo or its crop.
+- **A typo fix** adds a `typoFix` note with a name, date and new fingerprint. It can’t cover a new photo or crop.
 - **Claude can’t sign off.** The check script rejects the name, but it can’t tell who typed a name. Richard’s approval of the pull request is the real safeguard.
 - **Only people in `data/reviewers.json` can sign off.** The rule that refuses anyone else gets added during the build.
 - **Lists have no sign-off field.** Merging them is the approval.
@@ -262,7 +261,7 @@ A **sourced** field holds `text` and `proof` with matching letters. **Advice** c
 | --- | --- | --- |
 | `status` | `draft`, `ready-for-review` or `published` | Yes |
 | `lastChecked` | A full date | Yes |
-| `signOff` | Name, date and version | To publish |
+| `signOff` | Name, date and version, plus a `photo` code if the major has its own photo | To publish |
 | `typoFix` | Name, date and version | After a typo fix |
 | `reviewerNotes` | A list of `about` and `note`. Students never see them. | No |
 
@@ -799,7 +798,6 @@ Six small files back up the content types.
 | `figures/comparisons.json` | All U.S. jobs: growth, yearly pay and hourly pay. All recent graduates: unemployment. Each has a source. |
 | `character-limits.json` | One row per field and place |
 | `official-sources.json` | Organization, website, kind and what to use it for |
-| `figures/us-map.json` | One outline per state |
 | `reviewers.json` | The name of someone who can sign off, and the date they were added |
 
 All recent graduates has to come from the same New York Fed table as the majors.
