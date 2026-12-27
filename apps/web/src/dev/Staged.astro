@@ -1,0 +1,41 @@
+---
+// Goes in the head of a private state page. It gives the page made-up saved tests, kept only in memory, so opening a state never touches
+// the tests saved in this browser. Then it presses what the state needs, and says when it's done.
+import { madeUpStore } from '../history.ts';
+import type { Step } from './states/steps.ts';
+
+interface Props {
+  /** How many tests the made-up student has, from fixtures/histories */
+  tests?: number;
+  /** What to press once the page works */
+  steps?: Step[];
+  /** What the school list and the student's location do: never answer, or fail */
+  colleges?: 'waits' | 'fails';
+  location?: 'fails';
+}
+const { tests = 0, steps = [], colleges, location } = Astro.props;
+const histories = import.meta.glob<any>('../../../../fixtures/histories/*.json', { eager: true, import: 'default' });
+const saved = madeUpStore(tests ? histories[`../../../../fixtures/histories/${tests}-tests.json`].tests : []);
+---
+
+<script is:inline define:vars={{ saved, colleges, location }}>
+  document.documentElement.dataset.staged = 'getting ready';
+  const memory = new Map(Object.entries(saved));
+  window.madeUpStore = {
+    getItem: (key) => memory.get(key) ?? null,
+    setItem: (key, value) => void memory.set(key, String(value)),
+    removeItem: (key) => void memory.delete(key),
+  };
+  if (colleges) {
+    const real = window.fetch;
+    window.fetch = (address, ...rest) => {
+      if (!String(address).endsWith('/colleges.json')) return real(address, ...rest);
+      return colleges === 'waits' ? new Promise(() => {}) : Promise.reject(new TypeError('Made-up failure'));
+    };
+  }
+  if (location) Object.defineProperty(navigator, 'geolocation', { value: { getCurrentPosition: (_, failed) => setTimeout(failed, 0) } });
+</script>
+<script is:inline type="application/json" id="staged-steps" set:html={JSON.stringify(steps)} />
+<script>
+  import './states/act.ts';
+</script>

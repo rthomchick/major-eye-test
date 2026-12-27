@@ -1,0 +1,48 @@
+/* The parts that every page shares: the header, the breadcrumb, the section menu and the feedback bar.
+   --hdr is how much of the header shows. shell/pinned-bars.ts keeps it up to date; without JavaScript, the header never moves. */
+:root {
+  --header-full: var(--header-height);
+  --hdr: var(--header-full);
+  --crumb: 0px;
+  --menu: 0px;
+  /* Jumps to a section, and moves by keyboard, stop clear of the pinned bars */
+  scroll-padding: calc(var(--header-full) + var(--crumb) + var(--menu)) 0 80px;
+  scroll-behavior: smooth;
+}
+/* Keeps the feedback bar at the bottom of the screen on a short page */
+body { display: flex; flex-direction: column; min-height: 100dvh; }
+@media (max-width: 799.98px) { :root { --header-full: 54px; } }
+
+.site-header { position: sticky; top: 0; z-index: var(--z-header); }
+.site-crumb, .site-menu { position: sticky; z-index: var(--z-sticky); }
+/* Above the header, so its links keep their full height to tap, which reaches a little past the bar. An open menu goes over it. */
+.site-crumb { top: var(--hdr); z-index: calc(var(--z-header) + 1); }
+.site-header:has([aria-expanded="true"]) { z-index: calc(var(--z-header) + 2); }
+.site-menu { top: calc(var(--hdr) + var(--crumb) - 1px); }
+/* Keeps the height it had with its bottom line, so nothing below moves */
+.site-crumb[data-joined] { margin-bottom: 1px; }
+.site-header[data-gliding] { transition: transform var(--duration-base) var(--ease-standard); }
+.site-crumb[data-gliding], .site-menu[data-gliding] { transition: top var(--duration-base) var(--ease-standard); }
+@media (prefers-reduced-motion: reduce) {
+  :root { scroll-behavior: auto; }
+  .site-header, .site-crumb, .site-menu { transition: none !important; }
+}
+
+.site-feedback { position: sticky; bottom: 0; margin-top: auto; z-index: var(--z-feedback-bar); }
+
+/* For the parts of a page that differ with JavaScript off. Carotte hides its own. */
+.only-without-scripts { display: none; }
+@media (scripting: none) {
+  .only-without-scripts { display: block; }
+  .only-with-scripts { display: none !important; }
+}
+/* With JavaScript off, a narrow header wraps its links, so it takes too much room to stay pinned */
+@media (scripting: none) and (max-width: 799.98px) {
+  :root { --hdr: 0px; }
+  .site-header { position: relative; }
+}
+
+@media print {
+  .site-header, .site-menu, .site-feedback { display: none; }
+  .site-crumb { position: static; }
+}

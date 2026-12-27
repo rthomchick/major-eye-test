@@ -18,9 +18,11 @@ Selecting a major fills the side panel: its field and description, **How it rela
 
 The major in the middle is the subject of the map. It sits on a `viz-focus` disc, a halo that the links run across, with a white edge and its name under the disc. Size alone made it read as one more, bigger dot. The gold dashed fit ring and the guide dot still draw on it if it has them.
 
-Outer-ring names longer than 16 characters wrap onto two lines at the space nearest the middle, so they stay clear of the map's edge.
+The outer ring has set places, each far enough from the next for a name and a 44px target, and none right at the top or bottom. Each outer major takes the free place nearest the inner major it hangs off, so names and circles never pile up, however many majors share one relative (Richard, Dec 26). It holds up to 22 majors.
 
-**Phones**: only the inner ring shows. At phone width the outer ring's names shrink too small to read and crowd the edge, so the inner ring is drawn as a tall oval at the screen's own size, between Reset and Legend. Names are 14px or more, in lines of up to 14 characters (Richard, Dec 25). This drawing is used up to 860px wide. The legend drops “Outer ring: less closely related”. The side panel leaves out interest code and math, but keeps the “Select a major on the map” line. Pages that describe the outer ring in their intro should hide that sentence on phones.
+Names longer than 16 characters wrap onto two lines at the space nearest the middle. An outer-ring name that would still run off the map's edge takes a third line.
+
+**Phones**: only the inner ring shows. At phone width the outer ring's names shrink too small to read and crowd the edge, so the inner ring is drawn as a tall oval at the screen's own size, between Reset and Legend. Names are 14px or more, in lines of up to 14 characters (Richard, Dec 25). A name that would take five lines or more gets lines of up to 16 characters instead. If its circle is on the left or right, the name also sits 8 units farther from the middle, so it stays clear of the names and circles next to it. This drawing is used up to 860px wide. The legend drops “Outer ring: less closely related”. The side panel leaves out interest code and math, but keeps the “Select a major on the map” line. Pages that describe the outer ring in their intro should hide that sentence on phones.
 
 **From 861px to 1279px**: both rings show, the side panel sits under the map, and names are drawn larger as the map shrinks, so they stay 14px or more.
 

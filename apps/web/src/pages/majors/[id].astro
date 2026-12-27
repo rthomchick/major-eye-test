@@ -1,0 +1,14 @@
+---
+// The page of each of the 290 majors: /majors/geology. One without a published guide shows as under construction.
+import { loadContent } from '../../content.ts';
+import MajorPage from '../../major/MajorPage.astro';
+import { majorView } from '../../major/view.ts';
+
+export const prerender = true;
+export async function getStaticPaths() {
+  return Object.keys((await loadContent()).majors).map((id) => ({ params: { id } }));
+}
+const content = await loadContent();
+---
+
+<MajorPage view={majorView(Astro.params.id!, content)} content={content} />

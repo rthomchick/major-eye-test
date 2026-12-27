@@ -1,0 +1,31 @@
+---
+// One private state of a shared part: /dev/states/shared/menu-careers
+import { Breadcrumb, FeedbackBar, SectionNav } from '../carotte.js';
+import { app } from '../app-words.ts';
+import { loadContent } from '../content.ts';
+import Page from '../layouts/Page.astro';
+import Site from '../layouts/Site.astro';
+import { SECTIONS } from '../major/SectionMenu.tsx';
+import SiteHeader from '../shell/SiteHeader.tsx';
+import Staged from './Staged.astro';
+import { sharedStates } from './states/shared.ts';
+import '../styles/site.css';
+
+export const prerender = true;
+export const getStaticPaths = () => Object.keys(sharedStates).map((state) => ({ params: { state } }));
+const { header, crumb, menu, bar, plain, tests, steps } = sharedStates[Astro.params.state!];
+const { majors, fields } = await loadContent();
+const major = crumb && majors[crumb.major];
+---
+
+{plain ? (
+<Site title="Shared part (private)" hidden><main style="height: 3000px"></main></Site>
+) : (
+<Page title="Shared part (private)" hidden>
+  <Staged slot="head" tests={tests} steps={steps} />
+  {header && <div data-header><SiteHeader client:load current={header.current} /></div>}
+  {major && <Breadcrumb pinned={crumb.pinned} items={[{ label: app('breadcrumb.majors'), href: '/majors' }, { label: fields[major.field].name, href: `/majors#field-${major.field}` }, { label: major.name }]} />}
+  {menu && <SectionNav client:load sections={SECTIONS} current={menu.current} />}
+  {bar && <FeedbackBar />}
+</Page>
+)}

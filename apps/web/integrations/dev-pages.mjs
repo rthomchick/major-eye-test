@@ -1,5 +1,10 @@
 // The private /dev pages. Only the sample site has them, so the live one never does.
-const pages = { '/dev/components': '../src/dev/components.astro', '/dev/states': '../src/dev/states.astro' };
+const pages = {
+  '/dev/components': '../src/dev/components.astro',
+  '/dev/states': '../src/dev/states.astro',
+  '/dev/states/shared/[state]': '../src/dev/shared-state.astro',
+  '/dev/states/major/[state]': '../src/dev/major-state.astro',
+};
 
 export default ({ on }) => ({
   name: 'dev-pages',

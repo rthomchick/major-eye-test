@@ -13,6 +13,8 @@ export interface RelatedMajor {
 export interface Closeness {
   id: string;
   points: number;
+  /** Their codes are near each other, or their names share a subject word */
+  subjects: boolean;
 }
 
 const POINTS = { sameFourDigits: 4, sameTwoDigits: 2, field: 3, type: 1, firstType: 1, math: 1, mathNear: 0.5, subjectWord: 4 };
@@ -62,14 +64,15 @@ export function relatedMajors(majors: RelatedMajor[], graduates: Record<string, 
       y = facts.get(b.id)!,
       mathGap = Math.abs(a.mathLevel - b.mathLevel);
     const codes = share(x.four, y.four) ? POINTS.sameFourDigits : share(x.two, y.two) ? POINTS.sameTwoDigits : 0;
+    const word = share(x.words, y.words) > 0;
     const points =
       codes +
       (a.field === b.field ? POINTS.field : 0) +
       share(x.types, y.types) * POINTS.type +
       (a.interestTypes[0] === b.interestTypes[0] ? POINTS.firstType : 0) +
       (mathGap === 0 ? POINTS.math : mathGap === 1 ? POINTS.mathNear : 0) +
-      (share(x.words, y.words) ? POINTS.subjectWord : 0);
-    return { points, codes };
+      (word ? POINTS.subjectWord : 0);
+    return { points, codes, subjects: codes > 0 || word };
   };
 
   /** The closest majors, closest first: the inner ring, then the outer ring. */
@@ -87,6 +90,6 @@ export function relatedMajors(majors: RelatedMajor[], graduates: Record<string, 
           (a.m.name < b.m.name ? -1 : 1),
       )
       .slice(0, count)
-      .map(({ m, points }) => ({ id: m.id, points }));
+      .map(({ m, points, subjects }) => ({ id: m.id, points, subjects }));
   };
 }

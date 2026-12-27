@@ -1,0 +1,29 @@
+---
+// Every page of the site: the shell, then the header, the breadcrumb if there is one, the page, and the feedback bar.
+import { Breadcrumb, FeedbackBar } from '../carotte.js';
+import SiteHeader, { type Current } from '../shell/SiteHeader.tsx';
+import '../styles/site.css';
+import Page from './Page.astro';
+
+interface Props {
+  title: string;
+  description?: string;
+  hidden?: boolean;
+  /** The header link for this page */
+  current?: Current;
+  breadcrumb?: { label: string; href?: string }[];
+}
+const { title, description, hidden, current, breadcrumb } = Astro.props;
+---
+
+<Page title={title} description={description} hidden={hidden}>
+  <slot name="head" slot="head" />
+  <div class="site-header" data-header><SiteHeader client:load current={current} /></div>
+  {breadcrumb && <div class="site-crumb" data-crumb><Breadcrumb items={breadcrumb} /></div>}
+  <slot />
+  <div class="site-feedback"><FeedbackBar /></div>
+</Page>
+<script>
+  import '../shell/pinned-bars.ts';
+  import '../shell/cites.ts';
+</script>

@@ -1,0 +1,21 @@
+---
+// One private state of the Major page: /dev/states/major/no-test
+import { loadContent } from '../content.ts';
+import MajorPage from '../major/MajorPage.astro';
+import { majorView } from '../major/view.ts';
+import Staged from './Staged.astro';
+import { majorStates } from './states/major.ts';
+
+export const prerender = true;
+export const getStaticPaths = () => Object.keys(majorStates).map((state) => ({ params: { state } }));
+const { major = 'geology', change, only, ...staged } = majorStates[Astro.params.state!];
+const content = structuredClone(await loadContent());
+change?.(content);
+// The drawings leave out the feedback bar. The real pages are checked with it.
+const hide = ['.site-feedback', only && `.major > :not(.site-menu, #${only})`].filter(Boolean).join();
+---
+
+<MajorPage view={majorView(major, content)} content={content} hidden>
+  <Staged slot="head" {...staged} />
+  <style slot="head" is:inline set:html={`${hide} { display: none; }`}></style>
+</MajorPage>

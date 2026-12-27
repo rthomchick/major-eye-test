@@ -20,6 +20,7 @@ import * as C from '../schema/college.ts';
 import * as P from '../schema/media.ts';
 import * as X from '../schema/text.ts';
 import { page, PAGES } from '../schema/pages.ts';
+import { aiAnswer } from '../schema/ai-answer.ts';
 const arg = (n: string) => {
     const i = process.argv.indexOf('--' + n);
     return i < 0 ? undefined : (process.argv[i + 1] ?? true);
@@ -567,7 +568,7 @@ if (!stops.length) {
       for (const r of ['high-school', 'community-college'])
         if (!tips.some((t: any) => t.for === r || t.for === 'both')) gap.push(`getReady.tips has none for the ${r} route`);
     const rated = js.map((x: string) => jf[x]).filter((f: any) => f?.aiRating),
-      ans = answer(rated),
+      ans = aiAnswer(rated),
       ai = g.careers?.whatAiChanges;
     if (js.length && js.every((x: string) => jf[x])) {
       if (ans && !ai) gap.push(`careers.whatAiChanges is missing; write it for “${ans}”`);
@@ -602,20 +603,6 @@ if (!stops.length) {
       limits
         .filter((l) => l.status !== 'decided')
         .forEach((l) => stop('character-limits.json', `${l.field} in ${l.place} isn’t decided yet`)));
-}
-function answer(js: any[]) {
-  if (!js.length) return null;
-  const down = js.filter((j) => Math.round(j.growth) < -2),
-    high = down.filter((j) => ['High', 'Very high'].includes(j.aiRating));
-  return !down.length
-    ? 'probablyNot'
-    : down.length < js.length
-      ? 'dependsSomeShrink'
-      : high.length === down.length
-        ? 'might'
-        : high.length
-          ? 'dependsRatings'
-          : 'tooSoon';
 }
 const one = arg('guide');
 if (one) {

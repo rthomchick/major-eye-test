@@ -4,13 +4,21 @@ import fs from 'node:fs';
 import net from 'node:net';
 import os from 'node:os';
 import { chromium } from 'playwright';
-import builtStates from '../apps/web/src/dev/built-states.js';
+import builtStates, { realPages as real } from '../apps/web/src/dev/built-states.js';
 import { readStates } from '../apps/web/src/dev/states.js';
 
 type Address = string | Record<string, string>;
 export const built: Record<string, Record<string, Address>> = builtStates;
 export const statePages = readStates(fs.readFileSync('docs/state-checks.md', 'utf8'), built);
 export const addresses = (a: Address): string[] => (typeof a === 'string' ? [a] : Object.values(a));
+
+// Pages that states don't cover in full: each real page, as a student sees it
+export const realPages = real;
+
+/** A state called “JavaScript off” opens with it off */
+export const scriptsOff = (state: string) => state.startsWith('JavaScript off');
+/** Private state pages press buttons to get ready, then say so */
+export const staged = (tab: import('playwright').Page) => tab.waitForSelector('html:not([data-staged="getting ready"])', { state: 'attached', timeout: 10_000 });
 
 // The page sizes in docs/spec.md, "Phones, tablets and Chromebooks"
 export const SIZES = [
@@ -25,8 +33,8 @@ export const SIZES = [
 // How many tabs to use at once. The page checks and the screenshots run side by side, and leave some of the computer free.
 export const TABS = Math.max(2, Math.floor(os.availableParallelism() * 0.4));
 
-/** Starts the finished sample site and a browser, runs `work`, then stops both. */
-export async function withSite(work: (site: string, browser: import('playwright').Browser) => Promise<void>) {
+/** Starts the finished sample site and a browser, runs `work`, then stops both. `args` go to the browser. */
+export async function withSite(work: (site: string, browser: import('playwright').Browser) => Promise<void>, args: string[] = []) {
   const entry = 'apps/web/dist-samples/server/entry.mjs';
   if (!fs.existsSync(entry)) throw new Error('There’s no sample build to open. Run “npm run build:samples” first.');
   if (!fs.existsSync(chromium.executablePath()) && !process.env.CI) {
@@ -40,7 +48,7 @@ export async function withSite(work: (site: string, browser: import('playwright'
   });
   const site = `http://127.0.0.1:${port}`;
   const server = spawn('node', [entry], { env: { ...process.env, HOST: '127.0.0.1', PORT: String(port) }, stdio: 'ignore' });
-  const browser = await chromium.launch();
+  const browser = await chromium.launch({ args });
   try {
     for (let i = 0; ; i++) {
       if (await fetch(site).then(() => true, () => false)) break;

@@ -460,13 +460,13 @@
       "id": "hiredStat",
       "kind": "built-sentence",
       "text": "of recent {group} graduates are unemployed, compared with {all} of all recent graduates.",
-      "when": "Higher unemployment"
+      "when": "Unemployment figure exists"
     },
     {
       "id": "earlySignal",
       "kind": "message",
       "text": "In jobs where AI can do more of the work, fewer young workers are being hired. Researchers call this an early signal, not proof.",
-      "when": "Higher unemployment"
+      "when": "Unemployment figure exists"
     },
     {
       "id": "stepsTitle",

@@ -1,0 +1,193 @@
+---
+// One major's page: a finished guide, or a page under construction. The words and figures come from view.ts, already worked out.
+import { AIExposureTable, DayTimeline, FitList, InlineMessage, KeyFigures, MajorBanner, PullQuote, Spectrum, StatCallout, TagCard, VideoFrame } from '../carotte.js';
+import { app } from '../app-words.ts';
+import type { Content } from '../content.ts';
+import Site from '../layouts/Site.astro';
+import '../styles/major.css';
+import Careers from './Careers.tsx';
+import Cited from './Cited.tsx';
+import CollegeCopy from './CollegeCopy.tsx';
+import { FOLD } from './colleges.ts';
+import { FirstJob, QuickFactCards } from './Fixed.tsx';
+import Fit from './Fit.tsx';
+import GetReady from './GetReady.tsx';
+import Related from './Related.tsx';
+import SectionMenu from './SectionMenu.tsx';
+import Share from './Share.tsx';
+import Sources from './Sources.tsx';
+import type { MajorView } from './view.ts';
+import { heads, say } from './words.ts';
+import WhereToApply from './WhereToApply.tsx';
+
+interface Props {
+  view: MajorView;
+  content: Content;
+  /** Keeps the page out of search results. The private state pages use it. */
+  hidden?: boolean;
+}
+const { view, content, hidden } = Astro.props;
+const { guide, apply, inText } = view;
+
+// Every photo in the content folder, by its Unsplash ID
+const files = import.meta.glob<string>('@content/images/*.webp', { eager: true, query: '?url', import: 'default' });
+const images = Object.fromEntries(Object.entries(files).map(([file, url]) => [file.split('/').at(-1)!.replace('.webp', ''), url]));
+const photo = view.photo && { ...view.photo, src: images[view.photo.image] };
+
+const names = {
+  fields: Object.fromEntries(Object.values(content.fields).map((f) => [f.id, f.name])),
+  types: Object.fromEntries(Object.values(content.interestTypes).map((t) => [t.id, t.name])),
+};
+const breadcrumb = [
+  { label: app('breadcrumb.majors'), href: '/majors' },
+  { label: view.field.name, href: `/majors#field-${view.field.code}` },
+  { label: view.name },
+];
+const Heading = guide ? 'h3' : 'h2';
+const video = guide?.like.video;
+---
+
+<Site title={heads('tabTitle', { major: view.name })} description={heads('previewDescription', { tagline: view.tagline })} current="browse" breadcrumb={breadcrumb} hidden={hidden}>
+  <slot name="head" slot="head" />
+  {photo?.src && <link slot="head" rel="preload" as="image" href={photo.src} fetchpriority="high" />}
+  <main class="major">
+    <div class="ct-page major-top" data-part="banner"><MajorBanner name={view.name} lede={view.tagline} stats={view.stats} photo={photo} /></div>
+
+    {guide ? (
+      <Fragment>
+        <div class="site-menu" data-section-menu><SectionMenu client:load /></div>
+
+        <section id="what-its-like" class="ct-page major-section" aria-label={say('menuLike')}>
+          <h2>{say('likeTitle', { major: inText })}</h2>
+          <div class="major-halves">
+            <div>
+              <p class="major-overview"><Cited parts={guide.like.overview} /></p>
+              {guide.like.quote && (
+                <PullQuote quote={guide.like.quote.words}>{guide.like.quote.caption + ' '}<a href={guide.like.quote.source.href}>{guide.like.quote.source.title}</a></PullQuote>
+              )}
+            </div>
+            {video ? (
+              <div>
+                <div class="only-with-scripts"><VideoFrame client:load src={video.src} title={video.title} credit={video.credit} /></div>
+                {/* Play needs JavaScript, so without it the title is a link to the video's own page */}
+                <figure class="ct-video only-without-scripts">
+                  <figcaption><b><a class="ct-link major-watch" href={video.link}>{video.title}</a></b><span>{video.credit}</span></figcaption>
+                </figure>
+              </div>
+            ) : (
+              <QuickFactCards facts={guide.like.quickFacts!} />
+            )}
+          </div>
+          <div class="major-part">
+            <h3 class="major-h3">{say('vibeTitle')}</h3>
+            <p class="major-soft">{say('vibeIntro')}</p>
+            <div class="major-cards">
+              <TagCard title={say('inCollege')} tags={guide.like.inCollege} />
+              <TagCard title={say('atWork')} tags={guide.like.atWork} />
+            </div>
+            <Spectrum client:load rows={guide.like.sliders} note={say('sliderNote')} />
+          </div>
+          <div class="major-part">
+            <h3 class="major-h3">{say('dayTitle')}</h3>
+            <DayTimeline client:load title={guide.like.day.title} note={say('dayNote')} items={guide.like.day.items} />
+          </div>
+        </section>
+
+        <section id="who-it-fits" class="ct-page major-section major-who" aria-label={app('sections.whoItFits')}>
+          <h2>{say('fitTitle', { major: inText })}</h2>
+          <Fit client:load name={view.name} inText={inText} interestTypes={view.interestTypes} fit={guide.fit} />
+          <div class="major-cards major-lists">
+            <FitList variant="love" items={guide.fit.loveIt} />
+            <FitList variant="twice" items={guide.fit.thinkTwice} />
+          </div>
+        </section>
+
+        <section id="careers" class="ct-page major-section major-careers" aria-label={app('sections.careers')}>
+          <div class:list={['major-outlook', !guide.careers.headline && 'is-short']}>
+            <div>
+              <h2>{say('careersTitle')}</h2>
+              {guide.careers.headline && <p class="major-headline">{guide.careers.headline}</p>}
+            </div>
+            {guide.careers.outlook.length > 0 && <KeyFigures figures={guide.careers.outlook} note={guide.careers.outlookNote || undefined} />}
+          </div>
+          <div class="major-part">
+            <h3 class="major-h3">{say('pathsTitle')}</h3>
+            <p class="major-soft">{say('pathsIntro', { major: inText })}</p>
+            <Careers client:load paths={guide.careers.paths} images={images} />
+            <p class="major-under">{say('otherJobs', { major: inText })}</p>
+            <p class="ct-note">{guide.careers.payNote}</p>
+            {guide.careers.photoCredits && <p class="ct-note">{guide.careers.photoCredits}</p>}
+          </div>
+          {guide.careers.ai && (
+            <div class="major-row">
+              <div>
+                <h3 class="major-h3">{say('aiTitle')}</h3>
+                <p class="major-lead">{guide.careers.ai.answer}</p>
+                <p>{guide.careers.ai.next} {guide.careers.ai.changes && <Cited parts={guide.careers.ai.changes} />}</p>
+                <p class="ct-note">{guide.careers.ai.ratingNote} {guide.careers.ai.artNote}</p>
+              </div>
+              <AIExposureTable client:load rows={guide.careers.ai.rows} year={guide.careers.ai.year} cite={guide.careers.ai.cite} notRated={say('notRated')} />
+            </div>
+          )}
+          <div class:list={['major-row', !guide.careers.hired && 'is-one']}>
+            {guide.careers.hired && (
+              <div>
+                <h3 class="major-h3">{say('hiredTitle')}</h3>
+                <p class="major-lead major-lead--small">{guide.careers.hired.answer}</p>
+                <StatCallout value={guide.careers.hired.value} cite={guide.careers.hired.cite}>{guide.careers.hired.stat}</StatCallout>
+                <p class="ct-note">{guide.careers.hired.signal}</p>
+              </div>
+            )}
+            <div class="major-steps">
+              <h3 class="major-h3">{say('stepsTitle')}</h3>
+              <FirstJob steps={guide.careers.steps} />
+            </div>
+          </div>
+          <Share client:load />
+          <p class="ct-note major-checked">{guide.careers.checked}</p>
+        </section>
+      </Fragment>
+    ) : (
+      <div class="ct-page major-soon"><InlineMessage kind="info" title={say('underConstruction')} /></div>
+    )}
+
+    <section id={guide ? 'get-ready' : undefined} class:list={['major-section', guide && 'major-getready']} aria-label={guide ? say('menuReady') : say('applyTitle')} hidden={!guide && !apply}>
+      {guide && <GetReady client:load inText={inText} ready={guide.ready} />}
+      {apply && (
+        <div class="ct-page major-apply">
+          <Heading class={guide ? 'major-h3' : undefined}>{say('applyTitle')}</Heading>
+          {'colleges' in apply ? (
+            <Fragment>
+              <WhereToApply
+                client:load
+                id={view.id}
+                inText={inText}
+                intro={apply.intro}
+                markers={apply.markers}
+                first={apply.colleges.slice(0, FOLD)}
+                number={apply.colleges.length}
+                states={[...new Set(apply.colleges.map((c) => c.state))].sort()}
+                offMap={apply.colleges.filter((c) => c.x == null).length}
+              />
+              <noscript><CollegeCopy colleges={apply.colleges} /></noscript>
+            </Fragment>
+          ) : (
+            <Fragment>
+              <p><Cited parts={apply.none} /></p>
+              <ul class="major-within">{apply.within.map((m) => <li><a class="ct-link" href={m.href}>{m.name}</a></li>)}</ul>
+            </Fragment>
+          )}
+        </div>
+      )}
+    </section>
+
+    <section id="keep-exploring" class="ct-page major-section" aria-label={say('menuExplore')}>
+      <div class="major-explores only-with-scripts">
+        <h2>{say('exploreTitle')}</h2>
+        <p class="major-soft major-explore">{say('exploreIntro', { major: inText })} <span class="major-rings">{say('exploreRings')}</span></p>
+        <Related client:load id={view.id} names={names} />
+      </div>
+      <div class="major-sources"><Sources client:load sources={view.sources} credits={view.credits} /></div>
+    </section>
+  </main>
+</Site>

@@ -4,8 +4,8 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import type { Page } from 'playwright';
-import { TABS, built, each, statePages, withSite } from './browser.ts';
-import { plan } from './plan-screenshots.ts';
+import { TABS, built, each, scriptsOff, staged, statePages, withSite } from './browser.ts';
+import { WHOLE, plan } from './plan-screenshots.ts';
 
 const OUT = 'screenshots';
 const THEMES = {
@@ -31,14 +31,22 @@ fs.mkdirSync(OUT);
 const components: string[] = [];
 const problems: string[] = [];
 await withSite(async (site, browser) => {
-  const open = async (href: string, width: number, height: number, theme: Theme) => {
-    const context = await browser.newContext({ viewport: { width, height }, reducedMotion: 'reduce', ...THEMES[theme] });
+  const follows = async (tab: Page, href: string, theme: Theme) => {
+    // It changes a moment after the device's setting does
+    await tab.waitForFunction((t) => document.documentElement.dataset.theme === t, theme, { timeout: 3000 }).catch(() => {});
+    const is = await tab.evaluate(() => new Promise<string | undefined>((r) => requestAnimationFrame(() => r(document.documentElement.dataset.theme))));
+    if (is !== theme) problems.push(`apps/web/src/layouts/Page.astro: Every page follows the device’s theme. ${href} is ${is}, not ${theme}`);
+  };
+  const open = async (href: string, width: number, height: number, theme: Theme, off = false) => {
+    const context = await browser.newContext({ viewport: { width, height }, reducedMotion: 'reduce', javaScriptEnabled: !off, ...THEMES[theme] });
     const tab = await context.newPage();
     const answer = await tab.goto(site + href, { waitUntil: 'networkidle' });
     if (!answer?.ok()) {
       problems.push(`apps/web/src/dev/built-states.js: Every built state opens. ${href} answers ${answer?.status()}`);
       return { context, tab };
     }
+    if (off) return { context, tab };
+    await staged(tab).catch(() => problems.push(`apps/web/src/dev/states: Every private state gets ready. ${href} never did`));
     // Images further down the page wait until someone scrolls to them, so load them all now
     await tab.evaluate(() =>
       Promise.all(
@@ -49,8 +57,8 @@ await withSite(async (site, browser) => {
         }),
       ),
     );
-    const is = await tab.evaluate(() => document.fonts.ready.then(() => document.documentElement.dataset.theme));
-    if (is !== theme) problems.push(`apps/web/src/layouts/Page.astro: Every page follows the device’s theme. ${href} is ${is}, not ${theme}`);
+    await tab.evaluate(() => document.fonts.ready.then(() => undefined));
+    await follows(tab, href, theme);
     return { context, tab };
   };
   // Sometimes the browser gets stuck on a page and never finishes a picture. Then a fresh page gets one more try.
@@ -73,24 +81,34 @@ await withSite(async (site, browser) => {
     }
   };
   const jobs: (() => Promise<void>)[] = [];
+  // One page takes all three themes, by changing the device's setting, as a student might
   for (const shot of shots)
-    for (const theme of themes)
-      jobs.push(async () => {
-        // A picture taller than the screen shows the whole page. A shorter one is the size of the screen.
-        const screen = shot.screen === 'desktop' ? 900 : 844;
-        const start = async () => {
-          const opened = await open(shot.href, shot.width, shot.height > screen ? (shot.screen === 'desktop' ? 800 : 664) : shot.height, theme);
-          // The designs have no "Sample content" bar, and with it nothing would line up
-          await opened.tab.addStyleTag({ content: '[data-sample-content] { display: none !important }' });
-          return opened;
-        };
+    jobs.push(async () => {
+      // A picture taller than the screen shows the whole page. A shorter one is the size of the screen.
+      const screen = shot.screen === 'desktop' ? 900 : 844;
+      const tall = shot.height === WHOLE || shot.height > screen;
+      const off = scriptsOff(shot.state);
+      const start = async (theme: Theme) => {
+        const opened = await open(shot.href, shot.width, tall ? (shot.screen === 'desktop' ? 800 : 664) : shot.height, theme, off);
+        // The designs have no "Sample content" bar, and with it nothing would line up
+        await opened.tab.evaluate(() => document.querySelector<HTMLElement>('[data-sample-content]')?.remove());
+        return opened;
+      };
+      let opened = await start(themes[0]);
+      for (const theme of themes) {
+        if (theme !== themes[0]) {
+          await opened.tab.emulateMedia(THEMES[theme]);
+          if (!off) await follows(opened.tab, shot.href, theme);
+        }
         const file = path.join(OUT, `${shot.file}-${theme}.png`);
         fs.mkdirSync(path.dirname(file), { recursive: true });
-        const { opened } = await take(`${shot.href} (${shot.page}: ${shot.state}), ${shot.screen}, ${theme}`, await start(), start, (tab) =>
-          tab.screenshot({ path: file, fullPage: true, clip: { x: 0, y: 0, width: shot.width, height: shot.height } }),
+        const result = await take(`${shot.href} (${shot.page}: ${shot.state}), ${shot.screen}, ${theme}`, opened, () => start(theme), (tab) =>
+          tab.screenshot({ path: file, fullPage: true, ...(shot.height !== WHOLE && { clip: { x: 0, y: 0, width: shot.width, height: shot.height } }) }),
         );
-        await opened.context.close();
-      });
+        opened = result.opened;
+      }
+      await opened.context.close();
+    });
   for (const [screen, width, height] of [['desktop', 1280, 800], ['phone', 390, 664]] as const)
     for (const theme of themes)
       jobs.push(async () => {
@@ -131,7 +149,7 @@ for (const { page } of statePages) {
   for (const s of mine) {
     const approve = s.check === 'First screenshots' && !s.beside ? ' Not drawn, and not approved yet.' : '';
     parts.push(
-      `<h3>${html(s.state)}, ${s.screen}</h3><p>${html(s.check)}.${approve} ${s.width} × ${s.height}</p><div>` +
+      `<h3>${html(s.state)}, ${s.screen}</h3><p>${html(s.check)}.${approve} ${s.width} × ${s.height === WHOLE ? 'the whole page' : s.height}</p><div>` +
         (s.beside ? figure('../' + s.beside, s.beside, wide[s.screen]) : '') +
         themes.map((t) => figure(`${s.file}-${t}.png`, label[t], wide[s.screen])).join('') +
         '</div>',
@@ -142,7 +160,7 @@ parts.push('<h2>Components</h2>');
 for (const id of components)
   parts.push(`<h3 id="${id}">${id}</h3>` + (['desktop', 'phone'] as const).map((screen) => `<div>${themes.map((t) => figure(`components/${id}-${screen}-${t}.png`, `${label[t]}, ${screen}`, wide[screen])).join('')}</div>`).join(''));
 const states = statePages.flatMap((p) => p.states).length;
-const done = new Set(shots.map((s) => s.page + s.state)).size;
+const done = Object.values(built).flatMap(Object.keys).length;
 fs.writeFileSync(
   path.join(OUT, 'index.html'),
   `<!doctype html>

@@ -1,0 +1,78 @@
+# Building a page
+
+The Major page set the patterns. Copy them for every other page. `CLAUDE.md` still decides what you may build and which document wins.
+
+## The files of one page
+
+| What | Major page's file |
+|---|---|
+| Address | `apps/web/src/pages/majors/[id].astro`. Short: it loads content and draws the page |
+| What it shows | `src/major/view.ts`. Works out every word, figure and source once, while the site is built |
+| How it's drawn | `src/major/MajorPage.astro`, with one `.tsx` file for each part that reacts to the student |
+| Layout | `src/styles/major.css`. Only the space between parts, with Carotte's role tokens |
+| Its words | `src/major/words.ts` |
+| Its states | `src/dev/states/major.ts` |
+
+Every page sits inside `src/layouts/Site.astro`. It adds the header, the feedback bar, the page title and the link preview. Pass `current` for the header link to mark, and `breadcrumb` if the page has one.
+
+## Text
+
+- Shared words: `app('common.takeTest')`, from `data/app-text.json`.
+- The page's own words: `say('likeTitle', { major })`, from `data/pages/<page>.json`. Make the page a `words.ts` like the Major page's.
+- A name that isn't in the file, or a blank with nothing to fill it, stops the build. Never type a word into a component.
+- `number: 1` picks the version for one.
+- Carotte's own words come from the same file. Import its components from `src/carotte.js`.
+
+## Data
+
+- `loadContent()` in `src/content.ts` gives everything in `data/`, joined by ID. It runs only while the site is built.
+- Do the working out in a plain `.ts` file that takes that content. Then `node` can test it without a browser.
+- `virtual:catalog` is the short list of all 290 majors for scripts in the browser. Don't send the full catalog to a page.
+- Big lists load from their own file, such as `/majors/geology/colleges.json`.
+- If data is missing, leave the part out and close the gap, as the page model says. Never show a stand-in.
+- Source markers: put `cite(id)` where the claim is, working from the top of the page down. That sets the numbers.
+
+## The student's own results
+
+- Only `src/student.ts` connects a page to saved tests. Call `useTests()` in a part. It's `undefined` until the page has looked, so the first drawing is the same for everyone.
+- All scoring comes from `src/test-rules/`. Never work out a code, a share or a rank on a page.
+- Saved settings, such as the route, go through `student().saveSettings()`.
+- Nothing about the student leaves the browser. If a page would store or send anything new, stop and ask Richard.
+
+## Scripts and JavaScript off
+
+- A part gets `client:load` only if it reacts to the student. Everything else is plain HTML.
+- Carotte hides most of its own controls when JavaScript is off. For yours, use the classes `only-with-scripts` and `only-without-scripts`.
+- Everything that can be read has to be in the built page. If scripts load the rest of a list, put a plain copy in `<noscript>`.
+
+## The bars at the top
+
+- `src/shell/pinned-bars.ts` moves the header. A page with a breadcrumb or a section menu gets this by itself. Mark a section menu with `data-section-menu` and the class `site-menu`.
+- Anything else that sticks sits at `calc(var(--hdr) + var(--crumb) + var(--menu))`.
+
+## States
+
+Every state in `docs/state-checks.md` needs a private address, so a person and the checks can open it.
+
+1. Add the state to `src/dev/states/<page>.ts`: which sample, how many saved tests, what to change in the sample, and what to press.
+2. Add its address to `src/dev/built-states.js`, spelled as in `docs/state-checks.md`. Add the page's real addresses to `realPages` there.
+3. For a new page, copy `src/dev/major-state.astro` and list it in `integrations/dev-pages.mjs`.
+
+State pages keep made-up tests in memory only, so they never touch tests saved in your browser. They exist only on the sample site.
+
+To see them, run `npm run dev` and open `/dev/states`.
+
+## Tests
+
+| What | Where | Run it alone |
+|---|---|---|
+| What the page works out | `tests/<page>.mjs`, listed in `tests/all.mjs` | `node tests/major.mjs` |
+| What happens when it's used: scrolling, pressing, the keyboard, large text, JavaScript off | `scripts/check-behavior.ts` | `node scripts/check-behavior.ts copy link` |
+| The related-majors map, for all 290 majors | `scripts/check-map.ts` | `node scripts/check-map.ts geology` |
+| Scrolling sideways, text size, tap targets, at every page size | `scripts/check-pages.ts`, by itself | `node scripts/check-pages.ts --page /majors/geology` |
+| How each state looks, in three themes | `scripts/take-screenshots.ts`, by itself | Open `screenshots/index.html` |
+
+- The last four open the finished sample site, so run `npm run build:samples` first.
+- "Automatic test" states go in the first or second row.
+- "First screenshots" states wait for Richard. Save one in `approved-screenshots/` only after he approves it.
+- `npm run check` runs everything. Show Richard its output, and each changed state beside its picture.

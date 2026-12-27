@@ -13,6 +13,8 @@ export const slug = (s: string) =>
     .replace(/[^a-z0-9]+/g, '-')
     .replace(/^-|-$/g, '');
 
+/** A height that means the whole page, however tall */
+export const WHOLE = 0;
 // With no picture to match, the usual page sizes in docs/spec.md
 const USUAL = { desktop: [1280, 800], phone: [390, 664] } as const;
 
@@ -47,7 +49,16 @@ export function plan(pages: { page: string; states: State[] }[], built: Record<s
           const file = besides.length > 1 ? `${start}-${path.posix.basename(b.file, `-${screen}.png`)}` : start;
           shots.push({ page, state, check, screen, href: hrefFor(b.name), width: size[0], height: size[1], beside: b.file, file });
         }
-        if (!besides.length) shots.push({ page, state, check, screen, href: hrefFor(), width: USUAL[screen][0], height: USUAL[screen][1], file: start });
+        if (besides.length) continue;
+        // Nothing to match, so it shows the whole page. A state that looks different in several ways gets a picture of each:
+        // "College list" with { loading, failed } is saved, and approved, as college-list-loading and college-list-failed.
+        const several = typeof address !== 'string' && check === 'First screenshots';
+        for (const [name, href] of several ? Object.entries(address) : [['', hrefFor()]]) {
+          const file = path.posix.join(slug(page), [slug(state), name, screen].filter(Boolean).join('-'));
+          const approved = `approved-screenshots/${file}.png`;
+          const size = sizeOf(approved);
+          shots.push({ page, state: name ? `${state}: ${name.replaceAll('-', ' ')}` : state, check, screen, href, width: size?.[0] ?? USUAL[screen][0], height: size?.[1] ?? WHOLE, beside: size && approved, file });
+        }
       }
     }
   return shots;

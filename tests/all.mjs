@@ -10,6 +10,7 @@ const jobs = [
   ['tests/history.mjs'],
   ['tests/majors.mjs'],
   ['tests/related-majors.mjs'],
+  ['tests/major.mjs'],
   ['tests/samples.mjs'],
   ['tests/states.mjs'],
   ['tests/tokens.mjs'],

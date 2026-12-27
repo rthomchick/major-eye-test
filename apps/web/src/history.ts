@@ -134,10 +134,18 @@ export function openHistory({ storage, now, newId, majors }: HistoryParts) {
   };
 }
 
+// Private state pages show made-up tests. They put this on the page, so their tests stay in memory and never mix with real ones.
+export const madeUpStore = (tests: unknown[]) => (tests.length ? { [TESTS]: JSON.stringify({ format: 1, tests }) } : {});
+declare global {
+  interface Window {
+    madeUpStore?: Store;
+  }
+}
+
 // The history in this student's browser
 export const browserHistory = (majors: { id: string }[]) =>
   openHistory({
-    storage: () => window.localStorage,
+    storage: () => window.madeUpStore ?? window.localStorage,
     now: () => new Date(),
     newId: () => crypto.randomUUID(),
     majors,

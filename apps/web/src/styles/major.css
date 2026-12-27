@@ -1,0 +1,128 @@
+/* The Major page's layout. Everything inside the parts is Carotte's. Sizes come from the drawings in design/major. */
+.major { font-family: var(--font-body); font-size: 17px; line-height: normal; }
+.major-soft, .major-types, .major-row p, .major-tips, .major-near, .major-apply > p, .major-under, .major-section .ct-note { line-height: 1.5; }
+.major .ct-page { min-width: 0; }
+.major-section { padding-top: 60px; padding-bottom: var(--space-64); }
+/* These weigh nothing, so Carotte's own rules always win inside its parts */
+:where(.major) :where(h2, h3, h4, h5, p) { margin: 0; }
+.major-h3 { font: 700 30px/1.15 var(--font-display); }
+.major-section > h2, .major-apply > h2, .major-outlook h2, .major-explores h2 { font: 700 44px/1.05 var(--font-display); text-wrap: balance; }
+.major-section > h2 { margin-bottom: var(--space-24); }
+.major-soft { margin: var(--space-4) 0 0; color: var(--text-muted); }
+.major-fit .major-soft, .major-apply:has(> h2) .major-soft, .major-apply > h2 + p { margin-top: var(--space-10); }
+.major-soft b { color: var(--text-primary); }
+.major-part { margin-top: var(--space-64); }
+
+/* What it's like */
+.major-halves { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: var(--space-32) 64px; align-items: start; }
+.major-overview { font-size: 20px; line-height: 1.55; }
+.major-halves .ct-quote { margin: var(--space-32) 0 0; }
+.major-watch { display: inline-flex; align-items: center; min-height: var(--tap-min); }
+.major-cards { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: var(--space-20); margin-top: var(--space-16); }
+.major .ct-spectrum { margin-top: var(--space-24); }
+.major .ct-day { margin-top: var(--space-16); }
+
+/* Who it fits */
+.major-answer { max-width: 42em; font: 600 26px/1.3 var(--font-display); }
+.major-section > .major-answer { margin-top: 0; }
+.major-who > h2 { margin-bottom: var(--space-16); }
+.major-answer--test { display: flex; flex-wrap: wrap; align-items: center; gap: var(--space-12) var(--space-20); max-width: none; }
+.major-answer p { max-width: 21em; }
+.major-fit { display: grid; grid-template-columns: minmax(0, 590fr) minmax(0, 518fr); gap: var(--space-48) 72px; margin-top: var(--space-48); align-items: start; }
+.major-fit .major-h3 { font-size: 26px; }
+.major-fit .ct-fitbars { margin-top: var(--space-16); }
+.major-fit .ct-imap { margin: var(--space-16) auto 0; }
+.major-more { position: relative; min-height: 0; padding: 0; border: 0; background: none; color: var(--text-primary); font: inherit; text-align: left; text-decoration: underline; text-underline-offset: 3px; cursor: pointer; }
+/* A bigger area to tap, with no change to the lines around it */
+.major-more::before { content: ''; position: absolute; inset: 50% 0 auto; height: var(--tap-min); transform: translateY(-50%); }
+.major-more:focus-visible { outline: 3px solid var(--focus-ring); outline-offset: 2px; }
+.major-types { margin-top: var(--space-16); padding: var(--space-16); border: 1px solid var(--rule-default); background: var(--surface-card); border-radius: var(--radius-md); color: var(--text-muted); font-size: 15px; }
+.major-types dl { margin: var(--space-10) 0 0; }
+.major-types dl div { margin-top: var(--space-4); }
+.major-types dt, .major-types dd { display: inline; margin: 0; }
+.major-types dt { color: var(--text-primary); font-weight: 700; }
+.major-code { margin-top: 0; text-align: center; font-size: 16px; }
+.major-code .ct-link { display: inline-flex; align-items: center; min-height: var(--tap-min); }
+.major-code .ct-link, .major-soft .ct-link { color: var(--text-primary); }
+.major-lists { margin-top: var(--space-48); }
+
+/* Careers */
+.major-outlook { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 562px); gap: var(--space-32) 56px; align-items: start; }
+.major-outlook.is-short { grid-template-columns: minmax(0, 1fr); }
+.major-headline { margin-top: var(--space-24); font: 500 31px/1.3 var(--font-display); }
+.major-careers .major-h3 { font-size: 26px; }
+.major-careers .ct-paths { margin-top: var(--space-16); }
+.major-under { margin-top: var(--space-12); color: var(--text-muted); font-size: 15px; }
+.major-section .ct-note { max-width: 780px; margin-top: var(--space-8); }
+.major-row { display: grid; grid-template-columns: minmax(0, 383px) minmax(0, 1fr); gap: var(--space-24) var(--space-32); margin-top: var(--space-64); align-items: start; }
+.major-row + .major-row { margin-top: var(--space-40); }
+.major-row.is-one { grid-template-columns: minmax(0, 1fr); }
+.major-lead { margin: var(--space-14) 0 var(--space-12); font: 500 28px/1.25 var(--font-display); }
+.major-lead--small { font-size: 21px; font-weight: 600; line-height: 1.3; }
+.major-steps { padding: var(--space-20) var(--space-24) var(--space-24); background: var(--surface-card); border-radius: var(--radius-lg); }
+[data-theme="high-contrast"] .major-steps { outline: 1px solid var(--rule-default); outline-offset: -1px; }
+.major-careers .major-steps .major-h3 { margin-bottom: var(--space-24); font-size: 18px; }
+.major-careers .ct-share { margin-top: var(--space-16); }
+.major-checked { margin-top: var(--space-16); }
+
+/* Get ready */
+.major-getready { padding-top: 0; padding-bottom: 0; }
+.major-ready { padding-top: var(--space-64); padding-bottom: var(--space-64); }
+.major-band { padding: 60px 0; background: var(--surface-card); }
+.major-pathhead { display: flex; flex-wrap: wrap; align-items: flex-start; justify-content: space-between; gap: var(--space-16) var(--space-32); margin-bottom: var(--space-24); }
+.major-getready .major-h3 { font-size: 26px; }
+.major-pathhead .major-soft { font-size: 16px; }
+.major-tipsbox { margin-top: var(--space-32); padding-top: var(--space-24); border-top: 1px solid var(--rule-default); }
+.major-tipsbox h4 { font: 700 19px/1.3 var(--font-display); }
+.major-tips { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: var(--space-20) var(--space-40); margin: var(--space-12) 0 0; padding: 0; list-style: none; font-size: 16px; }
+.major-tips h5 { margin-bottom: var(--space-4); font: 700 16px/1.4 var(--font-body); }
+.major-other { margin-top: var(--space-32); }
+.major-ready .major-other p { margin-top: var(--space-10); line-height: 1.5; }
+.major-ready .major-other ul { margin: var(--space-12) 0 0; padding-left: var(--space-20); line-height: 1.5; }
+.major-ready .major-other li + li { margin-top: var(--space-8); }
+.major-other .ct-path { margin-top: var(--space-24); }
+
+/* Where to apply */
+.major-apply { padding-top: 56px; }
+.major-getready .major-apply { padding-bottom: var(--space-64); }
+.major-apply .ct-schools { margin-top: var(--space-16); --map-top: calc(var(--hdr) + var(--crumb) + var(--menu) + var(--space-16)); }
+.major-apply .major-failed { margin-bottom: var(--space-12); }
+.major-near { margin-top: var(--space-8); }
+.major-within { margin: var(--space-8) 0 0; padding: 0; list-style: none; }
+.major-within a { display: inline-flex; align-items: center; min-height: var(--tap-min); }
+
+/* Keep exploring */
+.major-explore { max-width: 720px; margin: 0 0 var(--space-24); }
+.major-explores h2 { margin-bottom: var(--space-24); }
+.major-sources { margin-top: var(--space-64); }
+/* Carotte's map drops its outer ring at this width */
+@media (max-width: 860px) { .major-rings { display: none; } }
+
+/* Under construction */
+.major-soon .ct-msg { margin: 0; }
+.major-soon ~ .major-section { padding-top: 0; padding-bottom: 0; }
+.major-soon ~ .major-section ~ .major-section { padding-top: var(--space-64); padding-bottom: var(--space-64); }
+
+@media (max-width: 860px) {
+  .major-halves, .major-fit, .major-outlook, .major-row { grid-template-columns: minmax(0, 1fr); }
+}
+@media (max-width: 600px) {
+  .major-section { padding-top: var(--space-40); padding-bottom: var(--space-40); }
+  .major-section > h2, .major-apply > h2, .major-outlook h2, .major-explores h2 { font-size: 32px; line-height: 1.1; }
+  .major-top { padding-top: 36px; }
+  .major-h3 { font-size: 26px; }
+  .major-careers .major-h3, .major-getready .major-h3 { font-size: 24px; }
+  .major-careers .major-steps .major-h3 { font-size: 22px; }
+  .major-careers .major-headline { font-size: 24px; }
+  .major-getready .major-apply { padding-top: var(--space-40); }
+  .major-part { margin-top: var(--space-48); }
+  .major-overview { font-size: 18px; }
+  .major-cards, .major-tips { grid-template-columns: minmax(0, 1fr); }
+  .major-headline { font-size: 26px; }
+  .major-lead { font-size: 24px; }
+  .major-lead--small { font-size: 21px; }
+  .major-getready { padding-top: 0; padding-bottom: 0; }
+  .major-ready { padding-top: var(--space-40); padding-bottom: var(--space-40); }
+  .major-band { padding: var(--space-40) 0; }
+  .major-steps { padding: var(--space-20) var(--space-24) var(--space-24); }
+}
