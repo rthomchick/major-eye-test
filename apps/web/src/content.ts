@@ -19,7 +19,9 @@ export type Content = {
   outcomeGroups: Records;
   outcomeFigures?: any;
   colleges: Records;
-  collegeSources?: { directory: string; admissions: string; stillOpen: string };
+  collegeSources?: { directory: string; admissions: string; stillOpen: string; openAdmission?: string };
+  /** Kept by hand, for colleges that closed before the government's list says so */
+  closedColleges: Records;
   majorColleges: Records;
   /** By subject, such as major-geology */
   photos: Records;
@@ -39,13 +41,13 @@ async function load(): Promise<Content> {
     byId('majors'), byId('majorFigures'), byId('fields'), byId('interestTypes'), byId('sliderPairs'), byId('guides'), byId('jobs'), byId('jobFigures'),
     byId('employerNames', 'blsName'), single('comparisons'),
   ]); // prettier-ignore
-  const [outcomeGroups, outcomeFigures, colleges, collegeSources, majorColleges, photos, quotes, sources, dataSources] = await Promise.all([
-    byId('outcomeGroups'), single('outcomeFigures'), byId('colleges'), single('collegeSources'), byId('majorColleges'), byId('photos', 'subject'),
+  const [outcomeGroups, outcomeFigures, colleges, collegeSources, majorColleges, closedColleges, photos, quotes, sources, dataSources] = await Promise.all([
+    byId('outcomeGroups'), single('outcomeFigures'), byId('colleges'), single('collegeSources'), byId('majorColleges'), byId('closedColleges'), byId('photos', 'subject'),
     byId('quotes'), byId('sources'), byId('dataSources'),
   ]); // prettier-ignore
   return {
     majors, majorFigures, fields, interestTypes, sliderPairs, guides, jobs, jobFigures, employerNames, comparisons, outcomeGroups, outcomeFigures,
-    colleges, collegeSources, majorColleges, photos, quotes, sources: { ...sources, ...dataSources },
+    colleges, collegeSources, majorColleges, closedColleges, photos, quotes, sources: { ...sources, ...dataSources },
   }; // prettier-ignore
 }
 

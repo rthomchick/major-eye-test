@@ -11,6 +11,8 @@ const jobs = [
   ['tests/majors.mjs'],
   ['tests/related-majors.mjs'],
   ['tests/major.mjs'],
+  ['tests/colleges.mjs'],
+  ['tests/photos.mjs'],
   ['tests/samples.mjs'],
   ['tests/states.mjs'],
   ['tests/tokens.mjs'],

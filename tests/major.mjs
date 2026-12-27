@@ -1,13 +1,17 @@
 // Tests what the Major page works out: its figures, set answers, sources, colleges and the student's match. How it looks is checked elsewhere.
 import fs from 'node:fs';
+import os from 'node:os';
+import path from 'node:path';
 import us from '../packages/carotte/components/us-map.mjs';
 import { readCatalog } from '../apps/web/integrations/catalog.mjs';
+import { photoFiles } from '../apps/web/integrations/photo-files.mjs';
 import { filtered, NO_FILTERS, schoolRow, sorted } from '../apps/web/src/major/colleges.ts';
 import { amount, bannerGrowth, compared, ease, lastYear, money, signed } from '../apps/web/src/major/figures.ts';
 import { placeOnMap } from '../apps/web/src/major/place-on-map.ts';
 import { relatedMap } from '../apps/web/src/major/related.ts';
 import { resultFor } from '../apps/web/src/major/result.ts';
 import { embedded, majorView } from '../apps/web/src/major/view.ts';
+import { ownPhoto } from '../apps/web/src/photos.ts';
 import { wordsFrom } from '../apps/web/src/words.ts';
 import { testRules } from '../apps/web/src/test-rules/index.ts';
 import { aiAnswer } from '../schema/ai-answer.ts';
@@ -96,8 +100,36 @@ const banner = (change) => page('geology', change).stats.map((s) => s.label);
 same('the banner has three figures', banner(), ['Colleges offering it', 'Graduates per year', 'Growth since 2019']);
 const small = (c) => (c.majorFigures.geology.graduates['2018-19'] = 60);
 same('under 100 graduates, growth waits for Richard’s yes', [banner(small).length, banner((c) => (small(c), (c.majors.geology.showGrowth = true))).length], [2, 3]);
+same('a bigger major’s growth can be hidden, and its counts stay', banner((c) => (c.majors.geology.showGrowth = false)), ['Colleges offering it', 'Graduates per year']);
 same('with no figures, the banner has none', banner((c) => delete c.majorFigures.geology), []);
 is('a major with no photo or quote uses its field’s', (() => { const x = page('geology', (c) => { delete c.photos['major-geology']; delete c.quotes['major-geology']; }); return x.photo && x.guide.like.quote; })()); // prettier-ignore
+
+// Photos wait for approval. Microbiology has no guide, Hydrology's is a draft and Geology's is published.
+const waiting = (id) => (c) => { c.photos[`major-${id}`] = { ...c.photos['major-geology'], id: 'waiting0000', subject: `major-${id}`, approved: undefined }; }; // prettier-ignore
+const shown = (id, change) => {
+  const p = page(id, change).photo;
+  return p && [p.image, p.credit];
+};
+const field = ['madeupfiel0', 'Example Person'];
+same('a photo waiting for approval doesn’t show; the field’s photo and credit do', [shown('microbiology', waiting('microbiology')), shown('hydrology', waiting('hydrology'))], [field, field]);
+same('a photo with an approval date shows, with no guide', shown('microbiology'), ['b5wbCTg4vUI', 'Guy Grandjean']);
+same('a photo with no date shows once its guide is published', shown('geology', waiting('geology')), ['waiting0000', 'Valentin Lacoste']);
+{
+  const x = page('microbiology', (c) => (waiting('microbiology')(c), delete c.photos['field-SCI']));
+  same('a waiting photo with no field photo leaves no photo and no credit', [x.photo, x.credits], [undefined, []]);
+  const c = sampleContent();
+  waiting('hydrology')(c);
+  same('other pages get a major’s own approved photo, and never its field’s', [ownPhoto('microbiology', c)?.id, ownPhoto('hydrology', c), ownPhoto('italian', c)], ['b5wbCTg4vUI', undefined, undefined]);
+
+  const T = fs.mkdtempSync(path.join(os.tmpdir(), 'met-photo-files-'));
+  fs.cpSync('fixtures', T, { recursive: true });
+  const list = JSON.parse(fs.readFileSync(path.join(T, 'photos.json'), 'utf8'));
+  const before = photoFiles(T);
+  fs.writeFileSync(path.join(T, 'photos.json'), JSON.stringify(list.map((p) => (p.subject.startsWith('major-') ? { ...p, approved: undefined } : p))));
+  const after = photoFiles(T);
+  same('the site leaves out the file of a photo that’s waiting', [before.includes('b5wbCTg4vUI'), after.includes('b5wbCTg4vUI'), after.includes('U8Zq6oXjAr0')], [true, false, true]);
+  fs.rmSync(T, { recursive: true });
+}
 
 const jobPhotos = (change) => {
   const { careers } = page('geology', change).guide;
@@ -125,15 +157,28 @@ is(`all ${live.length} real majors have a page`, live.length === 290 && live.eve
 const list = geology.apply.colleges;
 const names = (a) => a.map((c) => c.name);
 is('colleges start with the most graduates, and withheld counts go last', sorted(list, 'graduates').every((c, i, a) => !i || (a[i - 1].graduates ?? 0) >= (c.graduates ?? 0)));
-const made = [{ name: 'B', rate: 40 }, { name: 'A' }, { name: 'C', open: true }, { name: 'D', rate: 90 }, { name: 'E', rate: 99, closed: true }];
-same('highest admission rate starts with open admission and ends with unpublished rates and closed colleges', names(sorted(made, 'rate')), ['C', 'D', 'B', 'A', 'E']);
-same('A to Z', names(sorted(made, 'name')), ['A', 'B', 'C', 'D', 'E']);
+const made = [{ name: 'B', rate: 40 }, { name: 'A' }, { name: 'C', open: true }, { name: 'D', rate: 90 }, { name: 'E', rate: 99, closed: true }, { name: 'AB', tooFew: true }, { name: 'F', tooFew: true, open: true }];
+same('highest admission rate starts with open admission and ends with unpublished rates and closed colleges', names(sorted(made, 'rate')), ['C', 'F', 'D', 'B', 'A', 'AB', 'E']);
+same('A to Z', names(sorted(made, 'name')), ['A', 'AB', 'B', 'C', 'D', 'E', 'F']);
 const from = { latitude: 40, longitude: -100 };
 same('nearest first, and one with no place last', names(sorted([{ name: 'far', latitude: 45, longitude: -70 }, { name: 'nowhere' }, { name: 'near', latitude: 41, longitude: -99 }], 'near', from)), ['near', 'far', 'nowhere']);
 is('filters narrow by state, type and size together', filtered(list, { ...NO_FILTERS, state: 'CA', types: ['public'] }).every((c) => c.state === 'CA' && c.type === 'public') && filtered(list, { ...NO_FILTERS, state: 'CA', types: ['private-for-profit'] }).length === 0);
 const row = (more) => schoolRow({ id: 'x', name: 'X', city: 'Y', state: 'CA', type: 'public', size: '1000-4999', website: 'https://x.edu', graduates: 5, ...more });
 same('a closed college is plain text and says so', [row({ closed: true, rate: 50 }).href, row({ closed: true, rate: 50 }).admission, row({ closed: true, rate: 50 }).admitted], [undefined, 'No longer open', undefined]);
 same('a college shows its rate, open admission, or that the rate isn’t published', [row({ rate: 50 }).admitted, row({ open: true }).admission, row({}).admission], ['50%', 'Open admission', 'Admission rate not published']);
+same('with too few applicants it says so, unless it has open admission or has closed', [{}, { open: true }, { closed: true }].map((x) => row({ tooFew: true, ...x }).admission), ['Too few applicants to show a rate', 'Open admission', 'No longer open']);
+{
+  const id = list.find((c) => !c.closed && c.rate != null).id;
+  const after = (change) => page('geology', change).apply.colleges.find((c) => c.id === id);
+  same('a college in closed-colleges.json is closed on the site, whatever the government’s list says', [after(() => {}).closed, after((c) => (c.closedColleges[id] = { id })).closed], [undefined, true]);
+  same('and one with too few applicants has no rate', (({ rate, tooFew }) => [rate, tooFew])(after((c) => (c.colleges[id].admissionRate = 'too-few-applicants'))), [undefined, true]);
+}
+const NEW_CODES = ['jewelry-and-metalsmithing', 'theatre-arts', 'risk-management-and-insurance', 'criminal-justice', 'computer-engineering', 'game-design-and-development', 'statistics'];
+const liveFigures = Object.fromEntries(JSON.parse(fs.readFileSync('data/figures/majors.json', 'utf8')).map((m) => [m.id, m]));
+const liveSources = Object.fromEntries(JSON.parse(fs.readFileSync('data/figures/sources.json', 'utf8')).map((s) => [s.id, s]));
+const liveBanner = (id) => majorView(id, { ...real, majorFigures: liveFigures, sources: { ...real.sources, ...liveSources } }).stats.length;
+same('the seven majors with a code that was new in 2020 show their counts and no growth', NEW_CODES.map(liveBanner), NEW_CODES.map(() => 2));
+same('other real majors keep their growth, big or small', ['geology', 'paleontology'].map(liveBanner), [3, 3]);
 same('a withheld count says Withheld', schoolRow({ ...made[0], type: 'public', size: 'x', city: '', state: '' }).grads, 'Withheld');
 
 // Places on the map, against the boxes Carotte drew around each state

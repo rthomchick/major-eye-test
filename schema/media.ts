@@ -23,9 +23,11 @@ export const photo = z
     cropCenter: point,
     downloaded: day,
     license: z.literal('Unsplash License', 'has to be “Unsplash License”'),
+    approved: day.optional(), // without it, a major's photo waits for its guide's sign-off
     description: text.optional(),
   })
   .superRefine((p, c) => {
+    if (p.subject.startsWith('field-') && !p.approved) c.addIssue({ code: 'custom', path: ['approved'], message: 'is missing' }); // no guide's sign-off covers it
     if (!p.page.startsWith('https://unsplash.com/photos/') || !p.page.endsWith(p.id))
       c.addIssue({ code: 'custom', path: ['page'], message: 'isn’t this photo’s Unsplash page' });
     if (p.subject.startsWith('job-') !== !!p.description)

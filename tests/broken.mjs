@@ -200,6 +200,49 @@ run(
   }),
   /edited after sign-off/,
 );
+const NEW_PHOTO = /has a photo or crop that changed after sign-off, so it needs a new sign-off/;
+const recrop = one('photos.json', 'U8Zq6oXjAr0', (p) => {
+  p.cropCenter.y = 45;
+});
+run('Sign-off', 'the crop changed', recrop, NEW_PHOTO);
+run(
+  'Sign-off',
+  'another photo',
+  one('photos.json', 'U8Zq6oXjAr0', (p) => {
+    p.id = 'another0000';
+    p.page = 'https://unsplash.com/photos/made-up-another0000';
+  }),
+  NEW_PHOTO,
+);
+run('Sign-off', 'another picture under the same ID', () => fs.copyFileSync(path.join(T, 'images/b5wbCTg4vUI.webp'), path.join(T, 'images/U8Zq6oXjAr0.webp')), NEW_PHOTO);
+run(
+  'Sign-off',
+  'a photo that the sign-off never covered',
+  ed(G, (g) => {
+    delete g.signOff.photo;
+  }),
+  NEW_PHOTO,
+);
+run(
+  'Sign-off',
+  'a typo fix can’t cover a new crop',
+  () => {
+    recrop();
+    ed(G, (g) => {
+      g.typoFix = { ...g.signOff };
+      delete g.typoFix.photo;
+    })();
+  },
+  NEW_PHOTO,
+);
+run(
+  'Sign-off',
+  'a typo fix that claims to cover the photo',
+  ed(G, (g) => {
+    g.typoFix = { ...g.signOff };
+  }),
+  /typoFix has an unknown field, photo/,
+);
 run(
   'Guide',
   'no sign-off',
@@ -448,6 +491,39 @@ run(
 );
 run(
   'College',
+  'an admission rate in other words',
+  ed('figures/colleges.json', (c) => {
+    c.colleges[0].admissionRate = 'low';
+  }),
+  /isn’t a rate from 0 to 100/,
+);
+run(
+  'Closed',
+  'a college with no source',
+  ed('closed-colleges.json', (l) => {
+    l[0].sources = [];
+  }),
+  /sources is empty/,
+);
+run(
+  'Closed',
+  'a closing date in words',
+  ed('closed-colleges.json', (l) => {
+    l[0].closed = 'May 2026';
+  }),
+  /isn’t a full date, or a year and month/,
+);
+run(
+  'Closed',
+  'a college that closes much later',
+  ed('closed-colleges.json', (l) => {
+    l[0].closed = '2099-05';
+  }),
+  /Add it in its last month/,
+);
+run('Closed', 'the list is missing', () => fs.rmSync(path.join(T, 'closed-colleges.json')), /closed-colleges.json: the file is missing/);
+run(
+  'College',
   'no map position',
   ed('figures/colleges.json', (c) => {
     delete c.colleges[0].position;
@@ -493,6 +569,14 @@ run(
     l[0].page = l[1].page;
   }),
   /isn’t this photo’s Unsplash page/,
+);
+run(
+  'Photo',
+  'a field photo with no approval date',
+  ed('photos.json', (l) => {
+    delete l.find((p) => p.subject === 'field-SCI').approved;
+  }),
+  /madeupfiel0: approved is missing/,
 );
 run(
   'Photo',
@@ -695,6 +779,15 @@ run(
 console.log('\nThese should only warn');
 const V = [[], 'WARN'];
 run(
+  'Closed',
+  'an ID that belongs to another college',
+  ed('closed-colleges.json', (l) => {
+    l[0].id = '999002';
+  }),
+  /Check the ID/,
+  ...V,
+);
+run(
   'Pages',
   'words that are already in App text',
   ed(PG, (p) => {
@@ -777,7 +870,7 @@ run(
 );
 console.log('\nThese should only be listed as missing');
 const L = [[], 'MISSING'];
-for (const f of ['employer-names', 'official-sources', 'photos', 'quotes', 'figures/us-map', 'figures/comparisons'])
+for (const f of ['employer-names', 'official-sources', 'photos', 'quotes', 'figures/comparisons'])
   run(
     'Files',
     `${f} not there yet`,

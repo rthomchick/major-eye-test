@@ -192,7 +192,7 @@ Growth is a whole percent everywhere on the page.
 
 ### Where to apply
 
-**Sort order:** highest admission rate puts open admission at the top and unpublished rates last.
+**Sort order:** highest admission rate puts open admission at the top and unpublished rates and colleges with too few applicants last.
 
 | ID | Exact text | When | Mark |
 | --- | --- | --- | --- |
@@ -219,6 +219,7 @@ Growth is a whole percent everywhere on the page.
 | **withheldNote** | “Withheld” means the count is too small for the government to publish. | One is in the list | New |
 | **openAdmission** | Open admission | No rate, open admission |  |
 | **noRate** | Admission rate not published | No rate, any other college |  |
+| **tooFewApplicants** | Too few applicants to show a rate | Fewer than 20 first-year applicants, no open admission | New |
 | **closed** | No longer open | College has closed |  |
 | **public** | Public | College type |  |
 | **nonprofit** | Private nonprofit | College type |  |
@@ -377,7 +378,7 @@ Fixed in Carotte, Dec 24, 2026.
 - **Pay bar:** hourly pay and “More than”.
 - **Career panel:** source markers, a place for the guide’s own line about a job, and no gray box without a photo.
 - **Video:** it shows “\[Video still\]” and “\[length\]”, which we don’t store. It has to load only on Play.
-- **College list:** working sort and filter menus, room for “Open admission”, “Withheld” and “No longer open”, and a version of “graduates in this major” for one.
+- **College list:** working sort and filter menus, room for “Open admission”, “Too few applicants to show a rate”, “Withheld” and “No longer open”, and a version of “graduates in this major” for one.
 - **Related-majors map:** the lowercase name inside sentences, and a smaller heading level.
 - **Banner credit:** a link on “Unsplash”.
 - **Get ready answer:** a source marker.

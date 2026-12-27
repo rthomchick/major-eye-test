@@ -52,7 +52,7 @@ const parts = (f: string, o: any): [string, string][] => {
         // Which sources a file uses can rightly be the same in both folders
         k === 'sources' ? [] : Array.isArray(v) ? v.map((x, i): [string, any] => [String(x?.id ?? `${k} ${i + 1}`), x]) : [[k, { [k]: v }]],
       );
-  return each.map(([k, v]): [string, string] => [k, JSON.stringify(v)]).filter(([, v]) => v.length > 40 || f === 'figures/us-map.json');
+  return each.map(([k, v]): [string, string] => [k, JSON.stringify(v)]).filter(([, v]) => v.length > 40);
 };
 const hash = (dir: string, f: string) => createHash('sha256').update(fs.readFileSync(path.join(dir, f))).digest('hex');
 

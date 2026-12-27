@@ -137,7 +137,7 @@ One record for each major in the app, with everything a page needs before its gu
 | **Federal codes** | If any exist | Matched by hand, then checked | 2020 codes, plus the matching 2010 codes for growth | Spec |
 | **Usually offered within** | When no colleges report the major, with or without a federal code | Claude, approved by Richard | One or more other majors | Models |
 | **Banner figures** | If data exists | Script, yearly | Colleges, graduates in both years, growth and source. Never typed. | Spec |
-| **Show growth** | Only for small majors | Richard | Yes or no, when a major had under 100 graduates in 2018–19 | Models |
+| **Show growth** | For small majors | Richard | Yes or no, when a major had under 100 graduates in 2018–19. “No” can also hide growth for any other major, such as one with a federal code that was new in 2020. | Models |
 | **Outcome groups** | No | Claude matches, Richard approves once | Up to one each from College Scorecard and the New York Fed | Spec |
 | **In the test** | Yes | Richard | Yes or no. No keeps old results and links working, but hides the major from new tests, Browse and the map. | Models |
 
@@ -497,10 +497,10 @@ One record per college, plus a link to each major it awards.
 | **Map position** | Except territories | Puerto Rico and other territories are listed but not mapped | Spec |
 | **Type** | Yes | Public, private nonprofit or private for-profit | Spec |
 | **Size** | Yes | A range, such as “20,000+ students”, or not reported | Spec |
-| **Admission rate** | If published | Labeled as first-year applicants to the whole college | Spec |
+| **Admission rate** | If published | Labeled as first-year applicants to the whole college. With fewer than 20 applicants, the page says so and shows no rate. | Spec |
 | **Open admission** | Yes | Yes, no or not reported | Models |
 | **Website** | If published | Where the college’s name links | Models |
-| **Still open** | Yes | Checked against the newest federal list | Models |
+| **Still open** | Yes | Checked against the newest federal list and a list of closed colleges kept by hand. The hand-kept list wins, because the federal one can be a year or more behind. | Models |
 | **Source and year** | Yes | One set for the whole file | Spec |
 
 **Each college–major link** stores the number of graduates. A small count the government hides shows as “withheld”, never zero. That college still counts, but adds nothing to the graduate total.
@@ -531,6 +531,7 @@ Figures for a group of related majors, because these sources rarely cover one ma
 | Missing | What shows |
 | --- | --- |
 | Admission rate, at a college with open admission | “Open admission” |
+| Admission rate, with fewer than 20 first-year applicants | “Too few applicants to show a rate”, sorted last |
 | Admission rate, at any other college | “Admission rate not published”, sorted last |
 | A college that has closed | “No longer open”, with no link. It still counts, because it awarded those degrees. |
 | No colleges reported | A short message, with no list or map |
@@ -546,11 +547,11 @@ Figures for a group of related majors, because these sources rarely cover one ma
 
 # 8. Photo, Quote and Source
 
-The guide researcher suggests photos and Richard approves them. Richard picks quotes. Both are optional for every major. Sources are how a reviewer checks a claim without redoing the research.
+Claude picks photos, and Richard approves each one as part of its guide. Richard picks quotes. Both are optional for every major. Sources are how a reviewer checks a claim without redoing the research.
 
 ## Photo
 
-One record per approved Unsplash photo. The guide researcher follows the photo rules in the spec. Job photos wait until after the tester round.
+One record per Unsplash photo. A major’s photo is approved when its guide is signed off. The ten field photos are approved once, as a set. Until a photo is approved, it stays off the live site. The guide researcher follows the photo rules in the spec. Job photos wait until after the tester round.
 
 | Field | Required | Filled by | Decided in |
 | --- | --- | --- | --- |
@@ -558,7 +559,8 @@ One record per approved Unsplash photo. The guide researcher follows the photo r
 | **Unsplash ID and page** | Yes | Skill, approved by Richard | Spec |
 | **Photographer and profile link** | Yes | Skill, approved by Richard | Spec |
 | **Crop center** | Yes | Skill, approved by Richard | Spec |
-| **Download date and license** | Yes | Richard, when he downloads it | Spec |
+| **Download date and license** | Yes | Claude, when it downloads the photo | Spec |
+| **Approval date** | Field photos and the six chosen before the build | Claude, after Richard approves | Spec |
 | **Description for screen readers** | Job photos only | Claude, approved by Richard, after the tester round | Spec, Models (who drafts) |
 
 | Photo of | Where it appears | If missing |
@@ -770,7 +772,7 @@ Four skills produce the guides, working on one guide or one job at a time. The f
 | Skill | What it does |
 | --- | --- |
 | **Planner** | Checks that a major is ready, picks its jobs, proposes new ones and lists the questions to research |
-| **Researcher** | Finds a source and a passage for each fact. Suggests photos, quotes and videos. |
+| **Researcher** | Finds a source and a passage for each fact. Picks a photo, and suggests quotes and videos. |
 | **Drafter** | Writes the guide or the job’s text from that evidence only, then runs the checks |
 | **Checker** | Opens every source, compares it with the text and writes a report. Never edits the guide. |
 
@@ -786,7 +788,7 @@ If the checker finds problems, there’s one round of fixes and a recheck. Anyth
 | **Job** | The planner uses an approved job if one fits. If not, it proposes one. Once Richard approves it, the drafter writes its description, license rule and how to start. |
 | **Source** | The researcher adds the sources it uses. Each fact keeps the passage that proves it. |
 | **Quote** | The researcher suggests candidates and the checker confirms them. Richard picks. |
-| **Photo** | The researcher suggests a photo and a crop center. Richard approves and downloads it. Job photos wait until after the tester round. |
+| **Photo** | The researcher picks a photo and a crop center. The session running the skills downloads and crops it before the review. Richard approves it with the guide. Job photos wait until after the tester round. |
 | **Slider pair** | The drafter picks five from the approved list, then adds a step, a note and a reason |
 | **Major, Field, Interest type** | Read only. The skills flag mistakes. |
 | **College, Outcome group** | Read only |
@@ -905,7 +907,7 @@ Counts are bachelor’s degrees for 2023–24.
 
 **30 majors had fewer than 100 graduates.** They stay because they can spark curiosity: African Studies, Asian American Studies, Cardiovascular Technology, Climate Science, Comedy Writing & Performance, Dairy Science, Digital Humanities, Disability Studies, Energy Engineering, Ethnomusicology, Fermentation Science, Geophysics, Hydrology, Italian, Jewelry & Metalsmithing, Korean, Marine & Coastal Management, Medieval Studies, Middle Eastern Studies, Museum Studies, Paleontology, Planetary Science, Plant Pathology, Portuguese, Professional Golf Management, Prosthetics & Orthotics, Rangeland Ecology, Toxicology, Turfgrass Management and Urban Agriculture.
 
-**14 majors have no graduates in the federal data.** A college offers each one as a degree or a named track, checked Dec 23, 2026. Their pages show no banner figures, and each needs “Usually offered within” filled in.
+**13 majors have no graduates in the federal data.** A college offers each one as a degree or a named track, checked Dec 23, 2026. Their pages show no banner figures, and each needs “Usually offered within” filled in.
 
 | Major | One place that offers it |
 | --- | --- |
@@ -914,7 +916,6 @@ Counts are bachelor’s degrees for 2023–24.
 | Theme Park & Attraction Management | [University of Central Florida](https://www.ucf.edu/degree/theme-park-and-attraction-management-bs/) |
 | Esports Management | [Stockton University](https://www.stockton.edu/business/esports-management.html) |
 | Behavioral Economics | [Carnegie Mellon University](https://www.cmu.edu/dietrich/sds/undergraduate/behavioral-economics/index.html) |
-| User Experience (UX) Design | [Savannah College of Art and Design](https://topuniversities.com/universities/savannah-college-art-design/undergrad/user-experience-design-bfa) |
 | Comics & Sequential Art | [Savannah College of Art and Design](https://www.topuniversities.com/node/3783953) |
 | Visual Effects | [Savannah College of Art and Design](https://topuniversities.com/universities/savannah-college-art-design/undergrad/visual-effects-bfa) |
 | Toy Design | [Otis College of Art and Design](https://otis.edu/toy-design) |

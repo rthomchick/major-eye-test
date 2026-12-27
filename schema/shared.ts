@@ -47,7 +47,10 @@ export const sourced = z
   .superRefine(lettersMatch);
 export const advice = z.strictObject({ text, proof: byLetter.optional() }).superRefine(lettersMatch);
 export const optionalProof = byLetter.optional();
-export const stamp = z.strictObject({ name: text, date: day, version: z.string().regex(/^[0-9a-f]{12}$/, 'isn’t a fingerprint') });
+const mark = z.string().regex(/^[0-9a-f]{12}$/, 'isn’t a fingerprint');
+export const stamp = z.strictObject({ name: text, date: day, version: mark });
+// A guide's sign-off also covers the major's own photo, if it has one. A typo fix can't, so a new photo always needs a new sign-off.
+export const guideSignOff = stamp.extend({ photo: mark.optional() });
 // Someone who can sign off guides and jobs. Claude can't be one.
 export const reviewer = z.strictObject({ name: text.refine((v) => !/claude/i.test(v), 'can’t be Claude'), added: day });
 export const unique = (get: (x: any) => any, what: string) => (list: any[], c: any) => {

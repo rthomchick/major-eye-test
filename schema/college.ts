@@ -15,15 +15,22 @@ export const college = z
     position: z.strictObject({ latitude: z.number().min(-90).max(90), longitude: z.number().min(-180).max(180) }).optional(),
     type: z.enum(['public', 'private-nonprofit', 'private-for-profit']),
     size: z.enum(['under-1000', '1000-4999', '5000-9999', '10000-19999', '20000-plus', 'not-reported']),
-    admissionRate: percent.optional(),
+    admissionRate: z.union([percent, z.literal('too-few-applicants')], 'isn’t a rate from 0 to 100 or "too-few-applicants"').optional(),
     openAdmission: z.union([z.boolean(), z.literal('not-reported')]),
     website: link.optional(),
     stillOpen: z.boolean(),
   })
   .refine((c) => TERRITORIES.includes(c.state) || c.position, { path: ['position'], message: 'is missing' });
 export const colleges = z.strictObject({
-  sources: z.strictObject({ directory: id, admissions: id, stillOpen: id }),
+  sources: z.strictObject({ directory: id, admissions: id, stillOpen: id, openAdmission: id.optional() }),
   colleges: z.array(college).min(1),
+});
+// Colleges known to have closed before the government's list says so. Kept by hand, and it wins over the government's list.
+export const closedCollege = z.strictObject({
+  id: collegeId,
+  name: text, // as the government has it, so a wrong ID is easy to notice
+  closed: z.union([z.iso.date(), z.string().regex(/^\d{4}-(0[1-9]|1[0-2])$/)], 'isn’t a full date, or a year and month'), // no day if the source gives none
+  sources: z.array(link).min(1),
 });
 export const majorColleges = z.strictObject({
   source: id,
@@ -52,4 +59,3 @@ export const outcomeFigures = z.strictObject({
     z.strictObject({ id, inCollegeJobs: percent.optional(), graduateDegree: percent.optional(), unemployment: percent.optional() }),
   ),
 });
-export const usMap = z.partialRecord(z.enum(STATES), text); // one outline per state, as an SVG path

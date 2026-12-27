@@ -13,6 +13,8 @@
     "check": "node scripts/check-all.ts",
     "dev": "node scripts/make-samples.ts && CONTENT=samples npm run dev --workspace=web",
     "majors": "node scripts/make-majors.ts",
+    "colleges": "node scripts/get-colleges.ts",
+    "photos": "node scripts/crop-photos.ts",
     "build": "npm run validate && CONTENT= npm run build --workspace=web && node scripts/check-live-build.ts",
     "build:samples": "node scripts/make-samples.ts && node scripts/check.ts --data .samples --quiet && CONTENT=samples npm run build --workspace=web",
     "simulate": "node scripts/simulate.ts",
@@ -27,6 +29,7 @@
     "zod": "4.6.7"
   },
   "devDependencies": {
-    "playwright": "1.66.1"
+    "playwright": "1.66.1",
+    "sharp": "0.35.6"
   }
 }

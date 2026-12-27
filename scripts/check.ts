@@ -7,6 +7,7 @@
 //   --missing                                  name every major that a missing detail affects, not only the first few
 //   --launch                                   the extra checks before launch. Anything still missing stops the build
 //   --fingerprint guides/geology.json          print the version a reviewer signs
+//   --photo-fingerprint geology                print the code for the major's own photo, which goes in the sign-off as “photo”
 //   --data <folder>, --carotte <file>          use other locations
 import fs from 'node:fs';
 import path from 'node:path';
@@ -48,7 +49,6 @@ const LATER = new Set([
   'figures/comparisons.json',
   'figures/outcome-groups.json',
   'figures/sources.json',
-  'figures/us-map.json',
 ]);
 // What main has now, so nothing that's already filled in can be lost
 const base = arg('base') ? String(arg('base')) : undefined,
@@ -121,6 +121,20 @@ if (arg('fingerprint')) {
   process.exit();
 }
 
+/** Changes when a major's own photo, its crop center or the picture itself does. Undefined if it has no photo. */
+const photoFingerprint = (id: string, photos: any[]) => {
+  const p = photos.find((x) => x.subject === `major-${id}`);
+  if (!p) return undefined;
+  const picture = path.join(dir, 'images', p.id + '.webp');
+  const hash = createHash('sha256').update(JSON.stringify([p.id, p.cropCenter?.x, p.cropCenter?.y]));
+  if (fs.existsSync(picture)) hash.update(fs.readFileSync(picture));
+  return hash.digest('hex').slice(0, 12);
+};
+if (arg('photo-fingerprint')) {
+  console.log(photoFingerprint(String(arg('photo-fingerprint')), read('photos.json') ?? []) ?? 'This major has no photo of its own');
+  process.exit();
+}
+
 // Carotte's own words, read from its source so there's no second copy to keep in step
 const carotteFile = String(arg('carotte') ?? 'packages/carotte/components/src/text.jsx'),
   carotte: Record<string, string> = {};
@@ -146,6 +160,7 @@ test('figures/comparisons.json', J.comparisons, comparisons);
 const collegeFile = read('figures/colleges.json'),
   colleges = collegeFile ?? { colleges: [] };
 test('figures/colleges.json', C.colleges, collegeFile);
+const closed = list('closed-colleges.json', C.closedCollege);
 const links = folder('figures/major-colleges', C.majorColleges);
 const groups = list('outcome-groups.json', C.outcomeGroup),
   groupFile = read('figures/outcome-groups.json'),
@@ -170,7 +185,6 @@ Object.keys(pageText)
   .forEach((n) => stop(`pages/${n}.json`, 'isn’t one of the pages'));
 const limits = list('character-limits.json', X.characterLimit);
 const guides = folder('guides');
-test('figures/us-map.json', C.usMap, read('figures/us-map.json'));
 for (const [n, g] of Object.entries<any>(guides)) {
   const r = guide.safeParse(g);
   gaps[n] = [];
@@ -319,6 +333,13 @@ if (!stops.length) {
     'figures/colleges.json',
     colleges.colleges.map((c: any) => c.id),
   );
+  // A college on this list says “No longer open”, so one that's only planning to close has to wait
+  const soon = new Date(Date.now() + 31 * 864e5).toISOString();
+  for (const c of closed) {
+    if (c.closed > soon) stop(`closed-colleges.json ${c.id}`, `closes on ${c.closed}. Add it in its last month, because its pages will say “No longer open” right away`);
+    const known = colleges.colleges.find((x: any) => x.id === c.id);
+    if (known && known.name !== c.name) warn(`closed-colleges.json ${c.id}`, `is called ${c.name} here, but ${known.name} in the government’s list. Check the ID`);
+  }
   for (const [n, l] of Object.entries<any>(links)) {
     const w = `figures/major-colleges/${n}.json`;
     need(w, 'a major called', mj[n], n);
@@ -582,7 +603,12 @@ if (!stops.length) {
     if (live) {
       gap.forEach((x) => stop(w, `is published, but ${x}`));
       if (!g.signOff) stop(w, 'is published with no sign-off');
-      else if (!signed(g)) stop(w, 'was edited after sign-off');
+      else {
+        if (!signed(g)) stop(w, 'was edited after sign-off');
+        // Taking the photo away is fine: the page goes back to the field's photo
+        const now = photoFingerprint(n, photos);
+        if (now && g.signOff.photo !== now) stop(w, 'has a photo or crop that changed after sign-off, so it needs a new sign-off');
+      }
     } else if (gap.length) warn(w, `unfinished, ${gap.length} to go`);
   }
   // IDs that went away, compared with the version students see now

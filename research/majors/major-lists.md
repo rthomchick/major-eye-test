@@ -502,7 +502,7 @@ Every other major is simply lowercase. “(General)” is dropped.
 | Math one level apart | ½ |
 | A subject word in their names, from the list below | 4 |
 
-Codes starting with 30, the government’s mixed group, don’t earn the 2 points. A major with no code borrows the codes of the majors it’s offered within. Ties go to closer codes, then to the major with more graduates. Until part 3 brings in graduate counts, those last ties go alphabetically.
+Codes starting with 30, the government’s mixed group, don’t earn the 2 points. A major with no code borrows the codes of the majors it’s offered within. Ties go to closer codes, then to the major with more graduates. Graduate counts arrived on Dec 27, 2026.
 
 ## The 20 closest, without subject words
 
@@ -567,3 +567,19 @@ Codes starting with 30, the government’s mixed group, don’t earn the 2 point
 | recreation | Outdoor Recreation Leadership; Parks & Recreation Management |
 | theatre | Musical Theatre; Theatre Arts; Theatre Design & Technology |
 | writing | Comedy Writing & Performance; Creative Writing; Rhetoric & Writing; Technical & Professional Writing |
+
+# 5. When growth shows
+
+19 majors had under 100 graduates in 2018–19. Richard decided on Dec 27, 2026 to show “Growth since 2019” for all of them. It’s `showGrowth` in `data/majors.json`.
+
+Growth is hidden for seven other majors. Each one includes a federal code that was new in 2020, so its 2023–24 count covers programs that its 2018–19 count couldn’t. That would mix a change in the codes with a change in students. Their college and graduate counts still show. Richard decided this on Dec 27, 2026. It’s `showGrowth: false` in `data/majors.json`.
+
+| Major | Code that was new in 2020 |
+|---|---|
+| Computer Engineering | 14.4701 |
+| Criminal Justice | 43.0100 |
+| Game Design & Development | 11.0204 |
+| Jewelry & Metalsmithing | 50.0714 |
+| Risk Management & Insurance | 52.0215 |
+| Statistics | 27.0601 |
+| Theatre Arts | 50.0512 |

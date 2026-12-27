@@ -1,0 +1,18 @@
+[
+  {
+    "id": "U8Zq6oXjAr0",
+    "subject": "major-geology",
+    "page": "https://unsplash.com/photos/layered-sandstone-cliffs-under-a-bright-blue-sky-U8Zq6oXjAr0",
+    "photographer": {
+      "name": "Valentin Lacoste",
+      "profile": "https://unsplash.com/@valentinlacoste"
+    },
+    "cropCenter": {
+      "x": 50,
+      "y": 50
+    },
+    "downloaded": "2026-12-27",
+    "license": "Unsplash License",
+    "approved": "2026-12-20"
+  }
+]

@@ -2,6 +2,7 @@
 // One major's page: a finished guide, or a page under construction. The words and figures come from view.ts, already worked out.
 import { AIExposureTable, DayTimeline, FitList, InlineMessage, KeyFigures, MajorBanner, PullQuote, Spectrum, StatCallout, TagCard, VideoFrame } from '../carotte.js';
 import { app } from '../app-words.ts';
+import images from 'virtual:photo-files';
 import type { Content } from '../content.ts';
 import Site from '../layouts/Site.astro';
 import '../styles/major.css';
@@ -29,9 +30,6 @@ interface Props {
 const { view, content, hidden } = Astro.props;
 const { guide, apply, inText } = view;
 
-// Every photo in the content folder, by its Unsplash ID
-const files = import.meta.glob<string>('@content/images/*.webp', { eager: true, query: '?url', import: 'default' });
-const images = Object.fromEntries(Object.entries(files).map(([file, url]) => [file.split('/').at(-1)!.replace('.webp', ''), url]));
 const photo = view.photo && { ...view.photo, src: images[view.photo.image] };
 
 const names = {

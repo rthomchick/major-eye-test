@@ -1,0 +1,88 @@
+[
+  {
+    "id": "149505",
+    "name": "Trinity Christian College",
+    "closed": "2026-05",
+    "sources": [
+      "https://chicago.suntimes.com/education/2026/07/05/colleges-universities-closings-trinity-christian-college-palos-heights-virtual-tour-shalom-nwaokolo-ashley",
+      "https://www.trnty.edu/"
+    ]
+  },
+  {
+    "id": "164492",
+    "name": "Anna Maria College",
+    "closed": "2026-05",
+    "sources": [
+      "https://www.mass.edu/foradmin/closures/home.asp"
+    ]
+  },
+  {
+    "id": "165264",
+    "name": "Laboure College of Healthcare",
+    "closed": "2026-08-31",
+    "sources": [
+      "https://www.mass.edu/foradmin/closures/home.asp"
+    ]
+  },
+  {
+    "id": "166018",
+    "name": "Hampshire College",
+    "closed": "2026-12-31",
+    "sources": [
+      "https://www.mass.edu/strategic/documents/2026-04-14-Hampshire-Noitce-Posting-for-DHE-website.pdf",
+      "https://www.hampshire.edu/closure-information"
+    ]
+  },
+  {
+    "id": "172264",
+    "name": "Siena Heights University",
+    "closed": "2026-05",
+    "sources": [
+      "https://www.cbsnews.com/detroit/news/siena-heights-university-new-president-oversee-final-operations/",
+      "https://www.aol.com/news/bill-murray-welcomed-family-final-181020714.html"
+    ]
+  },
+  {
+    "id": "177418",
+    "name": "Fontbonne University",
+    "closed": "2025-08-15",
+    "sources": [
+      "https://www.fontbonne.edu/"
+    ]
+  },
+  {
+    "id": "203757",
+    "name": "Lourdes University",
+    "closed": "2026-05",
+    "sources": [
+      "https://lourdes.edu/closure/",
+      "https://lourdes.edu/lourdes-university-files-for-chapter-11-protection-to-support-orderly-wind-down/"
+    ]
+  },
+  {
+    "id": "216542",
+    "name": "University of Valley Forge",
+    "closed": "2026-08-26",
+    "sources": [
+      "https://www.msche.org/institutions/university-of-valley-forge-frequently-asked-questions-faq/",
+      "https://valleyforge.edu/"
+    ]
+  },
+  {
+    "id": "231095",
+    "name": "Sterling College",
+    "closed": "2026-05",
+    "sources": [
+      "https://www.highereddive.com/news/why-sterling-college-faltered-and-how-some-plan-to-keep-its-legacy-alive/830883/",
+      "https://www.sterlingcollege.edu/transition-plan"
+    ]
+  },
+  {
+    "id": "455770",
+    "name": "Providence Christian College",
+    "closed": "2026-06-30",
+    "sources": [
+      "https://osar.bppe.ca.gov/closures/informational_providence_christian_college.shtml"
+    ]
+  }
+]

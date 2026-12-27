@@ -3,6 +3,7 @@
 import { aiAnswer, type AiAnswer } from '../../../../schema/ai-answer.ts';
 import { app } from '../app-words.ts';
 import type { Content } from '../content.ts';
+import { bannerPhoto } from '../photos.ts';
 import { listOf, startCase } from '../words.ts';
 import { sorted, type College } from './colleges.ts';
 import { amount, bannerGrowth, compared, ease, lastYear, money, monthOf, percent, signed, yearRange } from './figures.ts';
@@ -46,9 +47,10 @@ export function collegesFor(id: string, c: Content): College[] {
       type: college.type,
       size: college.size,
       graduates: link.graduates === 'withheld' ? undefined : link.graduates,
-      rate: college.admissionRate == null ? undefined : Math.round(college.admissionRate),
+      rate: typeof college.admissionRate === 'number' ? Math.round(college.admissionRate) : undefined,
+      tooFew: college.admissionRate === 'too-few-applicants' || undefined,
       open: college.openAdmission === true || undefined,
-      closed: !college.stillOpen || undefined,
+      closed: !college.stillOpen || college.id in c.closedColleges || undefined,
       website: college.website,
       ...placeOnMap(college.position),
       ...college.position,
@@ -110,7 +112,7 @@ export function majorView(id: string, c: Content) {
 
   // ---------- Banner ----------
   const figures = c.majorFigures[id];
-  const photo = c.photos[`major-${id}`] ?? c.photos[`field-${major.field}`];
+  const photo = bannerPhoto(id, c);
   const credit = (p: any) => ({ credit: p.photographer.name, creditHref: unsplash(p.photographer.profile), photoHref: unsplash(p.page) });
   const credits: ReturnType<typeof credit>[] = photo ? [credit(photo)] : [];
   const stats: { label: string; value: string | number }[] = [];
@@ -339,7 +341,7 @@ export function majorView(id: string, c: Content) {
     const link = c.majorColleges[id];
     if (link) {
       const colleges = collegesFor(id, c);
-      const markers = [cite(link.source), ...(c.collegeSources ? [cite(c.collegeSources.admissions), cite(c.collegeSources.directory), cite(c.collegeSources.stillOpen)] : [])];
+      const markers = [cite(link.source), ...(c.collegeSources ? [cite(c.collegeSources.admissions), cite(c.collegeSources.directory), cite(c.collegeSources.stillOpen), ...(c.collegeSources.openAdmission ? [cite(c.collegeSources.openAdmission)] : [])] : [])];
       return { colleges, intro: say('applyIntro', { number: colleges.length, major: inText, year: yearRange(years(link.source)) }), markers: [...new Set(markers)] };
     }
     const within = (major.usuallyOfferedWithin ?? []).map((x: string) => ({ name: c.majors[x].name as string, href: `/majors/${x}` }));

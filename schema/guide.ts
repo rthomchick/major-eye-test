@@ -1,5 +1,5 @@
 import { z } from 'zod';
-import { text, id, day, proofList, sourced, advice, optionalProof, lettersMatch, stamp, unique, AI_ANSWERS } from './shared.ts';
+import { text, id, day, proofList, sourced, advice, optionalProof, lettersMatch, guideSignOff, stamp, unique, AI_ANSWERS } from './shared.ts';
 const listed = (o: any) => z.strictObject({ ...o, proof: proofList });
 const step = z.strictObject({ title: text, items: z.array(text).min(1) });
 const score = z.strictObject({ score: z.int().min(1, 'has to be 1 to 5').max(5, 'has to be 1 to 5'), sentence: text, reason: text });
@@ -7,7 +7,7 @@ const factor = listed({ title: text, text });
 export const guide = z.strictObject({
   status: z.enum(['draft', 'ready-for-review', 'published']),
   lastChecked: day,
-  signOff: stamp.optional(),
+  signOff: guideSignOff.optional(),
   typoFix: stamp.optional(),
   reviewerNotes: z.array(z.strictObject({ about: text, note: text })).optional(),
   tagline: listed({ text }),

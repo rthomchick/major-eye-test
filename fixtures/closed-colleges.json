@@ -1,0 +1,10 @@
+[
+  {
+    "id": "999003",
+    "name": "Example Closed College",
+    "closed": "2025-06",
+    "sources": [
+      "https://example.org/closed-college"
+    ]
+  }
+]

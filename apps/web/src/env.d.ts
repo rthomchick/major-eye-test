@@ -26,3 +26,9 @@ declare module 'virtual:catalog' {
   const catalog: CatalogMajor[];
   export default catalog;
 }
+
+/** The address of each photo's crop, by its Unsplash ID. Photos waiting for approval aren't in it. */
+declare module 'virtual:photo-files' {
+  const files: Record<string, string>;
+  export default files;
+}

@@ -32,6 +32,32 @@ Every page sits inside `src/layouts/Site.astro`. It adds the header, the feedbac
 - If data is missing, leave the part out and close the gap, as the page model says. Never show a stand-in.
 - Source markers: put `cite(id)` where the claim is, working from the top of the page down. That sets the numbers.
 
+## College data and photos
+
+**College data, once a year:** `npm run colleges -- --tables <folder outside the project>`. The folder keeps each table, so a second try doesn't ask for it again. The script stops, and leaves last time's files alone, if anything is missing or the six majors in the spec don't match.
+
+- As of Dec 27, 2026, the Urban Institute's service blocks this script. The current data was built from tables downloaded that day. Don't disguise the script. Ask them to allow it.
+- `scripts/college-data.ts` has the rules, the two school years and the six majors' figures. New years need new figures, checked by hand.
+- `showGrowth` in `data/majors.json` is Richard's decision. A major with under 100 graduates in the first year has to have it. `false` hides growth for any major, such as one with a federal code that was new in 2020.
+
+**Closed colleges:** the government's list can be a year or more behind. When a college closes, add it to `data/closed-colleges.json` with its federal ID, its name as the government has it, its closing date and a source. Use a year and month if no source gives the day. The site follows the list on the next build, without running `npm run colleges`. Add a college only in its last month or later, because its pages say "No longer open" right away.
+
+**Photos:** Claude picks, downloads and crops every photo. Richard approves a major's photo when he signs off its guide, and the ten field photos once, as a set.
+
+1. Download the photo with the free download on its own Unsplash page. If the page blocks it, stop and say so. Don't work around it, and don't ask Richard to download it.
+2. Keep the original outside the project, with the Unsplash ID in its name.
+3. Add it to `data/photos.json`. Copy the photographer and links from Unsplash. Leave out `approved`, unless Richard has already approved the photo. Field photos can't go in without it.
+4. Run `npm run photos -- --from <folder>`.
+
+A major's photo shows only once it has an `approved` date or its guide is published. Until then, the banner has the field's photo, and the build leaves the waiting picture out of the site. That rule is in `src/photos.ts`, and no page should repeat it:
+
+- `bannerPhoto(id, content)` is for a guide's banner. It falls back to the field's photo.
+- `ownPhoto(id, content)` is for Browse majors and My results. It's undefined if there's no approved photo, and then the card is plain.
+
+**After the sign-off:** a guide's `signOff` has a `photo` code as well as its `version`. The code covers the photo, its crop center and the picture itself. If any of them changes, the build stops until Richard signs off again. A typo fix can't renew it. Get the code with `node scripts/check.ts --photo-fingerprint geology`, and add it only when he signs off. Leave `photo` out if the major has no photo of its own.
+
+Get a picture's address from `virtual:photo-files`, by its Unsplash ID.
+
 ## The student's own results
 
 - Only `src/student.ts` connects a page to saved tests. Call `useTests()` in a part. It's `undefined` until the page has looked, so the first drawing is the same for everyone.

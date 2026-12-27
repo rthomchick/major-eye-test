@@ -1,0 +1,53 @@
+[
+  {
+    "id": "ipeds-completions",
+    "title": "IPEDS completions, via Urban Institute Education Data Portal",
+    "organization": "U.S. Department of Education",
+    "kind": "official",
+    "covers": {
+      "area": "country"
+    },
+    "lastChecked": "2026-12-27",
+    "downloaded": "2026-12-27",
+    "link": "https://educationdata.urban.org/documentation/colleges.html",
+    "apiAddress": "https://educationdata.urban.org/api/v1/college-university/ipeds",
+    "dataYears": [
+      "2018-19",
+      "2023-24"
+    ]
+  },
+  {
+    "id": "ipeds-colleges",
+    "title": "IPEDS directory and admissions, via Urban Institute Education Data Portal",
+    "organization": "U.S. Department of Education",
+    "kind": "official",
+    "covers": {
+      "area": "country"
+    },
+    "lastChecked": "2026-12-27",
+    "downloaded": "2026-12-27",
+    "link": "https://educationdata.urban.org/documentation/colleges.html",
+    "apiAddress": "https://educationdata.urban.org/api/v1/college-university/ipeds",
+    "dataYears": [
+      "2023-24",
+      "2024-25",
+      "2025-26"
+    ]
+  },
+  {
+    "id": "ipeds-open-admission",
+    "title": "IPEDS institutional characteristics",
+    "organization": "U.S. Department of Education",
+    "kind": "official",
+    "covers": {
+      "area": "country"
+    },
+    "lastChecked": "2026-12-27",
+    "downloaded": "2026-12-27",
+    "link": "https://nces.ed.gov/ipeds/",
+    "fileName": "IC2023.zip",
+    "dataYears": [
+      "2023-24"
+    ]
+  }
+]
