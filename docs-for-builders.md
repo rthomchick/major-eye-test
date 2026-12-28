@@ -60,6 +60,66 @@ Other pages rely on these. If one has to change, stop and tell Richard, so it's 
 - **Test result:** a finished test opens `/my-results/test-<number>`. A stand-in, "Temporary: scoring check", is there on the sample site only. Its builder deletes `src/dev/scoring-check.astro`, `src/dev/ScoringCheck.tsx` and their line in `integrations/dev-pages.mjs`, and points `rightResult` in `scripts/behavior/test.ts` at the real page. Keep `src/dev/replay.ts`: the tests use it.
 - Nothing about the student leaves the browser. If a page would store or send anything new, stop and ask Richard.
 
+## Feedback
+
+| What | Where |
+|---|---|
+| The bar and its sheet, on every page | `src/feedback/Feedback.tsx`, from `layouts/Site.astro` |
+| What a note holds | `src/feedback/note.ts` |
+| Notes that wait in the browser, one per key, `met:feedback:<note ID>` | `src/feedback/waiting.ts` and `send.ts` |
+| Taking a note, and saying whether feedback works | `src/pages/api/feedback.ts` and `health.ts` |
+| Saving once, the daily cleanup, the log | `src/feedback/server/service.ts` |
+| Everything Notion needs to be told | `src/feedback/server/notion.ts` |
+
+- **To open the sheet from a page:** make a link with `href="/feedback"` and `data-open-feedback`. A plain press opens it over the page. With JavaScript off, the link goes to `/feedback`.
+- **The page a note records** comes from the address. If yours can't tell, put `data-feedback-page="page-not-found"` on its `<main>`.
+- **The log never has an answer, a tester code or an address in it.** Don't log an error as it is: Notion's can repeat what was sent. Use `safely()`.
+- **The checks never reach the real Notion.** The sample site only knows a stand-in, `scripts/behavior/notion.ts`. The live site leaves Notion alone while only this computer can open it.
+
+### Setting up Notion
+
+Make a database with these columns. Spell the names exactly like this. Notion adds the choices of a Select column by itself.
+
+| Column | Type | What's in it |
+|---|---|---|
+| `id` | Title | The note's random ID |
+| `sent` | Date | When the server got it |
+| `page` | Select | Where the student was |
+| `guide` | Text | Which major's page |
+| `section` | Select | Which part of that page |
+| `closerLook` | Number | Question 1, from 1 to 5 |
+| `newMajor` | Select | Question 2 |
+| `easyToUse` | Number | Question 3, from 1 to 5 |
+| `mostUseful` | Select | Question 4 |
+| `recommend` | Number | Question 5, from 1 to 5 |
+| `whereNow` | Select | Question 6 |
+| `comment` | Text | Question 7 |
+| `testerCode` | Text | |
+| `device` | Select | Phone, tablet or computer |
+| `testsTaken` | Number | |
+| `interestCode` | Text | |
+| `browserId` | Text | The browser's random ID |
+
+1. In Notion, make an internal connection. It needs three abilities: **Read content**, **Insert content** and **Update content**. It needs no user information and no comments.
+2. Give that connection access to this one database and nothing else.
+3. Put its key in `NOTION_TOKEN` and the database's ID in `NOTION_DATABASE_ID`, in the hosting service's settings. Set `HOST` to `0.0.0.0` there too. Without that, nobody can reach the server, and feedback stays off.
+
+- **Use the database only for these notes.** Anything in it older than 25 days goes to Trash, also rows added by hand.
+- **If the key has an end date,** feedback stops on that day.
+- **A Free Notion workspace can fill up.** Each note counts toward its block limit, and deleting notes doesn't give the room back.
+
+### Is it working?
+
+Open `/api/health`. It answers `200` with `"feedback": "working"`, or `503` with `"not working"` and one of these reasons:
+
+- "Its settings aren't complete": one of the three settings above is missing.
+- "The last note wasn't saved": Notion refused a note or didn't answer.
+- "The last cleanup of old notes failed": also when Notion can't be reached, or a column is missing. The log says which.
+
+It goes back to `working` by itself. After a refused note, that takes one saved note. After anything else, it takes the next look at Notion, at most 15 minutes later. Don't make a hosting service restart or stop the server because of this address: the rest of the site works without Notion.
+
+The cleanup starts with the server and runs every 24 hours after that, so the hosting service must not put the server to sleep.
+
 ## Scripts and JavaScript off
 
 - A part gets `client:load` only if it reacts to the student. Everything else is plain HTML.
