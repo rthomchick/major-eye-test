@@ -41,5 +41,6 @@ main.results--mine { padding-bottom: 64px; }
   main.results { max-width: none; padding: 0; }
   .results > :not(.ct-rx, #combined), .ct-unlocknote, .results-explore, .results-actions { display: none; }
   .results-explore + .results-talk { margin-top: 0; }
-  .results-talk { break-inside: avoid; }
+  /* The counselor band comes right after these questions, so it never prints alone on the last page */
+  .results-talk { break-inside: avoid; break-after: avoid; }
 }

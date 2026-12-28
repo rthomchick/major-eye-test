@@ -139,6 +139,15 @@ const staged = (name) => result(made(testResultStates[name]));
   is('tests in two years: both dates say theirs', combinedView(asked(across)).meta[1], 'Dec 30, 2025 to Dec 20, 2026');
   const mine = (name) => combinedView(asked(made(myResultsStates[name])));
   is('no field stands out in all of them', mine('no-field-stands-out').summary.startsWith('You kept coming back to '), true);
+  // Three tests of three picks, always the major that just came
+  const once = play([1, 2, 3].map((seed) => ({ seed, rounds: 25, picks: 3, likes: 'the newest' })), rules, majors);
+  const { twice, majors: firstThree } = rules.combinedSummary(once.map((t) => t.rounds));
+  const inText = firstThree.map((id) => majors.find((m) => m.id === id).nameInSentence);
+  is('no major picked twice in all of them: the first three of “Your top majors”', [twice, combinedView(asked(once)).summary, combinedView(asked(once)).top.slice(0, 3).map((m) => m.href)], [
+    false,
+    `You picked ${inText[0]}, ${inText[1]} and ${inText[2]}.`,
+    firstThree.map((id) => `/majors/${id}`),
+  ]);
   is('few majors for a type, across every test', [Boolean(mine('few-majors').fewFields), Boolean(many.fewFields)], [true, false]);
   is('narrow tests: five fields, so there’s nothing more to show', mine('five-fields').fields.length, 5);
 }

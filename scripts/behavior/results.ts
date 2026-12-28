@@ -188,6 +188,21 @@ check('“Combined results unlocked” shows once: not on a reload, after Back, 
     must(!(await note.count()), `It shows on test ${number}, after it’s been seen`);
   }
 }, { tests: history(3), before: (tab) => tab.addInitScript(() => localStorage.getItem('met:settings') ?? localStorage.setItem('met:settings', JSON.stringify({ format: 1, rounds: 15, route: 'community-college' }))) }); // prettier-ignore
+check('/my-results#combined opens at the combined card: on arriving, after a reload and after Back', '/my-results#combined', async (tab) => {
+  const atCard = async (when: string) => {
+    await tab.locator('#combined').waitFor();
+    await tab.waitForTimeout(500);
+    const [top, header] = await tab.evaluate(() => ['#combined', '[data-header]'].map((s) => document.querySelector(s)!.getBoundingClientRect()).map((r, i) => (i ? r.bottom : r.top)));
+    must(top >= header - 1 && top < 200, `${when}, the combined card is ${Math.round(top)}px down, and the header ends at ${Math.round(header)}px`);
+  };
+  await atCard('On arriving');
+  await tab.reload();
+  await atCard('After a reload');
+  await tab.locator('#combined .ct-picks a').first().click();
+  await tab.waitForURL('**/majors/**');
+  await tab.goBack();
+  await atCard('After Back');
+}, { tests: history(12) }); // prettier-ignore
 for (const [number, count] of [[2, 3], [12, 12]])
   check(`No unlock note on test ${number} of ${count}, and nothing is saved`, `/my-results/test-${number}`, async (tab) => {
     await tab.locator('.ct-rx').waitFor();
@@ -313,6 +328,25 @@ for (const colorScheme of ['light', 'dark'] as const)
         }
         must(pages.at(-1)!.text.includes(bare(app('results.printFoot', { address: new URL(site).host }))), 'It doesn’t end with the site’s address');
       }, { tests: history(count), viewport: DESKTOP, colorScheme }); // prettier-ignore
+
+check('Printing every one of twelve results, and My results with all ten fields: the counselor band is on the same page as Talk it over', '/my-results/test-1', async (tab, { site }) => {
+  const prints = async (what: string, most: number) => {
+    await tab.evaluate(() => document.fonts.ready.then(() => document.querySelector('[data-sample-content]')?.remove()));
+    const pages = readPdf(await tab.pdf({ preferCSSPageSize: true, printBackground: true })).map((p) => p.text);
+    const [talk, band] = ['results.talkTitle', 'results.handout'].map((id) => pages.findIndex((p) => p.includes(bare(app(id)))));
+    must(talk >= 0 && talk === band && band === pages.length - 1, `${what}: Talk it over is on page ${talk + 1}, and the band on page ${band + 1} of ${pages.length}`);
+    must(pages.length <= most, `${what} takes ${pages.length} pages`);
+  };
+  for (const { number } of history(12)) {
+    await tab.goto(`${site}/my-results/test-${number}`, { waitUntil: 'networkidle' });
+    await tab.locator('.ct-rx').waitFor();
+    await prints(`Test ${number}`, 3);
+  }
+  await tab.goto(`${site}/my-results`, { waitUntil: 'networkidle' });
+  await prints('My results with five fields', 3);
+  await tab.locator('.ct-heat .ct-linkbtn').click();
+  await prints('My results with ten fields', 4);
+}, { tests: history(12) }); // prettier-ignore
 
 // ---------- The private state pages ----------
 // The same check as in states.ts, on a slow computer: each state has to show what it should before it says it's ready

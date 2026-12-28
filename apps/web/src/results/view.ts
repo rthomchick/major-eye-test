@@ -143,6 +143,7 @@ export function combinedView(asked: Asked) {
   const perTest = newest.map((t) => new Map(rules.fieldList(t.rounds).map((f) => [f.field, { picked: f.picks, shown: f.showings }])));
   const [field, both] = rules.standoutFields(all).map((f) => names.fields[f]);
   const kept = rules.combinedSummary(each);
+  const keptNames = kept.majors.map((id) => major(id).nameInSentence);
   const [first, last] = [on(tests[0]), on(tests.at(-1)!)];
   const sameYear = first.getFullYear() === last.getFullYear();
 
@@ -150,10 +151,10 @@ export function combinedView(asked: Asked) {
     meta: [`${mine('tests', { number })}, ${app('results.picks', { number: all.length })}`, mine('dates', { first: (sameYear ? day : dayAndYear).format(first), last: dayAndYear.format(last) })],
     pointTo: mine('pointTo'),
     headline: headline(code.letters, names.types),
-    // With no major picked twice in any test, the page model has no sentence about majors
+    // With no major picked twice in all the tests, the sentence about majors is the same one Test result uses
     summary: [
       both ? mine('twoFields', { number, fields: `${field}; ${both}` }) : field && mine('oneField', { number, field }),
-      kept.twice && cameBack(kept.majors.map((id) => major(id).nameInSentence)),
+      kept.twice ? cameBack(keptNames) : say('pickedOnce', { majors: listOf(keptNames) }),
     ].filter(Boolean).join(' '), // prettier-ignore
     codeIntro: mine(code.letters.length === 3 ? 'codeThree' : 'codeFewer'),
     letters: letters(code, names.types).map((l, i) => ({ ...l, detail: mine('topThree', { count: stable[i].tests, number }), stable: stable[i].stable })),

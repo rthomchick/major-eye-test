@@ -13,10 +13,10 @@ import { mine } from './words.ts';
 
 const ASKS_FOR = 3500; // ms, between the two presses on Delete all my tests
 
-/** The browser looks for the “#combined” in an address before the card is there, so this goes to it. A page that's gone back to keeps its place. */
+/** The browser looks for the “#combined” in an address before the card is there, so this goes to it: on arriving, after a reload and after Back.
+ * If the browser has already put the student back where they were, that place stays. */
 const goToCombined = (card: HTMLElement | null) => {
-  const [arrived] = performance.getEntriesByType('navigation') as PerformanceNavigationTiming[];
-  if (card && window.location.hash === `#${card.id}` && arrived?.type === 'navigate') card.scrollIntoView({ behavior: 'instant' });
+  if (card && window.location.hash === `#${card.id}` && !window.scrollY) card.scrollIntoView({ behavior: 'instant' });
 };
 
 export default function MyResults({ names }: { names: Names }) {
