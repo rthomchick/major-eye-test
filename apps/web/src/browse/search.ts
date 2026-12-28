@@ -21,13 +21,15 @@ const IRREGULAR: Record<string, string> = {
   mice: "mouse",
   geese: "goose",
   news: "news",
+  fungi: "fungus",
+  bacteria: "bacterium",
 };
 
-/** What a word could be if it's a plural. Some aren't words, such as “buse” from “buses”, but those match nothing. */
+/** What a word could be if it's a plural. Some aren't words, such as “buse” from “buses” and “campu” from “campus”, but those match nothing. */
 function singulars(word: string): string[] {
   if (IRREGULAR[word]) return [IRREGULAR[word]];
   if (/men$/.test(word)) return [word.replace(/men$/, "man")];
-  if (word.length < 3 || !/[^sui]s$/.test(word)) return []; // not “business”, “campus” or “analysis”
+  if (word.length < 3 || !/[^s]s$/.test(word)) return []; // not “business”
   return [
     word.slice(0, -1),
     ...(/ies$/.test(word) ? [word.slice(0, -3) + "y"] : []),

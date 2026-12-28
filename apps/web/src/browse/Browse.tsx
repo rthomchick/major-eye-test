@@ -27,6 +27,18 @@ import { say } from "./words.ts";
 const PAUSE = 700; // ms without typing before a screen reader hears the result
 const SETTLE = 150; // ms after typing or scrolling before the place is kept
 const SEARCH = "browse-search";
+/** Shows the page if BrowsePage.astro was hiding it. Scrolling stays instant until the browser has stopped placing the page itself, which it can do until the page has loaded. */
+const settle = () => {
+  const page = document.documentElement;
+  if (!page.dataset.browse) return;
+  page.dataset.browse = "arriving";
+  const done = () =>
+    requestAnimationFrame(() =>
+      requestAnimationFrame(() => delete page.dataset.browse),
+    );
+  if (document.readyState === "complete") done();
+  else window.addEventListener("load", done, { once: true });
+};
 // Runs before the page can be pressed, so it can't undo a press. The server only draws, and React warns if it's asked for one there.
 const useBeforePresses =
   typeof window === "undefined" ? useEffect : useLayoutEffect;
@@ -101,7 +113,7 @@ export default function Browse({ fields, photos, staged }: Props) {
   // Once it knows whether there are saved tests, nothing above the fields changes height any more, so now it can go to the right place
   useBeforePresses(() => {
     if (!tests) return;
-    delete document.documentElement.dataset.browse; // BrowsePage.astro hides the page until it's back as it was
+    settle();
     const to = arrival.current;
     arrival.current = undefined;
     if (!to) return;
@@ -153,6 +165,7 @@ export default function Browse({ fields, photos, staged }: Props) {
   const type = (text: string) => {
     setSearch(text);
     setFolded([]); // every field with matches starts open
+    setMenuOpen(false); // its list is changing. And if it was pressed when nothing matched, it mustn't open now.
   };
   const goTo = (id: string) => {
     if (now.current.search.trim()) setFolded((list) => without(list, id));
@@ -181,7 +194,8 @@ export default function Browse({ fields, photos, staged }: Props) {
       : total
         ? say("found", { number: total })
         : say("noMatch", { search: search.trim() });
-    if (!says) return setSpoken("");
+    setSpoken(""); // so the next search is heard even when it finds as many as the last one
+    if (!says) return;
     const timer = setTimeout(() => setSpoken(says), PAUSE);
     return () => clearTimeout(timer);
   }, [search]);

@@ -28,6 +28,17 @@ const underHeader = async (tab: Page, id: string) => {
   must(top >= header && top <= header + 20, `${id} is at ${top.toFixed(0)}, and the header ends at ${header.toFixed(0)}`);
 };
 
+// Most students have ordinary motion, where the page glides to places. The checks run with reduced motion unless they ask for this.
+const MOTIONS = ['reduce', 'no-preference'] as const;
+/** Waits until the page has stopped moving */
+const still = async (tab: Page) => {
+  for (let last = -1, same = 0; same < 4; await tab.waitForTimeout(100)) {
+    const y = await tab.evaluate(() => scrollY);
+    same = y === last ? same + 1 : 0;
+    last = y;
+  }
+};
+
 loadsQuietly(ADDRESS);
 worksByKeyboard(ADDRESS);
 fitsLargeText(ADDRESS);
@@ -100,6 +111,22 @@ check('Browse majors, searching: it’s read aloud once typing pauses', ADDRESS,
   await frames(tab);
   must((await heard()) === '', 'It still has the last search');
 });
+check('Browse majors, searching: a new search is read aloud even when it finds as many majors as the last one', ADDRESS, async (tab) => {
+  const [first, second] = ['forest', 'ocean'].map((s) => matching(s).reduce((sum, g) => sum + g.majors.length, 0));
+  must(first === second && first > 1, `This check needs two searches with as many matches: they have ${first} and ${second}`);
+  const says = say('found', { number: first });
+  await box(tab).pressSequentially('forest');
+  await tab.getByRole('status').getByText(says, { exact: true }).waitFor({ timeout: 3000 });
+  await tab.locator('.browse-find [role=status]').evaluate((e) => {
+    const heard: string[] = ((window as any).heard = []);
+    new MutationObserver(() => heard.push(e.textContent!)).observe(e, { childList: true, subtree: true, characterData: true });
+  });
+  await box(tab).selectText();
+  await box(tab).pressSequentially('ocean');
+  await tab.waitForTimeout(1200);
+  const heard: string[] = await tab.evaluate(() => (window as any).heard);
+  must(same(heard, ['', says]), `After the second search, a screen reader is given ${JSON.stringify(heard)}`);
+});
 check('Browse majors, no matches: it says so, no field shows, and the field menu has nothing to open', ADDRESS, async (tab) => {
   await box(tab).fill(' quidditch ');
   must((await text(tab, '.browse-none')) === say('noMatch', { search: 'quidditch' }), `It says “${await text(tab, '.browse-none')}”`);
@@ -125,6 +152,31 @@ check('Browse majors: what’s typed before the page is ready still counts', ADD
 }, { before: (tab) => tab.addInitScript(() => document.addEventListener('DOMContentLoaded', () => (document.querySelector<HTMLInputElement>('#browse-search')!.value = 'animals'))) }); // prettier-ignore
 
 // ---------- Jump to a field ----------
+for (const how of ['mouse', 'keyboard'] as const)
+  check(`Browse majors, field menu by ${how}: it never opens or stays open by itself while the student types`, ADDRESS, async (tab) => {
+    const press = async () => {
+      if (how === 'mouse') return menu(tab).click();
+      await tab.keyboard.press('Tab');
+      await tab.keyboard.press('Enter');
+    };
+    const typeNew = async (words: string) => {
+      if (how === 'mouse') await box(tab).click();
+      else await tab.keyboard.press('Shift+Tab');
+      await box(tab).selectText();
+      await tab.keyboard.type(words);
+      await frames(tab);
+    };
+    await box(tab).click();
+    await tab.keyboard.type('quidditch');
+    await press();
+    must(!(await tab.getByRole('listbox').count()), 'It opened an empty list');
+    await typeNew('music');
+    must((await listed(tab)).length > 0 && !(await tab.getByRole('listbox').count()), 'It opened by itself');
+    await press();
+    must((await tab.getByRole('option').count()) === matching('music').length, 'It doesn’t open when it’s pressed');
+    await typeNew('animals');
+    must(!(await tab.getByRole('listbox').count()), 'It’s still open over the results');
+  });
 check('Browse majors, field menu: every field with its count, and one goes there and opens', ADDRESS, async (tab) => {
   await menu(tab).click();
   must(same(await tab.getByRole('option').allInnerTexts(), all.map((g) => `${g.name}\n${g.majors.length}`)), 'The list is wrong');
@@ -157,22 +209,32 @@ check('Browse majors, field menu while searching: only fields with matches, with
   must((await shownIn(tab, 'HLTH')) === 9, 'Going to its matches also opened the whole field');
 });
 for (const [screen, viewport] of [['desktop', { width: 1280, height: 800 }], ['phone', PHONE]] as const)
-  for (const tests of [0, 12]) {
-    check(`Browse majors, #field-ENG, ${screen}, ${tests} tests: that field is open, right under the header`, `${ADDRESS}#field-ENG`, async (tab) => {
-      await frames(tab);
-      await underHeader(tab, 'ENG');
-      must((await shownIn(tab, 'ENG')) === field('ENG').majors.length, 'It isn’t open');
-      must((await listed(tab)).filter((g) => g.majors > 9).length === 1, 'Another field is open too');
-    }, { viewport, tests: tests ? history(tests) : undefined }); // prettier-ignore
-  }
-check('Browse majors: the field in a major’s breadcrumb opens that field', '/majors/geology', async (tab) => {
-  await tab.locator('[data-crumb]').getByRole('link', { name: field('SCI').name }).click();
-  await tab.waitForURL('**/majors#field-SCI');
-  await ready(tab);
+  for (const tests of [0, 12])
+    for (const [id, reducedMotion] of [['ENG', 'reduce'], ['ENG', 'no-preference'], ['AGR', 'no-preference']] as const)
+      check(`Browse majors, #field-${id}, ${screen}, ${tests} tests, motion ${reducedMotion}: that field is open, right under the header`, `${ADDRESS}#field-${id}`, async (tab) => {
+        await still(tab);
+        await underHeader(tab, id);
+        must((await shownIn(tab, id)) === field(id).majors.length, 'It isn’t open');
+        must((await listed(tab)).filter((g) => g.majors > 9).length === 1, 'Another field is open too');
+      }, { viewport, reducedMotion, tests: tests ? history(tests) : undefined }); // prettier-ignore
+for (const reducedMotion of MOTIONS)
+  check(`Browse majors, motion ${reducedMotion}: the field in a major’s breadcrumb opens that field`, '/majors/geology', async (tab) => {
+    await tab.locator('[data-crumb]').getByRole('link', { name: field('SCI').name }).click();
+    await tab.waitForURL('**/majors#field-SCI');
+    await ready(tab);
+    await still(tab);
+    await underHeader(tab, 'SCI');
+    must((await shownIn(tab, 'SCI')) === field('SCI').majors.length, 'It isn’t open');
+  }, { reducedMotion, tests: history(12) }); // prettier-ignore
+check('Browse majors: once it has arrived, going to a field from the menu glides there', ADDRESS, async (tab) => {
+  await still(tab);
+  await menu(tab).click();
+  await tab.getByRole('option', { name: field('AGR').name }).click();
   await frames(tab);
-  await underHeader(tab, 'SCI');
-  must((await shownIn(tab, 'SCI')) === field('SCI').majors.length, 'It isn’t open');
-});
+  must((await topOf(tab, '#field-AGR')) > 800, 'It was there at once');
+  await still(tab);
+  await underHeader(tab, 'AGR');
+}, { reducedMotion: 'no-preference' }); // prettier-ignore
 for (const wrong of ['#field-ABC', '#field-', '#x'])
   check(`Browse majors, a wrong field in the address (${wrong}): it opens at the top, as usual`, `${ADDRESS}${wrong}`, async (tab) => {
     must((await tab.evaluate(() => scrollY)) === 0, 'It moved');
@@ -220,25 +282,28 @@ check('Browse majors, Recent picks: the arrows go both ways and stop at the ends
 const goodBack = async (tab: Page) => {
   await tab.goBack({ waitUntil: 'networkidle' });
   await ready(tab);
-  await frames(tab);
+  await still(tab);
   must(await tab.locator('main.browse').evaluate((m) => m.checkVisibility({ visibilityProperty: true })), 'The page is still hidden');
 };
 for (const [screen, viewport] of [['desktop', { width: 1280, height: 800 }], ['phone', PHONE]] as const) {
-  check(`Back from a major, ${screen}: the opened fields and the place on the page are back`, ADDRESS, async (tab) => {
+  for (const reducedMotion of MOTIONS) check(`Back from a major, ${screen}, motion ${reducedMotion}: the opened fields and the place on the page are back, twice`, ADDRESS, async (tab) => {
     for (const id of ['SCI', 'EDU']) await (screen === 'phone' ? row(tab, id) : more(tab, id)).click();
     const last = tab.locator(`#field-EDU a[href="${field('EDU').majors.at(-1)!.href}"]`);
     await last.scrollIntoViewIfNeeded();
     await frames(tab);
     const [y, list] = [await tab.evaluate(() => scrollY), await listed(tab)];
     must(y > 1000, 'It isn’t far enough down to tell');
-    await last.click();
-    await tab.waitForURL('**/majors/*');
-    must(!tab.url().includes('?') && !tab.url().includes('#'), `The major’s address is ${tab.url()}`);
-    await goodBack(tab);
-    must(pathOf(tab) === ADDRESS, `The address is ${pathOf(tab)}`);
-    must(same(await listed(tab), list), 'The fields aren’t as they were');
-    must(near(await tab.evaluate(() => scrollY), y, 2), `It’s ${await tab.evaluate(() => scrollY)}px down, not ${y}`);
-  }, { viewport, tests: history(12) }); // prettier-ignore
+    for (const time of ['first', 'second']) {
+      await last.click();
+      await tab.waitForURL('**/majors/*');
+      must(!tab.url().includes('?') && !tab.url().includes('#'), `The major’s address is ${tab.url()}`);
+      await goodBack(tab);
+      must(pathOf(tab) === ADDRESS, `The address is ${pathOf(tab)}`);
+      must(same(await listed(tab), list), 'The fields aren’t as they were');
+      const now = await tab.evaluate(() => ({ y: scrollY, kept: window.history.state.browse.y as number }));
+      must(near(now.y, y, 1) && near(now.kept, y, 1), `The ${time} time, it’s ${now.y}px down and keeps ${now.kept}, not ${y}`);
+    }
+  }, { viewport, reducedMotion, tests: history(12) }); // prettier-ignore
   check(`Back from a major, ${screen}: the search is back, for this tab only, and it’s never sent`, ADDRESS, async (tab, { requests, site }) => {
     await box(tab).fill('animals');
     const list = await listed(tab);

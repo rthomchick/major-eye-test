@@ -12,6 +12,8 @@
 /* Until the page knows whether there are saved tests. With JavaScript off it never will, and the promo shows. */
 .browse-unsure { visibility: hidden; }
 @media (scripting: none) { .browse-unsure { visibility: visible; } }
+/* Until the page is where it should be, no gliding. See BrowsePage.astro. */
+[data-browse]:root { scroll-behavior: auto; }
 /* Until Back has brought everything back. See BrowsePage.astro. */
 [data-browse='waiting'] .browse { visibility: hidden; }
 

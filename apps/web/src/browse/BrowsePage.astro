@@ -36,9 +36,12 @@ const photos = Object.fromEntries(
   <Fragment slot="head">
     <slot name="head" />
     <script is:inline>
+      // Until the page has arrived, it scrolls at once and never glides: a glide to a field, or to the place Back brings back, would end somewhere
+      // else once the parts above have changed. Browse.tsx ends this.
       // Back from a major: the page waits, unseen, until its search, opened fields and place are back. See place.ts. A link to the page that's
       // already open can keep its history entry, so then the place is dropped, because a link starts fresh.
       (function () {
+        document.documentElement.dataset.browse = 'arriving';
         if (!history.state || !history.state.browse) return;
         var arrived = performance.getEntriesByType('navigation')[0];
         if (arrived && arrived.type === 'navigate') history.replaceState(Object.assign({}, history.state, { browse: undefined }), '');

@@ -43,10 +43,10 @@ same('not the middle of a word', [hit('ology', 'geology'), hit('mart', 'smart')]
 same('capital letters, accents and spaces around it don’t matter', [hit('ROCKS', 'rocks'), hit('  rocks  ', 'Rocks'), hit('cafe', 'Café'), hit('café', 'cafe')], [true, true, true, true]);
 same('every word has to match', [hit('rocks water', 'Study rocks and water'), hit('rocks fire', 'Study rocks and water')], [true, false]);
 same('in any order, and in different places', [hit('water rocks', 'Study rocks and water'), finds('crafts rocks geology', made('Geology', 'Study rocks'))], [true, ['Geology']]);
-const PAIRS = [['animal', 'animals'], ['study', 'studies'], ['city', 'cities'], ['class', 'classes'], ['box', 'boxes'], ['virus', 'viruses'], ['crisis', 'crises'], ['child', 'children'], ['woman', 'women'], ['person', 'people'], ['tooth', 'teeth'], ['wolf', 'wolves'], ['life', 'lives'], ['movie', 'movies'], ['horse', 'horses'], ['hero', 'heroes'], ['ad', 'ads']];
+const PAIRS = [['animal', 'animals'], ['study', 'studies'], ['city', 'cities'], ['class', 'classes'], ['box', 'boxes'], ['virus', 'viruses'], ['crisis', 'crises'], ['child', 'children'], ['woman', 'women'], ['person', 'people'], ['tooth', 'teeth'], ['wolf', 'wolves'], ['life', 'lives'], ['movie', 'movies'], ['horse', 'horses'], ['hero', 'heroes'], ['ad', 'ads'], ['menu', 'menus'], ['taxi', 'taxis'], ['fungus', 'fungi'], ['bacterium', 'bacteria']];
 same('one and many are the same, both ways', PAIRS.filter(([one, many]) => !hit(one, `the ${many} here`) || !hit(many, `the ${one} here`)), []);
 same('many still has to be the whole word', [hit('farms', 'farming'), hit('animals', 'animated')], [false, false]);
-same('words that only look like many aren’t shortened', [hit('news', 'new things'), hit('business', 'busines'), hit('physics', 'physicians'), hit('campus', 'campu')], [false, false, false, false]);
+same('words that only look like many aren’t shortened', [hit('news', 'new things'), hit('business', 'busines'), hit('physics', 'physicians')], [false, false, false]);
 same('“&” and “and” are the same', [hit('food & farms', 'food and farms'), hit('food and farms', 'food & farms'), finds('arts and crafts', made('Geology')), finds('arts & crafts', made('Geology'))], [true, true, ['Geology'], ['Geology']]);
 same('punctuation doesn’t matter', [hit('pre-med', 'a pre-med path'), hit('women’s', "women's health"), hit("women's", 'women’s health'), hit('womens', 'women’s health'), hit('earth', 'Earth’s story'), hit('(ux)', 'Experience (UX)')], Array(6).fill(true));
 same('a search with no word in it finds nothing', [hit('?!', 'rocks'), find(all, '…').searching], [false, true]);
@@ -57,6 +57,9 @@ same('only fields with matches are left, in order', find(all, 'animals').groups.
 const ids = (search) => find(all, search).groups.flatMap((g) => g.majors.map((m) => m.id)).sort();
 const byHand = (test) => real.filter(test).map((m) => m.id).sort();
 same('“animals” finds exactly the majors with “animal” or “animals” in them', [ids('animals'), ids('animals').length > 3], [byHand((m) => /\banimals?\b/i.test(`${m.name} ${m.longerDescription}`)), true]);
+same('“menus” finds what “menu” does, and “fungus” what “fungi” does', [ids('menus'), ids('menu').length > 0, ids('fungus').length > 0], [ids('menu'), true, true]);
+const endsLikeMany = [...new Set(real.flatMap((m) => wordsIn(`${m.name} ${m.longerDescription}`)))].filter((w) => /[iu]s$/.test(w));
+same('a word like “campus” or “crisis” finds only majors with that word in them', [endsLikeMany.length > 3, endsLikeMany.filter((w) => ids(w).join() !== byHand((m) => wordsIn(`${m.name} ${m.longerDescription} ${fields.find((f) => f.id === m.field).name}`).some((x) => x.startsWith(w) || (w === 'crisis' && x === 'crises'))).join())], [true, []]);
 same('a field’s whole name finds all of it', fields.every((f) => real.filter((m) => m.field === f.id).every((m) => ids(f.name).includes(m.id))), true);
 same('“&” in a field’s name can be typed as “and”', fields.every((f) => ids(f.name).join() === ids(f.name.replace('&', 'and')).join()), true);
 same('every major’s own name finds it', real.filter((m) => !ids(m.name).includes(m.id)).map((m) => m.id), []);
