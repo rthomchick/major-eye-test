@@ -50,6 +50,14 @@ check('Browse majors: Show all opens that field only, for good, and the keyboard
   const at = await tab.evaluate(() => document.activeElement!.getAttribute('href'));
   must(at === field('SCI').majors[9].href, `The keyboard is at ${at}`);
 });
+check('Browse majors: Show all by mouse leaves no outline behind, and the page doesn’t move', ADDRESS, async (tab) => {
+  await more(tab, 'SCI').scrollIntoViewIfNeeded();
+  const y = await tab.evaluate(() => scrollY);
+  await more(tab, 'SCI').click();
+  await frames(tab);
+  must(!(await tab.locator('main :focus-visible').count()), 'Something has an outline');
+  must((await tab.evaluate(() => scrollY)) === y, 'The page moved');
+});
 check('Browse majors, phone: every field starts folded, and pressing its name opens and closes it', ADDRESS, async (tab) => {
   must((await listed(tab)).every((g) => g.majors === 0), 'A field starts open');
   must(!(await menu(tab).isVisible()), 'The field menu shows');

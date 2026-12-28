@@ -287,8 +287,10 @@ export default function Browse({ fields, photos, staged }: Props) {
               else setOpened((list) => without(list, id));
             }}
             onMore={() => {
+              // The keyboard was on Show all, which is about to go. After a tap or a click in some browsers, it wasn't.
+              if (document.activeElement?.matches(".ct-fieldgroup__more"))
+                setNext({ shown: id });
               open(id);
-              setNext({ shown: id });
             }}
           />
         ))}
