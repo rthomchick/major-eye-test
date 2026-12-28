@@ -69,9 +69,9 @@ Get a picture's address from `virtual:photo-files`, by its Unsplash ID.
 
 - **Print a summary** marks the page with `data-print="summary"`, then opens the print window. `src/major/print-summary.ts` does that, `Summary.astro` has the content, and `src/styles/summary.css` has the look.
 - The browser's own Print never sets that mark, so it prints the full page.
-- It aims for one page. If it runs over, each list drops its third line. If it still runs over, it goes on to a second page.
+- It aims for one page. If it runs over, each list drops its third line. If it still runs over, the third lines come back and it goes on to a second page.
 - Each part marked `data-whole` stays on one page. Mark any part you add. The sources and address stay with the last section.
-- `scripts/check-print.ts` lists each guide that takes two pages, and fails at three. Then ask Richard what to cut. Never make the text smaller than 11 point.
+- `scripts/check-print.ts` lists each guide that takes two pages, and fails at three. Then ask Richard what to cut. Three made-up long guides in `src/dev/states/major.ts` test one, two and three pages. Never make the text smaller than 11 point.
 - The address at the bottom is the one the page is open at, so it needs no setting.
 - To save the PDFs, run `node scripts/check-print.ts --save <folder>` after a build.
 

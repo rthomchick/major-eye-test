@@ -260,6 +260,7 @@ Growth is a whole percent everywhere on the page.
 | --- | --- | --- |
 | **printJob** | Job | New |
 | **printGrowth** | Growth by {year} | New |
+| **printHourly** | {pay} an hour | New |
 | **printSources** | Job figures come from {jobs}. College figures come from {colleges}. | New |
 | **printFoot** | Checked {date}. Full guide and all sources: {address} | New |
 
@@ -355,7 +356,7 @@ All links open in the same tab. Header, breadcrumb and feedback links are on pag
 
 ## 9. Print
 
-**The Print button** prints a summary, in this order. “Typical pay” in its table is `salary.keyMedian`.
+**The Print button** prints a summary, in this order. “Typical pay” in its table is `salary.keyMedian`. Hourly pay uses `printHourly`.
 
 1. Name, tagline and banner figures
 2. Overview
@@ -365,7 +366,7 @@ All links open in the same tab. Header, breadcrumb and feedback links are on pag
 6. How you get in, where to check, and what to do on the chosen route
 7. Sources line, checked date and address
 
-It leaves out the student’s interest code, so it’s safe to hand to anyone. It’s on US Letter paper, black on white, in the style of the printed Test result, with text no smaller than 11 point. If it runs over, show two “love it” and two “think twice” lines. If it still runs over, it continues on a second page, with sections kept whole.
+It leaves out the student’s interest code, so it’s safe to hand to anyone. It’s on US Letter paper, black on white, in the style of the printed Test result, with text no smaller than 11 point. If it runs over, show two “love it” and two “think twice” lines. If it still runs over, show all three of each and continue on a second page, with sections kept whole.
 
 **The browser’s own Print** prints the full page, without the pinned bars. Pages under construction have no Print button.
 

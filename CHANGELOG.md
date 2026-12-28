@@ -66,6 +66,8 @@ What changed in Major Eye Test, newest first.
 
 ### Fixed
 
+- A printed summary that needs a second page anyway keeps all three “love it” and all three “think twice” lines. Two of each is only for when that makes it fit on one page.
+- The printed table of jobs shows hourly pay as “$24.00 an hour”, not “$24.00 typical hourly pay”.
 - “5 in a row” shows only when a major really wins its fifth in a row. It no longer shows when a playoff starts, after Undo, or when a major on 4 wins loses. (Carotte)
 - On phones, the edge of the lens no longer trims the corners of the gold “5 in a row” badge at the sizes we check. The Lenses check now follows the badge through its animation at six sizes. (Carotte)
 - On small laptops, no major's description is cut off, and no long name runs into the edge of the lens. (Carotte)

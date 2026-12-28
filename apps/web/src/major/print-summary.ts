@@ -15,15 +15,19 @@ export function printSummary() {
   for (const part of summary.querySelectorAll<HTMLElement>('[data-route]')) part.hidden = part.dataset.route !== route;
   summary.querySelector('[data-address]')!.textContent = location.host + location.pathname;
 
-  // Measured where nobody sees it. If it runs over, each list drops its third line. If that isn't enough, it goes on to a second page.
+  // Measured where nobody sees it. If it runs over, each list drops its third line. If that isn't enough to fit it on one
+  // page, the third lines come back and it goes on to a second.
   summary.classList.remove('is-short');
   summary.style.cssText = `display: block; visibility: hidden; position: absolute; inset: 0 auto auto 0; width: ${WIDTH}`;
   // Only the sample site has a bar above the header. It prints, with 10px under it.
   const above = document.querySelector('[data-header]')?.previousElementSibling as HTMLElement | null;
   const bar = above ? above.offsetHeight + 10 : 0;
-  const over = summary.offsetHeight + bar > ROOM;
+  const over = () => summary.offsetHeight + bar > ROOM;
+  if (over()) {
+    summary.classList.add('is-short');
+    if (over()) summary.classList.remove('is-short');
+  }
   summary.style.cssText = '';
-  summary.classList.toggle('is-short', over);
 
   root.dataset.print = 'summary';
   // Phones carry on while the print window is open, so this waits until it closes

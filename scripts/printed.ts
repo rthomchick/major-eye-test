@@ -39,13 +39,14 @@ export function readPdf(pdf: Buffer): { size: string; text: string }[] {
   });
 }
 
-/** What the summary should have, as text: each part that stays whole, the sources and address, and all of it */
-export type Wanted = { whole: string[]; foot: string; all: string };
+/** What the summary should have, as text: each part that stays whole, the sources and address, and all of it. `short` if its lists dropped their third lines. */
+export type Wanted = { whole: string[]; foot: string; all: string; short: boolean };
 
 /** What's wrong with a printed summary, as sentences. One page or two is fine. */
-export function problemsWith(pages: { size: string; text: string }[], { whole, foot, all }: Wanted): string[] {
+export function problemsWith(pages: { size: string; text: string }[], { whole, foot, all, short }: Wanted): string[] {
   const wrong: string[] = [];
-  if (pages.length > 2) wrong.push(`The printed summary takes two pages at most. It takes ${pages.length}, even with two lines in each list, so ask Richard what to cut`);
+  if (pages.length > 2) wrong.push(`The printed summary takes two pages at most. It takes ${pages.length}, so ask Richard what to cut`);
+  if (pages.length > 1 && short) wrong.push('A summary on more than one page has all three lines in each list. This one has two');
   for (const size of new Set(pages.map((p) => p.size))) if (size !== '0 0 612 792') wrong.push(`The printed summary is US Letter. A page is ${size}`);
   const printed = pages.map((p) => p.text);
   for (const part of whole.map(bare)) {
