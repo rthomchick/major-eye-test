@@ -1,0 +1,27 @@
+/* The Test page. Only the space between parts and the question's type; the lenses and buttons get their look from Carotte. */
+html:root { --header-full: 0px; } /* no header */
+.test { padding-bottom: 62px; }
+.test-question { margin: 24px 0 0; font: 700 2.75rem/1.18 var(--font-display); text-align: center; text-wrap: balance; }
+.test-play .ct-gamenote { margin-top: 6px; }
+.test-controls { display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: 12px; margin-top: 28px; }
+.test-keys { margin: 14px 0 0; color: var(--text-muted); font-size: .92rem; text-align: center; }
+.test-message { max-width: 620px; margin-inline: auto; padding-top: 58px; }
+.test-message > :last-child { margin-top: 24px; }
+/* The server draws a test, so nothing moves when the student's own one starts. Until then, its majors and controls can't be seen or pressed. */
+.test-play:not([data-ready]) :is(.ct-gamehead__countwrap, .ct-lens, .ct-gamenote, .test-controls) { visibility: hidden; }
+
+@media (max-width: 600px) {
+  .test { padding-bottom: 48px; }
+  .test-question { margin-top: 14px; font-size: 1.75rem; line-height: 1.12; }
+  .test-controls { gap: 8px; margin-top: 16px; }
+  .test-controls .ct-btn { padding-inline: 14px; } /* so all three fit on one row */
+  .test-message { padding-top: 24px; }
+}
+/* No keyboard to speak of */
+@media (max-width: 600px), (hover: none) { .test-keys { display: none; } }
+/* A phone with its text at 200% is about 195px wide. The lenses never go under 170px, so they use the page's side margins too, and
+   only the phoropter's dark edge goes past the screen. */
+@media (max-width: 240px) {
+  .test { overflow-x: clip; }
+  .test .ct-phoropter { margin-inline: calc(50% - 101px); } /* half of 170px and its 16px edges */
+}

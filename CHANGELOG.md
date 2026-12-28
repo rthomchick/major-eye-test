@@ -48,6 +48,11 @@ What changed in Major Eye Test, newest first.
 - A check of the test's lenses: all 290 majors fit at five screen sizes, “5 in a row” shows only after a real fifth win, and a note on a phone makes the lenses smaller. It uses a new private page, `/dev/lenses`.
 - Home, at `/`: the eye chart, the setup card with its options, and Start. A counselor's link sets up the test for one visit and never replaces the student's own setup. A tester link saves its code and shows nothing.
 - Home's check: its links, messages, blocked saving, keyboard, and every width from 360 to 1366px. Each page's behavior checks now have their own file in `scripts/behavior/`.
+- The Test page, at `/test`: one round at a time, by mouse, touch or keyboard, with Undo, Cancel and the playoff. A finished test is saved in the browser and opens its result.
+- A pause for the test, which stops its keys and the clock that times each pick. It starts when the student goes to another tab or app, and the feedback sheet will use it too.
+- A temporary scoring check at `/my-results/test-<number>`, on the sample site only, until Test result is built. The live build's check refuses it.
+- Test's check: whole tests by mouse and by keyboard, three in a row with a playoff, and each saved result compared with the scoring module.
+- `docs-for-content.md`, with the college data and photo steps that were in `docs-for-builders.md`.
 
 ### Changed
 

@@ -80,7 +80,7 @@ export const worksByKeyboard = (page: string) => {
           const pinned = e.closest('[data-header], [data-crumb], [data-section-menu], .site-feedback');
           // What's drawn at its middle. If that's a pinned bar, the bar covers it.
           // Something taller than the room between the bars can't all show, so its start has to.
-          const room = document.querySelector('.site-feedback')!.getBoundingClientRect().top - Math.max(0, document.querySelector('[data-section-menu], [data-crumb], [data-header]')!.getBoundingClientRect().bottom);
+          const room = document.querySelector('.site-feedback')!.getBoundingClientRect().top - Math.max(0, document.querySelector('[data-section-menu], [data-crumb], [data-header]')?.getBoundingClientRect().bottom ?? 0);
           const over = document.elementFromPoint(box.left + Math.min(box.width / 2, 40), box.height > room ? box.top + 12 : box.top + box.height / 2);
           const covered = box.bottom < 0 || box.top > innerHeight || !!over?.closest('[data-header], [data-crumb], [data-section-menu], .site-feedback');
           const style = [own, e, e.firstElementChild].filter(Boolean).map((x) => getComputedStyle(x as Element));

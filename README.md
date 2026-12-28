@@ -48,7 +48,7 @@ GitHub runs the same command on every pull request and every push to `main`. On 
 | `npm start` | Serves the last live build |
 | `npm run start:samples` | Serves the last sample build |
 | `npm run majors` | Makes `data/majors.json` from `docs/major-descriptions.csv`. Run it after the sheet changes |
-| `npm run colleges` | Gets the government's college data, once a year. `docs-for-builders.md` says how |
+| `npm run colleges` | Gets the government's college data, once a year. `docs-for-content.md` says how |
 | `npm run photos -- --from <folder>` | Crops the photos in `data/photos.json` from originals kept outside the project |
 | `npm run simulate` | Has 6,000 made-up students take tests with the app's own rules, and compares the scores with the baseline in `docs/spec.md` |
 | `npm run types` | Checks the code for mistakes |

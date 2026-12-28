@@ -1,0 +1,9 @@
+---
+// Test: /test
+import { loadContent } from '../content.ts';
+import TestPage from '../test/TestPage.astro';
+
+export const prerender = true;
+---
+
+<TestPage content={await loadContent()} />

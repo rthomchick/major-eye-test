@@ -1,0 +1,36 @@
+---
+// The Test page: no header, one round at a time. What it shows and when: docs/page-models/test.md.
+import { app } from '../app-words.ts';
+import { InlineMessage } from '../carotte.js';
+import type { Content } from '../content.ts';
+import { linkPreview } from '../home/words.ts';
+import Site from '../layouts/Site.astro';
+import { student } from '../student.ts';
+import '../styles/test.css';
+import Game from './Game.tsx';
+import { say, tabTitle } from './words.ts';
+
+interface Props {
+  content: Content;
+  hidden?: boolean;
+  staged?: { seed: number; holdBadge?: boolean };
+}
+const { content, hidden, staged } = Astro.props;
+const fields = Object.fromEntries(
+  Object.values(content.fields as Record<string, any>)
+    .sort((a, b) => a.order - b.order)
+    .map(({ id, name }) => [id, name]),
+);
+const { rounds, fields: chosen, showDescriptions } = student().settings(); // nothing is saved here, so these are the defaults
+---
+
+<Site title={tabTitle} description={linkPreview.description} previewTitle={linkPreview.title} hidden={hidden} headerless>
+  <slot name="head" slot="head" />
+  <main class="ct-page test">
+    <div class="test-message only-without-scripts">
+      <h1 class="test-question">{say('question')}</h1>
+      <InlineMessage kind="info">{app('common.needsScripts')}</InlineMessage>
+    </div>
+    <Game client:load fields={fields} usual={{ rounds, fields: chosen, showDescriptions }} staged={staged} />
+  </main>
+</Site>
