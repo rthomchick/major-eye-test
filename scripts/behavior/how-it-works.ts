@@ -1,6 +1,6 @@
 // How it works: the address of each section and question, “On this page”, JavaScript off and printing
 import type { Page } from 'playwright';
-import { DESKTOP, J, PHONE, app, check, fitsLargeText, frames, loadsQuietly, must, near, scrollTo, text, wordsOf, worksByKeyboard } from './kit.ts';
+import { DESKTOP, J, PHONE, app, check, fitsLargeText, frames, loadsQuietly, must, near, ready, scrollTo, text, wordsOf, worksByKeyboard } from './kit.ts';
 
 const PAGE = '/how-it-works';
 const say = wordsOf('how-it-works');
@@ -87,6 +87,103 @@ check('How it works: Back from another page returns to where the student was, wi
   await frames(tab);
   const y = await tab.evaluate(() => scrollY);
   must(near(y, 700, 5), `It came back to ${y}, not 700`);
+  await marks(tab, 'what', 'Back on the page, near the top');
+});
+// Turning the wheel is how the page knows the student is scrolling by themselves
+const wheelTo = async (tab: Page, y: number) => {
+  await tab.mouse.move(200, 300);
+  await tab.mouse.wheel(0, y - (await tab.evaluate(() => scrollY)));
+  await tab.waitForFunction((y) => Math.abs(scrollY - y) < 3, y);
+};
+for (const [screen, viewport] of [['desktop', DESKTOP], ['a tall screen', TALL]] as const)
+  check(`How it works, ${screen}, reloaded: the student stays where they were, and “On this page” marks what they’re reading, not the address`, PAGE, async (tab, { site }) => {
+    for (const id of ['results', 'privacy', 'adults', FAQS[0].id]) {
+      await tab.goto('about:blank');
+      await tab.goto(`${site}${PAGE}#${id}`, { waitUntil: 'networkidle' });
+      const linked = SECTIONS.includes(id) ? id : 'faq';
+      await marks(tab, linked, `At #${id}`);
+      await tab.reload({ waitUntil: 'networkidle' });
+      await marks(tab, linked, `At #${id}, reloaded without scrolling`);
+      for (const y of [0, 900, 3900]) {
+        await wheelTo(tab, y);
+        await frames(tab);
+        const before = await marked(tab);
+        must(before.join() !== titleOf(linked), `${y}px is no test for #${id}, because it’s the same section`);
+        await tab.reload({ waitUntil: 'networkidle' });
+        await frames(tab);
+        const now = await tab.evaluate(() => scrollY);
+        must(near(now, y, 5), `Reloaded at #${id}, it went from ${y} to ${now}`);
+        must((await marked(tab)).join() === before.join(), `Reloaded at #${id}, ${y}px down, it marks “${await marked(tab)}”, not “${before}”`);
+      }
+    }
+  }, { viewport }); // prettier-ignore
+for (const reducedMotion of ['reduce', 'no-preference'] as const)
+  check(`How it works, scripts that arrive late, motion ${reducedMotion}: it doesn’t pull back a student who has started scrolling, and still opens the question`, PAGE, async (tab, { site }) => {
+    let arrive = () => {};
+    const late = async (id: string) => {
+      const wait = new Promise<void>((done) => (arrive = done));
+      await tab.unroute(/\.js/);
+      await tab.route(/\.js/, async (r) => (await wait, r.continue()));
+      await tab.goto('about:blank');
+      await tab.goto(`${site}${PAGE}#${id}`, { waitUntil: 'commit' });
+      await tab.waitForFunction((id) => {
+        const e = document.getElementById(id);
+        return document.readyState !== 'loading' && !!e && scrollY > 1000 && e.getBoundingClientRect().top < innerHeight - 100;
+      }, id); // prettier-ignore
+      await tab.waitForTimeout(700); // the browser may still be moving there
+    };
+    const started = async () => {
+      arrive();
+      await tab.waitForFunction(() => !document.querySelector('astro-island[ssr]'));
+      await tab.waitForLoadState('networkidle');
+      await tab.waitForTimeout(700);
+      return tab.evaluate(() => scrollY);
+    };
+    await late(FAQS.at(-1)!.id);
+    await wheelTo(tab, 2200);
+    must(near(await started(), 2200, 5), `It pulled them from 2200 to ${await tab.evaluate(() => scrollY)}`);
+    must((await open(tab)).join() === FAQS.at(-1)!.id, 'It didn’t open the question');
+    await marks(tab, 'results', 'After they scrolled to “Read your results”');
+    await late(FAQS.at(-1)!.id);
+    await tab.mouse.click(700, 300); // a press that scrolls nothing
+    await started();
+    await wentTo(tab, FAQS.at(-1)!.id);
+    const answer = await place(tab, `#${FAQS.at(-1)!.id} .ct-question__a p`);
+    must(answer.bottom <= answer.to, 'After a press that scrolled nothing, the answer is behind the feedback bar');
+    await marks(tab, 'faq', 'At the question');
+  }, { reducedMotion }); // prettier-ignore
+// The fonts can arrive just after the browser has gone to the address, and then the text above gets shorter. That's a matter of luck, so it takes several visits.
+for (const [screen, viewport] of [['desktop', DESKTOP], ['a tall screen', TALL], ['phone', PHONE]] as const)
+  check(`How it works, ${screen}, first visits: a section’s address ends up under the header, however the fonts arrive`, PAGE, async (first, { site }) => {
+    const visit = async () => {
+      const context = await first.context().browser()!.newContext({ viewport }); // nothing kept from before
+      const tab = await context.newPage();
+      await tab.goto(`${site}${PAGE}#adults`, { waitUntil: 'networkidle' });
+      await tab.evaluate(() => document.fonts.ready);
+      await tab.waitForTimeout(900); // the page glides there
+      await wentTo(tab, 'adults');
+      if (viewport !== PHONE) await marks(tab, 'adults', 'At #adults');
+      await context.close();
+    };
+    for (let i = 0; i < 4; i++) await Promise.all(Array.from({ length: 5 }, visit));
+  }, { viewport }); // prettier-ignore
+check('How it works, fonts that arrive late: a student who has started scrolling isn’t pulled back', PAGE, async (tab, { site }) => {
+  let arrive = () => {};
+  const wait = new Promise<void>((done) => (arrive = done));
+  await tab.goto('about:blank');
+  await (await tab.context().newCDPSession(tab)).send('Network.setCacheDisabled', { cacheDisabled: true });
+  await tab.route(/\.woff2/, async (r) => (await wait, r.continue()));
+  await tab.goto(`${site}${PAGE}#adults`, { waitUntil: 'commit' });
+  await tab.waitForFunction(() => scrollY > 1000);
+  await ready(tab);
+  await tab.waitForTimeout(300);
+  must((await tab.evaluate(() => document.fonts.status)) === 'loading', 'The fonts were already there');
+  await wheelTo(tab, 900);
+  arrive();
+  await tab.evaluate(() => document.fonts.ready);
+  await tab.waitForTimeout(300);
+  const y = await tab.evaluate(() => scrollY);
+  must(near(y, 900, 40), `It pulled them from 900 to ${y}`);
 });
 
 // ---------- The questions ----------

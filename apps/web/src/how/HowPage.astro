@@ -28,7 +28,17 @@ const { sections, faqs, contents } = howView(how, majors, pictures, say('faqs'))
 ---
 
 <Site title={tabTitle} description={linkPreview.description} previewTitle={linkPreview.title} hidden={hidden} current="help">
-  <slot name="head" slot="head" />
+  <Fragment slot="head">
+    <slot name="head" />
+    <script is:inline>
+      // On a slow connection, the student may scroll before the page's scripts arrive. This notes it, so how/arrive.ts doesn't pull them back.
+      (function () {
+        var note = () => (document.documentElement.dataset.scrolled = '');
+        var watch = () => addEventListener('scroll', note, { once: true });
+        for (var way of ['wheel', 'touchmove', 'keydown', 'pointerdown']) addEventListener(way, watch, { once: true, passive: true });
+      })();
+    </script>
+  </Fragment>
   <main class="ct-page how">
     <div class="how-intro">
       <h1 class="ct-type-page-title">{say('title')}</h1>

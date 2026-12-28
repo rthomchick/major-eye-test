@@ -1,7 +1,7 @@
 // The FAQs. Any number can be open. Each has its own address, which goes to it and opens it.
 import { useEffect, useLayoutEffect, useState } from 'react';
 import { Question } from '../carotte.js';
-import { onArrive, place } from './arrive.ts';
+import { onArrive, openedThere, place } from './arrive.ts';
 import Blocks from './Blocks.tsx';
 import type { Faq } from './view.ts';
 
@@ -14,9 +14,7 @@ export default function Faqs({ faqs }: { faqs: Faq[] }) {
       setOpen((all) => (all.includes(id) ? all : [...all, id]));
       if (go) setGoTo({ id });
     };
-    // After a reload or Back, the browser puts the reader where they were
-    const [visit] = performance.getEntriesByType('navigation') as PerformanceNavigationTiming[];
-    arrive(place(), !visit || visit.type === 'navigate');
+    arrive(place(), openedThere());
     return onArrive(arrive);
   }, []);
   // The browser goes there too, but before the answer is open. For a question near the end of the page, that leaves its answer off the screen.
