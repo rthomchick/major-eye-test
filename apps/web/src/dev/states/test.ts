@@ -29,6 +29,7 @@ export const testStates: Record<string, TestPageState> = {
   'last-round': plays(newest(24)),
   cancel: { steps: [...newest(11), { press: '.ct-confirm', stays: true }], shows: [...plays(newest(11)).shows!, { find: '.ct-confirm[data-armed]' }] },
   paused: plays([]),
+  'feedback-open': { steps: [{ press: '.site-feedback button' }], shows: [...plays([]).shows!, { find: '.ct-sheet button[type=submit]:disabled' }] },
   'one-field': { arriving: '#rounds=40&areas=CMP', ...plays(newest(30)) },
   'storage-blocked': { blocked: true, shows: [{ find: '.test-message [role=alert]' }] },
   'no-scripts': {},

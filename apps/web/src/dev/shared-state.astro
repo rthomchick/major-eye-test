@@ -3,6 +3,7 @@
 import { Breadcrumb, FeedbackBar, SectionNav } from '../carotte.js';
 import { app } from '../app-words.ts';
 import { loadContent } from '../content.ts';
+import HomePage from '../home/HomePage.astro';
 import Page from '../layouts/Page.astro';
 import Site from '../layouts/Site.astro';
 import { SECTIONS } from '../major/SectionMenu.tsx';
@@ -13,12 +14,51 @@ import '../styles/site.css';
 
 export const prerender = true;
 export const getStaticPaths = () => Object.keys(sharedStates).map((state) => ({ params: { state } }));
-const { header, crumb, menu, bar, plain, tests, ...acts } = sharedStates[Astro.params.state!];
-const { majors, fields } = await loadContent();
+const { header, crumb, menu, bar, plain, feedback, feedbackLinks, tests, ...acts } = sharedStates[Astro.params.state!];
+const content = await loadContent();
+const { majors, fields } = content;
 const major = crumb && majors[crumb.major];
 ---
 
-{plain ? (
+{feedback ? (
+<HomePage content={content} hidden messageStays>
+  <Fragment slot="head">
+    <Staged tests={tests} {...acts} />
+    <script is:inline define:vars={{ answers: feedback.answers ?? {}, server: feedback.server, scrolled: feedback.scrolled }}>
+      // The sheet starts with these answers, and no note leaves this page
+      window.madeUpAnswers = answers;
+      const real = window.fetch;
+      window.fetch = (address, ...rest) => {
+        if (address !== '/api/feedback') return real(address, ...rest);
+        if (server === 'never answers') return new Promise(() => {});
+        return server === 'takes it' ? Promise.resolve(Response.json({ saved: true })) : Promise.reject(new TypeError('Made-up failure'));
+      };
+      // Keeps the questions scrolled to the end, as some drawings show them, or to one part
+      if (scrolled) {
+        const toEnd = () =>
+          document.querySelectorAll('.ct-sheet__body').forEach((body) => {
+            const part = scrolled !== true && body.querySelector(scrolled);
+            body.scrollTop = part ? body.scrollTop + part.getBoundingClientRect().bottom - body.getBoundingClientRect().bottom + 24 : body.scrollHeight;
+          });
+        document.addEventListener('DOMContentLoaded', () => {
+          new MutationObserver(toEnd).observe(document.body, { childList: true, subtree: true });
+          window.addEventListener('resize', toEnd);
+          document.fonts.ready.then(toEnd);
+        });
+      }
+    </script>
+    {/* The sheet belongs to the screen, so the page is as tall as the screen, and a picture of it shows what a student sees */}
+    <style is:inline set:html="html, body { height: 100%; overflow: hidden; }"></style>
+  </Fragment>
+</HomePage>
+) : feedbackLinks ? (
+<Site title="Ways to the feedback sheet (private)" hidden>
+  <main class="ct-page" data-feedback-page="page-not-found" style="height: 1500px">
+    <p><a class="ct-link" href="/feedback" data-open-feedback>{app('feedbackBar.give')}</a></p>
+    <h1 id="privacy" class="ct-type-page-title" style="margin-top: 900px">{app('feedback.dataLink')}</h1>
+  </main>
+</Site>
+) : plain ? (
 <Site title="Shared part (private)" hidden><main style="height: 3000px"></main></Site>
 ) : (
 <Page title="Shared part (private)" hidden>
