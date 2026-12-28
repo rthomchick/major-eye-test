@@ -1,0 +1,3 @@
+/* The feedback sheet's space while a phone's keyboard is open: only what the keyboard leaves. feedback/Feedback.tsx measures it.
+   The transform makes the sheet fit this space and not the whole screen. */
+.feedback-room { position: fixed; left: 0; right: 0; z-index: var(--z-sheet); transform: translate(0); }

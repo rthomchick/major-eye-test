@@ -1,0 +1,9 @@
+---
+// Home with the feedback sheet up: /feedback, for direct links such as tester emails. The sheet opens itself on this address.
+import { loadContent } from '../content.ts';
+import HomePage from '../home/HomePage.astro';
+
+export const prerender = true;
+---
+
+<HomePage content={await loadContent()} />
