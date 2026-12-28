@@ -13,7 +13,7 @@ import '../styles/site.css';
 
 export const prerender = true;
 export const getStaticPaths = () => Object.keys(sharedStates).map((state) => ({ params: { state } }));
-const { header, crumb, menu, bar, plain, tests, steps } = sharedStates[Astro.params.state!];
+const { header, crumb, menu, bar, plain, tests, ...acts } = sharedStates[Astro.params.state!];
 const { majors, fields } = await loadContent();
 const major = crumb && majors[crumb.major];
 ---
@@ -22,7 +22,7 @@ const major = crumb && majors[crumb.major];
 <Site title="Shared part (private)" hidden><main style="height: 3000px"></main></Site>
 ) : (
 <Page title="Shared part (private)" hidden>
-  <Staged slot="head" tests={tests} steps={steps} />
+  <Staged slot="head" tests={tests} {...acts} />
   {header && <div data-header><SiteHeader client:load current={header.current} /></div>}
   {major && <Breadcrumb pinned={crumb.pinned} items={[{ label: app('breadcrumb.majors'), href: '/majors' }, { label: fields[major.field].name, href: `/majors#field-${major.field}` }, { label: major.name }]} />}
   {menu && <SectionNav client:load sections={SECTIONS} current={menu.current} />}

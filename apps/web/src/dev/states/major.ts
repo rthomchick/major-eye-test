@@ -1,7 +1,7 @@
 // The Major page's private states: /dev/states/major/<name>. Each one is the real page, with sample content changed as the state needs.
 import type { Content } from '../../content.ts';
 import long from '../../../../../fixtures/long-guide.json' with { type: 'json' };
-import type { Step } from './steps.ts';
+import type { Acts, Step } from './steps.ts';
 
 type Part = 'what-its-like' | 'who-it-fits' | 'careers' | 'get-ready' | 'keep-exploring';
 export type MajorState = {
@@ -10,10 +10,9 @@ export type MajorState = {
   /** The drawing shows one part of the page, so the state does too */
   only?: Part;
   change?: (c: Content) => void;
-  steps?: Step[];
   colleges?: 'waits' | 'fails';
   location?: 'fails';
-};
+} & Acts;
 const fed = (c: Content) => c.outcomeFigures.newYorkFed.find((g: any) => g.id === c.majors.geology.outcomeGroups.newYorkFed);
 const firstJob = (c: Content) => c.jobFigures[c.guides.geology.careers.jobs[0].job];
 const again = (times: number) => (s: string) => Array(times).fill(s).join(' ');
@@ -75,25 +74,26 @@ export const majorStates: Record<string, MajorState> = {
     change: (c) => c.guides.geology.careers.jobs.slice(0, 2).forEach((j: any) => (c.jobFigures[j.job].growth = -6)),
   },
   'high-school': { tests: 1, only: 'get-ready' },
-  'community-college': { tests: 1, only: 'get-ready', steps: [{ press: '[role=radio], .ct-seg button, .ct-seg label', saying: 'Community college' }] },
-  'colleges-loading': { major: 'microbiology', colleges: 'waits', steps: [showAll] },
-  'colleges-failed': { major: 'microbiology', colleges: 'fails', steps: [showAll] },
+  'community-college': { tests: 1, only: 'get-ready', steps: [{ press: '[role=radio], .ct-seg button, .ct-seg label', saying: 'Community college' }], shows: [{ find: '[aria-pressed=true]', saying: 'Community college' }] },
+  'colleges-loading': { major: 'microbiology', colleges: 'waits', steps: [showAll], shows: [{ find: '.ct-schools p', saying: 'Loading' }] },
+  'colleges-failed': { major: 'microbiology', colleges: 'fails', steps: [showAll], shows: [{ find: '.major-failed' }] },
   'colleges-no-match': {
     major: 'microbiology',
     steps: [{ pick: '.ct-schools select:has(option[value=AK])', value: 'AK' }, { press: '.ct-schools button', saying: 'More filters' }, { press: '.ct-schools button', saying: 'Public' }],
+    shows: [{ find: '.ct-schools b', saying: 'AK' }, { find: '.ct-chip[aria-pressed=true]', saying: 'Public' }, { find: '.ct-schools__name', count: 0 }],
   },
-  'colleges-location-refused': { major: 'microbiology', location: 'fails', steps: [{ press: '.ct-schools button', saying: 'Near me' }] },
-  'colleges-all': { tests: 1, only: 'get-ready', steps: [showAll] },
+  'colleges-location-refused': { major: 'microbiology', location: 'fails', steps: [{ press: '.ct-schools button', saying: 'Near me' }], shows: [{ find: '.major-near[role=alert]' }] },
+  'colleges-all': { tests: 1, only: 'get-ready', steps: [showAll], shows: [{ find: '.ct-schools__num', saying: '49' }] },
   'few-colleges': { major: 'italian', tests: 1, only: 'get-ready' },
   'no-code': { major: 'motorsport-engineering' },
   'none-reported': { major: 'motorsport-engineering', change: (c) => (c.majors['motorsport-engineering'].federalCodes = { codes2020: ['99.9999'] }) },
-  'map-major': { tests: 1, only: 'keep-exploring', steps: [{ press: '.ct-mmap__node[aria-label^=Hydrology]' }] },
-  'map-legend': { tests: 1, only: 'keep-exploring', steps: [{ press: '.ct-mmap button', saying: 'Legend' }] },
-  'interest-types': { tests: 1, only: 'who-it-fits', steps: [{ press: '.major-more' }] },
+  'map-major': { tests: 1, only: 'keep-exploring', steps: [{ press: '.ct-mmap__node[aria-label^=Hydrology]' }], shows: [{ find: '.ct-mmap__nm', saying: 'Hydrology' }] },
+  'map-legend': { tests: 1, only: 'keep-exploring', steps: [{ press: '.ct-mmap button', saying: 'Legend' }], shows: [{ find: '.ct-mmap__legp' }] },
+  'interest-types': { tests: 1, only: 'who-it-fits', steps: [{ press: '.major-more' }], shows: [{ find: '.major-more[aria-expanded=true]' }] },
   'first-job': { tests: 1, only: 'careers' },
-  'second-job': { tests: 1, only: 'careers', steps: [{ press: '.ct-paths [role=tab]:nth-of-type(2)' }] },
+  'second-job': { tests: 1, only: 'careers', steps: [{ press: '.ct-paths [role=tab]:nth-of-type(2)' }], shows: [{ find: '.ct-paths [role=tab]:nth-of-type(2)[aria-selected=true]' }] },
   sources: { tests: 1, only: 'keep-exploring' },
-  'sources-folded': { tests: 1, only: 'keep-exploring', steps: [{ press: '.ct-sources__acc' }] },
+  'sources-folded': { tests: 1, only: 'keep-exploring', steps: [{ press: '.ct-sources__acc' }], shows: [{ find: '.ct-sources__acc[aria-expanded=false]' }] },
   'under-construction': { major: 'microbiology', tests: 1 },
   'no-scripts': { tests: 1 },
   // Opened by scripts/check-print.ts: one that fits on a page with two lines in each list, one that prints on two pages with all three, and one

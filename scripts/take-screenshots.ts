@@ -88,8 +88,10 @@ await withSite(async (site, browser) => {
       const screen = shot.screen === 'desktop' ? 900 : 844;
       const tall = shot.height === WHOLE || shot.height > screen;
       const off = scriptsOff(shot.state);
+      // The Test page's lenses grow with the screen, so its screen is as tall as its picture
+      const asDrawn = shot.height !== WHOLE && shot.href.startsWith('/dev/states/test/');
       const start = async (theme: Theme) => {
-        const opened = await open(shot.href, shot.width, tall ? (shot.screen === 'desktop' ? 800 : 664) : shot.height, theme, off);
+        const opened = await open(shot.href, shot.width, tall && !asDrawn ? (shot.screen === 'desktop' ? 800 : 664) : shot.height, theme, off);
         // The designs have no "Sample content" bar, and with it nothing would line up
         await opened.tab.evaluate(() => document.querySelector<HTMLElement>('[data-sample-content]')?.remove());
         return opened;

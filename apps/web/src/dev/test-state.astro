@@ -1,0 +1,17 @@
+---
+// One private state of the Test page: /dev/states/test/round-1
+import { loadContent } from '../content.ts';
+import TestPage from '../test/TestPage.astro';
+import Staged from './Staged.astro';
+import { testStates } from './states/test.ts';
+
+export const prerender = true;
+export const getStaticPaths = () => Object.keys(testStates).map((state) => ({ params: { state } }));
+const { seed = 1, holdBadge, ...state } = testStates[Astro.params.state!];
+---
+
+<TestPage content={await loadContent()} hidden staged={{ seed, holdBadge }}>
+  <Staged slot="head" {...state} />
+  {/* The drawings have the feedback bar at the end. The real page is checked with it pinned. */}
+  <style slot="head" is:inline set:html=".site-feedback { position: static !important; }"></style>
+</TestPage>

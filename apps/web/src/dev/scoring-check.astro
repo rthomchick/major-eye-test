@@ -1,0 +1,17 @@
+---
+// A plain stand-in for Test result, at /my-results/test-<number>. Only the sample site has it. The real page takes its place.
+import { loadContent } from '../content.ts';
+import Site from '../layouts/Site.astro';
+import ScoringCheck from './ScoringCheck.tsx';
+import './components.css';
+
+const number = Number(/^test-([1-9]\d*)$/.exec(Astro.params.test!)?.[1]);
+if (!number) return new Response(null, { status: 404 });
+const { fields } = await loadContent();
+---
+
+<Site title={`Test ${number} (temporary)`} hidden current="results">
+  <main class="ct-page dev-states">
+    <ScoringCheck client:load number={number} fields={Object.fromEntries(Object.values(fields).map((f) => [f.id, f.name]))} />
+  </main>
+</Site>

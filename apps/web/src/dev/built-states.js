@@ -6,6 +6,7 @@
 // a short name: { loading: '/dev/…', failed: '/dev/…' }.
 const major = (name) => `/dev/states/major/${name}`;
 const home = (name) => `/dev/states/home/${name}`;
+const test = (name) => `/dev/states/test/${name}`;
 const shared = (name) => `/dev/states/shared/${name}`;
 const nav = (images) => Object.fromEntries(Object.entries(images).map(([image, name]) => [`global-navigation/${image}`, shared(name)]));
 const crumbs = ['microbiology', 'geology', 'horticulture', 'music-education', 'studio-art', 'industrial-and-systems-engineering'];
@@ -31,6 +32,7 @@ export default {
       'header-menu-open-no-page-marked': 'no-page-marked-menu',
     }),
     'Links don’t fit': shared('browse-majors-12'),
+    'During a test': test('round-1'),
     'Scrolling a Major page': nav({
       ...Object.fromEntries(crumbs.flatMap((m) => [[`breadcrumb-${m}-top-of-the-page`, `${m}-top`], [`breadcrumb-${m}-pinned`, `${m}-pinned`]])),
       'section-menu-at-the-top-of-the-page': 'menu-top',
@@ -55,6 +57,25 @@ export default {
     'All tests deleted': home('tests-deleted'),
     'Saved data blocked': home('storage-blocked'),
     'JavaScript off': home('no-scripts'),
+  },
+  Test: {
+    'Round 1': test('round-1'),
+    'After a pick': test('after-a-pick'),
+    'Three picks': test('round-12'),
+    'Five in a row': test('five-in-a-row'),
+    'Second test on': test('second-test'),
+    Playoff: test('playoff'),
+    'Descriptions off': test('descriptions-off'),
+    'Until done': test('until-done'),
+    'Last round': test('last-round'),
+    'Cancel, no picks': test('round-1'),
+    'Cancel, with picks': test('cancel'),
+    'Reload, Back or close': test('after-a-pick'),
+    'Feedback sheet open': test('paused'),
+    'Student in another tab': test('paused'),
+    'Few majors, many rounds': test('one-field'),
+    'Saved data blocked': test('storage-blocked'),
+    'JavaScript off': test('no-scripts'),
   },
   Major: {
     'No test yet': major('no-test'),
@@ -84,6 +105,6 @@ export default {
   },
 }; // prettier-ignore
 
-// Real pages, as a student gets them. "npm run check" measures these too: Home, a full guide, one with parts missing, one with no guide, and one
+// Real pages, as a student gets them. "npm run check" measures these too: Home, Test, a full guide, one with parts missing, one with no guide, and one
 // with no colleges.
-export const realPages = ['/', '/majors/geology', '/majors/italian', '/majors/microbiology', '/majors/motorsport-engineering', major('colleges-all')];
+export const realPages = ['/', '/test', '/majors/geology', '/majors/italian', '/majors/microbiology', '/majors/motorsport-engineering', major('colleges-all')];

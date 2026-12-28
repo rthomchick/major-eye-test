@@ -2,7 +2,7 @@
 // Goes in the head of a private state page. It gives the page made-up saved tests, kept only in memory, so opening a state never touches
 // the tests saved in this browser. Then it presses what the state needs, and says when it's done.
 import { madeUpStore, type Setup } from '../history.ts';
-import type { Step } from './states/steps.ts';
+import type { Shown, Step } from './states/steps.ts';
 
 interface Props {
   /** How many tests the made-up student has, from fixtures/histories */
@@ -15,11 +15,13 @@ interface Props {
   arriving?: string;
   /** What to press once the page works */
   steps?: Step[];
+  /** What it should show after that */
+  shows?: Shown[];
   /** What the school list and the student's location do: never answer, or fail */
   colleges?: 'waits' | 'fails';
   location?: 'fails';
 }
-const { tests = 0, lastSetup, blocked, arriving, steps = [], colleges, location } = Astro.props;
+const { tests = 0, lastSetup, blocked, arriving, steps = [], shows = [], colleges, location } = Astro.props;
 const histories = import.meta.glob<any>('../../../../fixtures/histories/*.json', { eager: true, import: 'default' });
 const taken: any[] = tests ? histories[`../../../../fixtures/histories/${tests}-tests.json`].tests : [];
 const saved = madeUpStore(taken.map((t, i) => (i === taken.length - 1 ? { ...t, setup: { ...t.setup, ...lastSetup } } : t)));
@@ -27,6 +29,16 @@ const saved = madeUpStore(taken.map((t, i) => (i === taken.length - 1 ? { ...t, 
 
 <script is:inline define:vars={{ saved, blocked, arriving, colleges, location }}>
   document.documentElement.dataset.staged = 'getting ready';
+  // Notes which parts of the page React has drawn, and how often, so act.ts knows when it can press. React tells this to its own developer
+  // tools, if there are any, so this stands in for them, or listens along.
+  const drew = (window.reactDrew = { parts: new WeakSet(), times: 0 });
+  const tools = (window.__REACT_DEVTOOLS_GLOBAL_HOOK__ ??= { renderers: new Map(), supportsFiber: true, inject: () => 1, onScheduleFiberRoot() {}, onPostCommitFiberRoot() {}, onCommitFiberUnmount() {} });
+  const listening = tools.onCommitFiberRoot;
+  tools.onCommitFiberRoot = function (id, root, ...more) {
+    drew.parts.add(root.containerInfo);
+    drew.times++;
+    return listening?.call(this, id, root, ...more);
+  };
   const memory = new Map(Object.entries(saved));
   const refuse = () => {
     throw new DOMException('Made-up refusal', 'SecurityError');
@@ -48,7 +60,7 @@ const saved = madeUpStore(taken.map((t, i) => (i === taken.length - 1 ? { ...t, 
   }
   if (location) Object.defineProperty(navigator, 'geolocation', { value: { getCurrentPosition: (_, failed) => setTimeout(failed, 0) } });
 </script>
-<script is:inline type="application/json" id="staged-steps" set:html={JSON.stringify(steps)} />
+<script is:inline type="application/json" id="staged-steps" set:html={JSON.stringify({ steps, shows })} />
 <script>
   import './states/act.ts';
 </script>
