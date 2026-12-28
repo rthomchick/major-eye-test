@@ -4,6 +4,7 @@ import react from '@astrojs/react';
 import { fileURLToPath } from 'node:url';
 import catalog from './integrations/catalog.mjs';
 import devPages from './integrations/dev-pages.mjs';
+import feedbackServer from './integrations/feedback-server.mjs';
 import photoFiles from './integrations/photo-files.mjs';
 
 // CONTENT=samples makes the sample site. Without it, the site reads only data/, and that's the one that can go live.
@@ -12,7 +13,7 @@ const folder = fileURLToPath(new URL(samples ? '../../.samples' : '../../data', 
 
 export default defineConfig({
   adapter: node({ mode: 'standalone' }),
-  integrations: [react(), catalog({ folder }), photoFiles({ folder }), devPages({ on: samples })],
+  integrations: [react(), catalog({ folder }), photoFiles({ folder }), devPages({ on: samples }), feedbackServer()],
   // Each site has its own folder and its own memory of the content, so a sample can never end up in the live one
   outDir: samples ? './dist-samples' : './dist',
   cacheDir: samples ? './.astro/cache-samples' : './.astro/cache-live',
