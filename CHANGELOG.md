@@ -52,6 +52,7 @@ What changed in Major Eye Test, newest first.
 - A pause for the test, which stops its keys and the clock that times each pick. It starts when the student goes to another tab or app, and the feedback sheet will use it too.
 - A temporary scoring check at `/my-results/test-<number>`, on the sample site only, until Test result is built. The live build's check refuses it.
 - Test's check: whole tests by mouse and by keyboard, three in a row with a playoff, and each saved result compared with the scoring module.
+- Private state pages wait until a page can really take a press, and each one says what its presses should show. On a slow computer, Test's lost the first one. A check opens them all with the processor slowed.
 - `docs-for-content.md`, with the college data and photo steps that were in `docs-for-builders.md`.
 
 ### Changed

@@ -17,8 +17,8 @@ export const realPages = real;
 
 /** A state called “JavaScript off” opens with it off */
 export const scriptsOff = (state: string) => state.startsWith('JavaScript off');
-/** Private state pages press buttons to get ready, then say so */
-export const staged = (tab: import('playwright').Page) => tab.waitForSelector('html:not([data-staged="getting ready"])', { state: 'attached', timeout: 10_000 });
+/** Private state pages press buttons to get ready, then say so. They give up after 25 seconds. */
+export const staged = (tab: import('playwright').Page) => tab.waitForSelector('html:not([data-staged="getting ready"])', { state: 'attached', timeout: 30_000 });
 
 // The page sizes in docs/spec.md, "Phones, tablets and Chromebooks"
 export const SIZES = [

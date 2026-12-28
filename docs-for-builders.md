@@ -75,7 +75,7 @@ Other pages rely on these. If one has to change, stop and tell Richard, so it's 
 
 Every state in `docs/state-checks.md` needs a private address, so a person and the checks can open it.
 
-1. Add the state to `src/dev/states/<page>.ts`: which sample, how many saved tests, what to change in the sample, and what to press. `Staged.astro` can also block saving, or add what comes after the page's address.
+1. Add the state to `src/dev/states/<page>.ts`: which sample, how many saved tests, what to change in the sample, what to press, and what shows once every press has counted. A page isn't ready until that shows. `Staged.astro` can also block saving, or add what comes after the page's address.
 2. Add its address to `src/dev/built-states.js`, spelled as in `docs/state-checks.md`. Add the page's real addresses to `realPages` there.
 3. For a new page, copy `src/dev/major-state.astro` and list it in `integrations/dev-pages.mjs`.
 
