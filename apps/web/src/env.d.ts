@@ -13,6 +13,8 @@ declare module 'virtual:catalog' {
     interestTypes: string[];
     mathLevel: number;
     description: string;
+    /** The short one, for the test's lenses */
+    testDescription: string;
     inTheTest: boolean;
     federalCodes?: 'none' | { codes2020: string[] };
     usuallyOfferedWithin?: string[];

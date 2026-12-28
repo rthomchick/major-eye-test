@@ -49,7 +49,7 @@ export interface GameNoteProps { children?: ReactNode }
 /** Gray blocks in the shape of content that is still loading, with a shimmer. */
 export interface PlaceholderProps { lines?: number; height?: number | string; label?: string; className?: string }
 export interface LensProps { side?: 'A' | 'B'; name: string; field?: string; description?: string; kept?: boolean | number; showDescription?: boolean; layout?: Layout; /** Set by Phoropter: this lens's major is being retired, so it leaves with a sparkle. */ retiring?: boolean; onPick?: (side: 'A' | 'B') => void }
-export interface PhoropterProps { a: Omit<LensProps, 'side'>; b: Omit<LensProps, 'side'>; showDescriptions?: boolean; layout?: Layout; retireAt?: number; round?: number; /** Read aloud after each pick, with {number}, {side} and {major}. */ newMajorText?: string; onPick?: (side: 'A' | 'B') => void }
+export interface PhoropterProps { a: Omit<LensProps, 'side'>; b: Omit<LensProps, 'side'>; showDescriptions?: boolean; layout?: Layout; /** The name of the major that just won its last round in a row. Pass it only on the render that replaces that major. */ retired?: string; retireAt?: number; round?: number; /** Lines in the note under the question. On phones it makes the lenses smaller. */ noteLines?: 0 | 1 | 2; /** Read aloud after each pick, with {number}, {side} and {major}. */ newMajorText?: string; onPick?: (side: 'A' | 'B') => void }
 
 export interface EyeChartProps { lines?: string[]; label?: string; /** Makes it the page's main heading. */ heading?: boolean }
 export interface PageTocProps { title?: string; sections: { id: string; label: string }[]; current?: string; onSelect?: (id: string) => void }

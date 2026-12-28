@@ -777,7 +777,7 @@ var Sparkle2 = ({ className }) => /* @__PURE__ */ React.createElement(Sparkle, {
 var keptWords = (kept, short) => typeof kept === "number" && kept > 1 ? say(short ? "lens.inARow" : "lens.beatMany", { number: kept }) : say("lens.beatOne");
 function LensFace({ side, name, field, description, kept, showDescription, layout }) {
   const desc = showDescription && description;
-  return /* @__PURE__ */ React.createElement(React.Fragment, null, /* @__PURE__ */ React.createElement("span", { className: "ct-lens__tag" }, side), /* @__PURE__ */ React.createElement("span", { className: "ct-lens__name" }, name), field && !desc ? /* @__PURE__ */ React.createElement("span", { className: "ct-lens__field" }, field) : null, desc ? /* @__PURE__ */ React.createElement("span", { className: "ct-lens__desc" }, description) : null, kept ? /* @__PURE__ */ React.createElement("span", { className: "ct-lens__kept" }, isAuto(layout) ? /* @__PURE__ */ React.createElement(React.Fragment, null, /* @__PURE__ */ React.createElement("span", { className: "ct-lens__long" }, keptWords(kept, false)), /* @__PURE__ */ React.createElement("span", { className: "ct-lens__short" }, keptWords(kept, true))) : keptWords(kept, layout === "phone")) : null);
+  return /* @__PURE__ */ React.createElement(React.Fragment, null, /* @__PURE__ */ React.createElement("span", { className: "ct-lens__tag" }, side), /* @__PURE__ */ React.createElement("span", { className: "ct-lens__name" }, name), field && !desc ? /* @__PURE__ */ React.createElement("span", { className: "ct-lens__field" }, field) : null, desc ? /* @__PURE__ */ React.createElement("span", { className: "ct-lens__desc" }, description) : null, kept ? /* @__PURE__ */ React.createElement("span", { className: "ct-lens__kept" }, layout === "phone" ? keptWords(kept, true) : /* @__PURE__ */ React.createElement(React.Fragment, null, /* @__PURE__ */ React.createElement("span", { className: "ct-lens__long" }, keptWords(kept, false)), /* @__PURE__ */ React.createElement("span", { className: "ct-lens__short" }, keptWords(kept, true)))) : null);
 }
 function Lens({ side = "A", name, field, description, kept = false, showDescription = true, layout, retiring = false, retiredPop, onPick, className }) {
   const label = `${side}: ${name}.${showDescription && description ? ` ${description}` : field ? ` ${field}.` : ""}${kept ? ` ${keptWords(kept, false)}.` : ""}`;
@@ -812,33 +812,27 @@ function Lens({ side = "A", name, field, description, kept = false, showDescript
   const sparkle = spark && !stillMotion();
   return /* @__PURE__ */ React.createElement("button", { type: "button", className: cx("ct-lens", `ct-lens--${side.toLowerCase()}`, isAuto(layout) ? "ct-lens--auto" : layout === "phone" && "ct-lens--phone", long && "is-long", className), "data-side": side, "aria-label": label, onClick: () => onPick && onPick(side) }, ghost ? /* @__PURE__ */ React.createElement("span", { key: `g${ghost.id}`, className: cx("ct-lens__ghost", ghost.retired && "is-retired"), "aria-hidden": "true" }, /* @__PURE__ */ React.createElement("span", { className: "ct-lens__content" }, /* @__PURE__ */ React.createElement(LensFace, { side, ...ghost, kept: ghost.retired ? 0 : ghost.kept, layout })), ghost.retired ? /* @__PURE__ */ React.createElement("span", { className: "ct-lens__pop" }, /* @__PURE__ */ React.createElement("b", null, say("lens.inARow", { number: ghost.n + 1 })), /* @__PURE__ */ React.createElement("span", null, say("lens.newMajor")), /* @__PURE__ */ React.createElement(Sparkle, { points: POP_SPARKS, className: "ct-lens__popspark" })) : null) : null, retiredPop ? /* @__PURE__ */ React.createElement("span", { className: "ct-lens__pop is-still", "aria-hidden": "true" }, /* @__PURE__ */ React.createElement("b", null, say("lens.inARow", { number: retiredPop })), /* @__PURE__ */ React.createElement("span", null, say("lens.newMajor"))) : null, /* @__PURE__ */ React.createElement("span", { key, className: cx("ct-lens__content", `is-${m}`, retiredPop && "is-behind") }, /* @__PURE__ */ React.createElement(LensFace, { side, name, field, description, kept, showDescription, layout }), sparkle ? /* @__PURE__ */ React.createElement(Sparkle2, null) : null));
 }
-var keptN = (k) => typeof k === "number" ? k : k ? 1 : 0;
-function Phoropter({ a, b, showDescriptions = true, layout, retireAt = 5, round, newMajorText, onPick, className }) {
-  const picked = useRef({ side: null, t: 0 });
-  const pick = (side) => {
-    picked.current = { side, t: Date.now() };
-    onPick && onPick(side);
-  };
+var NOTE_ROOM = { 1: "15px", 2: "27px" };
+function Phoropter({ a, b, showDescriptions = true, layout, retired, retireAt = 5, round, newMajorText, noteLines = 0, onPick, className }) {
   const prev = useRef(null);
   const p = prev.current;
   const cur = { A: a || {}, B: b || {} };
-  const both = !!p && p.A.name !== cur.A.name && p.B.name !== cur.B.name;
-  const retiring = (S) => !!p && p[S].name !== cur[S].name && (picked.current.side === S && Date.now() - picked.current.t < 1e3 || both && p[S].n >= retireAt - 1);
+  const retiring = (S) => !!retired && !!p && p[S] === retired && cur.A.name !== retired && cur.B.name !== retired;
   const rA = retiring("A"), rB = retiring("B");
   const [msg, setMsg] = useState("");
   useLayoutEffect(() => {
     const was = prev.current;
     if (was) {
-      const out = [rA || rB ? say("lens.retired", { major: (rA ? was.A : was.B).name, number: retireAt }) : null];
+      const out = [rA || rB ? say("lens.retired", { major: retired, number: retireAt }) : null];
       if (newMajorText) ["A", "B"].forEach((S) => {
-        if (was[S].name !== cur[S].name) out.push(fill(newMajorText, { number: round, side: S, major: cur[S].name }));
+        if (was[S] !== cur[S].name) out.push(fill(newMajorText, { number: round, side: S, major: cur[S].name }));
       });
       const words = out.filter(Boolean).join(" ");
       if (words) setMsg(words);
     }
-    prev.current = { A: { name: cur.A.name, n: keptN(cur.A.kept) }, B: { name: cur.B.name, n: keptN(cur.B.kept) } };
-  }, [cur.A.name, cur.B.name, keptN(cur.A.kept), keptN(cur.B.kept)]);
-  return /* @__PURE__ */ React.createElement("div", { className: cx("ct-phoropter", isAuto(layout) ? "ct-phoropter--auto" : layout === "phone" && "ct-phoropter--phone", className) }, /* @__PURE__ */ React.createElement(Lens, { side: "A", ...a, showDescription: showDescriptions, layout, retiring: rA, onPick: pick }), /* @__PURE__ */ React.createElement(Lens, { side: "B", ...b, showDescription: showDescriptions, layout, retiring: rB, onPick: pick }), /* @__PURE__ */ React.createElement("span", { className: "ct-sr", role: "status" }, msg));
+    prev.current = { A: cur.A.name, B: cur.B.name };
+  }, [cur.A.name, cur.B.name]);
+  return /* @__PURE__ */ React.createElement("div", { className: cx("ct-phoropter", isAuto(layout) ? "ct-phoropter--auto" : layout === "phone" && "ct-phoropter--phone", className), style: NOTE_ROOM[noteLines] ? { "--lens-note": NOTE_ROOM[noteLines] } : void 0 }, /* @__PURE__ */ React.createElement(Lens, { side: "A", ...a, showDescription: showDescriptions, layout, retiring: rA, onPick }), /* @__PURE__ */ React.createElement(Lens, { side: "B", ...b, showDescription: showDescriptions, layout, retiring: rB, onPick }), /* @__PURE__ */ React.createElement("span", { className: "ct-sr", role: "status" }, msg));
 }
 
 // src/results.jsx

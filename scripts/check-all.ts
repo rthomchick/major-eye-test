@@ -21,6 +21,7 @@ const pages: Step = { name: 'Pages: scrolling, text size and tap targets', run: 
 const behavior: Step = { name: 'Behavior: scrolling, pressing, keyboard, large text, JavaScript off', run: node('scripts/check-behavior.ts'), needs: sample };
 const map: Step = { name: 'Related-majors map: all 290 majors, with no names or circles overlapping', run: node('scripts/check-map.ts'), needs: sample };
 const print: Step = { name: 'Printed summary: two pages at most, with sections whole, black, 11 point or bigger', run: node('scripts/check-print.ts'), needs: sample };
+const lenses: Step = { name: 'Lenses: all 290 majors fit, and “5 in a row” shows only after a fifth win', run: node('scripts/check-lenses.ts'), needs: sample };
 const simulation: Step = { name: 'Simulation: 6,000 made-up students, compared with the baseline', run: npm('simulate') };
 const shots: Step = { name: 'Screenshots', run: node('scripts/take-screenshots.ts'), needs: sample };
 
@@ -49,7 +50,7 @@ const inTurn = async (...steps: Step[]) => {
 console.log('Checking everything. This takes about a minute and a half.\n');
 // The builds and the types check share Astro's folder, so they take turns. The rest runs beside them.
 await Promise.all([inTurn(live, types, sample), inTurn(data, ...(extra.includes('--base') ? [main] : []), samples, tokens), run(tests)]);
-await Promise.all([run(pages), inTurn(map, print, behavior, shots)]);
+await Promise.all([run(pages), inTurn(map, lenses, print, behavior, shots)]);
 await run(simulation); // alone, because it uses most of the computer
 
 // The lines that say what's wrong. If there are none, the end of the output.

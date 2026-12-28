@@ -384,22 +384,26 @@ a.ct-wordmark:focus-visible { outline: 3px solid var(--focus-ring); outline-offs
 .ct-lens {
   font: inherit; color: var(--text-primary); position: relative; aspect-ratio: 1 / 1; border-radius: 50%; border: 14px solid var(--lens-ring-a);
   background: var(--lens-glass); box-shadow: inset 0 0 0 2px var(--gunmetal-800), inset 0 10px 30px rgba(0, 0, 0, .08);
-  display: flex; align-items: center; justify-content: center; padding: 13%; text-align: center; cursor: pointer; transition: transform var(--duration-fast, 150ms) var(--ease-standard, cubic-bezier(.2, 0, 0, 1)); overflow: hidden;
+  display: flex; align-items: center; justify-content: center; padding: 0; text-align: center; cursor: pointer; transition: transform var(--duration-fast, 150ms) var(--ease-standard, cubic-bezier(.2, 0, 0, 1)); overflow: hidden;
 }
 .ct-lens--b { border-color: var(--lens-ring-b); }
-.ct-lens--phone { width: clamp(170px, -176px + 50svh, min(76vw, 300px)); border-width: 11px; padding: 0; }
+.ct-lens--phone { width: clamp(170px, -176px + 50svh - var(--lens-note, 0px), min(76vw, 300px)); border-width: 11px; padding: 0; }
 @media (max-width: 600px), (orientation: landscape) and (max-height: 520px) and (max-width: 960px) {
-  .ct-lens--auto { width: clamp(170px, -176px + 50svh, min(76vw, 300px)); border-width: 11px; padding: 0; }
+  .ct-lens--auto { width: clamp(170px, -176px + 50svh - var(--lens-note, 0px), min(76vw, 300px)); border-width: 11px; padding: 0; }
 }
 .ct-lens:hover { transform: scale(1.012); }
 .ct-lens:focus-visible { outline: 4px solid var(--lens-focus); outline-offset: 4px; }
-.ct-lens__content { display: flex; flex-direction: column; align-items: center; }
-.ct-lens__tag { font-family: var(--font-display); font-weight: 700; font-size: 1.35rem; line-height: 1; color: var(--lens-ring-a); }
+/* Lens type off phones (Dec 27): sized from the glass, like the phone lens, and never from the window.
+   At the full 374px lens it matches the page designs: name 32.8px, description 18px. The smallest is a
+   224px lens. A name over 28 characters is set smaller. Nothing is cut: descriptions are 50 characters or fewer. */
+.ct-lens__content { display: flex; flex-direction: column; align-items: center; width: 74cqi; }
+.ct-lens__tag { font-family: var(--font-display); font-weight: 700; font-size: clamp(.875rem, 6.3cqi, 1.35rem); line-height: 1; color: var(--lens-ring-a); }
 .ct-lens--b .ct-lens__tag { color: var(--lens-ring-b); }
-.ct-lens__name { font-family: var(--font-display); font-weight: 700; font-size: clamp(1.25rem, 2.6vw, 2.05rem); line-height: 1.08; margin: 10px 0 8px; text-wrap: balance; }
-.ct-lens__field { font-size: clamp(.875rem, 1.25vw, 1.05rem); color: var(--text-muted); }
-.ct-lens__desc { font-size: clamp(.92rem, 1.4vw, 1.15rem); line-height: 1.4; margin-top: 10px; display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden; }
-.ct-lens__kept { margin-top: 14px; font-size: .88rem; font-weight: 700; background: var(--lens-kept-bg); border-radius: var(--radius-pill, 99px); padding: 4px 12px; white-space: nowrap; }
+.ct-lens__name { font-family: var(--font-display); font-weight: 700; font-size: clamp(1rem, 9.5cqi, 2.05rem); line-height: 1.08; margin: 2.6cqi 0 2cqi; text-wrap: balance; }
+.ct-lens.is-long .ct-lens__name { font-size: clamp(1rem, 8cqi, 1.75rem); }
+.ct-lens__field { font-size: clamp(.875rem, 4.9cqi, 1.05rem); color: var(--text-muted); }
+.ct-lens__desc { font-size: clamp(.875rem, 5.3cqi, 1.15rem); line-height: 1.35; margin-top: clamp(2px, 10cqi - 24px, 10px); }
+.ct-lens__kept { margin-top: clamp(5px, 8cqi - 14px, 14px); font-size: .88rem; font-weight: 700; background: var(--lens-kept-bg); border-radius: var(--radius-pill, 99px); padding: 4px 12px; white-space: nowrap; }
 /* Phone lens type (Dec 19, Rick). The description always shows inside the phone lens; it is never
    left out for size. The lens can be as small as 170px, so the type is set from the glass (the
    container is the lens's inside, within its ring): the text block is 76% of the glass and sits a
@@ -410,20 +414,17 @@ a.ct-wordmark:focus-visible { outline: 3px solid var(--focus-ring); outline-offs
 .ct-lens--phone .ct-lens__tag { font-size: clamp(.875rem, 7.5cqi, 1.1rem); }
 .ct-lens--phone .ct-lens__name { font-size: clamp(.875rem, 9.4cqi, 1.3rem); margin: 2px 0 3px; }
 .ct-lens--phone.is-long .ct-lens__name { font-size: clamp(.875rem, 8cqi, 1.3rem); }
-.ct-lens--phone .ct-lens__desc { font-size: clamp(.875rem, 6.4cqi, .92rem); line-height: 1.25; margin-top: 2px; -webkit-line-clamp: 4; }
+.ct-lens--phone .ct-lens__desc { font-size: clamp(.875rem, 6.4cqi, .92rem); line-height: 1.25; margin-top: 2px; display: -webkit-box; -webkit-box-orient: vertical; overflow: hidden; -webkit-line-clamp: 4; }
 .ct-lens--phone .ct-lens__kept { font-size: .875rem; margin-top: 6px; padding: 3px 10px; }
 @media (max-width: 600px), (orientation: landscape) and (max-height: 520px) and (max-width: 960px) {
   .ct-lens--auto .ct-lens__content { width: 76cqi; top: -2.7cqi; }
   .ct-lens--auto .ct-lens__tag { font-size: clamp(.875rem, 7.5cqi, 1.1rem); }
   .ct-lens--auto .ct-lens__name { font-size: clamp(.875rem, 9.4cqi, 1.3rem); margin: 2px 0 3px; }
   .ct-lens--auto.is-long .ct-lens__name { font-size: clamp(.875rem, 8cqi, 1.3rem); }
-  .ct-lens--auto .ct-lens__desc { font-size: clamp(.875rem, 6.4cqi, .92rem); line-height: 1.25; margin-top: 2px; -webkit-line-clamp: 4; }
+  .ct-lens--auto .ct-lens__desc { font-size: clamp(.875rem, 6.4cqi, .92rem); line-height: 1.25; margin-top: 2px; display: -webkit-box; -webkit-box-orient: vertical; overflow: hidden; -webkit-line-clamp: 4; }
   .ct-lens--auto .ct-lens__kept { font-size: .875rem; margin-top: 6px; padding: 3px 10px; }
 }
-/* Room for long names and the streak badge (Dec 18): off phones the description shows three lines,
-   and drops to two after a name over 28 characters and while the badge shows. On a phone lens it shows
-   up to four lines, three after a long name. The full text stays in the label. */
-.ct-lens.is-long .ct-lens__desc, .ct-lens__content:has(.ct-lens__kept) .ct-lens__desc { -webkit-line-clamp: 2; }
+/* On a phone lens the description shows up to four lines, three after a name over 28 characters. */
 .ct-lens--phone.is-long .ct-lens__desc { -webkit-line-clamp: 3; }
 @media (max-width: 600px), (orientation: landscape) and (max-height: 520px) and (max-width: 960px) {
   .ct-lens--auto.is-long .ct-lens__desc { -webkit-line-clamp: 3; }
@@ -447,34 +448,9 @@ a.ct-wordmark:focus-visible { outline: 3px solid var(--focus-ring); outline-offs
 @media (max-width: 600px), (orientation: landscape) and (max-height: 520px) and (max-width: 960px) {
   .ct-lens--auto .ct-lens__content:has(.ct-lens__kept) .ct-lens__desc { display: none; }
 }
-/* Small lenses off phones keep the earlier rule: the type scales with the lens, and under 160px the
-   description is left out (it stays in the label). */
-@container (max-width: 199px) {
-  .ct-lens:not(.ct-lens--phone, .ct-lens--auto) .ct-lens__desc { font-size: clamp(.875rem, 7.4cqi, .92rem); margin-top: 4px; }
-  .ct-lens:not(.ct-lens--phone, .ct-lens--auto) .ct-lens__name { font-size: clamp(.95rem, 10cqi, 1.3rem); margin: 4px 0 2px; }
-  .ct-lens:not(.ct-lens--phone, .ct-lens--auto) .ct-lens__tag { font-size: clamp(.85rem, 8cqi, 1.1rem); }
-  .ct-lens:not(.ct-lens--phone, .ct-lens--auto) .ct-lens__kept { margin-top: 8px; font-size: .875rem; padding: 3px 10px; }
-  .ct-lens:not(.ct-lens--phone, .ct-lens--auto).is-long .ct-lens__name { font-size: clamp(.875rem, 8.4cqi, 1.3rem); }
-  .ct-lens:not(.ct-lens--phone, .ct-lens--auto).is-long .ct-lens__desc { display: none; }
-@media (min-width: 600.02px) and (orientation: portrait), (min-width: 600.02px) and (min-height: 520.02px), (min-width: 960.02px) {
-  .ct-lens.ct-lens--auto .ct-lens__desc { font-size: clamp(.875rem, 7.4cqi, .92rem); margin-top: 4px; }
-  .ct-lens.ct-lens--auto .ct-lens__name { font-size: clamp(.95rem, 10cqi, 1.3rem); margin: 4px 0 2px; }
-  .ct-lens.ct-lens--auto .ct-lens__tag { font-size: clamp(.85rem, 8cqi, 1.1rem); }
-  .ct-lens.ct-lens--auto .ct-lens__kept { margin-top: 8px; font-size: .875rem; padding: 3px 10px; }
-  .ct-lens.ct-lens--auto.is-long .ct-lens__name { font-size: clamp(.875rem, 8.4cqi, 1.3rem); }
-  .ct-lens.ct-lens--auto.is-long .ct-lens__desc { display: none; }
-}
-}
-@container (max-width: 159px) {
-  .ct-lens:not(.ct-lens--phone, .ct-lens--auto) .ct-lens__desc { display: none; }
-  .ct-lens:not(.ct-lens--phone, .ct-lens--auto) .ct-lens__kept { margin-top: 6px; font-size: .875rem; padding: 2px 8px; }
-@media (min-width: 600.02px) and (orientation: portrait), (min-width: 600.02px) and (min-height: 520.02px), (min-width: 960.02px) {
-  .ct-lens.ct-lens--auto .ct-lens__desc { display: none; }
-  .ct-lens.ct-lens--auto .ct-lens__kept { margin-top: 6px; font-size: .875rem; padding: 2px 8px; }
-}
-}
-/* The streak badge's long and short words: the round phone lens has room only for the short ones. */
+/* The streak badge's long and short words: a phone lens, and any lens under 275px, has room only for the short ones. */
 .ct-lens__short { display: none; }
+@container (max-width: 246px) { .ct-lens__name { margin-top: 1.6cqi; } .ct-lens__kept { padding: 2px 10px; } .ct-lens__long { display: none; } .ct-lens__short { display: inline; } }
 @media (max-width: 600px), (orientation: landscape) and (max-height: 520px) and (max-width: 960px) {
   .ct-lens__long { display: none; }
   .ct-lens__short { display: inline; }
@@ -1756,10 +1732,10 @@ a.ct-pickcard__name::after { content: ""; position: absolute; inset: 0; border-r
    gold and grows, gold glints burst around it, then it fades. Both new majors turn in after it. */
 @keyframes ct-pop-tart {
   0% { bottom: 18%; transform: translateX(-50%) scale(1); }
-  22% { bottom: 50%; transform: translateX(-50%) scale(1.2); }
-  32% { bottom: 44%; transform: translateX(-50%) scale(1.15); }
-  78% { bottom: 44%; transform: translateX(-50%) scale(1.15); opacity: 1; }
-  100% { bottom: 48%; transform: translateX(-50%) scale(1.25); opacity: 0; }
+  22% { bottom: 50%; transform: translate(-50%, var(--pop-y, 0%)) scale(1.2); }
+  32% { bottom: var(--pop-rest, 44%); transform: translate(-50%, var(--pop-y, 0%)) scale(1.15); }
+  78% { bottom: var(--pop-rest, 44%); transform: translate(-50%, var(--pop-y, 0%)) scale(1.15); opacity: 1; }
+  100% { bottom: var(--pop-end, 48%); transform: translate(-50%, var(--pop-y, 0%)) scale(1.25); opacity: 0; }
 }
 .ct-lens__pop {
   position: absolute; left: 50%; bottom: 18%; z-index: 2; display: flex; flex-direction: column; align-items: center; gap: 1px;
@@ -1769,9 +1745,11 @@ a.ct-pickcard__name::after { content: ""; position: absolute; inset: 0; border-r
 }
 .ct-lens__pop b { font-size: 1.05rem; line-height: 1.2; }
 .ct-lens__pop > span:not(.ct-spark) { font-size: .875rem; font-weight: 700; line-height: 1.25; }
-/* Small phone lenses: the message is narrower than the glass, so its corners aren't cut off. */
-@container (max-width: 220px) { .ct-lens__pop { padding: 5px 8px; } .ct-lens__pop.is-still { transform: translateX(-50%); } .ct-lens__pop b { font-size: .95rem; } }
-.ct-lens__pop.is-still { animation: none; bottom: 44%; transform: translateX(-50%) scale(1.15); }
+.ct-lens__pop.is-still { animation: none; bottom: var(--pop-rest, 44%); transform: translate(-50%, var(--pop-y, 0%)) scale(1.15); }
+/* Lenses under 275px: the message sits in the middle of the glass, its widest part, with less padding, and is
+   narrower on the smallest. So the round edge never trims its corners (Dec 27). */
+@container (max-width: 246px) { .ct-lens__pop { --pop-rest: 50%; --pop-end: 50%; --pop-y: 50%; padding: 5px 8px; } .ct-lens__pop b { font-size: .95rem; } }
+@container (max-width: 180px) { .ct-lens__pop { max-width: 66%; } }
 .ct-lens__content.is-behind { opacity: .3; filter: blur(2px); }
 .ct-lens__popspark { position: absolute; inset: 0; }
 .ct-lens__popspark svg { width: 16px; height: 16px; }

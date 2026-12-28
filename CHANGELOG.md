@@ -45,6 +45,7 @@ What changed in Major Eye Test, newest first.
 - A guide's sign-off now covers its photo. If the photo, its crop or the picture changes later, the build stops until there's a new sign-off.
 - 38 pairs of majors that always count as close on the related-majors map, such as Economics and Finance. Each is on the other's inner ring, with "Similar subjects" as a reason. Richard chose them by judgment on Dec 26, 2026. `research/majors/major-lists.md` lists them.
 - Print a summary, on every finished guide: US Letter paper, black on white. It has the route the student chose and leaves out their interest code. It aims for one page, and a long one goes on to a second with its sections kept whole. A new check prints every finished guide, lists the ones that take two pages, and fails at three.
+- A check of the test's lenses: all 290 majors fit at five screen sizes, “5 in a row” shows only after a real fifth win, and a note on a phone makes the lenses smaller. It uses a new private page, `/dev/lenses`.
 
 ### Changed
 
@@ -65,6 +66,10 @@ What changed in Major Eye Test, newest first.
 
 ### Fixed
 
+- “5 in a row” shows only when a major really wins its fifth in a row. It no longer shows when a playoff starts, after Undo, or when a major on 4 wins loses. (Carotte)
+- On phones, the edge of the lens no longer trims the corners of the gold “5 in a row” badge at the sizes we check. The Lenses check now follows the badge through its animation at six sizes. (Carotte)
+- On small laptops, no major's description is cut off, and no long name runs into the edge of the lens. (Carotte)
+- On phones, the lenses shrink to make room for a note under the question. (Carotte)
 - On the desktop map of related majors, names and circles no longer overlap. Each outer major has a place of its own on the ring. (Carotte)
 - On the phone map of related majors, a long name no longer runs into the name next to it. (Carotte)
 - With JavaScript off, the links in the phone header have their full 44px to tap. (Carotte)

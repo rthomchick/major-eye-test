@@ -50,9 +50,8 @@ function LensFace({ side, name, field, description, kept, showDescription, layou
           description says, and it costs a line the long names need (Dec 18). */}
       {field && !desc ? <span className="ct-lens__field">{field}</span> : null}
       {desc ? <span className="ct-lens__desc">{description}</span> : null}
-      {kept ? <span className="ct-lens__kept">{isAuto(layout)
-        ? <><span className="ct-lens__long">{keptWords(kept, false)}</span><span className="ct-lens__short">{keptWords(kept, true)}</span></>
-        : keptWords(kept, layout === 'phone')}</span> : null}
+      {kept ? <span className="ct-lens__kept">{layout === 'phone' ? keptWords(kept, true)
+        : <><span className="ct-lens__long">{keptWords(kept, false)}</span><span className="ct-lens__short">{keptWords(kept, true)}</span></>}</span> : null}
     </>
   );
 }
@@ -111,37 +110,36 @@ export function Lens({ side = 'A', name, field, description, kept = false, showD
 }
 
 /** The test’s signature object: the gunmetal housing with lens A and lens B. Phones stack them, A on top. */
-// Retirement: a major kept `retireAt` times in a row leaves for good. Phoropter spots it two ways, so
-// clicks and the A/B keys both count: the lens just clicked gets a new major, or both lenses change at
-// once and one of them was a pick away from the cap. A screen reader hears it from a status line.
+// Retirement: a major that wins `retireAt` times in a row leaves for good. The page says which one, by
+// name, in `retired`, on the same render that brings its replacement (Dec 27). Phoropter never works it
+// out, because a playoff, Undo and a losing major on 4 wins can look the same from here. The name counts
+// only when that major leaves its lens. Leave it out on every other render, including after Undo.
+// A screen reader hears it from a status line.
 // The same line reads each new major: give `round` and `newMajorText`, the Test page's own text with
 // {number}, {side} and {major} (Dec 24).
-const keptN = (k) => (typeof k === 'number' ? k : k ? 1 : 0);
-export function Phoropter({ a, b, showDescriptions = true, layout, retireAt = 5, round, newMajorText, onPick, className }) {
-  const picked = useRef({ side: null, t: 0 });
-  const pick = (side) => { picked.current = { side, t: Date.now() }; onPick && onPick(side); };
+// On phones, a note under the question takes half its height off each lens: `noteLines` 1 or 2 (Dec 20).
+const NOTE_ROOM = { 1: '15px', 2: '27px' };
+export function Phoropter({ a, b, showDescriptions = true, layout, retired, retireAt = 5, round, newMajorText, noteLines = 0, onPick, className }) {
   const prev = useRef(null);
   const p = prev.current;
   const cur = { A: a || {}, B: b || {} };
-  const both = !!p && p.A.name !== cur.A.name && p.B.name !== cur.B.name;
-  const retiring = (S) => !!p && p[S].name !== cur[S].name
-    && ((picked.current.side === S && Date.now() - picked.current.t < 1000) || (both && p[S].n >= retireAt - 1));
+  const retiring = (S) => !!retired && !!p && p[S] === retired && cur.A.name !== retired && cur.B.name !== retired;
   const rA = retiring('A'), rB = retiring('B');
   const [msg, setMsg] = useState('');
   useLayoutEffect(() => {
     const was = prev.current;
     if (was) {
-      const out = [rA || rB ? say('lens.retired', { major: (rA ? was.A : was.B).name, number: retireAt }) : null];
-      if (newMajorText) ['A', 'B'].forEach((S) => { if (was[S].name !== cur[S].name) out.push(fill(newMajorText, { number: round, side: S, major: cur[S].name })); });
+      const out = [rA || rB ? say('lens.retired', { major: retired, number: retireAt }) : null];
+      if (newMajorText) ['A', 'B'].forEach((S) => { if (was[S] !== cur[S].name) out.push(fill(newMajorText, { number: round, side: S, major: cur[S].name })); });
       const words = out.filter(Boolean).join(' ');
       if (words) setMsg(words);
     }
-    prev.current = { A: { name: cur.A.name, n: keptN(cur.A.kept) }, B: { name: cur.B.name, n: keptN(cur.B.kept) } };
-  }, [cur.A.name, cur.B.name, keptN(cur.A.kept), keptN(cur.B.kept)]);
+    prev.current = { A: cur.A.name, B: cur.B.name };
+  }, [cur.A.name, cur.B.name]);
   return (
-    <div className={cx('ct-phoropter', isAuto(layout) ? 'ct-phoropter--auto' : layout === 'phone' && 'ct-phoropter--phone', className)}>
-      <Lens side="A" {...a} showDescription={showDescriptions} layout={layout} retiring={rA} onPick={pick} />
-      <Lens side="B" {...b} showDescription={showDescriptions} layout={layout} retiring={rB} onPick={pick} />
+    <div className={cx('ct-phoropter', isAuto(layout) ? 'ct-phoropter--auto' : layout === 'phone' && 'ct-phoropter--phone', className)} style={NOTE_ROOM[noteLines] ? { '--lens-note': NOTE_ROOM[noteLines] } : undefined}>
+      <Lens side="A" {...a} showDescription={showDescriptions} layout={layout} retiring={rA} onPick={onPick} />
+      <Lens side="B" {...b} showDescription={showDescriptions} layout={layout} retiring={rB} onPick={onPick} />
       <span className="ct-sr" role="status">{msg}</span>
     </div>
   );
