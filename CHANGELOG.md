@@ -67,6 +67,7 @@ What changed in Major Eye Test, newest first.
 ### Fixed
 
 - “5 in a row” shows only when a major really wins its fifth in a row. It no longer shows when a playoff starts, after Undo, or when a major on 4 wins loses. (Carotte)
+- On phones, the edge of the lens no longer trims the corners of the gold “5 in a row” badge at the sizes we check. The Lenses check now follows the badge through its animation at six sizes. (Carotte)
 - On small laptops, no major's description is cut off, and no long name runs into the edge of the lens. (Carotte)
 - On phones, the lenses shrink to make room for a note under the question. (Carotte)
 - On the desktop map of related majors, names and circles no longer overlap. Each outer major has a place of its own on the ring. (Carotte)

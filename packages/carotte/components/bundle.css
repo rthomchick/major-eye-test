@@ -1732,10 +1732,10 @@ a.ct-pickcard__name::after { content: ""; position: absolute; inset: 0; border-r
    gold and grows, gold glints burst around it, then it fades. Both new majors turn in after it. */
 @keyframes ct-pop-tart {
   0% { bottom: 18%; transform: translateX(-50%) scale(1); }
-  22% { bottom: 50%; transform: translateX(-50%) scale(1.2); }
-  32% { bottom: 44%; transform: translateX(-50%) scale(1.15); }
-  78% { bottom: 44%; transform: translateX(-50%) scale(1.15); opacity: 1; }
-  100% { bottom: 48%; transform: translateX(-50%) scale(1.25); opacity: 0; }
+  22% { bottom: 50%; transform: translate(-50%, var(--pop-y, 0%)) scale(1.2); }
+  32% { bottom: var(--pop-rest, 44%); transform: translate(-50%, var(--pop-y, 0%)) scale(1.15); }
+  78% { bottom: var(--pop-rest, 44%); transform: translate(-50%, var(--pop-y, 0%)) scale(1.15); opacity: 1; }
+  100% { bottom: var(--pop-end, 48%); transform: translate(-50%, var(--pop-y, 0%)) scale(1.25); opacity: 0; }
 }
 .ct-lens__pop {
   position: absolute; left: 50%; bottom: 18%; z-index: 2; display: flex; flex-direction: column; align-items: center; gap: 1px;
@@ -1745,9 +1745,11 @@ a.ct-pickcard__name::after { content: ""; position: absolute; inset: 0; border-r
 }
 .ct-lens__pop b { font-size: 1.05rem; line-height: 1.2; }
 .ct-lens__pop > span:not(.ct-spark) { font-size: .875rem; font-weight: 700; line-height: 1.25; }
-/* Small phone lenses: the message is narrower than the glass, so its corners aren't cut off. */
-@container (max-width: 220px) { .ct-lens__pop { padding: 5px 8px; } .ct-lens__pop.is-still { transform: translateX(-50%); } .ct-lens__pop b { font-size: .95rem; } }
-.ct-lens__pop.is-still { animation: none; bottom: 44%; transform: translateX(-50%) scale(1.15); }
+.ct-lens__pop.is-still { animation: none; bottom: var(--pop-rest, 44%); transform: translate(-50%, var(--pop-y, 0%)) scale(1.15); }
+/* Lenses under 275px: the message sits in the middle of the glass, its widest part, with less padding, and is
+   narrower on the smallest. So the round edge never trims its corners (Dec 27). */
+@container (max-width: 246px) { .ct-lens__pop { --pop-rest: 50%; --pop-end: 50%; --pop-y: 50%; padding: 5px 8px; } .ct-lens__pop b { font-size: .95rem; } }
+@container (max-width: 180px) { .ct-lens__pop { max-width: 66%; } }
 .ct-lens__content.is-behind { opacity: .3; filter: blur(2px); }
 .ct-lens__popspark { position: absolute; inset: 0; }
 .ct-lens__popspark svg { width: 16px; height: 16px; }

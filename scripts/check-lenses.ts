@@ -1,5 +1,5 @@
-// Checks the Test page's lenses on the private /dev/lenses page: every major fits, "5 in a row" shows only after a real fifth win, and
-// a note on a phone makes the lenses smaller.
+// Checks the Test page's lenses on the private /dev/lenses page: every major fits, "5 in a row" shows only after a real fifth win and
+// stays inside the glass, and a note on a phone makes the lenses smaller.
 //   node scripts/check-lenses.ts
 import fs from 'node:fs';
 import type { Page } from 'playwright';
@@ -210,6 +210,51 @@ five('stays away when a key picks the other lens right after a click', async (ta
     await saysNothing(tab);
   }
 });
+
+// ---------- The gold badge stays inside the glass ----------
+const FAINT = 1 / 3; // skip the end of its fade, once less than a third of it shows
+const ROUNDING = 0.5; // px
+/** Runs in the page. How far the badge's rounded corners reach past the glass, every 10ms of its animation. */
+const badgeEdge = () => {
+  const badge = document.querySelector<HTMLElement>('.ct-lens__pop')!;
+  const lens = badge.closest<HTMLElement>('.ct-lens')!;
+  const box = lens.getBoundingClientRect();
+  const [cx, cy, glass] = [box.left + box.width / 2, box.top + box.height / 2, lens.clientWidth / 2];
+  const motion = badge.getAnimations()[0];
+  motion.pause();
+  const moments: { ms: number; past: number; shows: number }[] = [];
+  for (let ms = 0; ms < Number(motion.effect!.getComputedTiming().endTime); ms += 10) {
+    motion.currentTime = ms;
+    const style = getComputedStyle(badge);
+    const b = badge.getBoundingClientRect();
+    const r = parseFloat(style.borderTopLeftRadius) * new DOMMatrix(style.transform).a;
+    let past = -Infinity;
+    for (const [x, toX] of [[b.left + r, -1], [b.right - r, 1]])
+      for (const [y, toY] of [[b.top + r, -1], [b.bottom - r, 1]])
+        for (let turn = 0; turn <= 90; turn += 5) {
+          const angle = (turn * Math.PI) / 180;
+          past = Math.max(past, Math.hypot(x + toX * r * Math.cos(angle) - cx, y + toY * r * Math.sin(angle) - cy) - glass);
+        }
+    moments.push({ ms, past, shows: Number(style.opacity) });
+  }
+  return { size: Math.round(box.width), moments };
+};
+for (const [w, h] of [[390, 664], [390, 844], [844, 390], [1024, 600], [1366, 641], [1280, 800]] as const)
+  checks.push({
+    name: `The gold badge at ${w}x${h} never crosses the edge of the lens`,
+    size: [w, h],
+    motion: true,
+    run: async (tab) => {
+      await play(tab, { rounds: 25 });
+      await winRow(tab, 5, 'key');
+      const { size, moments } = await tab.evaluate(badgeEdge);
+      const clear = moments.filter((m) => m.shows >= FAINT);
+      must(clear.length > 80, `It only shows for ${clear.length * 10}ms, so this check is wrong`);
+      const worst = clear.reduce((a, b) => (b.past > a.past ? b : a));
+      must(worst.past <= ROUNDING, `In a ${size}px lens, its corners reach ${worst.past.toFixed(1)}px past the edge, ${worst.ms}ms in`);
+      seen.push(`The gold badge at ${w}x${h}: inside a ${size}px lens for its whole animation, up to the last of its fade`);
+    },
+  });
 
 // ---------- Notes on a phone ----------
 const lensWidth = async (tab: Page, note?: 'playoff' | 'familiar') => {

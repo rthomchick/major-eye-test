@@ -106,7 +106,7 @@ To see them, run `npm run dev` and open `/dev/states`.
 | What happens when it's used: scrolling, pressing, the keyboard, large text, JavaScript off | `scripts/check-behavior.ts` | `node scripts/check-behavior.ts copy link` |
 | The related-majors map, for all 290 majors | `scripts/check-map.ts` | `node scripts/check-map.ts geology` |
 | Scrolling sideways, text size, tap targets, at every page size | `scripts/check-pages.ts`, by itself | `node scripts/check-pages.ts --page /majors/geology` |
-| The test's lenses, for all 290 majors: nothing cut, “5 in a row” only after a fifth win, room for a note | `scripts/check-lenses.ts`, on `/dev/lenses` | `node scripts/check-lenses.ts 1366x641` |
+| The test's lenses, for all 290 majors: nothing cut, “5 in a row” only after a fifth win and inside the glass, room for a note | `scripts/check-lenses.ts`, on `/dev/lenses` | `node scripts/check-lenses.ts 1366x641` |
 | The printed summary: two pages at most, sections whole, black, 11 point or bigger | `scripts/check-print.ts`, by itself | `node scripts/check-print.ts` |
 | How each state looks, in three themes | `scripts/take-screenshots.ts`, by itself | Open `screenshots/index.html` |
 
