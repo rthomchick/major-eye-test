@@ -78,8 +78,54 @@ check('Home, no fields: Start is off until one is on', '/', async (tab) => {
   must(await start(tab).isEnabled(), 'Start didn’t come back');
 });
 
-// ---------- Links ----------
+// ---------- A press while the page is still starting, before it could have read the saved setup ----------
 const own = { rounds: 40, fields: ['ARTS', 'HUM'], showDescriptions: true };
+/** Presses a button at one of two moments: when React starts on the setup, or just after its first drawing. On a slow phone, both can last a while. */
+const pressEarly = (selector: string, moment: 'starting' | 'drawn') => async (tab: Page) => {
+  await having(own)(tab);
+  await tab.route('**/test', (r) => r.fulfill({ contentType: 'text/html', body: '<title>Stand-in</title>' }));
+  await tab.addInitScript(([s, when]) => {
+    const press = () => {
+      document.documentElement.dataset.pressed = '';
+      document.querySelector<HTMLElement>(s)!.click();
+    };
+    const island = () => document.querySelector(s)?.closest('astro-island');
+    if (when === 'starting') {
+      const watch = new MutationObserver(() => {
+        if (!island() || island()!.hasAttribute('ssr')) return;
+        watch.disconnect();
+        press();
+      });
+      watch.observe(document, { subtree: true, childList: true, attributeFilter: ['ssr'] });
+      return;
+    }
+    // React tells its developer tools about each drawing. After one that took a while, it lets the browser handle presses before it goes on.
+    const line = new MessageChannel();
+    line.port1.onmessage = press;
+    let pressed = false;
+    const onCommitFiberRoot = (_: number, root: { containerInfo: Element }) => {
+      if (pressed || root.containerInfo !== island()) return;
+      pressed = true;
+      line.port2.postMessage('');
+      for (const start = performance.now(); performance.now() - start < 20; );
+    };
+    Object.assign(window, { __REACT_DEVTOOLS_GLOBAL_HOOK__: { supportsFiber: true, inject: () => 1, onCommitFiberRoot, onCommitFiberUnmount() {}, onPostCommitFiberRoot() {} } });
+  }, [selector, moment] as const); // prettier-ignore
+};
+for (const moment of ['starting', 'drawn'] as const) {
+  check(`Home, pressed early (${moment}): Adjust opens the options, and they stay open`, '/', async (tab) => {
+    must(await tab.evaluate(() => 'pressed' in document.documentElement.dataset), 'It never pressed, so this check isn’t looking at anything');
+    await tab.waitForTimeout(200);
+    must(await isOpen(tab), 'The options closed again');
+  }, { before: pressEarly('.ct-startcard button', moment) }); // prettier-ignore
+  check(`Home, pressed early (${moment}): Start keeps the student’s own setup`, '/', async (tab) => {
+    await tab.waitForURL('**/test', { timeout: 5000 });
+    const s = await settings(tab);
+    must(s.rounds === 40 && s.fields.join() === 'ARTS,HUM', `The student’s own setup became ${s.rounds} rounds and ${s.fields.length} fields`);
+  }, { before: pressEarly('.home-start button', moment) }); // prettier-ignore
+}
+
+// ---------- Links ----------
 const link = '/?rounds=20&areas=SCI,ENG,HLTH&desc=0';
 const keptOwn = async (tab: Page) => {
   const s = await settings(tab);

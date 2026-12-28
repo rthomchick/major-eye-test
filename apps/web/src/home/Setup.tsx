@@ -1,5 +1,5 @@
 // The setup card, its options and Start. Changes last for this visit, and Start saves them, unless they came from a counselor's link.
-import { Fragment, useEffect, useState } from 'react';
+import { Fragment, useEffect, useLayoutEffect, useState } from 'react';
 import catalog from 'virtual:catalog';
 import { app } from '../app-words.ts';
 import { Button, InlineMessage, StartCard, TestOptions, Toast } from '../carotte.js';
@@ -11,6 +11,9 @@ import { homeView, type Field } from './view.ts';
 import { say } from './words.ts';
 
 const MESSAGE_LASTS = 4000; // Carotte's Toast README says about four seconds
+// Runs before the page can be pressed. A plain effect runs a moment later on a slow phone, so it could undo a press on Adjust, and Start could
+// save the usual setup over the student's own. The server only draws, and React warns if it's asked for a layout effect there.
+const useBeforePresses = typeof window === 'undefined' ? useEffect : useLayoutEffect;
 const PHONE = '(max-width: 600px)'; // as in home.css
 
 type Props = {
@@ -32,7 +35,7 @@ export default function Setup({ fields, usual, messageStays }: Props) {
   const [showing, setShowing] = useState(false);
   const [phone, setPhone] = useState(false);
 
-  useEffect(() => {
+  useBeforePresses(() => {
     const saved = student();
     const { rounds, fields: chosen, showDescriptions } = saved.settings();
     const asked = readLink(location.search, fields.map((f) => f.id));

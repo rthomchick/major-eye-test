@@ -63,6 +63,7 @@ Get a picture's address from `virtual:photo-files`, by its Unsplash ID.
 - Only `src/student.ts` connects a page to saved tests. Call `useTests()` in a part. It's `undefined` until the page has looked, so the first drawing is the same for everyone.
 - All scoring comes from `src/test-rules/`. Never work out a code, a share or a rank on a page.
 - Saved settings, such as the route, go through `student().saveSettings()`.
+- If a part reads saved settings when it starts and a press can change them, read them in a layout effect, as `src/home/Setup.tsx` does. On a slow phone, a plain effect runs after the first press and undoes it.
 - To open Home with “Test canceled” or “All tests deleted”, use `homeWith('canceled')` or `homeWith('deleted')`, from `src/home/message.ts`.
 - A counselor's setup reaches the Test page after the `#` in its address, and it's never saved. Read it with `readLink()` from `src/setup-link.ts`. Without one, the setup is in the saved settings.
 - Nothing about the student leaves the browser. If a page would store or send anything new, stop and ask Richard.
