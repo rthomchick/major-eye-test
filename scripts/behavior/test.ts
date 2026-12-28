@@ -270,6 +270,48 @@ for (const how of ['button', 'Esc'] as const) {
     must(!(await savedTests(tab)).length, 'The canceled test was saved');
   });
 }
+// On a small laptop, the button starts under the feedback bar. Its message has to show before a second Esc can count.
+/** Runs in the page. Says where the button is. With `press`, it presses Esc first and looks at once, before the browser can take another press. */
+const lookAtCancel = (press: boolean) => {
+  if (press) document.body.dispatchEvent(new KeyboardEvent('keydown', { key: 'Escape', bubbles: true, cancelable: true }));
+  const button = document.querySelector<HTMLElement>('.ct-confirm')!;
+  const box = button.getBoundingClientRect();
+  const bar = document.querySelector('.site-feedback')!.getBoundingClientRect().top;
+  return { shows: box.top >= 0 && box.bottom <= bar, says: button.innerText, y: scrollY, where: `${Math.round(box.top)} to ${Math.round(box.bottom)}px, and the bar starts at ${Math.round(bar)}px` };
+};
+for (const [width, height] of [[1366, 641], [1280, 640]] as const) {
+  const small = { viewport: { width, height }, reducedMotion: 'no-preference' } as const;
+  for (const [what, picks, tests] of [['4 picks', 4, undefined], ['1 pick and a note', 1, history(1)]] as const)
+    check(`Esc at ${width}x${height}, with ${what}: the whole message shows after one press, and a second press goes Home`, '/test', async (tab) => {
+      const asks = picks === 1 ? J('data/pages/test.json').text.find((t: any) => t.id === 'discard').one : say('discard', { number: picks });
+      const shows = (at: ReturnType<typeof lookAtCancel>, when: string) => must(at.says === asks && at.shows, `${when}, it says “${at.says}” at ${at.where}`);
+      for (let n = 0; n < picks; n++) await pickNewest(tab, n % 2 ? 'keys' : 'mouse');
+      const before = await tab.evaluate(lookAtCancel, false);
+      must(before.y === 0, 'Picking a lens scrolled the page');
+      must(!before.shows, 'The button shows from the start, so this check isn’t looking at anything');
+      shows(await tab.evaluate(lookAtCancel, true), 'Right after Esc');
+      await tab.waitForTimeout(300);
+      shows(await tab.evaluate(lookAtCancel, false), 'A moment later');
+      await tab.keyboard.press('Escape');
+      await tab.waitForURL((u) => u.pathname === '/');
+      await tab.getByText(home('canceled')).waitFor({ timeout: 3000 });
+    }, { ...small, tests: tests && [...tests] }); // prettier-ignore
+  check(`Esc at ${width}x${height}: holding it down, or pressing it when the message is out of view, never ends the test`, '/test', async (tab) => {
+    for (let n = 0; n < 4; n++) await pickNewest(tab);
+    const still = async (after: string) => {
+      await tab.waitForTimeout(200);
+      must(new URL(tab.url()).pathname === '/test', `${after} ended the test`);
+      const at = await tab.evaluate(lookAtCancel, false);
+      must(at.says === say('discard', { number: 4 }) && at.shows, `After ${after}, it says “${at.says}” at ${at.where}`);
+    };
+    for (let n = 0; n < 10; n++) await tab.keyboard.down('Escape'); // the browser marks all but the first as held down
+    await still('Holding Esc');
+    await tab.keyboard.up('Escape');
+    await tab.evaluate(() => window.scrollTo({ top: 0, behavior: 'instant' }));
+    await tab.keyboard.press('Escape');
+    await still('Esc with the message out of view');
+  }, small);
+}
 check('Reload or leave: the browser asks only when there are picks, and then they’re gone', '/test', async (tab, { site }) => {
   const asked: string[] = [];
   let answer: 'accept' | 'dismiss' = 'dismiss';

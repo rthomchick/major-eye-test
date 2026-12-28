@@ -1,6 +1,7 @@
 // The test itself: the round count, the question, the lenses and the controls. Its majors come from the shared rules, and a finished test is
 // saved by the history module. Nothing is saved until the end.
 import { useEffect, useLayoutEffect, useRef, useState } from 'react';
+import { flushSync } from 'react-dom';
 import catalog from 'virtual:catalog';
 import { app } from '../app-words.ts';
 import { Button, ConfirmButton, GameHead, InlineMessage } from '../carotte.js';
@@ -19,6 +20,17 @@ const useBeforePresses = typeof window === 'undefined' ? useEffect : useLayoutEf
 const anySeed = () => crypto.getRandomValues(new Uint32Array(1))[0];
 const begin = (setup: Setup, tests: SavedTest[], seed: number) =>
   rules.startTest({ saved: tests.map((t) => t.rounds), rounds: setup.rounds, fields: setup.fields, random: numbersFrom(seed) });
+
+const ROOM = 12; // px, between the Cancel test button and the feedback bar
+/** Scrolls the page, at once, if any of this is off the screen or under the feedback bar. Says whether the page moved. */
+const bringIntoView = (part: HTMLElement) => {
+  const { top, bottom } = part.getBoundingClientRect();
+  const end = Math.min(innerHeight, document.querySelector('.site-feedback')?.getBoundingClientRect().top ?? innerHeight);
+  if (top >= 0 && bottom <= end) return false;
+  const was = scrollY;
+  window.scrollBy({ top: bottom > end ? bottom + ROOM - end : top - ROOM, behavior: 'instant' });
+  return scrollY !== was;
+};
 
 type Props = {
   /** Field names, by code, in order */
@@ -72,6 +84,15 @@ export default function Game({ fields, usual, staged }: Props) {
     setArmed(pressed);
   };
 
+  // On a small laptop, the button can be under the feedback bar. A press of Esc counts only if its message was already in view.
+  const escape = () => {
+    const button = cancelBox.current!.querySelector('button')!;
+    const asking = button.dataset.armed;
+    if (asking && bringIntoView(button)) return;
+    flushSync(() => button.click()); // draws the message now, because it can be on a different line from the button
+    if (!asking && now.current.state.rounds.length) bringIntoView(button);
+  };
+
   useBeforePresses(() => {
     const saved = student();
     if (!saved.canSave()) return setBlocked(true);
@@ -89,7 +110,7 @@ export default function Game({ fields, usual, staged }: Props) {
       const means = keyMeans(e);
       if (!means || isPaused() || e.defaultPrevented || (e.target as Element).closest?.('input, textarea, select, [contenteditable], dialog, [role="dialog"]')) return;
       e.preventDefault();
-      if (means === 'cancel') cancelBox.current?.querySelector('button')?.click();
+      if (means === 'cancel') escape();
       else if (means === 'undo') undo();
       else pick(means);
     };
