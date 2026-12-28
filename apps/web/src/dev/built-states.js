@@ -5,6 +5,7 @@
 // A state with several images on different pages gives each image its own address. A state with no image can have several too, each with
 // a short name: { loading: '/dev/…', failed: '/dev/…' }.
 const major = (name) => `/dev/states/major/${name}`;
+const home = (name) => `/dev/states/home/${name}`;
 const shared = (name) => `/dev/states/shared/${name}`;
 const nav = (images) => Object.fromEntries(Object.entries(images).map(([image, name]) => [`global-navigation/${image}`, shared(name)]));
 const crumbs = ['microbiology', 'geology', 'horticulture', 'music-education', 'studio-art', 'industrial-and-systems-engineering'];
@@ -37,6 +38,24 @@ export default {
     }),
     Closed: { 'feedback/footer-closed': '/majors/geology', 'global-navigation/feedback-footer': shared('bar') },
   },
+  Home: {
+    'First visit': home('first-visit'),
+    Returning: { 'home/returning-same-as-last-time': home('returning'), 'home/menu-open': home('menu') },
+    'Setup changed': home('setup-changed'),
+    'Options open': home('options-open'),
+    'Until done': home('until-done'),
+    'STEM preset': home('stem-preset'),
+    'Few new majors': home('few-new'),
+    'No new majors': home('none-new'),
+    'No fields': home('no-fields'),
+    'Counselor link': home('counselor-link'),
+    'Bad counselor link': home('bad-counselor-link'),
+    'Tester link': home('tester-link'),
+    'Test canceled': home('test-canceled'),
+    'All tests deleted': home('tests-deleted'),
+    'Saved data blocked': home('storage-blocked'),
+    'JavaScript off': home('no-scripts'),
+  },
   Major: {
     'No test yet': major('no-test'),
     'One or two tests': major('one-test'),
@@ -65,6 +84,6 @@ export default {
   },
 }; // prettier-ignore
 
-// Real pages, as a student gets them. "npm run check" measures these too: a full guide, one with parts missing, one with no guide, and one
+// Real pages, as a student gets them. "npm run check" measures these too: Home, a full guide, one with parts missing, one with no guide, and one
 // with no colleges.
-export const realPages = ['/majors/geology', '/majors/italian', '/majors/microbiology', '/majors/motorsport-engineering', major('colleges-all')];
+export const realPages = ['/', '/majors/geology', '/majors/italian', '/majors/microbiology', '/majors/motorsport-engineering', major('colleges-all')];

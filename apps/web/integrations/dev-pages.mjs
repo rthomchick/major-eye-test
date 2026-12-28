@@ -4,6 +4,7 @@ const pages = {
   '/dev/lenses': '../src/dev/lenses.astro',
   '/dev/states': '../src/dev/states.astro',
   '/dev/states/shared/[state]': '../src/dev/shared-state.astro',
+  '/dev/states/home/[state]': '../src/dev/home-state.astro',
   '/dev/states/major/[state]': '../src/dev/major-state.astro',
 };
 

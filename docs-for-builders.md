@@ -63,6 +63,9 @@ Get a picture's address from `virtual:photo-files`, by its Unsplash ID.
 - Only `src/student.ts` connects a page to saved tests. Call `useTests()` in a part. It's `undefined` until the page has looked, so the first drawing is the same for everyone.
 - All scoring comes from `src/test-rules/`. Never work out a code, a share or a rank on a page.
 - Saved settings, such as the route, go through `student().saveSettings()`.
+- If a part reads saved settings when it starts and a press can change them, read them in a layout effect, as `src/home/Setup.tsx` does. On a slow phone, a plain effect runs after the first press and undoes it.
+- To open Home with “Test canceled” or “All tests deleted”, use `homeWith('canceled')` or `homeWith('deleted')`, from `src/home/message.ts`.
+- A counselor's setup reaches the Test page after the `#` in its address, and it's never saved. Read it with `readLink()` from `src/setup-link.ts`. Without one, the setup is in the saved settings.
 - Nothing about the student leaves the browser. If a page would store or send anything new, stop and ask Richard.
 
 ## Printing
@@ -90,7 +93,7 @@ Get a picture's address from `virtual:photo-files`, by its Unsplash ID.
 
 Every state in `docs/state-checks.md` needs a private address, so a person and the checks can open it.
 
-1. Add the state to `src/dev/states/<page>.ts`: which sample, how many saved tests, what to change in the sample, and what to press.
+1. Add the state to `src/dev/states/<page>.ts`: which sample, how many saved tests, what to change in the sample, and what to press. `Staged.astro` can also block saving, or add what comes after the page's address.
 2. Add its address to `src/dev/built-states.js`, spelled as in `docs/state-checks.md`. Add the page's real addresses to `realPages` there.
 3. For a new page, copy `src/dev/major-state.astro` and list it in `integrations/dev-pages.mjs`.
 
@@ -103,7 +106,7 @@ To see them, run `npm run dev` and open `/dev/states`.
 | What | Where | Run it alone |
 |---|---|---|
 | What the page works out | `tests/<page>.mjs`, listed in `tests/all.mjs` | `node tests/major.mjs` |
-| What happens when it's used: scrolling, pressing, the keyboard, large text, JavaScript off | `scripts/check-behavior.ts` | `node scripts/check-behavior.ts copy link` |
+| What happens when it's used: scrolling, pressing, the keyboard, large text, JavaScript off | `scripts/behavior/<page>.ts`. `kit.ts` there has three checks every page needs | `node scripts/check-behavior.ts copy link` |
 | The related-majors map, for all 290 majors | `scripts/check-map.ts` | `node scripts/check-map.ts geology` |
 | Scrolling sideways, text size, tap targets, at every page size | `scripts/check-pages.ts`, by itself | `node scripts/check-pages.ts --page /majors/geology` |
 | The test's lenses, for all 290 majors: nothing cut, “5 in a row” only after a fifth win and inside the glass, room for a note | `scripts/check-lenses.ts`, on `/dev/lenses` | `node scripts/check-lenses.ts 1366x641` |

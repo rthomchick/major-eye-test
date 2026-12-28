@@ -1,0 +1,16 @@
+---
+// One private state of Home: /dev/states/home/first-visit
+import { loadContent } from '../content.ts';
+import HomePage from '../home/HomePage.astro';
+import Staged from './Staged.astro';
+import { homeStates } from './states/home.ts';
+
+export const prerender = true;
+export const getStaticPaths = () => Object.keys(homeStates).map((state) => ({ params: { state } }));
+---
+
+<HomePage content={await loadContent()} hidden messageStays>
+  <Staged slot="head" {...homeStates[Astro.params.state!]} />
+  {/* A picture of the whole page would have the bar across the middle. The drawings have it at the end. The real page is checked with it pinned. */}
+  <style slot="head" is:inline set:html=".site-feedback { position: static !important; }"></style>
+</HomePage>

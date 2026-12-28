@@ -1,0 +1,27 @@
+/* Home. Only the space between parts and the introduction's type; the parts' own looks come from Carotte. */
+.home { display: grid; gap: 28px; padding-block: 28px 72px; }
+.home-intro { margin: 0 0 31px; font: 400 1.4rem/1.55 var(--font-body); }
+.home-blocked { margin-top: 18px; }
+.home-start { margin-top: 18px; }
+.home-start p { margin: 14px 0 0; color: var(--text-muted); font-size: 1.02rem; line-height: 1.5; text-align: center; }
+/* Until a counselor's setup is in. See HomePage.astro. */
+[data-setup='waiting'] .home-setup { visibility: hidden; }
+
+/* Side by side once both fit. The eye chart's biggest word needs 504px, and a counselor's five rounds buttons need 389px. The space at the top shrinks on a short screen, so Start stays above
+   the feedback bar. */
+@media (min-width: 1024px) {
+  .home { grid-template-columns: minmax(504px, 1.08fr) minmax(0, 1fr); gap: clamp(28px, 17.2vw - 148px, 72px); padding-block: clamp(28px, 100vh - 688px, 112px) 72px; align-items: start; }
+  .home-side { padding-top: 31px; }
+}
+
+/* On a phone, Start comes right after the eye chart, so it stays above the feedback bar, and the introduction goes last */
+@media (max-width: 600px) {
+  .home { display: flex; flex-direction: column; gap: 18px; padding-block: 12px 96px; }
+  .home :is(.home-side, .home-setup) { display: contents; }
+  .home-blocked { order: 1; margin: 0; }
+  .home-start { order: 2; margin: 0; }
+  .home-card { order: 3; }
+  .home-intro { order: 4; margin: 0; font-size: 1.05rem; line-height: 1.52; }
+  .home-start .ct-btn { min-height: 60px; font-size: 1.2rem; }
+  .home-start p { margin-top: 10px; font-size: .92rem; }
+}
