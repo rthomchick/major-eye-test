@@ -10,7 +10,7 @@ import { pauseTest } from '../test/pause.ts';
 import { LONGEST_CODE, LONGEST_COMMENT, codeIn, deviceOf, fits, hasAnswer, isCode, makeNote, placeOf, type Answers, type Place } from './note.ts';
 import { questions } from './questions.ts';
 import { send, sendWaiting } from './send.ts';
-import { waitingNotes, type Store } from './waiting.ts';
+import { waitingNotes } from './waiting.ts';
 
 declare global {
   interface Window {
@@ -21,7 +21,7 @@ declare global {
 /** `asking` is the form. The others are what the last press of Send feedback did. */
 type Stage = 'asking' | 'sending' | 'sent' | 'waiting' | 'failed';
 
-const waiting = waitingNotes(() => (window.madeUpStore as Store) ?? window.localStorage);
+const waiting = waitingNotes();
 
 const here = (): Place =>
   placeOf(location.pathname, {

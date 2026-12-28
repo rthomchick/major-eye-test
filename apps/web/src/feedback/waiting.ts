@@ -4,9 +4,11 @@ import { feedbackSent } from '../../../../schema/records.ts';
 import type { Note } from './note.ts';
 
 const START = 'met:feedback:';
-export type Store = Pick<Storage, 'getItem' | 'setItem' | 'removeItem'> & Partial<Pick<Storage, 'key' | 'length'>>;
+type Store = Pick<Storage, 'getItem' | 'setItem' | 'removeItem'> & Partial<Pick<Storage, 'key' | 'length'>>;
+// This is the one place besides history.ts that uses the browser's storage. It never touches saved tests or settings.
+const browser = (): Store => (window.madeUpStore as Store | undefined) ?? window.localStorage;
 
-export function waitingNotes(storage: () => Store) {
+export function waitingNotes(storage = browser) {
   const here = new Set<string>(); // the made-up store can't list what's in it, so this page's own notes are remembered
   const ids = (store: Store) =>
     store.key ? Array.from({ length: store.length! }, (_, i) => store.key!(i)!).filter((k) => k?.startsWith(START)).map((k) => k.slice(START.length)) : [...here]; // prettier-ignore

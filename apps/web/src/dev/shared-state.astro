@@ -48,7 +48,7 @@ const major = crumb && majors[crumb.major];
       }
     </script>
     {/* The sheet belongs to the screen, so the page is as tall as the screen, and a picture of it shows what a student sees */}
-    <style is:inline set:html="html, body { height: 100%; overflow: hidden; }"></style>
+    <style is:inline set:html="html, body { height: 100%; overflow: hidden; } main { position: fixed; top: var(--hdr); left: 0; right: 0; }"></style>
   </Fragment>
 </HomePage>
 ) : feedbackLinks ? (
