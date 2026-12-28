@@ -137,12 +137,13 @@ const summary = (id, change) => page(id, change).guide.summary;
   const s = summary('geology');
   same('the printed summary has the first three lines of each list', [s.loveIt, s.thinkTwice].map((l) => l.length), [3, 3]);
   is('and no source numbers or letters, because its source list isn’t on the paper', ![s.overview, s.howYouGetIn, ...Object.values(s.whatToDo)].some((t) => /\[\w\]|undefined/.test(t) || !t), s);
-  same('its jobs have pay, growth and how much AI can do', [s.jobs[0], s.growthYear, s.checked], [{ name: 'Hydrologist', pay: '$90,000', hourly: false, growth: '+2%', ai: 'High' }, '2035', 'December 2026']);
-  same('hourly pay is marked, and so is a job with no rating', (({ pay, hourly, ai }) => [pay, hourly, ai])(summary('italian').jobs[0]), ['$28.00', true, 'Not rated']);
+  same('its jobs have pay, growth and how much AI can do', [s.jobs[0], s.growthYear, s.checked], [{ name: 'Hydrologist', pay: '$90,000', growth: '+2%', ai: 'High' }, '2035', 'December 2026']);
+  same('hourly pay says so, and a job with no rating does too', (({ pay, ai }) => [pay, ai])(summary('italian').jobs[0]), ['$28.00 an hour', 'Not rated']);
   same('it names where the figures come from, once each', s.sourcesLine, 'Job figures come from U.S. Bureau of Labor Statistics. College figures come from U.S. Department of Education.');
   same('with no college figures, it doesn’t name a source for them', summary('geology', (c) => delete c.majorFigures.geology).sourcesLine, 'Job figures come from U.S. Bureau of Labor Statistics.');
   is('with no jobs rated, it has no AI ratings', !summary('geology', (c) => jobsOf(c).forEach((j) => delete j.aiRating)).rated);
   same('pay above the government’s cap says so', summary('geology', (c) => (jobsOf(c)[0].pay.median = { amount: 239200, moreThan: true })).jobs[0].pay, 'More than $239,200');
+  same('and so does hourly pay above the cap', summary('italian', (c) => (c.jobFigures.translator.pay.median = { amount: 115, moreThan: true })).jobs[0].pay, 'More than $115.00 an hour');
 }
 
 const jobPhotos = (change) => {

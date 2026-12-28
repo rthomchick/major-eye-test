@@ -354,13 +354,15 @@ export function majorView(id: string, c: Content) {
       thinkTwice: g.whoItFits.thinkTwice.slice(0, 3) as string[],
       growthYear: lastYear(years(jobs[0].figures.sources.outlook)),
       rated,
-      jobs: jobs.map(({ name, figures: { pay, growth, aiRating } }) => ({
-        name,
-        pay: pay.median.moreThan ? say('payOver', { pay: money(pay.median.amount, pay.per) }) : money(pay.median.amount, pay.per),
-        hourly: pay.per === 'hour',
-        growth: signed(growth),
-        ai: aiRating ? app(`ai.level${LEVELS.indexOf(aiRating) + 1}`) : say('notRated'),
-      })),
+      jobs: jobs.map(({ name, figures: { pay, growth, aiRating } }) => {
+        const amount = pay.median.moreThan ? say('payOver', { pay: money(pay.median.amount, pay.per) }) : money(pay.median.amount, pay.per);
+        return {
+          name,
+          pay: pay.per === 'hour' ? say('printHourly', { pay: amount }) : amount,
+          growth: signed(growth),
+          ai: aiRating ? app(`ai.level${LEVELS.indexOf(aiRating) + 1}`) : say('notRated'),
+        };
+      }),
       howYouGetIn: plain(g.getReady.howYouGetIn),
       whatToDo: { 'high-school': plain(g.getReady.whatToDo.highSchool), 'community-college': plain(g.getReady.whatToDo.communityCollege) },
       sourcesLine,

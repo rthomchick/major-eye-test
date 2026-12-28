@@ -911,6 +911,12 @@
       "when": "Printed summary"
     },
     {
+      "id": "printHourly",
+      "kind": "built-sentence",
+      "text": "{pay} an hour",
+      "when": "Printed summary"
+    },
+    {
       "id": "printSources",
       "kind": "built-sentence",
       "text": "Job figures come from {jobs}. College figures come from {colleges}.",

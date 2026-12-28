@@ -16,14 +16,21 @@ export type MajorState = {
 };
 const fed = (c: Content) => c.outcomeFigures.newYorkFed.find((g: any) => g.id === c.majors.geology.outcomeGroups.newYorkFed);
 const firstJob = (c: Content) => c.jobFigures[c.guides.geology.careers.jobs[0].job];
-/** Gives Geology a fifth job and the longer text, repeated `times` over */
-const longer = (times: number) => (c: Content) => {
-  const text = (s: string) => Array(times).fill(s).join(' ');
+const again = (times: number) => (s: string) => Array(times).fill(s).join(' ');
+/** Gives Geology the longer “love it” and “think twice” lines, repeated `times` over */
+const longLists = (times: number) => (c: Content) => {
+  const text = again(times);
   const g = c.guides.geology;
-  g.tagline.text = long.tagline;
-  g.whatItsLike.overview = { text: text(long.overview) };
   g.whoItFits.loveIt = long.loveIt.map(text);
   g.whoItFits.thinkTwice = long.thinkTwice.map(text);
+};
+/** Gives Geology a fifth job and all the longer text, repeated `times` over */
+const longer = (times: number) => (c: Content) => {
+  const text = again(times);
+  const g = c.guides.geology;
+  longLists(times)(c);
+  g.tagline.text = long.tagline;
+  g.whatItsLike.overview = { text: text(long.overview) };
   g.careers.jobs.push({ job: 'geological-technician' });
   g.getReady.howYouGetIn = { text: text(long.howYouGetIn) };
   g.getReady.whereToCheck = long.whereToCheck;
@@ -89,7 +96,14 @@ export const majorStates: Record<string, MajorState> = {
   'sources-folded': { tests: 1, only: 'keep-exploring', steps: [{ press: '.ct-sources__acc' }] },
   'under-construction': { major: 'microbiology', tests: 1 },
   'no-scripts': { tests: 1 },
-  // Opened by scripts/check-print.ts, to see that a long summary prints on two pages and that three are refused
+  // Opened by scripts/check-print.ts: one that fits on a page with two lines in each list, one that prints on two pages with all three, and one
+  // that takes three and is refused
+  'summary-one-page': {
+    change: (c) => {
+      longLists(2)(c);
+      c.guides.geology.careers.jobs.pop(); // leaves enough room on the page for two lines, but not for three
+    },
+  },
   'summary-two-pages': { change: longer(1) },
-  'summary-three-pages': { change: longer(5) },
+  'summary-three-pages': { change: longer(4) },
 };

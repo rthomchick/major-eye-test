@@ -1,6 +1,7 @@
 // Presses “Print a summary” on every finished guide, on both routes, and checks what would come out of the printer: US Letter paper, black
-// on white, with no text under 11 point. One page is the aim. Two are fine, and get listed. Three or more fail.
-// Checks the sample guides, a made-up long one, and the real guides in the live build once there are any.
+// on white, with no text under 11 point. One page is the aim, with two lines in each list if that makes it fit. Two pages are fine, with all three
+// lines, and get listed. Three or more fail.
+// Checks the sample guides, three made-up long ones, and the real guides in the live build once there are any.
 //   node scripts/check-print.ts [--save <folder>]   also saves each PDF
 import fs from 'node:fs';
 import path from 'node:path';
@@ -33,7 +34,8 @@ const look = () => {
     if (style.color !== 'rgb(0, 0, 0)') wrong.push(`“${what.slice(0, 40)}” isn’t black: ${style.color}`);
   }
   const text = (s: string) => [...document.querySelectorAll<HTMLElement>(s)].filter((e) => e.getClientRects().length).map((e) => e.innerText);
-  return { wrong, whole: text('[data-summary] [data-whole]'), foot: text('[data-summary] footer')[0], all: document.body.innerText };
+  const short = document.querySelector('[data-summary]')!.classList.contains('is-short');
+  return { wrong, short, whole: text('[data-summary] [data-whole]'), foot: text('[data-summary] footer')[0], all: document.body.innerText };
 };
 /** Presses the button, and holds the page as it is when the print window opens */
 const press = async (tab: Page) => {
@@ -65,18 +67,17 @@ const checkAll = (jobs: Job[], entry: string) =>
         const pdf = await tab.pdf({ preferCSSPageSize: true, printBackground: true });
         if (save) fs.writeFileSync(path.join(save, `${name}-${route}.pdf`), pdf);
         const pages = readPdf(pdf);
-        const short = await tab.evaluate(() => document.querySelector('[data-summary]')!.classList.contains('is-short'));
         const problems = problemsWith(pages, wanted);
-        const result = `${pages.length} page${pages.length > 1 ? 's' : ''}${short ? ', with two lines in each list' : ''}`;
+        const result = `${pages.length} page${pages.length > 1 ? 's' : ''}${wanted.short ? ', with two lines in each list' : ''}`;
         if (want === undefined) {
           problems.forEach(stop);
           if (pages.length === 2) long.push(`${where}: The printed summary runs onto a second page`);
           seen.push(`${where}: ${result}`);
         } else {
-          // Made-up long guides: two pages have to pass, and three have to be refused for that alone
+          // Made-up long guides: one page passes with two lines in each list, two pass with all three, and three are refused for that alone
           const refused = problems.length === 1 && /takes two pages at most\. It takes 3/.test(problems[0]);
-          if (pages.length !== want || !short) stop(`This made-up guide should print on ${want} pages, with two lines in each list. It printed on ${result}`);
-          else if (want === 2) problems.forEach(stop);
+          if (pages.length !== want || wanted.short !== (want === 1)) stop(`This made-up guide should print on ${want === 1 ? '1 page, with two lines in each list' : `${want} pages, with all three lines`}. It printed on ${result}`);
+          else if (want < 3) problems.forEach(stop);
           else if (!refused) stop(`Three pages should be refused, and nothing else. It said: ${problems.join('; ') || 'nothing'}`);
           seen.push(`${where}: ${result}${want > 2 && refused ? ', and refused, as it should be' : ''}`);
         }
@@ -107,10 +108,19 @@ const finished = (folder: string): Job[] => {
   });
 };
 const { highSchool, communityCollege } = J('fixtures/long-guide.json').whatToDo;
-const madeUp: Job[] = ([['two', 2], ['three', 3]] as const).flatMap(([words, pages]) =>
-  ROUTES.map((route) => ({ name: `made-up-${words}-pages`, where: `fixtures/long-guide.json, ${words} pages`, address: `/dev/states/major/summary-${words}-pages`, route, pages, advice: { 'high-school': highSchool, 'community-college': communityCollege } })),
-); // prettier-ignore
-await checkAll([...finished('fixtures'), ...madeUp], 'apps/web/dist-samples/server/entry.mjs');
+const samples = finished('fixtures');
+const madeUp: Job[] = ([['one-page', 1], ['two-pages', 2], ['three-pages', 3]] as const).flatMap(([length, pages]) =>
+  ROUTES.map((route) => ({
+    name: `made-up-${length}`,
+    where: `fixtures/long-guide.json, ${length.replace('-', ' ')}`,
+    address: `/dev/states/major/summary-${length}`,
+    route,
+    pages,
+    // Only the longer two have the made-up advice. The shortest keeps Geology's own.
+    advice: pages === 1 ? samples.find((s) => s.name === 'geology')!.advice : { 'high-school': highSchool, 'community-college': communityCollege },
+  })),
+);
+await checkAll([...samples, ...madeUp], 'apps/web/dist-samples/server/entry.mjs');
 const real = finished('data');
 if (real.length) await checkAll(real, 'apps/web/dist/server/entry.mjs');
 else console.log('Real guides: none are finished yet');

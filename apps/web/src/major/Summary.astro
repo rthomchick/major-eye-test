@@ -55,7 +55,7 @@ const [beforeAddress, afterAddress] = say('printFoot', { date: summary.checked, 
           {summary.jobs.map((job) => (
             <tr>
               <th scope="row">{job.name}</th>
-              <td>{job.pay}{job.hourly && ` ${app('salary.medianHourly')}`}</td>
+              <td>{job.pay}</td>
               <td>{job.growth}</td>
               {summary.rated && <td>{job.ai}</td>}
             </tr>

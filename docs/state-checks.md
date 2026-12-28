@@ -258,4 +258,4 @@ Causes, changes and exact words: [Page not found](page-models/page-not-found.md)
 - **The three-field sample:** compare the layout of `test-result/test-narrowed-to-3-fields` only, because its numbers break the scoring rules.
 - **Few-fields note:** use Carotte’s info box, between the interest code and the eye meter.
 - **Missing career figures:** the remaining parts fill the space. If “Will I get hired?” is hidden, the card beside it takes the full width.
-- **Major’s printed summary:** make a first version. It’s on US Letter paper, black on white, in the style of `test-result/printed`, with text no smaller than 11 point. If it runs over, show two “love it” and two “think twice” lines. If it still runs over, it continues on a second page, with sections kept whole.
+- **Major’s printed summary:** make a first version. It’s on US Letter paper, black on white, in the style of `test-result/printed`, with text no smaller than 11 point. If it runs over, show two “love it” and two “think twice” lines. If it still runs over, show all three of each and continue on a second page, with sections kept whole.
