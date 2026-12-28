@@ -1,0 +1,21 @@
+---
+// One private state of How it works: /dev/states/how-it-works/no-tests
+import how from '../../../../data/how-it-works.json';
+import { loadContent } from '../content.ts';
+import HowPage from '../how/HowPage.astro';
+import type { HowItWorks } from '../how/view.ts';
+import Staged from './Staged.astro';
+import { howStates } from './states/how.ts';
+
+export const prerender = true;
+export const getStaticPaths = () => Object.keys(howStates).map((state) => ({ params: { state } }));
+const { change, reading, ...staged } = howStates[Astro.params.state!];
+const changed = structuredClone(how) as HowItWorks;
+change?.(changed);
+---
+
+<HowPage how={changed} content={await loadContent()} reading={reading} hidden>
+  <Staged slot="head" {...staged} />
+  {/* The drawings have the feedback bar at the end. The real page is checked with it pinned. */}
+  <style slot="head" is:inline set:html=".site-feedback { position: static !important; }"></style>
+</HowPage>
