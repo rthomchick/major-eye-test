@@ -5,6 +5,7 @@ const pages = {
   '/dev/states': '../src/dev/states.astro',
   '/dev/states/shared/[state]': '../src/dev/shared-state.astro',
   '/dev/states/home/[state]': '../src/dev/home-state.astro',
+  '/dev/states/browse-majors/[state]': '../src/dev/browse-state.astro',
   '/dev/states/test/[state]': '../src/dev/test-state.astro',
   '/dev/states/major/[state]': '../src/dev/major-state.astro',
 };

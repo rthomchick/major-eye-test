@@ -6,6 +6,7 @@
 // a short name: { loading: '/dev/…', failed: '/dev/…' }.
 const major = (name) => `/dev/states/major/${name}`;
 const home = (name) => `/dev/states/home/${name}`;
+const browse = (name) => `/dev/states/browse-majors/${name}`;
 const test = (name) => `/dev/states/test/${name}`;
 const shared = (name) => `/dev/states/shared/${name}`;
 const nav = (images) => Object.fromEntries(Object.entries(images).map(([image, name]) => [`global-navigation/${image}`, shared(name)]));
@@ -58,6 +59,29 @@ export default {
     'Saved data blocked': home('storage-blocked'),
     'JavaScript off': home('no-scripts'),
   },
+  'Browse majors': {
+    'No tests': browse('no-tests'),
+    'One or more tests': browse('twelve-tests'),
+    'Recent picks scrolled': browse('picks-scrolled'),
+    'Major with no photo': browse('no-photos'),
+    'Major with no streak': browse('no-streak'),
+    'Field opened': browse('field-opened'),
+    'Nine or fewer majors': browse('nine-majors'),
+    'Guide not finished': browse('field-opened'),
+    'Switched-off major': browse('switched-off'),
+    Searching: browse('searching'),
+    'No matches': browse('no-matches'),
+    'Only spaces typed': browse('only-spaces'),
+    'Field list open': browse('list-open'),
+    'Field list open while searching': browse('list-open-searching'),
+    'Jumped to a field': browse('jumped'),
+    'Jumped to a field while searching': browse('jumped-searching'),
+    'Wrong field in the address': browse('wrong-field'),
+    // Back needs a page to come back from, so these two are the real page. scripts/behavior/browse.ts goes there and back.
+    'Back from a major': '/majors',
+    'Opened from the header or a link': '/majors',
+    'JavaScript off': browse('no-scripts'),
+  },
   Test: {
     'Round 1': test('round-1'),
     'After a pick': test('after-a-pick'),
@@ -107,4 +131,4 @@ export default {
 
 // Real pages, as a student gets them. "npm run check" measures these too: Home, Test, a full guide, one with parts missing, one with no guide, and one
 // with no colleges.
-export const realPages = ['/', '/test', '/majors/geology', '/majors/italian', '/majors/microbiology', '/majors/motorsport-engineering', major('colleges-all')];
+export const realPages = ['/', '/test', '/majors', '/majors/geology', '/majors/italian', '/majors/microbiology', '/majors/motorsport-engineering', major('colleges-all')];
