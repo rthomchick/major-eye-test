@@ -1,0 +1,9 @@
+---
+// My results: /my-results
+import { loadContent } from '../../content.ts';
+import MyResultsPage from '../../results/MyResultsPage.astro';
+
+export const prerender = true;
+---
+
+<MyResultsPage content={await loadContent()} />

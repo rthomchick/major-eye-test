@@ -57,7 +57,7 @@ Other pages rely on these. If one has to change, stop and tell Richard, so it's 
 - To open Home with a message, use `homeWith('canceled')` or `homeWith('deleted')`, from `src/home/message.ts`.
 - A counselor's setup reaches the Test page after the `#` in its address, and it's never saved. Read it with `readLink()` from `src/setup-link.ts`. Without one, the setup is in the saved settings.
 - **Pausing the test:** the feedback sheet calls `const resume = pauseTest()` from `src/test/pause.ts` when it opens, and `resume()` when it closes. The test's keys and pick clock stop in between. On any other page it does nothing.
-- **Test result:** a finished test opens `/my-results/test-<number>`. A stand-in, "Temporary: scoring check", is there on the sample site only. Its builder deletes `src/dev/scoring-check.astro`, `src/dev/ScoringCheck.tsx` and their line in `integrations/dev-pages.mjs`, and points `rightResult` in `scripts/behavior/test.ts` at the real page. Keep `src/dev/replay.ts`: the tests use it.
+- **Test result:** a finished test opens `/my-results/test-<number>`. The page is empty until the browser has looked for that test, then `src/results/TestResult.tsx` shows the result or Page not found. Don't put anything on it before that, or it can flash. `src/results/view.ts` works out the words for Test result and My results. To check a result against the scoring module, use `showsTheScores()` from `scripts/read-result.ts`. For a test no history has, add `plays` to its state in `src/dev/states/results.ts`. For a new page, add its address to `src/addresses.ts`, so capital letters still find it.
 - Nothing about the student leaves the browser. If a page would store or send anything new, stop and ask Richard.
 
 ## Scripts and JavaScript off

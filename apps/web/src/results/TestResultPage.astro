@@ -1,0 +1,26 @@
+---
+// Test result: one saved test. What it shows and when: docs/page-models/test-result.md. The server gets only the test's number. Everything else
+// is in the student's browser, so the browser fills the page in, or shows Page not found (docs/page-models/page-not-found.md).
+import type { Content } from '../content.ts';
+import { linkPreview } from '../home/words.ts';
+import Site from '../layouts/Site.astro';
+import '../styles/not-found.css';
+import '../styles/results.css';
+import { namesFor } from './names.ts';
+import ResultHeader from './ResultHeader.tsx';
+import TestResult from './TestResult.tsx';
+
+interface Props {
+  content: Content;
+  number: number;
+}
+const { content, number } = Astro.props;
+// Nobody knows yet whether the test is there. So the tab says only the site's name until TestResult.tsx has looked, and the header, which
+// depends on it too, is the page's own.
+---
+
+<Site title={linkPreview.title} description={linkPreview.description} previewTitle={linkPreview.title} hidden headerless>
+  <slot name="head" slot="head" />
+  <div class="site-header" data-header><ResultHeader client:load number={number} /></div>
+  <TestResult client:load number={number} names={namesFor(content)} />
+</Site>

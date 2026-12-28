@@ -12,6 +12,7 @@ const jobs = [
   ['tests/related-majors.mjs'],
   ['tests/home.mjs'],
   ['tests/test.mjs'],
+  ['tests/results.mjs'],
   ['tests/major.mjs'],
   ['tests/colleges.mjs'],
   ['tests/photos.mjs'],

@@ -33,6 +33,7 @@ export const GlobalHeader: FC<C.GlobalHeaderProps>;
 export const GuideCard: FC<C.GuideCardProps>;
 export const Handout: FC<C.HandoutProps>;
 export const Heatmap: FC<C.HeatmapProps>;
+export const Icon: FC<{ name: C.IconButtonProps['icon']; size?: number }>; // Carotte exports it, but leaves it out of its own list
 export const IconButton: FC<C.IconButtonProps>;
 export const InfoTip: FC<C.InfoTipProps>;
 export const InlineMessage: FC<C.InlineMessageProps>;
@@ -42,7 +43,7 @@ export const JumpMenu: FC<C.JumpMenuProps>;
 export const KeyFigures: FC<C.KeyFiguresProps>;
 export const LeanMeters: FC<C.LeanMetersProps>;
 export const Lens: FC<C.LensProps>;
-export const Link: FC<C.LinkProps>;
+export const Link: FC<C.LinkProps & { 'data-open-feedback'?: boolean }>; // it passes on what else it's given
 export const MajorBanner: FC<C.MajorBannerProps>;
 export const MajorMap: FC<C.MajorMapProps>;
 export const PageToc: FC<C.PageTocProps>;
@@ -56,7 +57,7 @@ export const Prose: FC<C.ProseProps>;
 export const PullQuote: FC<C.PullQuoteProps>;
 export const Question: FC<C.QuestionProps>;
 export const RatingScale: FC<C.RatingScaleProps>;
-export const RecentTests: FC<C.RecentTestsProps>;
+export const RecentTests: FC<C.RecentTestsProps & { title?: string }>; // it takes a title, but its own list leaves that out
 export const RxCard: FC<C.RxCardProps>;
 export const RxSection: FC<C.RxSectionProps>;
 export const RxSummary: FC<C.RxSummaryProps>;

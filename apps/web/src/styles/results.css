@@ -1,0 +1,49 @@
+/* Test result and My results. Only the space between parts, the title's type and how a card prints; everything else gets its look from Carotte. */
+main.results { padding-bottom: 108px; }
+main.results--mine { padding-bottom: 64px; }
+.results-bar { display: flex; align-items: center; justify-content: space-between; gap: var(--space-16); padding-block: 10px var(--space-8); }
+.results-bar--end { justify-content: flex-end; padding-block: 10px; }
+.results-back { display: inline-flex; align-items: center; min-height: var(--tap-min); color: var(--text-primary); text-underline-offset: 4px; }
+.results-back:focus-visible { outline: 3px solid var(--focus-ring); outline-offset: 2px; border-radius: 2px; }
+.results-lead { margin-top: 26px; }
+.results-few { margin-top: var(--space-16); }
+.results-few .ct-msg { margin: 0; }
+.results-explore p { margin: 0 0 12px; color: var(--text-muted); }
+.results-explore + .results-talk { margin-top: 28px; }
+.results-talk ol { margin: 0; padding-left: 22px; line-height: 1.5; }
+.results-talk li + li { margin-top: 5px; }
+.results-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 12px; margin-top: 28px; }
+.results-actions .ct-link { display: inline-flex; align-items: center; min-height: var(--tap-min); }
+
+.results-title { margin: 0; padding-top: 26px; font: 700 3.7rem/1.02 var(--font-display); }
+.results-saved { margin: 8px 0 22px; color: var(--text-muted); font-size: .92rem; }
+#combined { scroll-margin-top: var(--space-16); }
+.results-part { margin-top: 36px; }
+.results-unlock { margin-top: 28px; }
+.results-delete { display: flex; justify-content: flex-end; margin-top: var(--space-16); }
+
+/* With JavaScript off */
+.results-message { max-width: 620px; padding-top: var(--space-32); }
+.results-message h1 { margin: 0; }
+.results-message .ct-msg { margin-top: var(--space-24); }
+
+@media (max-width: 600px) {
+  main.results--mine { padding-bottom: 120px; }
+  .results-title, .results-message .ct-type-page-title { font-size: 2.4rem; }
+  .results-lead { margin-top: 20px; }
+  .results-delete { justify-content: flex-start; }
+}
+
+/* On paper: the card alone, on white. Carotte leaves out its own buttons. */
+@page results { size: 8.5in 11in; margin: 0.5in; }
+@media print {
+  body:has(.results) { page: results; display: block; min-height: 0; background: var(--surface-card); }
+  main.results { max-width: none; padding: 0; }
+  .results > :not(.ct-rx, #combined), .ct-unlocknote, .results-explore, .results-actions { display: none; }
+  .results-explore + .results-talk { margin-top: 0; }
+  .results-talk { break-inside: avoid; }
+}
+/* Paper is narrower than a desktop screen. Side by side, the eye meter’s message would be one word wide. */
+@media print and (max-width: 900px) {
+  .results-lead.ct-cols { grid-template-columns: minmax(0, 1fr); gap: 28px; }
+}
