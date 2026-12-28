@@ -16,7 +16,7 @@ type Parts = {
   log?: (line: string) => void;
   now?: () => number;
 };
-export type Health = { working: true } | { working: false; why: 'off' | 'notes' | 'cleanup' };
+export type Health = { working: true } | { working: false; why: 'off' | 'columns' | 'notes' | 'cleanup' };
 
 const pause = (ms: number) => new Promise((r) => setTimeout(r, ms));
 /** A timer that never keeps the server running by itself */
@@ -34,8 +34,9 @@ export function feedbackService({ notion, off, times, log = (line) => console.lo
   const saved = new Set<string>();
   const addresses = new Map<string, number>();
 
-  const trouble: { notes?: 'refused' | 'other'; cleanup?: true } = {};
-  const working = () => !off && !trouble.notes && !trouble.cleanup;
+  /** `note` is the ID of the last note that wasn't saved. Being able to read Notion doesn't end that trouble: only a saved note does. */
+  const trouble: { note?: string; columns?: boolean; cleanup?: true } = {};
+  const working = () => !off && !trouble.note && !trouble.columns && !trouble.cleanup;
   const change = (how: () => void) => {
     const before = working();
     how();
@@ -43,9 +44,10 @@ export function feedbackService({ notion, off, times, log = (line) => console.lo
   };
 
   // ---------- Notes ----------
+  /** Says whether the note is new. If not, Notion had it already. */
   const store = async (note: Note) => {
     // A copy can come long after the first, or after a restart, so Notion is asked every time
-    if ((await notion!.find(note.id)).length) return;
+    if ((await notion!.find(note.id)).length) return false;
     try {
       await notion!.add(note);
     } catch (e) {
@@ -54,16 +56,18 @@ export function feedbackService({ notion, off, times, log = (line) => console.lo
       await pause(times.look);
       if (!(await notion!.find(note.id).catch(() => [])).length) throw e;
     }
+    return true;
   };
   const saveOnce = async (sent: Record<string, any>) => {
     try {
-      await store(feedbackNote.parse({ ...sent, sent: new Date(now()).toISOString() }) as Note);
-      change(() => delete trouble.notes);
+      const isNew = await store(feedbackNote.parse({ ...sent, sent: new Date(now()).toISOString() }) as Note);
+      // A repeat of an older note doesn't show that Notion takes new ones
+      if (isNew || trouble.note === sent.id) change(() => delete trouble.note);
       saved.add(sent.id);
       later(times.hour, () => saved.delete(sent.id));
       return true;
     } catch (e) {
-      change(() => (trouble.notes = e instanceof Trouble && e.kind !== 'refused' ? 'other' : 'refused'));
+      trouble.note = sent.id;
       log(`Feedback isn’t working: a note wasn’t saved. The reason: ${safely(e)}.`);
       soon();
       return false;
@@ -97,12 +101,15 @@ export function feedbackService({ notion, off, times, log = (line) => console.lo
   // ---------- The daily cleanup ----------
   const cleanup = async () => {
     try {
+      // A wrong column can keep new notes out, but it never keeps old ones in: students are promised that those go
       const wrong = await notion!.wrongColumns();
-      if (wrong.length) throw new Trouble('refused', `Notion’s database needs these columns, with the right types: ${wrong.join(', ')}`);
-      // It answers, so a note that got no answer isn't a sign of trouble any more. A refused one is, until a note is saved.
-      if (trouble.notes === 'other') change(() => delete trouble.notes);
+      change(() => (trouble.columns = wrong.length > 0));
+      if (wrong.length) log(`Feedback isn’t working: Notion’s database needs these columns, with the right types: ${wrong.join(', ')}.`);
+      const rows = await notion!.all(wrong);
+      // The last note was saved after all, and only the answer was lost
+      if (rows.some(({ id }) => id === trouble.note)) change(() => delete trouble.note);
       const seen = new Set<string>();
-      const old = (await notion!.all()).filter(({ id, made }) => {
+      const old = rows.filter(({ id, made }) => {
         // A copy of a note, saved because Notion was slow to say that it had the first. IDs are random, so only a copy can match.
         const copy = /^[0-9a-f-]{36}$/.test(id) && seen.has(id);
         seen.add(id);
@@ -162,7 +169,8 @@ export function feedbackService({ notion, off, times, log = (line) => console.lo
     // Right after the server starts, it waits for the first look at Notion
     await Promise.race([started, pause(times.wait)]);
     if (off) return { working: false, why: 'off' };
-    if (trouble.notes) return { working: false, why: 'notes' };
+    if (trouble.columns) return { working: false, why: 'columns' };
+    if (trouble.note) return { working: false, why: 'notes' };
     if (trouble.cleanup) return { working: false, why: 'cleanup' };
     return { working: true };
   };

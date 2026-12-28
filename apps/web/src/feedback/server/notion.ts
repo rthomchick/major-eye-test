@@ -109,12 +109,14 @@ export function notionAt({ address, token, database }: Destination, wait: number
   };
 
   // Archived rows count too: Notion can archive old ones by itself, and they still have to go. Rows in Trash never come back from this.
-  const list = async (more: object = {}): Promise<Row[]> => {
+  // It doesn't name a column in `wrong`, because Notion refuses a name it doesn't know.
+  const list = async (more: object = {}, wrong: string[] = []): Promise<Row[]> => {
     const at = await rowsAt();
+    const columns = ['id', 'sent'].filter((name) => !wrong.includes(name)).map((name) => `filter_properties=${name}`);
     const rows: Row[] = [];
     let start_cursor: string | undefined;
     do {
-      const answer = await ask('POST', `data_sources/${at}/query?filter_properties=id&filter_properties=sent`, {
+      const answer = await ask('POST', `data_sources/${at}/query?${columns.join('&')}`, {
         ...more,
         sorts: [{ timestamp: 'created_time', direction: 'ascending' }],
         archive_status: 'all',
@@ -141,8 +143,8 @@ export function notionAt({ address, token, database }: Destination, wait: number
     },
     /** The rows of one note. There should be one at most. */
     find: (id: string) => list({ filter: { property: 'id', title: { equals: id } } }),
-    /** Every row, oldest first */
-    all: () => list(),
+    /** Every row, oldest first. `wrong` is what wrongColumns() found. */
+    all: (wrong: string[]) => list({}, wrong),
     async add(note: Note) {
       const made = await ask('POST', 'pages', { parent: { type: 'data_source_id', data_source_id: await rowsAt() }, properties: toRow(note) });
       if (made.object !== 'page') throw new Trouble('no-answer', 'Notion’s answer about a new note made no sense');

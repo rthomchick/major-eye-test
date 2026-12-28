@@ -7,6 +7,7 @@ export const prerender = false;
 // What to look at. The server's log has the reason.
 const WHY = {
   off: 'Its settings aren’t complete',
+  columns: 'A column in its Notion database is missing or has the wrong type',
   notes: 'The last note wasn’t saved',
   cleanup: 'The last cleanup of old notes failed',
 };

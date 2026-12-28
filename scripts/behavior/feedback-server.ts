@@ -209,6 +209,22 @@ serverCheck('one note that won’t go to Trash doesn’t keep the others, and it
   await until('It wasn’t tried again', () => stuck.in_trash);
   await until('It still says it isn’t working', async () => (await s.health()).feedback === 'working');
 });
+for (const [what, change] of [
+  ['tester code column is renamed', { testerCode: undefined, TesterCode: 'rich_text' }],
+  ['two columns the cleanup reads are missing', { id: undefined, sent: undefined, Name: 'title' }],
+  ['date column has the wrong type', { sent: 'rich_text' }],
+] as [string, Record<string, string | undefined>][])
+  serverCheck(`old notes still go to Trash when the ${what}, newer ones stay, and health says it isn’t working`, async ({ notion, start }) => {
+    const [old, young, other] = [notion.addOld(40), notion.addOld(10), notion.addOld(10)];
+    for (const [name, type] of Object.entries(change)) type ? (notion.columns[name] = type) : delete notion.columns[name];
+    const s = await start({ times: { again: 200 } });
+    await until('The old note is still there', () => old.in_trash);
+    const next = notion.addOld(26);
+    await until('The next old note is still there', () => next.in_trash);
+    must(!young.in_trash && !other.in_trash, 'A newer note is gone');
+    must((await s.health()).status === 503, 'It says all is well');
+    must(s.log().includes('Notion’s database needs these columns'), s.log());
+  });
 
 // ---------- The log ----------
 /** Everything in a note that could say something about a student, and the key */
@@ -331,14 +347,52 @@ serverCheck('health: not working after a refused note, until a note is saved', a
   must((await s.health()).status === 200, 'It isn’t working again after a saved note');
   must(s.log().trim().endsWith('Feedback is working again.'), 'The log doesn’t say so');
 });
-serverCheck('health: not working when Notion doesn’t answer, and working again by itself once it does', async ({ notion, start }) => {
-  const s = await start({ times: { again: 200 } });
+for (const mood of ['is down', 'never answers', 'is busy'] as Mood[])
+  serverCheck(`health: when Notion ${mood} for new notes only, being able to read it isn’t enough to say it works`, async ({ notion, start }) => {
+    const s = await start({ times: { again: 100 } });
+    await s.ready();
+    await s.health();
+    notion.mood = mood;
+    must((await s.post(note())) === 503 && (await s.health()).status === 503, 'It says it’s working');
+    await sleep(400); // it looks at Notion again in between
+    must((await s.health()).status === 503 && !s.log().includes('working again'), 'It says it’s working, and Notion still can’t save a note');
+    notion.mood = 'takes notes';
+    must((await s.post(note())) === 200 && (await s.health()).status === 200, 'It isn’t working again after a saved note');
+  });
+serverCheck('health: after Notion was down for everything, one saved note brings it back', async ({ notion, start }) => {
+  const s = await start({ times: { again: 100 } });
   await s.ready();
   await s.health();
   notion.mood = notion.forAll = 'is down';
-  must((await s.post(note())) === 503 && (await s.health()).status === 503, 'It says it’s working');
-  notion.mood = notion.forAll = undefined as never;
+  const one = note();
+  must((await s.post(one)) === 503 && (await s.health()).status === 503, 'It says it’s working');
+  notion.forAll = undefined;
+  await sleep(400);
+  must((await s.health()).status === 503, 'It says it’s working, and Notion still can’t save a note');
   notion.mood = 'takes notes';
+  must((await s.post(one)) === 200 && (await s.health()).status === 200, 'It isn’t working again after the same note was saved');
+});
+serverCheck('health: a repeat of a note that was saved earlier says nothing about new ones', async ({ notion, start }) => {
+  const s = await start({ times: { hour: 200, again: 100 } });
+  await s.ready();
+  const one = note();
+  must((await s.post(one)) === 200, 'It wasn’t taken');
+  await sleep(400); // until the server forgets it, and has to ask Notion
+  notion.mood = 'refuses';
+  await s.post(note());
+  must((await s.post(one)) === 200, 'The repeat wasn’t taken');
+  must((await s.health()).status === 503 && !s.log().includes('working again'), 'It says it’s working, and Notion still refuses new notes');
+});
+serverCheck('health: working again by itself when the note turns out to be saved after all', async ({ notion, start }) => {
+  const s = await start({ times: { again: 200 } });
+  await s.ready();
+  await s.health();
+  notion.mood = 'saves, but never answers';
+  const first = s.post(note());
+  await until('The note never got to Notion', () => notion.rows.length);
+  notion.forAll = 'never answers';
+  must((await first) === 503 && (await s.health()).status === 503, 'It says it’s working');
+  notion.forAll = undefined;
   await until('It never went back to working', async () => (await s.health()).status === 200);
 });
 serverCheck('health: not working when a column is missing or has the wrong type, before any student sends a note', async ({ notion, start }) => {

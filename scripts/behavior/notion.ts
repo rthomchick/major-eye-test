@@ -76,13 +76,17 @@ export async function standIn({ mood = 'takes notes', slow = 0 }: { mood?: Mood;
     if (method === 'GET' && what === `data_sources/${LIST}`) return { status: 200, body: { object: 'data_source', properties: Object.fromEntries(Object.entries(it.columns).map(([name, type]) => [name, { name, type }])) } };
     if (method === 'POST' && what === `data_sources/${LIST}/query`) {
       const id = body.filter?.title?.equals;
+      // Notion gives only the title unless other columns are named, and refuses a name it doesn't know
+      const named = address.searchParams.getAll('filter_properties');
+      const unknown = [...named, ...(body.filter ? [body.filter.property] : [])].find((name) => !it.columns[name]);
+      if (unknown) return refuse(400, 'validation_error', `Could not find property with name or id: ${unknown}`);
       const found = rows
         .filter((r) => !r.in_trash && (body.archive_status === 'all' || !r.is_archived) && (id === undefined || textOf(r.properties.id) === id))
         .sort((a, b) => a.created_time.localeCompare(b.created_time));
       const from = Number(body.start_cursor ?? 0);
       const size = Math.min(it.pageSize, body.page_size ?? 100);
       const more = from + size < found.length;
-      const results = found.slice(from, from + size).map((r) => page(r, address.searchParams.getAll('filter_properties')));
+      const results = found.slice(from, from + size).map((r) => page(r, named.length ? named : Object.keys(it.columns).filter((name) => it.columns[name] === 'title')));
       return { status: 200, body: { object: 'list', results, has_more: more, next_cursor: more ? String(from + size) : null } };
     }
     if (method === 'POST' && what === 'pages') {

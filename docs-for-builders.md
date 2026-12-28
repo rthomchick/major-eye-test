@@ -74,6 +74,7 @@ Other pages rely on these. If one has to change, stop and tell Richard, so it's 
 - **To open the sheet from a page:** make a link with `href="/feedback"` and `data-open-feedback`. A plain press opens it over the page. With JavaScript off, the link goes to `/feedback`.
 - **The page a note records** comes from the address. If yours can't tell, put `data-feedback-page="page-not-found"` on its `<main>`.
 - **The log never has an answer, a tester code or an address in it.** Don't log an error as it is: Notion's can repeat what was sent. Use `safely()`.
+- **60 notes an hour from one address** goes by the address of whatever connects to the server. Behind a hosting service, that can be the same for many students. The documents don't say which address header to trust, so the server trusts none.
 - **The checks never reach the real Notion.** The sample site only knows a stand-in, `scripts/behavior/notion.ts`. The live site leaves Notion alone while only this computer can open it.
 
 ### Setting up Notion
@@ -113,10 +114,11 @@ Make a database with these columns. Spell the names exactly like this. Notion ad
 Open `/api/health`. It answers `200` with `"feedback": "working"`, or `503` with `"not working"` and one of these reasons:
 
 - "Its settings aren't complete": one of the three settings above is missing.
+- "A column in its Notion database is missing or has the wrong type": the log says which. New notes may be refused. Old ones still go to Trash.
 - "The last note wasn't saved": Notion refused a note or didn't answer.
-- "The last cleanup of old notes failed": also when Notion can't be reached, or a column is missing. The log says which.
+- "The last cleanup of old notes failed": also when Notion can't be reached.
 
-It goes back to `working` by itself. After a refused note, that takes one saved note. After anything else, it takes the next look at Notion, at most 15 minutes later. Don't make a hosting service restart or stop the server because of this address: the rest of the site works without Notion.
+After a note wasn't saved, it goes back to `working` when a note is saved. If no student sends one, send one yourself to check. After anything else, it goes back by itself at the next look at Notion, at most 15 minutes later. Don't make a hosting service restart or stop the server because of this address: the rest of the site works without Notion.
 
 The cleanup starts with the server and runs every 24 hours after that, so the hosting service must not put the server to sleep.
 
