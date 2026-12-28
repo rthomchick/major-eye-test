@@ -14,7 +14,7 @@ export default function Lead({ view, ring }: { view: View; ring?: 'scroll' }) {
   return (
     <>
       <RxSummary label={view.pointTo} headline={view.headline} ring={ring}>{view.summary}</RxSummary>
-      <div className="ct-cols results-lead">
+      <div className="results-cols results-lead">
         <div>
           <InterestCode intro={view.codeIntro} letters={view.letters} info={note} />
           {view.fewFields && <div className="results-few"><InlineMessage kind="info">{view.fewFields}</InlineMessage></div>}

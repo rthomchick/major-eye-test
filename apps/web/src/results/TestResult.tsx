@@ -51,7 +51,7 @@ export default function TestResult({ number, names }: { number: number; names: N
         {unlocked && <UnlockNote title={say('unlockTitle')} action={say('unlockButton')} href="/my-results#combined">{say('unlockText')}</UnlockNote>}
         <Lead view={view} />
         <RxSection title={app('results.yourPicks')}>
-          <div className="ct-cols">
+          <div className="results-cols">
             <PickList title={say('mostPicked')} items={view.picked} />
             <FieldDots title={say('fieldsTitle')} note={say('fieldsNote')} rows={view.fields} unpicked={view.unpicked} />
           </div>

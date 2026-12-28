@@ -5,6 +5,9 @@ main.results--mine { padding-bottom: 64px; }
 .results-bar--end { justify-content: flex-end; padding-block: 10px; }
 .results-back { display: inline-flex; align-items: center; min-height: var(--tap-min); color: var(--text-primary); text-underline-offset: 4px; }
 .results-back:focus-visible { outline: 3px solid var(--focus-ring); outline-offset: 2px; border-radius: 2px; }
+/* Two columns, once each is wide enough for “Business & Management: Seen once, too soon to tell” on one line */
+.results-cols { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 40px; }
+@media screen and (max-width: 800px) { .results-cols { grid-template-columns: minmax(0, 1fr); gap: 28px; } }
 .results-lead { margin-top: 26px; }
 .results-few { margin-top: var(--space-16); }
 .results-few .ct-msg { margin: 0; }
@@ -45,5 +48,5 @@ main.results--mine { padding-bottom: 64px; }
 }
 /* Paper is narrower than a desktop screen. Side by side, the eye meter’s message would be one word wide. */
 @media print and (max-width: 900px) {
-  .results-lead.ct-cols { grid-template-columns: minmax(0, 1fr); gap: 28px; }
+  .results-lead { grid-template-columns: minmax(0, 1fr); gap: 28px; }
 }

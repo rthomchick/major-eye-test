@@ -44,6 +44,21 @@ for (const page of ['/my-results', '/my-results/test-12'])
     new PerformanceObserver((l) => l.getEntries().forEach((e: any) => ((window as any).shift += e.value))).observe({ type: 'layout-shift', buffered: true });
   }) }); // prettier-ignore
 
+check('On a tablet, nothing in a result sticks out of its card', '/my-results/test-12', async (tab, { site }) => {
+  for (const page of ['/my-results/test-12', '/my-results']) {
+    await tab.goto(site + page, { waitUntil: 'networkidle' });
+    for (const width of [601, 700, 744, 768, 800, 801, 820, 900, 1024]) {
+      await tab.setViewportSize({ width, height: 1000 });
+      await frames(tab);
+      const out = await tab.evaluate(() => {
+        const edge = document.querySelector('.ct-rx')!.getBoundingClientRect().right;
+        return [...document.querySelectorAll<HTMLElement>('.ct-rx *')].find((e) => e.getClientRects().length && !e.closest('.ct-heat__scroll, .ct-sr') && e.getBoundingClientRect().right > edge + 1)?.innerText.slice(0, 50);
+      });
+      must(!out, `At ${width}px wide, “${out}” sticks out`);
+    }
+  }
+}, { tests: history(12) }); // prettier-ignore
+
 // ---------- Nothing wrong flashes up ----------
 type Look = { shows: string; title: string; marked: string };
 /** From before the first paint, notes what can be seen in the page after every single change to it, and in every frame */

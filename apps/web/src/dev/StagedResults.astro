@@ -6,26 +6,23 @@ import Staged from './Staged.astro';
 import { play } from './made-up-tests.ts';
 import type { ResultsState } from './states/results.ts';
 import catalog from 'virtual:catalog';
+import three from '../../../../fixtures/histories/3-tests.json';
 import twelve from '../../../../fixtures/histories/12-tests.json';
 
 interface Props {
   state: ResultsState;
 }
 const { tests, plays, after = 0, printed, number, damaged, swiped, ...acts } = Astro.props.state;
-const made = plays && madeUpStore(play(plays, testRules(catalog), catalog, twelve.tests.slice(0, after) as any));
+const own = plays
+  ? play(plays, testRules(catalog), catalog, twelve.tests.slice(0, after) as any)
+  : damaged && three.tests.map((t) => (t.number === damaged ? { ...t, rounds: 'damaged' } : t));
+const made = own && madeUpStore(own);
 ---
 
 <Staged tests={tests} {...acts} />
 {made && (
   <script is:inline define:vars={{ made }}>
     for (const [key, value] of Object.entries(made)) window.madeUpStore.setItem(key, value);
-  </script>
-)}
-{damaged && (
-  <script is:inline define:vars={{ damaged }}>
-    const saved = JSON.parse(window.madeUpStore.getItem('met:sessions'));
-    delete saved.tests.find((t) => t.number === damaged).rounds;
-    window.madeUpStore.setItem('met:sessions', JSON.stringify(saved));
   </script>
 )}
 {swiped && (
@@ -55,7 +52,9 @@ const made = plays && madeUpStore(play(plays, testRules(catalog), catalog, twelv
     </script>
     <style is:inline>
       .results { padding: 28px 48px !important; }
-      @media (max-width: 600px) { .results { padding: 20px 16px !important; } }
+      @media (max-width: 899px) { .results { padding: 20px 16px !important; } }
+      /* No paper is as narrow as a phone. Like the drawing, this keeps the fields chart at its full width there, and cuts it off. */
+      @media (max-width: 600px) { .ct-heat__scroll { overflow: hidden !important; } .ct-heat__grid { min-width: 820px !important; } }
     </style>
   </>
 )}

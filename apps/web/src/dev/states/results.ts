@@ -13,7 +13,7 @@ export type ResultsState = {
   after?: number;
   /** Which test to open. The newest, unless it says. */
   number?: number;
-  /** Breaks this test’s saved data */
+  /** Three tests, with this one’s saved data broken */
   damaged?: number;
   /** Scrolls the test history on by one step */
   swiped?: true;
@@ -66,7 +66,7 @@ export const myResultsStates: Record<string, ResultsState> = {
   'interest-code-note': { tests: 12, ...note },
   printed: { tests: 12, ...printed },
   '51-tests': { tests: 51, shows: [{ find: '.ct-testcard', count: 50 }] },
-  'damaged-test': { tests: 3, damaged: 2, shows: [{ find: '.ct-testcard', count: 2 }] },
+  'damaged-test': { damaged: 2, shows: [{ find: '.ct-testcard', count: 2 }] },
   'no-scripts': { tests: 1 },
 };
 

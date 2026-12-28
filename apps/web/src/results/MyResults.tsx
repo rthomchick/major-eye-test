@@ -55,7 +55,7 @@ export default function MyResults({ names }: { names: Names }) {
             <RxCard level={2} title={app('unlock.label')} meta={view.meta} handout={<Handout title={app('results.handout')} printLabel={mine('print')} onPrint={print} address={siteAddress()} />}>
               <Lead view={view} ring="scroll" />
               <RxSection title={app('results.yourPicks')}>
-                <div className="ct-cols">
+                <div className="results-cols">
                   <PickList ranked title={mine('topMajors')} items={view.top} />
                   <PickList title={app('recent.title')} items={view.recent} />
                 </div>
