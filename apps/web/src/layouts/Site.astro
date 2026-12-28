@@ -8,15 +8,16 @@ import Page from './Page.astro';
 interface Props {
   title: string;
   description?: string;
+  previewTitle?: string;
   hidden?: boolean;
   /** The header link for this page */
   current?: Current;
   breadcrumb?: { label: string; href?: string }[];
 }
-const { title, description, hidden, current, breadcrumb } = Astro.props;
+const { title, description, previewTitle, hidden, current, breadcrumb } = Astro.props;
 ---
 
-<Page title={title} description={description} hidden={hidden}>
+<Page title={title} description={description} previewTitle={previewTitle} hidden={hidden}>
   <slot name="head" slot="head" />
   <div class="site-header" data-header><SiteHeader client:load current={current} /></div>
   {breadcrumb && <div class="site-crumb" data-crumb><Breadcrumb items={breadcrumb} /></div>}

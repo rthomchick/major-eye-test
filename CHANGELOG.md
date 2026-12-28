@@ -46,6 +46,8 @@ What changed in Major Eye Test, newest first.
 - 38 pairs of majors that always count as close on the related-majors map, such as Economics and Finance. Each is on the other's inner ring, with "Similar subjects" as a reason. Richard chose them by judgment on Dec 26, 2026. `research/majors/major-lists.md` lists them.
 - Print a summary, on every finished guide: US Letter paper, black on white. It has the route the student chose and leaves out their interest code. It aims for one page, and a long one goes on to a second with its sections kept whole. A new check prints every finished guide, lists the ones that take two pages, and fails at three.
 - A check of the test's lenses: all 290 majors fit at five screen sizes, “5 in a row” shows only after a real fifth win, and a note on a phone makes the lenses smaller. It uses a new private page, `/dev/lenses`.
+- Home, at `/`: the eye chart, the setup card with its options, and Start. A counselor's link sets up the test for one visit and never replaces the student's own setup. A tester link saves its code and shows nothing.
+- Home's check: its links, messages, blocked saving, keyboard, and every width from 360 to 1366px. Each page's behavior checks now have their own file in `scripts/behavior/`.
 
 ### Changed
 

@@ -1,0 +1,184 @@
+// The Major page
+import type { Page } from 'playwright';
+import { testRules } from '../../apps/web/src/test-rules/index.ts';
+import { DESKTOP, J, PHONE, app, check, fitsLargeText, frames, history, loadsQuietly, must, text, wordsOf, worksByKeyboard } from './kit.ts';
+
+const say = wordsOf('major');
+const majors = J('.samples/majors.json');
+const rules = testRules(majors);
+
+for (const page of ['/majors/geology', '/majors/microbiology']) {
+  loadsQuietly(page);
+  worksByKeyboard(page);
+}
+for (const page of ['/majors/geology', '/majors/italian', '/majors/microbiology']) fitsLargeText(page);
+
+// ---------- The student's own results ----------
+const typeName = Object.fromEntries(J('data/interest-types.json').map((t: any) => [t.id, t.name]));
+const list = (words: string[]) => new Intl.ListFormat('en-GB', { type: 'conjunction' }).format(words);
+const matches = (what: string, tests: any[]) =>
+  check(`${what}: the page shows the code from the scoring module`, '/majors/geology', async (tab) => {
+    const used = tests.length < 3 ? tests.slice(-1) : tests;
+    const { letters } = rules.interestCode(used.flatMap((t) => t.rounds));
+    const shared = majors.find((m: any) => m.id === 'geology').interestTypes.filter((t: string) => letters.includes(t));
+    const want = say(['shareNone', 'shareOne', 'shareTwo'][shared.length], { major: 'geology', types: list(shared.map((t: string) => typeName[t])) });
+    await tab.locator('#who-it-fits .major-code').waitFor({ timeout: 4000 });
+    const saw = await text(tab, '#who-it-fits .major-answer');
+    must(saw === want, `It says “${saw}”, not “${want}”`);
+    must((await text(tab, '#who-it-fits .major-fit b')) === letters.join(''), `The code isn’t ${letters.join('')}`);
+    const you = await tab.locator('#who-it-fits .ct-fitbars li:has(.ct-badge)').count();
+    must(you === letters.length, `${you} types say “you”, not ${letters.length}`);
+    if (tests.length) must((await text(tab, '[data-header]')).includes(`(${tests.length})`), `The header doesn’t count ${tests.length} tests`);
+  }, { tests }); // prettier-ignore
+matches('One test', history(1));
+matches('Two tests', history(2));
+matches('Three or more tests', history(3));
+matches('Twelve tests', history(12));
+// One of the made-up tests, cut short where its third letter is a toss-up
+const tossUp = [1, 2, 3, 12].flatMap(history).flatMap((t: any) => t.rounds.slice(4).map((_: any, i: number) => ({ ...t, number: 1, rounds: t.rounds.slice(0, i + 5) }))).find((t: any) => rules.interestCode(t.rounds).tossUp); // prettier-ignore
+if (tossUp) matches('Toss-up third letter', [tossUp]);
+else check('Toss-up third letter', '/majors/geology', async () => must(false, 'No made-up test has one, so it wasn’t checked'));
+// A switched-off major is tested in tests/major.mjs, because no sample major is switched off
+
+// ---------- Sources, sharing and route ----------
+check('Source markers: a press opens the list if it’s folded, and moves to that source', '/majors/geology', async (tab) => {
+  await tab.locator('.ct-sources__acc').click();
+  must(!(await tab.locator('#source-1').isVisible()), 'The list didn’t fold');
+  const marker = tab.locator('#careers .ct-cite button').first();
+  const number = (await marker.innerText()).match(/\d+/)![0];
+  await marker.focus(); // the browser tool can’t click it, because its line has no height
+  await tab.keyboard.press('Enter');
+  await tab.waitForFunction((n) => {
+    const box = document.getElementById(`source-${n}`)?.getBoundingClientRect();
+    return box && box.height > 0 && box.top > 100 && box.bottom < innerHeight - 64 && document.activeElement?.closest(`#source-${n}`);
+  }, number, { timeout: 4000 }).catch(() => must(false, `Source ${number} didn’t come into view`));
+}); // prettier-ignore
+check('Copy link: copies the address with no section, and says so', '/majors/geology#careers', async (tab, { site }) => {
+  await tab.evaluate(() => Object.defineProperty(navigator, 'clipboard', { value: { writeText: async (s: string) => void ((window as any).copied = s) } }));
+  await tab.getByRole('button', { name: app('share.copy') }).click();
+  await tab.getByText(say('linkCopied')).waitFor({ timeout: 3000 });
+  must((await tab.evaluate(() => (window as any).copied)) === `${site}/majors/geology`, `It copied ${await tab.evaluate(() => (window as any).copied)}`);
+});
+check('Copy link: says what to do if copying fails', '/majors/geology', async (tab) => {
+  await tab.evaluate(() => Object.defineProperty(navigator, 'clipboard', { value: { writeText: () => Promise.reject(new Error()) } }));
+  await tab.getByRole('button', { name: app('share.copy') }).click();
+  await tab.getByText(say('linkFailed')).waitFor({ timeout: 3000 });
+});
+// scripts/check-print.ts checks how the summary prints. These check when it needs to be shorter.
+for (const [screen, viewport] of [['desktop', DESKTOP], ['phone', PHONE]] as const)
+  check(`Printed summary, ${screen}: it drops the third line of each list only when it runs over`, '/majors/geology', async (tab) => {
+    await tab.evaluate(() => (window.print = () => {}));
+    const lines = async () => {
+      await tab.getByRole('button', { name: app('share.print') }).click();
+      await tab.emulateMedia({ media: 'print' });
+      const shown = await tab.locator('[data-summary] li').locator('visible=true').count();
+      const pages = (await tab.pdf({ preferCSSPageSize: true })).toString('latin1').match(/\/Type\s*\/Page\b/g)!.length;
+      await tab.emulateMedia({ media: 'screen' });
+      return `${shown} lines, ${pages} page`;
+    };
+    const first = await lines();
+    must(first === '6 lines, 1 page', `With room to spare, it has ${first}`);
+    // Longer, a line at a time, until three lines no longer fit
+    const grow = (rows: number) => tab.evaluate((rows) => ((document.querySelector('[data-summary] dl + p') as HTMLElement).innerHTML = Array(rows).fill('Made-up line').join('<br>')), rows);
+    let rows = 3;
+    let now = first;
+    while (now === '6 lines, 1 page' && rows < 60) (await grow(++rows), (now = await lines()));
+    must(now === '4 lines, 1 page', `Once it runs over, it has ${now}`);
+    await grow(3);
+    must((await lines()) === first, 'It stayed short after the text fit again');
+    must(!(await tab.locator('[data-summary]').locator('visible=true').count()), 'The summary shows on the screen');
+  }, { viewport }); // prettier-ignore
+check('Route: Community college changes the steps, and the browser remembers it', '/majors/geology', async (tab) => {
+  await tab.getByText(app('route.communityCollege'), { exact: true }).first().click();
+  await tab.getByText(say('pathTransfer')).waitFor({ timeout: 3000 });
+  must((await tab.getByText(say('grade11')).count()) === 0, 'The high school steps are still there');
+  await tab.reload({ waitUntil: 'networkidle' });
+  await tab.getByText(say('pathTransfer')).waitFor({ timeout: 3000 });
+  must((await text(tab, '.major-pathhead')).includes(say('pathTransfer')), 'It forgot the route');
+});
+
+// ---------- Where to apply ----------
+const names = (tab: Page) => tab.locator('.ct-schools__name').allInnerTexts();
+const all = J('.samples/figures/major-colleges/geology.json').colleges.length;
+const atColleges = (tab: Page) => tab.locator('.ct-schools').first().scrollIntoViewIfNeeded();
+check('College list: Show all, sorting and filters', '/majors/geology', async (tab) => {
+  await atColleges(tab);
+  must((await names(tab)).length === 5, 'It doesn’t start with five');
+  await tab.getByRole('button', { name: `Show all ${all} colleges` }).click();
+  await tab.waitForFunction((n) => document.querySelectorAll('.ct-schools__name').length === n, all, { timeout: 4000 }).catch(() => must(false, 'Show all didn’t show them all'));
+  await tab.locator('.ct-schools select').first().selectOption('name');
+  const sorted = await names(tab);
+  must(sorted.join() === [...sorted].sort((a, b) => a.localeCompare(b, 'en')).join(), 'A to Z isn’t in order');
+  must((await text(tab, '.major-apply')).includes(say('sorted', { sort: say('byName') })), 'The sentence doesn’t say how it’s sorted');
+  await tab.locator('.ct-schools select').nth(1).selectOption('CA');
+  must((await names(tab)).length === 1, 'The state filter didn’t work');
+  await tab.getByRole('button', { name: say('showFewer') }).count().then((n) => must(n === 0, 'Show fewer is still there with one college'));
+  must((await tab.getByText('1 college matches.').count()) > 0, 'Screen readers aren’t told how many match');
+}); // prettier-ignore
+check('College list: while it loads, the first five stay after Show all, but not after sorting or filtering', '/majors/geology', async (tab) => {
+  const waiting = () => tab.getByText(say('loading')).waitFor({ timeout: 4000 });
+  const five = await names(tab);
+  await tab.getByRole('button', { name: `Show all ${all} colleges` }).click();
+  await waiting();
+  must(five.length === 5 && (await names(tab)).join() === five.join(), 'The first five didn’t stay after Show all');
+  must((await tab.locator('.ct-schools__map').first().isVisible()), 'The map went away');
+  await tab.locator('.ct-schools select').first().selectOption('name');
+  must((await names(tab)).length === 0, 'After sorting, it shows colleges that could be the wrong ones');
+  await tab.locator('.ct-schools select').first().selectOption('graduates');
+  await tab.locator('.ct-schools select').nth(1).selectOption('CA');
+  must((await names(tab)).length === 0, 'After filtering, it shows colleges that could be the wrong ones');
+}, { before: (tab) => tab.route('**/colleges.json', () => new Promise(() => {})) }); // prettier-ignore
+check('College list: Try again works after a failure', '/majors/geology', async (tab) => {
+  await tab.getByRole('button', { name: `Show all ${all} colleges` }).click();
+  await tab.getByText(say('loadFailed')).waitFor({ timeout: 4000 });
+  must((await names(tab)).length === 5, 'The first five didn’t stay after Show all failed');
+  await tab.unroute('**/colleges.json');
+  await tab.getByRole('button', { name: app('common.tryAgain') }).click();
+  await tab.waitForFunction((n) => document.querySelectorAll('.ct-schools__name').length === n, all, { timeout: 4000 }).catch(() => must(false, 'Trying again didn’t load the list'));
+}, { before: (tab) => tab.route('**/colleges.json', (r) => r.abort()) }); // prettier-ignore
+check('Near me: sorts by distance, says the location stays here, and sends it nowhere', '/majors/geology', async (tab, { requests }) => {
+  await atColleges(tab);
+  await tab.getByRole('button', { name: app('schools.nearMe') }).click();
+  await tab.getByText(say('nearNote')).waitFor({ timeout: 4000 });
+  const place = await tab.locator('.ct-schools__name').first().evaluate((e) => e.closest('li')!.textContent!);
+  must(/, HI\./.test(place), `From Honolulu, the nearest should be in Hawaii, not “${place}”`);
+  must(!requests.some((r) => /21\.3|157\.8/.test(r)), 'The location was sent somewhere');
+  must(!(await tab.evaluate(() => JSON.stringify(localStorage))).includes('157.8'), 'The location was saved');
+}, { geolocation: { latitude: 21.31, longitude: -157.86 }, permissions: ['geolocation'] }); // prettier-ignore
+
+// ---------- The map of related majors ----------
+check('Map of majors: center it on another major, then Reset', '/majors/geology', async (tab) => {
+  const title = () => text(tab, '.ct-mmap__bar');
+  const first = await title();
+  await tab.locator('.ct-mmap__node[role=button]').nth(1).focus();
+  await tab.keyboard.press('Enter');
+  await tab.getByRole('button', { name: app('map.center') }).click();
+  await frames(tab);
+  must((await title()) !== first, 'The map didn’t move');
+  await tab.locator('.ct-mmap__reset').click();
+  await frames(tab);
+  must((await title()) === first, 'Reset didn’t bring it back');
+});
+
+// ---------- The video, and JavaScript off ----------
+check('Video: nothing loads from its site until the student presses Play', '/majors/geology', async (tab, { requests, site }) => {
+  must(!(await tab.locator('.ct-video iframe').count()), 'The player is there before Play');
+  must(!(await tab.locator('.major-watch').locator('visible=true').count()), 'The link for JavaScript off shows with it on');
+  await tab.route((u) => !u.href.startsWith(site), (r) => r.abort());
+  await tab.locator('.ct-video button').first().click();
+  must((await tab.locator('.ct-video iframe').getAttribute('src'))!.startsWith(J('fixtures/guides/geology.json').whatItsLike.video.link), 'Play doesn’t open the player');
+}); // prettier-ignore
+check('JavaScript off: everything that can be read shows, and the rest hides', '/majors/geology', async (tab) => {
+  const shows = async (words: string) => must(await tab.getByText(words, { exact: false }).locator('visible=true').count(), `“${words}” is missing`);
+  const hides = async (selector: string) => must(!(await tab.locator(selector).locator('visible=true').count()), `${selector} still shows`);
+  const guide = J('fixtures/guides/geology.json');
+  for (const j of guide.careers.jobs) await shows(J(`fixtures/jobs/${j.job}.json`).name);
+  must((await tab.locator('.ct-paths__panel').locator('visible=true').count()) === guide.careers.jobs.length, 'Not every job is open');
+  for (const id of ['grade11', 'beforeTransfer', 'pathHighSchool', 'pathTransfer']) await shows(say(id));
+  for (const t of guide.getReady.tips) await shows(t.question);
+  must((await tab.locator('.ct-schools__name').locator('visible=true').count()) === all, 'The full college list isn’t there');
+  must((await tab.locator('.ct-sources__list li').locator('visible=true').count()) > 5, 'Sources are folded');
+  for (const s of ['.ct-mmap', '.ct-imap svg.nothing', '.ct-schools select', '.ct-schools__map', '.major-answer', '.major-more', '.ct-share button', '.major-explores', '.ct-segmented', '.ct-video__frame']) await hides(s);
+  const { link, title } = guide.whatItsLike.video;
+  must((await tab.getByRole('link', { name: title }).getAttribute('href', { timeout: 2000 }).catch(() => '')) === link, 'The video’s title isn’t a link to it');
+}, { javaScriptEnabled: false }); // prettier-ignore

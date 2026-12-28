@@ -1,0 +1,40 @@
+---
+// Home: the eye chart, what the test is, and its setup. What it shows and when: docs/page-models/home.md.
+import { app } from '../app-words.ts';
+import { EyeChart, InlineMessage } from '../carotte.js';
+import type { Content } from '../content.ts';
+import Site from '../layouts/Site.astro';
+import { student } from '../student.ts';
+import '../styles/home.css';
+import Setup from './Setup.tsx';
+import { linkPreview, say, tabTitle } from './words.ts';
+
+interface Props {
+  content: Content;
+  hidden?: boolean;
+  messageStays?: boolean;
+}
+const { content, hidden, messageStays } = Astro.props;
+const fields = Object.values(content.fields as Record<string, any>)
+  .sort((a, b) => a.order - b.order)
+  .map(({ id, name, stem }) => ({ id, name, stem }));
+const { rounds, fields: chosen, showDescriptions } = student().settings(); // nothing is saved here, so these are the defaults
+---
+
+<Site title={tabTitle} description={linkPreview.description} previewTitle={linkPreview.title} hidden={hidden} current="test">
+  <Fragment slot="head">
+    <slot name="head" />
+    <script is:inline>
+      // A counselor's link opens the options, which moves everything under them. So the setup waits, unseen, until it's right.
+      if (/[?&](rounds|areas|desc)=/.test(location.search)) document.documentElement.dataset.setup = 'waiting';
+    </script>
+  </Fragment>
+  <main class="ct-page home">
+    <EyeChart heading lines={say('chart').split(' / ')} label={say('chartLabel')} />
+    <div class="home-side">
+      <p class="home-intro">{say('intro')}</p>
+      <div class="home-card only-without-scripts"><InlineMessage kind="info">{app('common.needsScripts')}</InlineMessage></div>
+      <Setup client:load fields={fields} usual={{ rounds, fields: chosen, showDescriptions }} messageStays={messageStays} />
+    </div>
+  </main>
+</Site>

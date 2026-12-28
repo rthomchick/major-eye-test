@@ -1,0 +1,9 @@
+---
+// Home: /
+import { loadContent } from '../content.ts';
+import HomePage from '../home/HomePage.astro';
+
+export const prerender = true;
+---
+
+<HomePage content={await loadContent()} />
