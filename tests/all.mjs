@@ -23,6 +23,7 @@ const jobs = [
   ['tests/states.mjs'],
   ['tests/tokens.mjs'],
   ['tests/screenshots.mjs'],
+  ['tests/check-steps.mjs'],
   ['tests/printed.mjs'],
 ];
 const run = ([file, env]) =>

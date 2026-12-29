@@ -2,6 +2,7 @@
 //   node scripts/check-pages.ts [--page /some/address]
 // The pages are /dev/components, and every state and real page in apps/web/src/dev/built-states.js.
 import fs from 'node:fs';
+import { share } from './check-steps.ts';
 import { SIZES, TABS, addresses, built, each, realPages, scriptsOff, staged, withSite } from './browser.ts';
 
 const only = process.argv.indexOf('--page');
@@ -212,7 +213,7 @@ await withSite(async (site, browser) => {
   const slow = (page: string) => Number(page === '/dev/components') * 2 + Number(everyWidth.has(page));
   jobs.sort((a, b) => slow(b.page) - slow(a.page));
   // Most of the time goes to waiting for the page to redraw, not to work, so more tabs than usual don't slow the computer down
-  await each(jobs, TABS * 3, async ({ page, start, sizes, from, to }) => {
+  await each(share(jobs), TABS * 3, async ({ page, start, sizes, from, to }) => {
     const context = await browser.newContext({ viewport: { width: start[0], height: start[1] }, reducedMotion: 'reduce', javaScriptEnabled: !off.has(page) });
     const tab = await context.newPage();
     const errors: string[] = [];
@@ -262,5 +263,5 @@ for (const p of list) {
   console.log(`STOP  ${p.file}: ${RULES[p.rule]}. ${says}, on ${p.page} at ${ranges(p.widths)}px wide`);
 }
 if (!targets) console.log('STOP  scripts/check-pages.ts: nothing was measured');
-console.log(list.length ? `${list.length} to fix` : `${pages.length} ${pages.length === 1 ? 'page passes' : 'pages pass'} at ${SIZES.length} sizes, and don’t scroll sideways from 360 to 1366px`);
+console.log(list.length ? `${list.length} to fix` : `${pages.length} ${pages.length === 1 ? 'page passes' : 'pages pass'} at ${SIZES.length} sizes${process.env.GROUP ? ` (this is share ${process.env.GROUP})` : ''}, and don’t scroll sideways from 360 to 1366px`);
 process.exit(list.length || !targets ? 1 : 0);

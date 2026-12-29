@@ -3,12 +3,13 @@
 //   node scripts/check-behavior.ts [words from a check's name]
 import fs from 'node:fs';
 import { DESKTOP, checks, ready } from './behavior/kit.ts';
+import { share } from './check-steps.ts';
 import { TABS, each, withSite } from './browser.ts';
 
 for (const file of fs.readdirSync('scripts/behavior').sort()) if (file !== 'kit.ts') await import(`./behavior/${file}`);
 
 const only = process.argv.slice(2).join(' ').toLowerCase();
-const wanted = checks.filter((c) => c.name.toLowerCase().includes(only));
+const wanted = share(checks.filter((c) => c.name.toLowerCase().includes(only)));
 const wrong: string[] = [];
 await withSite(async (site, browser) => {
   await each(wanted, TABS, async ({ name, page, options = {}, run }) => {
