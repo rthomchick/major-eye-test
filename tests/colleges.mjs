@@ -6,6 +6,7 @@ import path from 'node:path';
 import { spawn } from 'node:child_process';
 import { deflateRawSync } from 'node:zlib';
 import { SIX, website } from '../scripts/college-data.ts';
+import { collegesFor } from '../apps/web/src/major/view.ts';
 import { placeOnMap } from '../apps/web/src/major/place-on-map.ts';
 import us from '../packages/carotte/components/us-map.mjs';
 
@@ -103,12 +104,15 @@ async function run(name, { change = () => {}, reply = () => undefined, before, m
 }
 
 const tables = path.join(T, 'tables');
+const CORRECTED = JSON.stringify([{ id: String(FIRST + 16), name: 'Test College 16', website: 'https://right.test.edu/', sources: ['https://right.test.edu/'] }]);
 const [fine, blocked, retried, down, shape, short, twice, lost, wrong, half, small] = await Promise.all([
   run('fine', {
     // Kept by hand: closed, though every government list still has it
     before: (data) => {
       const f = path.join(data, 'closed-colleges.json');
       fs.writeFileSync(f, JSON.stringify([...J(f), { id: String(FIRST + 15), name: 'Test College 15', closed: '2026-05', sources: ['https://www.test.edu/'] }]));
+      // Also kept by hand: a right address, where the government's doesn't work
+      fs.writeFileSync(path.join(data, 'college-websites.json'), CORRECTED);
     },
     change: (t) => {
       const code = number('26.0502'); // Microbiology
@@ -155,6 +159,7 @@ if (fine.code === 0) {
   const college = Object.fromEntries(fine.read('colleges.json').colleges.map((c) => [Number(c.id) - FIRST, c]));
   is('a college is closed if it’s gone from the newest list, has a closing date or isn’t active', [10, 11, 12].every((i) => !college[i].stillOpen) && [0, 9, 13].every((i) => college[i].stillOpen));
   is('a college in closed-colleges.json is closed, even when the government lists it as open', !college[15].stillOpen && college[16].stillOpen);
+  is('the yearly update leaves the corrected addresses alone, and keeps the government’s own in its file', fs.readFileSync(fine.file('../college-websites.json'), 'utf8') === CORRECTED && college[16].website === 'https://www.test.edu/', college[16]);
   is('a new college gets its details from the next list', college[13].name === 'Test College 13', college[13]);
   is('admission rates come from applicants, and aren’t made up', college[0].admissionRate === 33.3333 && !('admissionRate' in college[5]), college[0]);
   same('under 20 applicants, there’s no rate. From 20, there is', [1, 2, 3, 4].map((i) => college[i].admissionRate), ['too-few-applicants', 'too-few-applicants', 25, undefined]);
@@ -204,6 +209,17 @@ const colleges = Object.fromEntries(J('data/figures/colleges.json').colleges.map
 const closed = J('data/closed-colleges.json');
 is(`the ${closed.length} real colleges closed by hand are closed in the data`, closed.length >= 10 && closed.every((c) => !colleges[c.id] || (colleges[c.id].name === c.name && !colleges[c.id].stillOpen)));
 is('Sterling College in Vermont is closed, and the one in Kansas is open', !colleges['231095'].stillOpen && colleges['155937'].stillOpen && colleges['155937'].state === 'KS');
+
+// Where each real college's name links on the site, across every major's list
+const websites = J('data/college-websites.json');
+const by = (list) => Object.fromEntries(list.map((x) => [x.id, x]));
+const lists = Object.fromEntries(fs.readdirSync('data/figures/major-colleges').map((f) => [f.replace('.json', ''), J(`data/figures/major-colleges/${f}`)]));
+const content = { colleges, majorColleges: lists, closedColleges: by(closed), collegeWebsites: by(websites) };
+const shown = by(Object.keys(lists).flatMap((id) => collegesFor(id, content)));
+const off = websites.filter((w) => shown[w.id]?.website !== (w.website === 'none' ? undefined : w.website) || shown[w.id].closed || w.name !== colleges[w.id].name);
+is(`the ${websites.length} real colleges with a corrected address use it, and none is marked as closed`, websites.length > 0 && !off.length, off);
+const changed = Object.values(shown).filter((c) => !content.collegeWebsites[c.id] && c.website !== colleges[c.id].website);
+is('and every other college keeps the government’s address', Object.keys(shown).length > 2000 && !changed.length, changed.slice(0, 5));
 
 console.log(`\n${good} of ${n} came out right`);
 process.exitCode = good === n ? 0 : 1;

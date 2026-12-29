@@ -1,0 +1,269 @@
+[
+  {
+    "id": "101693",
+    "name": "University of Mobile",
+    "website": "https://umobile.edu/",
+    "sources": [
+      "https://umobile.edu/"
+    ]
+  },
+  {
+    "id": "101912",
+    "name": "Oakwood University",
+    "website": "https://www.oakwood.edu/",
+    "sources": [
+      "https://www.oakwood.edu/"
+    ]
+  },
+  {
+    "id": "102395",
+    "name": "United States Sports Academy",
+    "website": "https://ussu.edu/",
+    "sources": [
+      "https://www.ache.edu/index.php/hzn_pvt_sportsacademy/"
+    ]
+  },
+  {
+    "id": "106245",
+    "name": "University of Arkansas at Little Rock",
+    "website": "https://ualr.edu/",
+    "sources": [
+      "https://ualr.edu/"
+    ]
+  },
+  {
+    "id": "139630",
+    "name": "Emmanuel University",
+    "website": "https://eu.edu/",
+    "sources": [
+      "https://eu.edu/admissions/apply-now/"
+    ]
+  },
+  {
+    "id": "152099",
+    "name": "Oakland City University",
+    "website": "none",
+    "sources": [
+      "https://www.hlcommission.org/wp-content/uploads/Public-Disclosure-Notice-Oakland-City-University-1.pdf",
+      "https://www.14news.com/2026/09/25/oakland-city-university-resigns-higher-learning-accreditation-amid-ongoing-financial-fallout/"
+    ]
+  },
+  {
+    "id": "153427",
+    "name": "Orion Technical College",
+    "website": "https://orion.edu/",
+    "sources": [
+      "https://orion.edu/"
+    ]
+  },
+  {
+    "id": "159939",
+    "name": "University of New Orleans",
+    "website": "https://www.lsuneworleans.edu/",
+    "sources": [
+      "https://www.uno.edu/"
+    ]
+  },
+  {
+    "id": "161235",
+    "name": "University of Maine at Fort Kent",
+    "website": "https://www.umfk.edu/",
+    "sources": [
+      "https://www.umfk.edu/"
+    ]
+  },
+  {
+    "id": "170967",
+    "name": "Rochester University",
+    "website": "https://rcu.edu/",
+    "sources": [
+      "https://rcu.edu/rochester-university-announces-name-change-to-rochester-christian-university/"
+    ]
+  },
+  {
+    "id": "181145",
+    "name": "CHI Health School of Radiologic Technology",
+    "website": "https://www.chihealth.com/education/professional-training/radiologic-technology",
+    "sources": [
+      "https://www.chihealth.com/education/professional-training/radiologic-technology"
+    ]
+  },
+  {
+    "id": "181738",
+    "name": "Union Adventist University",
+    "website": "https://uau.edu/",
+    "sources": [
+      "https://uau.edu/"
+    ]
+  },
+  {
+    "id": "189282",
+    "name": "Mount Sinai Phillips School of Nursing",
+    "website": "https://icahn.mssm.edu/education/nursing",
+    "sources": [
+      "https://icahn.mssm.edu/education/nursing"
+    ]
+  },
+  {
+    "id": "192864",
+    "name": "Marymount Manhattan College",
+    "website": "https://nyc.northeastern.edu/",
+    "sources": [
+      "https://news.northeastern.edu/2026/07/10/new-york-city-campus-launch/"
+    ]
+  },
+  {
+    "id": "193308",
+    "name": "Monroe College",
+    "website": "https://www.monroeu.edu/",
+    "sources": [
+      "https://monroeu.edu/news/monroe-community-celebrates-elevation-monroe-university"
+    ]
+  },
+  {
+    "id": "201432",
+    "name": "Bowling Green State University-Firelands",
+    "website": "https://www.bgsu.edu/firelands",
+    "sources": [
+      "https://www.bgsu.edu/firelands"
+    ]
+  },
+  {
+    "id": "209603",
+    "name": "Pacific Northwest College of Art",
+    "website": "https://pnca.willamette.edu/",
+    "sources": [
+      "https://pnca.willamette.edu/"
+    ]
+  },
+  {
+    "id": "226471",
+    "name": "University of Mary Hardin-Baylor",
+    "website": "https://www.umhb.edu/",
+    "sources": [
+      "https://www.umhb.edu/"
+    ]
+  },
+  {
+    "id": "228325",
+    "name": "Southwestern Assemblies of God University",
+    "website": "https://www.nelson.edu/",
+    "sources": [
+      "https://www.nelson.edu/?p=3628"
+    ]
+  },
+  {
+    "id": "229267",
+    "name": "Trinity University",
+    "website": "https://www.trinity.edu/",
+    "sources": [
+      "https://www.trinity.edu/"
+    ]
+  },
+  {
+    "id": "242680",
+    "name": "Inter American University of Puerto Rico-Fajardo",
+    "website": "https://www.inter.edu/department/fajardo/",
+    "sources": [
+      "https://www.inter.edu/department/fajardo/"
+    ]
+  },
+  {
+    "id": "242705",
+    "name": "Inter American University of Puerto Rico-Bayamon",
+    "website": "https://www.inter.edu/department/bayamon/",
+    "sources": [
+      "https://www.inter.edu/department/bayamon/"
+    ]
+  },
+  {
+    "id": "244233",
+    "name": "City College-Hollywood",
+    "website": "none",
+    "sources": [
+      "https://www.highereddive.com/news/florida-for-profit-city-college-to-close/721917/"
+    ]
+  },
+  {
+    "id": "433174",
+    "name": "Carolinas College of Health Sciences",
+    "website": "https://atriumhealth.org/education/carolinas-college-of-health-sciences",
+    "sources": [
+      "https://atriumhealth.org/education/carolinas-college-of-health-sciences"
+    ]
+  },
+  {
+    "id": "434937",
+    "name": "Yeshiva College of the Nations Capital",
+    "website": "https://www.yeshiva.edu/our-programs/yeshiva-gedolah/yeshiva-college-of-the-nations-capital",
+    "sources": [
+      "https://www.yeshiva.edu/our-programs/yeshiva-gedolah/yeshiva-college-of-the-nations-capital"
+    ]
+  },
+  {
+    "id": "440651",
+    "name": "Atenas College",
+    "website": "https://www.atenasuniversity.edu/",
+    "sources": [
+      "https://www.atenasuniversity.edu/noticias/atenas-college-se-transforma-en-universidad-y-renueva-su-marca"
+    ]
+  },
+  {
+    "id": "441229",
+    "name": "Smith Chason College",
+    "website": "https://smithchason.edu/",
+    "sources": [
+      "https://smithchason.edu/"
+    ]
+  },
+  {
+    "id": "441900",
+    "name": "Nevada State University",
+    "website": "https://nevadastate.edu/",
+    "sources": [
+      "https://nevadastate.edu/"
+    ]
+  },
+  {
+    "id": "445188",
+    "name": "University of California-Merced",
+    "website": "https://www.ucmerced.edu/",
+    "sources": [
+      "https://www.ucmerced.edu/"
+    ]
+  },
+  {
+    "id": "475273",
+    "name": "Springfield College-Regional, Online, and Continuing Education",
+    "website": "https://springfield.edu/",
+    "sources": [
+      "https://springfield.edu/"
+    ]
+  },
+  {
+    "id": "475398",
+    "name": "Catholic Distance University",
+    "website": "https://catholiciu.edu/",
+    "sources": [
+      "https://www.ncregister.com/cna/catholic-distance-university-renamed-catholic-international-university-plans-expansion",
+      "https://catholiciu.edu/"
+    ]
+  },
+  {
+    "id": "490045",
+    "name": "Presbyterian Theological Seminary in America",
+    "website": "https://cpu.edu/",
+    "sources": [
+      "https://cpu.edu/video-home/mission-and-vision/history/",
+      "https://www.ptsa.edu/"
+    ]
+  },
+  {
+    "id": "492069",
+    "name": "Champion Christian College",
+    "website": "https://www.champion.edu/",
+    "sources": [
+      "https://www.champion.edu/"
+    ]
+  }
+]

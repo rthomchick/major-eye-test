@@ -49,6 +49,7 @@ What changed in Major Eye Test, newest first.
 - The Geology photo, by Valentin Lacoste on Unsplash, with its credit. Richard approved the crop on Dec 27, 2026.
 - Growth shows for the 19 majors with under 100 graduates in 2018–19. Richard decided this on Dec 27, 2026.
 - `data/closed-colleges.json`, a list kept by hand of colleges that closed before the government's list says so. It has ten, each with its closing date and sources. The site and `npm run colleges` both follow it, so an update can't undo it.
+- `data/college-websites.json`, a list kept by hand of colleges whose address in the government's list doesn't work. It gives 31 colleges their right address, and shows 2 without a link because they have none. Each has a source. Richard approved them on Dec 28, 2026. `npm run colleges` never changes the list.
 - "Too few applicants to show a rate", for the colleges with under 20 first-year applicants. They sort with the colleges that have no rate.
 - An approval date for photos. A major's photo stays off the site until it has one or its guide is published; its page shows the field's photo until then. Field photos have to have a date.
 - A guide's sign-off now covers its photo. If the photo, its crop or the picture changes later, the build stops until there's a new sign-off.

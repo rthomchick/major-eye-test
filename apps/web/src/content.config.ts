@@ -38,6 +38,7 @@ export const collections = {
   colleges: list('figures/colleges', C.college, 'colleges'),
   collegeSources: one('figures/colleges', C.colleges.shape.sources, (all) => all.sources),
   closedColleges: list('closed-colleges', C.closedCollege),
+  collegeWebsites: list('college-websites', C.collegeWebsite),
   majorColleges: folder('figures/major-colleges', C.majorColleges),
   photos: list('photos', P.photo),
   quotes: list('quotes', P.quote),

@@ -161,6 +161,7 @@ const collegeFile = read('figures/colleges.json'),
   colleges = collegeFile ?? { colleges: [] };
 test('figures/colleges.json', C.colleges, collegeFile);
 const closed = list('closed-colleges.json', C.closedCollege);
+const websites = list('college-websites.json', C.collegeWebsite);
 const links = folder('figures/major-colleges', C.majorColleges);
 const groups = list('outcome-groups.json', C.outcomeGroup),
   groupFile = read('figures/outcome-groups.json'),
@@ -339,6 +340,16 @@ if (!stops.length) {
     if (c.closed > soon) stop(`closed-colleges.json ${c.id}`, `closes on ${c.closed}. Add it in its last month, because its pages will say “No longer open” right away`);
     const known = colleges.colleges.find((x: any) => x.id === c.id);
     if (known && known.name !== c.name) warn(`closed-colleges.json ${c.id}`, `is called ${c.name} here, but ${known.name} in the government’s list. Check the ID`);
+  }
+  // These only warn. A college can leave the government's list, and that mustn't stop the yearly update.
+  for (const w of websites) {
+    const where = `college-websites.json ${w.id}`;
+    const known = colleges.colleges.find((x: any) => x.id === w.id);
+    if (!known) {
+      if (collegeFile) warn(where, `isn’t in the government’s list. Check the ID, or remove it if ${w.name} has left the list`);
+    } else if (known.name !== w.name) warn(where, `is called ${w.name} here, but ${known.name} in the government’s list. Check the ID`);
+    else if (!known.stillOpen || closed.some((c) => c.id === w.id)) warn(where, `${w.name} is closed, so its name has no link. Remove it from this list`);
+    else if ((known.website ?? 'none') === w.website) warn(where, `the government’s list has the same address for ${w.name} now. Remove it from this list`);
   }
   for (const [n, l] of Object.entries<any>(links)) {
     const w = `figures/major-colleges/${n}.json`;

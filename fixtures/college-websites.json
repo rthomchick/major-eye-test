@@ -1,0 +1,10 @@
+[
+  {
+    "id": "999001",
+    "name": "Example State University",
+    "website": "https://www.example.edu/new-address",
+    "sources": [
+      "https://www.example.edu/new-address"
+    ]
+  }
+]
