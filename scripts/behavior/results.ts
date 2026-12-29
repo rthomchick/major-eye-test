@@ -276,13 +276,20 @@ check('Delete all my tests: asks for 3.5 seconds, then the second press goes Hom
   must(!(await tab.locator('.ct-header').getByText(app('common.myResults')).count()), 'The header still shows My results');
   const { rounds, unlockSeen, route } = await settings(tab);
   must(rounds === 25 && unlockSeen === false && route === 'community-college', 'The setup wasn’t reset, or the route was');
+  const left = await tab.evaluate(() => JSON.stringify(Object.entries(localStorage)));
+  must(!/met:feedback|T07|0f8fad5b/.test(left), `Feedback, the tester code or the browser’s ID is left: ${left}`);
   await tab.goBack();
   await tab.waitForURL((u) => u.pathname === '/');
-}, { before: (tab) => tab.addInitScript((tests) => {
-  if (localStorage.getItem('met:settings')) return;
-  localStorage.setItem('met:sessions', tests);
-  localStorage.setItem('met:settings', JSON.stringify({ format: 1, rounds: 40, route: 'community-college', unlockSeen: true }));
-}, JSON.stringify({ format: 1, tests: history(12) })) }); // prettier-ignore
+}, { before: async (tab) => {
+  await tab.route('**/api/feedback', (r) => r.fulfill({ status: 503, json: { saved: false } })); // so the note keeps waiting
+  await tab.addInitScript(([tests, browserId]) => {
+    if (localStorage.getItem('met:settings')) return;
+    localStorage.setItem('met:sessions', tests);
+    localStorage.setItem('met:settings', JSON.stringify({ format: 1, rounds: 40, route: 'community-college', unlockSeen: true, testerCode: 'T07', browserId }));
+    // A note that couldn't send, and one that's damaged
+    localStorage.setItem(`met:feedback:${browserId}`, JSON.stringify({ id: browserId, answers: { comment: 'Hi' }, testerCode: 'T07', page: 'home', device: 'computer', testsTaken: 0, browserId }));
+    localStorage.setItem('met:feedback:broken', '{oops');
+  }, [JSON.stringify({ format: 1, tests: history(12) }), '0f8fad5b-d9cb-469f-a165-70867728950e']); } }); // prettier-ignore
 
 // ---------- JavaScript off ----------
 for (const page of ['/my-results', '/my-results/test-1'])

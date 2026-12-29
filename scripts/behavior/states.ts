@@ -1,6 +1,7 @@
 // The private state pages: on a slow computer, a page has to start, and every press its state needs has to count, before it says it's ready.
 // If not, its screenshot shows the wrong thing.
 import { homeStates } from '../../apps/web/src/dev/states/home.ts';
+import { howStates } from '../../apps/web/src/dev/states/how.ts';
 import { majorStates } from '../../apps/web/src/dev/states/major.ts';
 import { sharedStates } from '../../apps/web/src/dev/states/shared.ts';
 import type { Acts } from '../../apps/web/src/dev/states/steps.ts';
@@ -10,7 +11,7 @@ import { PHONE, check, must } from './kit.ts';
 const SLOWER = 20; // times
 const PATIENCE = 60_000; // ms, because every page takes longer when it's slowed
 
-const pages: Record<string, Record<string, Acts>> = { home: homeStates, major: majorStates, shared: sharedStates, test: testStates };
+const pages: Record<string, Record<string, Acts>> = { home: homeStates, 'how-it-works': howStates, major: majorStates, shared: sharedStates, test: testStates };
 for (const [page, states] of Object.entries(pages))
   for (const [state, { shows }] of Object.entries(states)) {
     if (!shows) continue;

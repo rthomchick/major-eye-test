@@ -136,6 +136,10 @@ const staged = (name) => result(made(testResultStates[name]));
   is('more than 50 tests: numbers go on, and the count is 50', [many.tests[0], many.meta[0]], [51, '50 tests, 1,130 picks']);
   is('only the first letter Stable: no “holding steady”', many.eye.text, '50 tests in.');
   const across = history(3).map((t, i) => (i ? t : { ...t, finished: '2025-12-30T20:00:00Z' }));
+  const at = (...times) => combinedView(asked(history(3).map((t, i) => ({ ...t, finished: new Date(...times[i]).toISOString() })))).meta[1]; // in this computer's own time, as the page shows it
+  is('every test on one day: one date', at([2026, 11, 20, 0, 5], [2026, 11, 20, 12], [2026, 11, 20, 23, 55]), 'Dec 20, 2026');
+  is('ten minutes apart, on two days: both dates', at([2026, 11, 19, 23, 55], [2026, 11, 20, 0, 1], [2026, 11, 20, 0, 5]), 'Dec 19 to Dec 20, 2026');
+  is('the same day a year apart: both dates', at([2025, 11, 20, 12], [2026, 5, 1, 12], [2026, 11, 20, 12]), 'Dec 20, 2025 to Dec 20, 2026');
   is('tests in two years: both dates say theirs', combinedView(asked(across)).meta[1], 'Dec 30, 2025 to Dec 20, 2026');
   const mine = (name) => combinedView(asked(made(myResultsStates[name])));
   is('no field stands out in all of them', mine('no-field-stands-out').summary.startsWith('You kept coming back to '), true);

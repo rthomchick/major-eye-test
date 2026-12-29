@@ -1,6 +1,6 @@
 // Records the app keeps. They aren't files: saved tests and settings stay in the student's browser, feedback notes go in the server's table.
 import { z } from 'zod';
-import { FIELDS, text, id } from './shared.ts';
+import { FIELDS, id } from './shared.ts';
 export const FORMAT = 1; // go up by one when the saved format changes, and keep reading the old one
 const time = z.iso.datetime('isn’t a full date and time');
 const fields = z
@@ -71,7 +71,12 @@ const answers = z
     mostUseful: z.enum(['the-test', 'my-results', 'what-its-like', 'who-it-fits', 'careers', 'get-ready', 'not-sure']).optional(),
     recommend: scale.optional(),
     whereNow: z.enum(['high-school', 'community-college', 'four-year-college', 'working-or-break', 'something-else']).optional(),
-    comment: text.refine((v) => [...v].length <= 1500, 'is over 1,500 characters').optional(),
+    // The student's own words, so any character is fine. The rule for the site's text would refuse a lone { or }.
+    comment: z
+      .string()
+      .refine((v) => v.trim().length > 0, 'is empty')
+      .refine((v) => [...v].length <= 1500, 'is over 1,500 characters')
+      .optional(),
   })
   .refine((a) => Object.keys(a).length > 0, 'has no answers');
 const note = {

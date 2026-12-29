@@ -38,6 +38,7 @@ const watch = async (tab: Page, answer?: (n: number) => number | 'no answer' | '
 const rowOf = (id: string) => notion.kept().map(notion.read).filter((r) => r.id === id);
 const wrote = (what: string) => `${what} ${Math.random().toString(36).slice(2)}`; // finds its own note among the others
 const DIRECT = '/feedback?t=T07';
+const refuse = (tab: Page) => tab.addInitScript(() => Object.defineProperty(window, 'localStorage', { get: () => { throw new DOMException('Refused', 'SecurityError'); } })); // prettier-ignore
 
 loadsQuietly('/feedback');
 fitsLargeText('/feedback');
@@ -208,7 +209,7 @@ check('Feedback, sent from a major’s page: the note has the right parts and no
   await give(tab).click();
   await pick(tab, 'closerLook', '5, ' + app('feedback.closerLookHigh')).click();
   await pick(tab, 'whereNow', app('feedback.whereNowElse')).click();
-  const comment = wrote('From Careers');
+  const comment = wrote('From Careers :} {');
   await box(tab).fill(`  ${comment}\n`);
   await sendIt(tab).click();
   await says(tab, 'feedback.sentTitle');
@@ -325,7 +326,7 @@ check('Feedback, sending: the button says so and a second press does nothing', '
   await sendIt(tab).click();
   must((await sendIt(tab).innerText()) === app('feedback.sending') && (await sendIt(tab).getAttribute('aria-disabled')) === 'true', 'The button doesn’t say it’s sending');
   await sendIt(tab).click({ force: true });
-  await box(tab).press('Tab');
+  await tab.keyboard.press('Tab');
   // Closing doesn't stop it, and it says what happened the next time
   await tab.keyboard.press('Escape');
   await gone(tab);
@@ -335,6 +336,34 @@ check('Feedback, sending: the button says so and a second press does nothing', '
   await give(tab).click();
   await says(tab, 'feedback.sentTitle');
 });
+check('Feedback, sending: every question is locked, the keyboard keeps its place, and the answers can be changed again if it fails', '/', async (tab) => {
+  let go = () => {};
+  const held = new Promise<void>((r) => (go = r));
+  await tab.route('**/api/feedback', async (r) => {
+    await held;
+    await r.abort();
+  });
+  await give(tab).click();
+  await pick(tab, 'closerLook', '3').click();
+  await box(tab).fill('Hi');
+  const all = sheet(tab).locator('.feedback-questions :is(button, input, textarea)');
+  const count = await all.count();
+  const locked = () => all.evaluateAll((them) => them.filter((e) => e.matches(':disabled')).length);
+  must(count > 20 && (await locked()) === 0, `${await locked()} of ${count} are locked before it sends`);
+  // Enter in the tester code box sends too, and that box is one of those that lock
+  await code(tab).press('Enter');
+  must((await sendIt(tab).innerText()) === app('feedback.sending'), 'It isn’t sending');
+  must((await locked()) === count, `Only ${await locked()} of ${count} are locked`);
+  must(await sendIt(tab).evaluate((b) => b === document.activeElement), 'The keyboard lost its place');
+  await pick(tab, 'closerLook', '5, ' + app('feedback.closerLookHigh')).click({ force: true });
+  must((await pick(tab, 'closerLook', '3').getAttribute('aria-checked')) === 'true' && (await picked(tab)) === 1, 'An answer changed while it was sending');
+  for (const id of ['feedback.cancel', 'feedback.close']) must(await button(tab, id).isEnabled(), `${id} is locked too`);
+  go();
+  await sheet(tab).locator('.ct-sheet__status').getByText(app('feedback.failed')).waitFor({ timeout: 3000 });
+  must((await locked()) === 0, 'The questions stayed locked');
+  await pick(tab, 'newMajor', app('feedback.newMajorYes')).click();
+  must((await picked(tab)) === 2 && (await box(tab).inputValue()) === 'Hi', 'The answers can’t be changed, or are gone');
+}, { before: refuse }); // prettier-ignore
 check('Feedback, canceled while sending: nothing is left to send later', '/', async (tab) => {
   await tab.route('**/api/feedback', () => {}); // never answers
   await give(tab).click();
@@ -399,7 +428,6 @@ check('Feedback, two tabs open: neither loses the other’s waiting note, and bo
   must(!(await waiting(tab)).length, 'A note is still waiting');
   for (const id of ids) must(rowOf(id).length === 1, `Notion has ${rowOf(id).length} rows for one note`);
 });
-const refuse = (tab: Page) => tab.addInitScript(() => Object.defineProperty(window, 'localStorage', { get: () => { throw new DOMException('Refused', 'SecurityError'); } })); // prettier-ignore
 check('Feedback, can’t send or save: the sheet and the answers stay, and the next try sends the same note', DIRECT, async (tab) => {
   const notes = await watch(tab, (n) => (n === 1 ? 'no answer' : 'real'));
   must((await code(tab).inputValue()) === 'T07', 'The code from the link isn’t filled in');

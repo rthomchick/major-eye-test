@@ -328,15 +328,17 @@ for (const [what, raw] of [
   });
   const id = h.browserId();
   is('Delete all my tests removes the tests', [h.deleteAll(), h.tests(), b.kept.has(TESTS)], [true, [], false]);
-  is('it resets the setup and the unlocked message, and nothing else', h.settings(), {
+  is('it resets the setup and the unlocked message, forgets the tester code and the browser’s ID, and keeps the route', h.settings(), {
     rounds: 25,
     fields: FIELDS,
     showDescriptions: true,
     route: 'community-college',
     unlockSeen: false,
-    testerCode: 'T07',
-    browserId: id,
+    testerCode: undefined,
+    browserId: undefined,
   });
+  is('neither is left in storage', ['T07', id].filter((what) => JSON.stringify([...b.kept]).includes(what)), []);
+  is('feedback sent later gets a new ID', h.browserId() !== id, true);
   is('numbering starts again at 1', h.saveTest({ setup, rounds }).number, 1);
 }
 // Nothing else in the app may touch saved tests or settings. feedback/waiting.ts keeps the notes that wait to send, and nothing else.

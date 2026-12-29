@@ -56,6 +56,8 @@ const note = (o = {}) => ({
   ...o,
 });
 is('a full note', says(feedbackSent, note()) === 'fine');
+const braces = ['I like it :}', 'a { b', '}{', '{number}', '{"a": 1}'].filter((comment) => says(feedbackSent, note({ answers: { comment } })) !== 'fine');
+is('a comment can have any curly brackets', !braces.length, braces);
 is('a two-letter code', says(feedbackSent, note({ interestCode: 'IR' })) === 'fine');
 is('a one-letter code is refused', says(feedbackSent, note({ interestCode: 'I' })) !== 'fine');
 is('a note from page not found', says(feedbackSent, note({ page: 'page-not-found', guide: undefined, section: undefined })) === 'fine');
