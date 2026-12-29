@@ -4,7 +4,7 @@ Fields the student showed interest in: one dot each time a field showed up, fill
 
 ## Use
 
-One row per field, most picked first, with “8 of 11” on the right. List the fields that showed up but were never picked in `unpicked`.
+One row per field, most picked first, with “8 of 11” on the right. When a name and its count don’t fit side by side, the count goes under the name. List the fields that showed up but were never picked in `unpicked`.
 
 Above `max` (12) dots a row turns into a short bar filled to the share picked, with the same “14 of 20” beside it, because counting more than about a dozen dots is hard (decided Dec 17). Only that row changes; the others keep their dots.
 

@@ -52,9 +52,9 @@
  ],
  "lastChange": {
   "by": "Richard Thomchick",
-  "at": "2026-12-28T04:00:00Z",
+  "at": "2026-12-29T02:19:00Z",
   "via": "Claude",
-  "note": "On lenses under 275px, the “5 in a row” message sits in the middle of the glass, so the round edge never trims its corners."
+  "note": "The fields chart keeps every box at least 44px wide and scrolls past 12 tests. A long count goes under its field’s name."
  },
  "layout": "files",
  "libraries": [

@@ -613,8 +613,9 @@ a.ct-wordmark:focus-visible { outline: 3px solid var(--focus-ring); outline-offs
 
 /* ---------- Field dots ---------- */
 .ct-fdots__note { margin: 0 0 10px; }
-.ct-fdots__rows { display: grid; gap: 9px; }
-.ct-fdots__l { display: flex; justify-content: space-between; gap: 10px; font-size: .98rem; }
+.ct-fdots__rows { display: grid; grid-template-columns: minmax(0, 1fr); gap: 9px; }
+/* With no room beside each other, the count goes under the field’s name. */
+.ct-fdots__l { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 0 10px; font-size: .98rem; }
 .ct-fdots__c { color: var(--text-muted); white-space: nowrap; }
 .ct-fdots__d { display: flex; flex-wrap: wrap; gap: 4px; margin-top: 5px; }
 .ct-fdots__d i { width: 14px; height: 14px; border-radius: 50%; border: 2px solid var(--dots-off); box-sizing: border-box; }
@@ -669,7 +670,7 @@ a.ct-recent__new:focus-visible { outline: 3px solid var(--focus-ring); outline-o
 .ct-heat__note { margin: -4px 0 12px; }
 .ct-heat__scroll { position: relative; overflow-x: auto; margin: 0; padding-bottom: 6px; scrollbar-width: thin; }
 .ct-heat__scroll:focus-visible { outline: 3px solid var(--focus-ring); outline-offset: 4px; border-radius: var(--radius-sm, 6px); }
-.ct-heat__grid { border-collapse: separate; border-spacing: 0; margin: 0; min-width: 804px; width: 100%; font-size: .94rem; table-layout: fixed; }
+.ct-heat__grid { border-collapse: separate; border-spacing: 0; margin: 0; min-width: max(804px, calc(266px + var(--heat-tests, 0) * 45px)); width: 100%; font-size: .94rem; table-layout: fixed; } /* past 12 tests it grows and scrolls, so every box stays at least 44px wide */
 .ct-heat__grid th { font-weight: 400; font-size: .875rem; color: var(--text-muted); text-align: center; }
 .ct-heat__lc { width: 210px; } .ct-heat__ac { width: 56px; }
 .ct-heat__grid th.ct-heat__lh { text-align: left; position: sticky; left: 0; z-index: 1; background: var(--rx-card-bg); padding-right: 8px; line-height: 1.2; }
@@ -698,7 +699,7 @@ button.ct-heat__c { width: 100%; padding: 0; font: inherit; cursor: pointer; scr
 .ct-heat__key .ct-heat__c { width: 22px; height: 14px; border-radius: 3px; }
 .ct-heat__key > span:first-child { margin-right: 4px; }
 .ct-heat__key > span:nth-of-type(2) { margin: 0 16px 0 4px; }
-@media (max-width: 600px) { .ct-heat__key { gap: 4px 3px; } .ct-heat__key .ct-heat__c { width: 18px; } .ct-heat__grid { min-width: 766px; } .ct-heat__lc { width: 172px; } }
+@media (max-width: 600px) { .ct-heat__key { gap: 4px 3px; } .ct-heat__key .ct-heat__c { width: 18px; } .ct-heat__grid { min-width: max(766px, calc(228px + var(--heat-tests, 0) * 45px)); } .ct-heat__lc { width: 172px; } }
 .ct-heat__key > .ct-heat__none { display: inline-flex; align-items: center; gap: 6px; }
 
 /* ---------- Handout ---------- */
