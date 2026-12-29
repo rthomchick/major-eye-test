@@ -1936,3 +1936,27 @@ a.ct-pickcard__name::after { content: ""; position: absolute; inset: 0; border-r
 .ct-chip:disabled, .ct-rating__steps button:disabled { cursor: not-allowed; background: var(--surface-page); border-color: var(--rule-default); color: var(--text-disabled); }
 .ct-chip:disabled:is([aria-pressed="true"], [aria-checked="true"]), .ct-rating__steps button:disabled[aria-checked="true"] { background: var(--button-disabled-bg); border-color: var(--button-disabled-bg); color: var(--button-disabled-fg); }
 .ct-input:disabled { cursor: not-allowed; background: var(--surface-page); border-color: var(--rule-default); color: var(--text-muted); }
+
+/* 6. Full-size tablets: more room for long interest types, such as Investigative */
+@media screen and (min-width: 800px) and (max-width: 859.98px) {
+  .ct-cols { column-gap: 24px; }
+  .ct-icode__letters { column-gap: 8px; }
+}
+
+/* 7. Text at 200%: long button words wrap, and the setup's field shortcuts sit closer */
+@media (max-width: 300px) {
+  .ct-btn { white-space: normal; text-align: center; }
+  .ct-options__presets { flex-wrap: wrap; }
+  .ct-options__presets button { padding: 0 4px; }
+}
+
+/* 8. Paper: a result with eight or more fields still fits What's next on its second page */
+@media print {
+  .ct-fdots__note { margin-bottom: 6px; }
+  .ct-fdots__rows { gap: 3px; }
+  .ct-fdots__d, .ct-fdots__bar { margin-top: 1px; }
+  .ct-fdots__seen { margin-top: 6px; }
+  .ct-handout { padding-block: 12px 14px; }
+  .ct-handout__sign { margin-top: 6px; }
+  .ct-handout__foot { margin-top: 10px; }
+}
