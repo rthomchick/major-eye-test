@@ -207,7 +207,7 @@ is('every real college is inside its own state on the map, and territories arenâ
 
 const colleges = Object.fromEntries(J('data/figures/colleges.json').colleges.map((c) => [c.id, c]));
 const closed = J('data/closed-colleges.json');
-is(`the ${closed.length} real colleges closed by hand are closed in the data`, closed.length >= 13 && closed.every((c) => !colleges[c.id] || (colleges[c.id].name === c.name && !colleges[c.id].stillOpen)));
+is(`the ${closed.length} real colleges closed by hand are closed in the data`, closed.length >= 14 && closed.every((c) => !colleges[c.id] || (colleges[c.id].name === c.name && !colleges[c.id].stillOpen)));
 is('Sterling College in Vermont is closed, and the one in Kansas is open', !colleges['231095'].stillOpen && colleges['155937'].stillOpen && colleges['155937'].state === 'KS');
 
 // Where each real college's name links on the site, across every major's list
