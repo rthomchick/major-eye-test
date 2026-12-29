@@ -29,7 +29,8 @@ What changed in Major Eye Test, newest first.
 - Federal codes for all 290 majors, how each name reads inside a sentence, and “usually offered within” for the 13 majors no college reports. Richard approved them on Dec 26, 2026; the reasons are in `research/majors/major-lists.md`.
 - The rule for how close two majors are, with tests that hold it to ten approved maps. The related-majors map will use it.
 - The Major page, at `/majors/<id>` for all 290 majors: a finished guide, or a page under construction.
-- The header, breadcrumb and feedback bar that every page shares. Give feedback does nothing yet.
+- The header, breadcrumb and feedback bar that every page shares.
+- The feedback sheet: Give feedback opens it over any page, and `/feedback` opens Home with it up. Notes go to Notion, each one once. If a note can't be sent, it waits in the browser and goes at the next visit. Notes older than 25 days go to Notion's Trash every day by themselves. `/api/health` says whether feedback is working. It needs a Notion database first: `docs-for-builders.md` says how.
 - A private page for each state of the Major page and the shared parts, open from `/dev/states`.
 - Test result, at `/my-results/test-<number>`: one saved test's summary, interest code, picks and majors to explore. The server gets only the number. A test this browser doesn't have shows Page not found, and nothing else first.
 - My results: every saved test, and combined results from the third one on. Delete all my tests goes Home.

@@ -44,6 +44,20 @@ export default {
       ...Object.fromEntries(menus.map((m) => [`section-menu-pinned-${m}-marked`, `menu-${m}`])),
     }),
     Closed: { 'feedback/footer-closed': '/majors/geology', 'global-navigation/feedback-footer': shared('bar') },
+    'Scrolling any other page': shared('plain-page'),
+    'Open, nothing answered': shared('feedback-open'),
+    'Opened by a direct link': home('feedback-link'),
+    'Something answered': shared('feedback-answered'),
+    'Changing an answer': shared('feedback-answered'),
+    'Tester code remembered': shared('feedback-tester-code'),
+    'Bad tester code': shared('feedback-bad-code'),
+    'Comment full': shared('feedback-comment-full'),
+    Sending: shared('feedback-sending'),
+    Sent: shared('feedback-sent'),
+    'Saved for later': shared('feedback-waiting'),
+    'Can’t send or save': shared('feedback-failed'),
+    'Closed without sending': shared('feedback-open'),
+    Canceled: shared('feedback-open'),
   },
   Home: {
     'First visit': home('first-visit'),
@@ -58,6 +72,7 @@ export default {
     'Counselor link': home('counselor-link'),
     'Bad counselor link': home('bad-counselor-link'),
     'Tester link': home('tester-link'),
+    'Feedback link': home('feedback-link'),
     'Test canceled': home('test-canceled'),
     'All tests deleted': home('tests-deleted'),
     'Saved data blocked': home('storage-blocked'),
@@ -99,7 +114,7 @@ export default {
     'Cancel, no picks': test('round-1'),
     'Cancel, with picks': test('cancel'),
     'Reload, Back or close': test('after-a-pick'),
-    'Feedback sheet open': test('paused'),
+    'Feedback sheet open': test('feedback-open'),
     'Student in another tab': test('paused'),
     'Few majors, many rounds': test('one-field'),
     'Saved data blocked': test('storage-blocked'),
@@ -192,6 +207,6 @@ export default {
   },
 }; // prettier-ignore
 
-// Real pages, as a student gets them. "npm run check" measures these too: Home, Test, a full guide, one with parts missing, one with no guide, and one
-// with no colleges.
-export const realPages = ['/', '/test', '/how-it-works', '/majors/geology', '/majors/italian', '/majors/microbiology', '/majors/motorsport-engineering', major('colleges-all'), '/majors', '/my-results/test-1'];
+// Real pages, as a student gets them. "npm run check" measures these too: Home, with and without the feedback sheet, Test, How it works, Browse majors,
+// a full guide, one with parts missing, one with no guide, one with no colleges, and Test result, which is Page not found in a browser with no tests.
+export const realPages = ['/', '/feedback', '/test', '/how-it-works', '/majors', '/majors/geology', '/majors/italian', '/majors/microbiology', '/majors/motorsport-engineering', major('colleges-all'), '/my-results/test-1'];
