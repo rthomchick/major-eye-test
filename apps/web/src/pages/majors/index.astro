@@ -1,0 +1,9 @@
+---
+// Browse majors: /majors. /majors#field-SCI goes to that field and opens it.
+import BrowsePage from '../../browse/BrowsePage.astro';
+import { loadContent } from '../../content.ts';
+
+export const prerender = true;
+---
+
+<BrowsePage content={await loadContent()} />
