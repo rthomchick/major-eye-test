@@ -66,7 +66,7 @@ Other pages rely on these. If one has to change, stop and tell Richard, so it's 
 |---|---|
 | The bar and its sheet, on every page | `src/feedback/Feedback.tsx`, from `layouts/Site.astro` |
 | What a note holds | `src/feedback/note.ts` |
-| Notes that wait in the browser, one per key, `met:feedback:<note ID>` | `src/feedback/waiting.ts` and `send.ts` |
+| Notes that wait in the browser, one per key, `met:feedback:<note ID>` | `src/feedback/waiting.ts` and `send.ts`. “Delete all my tests” clears them through `removeAll()` |
 | Taking a note, and saying whether feedback works | `src/pages/api/feedback.ts` and `health.ts` |
 | Saving once, the daily cleanup, the log | `src/feedback/server/service.ts` |
 | Everything Notion needs to be told | `src/feedback/server/notion.ts` |

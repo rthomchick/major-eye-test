@@ -31,6 +31,16 @@ export function waitingNotes(storage = browser) {
         // The browser refuses, so it stays. If it's sent again, the server knows its ID.
       }
     },
+    /** For Delete all my tests. Takes damaged ones too. */
+    removeAll() {
+      try {
+        const store = storage();
+        for (const id of ids(store)) store.removeItem(START + id);
+        here.clear();
+      } catch {
+        // The browser refuses, so they stay
+      }
+    },
     /** Skips one that's damaged */
     all(): Note[] {
       try {

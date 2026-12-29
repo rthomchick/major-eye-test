@@ -67,6 +67,10 @@ What changed in Major Eye Test, newest first.
 
 ### Changed
 
+- “Delete all my tests” now also deletes feedback that's waiting to send, the tester code and the browser's random ID. The choice of high school or community college stays. Richard approved this on Dec 29, 2026.
+- While a feedback note is sending, its questions are locked, so an answer can't change without being sent.
+- When every test was taken on one day, combined results show that date once: “Dec 20, 2026”.
+- The behavior checks now open How it works' private state pages on a slow computer too.
 - Claude now picks, downloads and crops every photo, and Richard approves it with the guide. The spec, content models and content schema say so (Richard, Dec 27).
 - The documents match the college data: closed colleges, too few applicants, when growth shows, and 13 majors with no graduates, not 14.
 - Growth no longer shows for seven majors that include a federal code that was new in 2020. `research/majors/major-lists.md` has the reason.
@@ -84,6 +88,7 @@ What changed in Major Eye Test, newest first.
 
 ### Fixed
 
+- A feedback comment can have any characters. One with a lone { or } was refused before.
 - A printed summary that needs a second page anyway keeps all three “love it” and all three “think twice” lines. Two of each is only for when that makes it fit on one page.
 - The printed table of jobs shows hourly pay as “$24.00 an hour”, not “$24.00 typical hourly pay”.
 - “5 in a row” shows only when a major really wins its fifth in a row. It no longer shows when a playoff starts, after Undo, or when a major on 4 wins loses. (Carotte)

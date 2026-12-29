@@ -53,6 +53,7 @@ export default function Feedback() {
   const unseen = useRef(false); // what sending did, if the sheet was closed by then
   const sending = useRef<{ id: string; stop: AbortController }>();
   const tried = useRef<{ id: string; what: string }>();
+  const asks = useRef<HTMLFieldSetElement>(null); // the questions, which lock while a note sends
   const comment = useRef<{ box: HTMLTextAreaElement; cursor: number }>();
 
   const shownCode = code ?? remembered;
@@ -117,6 +118,8 @@ export default function Feedback() {
     // It waits in the browser from the start, so closing the page while it sends can't lose it
     const kept = waiting.add(note);
     const mine = (sending.current = { id: note.id, stop: new AbortController() });
+    // A locked question can't keep the keyboard's place, so it moves on to Send feedback
+    if (asks.current?.contains(document.activeElement)) asks.current.closest('form')?.querySelector<HTMLElement>('button[type=submit]')?.focus({ preventScroll: true });
     setStage('sending');
     const result = await send(note, mine.stop);
     if (sending.current !== mine) return; // canceled
@@ -214,42 +217,44 @@ export default function Feedback() {
       onCancel={cancel}
       onSend={sendFeedback}
     >
-      {questions.map((q) => {
-        if ('low' in q) return <RatingScale key={q.id} legend={q.label} value={answers[q.id]} onChange={(n) => answer({ [q.id]: n ?? undefined })} lowLabel={q.low} highLabel={q.high} />;
-        if ('choices' in q)
+      <fieldset ref={asks} className="feedback-questions" role="presentation" disabled={stage === 'sending'}>
+        {questions.map((q) => {
+          if ('low' in q) return <RatingScale key={q.id} legend={q.label} value={answers[q.id]} onChange={(n) => answer({ [q.id]: n ?? undefined })} lowLabel={q.low} highLabel={q.high} />;
+          if ('choices' in q)
+            return (
+              <ChipGroup key={q.id} label={q.label} mode="radio">
+                {q.choices.map(([value, label]) => (
+                  <Chip key={value} mode="radio" selected={answers[q.id] === value} onClick={() => answer({ [q.id]: answers[q.id] === value ? undefined : value })}>{label}</Chip>
+                ))}
+              </ChipGroup>
+            ); // prettier-ignore
           return (
-            <ChipGroup key={q.id} label={q.label} mode="radio">
-              {q.choices.map(([value, label]) => (
-                <Chip key={value} mode="radio" selected={answers[q.id] === value} onClick={() => answer({ [q.id]: answers[q.id] === value ? undefined : value })}>{label}</Chip>
-              ))}
-            </ChipGroup>
-          ); // prettier-ignore
-        return (
-          <TextField
-            key={q.id}
-            label={q.label}
-            multiline
-            placeholder={app('feedback.commentExample')}
-            value={answers.comment ?? ''}
-            onChange={(e: any) => write(e.target, e.nativeEvent.isComposing)}
-            onCompositionEnd={(e: any) => write(e.target, false)}
-            status={isFull ? app('feedback.commentFull', { number: LONGEST_COMMENT }) : ''}
-          />
-        );
-      })}
-      <TextField
-        label={app('feedback.testerCode')}
-        placeholder={app('feedback.testerCodeExample')}
-        value={shownCode}
-        maxLength={LONGEST_CODE}
-        autoComplete="off"
-        spellCheck={false}
-        aria-invalid={badCode || undefined}
-        onChange={(e) => {
-          setCode(e.target.value);
-          setBadCode(false);
-        }}
-      />
+            <TextField
+              key={q.id}
+              label={q.label}
+              multiline
+              placeholder={app('feedback.commentExample')}
+              value={answers.comment ?? ''}
+              onChange={(e: any) => write(e.target, e.nativeEvent.isComposing)}
+              onCompositionEnd={(e: any) => write(e.target, false)}
+              status={isFull ? app('feedback.commentFull', { number: LONGEST_COMMENT }) : ''}
+            />
+          );
+        })}
+        <TextField
+          label={app('feedback.testerCode')}
+          placeholder={app('feedback.testerCodeExample')}
+          value={shownCode}
+          maxLength={LONGEST_CODE}
+          autoComplete="off"
+          spellCheck={false}
+          aria-invalid={badCode || undefined}
+          onChange={(e) => {
+            setCode(e.target.value);
+            setBadCode(false);
+          }}
+        />
+      </fieldset>
     </FeedbackSheet>
   );
 

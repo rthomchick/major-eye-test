@@ -3,6 +3,7 @@ import { useEffect, useRef, useState } from 'react';
 import catalog from 'virtual:catalog';
 import { app } from '../app-words.ts';
 import { ConfirmButton, ExploredMeter, Handout, Heatmap, PickList, RecentTests, RxCard, RxSection, TestCard, UnlockPanel } from '../carotte.js';
+import { waitingNotes } from '../feedback/waiting.ts';
 import { homeWith } from '../home/message.ts';
 import { rules, student, useTests } from '../student.ts';
 import Lead, { Talk } from './Lead.tsx';
@@ -35,7 +36,9 @@ export default function MyResults({ names }: { names: Names }) {
   const deleteAll = () => {
     student().deleteAll();
     // If the browser refused, the tests are still here, and so is the student
-    if (!student().tests().length) window.location.assign(homeWith('deleted'));
+    if (student().tests().length) return;
+    waitingNotes().removeAll();
+    window.location.assign(homeWith('deleted'));
   };
   const asked = { tests, majors: catalog, rules, names };
   const view = combinedView(asked);
