@@ -1,4 +1,4 @@
-# Runs "npm run check" on every pull request, and on every push to main.
+# Runs "npm run check" on every pull request, and on every push to main. Six computers share the checks, so they finish sooner.
 name: Check
 
 on:
@@ -15,12 +15,24 @@ concurrency:
   cancel-in-progress: ${{ github.event_name == 'pull_request' }}
 
 jobs:
-  check:
-    # GitHub's merge rule uses this name, so change it in both places
-    name: Check everything
+  parts:
+    name: ${{ matrix.computer }}
     runs-on: ubuntu-24.04
-    # All the checks take about 21 minutes on GitHub's computer. This only stops one that hangs.
-    timeout-minutes: 40
+    timeout-minutes: 20
+    strategy:
+      # When one fails, the others still finish, so one run shows everything that's wrong
+      fail-fast: false
+      matrix:
+        # What each one runs is in scripts/check-steps.ts. Change both together.
+        computer:
+          - Content, builds, tests and majors
+          - Screenshots
+          - Pages, half 1
+          - Pages, half 2
+          - Behavior, half 1
+          - Behavior, half 2
+    env:
+      COMPUTER: ${{ matrix.computer }}
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
@@ -36,7 +48,7 @@ jobs:
 
       - name: Check a push to main
         if: github.event_name == 'push'
-        run: npm run check
+        run: npm run check -- --computer "$COMPUTER"
 
       - name: Check a pull request, and compare its data with main's
         if: github.event_name == 'pull_request'
@@ -44,4 +56,15 @@ jobs:
           mkdir "$RUNNER_TEMP/main"
           git archive HEAD^1 data | tar -x -C "$RUNNER_TEMP/main"
           changed=$(git diff --name-only HEAD^1 HEAD -- data | sed 's|^data/||' | paste -sd, -)
-          npm run check -- --base "$RUNNER_TEMP/main/data" --changed "${changed:-none}"
+          npm run check -- --computer "$COMPUTER" --base "$RUNNER_TEMP/main/data" --changed "${changed:-none}"
+
+  check:
+    # GitHub's merge rule uses this name, so change it in both places
+    name: Check everything
+    needs: parts
+    # GitHub counts a skipped job as passed. So this one always runs, and passes only if every computer did.
+    if: always()
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - run: test "${{ needs.parts.result }}" = success

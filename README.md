@@ -30,12 +30,12 @@ There are no product pages yet, so the home page says "not found".
 ## Check everything
 
 1. Run `npx playwright install chromium` once. The checks open the pages in their own copy of this browser.
-2. Run `npm run check`. It takes about a minute, and each failure names the file and the rule.
+2. Run `npm run check`. It takes a few minutes, and each failure names the file and the rule.
 3. Open `screenshots/index.html` to see each built state beside its picture.
 
 It runs both builds, the types, the tests, the simulation, the content rules and the color rule. Then it opens the pages and measures scrolling, text size and tap targets. For now, the pages are `/dev/components` and any state listed in `apps/web/src/dev/built-states.js`.
 
-GitHub runs the same command on every pull request and every push to `main`. On a pull request, it also compares `data/` with `main`. A lost file or detail stops it. A lost major shows a warning, until testers start.
+GitHub runs the same checks on every pull request and every push to `main`. Six computers share them, so they finish sooner, and “Check everything” passes only if all six do. `scripts/check-steps.ts` says what each one runs. On a pull request, it also compares `data/` with `main`. A lost file or detail stops it. A lost major shows a warning, until testers start.
 
 ## Commands
 
