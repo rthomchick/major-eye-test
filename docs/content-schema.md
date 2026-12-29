@@ -35,6 +35,7 @@ Written text and script-filled figures live in separate files, joined by ID. Tha
 | `slider-pairs.json` | The 28 slider pairs | Richard |
 | `outcome-groups.json` | Each group’s official name and its name in a sentence | Claude drafts, Richard approves |
 | `closed-colleges.json` | Colleges that closed before the federal list says so, each with its closing date and sources | Claude finds, Richard approves |
+| `college-websites.json` | Colleges whose address in the federal list doesn’t work, each with the right one or “none”, and sources | Claude finds, Richard approves |
 | `quotes.json` | Picked quotes only | Guide researcher suggests, Richard picks |
 | `photos.json` | Approved photos, and photos waiting for their guide’s sign-off | Claude picks, Richard approves with the guide |
 | `sources/<source-id>.json` | One web page per file | Guide researcher |
@@ -454,6 +455,8 @@ The file lists its sources once, for college details, admissions and the newest 
 
 A college in `closed-colleges.json` isn’t open, whatever the federal list says. That file holds each college’s `id`, `name`, `closed` date (a month is enough if no source gives the day) and `sources`.
 
+An address in `college-websites.json` wins over the federal one. If it says “none”, the college’s name has no link.
+
 ```json
 {
   "id": "999001",
@@ -761,7 +764,7 @@ All are required. Results aren’t stored, because the app works them out from t
 | `browserId` | Random, made by the app | A new one |
 | Feedback waiting to send | A list of notes | None |
 
-A damaged setting falls back by itself and leaves the others alone. “Delete all my tests” deletes the tests, resets the setup and resets `unlockSeen`.
+A damaged setting falls back by itself and leaves the others alone. “Delete all my tests” deletes the tests, feedback waiting to send, `testerCode` and `browserId`, resets the setup and resets `unlockSeen`. `route` stays.
 
 ## Feedback note
 

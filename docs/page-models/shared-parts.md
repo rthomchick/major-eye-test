@@ -64,7 +64,7 @@ The menu, breadcrumb, feedback bar and feedback button labels already exist. Pag
 | **Tester code remembered** | The student came from a tester link | The box is filled in, and they can change it | No |
 | **Bad tester code** | Sending with a wrong character | `feedback.testerCodeError` shows beside the button | Prototype |
 | **Comment full** | 1,500 characters | The box stops, and `feedback.commentFull` shows under it | No |
-| **Sending** | Send feedback | The button says “Sending…” and turns off | Prototype |
+| **Sending** | Send feedback | The button says “Sending…” and turns off. The questions lock until it’s done. | Prototype |
 | **Sent** | It worked | The sheet shrinks to the thank-you, and the form clears | Yes |
 | **Saved for later** | It didn’t send | The same small sheet, with the two `feedback.waiting` texts | No |
 | **Can’t send or save** | It didn’t send, and the browser blocks storage | The sheet stays open with `feedback.failed`, and the answers stay | No |

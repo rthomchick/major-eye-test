@@ -1891,3 +1891,48 @@ a.ct-pickcard__name::after { content: ""; position: absolute; inset: 0; border-r
   .ct-rxsum, .ct-icode, .ct-focus, .ct-lean, .ct-picks, .ct-fdots, .ct-explored, .ct-heat, .ct-handout { break-inside: avoid; }
   .ct-rxsec__h, .ct-subhead { break-after: avoid; }
 }
+
+/* 1. Small tablets: one column. Screens only, because paper is 720px wide. */
+@media screen and (max-width: 799.98px) { .ct-cols { grid-template-columns: minmax(0, 1fr); gap: 28px; } }
+/* On full-size tablets the columns are still narrow, so the eye meter's words go under the eyes */
+@media screen and (min-width: 800px) and (max-width: 859.98px) { .ct-focus { flex-direction: column; align-items: flex-start; } }
+
+/* 2. Text at 200% */
+.ct-fbbar__in { flex-wrap: wrap; row-gap: 4px; padding-block: 8px; }
+@media (max-width: 300px) {
+  .ct-header--auto .ct-wordmark { white-space: normal; }
+  .ct-day li { grid-template-columns: minmax(0, 1fr); row-gap: 2px; }
+  .ct-day time { text-align: left; }
+  .ct-day ol::before, .ct-day__dot { display: none; }
+  .ct-fitbars li { grid-template-columns: minmax(0, 1fr); }
+  .ct-fitbars__n { white-space: normal; }
+  .ct-callout { grid-template-columns: minmax(0, 1fr); row-gap: 4px; }
+  .ct-sources__acc { gap: 8px; }
+  .ct-sources__t { flex-wrap: wrap; gap: 0 12px; }
+  .ct-sources__t h2 { font-size: 26px; }
+  .ct-banner--auto { grid-template-columns: minmax(0, 1fr); }
+  .ct-banner--auto h1 { font-size: 24px; hyphens: auto; overflow-wrap: break-word; }
+  .ct-banner--auto .ct-banner__stats { grid-template-columns: minmax(0, 1fr); }
+}
+@media (max-width: 600px) { .ct-eyechart__l1 { font-size: min(3.6rem, 18vw); } }
+
+/* 3. JavaScript off: hide the bar, like Carotte's other parts that need a script */
+@media (scripting: none) { .ct-fbbar { display: none; } }
+
+/* 4. Paper: the eye meter's words go under the eyes, less space between parts, and no fade over Recent tests */
+@media print {
+  .ct-focus { flex-direction: column; align-items: flex-start; gap: 12px; margin-top: 12px; }
+  .ct-rx__head { margin-bottom: 18px; }
+  .ct-rxsec { margin-top: 22px; padding-top: 16px; }
+  .ct-rxsec--first { margin-top: 0; padding-top: 0; }
+  .ct-rxsec__h { margin-bottom: 12px; }
+  .ct-picks__row { padding: 7px 0; }
+  .ct-rx__handout { margin-top: 18px; }
+  .ct-handout { padding: 16px 24px 18px; }
+  .ct-recent__wrap::before, .ct-recent__wrap::after { display: none !important; }
+}
+
+/* 5. Locked questions */
+.ct-chip:disabled, .ct-rating__steps button:disabled { cursor: not-allowed; background: var(--surface-page); border-color: var(--rule-default); color: var(--text-disabled); }
+.ct-chip:disabled:is([aria-pressed="true"], [aria-checked="true"]), .ct-rating__steps button:disabled[aria-checked="true"] { background: var(--button-disabled-bg); border-color: var(--button-disabled-bg); color: var(--button-disabled-fg); }
+.ct-input:disabled { cursor: not-allowed; background: var(--surface-page); border-color: var(--rule-default); color: var(--text-muted); }

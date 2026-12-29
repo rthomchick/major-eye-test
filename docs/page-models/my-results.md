@@ -43,7 +43,7 @@ The title is App text: `common.myResults`. The combined card’s title is `unloc
 | **history** | Test history | Always |  |
 | **print** | Print combined results | Three or more tests |  |
 | **tests** | {number} tests | Card heading |  |
-| **dates** | {first} to {last} | Card heading |  |
+| **dates** | {first} to {last} | Card heading. If every test was on one day, only that date shows. |  |
 | **pointTo** | Across your tests, your picks point to: | Combined |  |
 | **oneField** | Across {number} tests, your picks leaned toward one field: {field}. | One field stands out | New |
 | **twoFields** | Across {number} tests, your picks leaned toward two fields: {fields}. | Two stand out |  |

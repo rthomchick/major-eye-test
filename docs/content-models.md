@@ -499,7 +499,7 @@ One record per college, plus a link to each major it awards.
 | **Size** | Yes | A range, such as “20,000+ students”, or not reported | Spec |
 | **Admission rate** | If published | Labeled as first-year applicants to the whole college. With fewer than 20 applicants, the page says so and shows no rate. | Spec |
 | **Open admission** | Yes | Yes, no or not reported | Models |
-| **Website** | If published | Where the college’s name links | Models |
+| **Website** | If published | Where the college’s name links. A list kept by hand corrects addresses that don’t work. | Models |
 | **Still open** | Yes | Checked against the newest federal list and a list of closed colleges kept by hand. The hand-kept list wins, because the federal one can be a year or more behind. | Models |
 | **Source and year** | Yes | One set for the whole file | Spec |
 
@@ -737,7 +737,7 @@ Choices and small facts the browser remembers.
 | **Feedback waiting to send** | None | Spec |
 
 - **Counselor links** change the setup for that visit only. They don’t replace the student’s saved choices.
-- **Delete all my tests** deletes the tests, then resets the setup and the “Combined results unlocked” message.
+- **Delete all my tests** deletes the tests, feedback waiting to send, the tester code and the random browser ID, then resets the setup and the “Combined results unlocked” message. The high school or community college choice stays.
 
 ## Feedback note
 

@@ -52,9 +52,9 @@
  ],
  "lastChange": {
   "by": "Richard Thomchick",
-  "at": "2026-12-29T02:19:00Z",
+  "at": "2026-12-29T22:25:00Z",
   "via": "Claude",
-  "note": "The fields chart keeps every box at least 44px wide and scrolls past 12 tests. A long count goes under its field’s name."
+  "note": "Results fit small tablets, and pages fit phones with text at 200%. A test result prints on fewer pages. The feedback bar hides with JavaScript off, and locked questions look locked."
  },
  "layout": "files",
  "libraries": [
