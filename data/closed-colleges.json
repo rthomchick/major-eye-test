@@ -1,5 +1,13 @@
 [
   {
+    "id": "112570",
+    "name": "California College of ASU",
+    "closed": "2025-12-19",
+    "sources": [
+      "https://californiacollege.asu.edu/"
+    ]
+  },
+  {
     "id": "149505",
     "name": "Trinity Christian College",
     "closed": "2026-05",
@@ -121,6 +129,14 @@
     "closed": "2026-06-30",
     "sources": [
       "https://osar.bppe.ca.gov/closures/informational_providence_christian_college.shtml"
+    ]
+  },
+  {
+    "id": "456481",
+    "name": "Polytechnic University of Puerto Rico-Miami",
+    "closed": "2025-12",
+    "sources": [
+      "https://www.msche.org/institution/0633/"
     ]
   }
 ]
