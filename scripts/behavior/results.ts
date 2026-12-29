@@ -243,6 +243,14 @@ check('The fields chart: five fields, then all, then five again', '/my-results',
   await button.click();
   must((await rows()) === 5, 'Show fewer fields doesn’t');
 }, { tests: history(12) }); // prettier-ignore
+for (const [screen, viewport] of [['phone', PHONE], ['computer', DESKTOP]] as const)
+  check(`The fields chart with 50 saved tests, on a ${screen}: every box is at least 44px wide`, '/my-results', async (tab) => {
+    await tab.locator('.ct-heat .ct-linkbtn').click();
+    const widths = await tab.locator('.ct-heat [data-cell]').evaluateAll((boxes) => boxes.map((b) => b.getBoundingClientRect().width));
+    must(widths.length === 10 * 50, `It has ${widths.length} boxes, not one for each of 10 fields in 50 tests`);
+    const narrow = widths.filter((w) => w < 44);
+    must(!narrow.length, `${narrow.length} of ${widths.length} boxes are too narrow. The narrowest is ${Math.min(...widths).toFixed(1)}px`);
+  }, { tests: history(51).slice(-50), viewport }); // prettier-ignore
 check('More than 50 tests: the newest is 51, and it counts 50', '/my-results', async (tab) => {
   must((await tab.locator('.ct-testcard').count()) === 50, 'It doesn’t show 50 cards');
   must((await text(tab, '.ct-testcard__top b')) === app('testCard.number', { number: 51 }), 'The newest isn’t test 51');

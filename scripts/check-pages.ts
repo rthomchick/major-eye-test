@@ -7,6 +7,8 @@ import { SIZES, TABS, addresses, built, each, realPages, scriptsOff, staged, wit
 const only = process.argv.indexOf('--page');
 const states = Object.values(built).flatMap((p) => Object.entries(p));
 const off = new Set(states.flatMap(([name, a]) => (scriptsOff(name) ? addresses(a) : [])));
+// The private previews of a printed page. Nobody taps paper, so the size of tap targets is the one rule they skip.
+const onPaper = new Set(states.flatMap(([name, a]) => (name === 'Printed' ? addresses(a).filter((page) => page.startsWith('/dev/states/')) : [])));
 const pages = only > 0 ? [process.argv[only + 1]] : [...new Set(['/dev/components', ...realPages, ...states.flatMap(([, a]) => addresses(a))])];
 // Real pages are measured at every width from 360 to 1366px. Private states reuse their parts, so those get every 40th width, and each side
 // of the widths where Carotte's layout changes.
@@ -234,7 +236,7 @@ await withSite(async (site, browser) => {
       await tab.setViewportSize({ width, height });
       const m = await steady(width, measure);
       targets += m.targets;
-      m.found.forEach((f) => add(page, width, f));
+      m.found.filter((f) => f.rule !== 'tap' || !onPaper.has(page)).forEach((f) => add(page, width, f));
     }
     for (let w = from; w <= to; w++) {
       if (!everyWidth.has(page) && w % 40 && !EDGES.includes(w)) continue;

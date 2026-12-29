@@ -256,6 +256,33 @@ for (const [address, at, page, more] of [
     must(JSON.stringify({ page: saw, guide, section }) === JSON.stringify({ page, ...more }), `It records ${JSON.stringify({ page: saw, guide, section })}`);
     must(testsTaken === 0 && interestCode === undefined && testerCode === undefined, 'It has details that this student doesn’t have');
   }); // prettier-ignore
+for (const [name, address, page, press] of [
+  ['Test result', '/my-results/test-12', 'test-result', '.site-feedback button'],
+  ['the link in Test result', '/my-results/test-12', 'test-result', '.ct-rx a[data-open-feedback]'],
+  ['My results', '/my-results', 'my-results', '.site-feedback button'],
+  ['Browse majors', '/majors', 'browse-majors', '.site-feedback button'],
+  ['How it works', '/how-it-works', 'how-it-works', '.site-feedback button'],
+  ['Page not found', '/no/such/page', 'page-not-found', '.site-feedback button'],
+  ['Page not found, for a test this browser doesn’t have', '/my-results/test-99', 'page-not-found', '.site-feedback button'],
+] as const)
+  check(`Give feedback from ${name}: the sheet opens over the page, and Notion gets “${page}”`, address, async (tab) => {
+    const heading = tab.locator('main h1');
+    const title = await heading.innerText();
+    const samePage = async (when: string) => must(new URL(tab.url()).pathname === address && (await heading.innerText()) === title, `${when}, the student is on another page`);
+    const notes = await watch(tab);
+    await tab.locator(press).click();
+    await sheet(tab).waitFor();
+    await samePage('With the sheet open');
+    must(await sheet(tab).evaluate((s) => { const b = s.getBoundingClientRect(); return s.contains(document.elementFromPoint(b.left + b.width / 2, b.top + b.height / 2)); }), 'Something covers the sheet');
+    await pick(tab, 'newMajor', app('feedback.newMajorYes')).click();
+    await sendIt(tab).click();
+    await says(tab, 'feedback.sentTitle');
+    must(notes.length === 1 && notes[0].page === page, `It sent ${JSON.stringify(notes.map((n) => n.page))}`);
+    must(rowOf(notes[0].id).length === 1 && rowOf(notes[0].id)[0].page === page, `Notion has ${JSON.stringify(rowOf(notes[0].id).map((r) => r.page))}`);
+    await button(tab, 'feedback.backToPage').click();
+    await gone(tab);
+    await samePage('After Back to page');
+  }, { tests: history(12) }); // prettier-ignore
 for (const [device, options] of [
   ['phone', { viewport: PHONE, screen: { width: 390, height: 844 }, hasTouch: true, isMobile: true }],
   ['tablet', { viewport: { width: 768, height: 950 }, screen: { width: 768, height: 1024 }, hasTouch: true, isMobile: true }],
