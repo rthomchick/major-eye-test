@@ -1,0 +1,71 @@
+---
+// How it works: the guide to the test, the results and the student's data. What it shows and when: docs/page-models/how-it-works.md.
+import { app } from '../app-words.ts';
+import { Button, Prose, Screenshot } from '../carotte.js';
+import type { Content } from '../content.ts';
+import Site from '../layouts/Site.astro';
+import '../styles/how.css';
+import Blocks from './Blocks.tsx';
+import Contents from './Contents.tsx';
+import Faqs from './Faqs.tsx';
+import { FAQS, howView, type HowItWorks } from './view.ts';
+import { linkPreview, say, tabTitle } from './words.ts';
+
+interface Props {
+  how: HowItWorks;
+  content: Content;
+  hidden?: boolean;
+  /** For the private state page: the section “On this page” marks */
+  reading?: string;
+}
+const { how, content, hidden, reading } = Astro.props;
+// The pictures this site's own content has: data/ for the live site, the samples for the sample one. Only names that start with "how-", because
+// photos waiting for approval are in the same folder.
+const files = import.meta.glob<string>('@content/images/how-*.{webp,png,jpg}', { eager: true, query: '?url', import: 'default' });
+const pictures = Object.fromEntries(Object.entries(files).map(([file, address]) => [file.split('/').at(-1)!, address]));
+const majors = Object.values(content.majors).filter((m) => m.inTheTest).length;
+const { sections, faqs, contents } = howView(how, majors, pictures, say('faqs'));
+---
+
+<Site title={tabTitle} description={linkPreview.description} previewTitle={linkPreview.title} hidden={hidden} current="help">
+  <Fragment slot="head">
+    <slot name="head" />
+    <script is:inline>
+      // On a slow connection, the student may scroll before the page's scripts arrive. This notes it, so how/arrive.ts doesn't pull them back.
+      (function () {
+        var note = () => (document.documentElement.dataset.scrolled = '');
+        var watch = () => addEventListener('scroll', note, { once: true });
+        for (var way of ['wheel', 'touchmove', 'keydown', 'pointerdown']) addEventListener(way, watch, { once: true, passive: true });
+      })();
+    </script>
+  </Fragment>
+  <main class="ct-page how">
+    <div class="how-intro">
+      <h1 class="ct-type-page-title">{say('title')}</h1>
+      <p class="how-lead">{say('intro')}</p>
+      <p>{say('time')}</p>
+      <div class="how-buttons">
+        <Button href="/">{app('common.takeTest')}</Button>
+        <Button href="/majors" variant="secondary">{app('common.browseMajors')}</Button>
+      </div>
+    </div>
+    <div class="how-contents ct-no-print"><Contents client:load sections={contents} reading={reading} /></div>
+    <div class="how-text">
+      <Prose>
+        {sections.map(({ id, title, text, screenshot }) => (
+          <section id={id}>
+            <h2>{title}</h2>
+            {screenshot && <Screenshot src={screenshot.desktop} width={1280} height={735} phone={{ src: screenshot.phone, width: 390, height: 779 }} alt={screenshot.description} />}
+            <Blocks text={text} />
+          </section>
+        ))}
+        {faqs.length > 0 && (
+          <section id={FAQS}>
+            <h2>{say('faqs')}</h2>
+            <Faqs client:load faqs={faqs} />
+          </section>
+        )}
+      </Prose>
+    </div>
+  </main>
+</Site>

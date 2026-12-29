@@ -7,6 +7,7 @@ const pages = {
   '/dev/states/home/[state]': '../src/dev/home-state.astro',
   '/dev/states/test/[state]': '../src/dev/test-state.astro',
   '/dev/states/major/[state]': '../src/dev/major-state.astro',
+  '/dev/states/how-it-works/[state]': '../src/dev/how-state.astro',
 };
 
 export default ({ on }) => ({

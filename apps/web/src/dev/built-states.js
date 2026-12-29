@@ -5,6 +5,7 @@
 // A state with several images on different pages gives each image its own address. A state with no image can have several too, each with
 // a short name: { loading: '/dev/…', failed: '/dev/…' }.
 const major = (name) => `/dev/states/major/${name}`;
+const how = (name) => `/dev/states/how-it-works/${name}`;
 const home = (name) => `/dev/states/home/${name}`;
 const test = (name) => `/dev/states/test/${name}`;
 const shared = (name) => `/dev/states/shared/${name}`;
@@ -103,8 +104,16 @@ export default {
     'Under construction': major('under-construction'),
     'JavaScript off': major('no-scripts'),
   },
+  'How it works': {
+    'No tests, or some tests': { 'how-it-works/no-tests-yet': how('no-tests'), 'how-it-works/with-saved-tests': how('saved-tests') },
+    'Reading a section': how('reading-your-data'),
+    'FAQ opened': how('question-opened'),
+    'Link to one FAQ': how('question-link'),
+    'Section or FAQ hidden': how('hidden'),
+    'JavaScript off': how('no-scripts'),
+  },
 }; // prettier-ignore
 
 // Real pages, as a student gets them. "npm run check" measures these too: Home, Test, a full guide, one with parts missing, one with no guide, and one
 // with no colleges.
-export const realPages = ['/', '/test', '/majors/geology', '/majors/italian', '/majors/microbiology', '/majors/motorsport-engineering', major('colleges-all')];
+export const realPages = ['/', '/test', '/how-it-works', '/majors/geology', '/majors/italian', '/majors/microbiology', '/majors/motorsport-engineering', major('colleges-all')];

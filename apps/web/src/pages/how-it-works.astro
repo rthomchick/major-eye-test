@@ -1,0 +1,11 @@
+---
+// How it works: /how-it-works
+import how from '../../../../data/how-it-works.json';
+import { loadContent } from '../content.ts';
+import HowPage from '../how/HowPage.astro';
+import type { HowItWorks } from '../how/view.ts';
+
+export const prerender = true;
+---
+
+<HowPage how={how as HowItWorks} content={await loadContent()} />
