@@ -1,0 +1,12 @@
+---
+// Test result: /my-results/test-12. The only page made on request, because the server can't know which tests a browser has.
+import { TEST_NUMBER } from '../../addresses.ts';
+import { loadContent } from '../../content.ts';
+import TestResultPage from '../../results/TestResultPage.astro';
+
+export const prerender = false;
+const { number } = Astro.params;
+if (!TEST_NUMBER.test(number!)) return new Response(null, { status: 404 });
+---
+
+<TestResultPage content={await loadContent()} number={Number(number)} />

@@ -31,6 +31,11 @@ What changed in Major Eye Test, newest first.
 - The Major page, at `/majors/<id>` for all 290 majors: a finished guide, or a page under construction.
 - The header, breadcrumb and feedback bar that every page shares. Give feedback does nothing yet.
 - A private page for each state of the Major page and the shared parts, open from `/dev/states`.
+- Test result, at `/my-results/test-<number>`: one saved test's summary, interest code, picks and majors to explore. The server gets only the number. A test this browser doesn't have shows Page not found, and nothing else first.
+- My results: every saved test, and combined results from the third one on. Delete all my tests goes Home.
+- Both print as the card alone, on white.
+- Page not found, with the 404 code. An address with capital letters or an extra slash opens the right page.
+- A private page for each state of the three, except a major that's switched off. A test covers that one, because none are.
 - A check that uses the pages the way a student would: scrolling, pressing, the keyboard, large text and JavaScript off.
 - `docs-for-builders.md`: how a page gets its text, data and states, and how it's tested.
 - A check that draws the related-majors map for all 290 majors at 390, 900 and 1280px wide. It fails if two names overlap, or if one major's circle covers another's.

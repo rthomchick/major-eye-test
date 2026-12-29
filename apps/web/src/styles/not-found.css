@@ -1,0 +1,9 @@
+/* Page not found, laid out like the top of How it works */
+main.lost { padding-block: 32px 72px; }
+.lost h1 { margin: 0; font: 700 3.7rem/1.06 var(--font-display); text-wrap: balance; }
+.lost p { margin: 14px 0 24px; font-size: 1.2rem; line-height: 1.6; }
+@media (max-width: 600px) {
+  main.lost { padding-top: 22px; }
+  .lost h1 { font-size: 2.5rem; line-height: 1; }
+  .lost p { margin: 12px 0 20px; font-size: 1.1rem; }
+}

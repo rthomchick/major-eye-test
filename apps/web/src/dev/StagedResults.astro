@@ -1,0 +1,60 @@
+---
+// Goes in the head of a private state of Test result, My results or Page not found: the made-up tests, and for a printed state, the page as it prints
+import { madeUpStore } from '../history.ts';
+import { testRules } from '../test-rules/index.ts';
+import Staged from './Staged.astro';
+import { play } from './made-up-tests.ts';
+import type { ResultsState } from './states/results.ts';
+import catalog from 'virtual:catalog';
+import three from '../../../../fixtures/histories/3-tests.json';
+import twelve from '../../../../fixtures/histories/12-tests.json';
+
+interface Props {
+  state: ResultsState;
+}
+const { tests, plays, after = 0, printed, number, damaged, swiped, ...acts } = Astro.props.state;
+const own = plays
+  ? play(plays, testRules(catalog), catalog, twelve.tests.slice(0, after) as any)
+  : damaged && three.tests.map((t) => (t.number === damaged ? { ...t, rounds: 'damaged' } : t));
+const made = own && madeUpStore(own);
+---
+
+<Staged tests={tests} {...acts} />
+{made && (
+  <script is:inline define:vars={{ made }}>
+    for (const [key, value] of Object.entries(made)) window.madeUpStore.setItem(key, value);
+  </script>
+)}
+{swiped && (
+  <script is:inline>
+    // As far as one press on the arrow goes. A phone has no arrows, only a swipe.
+    const waiting = setInterval(() => {
+      const row = document.querySelector('.ct-recent__row');
+      if (!row || row.scrollWidth <= row.clientWidth) return;
+      clearInterval(waiting);
+      row.scrollLeft = row.clientWidth - 60;
+    }, 20);
+  </script>
+)}
+{printed && (
+  <>
+    <script is:inline>
+      // A screenshot is of the screen, so this turns on the rules for paper there. Real printing is checked in scripts/behavior/results.ts.
+      document.addEventListener('DOMContentLoaded', () => {
+        const turnOn = (rules) => {
+          for (const rule of rules) {
+            if (rule.media) rule.media.mediaText = rule.media.mediaText.replace(/\bprint\b/, 'all');
+            if (rule.cssRules) turnOn(rule.cssRules);
+          }
+        };
+        for (const sheet of document.styleSheets) turnOn(sheet.cssRules);
+      });
+    </script>
+    <style is:inline>
+      .results { padding: 28px 48px !important; }
+      @media (max-width: 600px) { .results { padding: 20px 16px !important; } }
+    </style>
+  </>
+)}
+{/* The drawings have the feedback bar at the end. The real page is checked with it pinned. */}
+<style is:inline set:html=".site-feedback { position: static !important; }"></style>

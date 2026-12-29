@@ -1,0 +1,13 @@
+---
+// 404: Page not found. What it shows and when: docs/page-models/page-not-found.md.
+import { linkPreview } from '../home/words.ts';
+import Site from '../layouts/Site.astro';
+import '../styles/not-found.css';
+import NotFound from './NotFound.tsx';
+import { tabTitle } from './words.ts';
+---
+
+<Site title={tabTitle} description={linkPreview.description} previewTitle={linkPreview.title} hidden>
+  <slot name="head" slot="head" />
+  <NotFound />
+</Site>

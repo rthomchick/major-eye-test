@@ -12,6 +12,8 @@ const folder = fileURLToPath(new URL(samples ? '../../.samples' : '../../data', 
 
 export default defineConfig({
   adapter: node({ mode: 'standalone' }),
+  // /majors/geology/ goes to /majors/geology. Capital letters: src/pages/[...address].astro.
+  trailingSlash: 'never',
   integrations: [react(), catalog({ folder }), photoFiles({ folder }), devPages({ on: samples })],
   // Each site has its own folder and its own memory of the content, so a sample can never end up in the live one
   outDir: samples ? './dist-samples' : './dist',

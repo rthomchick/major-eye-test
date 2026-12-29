@@ -1,0 +1,21 @@
+---
+// My results: every saved test, and what they say together. What it shows and when: docs/page-models/my-results.md.
+import type { Content } from '../content.ts';
+import { linkPreview } from '../home/words.ts';
+import Site from '../layouts/Site.astro';
+import '../styles/results.css';
+import MyResults from './MyResults.tsx';
+import { namesFor } from './names.ts';
+import { tabTitles } from './words.ts';
+
+interface Props {
+  content: Content;
+  hidden?: boolean;
+}
+const { content, hidden } = Astro.props;
+---
+
+<Site title={tabTitles.mine} description={linkPreview.description} previewTitle={linkPreview.title} hidden={hidden} current="results">
+  <slot name="head" slot="head" />
+  <MyResults client:load names={namesFor(content)} />
+</Site>
