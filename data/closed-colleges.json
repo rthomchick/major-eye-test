@@ -9,6 +9,17 @@
     ]
   },
   {
+    "id": "152099",
+    "name": "Oakland City University",
+    "closed": "2026-05-31",
+    "sources": [
+      "https://www.evansvilleliving.com/oakland-city-university-shuts-its-doors/",
+      "https://www.14news.com/2026/05/19/ocu-announces-layoffs-cuts-undergraduate-programs/",
+      "https://www.14news.com/2026/09/25/oakland-city-university-resigns-higher-learning-accreditation-amid-ongoing-financial-fallout/",
+      "https://www.hlcommission.org/wp-content/uploads/Public-Disclosure-Notice-Oakland-City-University-1.pdf"
+    ]
+  },
+  {
     "id": "164492",
     "name": "Anna Maria College",
     "closed": "2026-05",
@@ -75,6 +86,15 @@
     "sources": [
       "https://www.highereddive.com/news/why-sterling-college-faltered-and-how-some-plan-to-keep-its-legacy-alive/830883/",
       "https://www.sterlingcollege.edu/transition-plan"
+    ]
+  },
+  {
+    "id": "244233",
+    "name": "City College-Hollywood",
+    "closed": "2024-07",
+    "sources": [
+      "https://www.nbcmiami.com/news/local/we-want-answers-students-stunned-after-south-florida-college-abruptly-closes/3365378/",
+      "https://www.highereddive.com/news/florida-for-profit-city-college-to-close/721917/"
     ]
   },
   {
