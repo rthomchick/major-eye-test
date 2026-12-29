@@ -58,6 +58,7 @@ What changed in Major Eye Test, newest first.
 - A check of the test's lenses: all 290 majors fit at five screen sizes, “5 in a row” shows only after a real fifth win, and a note on a phone makes the lenses smaller. It uses a new private page, `/dev/lenses`.
 - Home, at `/`: the eye chart, the setup card with its options, and Start. A counselor's link sets up the test for one visit and never replaces the student's own setup. A tester link saves its code and shows nothing.
 - Home's check: its links, messages, blocked saving, keyboard, and every width from 360 to 1366px. Each page's behavior checks now have their own file in `scripts/behavior/`.
+- Checks for small tablets, text at 200% on a phone, the feedback bar with JavaScript off, and how many pages a test result prints on. They're in `scripts/behavior/fits.ts`.
 - The Test page, at `/test`: one round at a time, by mouse, touch or keyboard, with Undo, Cancel and the playoff. A finished test is saved in the browser and opens its result.
 - A pause for the test, which stops its keys and the clock that times each pick. It starts when the student goes to another tab or app, and the feedback sheet will use it too.
 - A temporary scoring check at `/my-results/test-<number>`, on the sample site only, until Test result is built. The live build's check refuses it.
@@ -85,6 +86,9 @@ What changed in Major Eye Test, newest first.
 - A new test never takes the number of a damaged one, as long as that number can still be read.
 - If the browser gets stuck on a screenshot, `npm run check` tries once more on a fresh page. If that fails too, it names the component.
 - In `CLAUDE.md`, Carotte wins over the design images where it makes text or tap targets bigger, or draws the majors map differently.
+- Below 800px, a result shows in one column. On paper it keeps two. (Carotte)
+- Locked feedback questions are gray, and the chosen answer is a darker gray. (Carotte)
+- `docs/` now covers the list of corrected college websites, everything that “Delete all my tests” deletes, and the date on My results when every test was on one day.
 
 ### Fixed
 
@@ -101,3 +105,7 @@ What changed in Major Eye Test, newest first.
 - “Sources” no longer shows a 0 when a major has no sources yet. (Carotte)
 - Notes on `/dev/components` use Carotte's quieter text color, as intended.
 - The worked examples now say correctly when the note about too few fields shows. It was wrong in 45 results.
+- On small tablets, words in a result no longer overlap or run out of their box. (Carotte)
+- With text at 200% on a 390px phone, the pages we check no longer scroll sideways. (Carotte)
+- With JavaScript off, the Give feedback bar is hidden, because it couldn't do anything. (Carotte)
+- Every sample test result prints on two pages at most. Many took three. The eye meter's words go under the eyes on paper. (Carotte)
