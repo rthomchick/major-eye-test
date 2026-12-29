@@ -19,7 +19,8 @@ jobs:
     # GitHub's merge rule uses this name, so change it in both places
     name: Check everything
     runs-on: ubuntu-24.04
-    timeout-minutes: 20
+    # All the checks take about 21 minutes on GitHub's computer. This only stops one that hangs.
+    timeout-minutes: 40
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
