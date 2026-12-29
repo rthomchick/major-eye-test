@@ -521,6 +521,24 @@ run(
   }),
   /Add it in its last month/,
 );
+run(
+  'Address',
+  'neither a link nor "none"',
+  ed('college-websites.json', (l) => {
+    l[0].website = 'www.example.edu';
+  }),
+  /isn’t a full link or "none"/,
+);
+run(
+  'Address',
+  'a corrected address with no source',
+  ed('college-websites.json', (l) => {
+    l[0].sources = [];
+  }),
+  /sources is empty/,
+);
+run('Address', 'a college listed twice', ed('college-websites.json', (l) => [...l, l[0]]), /999001 is listed twice/);
+run('Address', 'the list is missing', () => fs.rmSync(path.join(T, 'college-websites.json')), /college-websites.json: the file is missing/);
 run('Closed', 'the list is missing', () => fs.rmSync(path.join(T, 'closed-colleges.json')), /closed-colleges.json: the file is missing/);
 run(
   'College',
@@ -785,6 +803,21 @@ run(
     l[0].id = '999002';
   }),
   /Check the ID/,
+  ...V,
+);
+const address = (fn) =>
+  ed('college-websites.json', (l) => {
+    fn(l[0]);
+  });
+run('Address', 'an ID that belongs to another college', address((c) => (c.id = '999002')), /Check the ID/, ...V);
+// The yearly update saves nothing if the check stops, so a college that has left the government's list can only warn
+run('Address', 'a college that left the government’s list', address((c) => (c.id = '999999')), /isn’t in the government’s list/, ...V);
+run('Address', 'the government has the right one now', address((c) => (c.website = 'https://www.example.edu')), /has the same address/, ...V);
+run(
+  'Address',
+  'a college that has closed',
+  address((c) => Object.assign(c, { id: '999003', name: 'Example Closed College', website: 'none' })),
+  /is closed, so its name has no link/,
   ...V,
 );
 run(

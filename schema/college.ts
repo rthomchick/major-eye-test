@@ -32,6 +32,13 @@ export const closedCollege = z.strictObject({
   closed: z.union([z.iso.date(), z.string().regex(/^\d{4}-(0[1-9]|1[0-2])$/)], 'isn’t a full date, or a year and month'), // no day if the source gives none
   sources: z.array(link).min(1),
 });
+// Colleges whose address in the government's list doesn't work. Kept by hand, and it wins over the government's address.
+export const collegeWebsite = z.strictObject({
+  id: collegeId,
+  name: text, // as the government has it, so a wrong ID is easy to notice
+  website: z.string().refine((v) => v === 'none' || link.safeParse(v).success, 'isn’t a full link or "none"'), // "none" shows the name without a link
+  sources: z.array(link).min(1),
+});
 export const majorColleges = z.strictObject({
   source: id,
   colleges: z

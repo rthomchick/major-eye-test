@@ -34,6 +34,12 @@ export function embedded(link: string) {
 /** “Where to apply”: a list of colleges, or why there isn't one and the majors to try instead */
 export type Apply = { colleges: College[]; intro: string; markers: number[] } | { none: Cited; within: { name: string; href: string }[] };
 
+/** Where a college's name links. An address corrected by hand wins over the government's, and “none” means no link. */
+function websiteOf(college: any, c: Content): string | undefined {
+  const website = c.collegeWebsites[college.id]?.website ?? college.website;
+  return website === 'none' ? undefined : website;
+}
+
 /** Every college that awarded the major, most graduates first */
 export function collegesFor(id: string, c: Content): College[] {
   const list = (c.majorColleges[id]?.colleges ?? []).map((link: any): College => {
@@ -51,7 +57,7 @@ export function collegesFor(id: string, c: Content): College[] {
       tooFew: college.admissionRate === 'too-few-applicants' || undefined,
       open: college.openAdmission === true || undefined,
       closed: !college.stillOpen || college.id in c.closedColleges || undefined,
-      website: college.website,
+      website: websiteOf(college, c),
       ...placeOnMap(college.position),
       ...college.position,
     };

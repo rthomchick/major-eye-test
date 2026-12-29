@@ -10,6 +10,8 @@ Jobs that come up now and then. To build a page, read `docs-for-builders.md`.
 
 **Closed colleges:** the government's list can be a year or more behind. When a college closes, add it to `data/closed-colleges.json` with its federal ID, its name as the government has it, its closing date and a source. Use a year and month if no source gives the day. The site follows the list on the next build, without running `npm run colleges`. Add a college only in its last month or later, because its pages say "No longer open" right away.
 
+**College addresses that don't work:** add the college to `data/college-websites.json` with its federal ID, its name as the government has it, the right address and a source. If there's no right address, use `"none"`, and its name shows without a link. The site follows the list on the next build. `npm run colleges` never changes it. `npm run check` warns when the government's list has the same address, or when the college has closed or left the list. Then take it off this one.
+
 **Photos:** Claude picks, downloads and crops every photo. Richard approves a major's photo when he signs off its guide, and the ten field photos once, as a set.
 
 1. Download the photo with the free download on its own Unsplash page. If the page blocks it, stop and say so. Don't work around it, and don't ask Richard to download it.

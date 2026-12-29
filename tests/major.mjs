@@ -186,6 +186,15 @@ same('with too few applicants it says so, unless it has open admission or has cl
   const id = list.find((c) => !c.closed && c.rate != null).id;
   const after = (change) => page('geology', change).apply.colleges.find((c) => c.id === id);
   same('a college in closed-colleges.json is closed on the site, whatever the government’s list says', [after(() => {}).closed, after((c) => (c.closedColleges[id] = { id })).closed], [undefined, true]);
+  same(
+    'a corrected address wins over the government’s, and “none” leaves the name as plain text without closing the college',
+    ['https://right.example.edu/', 'none'].map((website) => {
+      const c = after((c) => (c.collegeWebsites[id] = { id, website }));
+      return [schoolRow(c).href, c.closed, schoolRow(c).admitted === schoolRow(after(() => {})).admitted];
+    }),
+    [['https://right.example.edu/', null, true], [null, null, true]],
+  );
+  same('and any other college keeps the government’s address', after((c) => (c.collegeWebsites = {})).website, sampleContent().colleges[id].website);
   same('and one with too few applicants has no rate', (({ rate, tooFew }) => [rate, tooFew])(after((c) => (c.colleges[id].admissionRate = 'too-few-applicants'))), [undefined, true]);
 }
 const NEW_CODES = ['jewelry-and-metalsmithing', 'theatre-arts', 'risk-management-and-insurance', 'criminal-justice', 'computer-engineering', 'game-design-and-development', 'statistics'];
