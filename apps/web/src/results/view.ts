@@ -146,9 +146,12 @@ export function combinedView(asked: Asked) {
   const keptNames = kept.majors.map((id) => major(id).nameInSentence);
   const [first, last] = [on(tests[0]), on(tests.at(-1)!)];
   const sameYear = first.getFullYear() === last.getFullYear();
+  const lastDay = dayAndYear.format(last);
+  // “Dec 20, 2026” when every test was on one day
+  const dates = dayAndYear.format(first) === lastDay ? lastDay : mine('dates', { first: (sameYear ? day : dayAndYear).format(first), last: lastDay });
 
   return {
-    meta: [`${mine('tests', { number })}, ${app('results.picks', { number: all.length })}`, mine('dates', { first: (sameYear ? day : dayAndYear).format(first), last: dayAndYear.format(last) })],
+    meta: [`${mine('tests', { number })}, ${app('results.picks', { number: all.length })}`, dates],
     pointTo: mine('pointTo'),
     headline: headline(code.letters, names.types),
     // With no major picked twice in all the tests, the sentence about majors is the same one Test result uses

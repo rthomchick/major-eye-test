@@ -100,11 +100,12 @@ export function openHistory({ storage, now, newId, majors }: HistoryParts) {
     return id;
   }
 
-  // Deletes every test, and resets the setup and the "Combined results unlocked" message
+  // Deletes every test, resets the setup and the "Combined results unlocked" message, and forgets the tester code and the browser's random ID.
+  // Only the route stays. Feedback that's waiting to send isn't here: feedback/waiting.ts clears it.
   function deleteAll() {
     if (!change((s) => s.removeItem(TESTS))) return false;
     const { rounds, fields, showDescriptions, unlockSeen } = readSettings(null) as Settings;
-    return saveSettings({ rounds, fields, showDescriptions, unlockSeen });
+    return saveSettings({ rounds, fields, showDescriptions, unlockSeen, testerCode: undefined, browserId: undefined });
   }
 
   // Whether the browser lets the app save anything. Leaves everything exactly as it was: it saves the same thing again,

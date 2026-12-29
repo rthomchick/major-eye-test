@@ -34,6 +34,7 @@ same('which tester codes are allowed', ['T07', 'a-b_C9', 'T 07', 'é', ''].map(i
 const note = (more = {}) => makeNote({ id: randomUUID(), answers: { closerLook: 4 }, page: 'home', device: 'phone', testsTaken: 0, browserId: randomUUID(), ...more });
 same('a note has only the schema’s fields, and leaves out what isn’t there', Object.keys(note({ testerCode: '', interestCode: undefined, answers: { recommend: 5, newMajor: undefined, comment: ' ' } })).sort(), ['answers', 'browserId', 'device', 'id', 'page', 'testsTaken']); // prettier-ignore
 same('a comment loses the spaces around it', note({ answers: { comment: '  Hi\n' } }).answers, { comment: 'Hi' });
+same('a comment with a lone curly bracket is sent as it is', note({ answers: { comment: 'I like it :}' } })?.answers, { comment: 'I like it :}' });
 same('no note without an answer', note({ answers: { comment: '  ' } }), undefined);
 same('spaces aren’t an answer', [{}, { comment: ' ' }, { comment: 'x' }, { closerLook: 1 }, { closerLook: undefined }].map(hasAnswer), [false, false, true, true, false]);
 same('every answer on the sheet is one the schema takes', questions.flatMap((q) => ('low' in q ? [1, 2, 3, 4, 5] : 'choices' in q ? q.choices.map(([v]) => v) : ['x']).filter((v) => !note({ answers: { [q.id]: v } }))), []); // prettier-ignore
@@ -73,6 +74,10 @@ const { key, length, ...plain } = browser();
 const staged = waitingNotes(() => plain);
 staged.add(x);
 same('a private state page’s store works too', staged.all(), [x]);
+two.removeAll();
+same('Delete all my tests takes every waiting note, also damaged ones, and nothing else', [one.all(), [...store.kept.keys()]], [[], ['met:settings']]);
+staged.removeAll();
+same('in a private state page’s store too, and blocked storage breaks nothing', [staged.all(), blocked.removeAll()], [[], undefined]);
 
 // ---------- Where notes go ----------
 const env = { NOTION_TOKEN: ' key ', NOTION_DATABASE_ID: 'database', HOST: '0.0.0.0' };

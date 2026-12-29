@@ -1,3 +1,7 @@
 /* The feedback sheet's space while a phone's keyboard is open: only what the keyboard leaves. feedback/Feedback.tsx measures it.
    The transform makes the sheet fit this space and not the whole screen. */
 .feedback-room { position: fixed; left: 0; right: 0; z-index: var(--z-sheet); transform: translate(0); }
+
+/* Holds the questions, so they can lock together while a note sends. The sheet still sets the space between them. */
+.feedback-questions { display: contents; }
+.feedback-questions:disabled :is(button, input, textarea) { cursor: not-allowed; }
