@@ -1,0 +1,36 @@
+/* How it works. The parts' own looks come from Carotte. Sizes come from the drawings in design/how-it-works. */
+.how { font: 400 17px/1.6 var(--font-body); padding-block: 20px 107px; }
+.how-intro h1 { margin: 8px 0 11px; text-wrap: balance; }
+.how-intro p { max-width: 749px; margin: 0; }
+.how-intro .how-lead { margin-bottom: 18px; font-size: 1.2rem; }
+.how-buttons { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 22px; }
+/* A section's rule and picture take the whole column. Its text keeps Carotte's line length. */
+.how-text { margin-top: 8px; }
+.how-text .ct-prose { max-width: none; }
+.how-text :is(p, ul, .ct-prose__card, .how-faq) { max-width: 68ch; box-sizing: border-box; }
+/* The pictures keep their shape while they load, and so do the sample site's blank ones */
+.how .ct-shot--desktop img { aspect-ratio: 1280 / 735; }
+.how .ct-shot--phone img { aspect-ratio: 390 / 779; }
+
+@media (min-width: 861px) {
+  .how { display: grid; grid-template-columns: 248px minmax(0, 1fr); grid-template-rows: auto 1fr; column-gap: 48px; }
+  .how-intro, .how-text { grid-column: 2; }
+  .how-contents { grid-area: 1 / 1 / span 2; align-self: start; }
+}
+/* It stays put only on a screen tall enough for all of it */
+@media (min-width: 861px) and (min-height: 600px) { .how-contents { position: sticky; top: calc(var(--hdr) + 20px); } }
+@media (max-width: 860px) {
+  .how-contents { margin-top: 26px; }
+  .how-text { margin-top: 18px; }
+}
+@media (max-width: 600px) {
+  .how { padding-bottom: 91px; }
+  .how-intro h1 { margin-block: 2px 9px; font-size: 2.4rem; }
+  .how-intro .how-lead { font-size: 1.1rem; }
+}
+
+@media print {
+  .how { display: block; }
+  .how .ct-shot, .how-faq { break-inside: avoid; }
+  .how-text h2 { break-after: avoid; }
+}

@@ -1,0 +1,13 @@
+---
+// One private state of Page not found: /dev/states/not-found/wrong-address
+import NotFoundPage from '../not-found/NotFoundPage.astro';
+import StagedResults from './StagedResults.astro';
+import { notFoundStates } from './states/results.ts';
+
+export const prerender = true;
+export const getStaticPaths = () => Object.keys(notFoundStates).map((state) => ({ params: { state } }));
+---
+
+<NotFoundPage>
+  <StagedResults slot="head" state={notFoundStates[Astro.params.state!]} />
+</NotFoundPage>

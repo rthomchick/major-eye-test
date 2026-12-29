@@ -31,6 +31,7 @@ export const homeStates: Record<string, HomeState> = {
   'counselor-link': { arriving: '?rounds=20&areas=SCI,ENG,HLTH&desc=0' },
   'bad-counselor-link': { arriving: '?rounds=2&areas=SCI,LAW&desc=0' },
   'tester-link': { arriving: '?t=T07' },
+  'feedback-link': { arriving: '/feedback?t=T07', shows: [{ find: '.ct-sheet button[type=submit]:disabled' }, { find: '.ct-sheet input[value="T07"]' }] },
   'test-canceled': { ...returning, arriving: '#canceled' },
   'tests-deleted': { arriving: '#deleted' },
   'storage-blocked': { blocked: true },

@@ -5,8 +5,13 @@
 // A state with several images on different pages gives each image its own address. A state with no image can have several too, each with
 // a short name: { loading: '/dev/…', failed: '/dev/…' }.
 const major = (name) => `/dev/states/major/${name}`;
+const how = (name) => `/dev/states/how-it-works/${name}`;
 const home = (name) => `/dev/states/home/${name}`;
+const browse = (name) => `/dev/states/browse-majors/${name}`;
 const test = (name) => `/dev/states/test/${name}`;
+const result = (name) => `/dev/states/test-result/${name}`;
+const mine = (name) => `/dev/states/my-results/${name}`;
+const lost = (name) => `/dev/states/not-found/${name}`;
 const shared = (name) => `/dev/states/shared/${name}`;
 const nav = (images) => Object.fromEntries(Object.entries(images).map(([image, name]) => [`global-navigation/${image}`, shared(name)]));
 const crumbs = ['microbiology', 'geology', 'horticulture', 'music-education', 'studio-art', 'industrial-and-systems-engineering'];
@@ -39,6 +44,20 @@ export default {
       ...Object.fromEntries(menus.map((m) => [`section-menu-pinned-${m}-marked`, `menu-${m}`])),
     }),
     Closed: { 'feedback/footer-closed': '/majors/geology', 'global-navigation/feedback-footer': shared('bar') },
+    'Scrolling any other page': shared('plain-page'),
+    'Open, nothing answered': shared('feedback-open'),
+    'Opened by a direct link': home('feedback-link'),
+    'Something answered': shared('feedback-answered'),
+    'Changing an answer': shared('feedback-answered'),
+    'Tester code remembered': shared('feedback-tester-code'),
+    'Bad tester code': shared('feedback-bad-code'),
+    'Comment full': shared('feedback-comment-full'),
+    Sending: shared('feedback-sending'),
+    Sent: shared('feedback-sent'),
+    'Saved for later': shared('feedback-waiting'),
+    'Can’t send or save': shared('feedback-failed'),
+    'Closed without sending': shared('feedback-open'),
+    Canceled: shared('feedback-open'),
   },
   Home: {
     'First visit': home('first-visit'),
@@ -53,10 +72,34 @@ export default {
     'Counselor link': home('counselor-link'),
     'Bad counselor link': home('bad-counselor-link'),
     'Tester link': home('tester-link'),
+    'Feedback link': home('feedback-link'),
     'Test canceled': home('test-canceled'),
     'All tests deleted': home('tests-deleted'),
     'Saved data blocked': home('storage-blocked'),
     'JavaScript off': home('no-scripts'),
+  },
+  'Browse majors': {
+    'No tests': browse('no-tests'),
+    'One or more tests': browse('twelve-tests'),
+    'Recent picks scrolled': browse('picks-scrolled'),
+    'Major with no photo': browse('no-photos'),
+    'Major with no streak': browse('no-streak'),
+    'Field opened': browse('field-opened'),
+    'Nine or fewer majors': browse('nine-majors'),
+    'Guide not finished': browse('field-opened'),
+    'Switched-off major': browse('switched-off'),
+    Searching: browse('searching'),
+    'No matches': browse('no-matches'),
+    'Only spaces typed': browse('only-spaces'),
+    'Field list open': browse('list-open'),
+    'Field list open while searching': browse('list-open-searching'),
+    'Jumped to a field': browse('jumped'),
+    'Jumped to a field while searching': browse('jumped-searching'),
+    'Wrong field in the address': browse('wrong-field'),
+    // Back needs a page to come back from, so these two are the real page. scripts/behavior/browse.ts goes there and back.
+    'Back from a major': '/majors',
+    'Opened from the header or a link': '/majors',
+    'JavaScript off': browse('no-scripts'),
   },
   Test: {
     'Round 1': test('round-1'),
@@ -71,11 +114,62 @@ export default {
     'Cancel, no picks': test('round-1'),
     'Cancel, with picks': test('cancel'),
     'Reload, Back or close': test('after-a-pick'),
-    'Feedback sheet open': test('paused'),
+    'Feedback sheet open': test('feedback-open'),
     'Student in another tab': test('paused'),
     'Few majors, many rounds': test('one-field'),
     'Saved data blocked': test('storage-blocked'),
     'JavaScript off': test('no-scripts'),
+  },
+  'Test result': {
+    'First test': result('first-test'),
+    'Two tests': result('two-tests'),
+    'Third test, first time': result('third-test'),
+    'Four or more tests': result('latest'),
+    'Older result': result('older'),
+    'Short first test': result('short-first'),
+    'Very short test': result('very-short'),
+    'Picked more times than its longest run': result('came-back'),
+    'Toss-up third letter': result('toss-up'),
+    'Few majors for a type': result('few-majors'),
+    'Some fields only': result('some-fields'),
+    'One field only': result('one-field'),
+    'No field stands out': result('no-field-stands-out'),
+    'Every field picked': result('every-field-picked'),
+    'No finished guides': result('no-guides'),
+    'Fewer than three top majors': result('one-top-major'),
+    // “Switched-off major” has no address, because every major is in the test now. tests/results.mjs switches one off.
+    'Test not in this browser': result('missing'),
+    'Interest code note open': result('interest-code-note'),
+    Printed: result('printed'),
+    'JavaScript off': result('no-scripts'),
+  },
+  'My results': {
+    'No tests': home('first-visit'),
+    'One test': mine('one-test'),
+    'Two tests': mine('two-tests'),
+    'Three tests': mine('three-tests'),
+    'Four or more': mine('12-tests'),
+    'First two letters Stable': mine('12-tests'),
+    'No field stands out': mine('no-field-stands-out'),
+    'Few majors for a type': mine('few-majors'),
+    'History scrolled': mine('history-scrolled'),
+    'All fields shown': mine('all-fields'),
+    'Five or fewer fields': mine('five-fields'),
+    'Field didn’t come up': mine('12-tests'),
+    'More than 50 tests': mine('51-tests'),
+    'Damaged test': mine('damaged-test'),
+    'Delete, first press': mine('delete-pressed'),
+    'Delete, second press': home('tests-deleted'),
+    'Interest code note open': mine('interest-code-note'),
+    Printed: mine('printed'),
+    'JavaScript off': mine('no-scripts'),
+  },
+  'Page not found': {
+    'Wrong address': lost('wrong-address'),
+    'Test not in this browser': result('missing'),
+    'Student with saved tests': lost('with-tests'),
+    'Capital letters or an extra slash': '/majors/geology',
+    'JavaScript off, test address': result('no-scripts'),
   },
   Major: {
     'No test yet': major('no-test'),
@@ -103,8 +197,16 @@ export default {
     'Under construction': major('under-construction'),
     'JavaScript off': major('no-scripts'),
   },
+  'How it works': {
+    'No tests, or some tests': { 'how-it-works/no-tests-yet': how('no-tests'), 'how-it-works/with-saved-tests': how('saved-tests') },
+    'Reading a section': how('reading-your-data'),
+    'FAQ opened': how('question-opened'),
+    'Link to one FAQ': how('question-link'),
+    'Section or FAQ hidden': how('hidden'),
+    'JavaScript off': how('no-scripts'),
+  },
 }; // prettier-ignore
 
-// Real pages, as a student gets them. "npm run check" measures these too: Home, Test, a full guide, one with parts missing, one with no guide, and one
-// with no colleges.
-export const realPages = ['/', '/test', '/majors/geology', '/majors/italian', '/majors/microbiology', '/majors/motorsport-engineering', major('colleges-all')];
+// Real pages, as a student gets them. "npm run check" measures these too: Home, with and without the feedback sheet, Test, How it works, Browse majors,
+// a full guide, one with parts missing, one with no guide, one with no colleges, and Test result, which is Page not found in a browser with no tests.
+export const realPages = ['/', '/feedback', '/test', '/how-it-works', '/majors', '/majors/geology', '/majors/italian', '/majors/microbiology', '/majors/motorsport-engineering', major('colleges-all'), '/my-results/test-1'];

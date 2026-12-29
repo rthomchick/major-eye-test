@@ -339,14 +339,14 @@ for (const [what, raw] of [
   });
   is('numbering starts again at 1', h.saveTest({ setup, rounds }).number, 1);
 }
-// Nothing else in the app may touch saved tests or settings
+// Nothing else in the app may touch saved tests or settings. feedback/waiting.ts keeps the notes that wait to send, and nothing else.
 {
   const app = 'apps/web/src';
-  const others = fs
-    .readdirSync(app, { recursive: true })
-    .filter((f) => /\.(astro|[cm]?[jt]sx?)$/.test(f) && f !== 'history.ts')
-    .filter((f) => /localStorage|met:(sessions|settings)/.test(fs.readFileSync(path.join(app, f), 'utf8')));
-  is('no other file in the app uses the browser’s saved data', others, []);
+  const WAITING = path.join('feedback', 'waiting.ts');
+  const code = fs.readdirSync(app, { recursive: true }).filter((f) => /\.(astro|[cm]?[jt]sx?)$/.test(f) && f !== 'history.ts');
+  const using = (what, files) => files.filter((f) => what.test(fs.readFileSync(path.join(app, f), 'utf8')));
+  is('no other file in the app uses the browser’s saved data', using(/localStorage|met:(sessions|settings)/, code.filter((f) => f !== WAITING)), []);
+  is('the file for waiting notes never names saved tests or settings', using(/met:(sessions|settings)/, [WAITING]), []);
 }
 console.log(`\n${good} of ${n} came out right`);
 process.exitCode = good === n ? 0 : 1;

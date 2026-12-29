@@ -2,6 +2,7 @@
 import type { Page } from 'playwright';
 import { replay } from '../../apps/web/src/dev/replay.ts';
 import { testRules, type Round } from '../../apps/web/src/test-rules/index.ts';
+import { showsTheScores } from '../read-result.ts';
 import { J, PHONE, app, check, fitsLargeText, frames, history, loadsQuietly, must, text, wordsOf, worksByKeyboard } from './kit.ts';
 
 const say = wordsOf('test');
@@ -61,23 +62,11 @@ const rightResult = async (tab: Page, seen: Seen[], number: number) => {
   must(test.rounds.every((r: Round) => r.ms > 0 && r.ms < 60_000), `The times are wrong: ${test.rounds.map((r: Round) => r.ms)}`);
   const { arrivals, wrong } = replay(rules, tests.slice(0, -1), test);
   must(!wrong, `It broke the rules. ${wrong}`);
-  await tab.locator('[data-rounds]').waitFor();
-  const shows = await tab.evaluate(() => {
-    const rows = (s: string) => [...document.querySelectorAll(`${s} tbody tr`)].map((r) => [...r.children].map((c) => c.textContent!));
-    return { code: document.querySelector('[data-code]')!.textContent!.slice(0, 3).trim(), types: rows('[data-types]'), fields: rows('[data-fields]'), majors: rows('[data-majors]'), rounds: rows('[data-rounds]') };
-  });
+  await tab.locator('.ct-rx').waitFor();
   // Worked out here from the picks seen on screen, not from what was saved
-  const picks = seen.map((r) => ({ ...r, ms: 0 }));
-  const code = rules.interestCode(picks);
-  const fieldName = (id: string) => J('data/fields.json').find((f: any) => f.id === id).name;
-  const nameOf = (id: string) => majors.find((m) => m.id === id)!.name;
-  const same = (what: string, saw: unknown, want: unknown) => must(JSON.stringify(saw) === JSON.stringify(want), `The result’s ${what}: ${JSON.stringify(saw).slice(0, 200)}, not ${JSON.stringify(want).slice(0, 200)}`);
-  same('interest code', shows.code, code.letters.join(''));
-  same('types', shows.types, Object.entries(code.types).map(([t, c]) => [t, String(c.picks), String(c.showings)]));
-  same('fields', shows.fields.map((r) => r.slice(0, 3)), rules.fieldList(picks).map((f) => [fieldName(f.field), String(f.picks), String(f.showings)]));
-  same('majors', shows.majors.map((r) => r.slice(0, 2)), rules.majorsPicked(picks).map((m) => [nameOf(m.major), String(m.picks)]));
-  same('rounds', shows.rounds.map((r) => [r[1], r[3]]), seen.map((r) => [nameOf(r.a), nameOf(r.b)]));
-  must(shows.rounds.every((r) => r[2] && r[4]) && shows.rounds[0][2] !== 'stayed', 'A round doesn’t say why its majors came up');
+  await showsTheScores(tab, seen.map((r) => ({ ...r, ms: 0 }))); // prettier-ignore
+  const stayed = (n: number, id: string) => n > 0 && [seen[n - 1].a, seen[n - 1].b].includes(id);
+  must(seen.every((r, n) => [r.a, r.b].every((id) => stayed(n, id) || arrivals.some((x) => x.round === n + 1 && x.major === id && x.kind))), 'A major came up for no reason');
   return arrivals;
 };
 /** The browser already has this setup */

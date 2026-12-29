@@ -1,0 +1,59 @@
+---
+// Browse majors: all the majors by field, with a search. What it shows and when: docs/page-models/browse-majors.md.
+import catalog from 'virtual:catalog';
+import images from 'virtual:photo-files';
+import { app } from '../app-words.ts';
+import type { Content } from '../content.ts';
+import Site from '../layouts/Site.astro';
+import { ownPhoto } from '../photos.ts';
+import '../styles/browse.css';
+import Browse, { type StagedBrowse } from './Browse.tsx';
+import { count, listMajors } from './view.ts';
+import { linkPreview, say, tabTitle } from './words.ts';
+
+interface Props {
+  content: Content;
+  hidden?: boolean;
+  staged?: StagedBrowse;
+}
+const { content, hidden, staged } = Astro.props;
+const fields = Object.values(content.fields)
+  .sort((a, b) => a.order - b.order)
+  .map(({ id, name }) => ({ id, name }));
+const majors = catalog.map((m) => ({ ...m, inTheTest: m.inTheTest && !staged?.off?.includes(m.id) }));
+const listed = listMajors(fields, majors);
+const counts = { total: count(listed), fields: listed.length };
+const preview = linkPreview(counts);
+const photos = Object.fromEntries(
+  catalog.flatMap(({ id }) => {
+    const src = images[ownPhoto(id, content)?.id];
+    return src ? [[id, src]] : [];
+  }),
+);
+---
+
+<Site title={tabTitle} description={preview.description} previewTitle={preview.title} hidden={hidden} current="browse">
+  <Fragment slot="head">
+    <slot name="head" />
+    <script is:inline>
+      // Until the page has arrived, it scrolls at once and never glides: a glide to a field, or to the place Back brings back, would end somewhere
+      // else once the parts above have changed. Browse.tsx ends this.
+      // Back from a major: the page waits, unseen, until its search, opened fields and place are back. See place.ts. A link to the page that's
+      // already open can keep its history entry, so then the place is dropped, because a link starts fresh.
+      (function () {
+        document.documentElement.dataset.browse = 'arriving';
+        if (!history.state || !history.state.browse) return;
+        var arrived = performance.getEntriesByType('navigation')[0];
+        if (arrived && arrived.type === 'navigate') history.replaceState(Object.assign({}, history.state, { browse: undefined }), '');
+        else document.documentElement.dataset.browse = 'waiting';
+      })();
+    </script>
+  </Fragment>
+  <main class="browse">
+    <div class="ct-page browse-head">
+      <h1>{app('common.browseMajors')}</h1>
+      <p>{say('intro', counts)}</p>
+    </div>
+    <Browse client:load fields={fields} photos={photos} staged={staged} />
+  </main>
+</Site>

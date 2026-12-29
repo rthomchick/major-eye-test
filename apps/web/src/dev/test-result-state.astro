@@ -1,0 +1,16 @@
+---
+// One private state of Test result: /dev/states/test-result/first-test
+import { loadContent } from '../content.ts';
+import TestResultPage from '../results/TestResultPage.astro';
+import StagedResults from './StagedResults.astro';
+import { testResultStates } from './states/results.ts';
+
+export const prerender = true;
+export const getStaticPaths = () => Object.keys(testResultStates).map((state) => ({ params: { state } }));
+const state = testResultStates[Astro.params.state!];
+const newest = state.tests ?? (state.after ?? 0) + (state.plays?.length ?? 0);
+---
+
+<TestResultPage content={await loadContent()} number={state.number ?? newest}>
+  <StagedResults slot="head" state={state} />
+</TestResultPage>

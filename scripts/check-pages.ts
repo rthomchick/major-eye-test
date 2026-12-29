@@ -7,6 +7,8 @@ import { SIZES, TABS, addresses, built, each, realPages, scriptsOff, staged, wit
 const only = process.argv.indexOf('--page');
 const states = Object.values(built).flatMap((p) => Object.entries(p));
 const off = new Set(states.flatMap(([name, a]) => (scriptsOff(name) ? addresses(a) : [])));
+// The private previews of a printed page. Nobody taps paper, so the size of tap targets is the one rule they skip.
+const onPaper = new Set(states.flatMap(([name, a]) => (name === 'Printed' ? addresses(a).filter((page) => page.startsWith('/dev/states/')) : [])));
 const pages = only > 0 ? [process.argv[only + 1]] : [...new Set(['/dev/components', ...realPages, ...states.flatMap(([, a]) => addresses(a))])];
 // Real pages are measured at every width from 360 to 1366px. Private states reuse their parts, so those get every 40th width, and each side
 // of the widths where Carotte's layout changes.
@@ -74,11 +76,22 @@ function measure() {
 
   // Tap targets, by asking the page what a tap at each point would press. That counts the invisible area around small links.
   const TARGETS = 'a[href], button, input:not([type=hidden]), select, textarea, summary, [role=button], [role=tab], [role=radio], [role=checkbox], [role=switch], [role=link]';
+  // While a sheet covers the whole screen, nothing behind it can be pressed, so only its own targets count. A sample sheet that sits inside a
+  // page, as on /dev/components, covers nothing, so everything there still counts.
+  const covers = (sheet: Element) => {
+    let layer: Element | null = sheet;
+    while (layer && getComputedStyle(layer).position !== 'fixed') layer = layer.parentElement;
+    const box = layer?.getBoundingClientRect();
+    const { clientWidth, clientHeight } = document.documentElement;
+    return !!box && box.left <= 0 && box.top <= 0 && box.right >= clientWidth && box.bottom >= clientHeight;
+  };
+  const openSheet = [...document.querySelectorAll('[aria-modal=true]')].filter(covers).at(-1);
   for (const e of document.querySelectorAll<HTMLElement>(TARGETS)) {
     const label = e.matches('[type=checkbox], [type=radio]') ? (e.closest('label') ?? (e.id ? document.querySelector<HTMLElement>(`label[for="${CSS.escape(e.id)}"]`) : null)) : null;
     const own = label ?? e;
     if (!shown(own)) continue;
     if (e.closest('.ct-sources__list')) continue;
+    if (openSheet && !openSheet.contains(e)) continue;
     const beside = [...(e.parentElement?.childNodes ?? [])].some((n) => n.nodeType === 3 && /[\p{L}\p{N}]/u.test(n.textContent ?? ''));
     if (e.matches('a') && getComputedStyle(e).display === 'inline' && beside) continue;
 
@@ -223,7 +236,7 @@ await withSite(async (site, browser) => {
       await tab.setViewportSize({ width, height });
       const m = await steady(width, measure);
       targets += m.targets;
-      m.found.forEach((f) => add(page, width, f));
+      m.found.filter((f) => f.rule !== 'tap' || !onPaper.has(page)).forEach((f) => add(page, width, f));
     }
     for (let w = from; w <= to; w++) {
       if (!everyWidth.has(page) && w % 40 && !EDGES.includes(w)) continue;

@@ -1,0 +1,30 @@
+---
+// One private state of Browse majors: /dev/states/browse-majors/no-tests
+import BrowsePage from '../browse/BrowsePage.astro';
+import { loadContent } from '../content.ts';
+import Staged from './Staged.astro';
+import { browseStates, lendPhotos } from './states/browse.ts';
+
+export const prerender = true;
+export const getStaticPaths = () => Object.keys(browseStates).map((state) => ({ params: { state } }));
+const { photos, scrolled, staged, ...state } = browseStates[Astro.params.state!];
+const content = structuredClone(await loadContent());
+if (photos) lendPhotos(content, photos);
+// Four drawings show the page scrolled, with both bars in place. A picture always starts at the top, so there the part between the bars scrolls instead.
+const atTheEnd = '.site-feedback { position: static !important; }';
+const between = `@media (max-width: 600px) { ${atTheEnd} }
+@media (min-width: 600.02px) {
+  body { height: 100dvh; }
+  .browse { flex: 1; min-height: 0; overflow: hidden auto; scroll-behavior: auto; }
+}`;
+---
+
+<BrowsePage content={content} hidden staged={staged}>
+  <Staged slot="head" {...state} />
+  <style slot="head" is:inline set:html={scrolled === undefined ? atTheEnd : between}></style>
+  {!!scrolled && (
+    <script slot="head" is:inline define:vars={{ scrolled }}>
+      addEventListener('DOMContentLoaded', () => (document.querySelector('.browse').scrollTop = scrolled));
+    </script>
+  )}
+</BrowsePage>

@@ -1,0 +1,14 @@
+---
+// One private state of My results: /dev/states/my-results/12-tests
+import { loadContent } from '../content.ts';
+import MyResultsPage from '../results/MyResultsPage.astro';
+import StagedResults from './StagedResults.astro';
+import { myResultsStates } from './states/results.ts';
+
+export const prerender = true;
+export const getStaticPaths = () => Object.keys(myResultsStates).map((state) => ({ params: { state } }));
+---
+
+<MyResultsPage content={await loadContent()} hidden>
+  <StagedResults slot="head" state={myResultsStates[Astro.params.state!]} />
+</MyResultsPage>

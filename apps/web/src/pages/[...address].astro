@@ -1,0 +1,11 @@
+---
+// Any address that no page has. One with capital letters or an extra slash goes to the page it means. Every other one is a 404.
+import catalog from 'virtual:catalog';
+import { meant } from '../addresses.ts';
+
+export const prerender = false;
+const { pathname, search } = Astro.url;
+const right = meant(pathname, catalog);
+if (right) return Astro.redirect(right + search, 301);
+return new Response(null, { status: 404 });
+---

@@ -1,0 +1,31 @@
+/* Browse majors. Only the space between parts and the title's type; the parts' own looks come from Carotte. Sizes come from design/browse-majors. */
+.browse { padding-bottom: 76px; overflow-x: clip; } /* the promo is as wide as the window, scroll bar included */
+.browse-head { padding-block: 28px 23px; }
+.browse-head h1 { margin: 0; font: 700 3.7rem/1.02 var(--font-display); }
+.browse-head p { margin: 10px 0 0; font-size: 1.2rem; line-height: 1.5; }
+.browse-recent { padding-top: 2px; }
+.browse-recent h2 { margin: 0 0 14px; font: 700 1.25rem/1.3 var(--font-body); }
+.browse-find { display: grid; grid-template-columns: minmax(0, 1fr) 300px; gap: 20px; margin-top: 28px; align-items: start; }
+.browse-fields { padding-top: 8px; }
+.browse-none { margin: 33px 0 0; overflow-wrap: anywhere; }
+
+/* Until the page knows whether there are saved tests. With JavaScript off it never will, and the promo shows. */
+.browse-unsure { visibility: hidden; }
+@media (scripting: none) { .browse-unsure { visibility: visible; } }
+/* Until the page is where it should be, no gliding. See BrowsePage.astro. */
+[data-browse]:root { scroll-behavior: auto; }
+/* Until Back has brought everything back. See BrowsePage.astro. */
+[data-browse='waiting'] .browse { visibility: hidden; }
+
+@media (max-width: 600px) {
+  .browse { padding-bottom: 48px; }
+  .browse-head { padding-block: 22px 18px; }
+  .browse-head h1 { font-size: 2.4rem; }
+  .browse-head p { margin-top: 10px; font-size: 1.05rem; }
+  .browse-recent { padding-top: 3px; }
+  .browse-find { grid-template-columns: minmax(0, 1fr); margin-top: 29px; }
+  .browse-none { margin-top: 23px; }
+  .browse-jump { display: none; }
+  .browse-fields { margin: 22px calc(-1 * var(--gutter-phone)) 0; padding: 0; background: var(--surface-card); }
+}
+@media print { .browse-find { display: none; } }

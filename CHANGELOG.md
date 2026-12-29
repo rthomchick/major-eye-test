@@ -29,14 +29,22 @@ What changed in Major Eye Test, newest first.
 - Federal codes for all 290 majors, how each name reads inside a sentence, and “usually offered within” for the 13 majors no college reports. Richard approved them on Dec 26, 2026; the reasons are in `research/majors/major-lists.md`.
 - The rule for how close two majors are, with tests that hold it to ten approved maps. The related-majors map will use it.
 - The Major page, at `/majors/<id>` for all 290 majors: a finished guide, or a page under construction.
-- The header, breadcrumb and feedback bar that every page shares. Give feedback does nothing yet.
+- The header, breadcrumb and feedback bar that every page shares.
+- The feedback sheet: Give feedback opens it over any page, and `/feedback` opens Home with it up. Notes go to Notion, each one once. If a note can't be sent, it waits in the browser and goes at the next visit. Notes older than 25 days go to Notion's Trash every day by themselves. `/api/health` says whether feedback is working. It needs a Notion database first: `docs-for-builders.md` says how.
 - A private page for each state of the Major page and the shared parts, open from `/dev/states`.
+- Test result, at `/my-results/test-<number>`: one saved test's summary, interest code, picks and majors to explore. The server gets only the number. A test this browser doesn't have shows Page not found, and nothing else first.
+- My results: every saved test, and combined results from the third one on. Delete all my tests goes Home.
+- Both print as the card alone, on white.
+- Page not found, with the 404 code. An address with capital letters or an extra slash opens the right page.
+- A private page for each state of the three, except a major that's switched off. A test covers that one, because none are.
 - A check that uses the pages the way a student would: scrolling, pressing, the keyboard, large text and JavaScript off.
 - `docs-for-builders.md`: how a page gets its text, data and states, and how it's tested.
 - A check that draws the related-majors map for all 290 majors at 390, 900 and 1280px wide. It fails if two names overlap, or if one major's circle covers another's.
 - Real college data, for the 2023–24 school year: 2,221 colleges, and the ones that award each of 277 majors. Every major's page now has its Where to apply list, map and banner figures. The six majors in the spec match its table exactly.
+- Browse majors, at `/majors`: all 290 majors by field, with a search, a field menu and Recent picks. `/majors#field-SCI` opens that field. Going back from a major brings back the search, the opened fields and the place on the page. The browser keeps those with that tab's own history, and nothing sends them.
 - `npm run colleges`, which gets that data once a year. It saves nothing unless every table is whole, the six majors match and the new files pass the project's own check.
 - `npm run photos`, which crops each approved photo to 1200 by 800 from an original kept outside the project.
+- How it works, at `/how-it-works`. Each section and question has its own address. Its ten screenshots are taken at Launch; until then the live site shows the text without them.
 - The Geology photo, by Valentin Lacoste on Unsplash, with its credit. Richard approved the crop on Dec 27, 2026.
 - Growth shows for the 19 majors with under 100 graduates in 2018–19. Richard decided this on Dec 27, 2026.
 - `data/closed-colleges.json`, a list kept by hand of colleges that closed before the government's list says so. It has ten, each with its closing date and sources. The site and `npm run colleges` both follow it, so an update can't undo it.

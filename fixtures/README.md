@@ -49,4 +49,6 @@ Give every new sample at least one of them.
 
 ## Other files
 
+`feedback.json` has made-up answers for the feedback sheet's private state pages. `longComment` repeats until the box is full.
+
 `components.json` and the three `.svg` images are only for `/dev/components`. The ten `how-*.webp` images are 1-pixel stand-ins for the How it works screenshots.
