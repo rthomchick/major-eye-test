@@ -38,6 +38,12 @@ export const boxes = (tab: Page) =>
     return { y: scrollY, header: box('[data-header]')!, crumb: box('[data-crumb]')!, menu: box('[data-section-menu]')! };
   });
 export const text = (tab: Page, selector: string) => tab.locator(selector).first().innerText();
+/** The ten majors with the longest words in their names, and any that tie with the tenth */
+export const longestNames = () => {
+  const majors = (J('data/majors.json') as { id: string; name: string }[]).map(({ id, name }) => ({ id, letters: Math.max(...name.match(/\p{L}+/gu)!.map((w) => w.length)) }));
+  const tenth = majors.map((m) => m.letters).sort((a, b) => b - a)[9];
+  return majors.filter((m) => m.letters >= tenth).map((m) => `/majors/${m.id}`);
+};
 export const near = (a: number, b: number, by = 1.5) => Math.abs(a - b) <= by;
 
 // ---------- Checks that every page needs ----------

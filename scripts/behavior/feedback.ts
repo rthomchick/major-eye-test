@@ -364,6 +364,21 @@ check('Feedback, sending: every question is locked, the keyboard keeps its place
   await pick(tab, 'newMajor', app('feedback.newMajorYes')).click();
   must((await picked(tab)) === 2 && (await box(tab).inputValue()) === 'Hi', 'The answers can’t be changed, or are gone');
 }, { before: refuse }); // prettier-ignore
+check('Feedback, sending, in high contrast: locked questions have dashed edges, and locked text boxes are gray', '/', async (tab) => {
+  await tab.route('**/api/feedback', () => {}); // never answers, so it stays locked
+  await give(tab).click();
+  await pick(tab, 'closerLook', '3').click();
+  await box(tab).fill('Hi');
+  must((await tab.locator('html').getAttribute('data-theme')) === 'high-contrast', 'It isn’t in high contrast');
+  const looks = () => sheet(tab).locator('.feedback-questions :is([role=radio], input, textarea)').evaluateAll((all) => all.map((e) => ({ typed: !e.matches('button'), edge: getComputedStyle(e).borderTopStyle, fill: getComputedStyle(e).backgroundColor }))); // prettier-ignore
+  const before = await looks();
+  must(before.length > 20 && before.every((l) => l.edge === 'solid'), 'The edges are dashed before it sends');
+  await sendIt(tab).click();
+  must((await sendIt(tab).innerText()) === app('feedback.sending'), 'It isn’t sending');
+  const locked = await looks();
+  must(locked.every((l) => l.edge === 'dashed'), `${locked.filter((l) => l.edge !== 'dashed').length} of ${locked.length} have no dashed edge`);
+  must(locked.every((l, i) => !l.typed || l.fill !== before[i].fill), 'A locked text box looks like an open one');
+}, { contrast: 'more' }); // prettier-ignore
 check('Feedback, canceled while sending: nothing is left to send later', '/', async (tab) => {
   await tab.route('**/api/feedback', () => {}); // never answers
   await give(tab).click();

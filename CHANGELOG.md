@@ -59,6 +59,7 @@ What changed in Major Eye Test, newest first.
 - Home, at `/`: the eye chart, the setup card with its options, and Start. A counselor's link sets up the test for one visit and never replaces the student's own setup. A tester link saves its code and shows nothing.
 - Home's check: its links, messages, blocked saving, keyboard, and every width from 360 to 1366px. Each page's behavior checks now have their own file in `scripts/behavior/`.
 - Checks for small tablets, text at 200% on a phone, the feedback bar with JavaScript off, and how many pages a test result prints on. They're in `scripts/behavior/fits.ts`.
+- Checks for words that are cut off or on top of each other with text at 200% on a phone, on every kind of page, and for filling in the feedback form at that size by touch and by keyboard. They're in `scripts/behavior/large-text.ts`.
 - The Test page, at `/test`: one round at a time, by mouse, touch or keyboard, with Undo, Cancel and the playoff. A finished test is saved in the browser and opens its result.
 - A pause for the test, which stops its keys and the clock that times each pick. It starts when the student goes to another tab or app, and the feedback sheet will use it too.
 - A temporary scoring check at `/my-results/test-<number>`, on the sample site only, until Test result is built. The live build's check refuses it.
@@ -88,6 +89,7 @@ What changed in Major Eye Test, newest first.
 - In `CLAUDE.md`, Carotte wins over the design images where it makes text or tap targets bigger, or draws the majors map differently.
 - Below 800px, a result shows in one column. On paper it keeps two. (Carotte)
 - Locked feedback questions are gray, and the chosen answer is a darker gray. (Carotte)
+- In high contrast, locked feedback questions have dashed edges, and locked text boxes are gray. (Carotte)
 - `docs/` now covers the list of corrected college websites, everything that “Delete all my tests” deletes, and the date on My results when every test was on one day.
 
 ### Fixed
@@ -107,5 +109,7 @@ What changed in Major Eye Test, newest first.
 - The worked examples now say correctly when the note about too few fields shows. It was wrong in 45 results.
 - On small tablets, words in a result no longer overlap or run out of their box. (Carotte)
 - With text at 200% on a 390px phone, the pages we check no longer scroll sideways. (Carotte)
+- With text at 200% on a phone, students can reach and answer every question in the feedback form. Its heading and buttons used to take up all the room. (Carotte)
+- With text at 200% on a 390px phone, words are no longer cut off or on top of each other in results, maps, college lists, job facts and Home's options. (Carotte)
 - With JavaScript off, the Give feedback bar is hidden, because it couldn't do anything. (Carotte)
 - Every sample test result prints on two pages at most. Many took three. The eye meter's words go under the eyes on paper. (Carotte)

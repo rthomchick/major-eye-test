@@ -3,7 +3,7 @@ import type { Page } from 'playwright';
 import { testResultStates } from '../../apps/web/src/dev/states/results.ts';
 import { realPages, staged } from '../browser.ts';
 import { readPdf } from '../printed.ts';
-import { DESKTOP, J, PHONE, check, frames, history, must } from './kit.ts';
+import { DESKTOP, PHONE, check, frames, history, longestNames, must } from './kit.ts';
 
 // ---------- Small tablets ----------
 const TABLETS = [601, 768, 799, 800, 820, 859];
@@ -54,6 +54,7 @@ for (const [name, address, count] of [
   }, { tests: history(count) }); // prettier-ignore
 
 // ---------- Text at 200% on a phone ----------
+// large-text.ts looks for words that are cut off
 // A 390px phone with everything twice as big has 195px of room
 const LARGE_TEXT = { width: PHONE.width / 2, height: PHONE.height / 2 };
 const sideways = async (tab: Page) => {
@@ -62,12 +63,6 @@ const sideways = async (tab: Page) => {
   const by = await tab.evaluate(() => document.documentElement.scrollWidth - document.documentElement.clientWidth);
   must(by <= 0, `It scrolls ${by}px sideways`);
 };
-/** The ten majors with the longest words in their names, and any that tie with the tenth */
-const longest = (() => {
-  const majors = (J('data/majors.json') as { id: string; name: string }[]).map(({ id, name }) => ({ id, letters: Math.max(...name.match(/\p{L}+/gu)!.map((w) => w.length)) }));
-  const tenth = majors.map((m) => m.letters).sort((a, b) => b - a)[9];
-  return majors.filter((m) => m.letters >= tenth).map((m) => `/majors/${m.id}`);
-})();
 const kinds = [
   ...realPages,
   '/a-wrong-address',
@@ -77,7 +72,7 @@ const kinds = [
   '/dev/states/my-results/one-test',
   '/dev/states/my-results/12-tests',
 ];
-for (const page of new Set([...longest, ...kinds]))
+for (const page of new Set([...longestNames(), ...kinds]))
   check(`Text at 200% on a 390px phone, ${page}: nothing scrolls sideways`, page, async (tab) => {
     await staged(tab);
     await sideways(tab);
