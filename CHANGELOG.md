@@ -91,6 +91,7 @@ What changed in Major Eye Test, newest first.
 - Locked feedback questions are gray, and the chosen answer is a darker gray. (Carotte)
 - In high contrast, locked feedback questions have dashed edges, and locked text boxes are gray. (Carotte)
 - `docs/` now covers the list of corrected college websites, everything that “Delete all my tests” deletes, and the date on My results when every test was on one day.
+- “Your data” on How it works now covers everything the app keeps or sends: what goes with feedback, what stays in the browser, how long the server remembers an IP address, and what “Delete all my tests” leaves. Richard approved the words on Dec 29, 2026.
 
 ### Fixed
 
