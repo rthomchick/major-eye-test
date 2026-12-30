@@ -1891,3 +1891,148 @@ a.ct-pickcard__name::after { content: ""; position: absolute; inset: 0; border-r
   .ct-rxsum, .ct-icode, .ct-focus, .ct-lean, .ct-picks, .ct-fdots, .ct-explored, .ct-heat, .ct-handout { break-inside: avoid; }
   .ct-rxsec__h, .ct-subhead { break-after: avoid; }
 }
+
+/* 1. Small tablets: one column. Screens only, because paper is 720px wide. */
+@media screen and (max-width: 799.98px) { .ct-cols { grid-template-columns: minmax(0, 1fr); gap: 28px; } }
+/* On full-size tablets the columns are still narrow, so the eye meter's words go under the eyes */
+@media screen and (min-width: 800px) and (max-width: 859.98px) { .ct-focus { flex-direction: column; align-items: flex-start; } }
+
+/* 2. Text at 200% */
+.ct-fbbar__in { flex-wrap: wrap; row-gap: 4px; padding-block: 8px; }
+@media (max-width: 300px) {
+  .ct-header--auto .ct-wordmark { white-space: normal; }
+  .ct-day li { grid-template-columns: minmax(0, 1fr); row-gap: 2px; }
+  .ct-day time { text-align: left; }
+  .ct-day ol::before, .ct-day__dot { display: none; }
+  .ct-fitbars li { grid-template-columns: minmax(0, 1fr); }
+  .ct-fitbars__n { white-space: normal; }
+  .ct-callout { grid-template-columns: minmax(0, 1fr); row-gap: 4px; }
+  .ct-sources__acc { gap: 8px; }
+  .ct-sources__t { flex-wrap: wrap; gap: 0 12px; }
+  .ct-sources__t h2 { font-size: 26px; }
+  .ct-banner--auto { grid-template-columns: minmax(0, 1fr); }
+  .ct-banner--auto h1 { font-size: 24px; hyphens: auto; overflow-wrap: break-word; }
+  .ct-banner--auto .ct-banner__stats { grid-template-columns: minmax(0, 1fr); }
+}
+@media (max-width: 600px) { .ct-eyechart__l1 { font-size: min(3.6rem, 18vw); } }
+
+/* 3. JavaScript off: hide the bar, like Carotte's other parts that need a script */
+@media (scripting: none) { .ct-fbbar { display: none; } }
+
+/* 4. Paper: the eye meter's words go under the eyes, less space between parts, and no fade over Recent tests */
+@media print {
+  .ct-focus { flex-direction: column; align-items: flex-start; gap: 12px; margin-top: 12px; }
+  .ct-rx__head { margin-bottom: 18px; }
+  .ct-rxsec { margin-top: 22px; padding-top: 16px; }
+  .ct-rxsec--first { margin-top: 0; padding-top: 0; }
+  .ct-rxsec__h { margin-bottom: 12px; }
+  .ct-picks__row { padding: 7px 0; }
+  .ct-rx__handout { margin-top: 18px; }
+  .ct-handout { padding: 16px 24px 18px; }
+  .ct-recent__wrap::before, .ct-recent__wrap::after { display: none !important; }
+}
+
+/* 5. Locked questions */
+.ct-chip:disabled, .ct-rating__steps button:disabled { cursor: not-allowed; background: var(--surface-page); border-color: var(--rule-default); color: var(--text-disabled); }
+.ct-chip:disabled:is([aria-pressed="true"], [aria-checked="true"]), .ct-rating__steps button:disabled[aria-checked="true"] { background: var(--button-disabled-bg); border-color: var(--button-disabled-bg); color: var(--button-disabled-fg); }
+.ct-input:disabled { cursor: not-allowed; background: var(--surface-page); border-color: var(--rule-default); color: var(--text-muted); }
+
+/* 6. Full-size tablets: more room for long interest types, such as Investigative */
+@media screen and (min-width: 800px) and (max-width: 859.98px) {
+  .ct-cols { column-gap: 24px; }
+  .ct-icode__letters { column-gap: 8px; }
+}
+
+/* 7. Text at 200%: long button words wrap, and the setup's field shortcuts sit closer */
+@media (max-width: 300px) {
+  .ct-btn { white-space: normal; text-align: center; }
+  .ct-options__presets { flex-wrap: wrap; }
+  .ct-options__presets button { padding: 0 4px; }
+}
+
+/* 8. Paper: a result with eight or more fields still fits What's next on its second page */
+@media print {
+  .ct-fdots__note { margin-bottom: 6px; }
+  .ct-fdots__rows { gap: 3px; }
+  .ct-fdots__d, .ct-fdots__bar { margin-top: 1px; }
+  .ct-fdots__seen { margin-top: 6px; }
+  .ct-handout { padding-block: 12px 14px; }
+  .ct-handout__sign { margin-top: 6px; }
+  .ct-handout__foot { margin-top: 10px; }
+}
+
+/* 9. Text at 200% on a phone: side-by-side parts stack, so no words are cut off, and the whole feedback form scrolls */
+@media (max-width: 300px) {
+  .ct-recent__row > div, .ct-recent__row > div:has(> .ct-picktest) { flex-basis: 148px; }
+  .ct-recent__row .ct-testcard { width: 100%; padding-inline: 12px; }
+  .ct-recent__wrap::before, .ct-recent__wrap::after { width: 20px !important; }
+  .ct-rx__title { flex-wrap: wrap; gap: 6px 10px; }
+  .ct-rx__h { font-size: 1.625rem; }
+  .ct-icode__letters { grid-template-columns: minmax(0, 1fr); grid-template-rows: none; row-gap: 16px; }
+  .ct-icode__item { grid-row: auto; grid-template-rows: none; }
+  .ct-startcard { flex-wrap: wrap; }
+  .ct-startcard__sum { flex: 1 1 100%; }
+  .ct-rx { padding: 20px 14px 18px; }
+  .ct-rx__handout { margin: 32px -14px -18px; }
+  .ct-rxsum__in { padding: 14px; }
+  .ct-rxsum__h { font-size: 1.25rem; }
+  .ct-rxsum__text { font-size: 1rem; hyphens: auto; hyphenate-limit-chars: 12; overflow-wrap: break-word; }
+  .ct-focus { padding: 14px 12px; }
+  .ct-focus__eyes { flex-direction: column; align-items: flex-start; gap: 14px; }
+  .ct-focus__e { flex-direction: row; gap: 10px; }
+  .ct-infotip__pop { left: auto; right: -4px; width: calc(100vw - 48px); max-width: none; padding: 12px; }
+  .ct-fdots__c { white-space: normal; }
+  .ct-lean__row { grid-template-columns: minmax(0, 1fr) auto; gap: 4px 6px; margin: 12px 0; font-size: .9rem; }
+  .ct-lean__bar { grid-area: 2 / 1 / auto / -1; }
+  .ct-lean__axis { grid-template-columns: 0 minmax(0, 1fr) 0; gap: 0; }
+  .ct-picks__row { flex-wrap: wrap; gap: 2px 12px; }
+  .ct-picks__list.is-ranked .ct-picks__row { grid-template-columns: 14px minmax(0, 1fr); gap: 2px 6px; }
+  .ct-picks__list.is-ranked .ct-picks__n { grid-column: 2; }
+  .ct-majorlink { font-size: 1rem; hyphens: auto; overflow-wrap: break-word; }
+  .ct-unlocknote { padding: 14px 12px; }
+  .ct-unlocknote__h { gap: 6px; font-size: 1.05rem; }
+  .ct-heat__grid { min-width: max(224px, calc(148px + var(--heat-tests, 0) * 45px)); }
+  .ct-heat__lc { width: 92px; }
+  .ct-heat__grid tbody th.ct-heat__lh { padding-right: 4px; font-size: .875rem; hyphens: auto; overflow-wrap: break-word; }
+  .ct-guidecard { padding: 12px; }
+  .ct-guidecard .ct-icon { display: none; }
+  .ct-guidecard__t { overflow-wrap: break-word; }
+  .ct-guidecard__t b { font-size: .95rem; }
+  .ct-guidegrid { grid-template-columns: minmax(0, 1fr); }
+  .ct-sheet { max-height: calc(100% - 16px); }
+  .ct-sheet:not(.is-sent) { height: 100%; }
+  .ct-sheet__form, .ct-sheet__done { overflow-y: auto; overscroll-behavior: contain; }
+  .ct-sheet__done { padding: 20px 16px; }
+  .ct-sheet__body { flex: none; overflow: visible; }
+  .ct-sheet h2 { font-size: 1.375rem; }
+  .ct-sheet__headin, .ct-sheet__bodyin, .ct-sheet__footin { padding-inline: 16px; }
+  .ct-sheet__actions { flex-wrap: wrap; }
+  .ct-unlocknote__btn { flex: 0 1 auto; padding: 6px 14px; }
+  .ct-facts div { grid-template-columns: minmax(0, 1fr); gap: 0; }
+  .ct-facts { gap: 10px; }
+  .ct-aitable__head, .ct-aitable li { grid-template-columns: minmax(0, 1fr); gap: 4px; }
+  .ct-aitable__g, .ct-aitable__head span:nth-child(2) { text-align: left; }
+  .ct-seg:not(.ct-seg--quiet) { display: flex; flex-direction: column; border-radius: 14px; }
+  .ct-seg:not(.ct-seg--quiet) button + button { border-left: 0; border-top: 2px solid var(--segment-border); }
+  .ct-chip { max-width: 100%; padding-inline: 8px; }
+  .ct-chip__count { margin-left: 2px; }
+  .ct-rating__steps { display: flex; gap: 4px; }
+  .ct-rating__steps button { flex: 1 1 0; min-width: 0; padding: 0; }
+  .ct-seg--quiet { grid-auto-flow: row; }
+  .ct-schools__grp, .ct-schools__grp + .ct-schools__grp { grid-template-columns: minmax(0, 1fr); }
+  .ct-toolbtn { flex-wrap: wrap; gap: 0 8px; padding: 8px 14px; }
+  .ct-toolbtn b { white-space: normal; }
+  .ct-toolbtn--menu { display: grid; grid-template-columns: minmax(0, 1fr) auto; }
+  .ct-toolbtn--menu .ct-toolbtn__l { grid-column: 1 / -1; }
+  .ct-schools__list li { grid-template-columns: 24px minmax(0, 1fr); }
+  .ct-schools__n { display: block; margin-right: 0; }
+  .ct-mmap { grid-template-columns: minmax(0, 1fr); }
+  .ct-mmap__bar > :is(h2, h3, h4) { min-width: 0; font-size: 17px; hyphens: auto; hyphenate-limit-chars: 12; overflow-wrap: break-word; }
+  .ct-mmap__side:has(.ct-mmap__x) { padding-top: 60px; }
+  .ct-mmap__side .ct-mmap__nm { padding-right: 0; }
+  .ct-mmap__nm { font-size: 16px; overflow-wrap: break-word; }
+}
+
+/* 10. Locked questions in high contrast: dashed edges, and gray text boxes */
+[data-theme="high-contrast"] :is(.ct-chip, .ct-rating__steps button, .ct-input):disabled { border-style: dashed; border-color: var(--rule-control); }
+[data-theme="high-contrast"] .ct-input:disabled { background: var(--button-disabled-bg); }

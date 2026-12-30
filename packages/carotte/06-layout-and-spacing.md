@@ -30,7 +30,7 @@ Use the `space-…` steps for padding and gaps. The number in the name is the pi
 
 ## Breakpoints
 
-- `bp-phone` (600px): the phone layout, on every page and component. Two exceptions: the header shows its Menu button below 800px, and the lenses keep their phone form on a phone turned sideways.
+- `bp-phone` (600px): the phone layout, on every page and component. Three exceptions: the header shows its Menu button below 800px, the results card has one column below 800px (on screens only), and the lenses keep their phone form on a phone turned sideways.
 - `bp-narrow` (860px): two-column heroes and card grids stack or drop to two columns.
 - `bp-wide` (1099px): the section rail on a major guide gives way to the section bar.
 
@@ -41,10 +41,11 @@ Design each template at 1280px (desktop) and 390px (phone).
 - The screen decides (Dec 24). A component with no `layout` setting switches by itself, before any script runs.
 - `ct-only-wide` and `ct-only-phone` show a page's own part on one of the two.
 - In `bundle.css`, a component's `--auto` rules repeat its `--phone` rules inside the breakpoint. Change both together.
-- With JavaScript off, folded content opens and controls that need a script are hidden.
+- With JavaScript off, folded content opens and controls that need a script are hidden, the feedback bar included.
+- Text at 200% on a phone leaves about 195px of room. At 300px and under, side-by-side parts stack and long headings get smaller, so nothing scrolls sideways.
 
 ## On paper
 
 - Paper always gets the light theme. The header, feedback bar, menus and screen-only buttons don't print, and the breadcrumb prints once.
-- The results card prints flat, and charts keep their colors.
+- The results card prints flat, in two columns, and charts keep their colors. A list never splits between pages.
 - `ct-no-print` hides a page's own part on paper. `ct-only-print` shows it only there.

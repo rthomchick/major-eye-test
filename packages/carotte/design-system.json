@@ -52,9 +52,9 @@
  ],
  "lastChange": {
   "by": "Richard Thomchick",
-  "at": "2026-12-29T02:19:00Z",
+  "at": "2026-12-30T02:15:00Z",
   "via": "Claude",
-  "note": "The fields chart keeps every box at least 44px wide and scrolls past 12 tests. A long count goes under its field’s name."
+  "note": "With text at 200% on a phone, the feedback form can be filled in, and words are no longer cut off in results, maps, college lists or job facts. In high contrast, locked questions have dashed edges."
  },
  "layout": "files",
  "libraries": [
