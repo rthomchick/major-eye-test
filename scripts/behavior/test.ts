@@ -450,17 +450,29 @@ for (const [width, height] of [[360, 640], [375, 629], [390, 664]] as const)
   check(`Test at ${width}x${height}: Cancel test, Undo and See my results are on one row, above the feedback bar`, '/test', async (tab) => {
     await tab.evaluate(() => document.querySelector('[data-sample-content]')?.remove()); // only the sample site has it
     await frames(tab);
+    // Other computers and phones draw letters a little wider, so one line has to fit with room to spare. A second line pushes the buttons down.
+    const spare = await tab.evaluate(() => {
+      const question = [...document.querySelectorAll<HTMLElement>('.test-question')].find((e) => e.offsetHeight > 5)!;
+      const words = document.createRange();
+      words.selectNodeContents(question);
+      question.style.whiteSpace = 'nowrap';
+      const left = question.clientWidth - words.getBoundingClientRect().width;
+      question.style.whiteSpace = '';
+      return Math.round(left * 10) / 10;
+    });
+    must(spare >= 8, `The question has ${spare}px to spare on one line, and needs 8px`);
     // A note under the question pushes them down. The spec accepts that, so this is a first test, which has none.
     for (let n = 1; n <= 8; n++) {
       const at = await tab.evaluate(() => {
         const bar = document.querySelector('.site-feedback')!.getBoundingClientRect().top;
         const all = [...document.querySelectorAll<HTMLElement>('.test-controls button')].map((e) => ({ says: e.innerText, box: e.getBoundingClientRect() }));
-        return { y: scrollY, under: all.filter((b) => b.box.bottom > bar).map((b) => `${b.says} is ${Math.round(b.box.bottom - bar)}px under the feedback bar`), says: all.map((b) => b.says), rows: Math.max(...all.map((b) => b.box.top)) - Math.min(...all.map((b) => b.box.top)) > 20 ? 2 : 1 };
+        return { y: scrollY, under: all.filter((b) => b.box.bottom > bar).map((b) => `${b.says} is ${Math.round(b.box.bottom - bar)}px under the feedback bar`), says: all.map((b) => b.says), spare: Math.round(document.querySelector('.test-controls')!.clientWidth - (Math.max(...all.map((b) => b.box.right)) - Math.min(...all.map((b) => b.box.left)))), rows: Math.max(...all.map((b) => b.box.top)) - Math.min(...all.map((b) => b.box.top)) > 20 ? 2 : 1 };
       });
       must(at.y === 0, 'The page scrolled, so this proves nothing');
       must(at.says.length === (n < 4 ? 2 : 3) && (n < 4 || at.says.includes(say('seeResults'))), `In round ${n}, the buttons are ${at.says.join(', ')}`);
       must(!at.under.length, `In round ${n}, ${at.under.join(', and ')}`);
       must(at.rows === 1, `In round ${n}, the buttons are on ${at.rows} rows`);
+      must(at.spare >= 8, `In round ${n}, the buttons have ${at.spare}px to spare on one row, and need 8px`);
       await pickNewest(tab);
     }
   }, { viewport: { width, height } }); // prettier-ignore

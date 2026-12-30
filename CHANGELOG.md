@@ -6,7 +6,7 @@ What changed in Major Eye Test, newest first.
 
 ### Added
 
-- Checks for the faults found in stage 5: labels in a major's banner and the AI table stay inside their boxes, the test's buttons clear the feedback bar on three short phones, the longest names fit the lenses on small tablets, interest code names don't touch at 320px, feedback errors start with the × icon, the arrows on Recent picks and Test history show from 601px, and screen readers get the right words for a toss-up and a guide card.
+- Checks for the faults found in stage 5: labels in a major's banner and the AI table stay inside their boxes, the test's buttons clear the feedback bar on three short phones, with room for phones that draw letters wider, the longest names fit the lenses on small tablets, interest code names don't touch at 320px, feedback errors start with the × icon, the arrows on Recent picks and Test history show from 601px, and screen readers get the right words for a toss-up and a guide card.
 - The behavior checks can run in another browser: `BROWSER=webkit node scripts/check-behavior.ts` uses the engine behind Safari.
 - One workspace for the website (`apps/web`) and the Carotte design system (`packages/carotte`), with every package locked to an exact version.
 - The website's shell: Astro 7 with its Node server, React 18, Carotte's styles, and fonts served from the site itself.
