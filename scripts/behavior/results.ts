@@ -94,6 +94,54 @@ for (const count of [3, 12])
     }
   }, { tests: history(count) }); // prettier-ignore
 
+check('Interest code, 320px wide: no two names touch, in any of twelve results or in My results', '/my-results', async (tab, { site }) => {
+  let looked = 0;
+  for (const page of ['/my-results', ...Array.from({ length: 12 }, (_, i) => `/my-results/test-${i + 1}`)]) {
+    await tab.goto(site + page, { waitUntil: 'networkidle' });
+    await tab.locator('.ct-icode').first().waitFor();
+    await tab.evaluate(() => document.fonts.ready.then(() => undefined));
+    const { names, touching } = await tab.evaluate(() => {
+      const names = [...document.querySelectorAll<HTMLElement>('.ct-icode__n')].map((e) => {
+        const range = document.createRange();
+        range.selectNodeContents(e);
+        return { says: e.innerText.replace(/\s+/g, ' '), boxes: [...range.getClientRects()].filter((r) => r.width) };
+      });
+      const touching: string[] = [];
+      for (const [i, a] of names.entries())
+        for (const b of names.slice(i + 1))
+          for (const p of a.boxes) for (const q of b.boxes) if (p.top < q.bottom && q.top < p.bottom && p.left < q.right + 2 && q.left < p.right + 2) touching.push(`${a.says} and ${b.says}`);
+      return { names: names.map((n) => n.says), touching };
+    });
+    must(names.length === 3, `${page} has ${names.length} names`);
+    must(!touching.length, `On ${page}, these touch: ${[...new Set(touching)].join('; ')}`);
+    if (names.filter((n) => /Investigative|Enterprising|Conventional/.test(n)).length > 1) looked++;
+  }
+  must(looked > 3, `Only ${looked} pages have two long names, so this proves little`);
+}, { viewport: { width: 320, height: 568 }, tests: history(12) }); // prettier-ignore
+
+// ---------- What a screen reader gets ----------
+check('Screen readers, a test card: each letter, and which one is a toss-up', '/my-results', async (tab) => {
+  const cards = await tab.locator('.ct-testcard').evaluateAll((l) => l.map((c) => ({ id: [...c.querySelectorAll('[class*="toss"]')].map((e) => e.textContent), code: c.querySelector('[class*="toss"]')?.closest('b')?.textContent ?? '' })));
+  const at = cards.findIndex((c) => c.id.length);
+  const plain = cards.findIndex((c) => !c.id.length);
+  must(at >= 0 && plain >= 0, 'No card has a toss-up, or every one does, so this isn’t looking at anything');
+  const words = app('testCard.tossUp', { letter: cards[at].id[0]! });
+  must(words.includes('is a toss-up'), `The words are “${words}”`);
+  const hears = (i: number) => tab.locator('.ct-testcard').nth(i).ariaSnapshot();
+  must((await hears(at)).includes(`${cards[at].code.split('').join(' ')} ${words}`), `It hears ${(await hears(at)).replace(/\s+/g, ' ')}`);
+  must(!(await hears(at)).includes(cards[at].code), 'It hears the letters as one word too');
+  must(!(await hears(plain)).includes('toss-up'), `A card with no toss-up says there is one: ${(await hears(plain)).replace(/\s+/g, ' ')}`);
+  must(await tab.locator('.ct-testcard .ct-sr').evaluateAll((l) => l.length > 0 && l.every((e) => e.getBoundingClientRect().width <= 1)), 'The words show on the card');
+}, { tests: history(12) }); // prettier-ignore
+check('Screen readers, a guide card: “Read the Geology guide”, or the major’s name if it has no guide yet', '/dev/states/test-result/one-field', async (tab) => {
+  const names = await tab.locator('.ct-guidecard').evaluateAll((l) => l.map((e) => e.firstElementChild!.textContent!));
+  const words = app('guideCard.label', { major: 'Geology' });
+  must(words === 'Read the Geology guide', `The words are “${words}”`);
+  must((await tab.getByRole('link', { name: words, exact: true }).count()) === 1, `It hears ${await tab.locator('.ct-guidegrid').ariaSnapshot()}`);
+  must(names.length > 1, 'There’s only one card');
+  must((await tab.getByRole('link', { name: `${app('guideCard.label', { major: '' })}` }).count()) === 0, 'A card has no major in its name');
+});
+
 // ---------- Nothing wrong flashes up ----------
 type Look = { shows: string; title: string; marked: string };
 /** From before the first paint, notes what can be seen in the page after every single change to it, and in every frame */

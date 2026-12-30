@@ -278,6 +278,24 @@ check('Browse majors, Recent picks: the arrows go both ways and stop at the ends
   await tab.waitForFunction(() => document.querySelector('.ct-recent__row')!.scrollLeft < 3);
 }, { tests: history(12) }); // prettier-ignore
 
+for (const [page, what] of [[ADDRESS, 'Recent picks'], ['/my-results', 'Test history']] as const)
+  check(`${what}: both arrows show, and can be pressed, from 601px wide, and neither does on phones`, page, async (tab) => {
+    await tab.locator('.ct-recent__row').waitFor();
+    for (const width of [390, 600, 601, 768, 1024, 1180, 1280]) {
+      await tab.setViewportSize({ width, height: 900 });
+      await frames(tab);
+      const arrows = await tab.evaluate(() => [...document.querySelectorAll<HTMLElement>('.ct-recent__arrow')].filter((e) => e.getClientRects().length).map((e) => {
+        e.scrollIntoView({ block: 'center', behavior: 'instant' });
+        const b = e.getBoundingClientRect();
+        const top = document.elementFromPoint(b.left + b.width / 2, b.top + b.height / 2);
+        return b.left >= 0 && b.right <= document.documentElement.clientWidth && !!top && (e === top || e.contains(top));
+      }));
+      const want = width > 600 ? 2 : 0;
+      must(arrows.length === want, `At ${width}px wide, ${arrows.length} arrows show, not ${want}`);
+      must(arrows.every(Boolean), `At ${width}px wide, an arrow is off the screen or covered`);
+    }
+  }, { tests: history(12) }); // prettier-ignore
+
 // ---------- Back from a major ----------
 const goodBack = async (tab: Page) => {
   await tab.goBack({ waitUntil: 'networkidle' });

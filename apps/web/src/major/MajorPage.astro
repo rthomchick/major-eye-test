@@ -125,7 +125,7 @@ const video = guide?.like.video;
                 <p>{guide.careers.ai.next} {guide.careers.ai.changes && <Cited parts={guide.careers.ai.changes} />}</p>
                 <p class="ct-note">{guide.careers.ai.ratingNote} {guide.careers.ai.artNote}</p>
               </div>
-              <AIExposureTable client:load rows={guide.careers.ai.rows} year={guide.careers.ai.year} cite={guide.careers.ai.cite} notRated={say('notRated')} />
+              <AIExposureTable client:load rows={guide.careers.ai.rows} year={guide.careers.ai.year} cite={guide.careers.ai.cite} growthCite={guide.careers.ai.growthCite} notRated={say('notRated')} />
             </div>
           )}
           <div class:list={['major-row', !guide.careers.hired && 'is-one']}>

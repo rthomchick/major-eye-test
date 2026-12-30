@@ -1,7 +1,7 @@
 // The Major page
 import type { Page } from 'playwright';
 import { testRules } from '../../apps/web/src/test-rules/index.ts';
-import { DESKTOP, J, PHONE, app, check, fitsLargeText, frames, history, loadsQuietly, must, text, wordsOf, worksByKeyboard } from './kit.ts';
+import { DESKTOP, J, PHONE, app, check, fitsLargeText, frames, history, loadsQuietly, must, text, wordsOf, wordsPast, worksByKeyboard } from './kit.ts';
 
 const say = wordsOf('major');
 const majors = J('.samples/majors.json');
@@ -95,6 +95,49 @@ check('Route: Community college changes the steps, and the browser remembers it'
   await tab.reload({ waitUntil: 'networkidle' });
   await tab.getByText(say('pathTransfer')).waitFor({ timeout: 3000 });
   must((await text(tab, '.major-pathhead')).includes(say('pathTransfer')), 'It forgot the route');
+});
+
+// ---------- Small tablets and small laptops ----------
+for (const page of ['/majors/geology', '/majors/microbiology', '/majors/italian'])
+  check(`Small tablets, ${page}: the banner’s labels and figures stay inside their cards`, page, async (tab) => {
+    await tab.evaluate(() => document.fonts.ready.then(() => undefined));
+    for (const width of [601, 700, 768]) {
+      await tab.setViewportSize({ width, height: 1000 });
+      await frames(tab);
+      const { words, past } = await tab.evaluate(wordsPast, { box: '.ct-banner .ct-stat' });
+      must(words > 5, `It found ${words} words, so it isn’t looking at the cards`);
+      must(!past.length, `At ${width}px wide, ${past.join('; ')}`);
+    }
+  });
+for (const page of ['/majors/geology', '/majors/italian'])
+  check(`Small laptops, ${page}: nothing in the AI table goes past its edge`, page, async (tab) => {
+    await tab.evaluate(() => document.fonts.ready.then(() => undefined));
+    for (const width of [861, 960, 1040, 1041]) {
+      await tab.setViewportSize({ width, height: 800 });
+      await frames(tab);
+      const { words, past } = await tab.evaluate(wordsPast, { box: '.ct-aitable' });
+      must(words > 5, `It found ${words} words, so it isn’t looking at the table`);
+      must(!past.length, `At ${width}px wide, ${past.join('; ')}`);
+      const out = await tab.evaluate(() => {
+        const edge = document.querySelector('.ct-aitable')!.getBoundingClientRect();
+        return [...document.querySelectorAll('.ct-aitable *')].filter((e) => e.getClientRects().length && !e.closest('.ct-sr, .ct-cite') && e.getBoundingClientRect().right > edge.right + 0.5).map((e) => `.${e.getAttribute('class') ?? e.tagName}`);
+      });
+      must(!out.length, `At ${width}px wide, ${out[0]} is past the table’s edge`);
+    }
+  });
+check('AI table: the job growth heading has its own source marker at every size, and it goes to that source', '/majors/geology', async (tab) => {
+  const head = tab.locator('.ct-aitable__head > *').filter({ hasText: /growth/i });
+  // The first job's growth figure, under Common career paths, has the same source
+  const want = await tab.locator('.ct-paths__panel').first().evaluate((e, words) => [...e.querySelectorAll('*')].find((x) => x.children.length === 0 && x.textContent === words)!.parentElement!.querySelector('.ct-cite')!.textContent, say('growth'));
+  for (const width of [390, 700, 960, 1280]) {
+    await tab.setViewportSize({ width, height: 800 });
+    await frames(tab);
+    const marks = await head.locator('.ct-cite').locator('visible=true').allInnerTexts();
+    must(marks.join() === want, `At ${width}px wide, the heading’s markers are “${marks.join()}”, not “${want}”`);
+  }
+  await head.locator('.ct-cite button').focus(); // as in “Source markers” above
+  await tab.keyboard.press('Enter');
+  await tab.waitForFunction((id) => document.activeElement?.closest('li')?.id === id || document.getElementById(id)?.matches(':target, :focus, :focus-within'), `source-${want!.match(/\d+/)![0]}`, { timeout: 3000 }).catch(() => must(false, 'The marker doesn’t go to its source'));
 });
 
 // ---------- Where to apply ----------

@@ -44,6 +44,33 @@ export const longestNames = () => {
   const tenth = majors.map((m) => m.letters).sort((a, b) => b - a)[9];
   return majors.filter((m) => m.letters >= tenth).map((m) => `/majors/${m.id}`);
 };
+/** Runs in the page: every word in `inside` that goes past the edge of its own `box`, and how many words it looked at */
+export const wordsPast = ({ box, inside = '' }: { box: string; inside?: string }) => {
+  const past: string[] = [];
+  let words = 0;
+  for (const e of document.querySelectorAll<HTMLElement>(box)) {
+    if (!e.getClientRects().length) continue;
+    const edge = e.getBoundingClientRect();
+    const walk = document.createTreeWalker(e, NodeFilter.SHOW_TEXT);
+    while (walk.nextNode()) {
+      const node = walk.currentNode as Text;
+      const from = node.parentElement!;
+      if (from.closest('.ct-sr') || (inside && !from.closest(inside)) || !from.checkVisibility({ visibilityProperty: true })) continue;
+      for (const { 0: word, index } of node.data.matchAll(/\S+/g)) {
+        const range = document.createRange();
+        range.setStart(node, index);
+        range.setEnd(node, index + word.length);
+        for (const r of range.getClientRects()) {
+          if (!r.width) continue;
+          words++;
+          const by = Math.max(edge.left - r.left, r.right - edge.right, edge.top - r.top, r.bottom - edge.bottom);
+          if (by > 0.5) past.push(`“${word}” is ${by.toFixed(1)}px past the edge`);
+        }
+      }
+    }
+  }
+  return { words, past };
+};
 export const near = (a: number, b: number, by = 1.5) => Math.abs(a - b) <= by;
 
 // ---------- Checks that every page needs ----------

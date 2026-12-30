@@ -75,7 +75,7 @@ const fits = async ({ ids, mode, wanted }: { ids: string[]; mode: Mode; wanted: 
   return { wrong, sizes: [...sizes], hidden };
 };
 const seen: string[] = [];
-for (const [w, h] of [[1366, 641], [1280, 640], [1024, 600], [640, 400], [360, 676]] as const)
+for (const [w, h] of [[1366, 641], [1280, 640], [1024, 600], [640, 400], [360, 676], [601, 962], [700, 1000], [768, 1024]] as const)
   for (const mode of Object.keys(MODES) as Mode[])
     checks.push({
       name: `All ${majors.length} majors at ${w}x${h}, ${MODES[mode]}`,
