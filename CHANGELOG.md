@@ -92,6 +92,7 @@ What changed in Major Eye Test, newest first.
 - In high contrast, locked feedback questions have dashed edges, and locked text boxes are gray. (Carotte)
 - `docs/` now covers the list of corrected college websites, everything that “Delete all my tests” deletes, and the date on My results when every test was on one day.
 - “Your data” on How it works now covers everything the app keeps or sends: what goes with feedback, what stays in the browser, how long the server remembers an IP address, and what “Delete all my tests” leaves. Richard approved the words on Dec 29, 2026.
+- The approved pictures of “An outcome figure is missing” and “College list failed” now show the age note and the outline on Try again, on desktop and phone. Richard approved them on Dec 30, 2026.
 
 ### Fixed
 
