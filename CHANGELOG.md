@@ -71,6 +71,7 @@ What changed in Major Eye Test, newest first.
 
 ### Changed
 
+- Twelve approved pictures are new. Eight on the Major page show job growth's own source, two of the feedback sheet show the × icon, and two of the Test page on a phone show the smaller question. Richard approved them on Dec 30, 2026.
 - The smallest screen is now 320px wide, not 360px. The page checks look for sideways scrolling from there. The private `/dev/components` page stays at 360px. Richard decided this on Dec 30, 2026.
 - How it works says that the test starts with the student's last setup, that the browser remembers which messages they've seen, that a tab remembers their last search, and to close the tab on a shared computer. The feedback sheet says that it sends the section and two random IDs. Richard approved the words on Dec 30, 2026.
 - The spec, content models and page models match what the app does: ages with each figure, Show fewer, the AI table's headings and light colors on paper.
