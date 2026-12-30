@@ -32,11 +32,28 @@
     ]
   },
   {
+    "id": "138275",
+    "name": "Warner University",
+    "website": "https://www.warner.edu/",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Warner_University"
+    ]
+  },
+  {
     "id": "139630",
     "name": "Emmanuel University",
     "website": "https://eu.edu/",
     "sources": [
       "https://eu.edu/admissions/apply-now/"
+    ]
+  },
+  {
+    "id": "141185",
+    "name": "Toccoa Falls College",
+    "website": "https://utf.edu/",
+    "sources": [
+      "https://utf.edu/academics/academic-catalogs/",
+      "https://en.wikipedia.org/wiki/University_of_Toccoa_Falls"
     ]
   },
   {
