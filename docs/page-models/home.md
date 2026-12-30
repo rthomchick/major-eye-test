@@ -69,10 +69,10 @@
 | **No new majors** | All seen | `seenAll`, plus `addField` if a field is off | No |
 | **No fields** | All turned off | `noFields` shows, and Start is off | Yes |
 | **Counselor link** | Link sets rounds, fields or descriptions | “Your test” with the options open, for this visit only. An unusual number, such as 20, joins the rounds buttons. | Yes |
-| **Bad counselor link** | Unknown field, or 1 or 2 rounds | That part is ignored, and the usual setup is used for it. 0 rounds isn’t a mistake: it means “Until done”. | No |
+| **Bad counselor link** | Unknown field, 1 or 2 rounds, or more than 100 | That part is ignored, and the usual setup is used for it. 0 rounds isn’t a mistake: it means “Until done”. | No |
 | **Tester link** | ?t=T07 | Looks the same. The code is saved for feedback. | No |
 | **Feedback link** | /feedback | The feedback sheet is already up, with the tester code from the link filled in | No |
-| **Test canceled** | Cancel test with picks | The `canceled` message | Yes |
+| **Test canceled** | Cancel test with picks | The `canceled` message. A counselor’s setup stays for this visit. | Yes |
 | **All tests deleted** | From My results | The `deleted` message, and first-visit setup | On My results |
 | **Saved data blocked** | Browser setting | `common.storageBlocked` shows, and Start is off | No |
 | **JavaScript off** | Browser setting | `common.needsScripts` shows in place of the setup card | No |

@@ -156,7 +156,8 @@ a.ct-wordmark:focus-visible { outline: 3px solid var(--focus-ring); outline-offs
   display: flex; align-items: center; height: var(--header-height, 68px); box-sizing: border-box; padding: 0 12px;
   font-size: 16px; color: var(--header-fg); text-decoration: none;
 }
-.ct-header__link:hover { font-weight: 700; }
+/* Drawn bolder, not set bold, so the links beside it don't move */
+.ct-header__link:hover { -webkit-text-stroke: .5px currentColor; }
 .ct-header__link[aria-current="page"] { font-weight: 700; box-shadow: inset 0 -3px 0 var(--header-mark); }
 .ct-header__link:focus-visible { outline: 3px solid var(--focus-ring); outline-offset: -3px; }
 .ct-header-wrap { position: relative; }
@@ -346,6 +347,7 @@ a.ct-wordmark:focus-visible { outline: 3px solid var(--focus-ring); outline-offs
   .ct-sheet__status:not(:empty) { flex-basis: 100%; }
   .ct-sheet__actions { margin-left: auto; }
 }
+.ct-sheet__status .ct-state-icon { vertical-align: -3px; margin-right: 6px; }
 .ct-sheet__status--error { color: var(--feedback-error); font-weight: 700; }
 .ct-sheet__status--success { color: var(--feedback-success); font-weight: 700; }
 .ct-sheet__actions { display: flex; align-items: center; }
@@ -634,12 +636,12 @@ a.ct-wordmark:focus-visible { outline: 3px solid var(--focus-ring); outline-offs
 .ct-guidegrid { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 12px; }
 
 /* ---------- Test card and Recent tests ---------- */
-.ct-testcard { width: 232px; height: 100%; box-sizing: border-box; background: var(--testcard-bg); border: 1px solid var(--testcard-border); border-radius: var(--radius-md, 12px); padding: 14px 16px 2px; display: flex; flex-direction: column; font-family: var(--font-body); color: var(--text-primary); }
+.ct-testcard { position: relative; width: 232px; height: 100%; box-sizing: border-box; background: var(--testcard-bg); border: 1px solid var(--testcard-border); border-radius: var(--radius-md, 12px); padding: 14px 16px 2px; display: flex; flex-direction: column; font-family: var(--font-body); color: var(--text-primary); }
 .ct-testcard__top { display: flex; align-items: center; justify-content: space-between; gap: 8px; font-size: .875rem; color: var(--text-muted); }
 .ct-testcard__top b { color: var(--text-primary); }
 .ct-testcard__h { margin: 10px 0 0; font-family: var(--font-display); font-weight: 700; font-size: 1.2rem; line-height: 1.2; min-height: 2.4em; display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden; }
 .ct-testcard__meta { margin: 8px 0; font-size: .875rem; line-height: 1.4; color: var(--text-muted); }
-.ct-testcard__meta a { color: var(--text-primary); text-underline-offset: 3px; }
+.ct-testcard__meta a { position: relative; color: var(--text-primary); text-underline-offset: 3px; }
 .ct-testcard__act { display: flex; align-items: center; margin-top: auto; border-top: 1px solid var(--testcard-rule); }
 .ct-recent__head { display: flex; align-items: baseline; gap: 20px; flex-wrap: wrap; margin: 0 0 8px; }
 .ct-recent__head h2 { font-family: var(--font-body); font-size: 1.25rem; font-weight: 700; margin: 0; }
@@ -660,7 +662,7 @@ a.ct-recent__new, a.ct-textbtn { display: inline-flex; align-items: center; }
 a.ct-recent__new:focus-visible { outline: 3px solid var(--focus-ring); outline-offset: 3px; border-radius: 2px; }
 /* The arrows hang in the page's 50px gutter. Until the window has room beside the column, they tuck in closer so the page never scrolls sideways. */
 @media (max-width: 1320px) { .ct-recent__arrow--prev { left: -46px; } .ct-recent__arrow--next { right: -46px; } }
-@media (max-width: 1180px) { .ct-recent__arrow { display: none; } }
+@media (max-width: 600px) { .ct-recent__arrow { display: none; } }
 
 /* ---------- Explored ---------- */
 .ct-explored__row { display: grid; grid-template-columns: auto 1fr; gap: 14px; align-items: center; }
@@ -689,7 +691,7 @@ button.ct-heat__c { width: 100%; padding: 0; font: inherit; cursor: pointer; scr
 .ct-heat__c--1 { background: var(--heat-1); } .ct-heat__c--2 { background: var(--heat-2); } .ct-heat__c--3 { background: var(--heat-3); }
 /* High contrast: the page and the cards are both white, so every card and filter button without a border gets one. */
 [data-theme="high-contrast"] :is(.ct-startcard, .ct-options, .ct-question, .ct-toc, .ct-stat, .ct-quickfacts__card, .ct-tagcard, .ct-fitlist, .ct-day, .ct-figures, .ct-paths, .ct-aitable, .ct-ready__prof, .ct-schools, .ct-rx, .ct-eyechart, .ct-share, .ct-focus):not(:focus-visible),
-[data-theme="high-contrast"] .ct-prose .ct-prose__card { outline: 1px solid var(--rule-default); outline-offset: -1px; }
+[data-theme="high-contrast"] .ct-prose .ct-prose__card { outline: 2px solid var(--rule-default); outline-offset: -2px; }
 [data-theme="high-contrast"] :is(.ct-toolbtn:not(.is-on, [aria-pressed="true"]), .ct-tagcard li, .ct-seg--quiet) { box-shadow: inset 0 0 0 1px var(--rule-control); }
 [data-theme="high-contrast"] i.ct-heat__c:not(.is-empty) { box-shadow: inset 0 0 0 1px var(--viz-axis); }
 .ct-heat__c--4 { background: var(--heat-4); } .ct-heat__c--5 { background: var(--heat-5); }
@@ -729,7 +731,12 @@ button.ct-heat__c { width: 100%; padding: 0; font: inherit; cursor: pointer; scr
 .ct-cite button { font: inherit; color: var(--cite-fg); background: none; border: 0; padding: 0; cursor: pointer; position: relative; text-decoration: underline; text-underline-offset: 2px; }
 /* The marker stays small, but its tap area is 44 × 44px, centered on it (decided Dec 17). */
 .ct-cite button::before { content: ''; position: absolute; left: 50%; top: 50%; width: 44px; height: 44px; transform: translate(-50%, -50%); }
-.ct-cite button:focus-visible { outline: 3px solid var(--focus-ring); outline-offset: 2px; }
+/* Side by side, two markers' tap areas overlap. Each number, and the space above and below it, belongs to its own marker. */
+.ct-cite button > span { position: relative; z-index: 1; }
+.ct-cite button > span::before { content: ''; position: absolute; left: -1px; right: -1px; top: 50%; height: 44px; transform: translateY(-50%); }
+/* The marker's line has no height, so its ring is drawn around the number instead */
+.ct-cite button:focus-visible { outline: 3px solid transparent; }
+.ct-cite button:focus-visible > span::after { content: ''; position: absolute; left: -3px; right: -3px; top: 50%; height: 1.5em; transform: translateY(-50%); outline: 3px solid var(--focus-ring); border-radius: 2px; pointer-events: none; }
 
 /* ---------- Major banner ---------- */
 .ct-banner { display: grid; grid-template-columns: 1.25fr 1fr; gap: 40px; align-items: center; padding: 44px 0 52px; font-family: var(--font-body); color: var(--text-primary); }
@@ -940,7 +947,7 @@ button.ct-heat__c { width: 100%; padding: 0; font: inherit; cursor: pointer; scr
 
 /* ---------- AI exposure table ---------- */
 .ct-aitable { background: var(--surface-card); border-radius: 14px; padding: 20px 24px 22px; font-family: var(--font-body); }
-.ct-aitable__head, .ct-aitable li { display: grid; grid-template-columns: minmax(0, 1.1fr) 140px minmax(0, 2fr); gap: 14px 20px; }
+.ct-aitable__head, .ct-aitable li { display: grid; grid-template-columns: minmax(0, 1.1fr) 170px minmax(0, 2fr); gap: 14px 20px; }
 .ct-aitable__head { font-size: 14px; font-weight: 700; color: var(--text-muted); padding-bottom: 8px; }
 .ct-aitable__head span:nth-child(2) { text-align: right; }
 .ct-aitable ul { list-style: none; margin: 0; padding: 0; }
@@ -953,8 +960,8 @@ button.ct-heat__c { width: 100%; padding: 0; font: inherit; cursor: pointer; scr
 .ct-meter4 { display: inline-grid; grid-template-columns: repeat(4, 12px); gap: 3px; margin-top: 4px; flex: 0 0 auto; }
 .ct-meter4 i { height: 9px; border-radius: 2px; background: var(--meter4-off); box-shadow: inset 0 0 0 1px var(--meter4-edge); }
 .ct-meter4 i.is-on { background: var(--meter4-on); box-shadow: none; }
-.ct-aitable__pcite { display: none; }
-@media (max-width: 600px) { .ct-aitable { padding: 16px; } .ct-aitable__head { grid-template-columns: minmax(0, 1fr) auto; } .ct-aitable__head span:nth-child(3) { display: none; } .ct-aitable__pcite { display: inline; } .ct-aitable li { grid-template-columns: minmax(0, 1fr) auto; } .ct-aitable__x { grid-column: 1 / -1; } }
+/* From 861 to 1040px the table sits in half a page, so it takes its phone layout there too */
+@media (max-width: 600px), (min-width: 860.02px) and (max-width: 1040px) { .ct-aitable { padding: 16px; } .ct-aitable__head { grid-template-columns: minmax(0, 1fr) auto; } .ct-aitable__head span:nth-child(3) { display: none; } .ct-aitable li { grid-template-columns: minmax(0, 1fr) auto; } .ct-aitable__x { grid-column: 1 / -1; } }
 
 /* ---------- Pathway ---------- */
 .ct-path { list-style: none; margin: 0; padding: 0; position: relative; display: grid; grid-template-columns: repeat(var(--n, 3), minmax(0, 1fr)); font-family: var(--font-body); }
@@ -1293,7 +1300,8 @@ h1.ct-eyechart { margin: 0; }
 .ct-options__scope { margin: 10px 0 0; font-size: .92rem; line-height: 1.45; color: var(--options-scope); }
 .ct-options__note { color: var(--options-note); font-weight: 700; }
 
-.ct-testcard .ct-code .is-toss { color: var(--icode-tossup); }
+/* Small, so it needs a darker gray than the big letter's */
+.ct-testcard .ct-code .is-toss { color: var(--text-muted); font-weight: 400; }
 
 /* ---------- Guide: PageToc, Question, Prose ---------- */
 .ct-toc { background: var(--toc-bg); color: var(--toc-fg); border-radius: var(--radius-lg, 16px); padding: 16px 0 14px; }
@@ -1366,7 +1374,7 @@ a.ct-pickcard__name::after { content: ""; position: absolute; inset: 0; border-r
 .ct-jump__btn { display: flex; align-items: center; justify-content: space-between; gap: 12px; width: 100%; min-height: 54px; padding: 0 16px; font: inherit; font-size: 1.05rem; color: var(--text-primary); background: var(--jump-bg); border: 2px solid var(--jump-border); border-radius: var(--radius-md, 12px); cursor: pointer; text-align: left; }
 .ct-jump__btn:focus-visible { outline: 3px solid var(--focus-ring); outline-offset: 2px; }
 .ct-jump__list { position: absolute; left: 0; right: 0; top: calc(100% + 6px); z-index: 15; background: var(--jump-bg); border: 2px solid var(--jump-border); border-radius: var(--radius-md, 12px); box-shadow: var(--shadow-raised); padding: 6px; }
-.ct-jump__list [role=option] { display: flex; align-items: center; justify-content: space-between; gap: 12px; min-height: 44px; padding: 0 12px; border-radius: 8px; font-size: 1.05rem; color: var(--text-primary); cursor: pointer; }
+.ct-jump__list [role=option] { scroll-margin-block: 130px 84px; display: flex; align-items: center; justify-content: space-between; gap: 12px; min-height: 44px; padding: 0 12px; border-radius: 8px; font-size: 1.05rem; color: var(--text-primary); cursor: pointer; }
 .ct-jump__list [role=option].is-hi { background: var(--jump-hi-bg); font-weight: 700; }
 .ct-jump__n { color: var(--jump-count); font-size: .96rem; font-weight: 400; }
 @media (max-width: 600px) {
@@ -1898,7 +1906,8 @@ a.ct-pickcard__name::after { content: ""; position: absolute; inset: 0; border-r
 @media screen and (min-width: 800px) and (max-width: 859.98px) { .ct-focus { flex-direction: column; align-items: flex-start; } }
 
 /* 2. Text at 200% */
-.ct-fbbar__in { flex-wrap: wrap; row-gap: 4px; padding-block: 8px; }
+.ct-fbbar__in { row-gap: 4px; padding-block: 8px; }
+@media (max-width: 300px) { .ct-fbbar__in { flex-wrap: wrap; } }
 @media (max-width: 300px) {
   .ct-header--auto .ct-wordmark { white-space: normal; }
   .ct-day li { grid-template-columns: minmax(0, 1fr); row-gap: 2px; }
@@ -2036,3 +2045,39 @@ a.ct-pickcard__name::after { content: ""; position: absolute; inset: 0; border-r
 /* 10. Locked questions in high contrast: dashed edges, and gray text boxes */
 [data-theme="high-contrast"] :is(.ct-chip, .ct-rating__steps button, .ct-input):disabled { border-style: dashed; border-color: var(--rule-control); }
 [data-theme="high-contrast"] .ct-input:disabled { background: var(--button-disabled-bg); }
+
+/* 10. Every link and control has the focus ring. A part's own rule still wins. */
+:where(a, button, input, select, textarea, summary):focus-visible { outline: 3px solid var(--focus-ring); outline-offset: 2px; }
+[data-theme="high-contrast"] :focus-visible { outline-width: 4px; }
+[data-theme="high-contrast"] .ct-cite button:focus-visible > span::after { outline-width: 4px; }
+.ct-testcard__meta a::after { content: ''; position: absolute; left: 0; right: 0; top: 50%; height: var(--tap-min, 44px); transform: translateY(-50%); }
+
+/* 11. Small tablets, 601 to 860px */
+@media (min-width: 600.02px) and (max-width: 799.98px) {
+  .ct-header--auto .ct-header__in { padding: 0 40px 0 var(--gutter, 50px); }
+  .ct-header-wrap--auto .ct-header__row { padding-inline: var(--gutter, 50px); }
+}
+@media (min-width: 600.02px) and (max-width: 860px) {
+  .ct-banner--auto { grid-template-columns: minmax(0, 1.4fr) minmax(0, 1fr); gap: 28px; }
+  .ct-banner--auto .ct-banner__stats { gap: 8px; }
+  .ct-banner--auto .ct-stat { padding: 12px 10px; }
+  .ct-banner--auto .ct-stat span { font-size: 14px; }
+  .ct-banner--auto .ct-stat b { font-size: 24px; }
+}
+/* Less housing, more lens, so the longest names fit with a streak badge */
+@media (min-width: 600.02px) and (max-width: 680px) { .ct-phoropter--auto { gap: 40px; padding: 18px; } }
+@media (min-width: 600.02px) and (max-width: 640px) { .ct-path__starts { top: 9px; left: 36px; line-height: 1.1; } }
+
+/* 12. Narrow phones */
+@media (max-width: 370px) { .ct-schools__grp:first-child .ct-toolbtn b { white-space: normal; } }
+@media (max-width: 340px) {
+  .ct-icode__letters { grid-template-columns: minmax(0, 1fr); grid-template-rows: none; row-gap: 16px; }
+  .ct-icode__item { grid-row: auto; grid-template-rows: none; }
+}
+@media (max-width: 300px) {
+  .ct-header--auto .ct-wordmark { font-size: 16px; line-height: 1.05; letter-spacing: .02em; }
+  .ct-header--auto .ct-wordmark__small { letter-spacing: 0; }
+}
+
+/* 13. Paper in high contrast: the results card has no edge, so none runs through its words */
+@media print { [data-theme="high-contrast"] .ct-rx { outline: 0 !important; } }

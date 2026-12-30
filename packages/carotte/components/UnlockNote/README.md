@@ -10,7 +10,7 @@ UnlockPanel is the band on My results before this, counting down to it.
 
 ## Motion
 
-The note is there when the page opens. Once the Rx summary's glints have started (2 × duration-sparkle), the glint beside the heading turns into place, and the button gets the Test complete ring, which swells out twice, and gold glints, once (`celebrate`, on by default). The marquee moments in Motion explain why. Nothing moves under reduced motion or in print, and the note isn't printed.
+The note is there when the page opens. Once the Rx summary's glints have started (2 × duration-sparkle), the glint beside the heading turns into place, and the button gets a gold ring, which swells out twice, and gold glints, once (`celebrate`, on by default). The marquee moments in Motion explain why. Nothing moves under reduced motion or in print, and the note isn't printed.
 
 ## Props
 

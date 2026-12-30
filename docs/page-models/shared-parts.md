@@ -75,7 +75,7 @@ The menu, breadcrumb, feedback bar and feedback button labels already exist. Pag
 
 ## 6. Phones
 
-- The header is one row with the site title and Menu.
+- The header is one row with the site title and Menu. With text at 200%, the whole site title still fits on phones down to 360px wide.
 - The breadcrumb drops the field and can cut the major’s name short.
 - The feedback bar says “Help us improve.”
 - The sheet covers 82% of the screen instead of 78%.

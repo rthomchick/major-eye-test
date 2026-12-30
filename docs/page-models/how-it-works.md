@@ -50,13 +50,13 @@ This is the app’s one data statement. It replaces the section’s current text
 > **The details**
 
 - With your answers, we save the date and time, the page you were on, the guide and section you were reading, your type of device, your interest code, how many tests you’ve taken, random IDs for your note and this browser, and your tester code, if you have one.
-- Your browser also keeps your test setup, your high school or community college choice, a random ID and your tester code, if you have one.
+- Your browser also keeps your test setup, your high school or community college choice, a random ID, which messages you’ve seen, and your tester code, if you have one. This tab also remembers your last search on Browse majors.
 - If your feedback can’t send, it waits in your browser and sends the next time you open Major Eye Test.
 - When you send feedback, our server remembers your IP address for up to an hour, to limit repeat messages. We never save it with your feedback.
 - The services that run the app store feedback for us. Like most websites, ours also keeps a log of visits, with IP addresses, for 90 days. If you used a tester link, the log may include your tester code.
 - Some guides have a video from another website. If you play it, that site may use cookies or collect information about your visit.
 - “Near me” in Where to apply uses your location to sort colleges by distance. Your location stays on your device.
-- Using a shared or school computer? Use **Delete all my tests** on My results when you’re done. It keeps only your high school or community college choice. Clearing your browser data erases everything.
+- Using a shared or school computer? Use **Delete all my tests** on My results when you’re done, then close the tab. It keeps only your high school or community college choice. Clearing your browser data erases everything.
 - Switching devices starts you fresh, because your history stays in this browser.
 
 The short version, for anywhere a single line is needed, is “No sign-ups, no cookies.”
@@ -83,6 +83,13 @@ It goes right after “How does a test choose its majors?”
 > If your third letter says **toss-up**, it was close. One more pick for the next type would have caught it.
 >
 > A letter marked **Stable** on My results was in your code in at least 75% of your tests.
+
+### Two section changes
+
+| Section | New text |
+| --- | --- |
+| Take the test, first paragraph | Press **Start the test** to begin. Your first test uses 25 rounds across all majors. After that, it starts with your last setup. Select **Adjust** first if you want to change things. |
+| My results, second paragraph | Take more tests to see which interests hold steady. Use **Delete all my tests**, at the bottom of the page, to start fresh. |
 
 ## 4. App text
 

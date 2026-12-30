@@ -4,7 +4,7 @@ Jump to a field: a select-style button that opens a list of the fields with thei
 
 ## Use
 
-Beside the search box on Browse majors, desktop only; phones open a field by tapping its heading. Choosing a field scrolls the page to it and opens it in full. While a search is on, list only the fields that have matches, with their match counts, so nobody jumps to an empty field. Arrow keys move through the list, Enter chooses, Esc closes; a click outside closes it too.
+Beside the search box on Browse majors, desktop only; phones open a field by tapping its heading. Choosing a field scrolls the page to it and opens it in full. While a search is on, list only the fields that have matches, with their match counts, so nobody jumps to an empty field. Arrow keys move through the list, Enter chooses, Esc closes; a click outside, or Tab, closes it too. The option the keys are on always scrolls into view.
 
 ## Props
 

@@ -56,7 +56,7 @@ function LensFace({ side, name, field, description, kept, showDescription, layou
   );
 }
 export function Lens({ side = 'A', name, field, description, kept = false, showDescription = true, layout, retiring = false, retiredPop, onPick, className }) {
-  const label = `${side}: ${name}.${showDescription && description ? ` ${description}` : field ? ` ${field}.` : ''}${kept ? ` ${keptWords(kept, false)}.` : ''}`;
+  const label = `${side}: ${name}.${showDescription && description ? ` ${String(description).replace(/[.!?]$/, '')}.` : field ? ` ${field}.` : ''}${kept ? ` ${keptWords(kept, false)}.` : ''}`;
   const n = typeof kept === 'number' ? kept : kept ? 1 : 0;
   // A name over 28 characters usually runs to three lines; the description then gets two.
   const long = typeof name === 'string' && name.length > 28;

@@ -33,7 +33,7 @@ export function PickTestCard({ number, date, headline, href = '#', onView, class
 export function FieldGroup({ id, title, countLabel, majors = [], fold, moreLabel, onMore, layout, open = false, onToggle, className }) {
   const auto = isAuto(layout), phone = layout === 'phone';
   const folds = auto && fold != null && majors.length > fold;
-  const name = <>{title}{countLabel ? <small>{countLabel}</small> : null}</>;
+  const name = <>{title}{countLabel ? <><span className="ct-sr">{', '}</span><small>{countLabel}</small></> : null}</>;
   const list = (
     <div className="ct-fieldgroup__list">
       {majors.map((m, i) => (
@@ -77,8 +77,16 @@ export function JumpMenu({ label = 'Jump to a field', placeholder = 'Choose a fi
     document.addEventListener('pointerdown', off);
     return () => document.removeEventListener('pointerdown', off);
   }, [open]);
+  // The keyboard's choice stays on the screen. A pointer only marks what's already there.
+  const byKey = useRef(false);
+  useEffect(() => {
+    if (!open || hi < 0 || !byKey.current) return;
+    const el = document.getElementById(`${lid}-${hi}`);
+    if (el) el.scrollIntoView({ block: 'nearest' });
+  }, [open, hi]);
   const choose = (o) => { setOpen(false); if (onSelect) onSelect(o.value); };
   const onKey = (e) => {
+    byKey.current = true;
     if (e.key === 'ArrowDown' || e.key === 'ArrowUp') {
       e.preventDefault();
       if (!open) { setOpen(true); return; }
@@ -94,14 +102,14 @@ export function JumpMenu({ label = 'Jump to a field', placeholder = 'Choose a fi
       <span className="ct-label" id={`${bid}-l`}>{label}</span>
       <button type="button" className="ct-jump__btn" id={bid} role="combobox" aria-haspopup="listbox" aria-expanded={open} aria-controls={lid}
         aria-labelledby={`${bid}-l`} aria-activedescendant={open && hi >= 0 ? `${lid}-${hi}` : undefined}
-        onClick={() => setOpen(!open)} onKeyDown={onKey}>
+        onClick={() => setOpen(!open)} onKeyDown={onKey} onBlur={() => { if (open) setOpen(false); }}>
         <span>{placeholder}</span><Icon name={open ? 'chevron-up' : 'chevron-down'} size={18} />
       </button>
       {open ? (
         <div className="ct-jump__list" role="listbox" id={lid} aria-label={label}>
           {options.map((o, i) => (
             <div key={o.value} id={`${lid}-${i}`} role="option" aria-selected={i === hi} className={cx(i === hi && 'is-hi')}
-              onMouseEnter={() => setHi(i)} onMouseDown={(e) => e.preventDefault()} onClick={() => choose(o)}>
+              onMouseEnter={() => { byKey.current = false; setHi(i); }} onMouseDown={(e) => e.preventDefault()} onClick={() => choose(o)}>
               <span>{o.label}</span>{o.count != null ? <span className="ct-jump__n">{o.count}</span> : null}
             </div>
           ))}

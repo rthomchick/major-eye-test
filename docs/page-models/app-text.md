@@ -109,7 +109,7 @@ Answers with no entry of their own reuse one above: My results, Who it fits, Car
 | **feedback.testerCodeExample** | Like T07 | Code box is empty |  |
 | **feedback.testerCodeError** | Tester codes can only use letters, numbers, hyphens and underscores. | Wrong character in the code |  |
 | **feedback.privacy** | We don’t collect your name or email. Please don’t add anything personal. | Always |  |
-| **feedback.alsoSent** | With your answers, we send the page you’re on, your device type, how many tests you’ve taken, your interest code and a random ID. | Always | New |
+| **feedback.alsoSent** | With your answers, we send the page and section you’re on, your device type, how many tests you’ve taken, your interest code, and random IDs for your note and this browser. | Always | New |
 | **feedback.use** | We use your answers only to make Major Eye Test better, and we delete them within 3 months. | Always | New |
 | **feedback.dataLink** | Your data | Always, a link to the data statement | New |
 | **feedback.sentTitle** | Thanks for the feedback! | Sent |  |
@@ -146,6 +146,8 @@ Answers with no entry of their own reuse one above: My results, Who it fits, Car
 | **results.talkClasses** | Which classes make time disappear for you, and which do you watch the clock in? | Talk it over |  |
 | **results.handout** | Bring this to a counselor, teacher or family member | Counselor band |  |
 | **results.printFoot** | From Major Eye Test: {address} | Printed pages only | New |
+| **testCard.tossUp** | ({letter} is a toss-up) | Screen readers only, on a test card with a toss-up letter | New |
+| **guideCard.label** | Read the {major} guide | Screen readers only, on a finished guide’s card | New |
 | **recent.title** | Recent picks | My results, Browse majors |  |
 | **recent.times** | {number}× | My results, Browse majors |  |
 | **recent.beatIn** | Beat {number} majors in a row in Test {test}, {date}. | My results, Browse majors |  |

@@ -92,7 +92,7 @@ Anything a person must find to use (an input, a checkbox, an unselected chip) is
 | Default | `action-primary` fill, `on-action-primary` label | `action-secondary` fill, `on-action-secondary` label, 2px `rule-strong` border |
 | Hover | `action-primary-hover` | `action-secondary-hover` |
 | Pressed | `action-primary-pressed` | `surface-selected` |
-| Focus | 3px `focus-ring`, 3px offset | 3px `focus-ring`, 3px offset |
+| Focus | 3px `focus-ring`, 3px offset (4px in high contrast) | 3px `focus-ring`, 3px offset (4px in high contrast) |
 | Disabled | `action-primary-disabled` fill, `on-action-disabled` label | `rule-default` border, `on-action-disabled` label |
 | Selected (chips, scale steps, segments) | `chip-selected-bg` fill (`action-primary`), `chip-selected-fg` label | not used |
 

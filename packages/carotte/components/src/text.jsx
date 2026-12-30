@@ -110,6 +110,8 @@ export const TEXT = {
   'testCard.latest': 'Latest',
   'testCard.pickedMost': 'Picked most:',
   'testCard.code': 'Interest code',
+  'testCard.tossUp': '({letter} is a toss-up)',
+  'guideCard.label': 'Read the {major} guide',
   'common.takeAnother': 'Take another test',
   'history.newer': 'Newer tests',
   'history.older': 'Older tests',

@@ -24,7 +24,7 @@
       "title": "Take the test",
       "text": [
         {
-          "paragraph": "Press **Start the test** to begin with the defaults: 25 rounds across all majors. Select **Adjust** first if you want to change things."
+          "paragraph": "Press **Start the test** to begin. Your first test uses 25 rounds across all majors. After that, it starts with your last setup. Select **Adjust** first if you want to change things."
         },
         {
           "paragraph": "Each round shows two majors. Pick the one that looks more interesting *to you*, even if you’re not sure what it involves. Go with your gut; there are no wrong answers."
@@ -81,7 +81,7 @@
           "paragraph": "Once you’ve finished a test, **My results** appears at the top of every page. It keeps your test history, and after three or more tests it combines them, laid out like your Test result."
         },
         {
-          "paragraph": "Take more tests to see which interests hold steady. Use **Delete all my tests**, at the bottom of the page, to start completely fresh."
+          "paragraph": "Take more tests to see which interests hold steady. Use **Delete all my tests**, at the bottom of the page, to start fresh."
         }
       ],
       "order": 4,
@@ -133,13 +133,13 @@
         {
           "bullets": [
             "With your answers, we save the date and time, the page you were on, the guide and section you were reading, your type of device, your interest code, how many tests you’ve taken, random IDs for your note and this browser, and your tester code, if you have one.",
-            "Your browser also keeps your test setup, your high school or community college choice, a random ID and your tester code, if you have one.",
+            "Your browser also keeps your test setup, your high school or community college choice, a random ID, which messages you’ve seen, and your tester code, if you have one. This tab also remembers your last search on Browse majors.",
             "If your feedback can’t send, it waits in your browser and sends the next time you open Major Eye Test.",
             "When you send feedback, our server remembers your IP address for up to an hour, to limit repeat messages. We never save it with your feedback.",
             "The services that run the app store feedback for us. Like most websites, ours also keeps a log of visits, with IP addresses, for 90 days. If you used a tester link, the log may include your tester code.",
             "Some guides have a video from another website. If you play it, that site may use cookies or collect information about your visit.",
             "“Near me” in Where to apply uses your location to sort colleges by distance. Your location stays on your device.",
-            "Using a shared or school computer? Use **Delete all my tests** on My results when you’re done. It keeps only your high school or community college choice. Clearing your browser data erases everything.",
+            "Using a shared or school computer? Use **Delete all my tests** on My results when you’re done, then close the tab. It keeps only your high school or community college choice. Clearing your browser data erases everything.",
             "Switching devices starts you fresh, because your history stays in this browser."
           ]
         }

@@ -119,7 +119,8 @@ Figure cards show the percent, such as 72%. Sentences use the amount words.
 | **figureJobs** | of recent {group} graduates have a job that needs a college degree | Figure exists | Changed |
 | **figureDegree** | of adults with a degree in {group} also have a graduate degree | Figure exists | Changed |
 | **figureNote** | Pay covers working graduates who received federal student aid. It’s what they earned, not what you’ll earn. | Pay figure exists | Changed |
-| **agesNote** | Recent graduates are ages {recent}. Adults are ages {adults}. | Those figures exist | New |
+| **agesRecent** | Recent graduates are ages {recent}. | The figure for jobs that need a college degree exists | New |
+| **agesAdults** | Adults are ages {adults}. | The figure for graduate degrees exists | New |
 
 ### Careers: career paths
 
@@ -329,7 +330,7 @@ All links open in the same tab. Header, breadcrumb and feedback links are on pag
 | High school, Community college | Switches the route in place |
 | College name | The college’s website. Plain text if it’s closed or has no website. |
 | Near me, Sort by, State, More filters | Update the list and map in place |
-| Show all, Show fewer | Opens or closes the full list |
+| Show all, Show fewer | Opens or closes the full list. Show fewer scrolls back to the end of the short list. |
 | Usually offered within | That major’s page |
 | Center the map here, Reset | Redraws the map in place |
 | Read the guide, See this major | The selected major’s page |

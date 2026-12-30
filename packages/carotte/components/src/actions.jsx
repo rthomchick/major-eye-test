@@ -101,11 +101,14 @@ export function TextField({ label, hint, error, multiline = false, strong = fals
   );
 }
 
+// The × that goes with every red error message.
+export const ErrorMark = () => <svg className="ct-state-icon" width="18" height="18" viewBox="0 0 20 20" aria-hidden="true"><circle cx="10" cy="10" r="9" fill="currentColor" /><path d="M6.6 6.6l6.8 6.8M13.4 6.6l-6.8 6.8" stroke="var(--surface-card)" strokeWidth="2" strokeLinecap="round" /></svg>;
+
 // Used by TextField and exported as FieldError from feedback.jsx.
 export function FieldErrorText({ id, children }) {
   return (
     <p className="ct-fielderror" id={id}>
-      <svg className="ct-state-icon" width="18" height="18" viewBox="0 0 20 20" aria-hidden="true"><circle cx="10" cy="10" r="9" fill="currentColor" /><path d="M6.6 6.6l6.8 6.8M13.4 6.6l-6.8 6.8" stroke="var(--surface-card)" strokeWidth="2" strokeLinecap="round" /></svg>
+      <ErrorMark />
       <span>{children}</span>
     </p>
   );

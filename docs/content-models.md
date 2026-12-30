@@ -536,7 +536,7 @@ Figures for a group of related majors, because these sources rarely cover one ma
 | A college that has closed | “No longer open”, with no link. It still counts, because it awarded those degrees. |
 | No colleges reported | A short message, with no list or map |
 | One outcome figure | That figure and any sentence about it are hidden |
-| Every outcome figure | Both Careers parts are hidden |
+| Every outcome figure | Career outlook keeps its heading and goes straight to Common career paths. “Will I get hired when I graduate?” is hidden. |
 
 ## Audience and ownership
 

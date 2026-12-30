@@ -5,7 +5,7 @@ import { say, fill } from './text.jsx';
 
 /** A numbered source marker, [5], that jumps to the source list. */
 export function Cite({ n, onClick, className }) {
-  return <sup className={cx('ct-cite', className)}><button type="button" aria-label={say('cite.source', { number: n })} onClick={() => onClick && onClick(n)}>[{n}]</button></sup>;
+  return <sup className={cx('ct-cite', className)}><button type="button" aria-label={say('cite.source', { number: n })} onClick={() => onClick && onClick(n)}><span>[{n}]</span></button></sup>;
 }
 
 // “Photo: Name on Unsplash”, with a link on the name (the photographer's page) and on “Unsplash” (the photo's page).
@@ -317,11 +317,11 @@ export function CareerPaths({ paths = [], selected: selProp, onSelect, onCite, c
 const aiLevel = (n) => (n >= 1 && n <= 4 ? say(`ai.level${n}`) : '');
 /** Will AI take my job: each career’s growth and how much of its work AI can do, as four squares and words.
  * A job with no `level` shows `notRated`, the page's text for it, and no squares. */
-export function AIExposureTable({ rows = [], year, cite, onCite, notRated = 'Not rated', className }) {
+export function AIExposureTable({ rows = [], year, cite, growthCite, onCite, notRated = 'Not rated', className }) {
   const draw = useDrawIn();
   return (
     <div className={cx('ct-aitable', className)} ref={draw}>
-      <div className="ct-aitable__head"><span>{say('ai.career')}</span><span>{say(year ? 'ai.growth' : 'ai.growthNoYear', { year })}{cite ? <Cite n={cite} onClick={onCite} className="ct-aitable__pcite" /> : null}</span><span>{say('ai.exposure')}{cite ? <Cite n={cite} onClick={onCite} /> : null}</span></div>
+      <div className="ct-aitable__head"><span>{say('ai.career')}</span><span>{say(year ? 'ai.growth' : 'ai.growthNoYear', { year })}{growthCite ? <Cite n={growthCite} onClick={onCite} /> : null}</span><span>{say('ai.exposure')}{cite ? <Cite n={cite} onClick={onCite} /> : null}</span></div>
       <ul>
         {rows.map((r, n) => (
           <li key={r.career} style={{ '--i': n }}>

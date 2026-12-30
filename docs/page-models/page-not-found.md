@@ -43,7 +43,7 @@ None of its own.
 
 ## 6. Phones
 
-The same, with smaller type. The heading wraps to two lines.
+The same, with smaller type. The heading fits on one line.
 
 ## 7. Links and buttons
 
