@@ -88,6 +88,12 @@
 .major-apply .ct-schools { margin-top: var(--space-16); --map-top: calc(var(--hdr) + var(--crumb) + var(--menu) + var(--space-16)); }
 .major-apply .major-failed { margin-bottom: var(--space-12); }
 .major-near { margin-top: var(--space-8); }
+/* The country loads as the list comes near. Printed before that, the map would be dots and numbers on nothing. */
+@media print {
+  .major-no-country .ct-schools__map { display: none; }
+  .major-no-country .ct-schools__body { grid-template-columns: minmax(0, 1fr); }
+  .major-no-country .ct-schools__col { border: 0; }
+}
 .major-within { margin: var(--space-8) 0 0; padding: 0; list-style: none; }
 .major-within a { display: inline-flex; align-items: center; min-height: var(--tap-min); }
 

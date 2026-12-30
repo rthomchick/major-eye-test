@@ -59,6 +59,25 @@ check('On a tablet, nothing in a result sticks out of its card', '/my-results/te
   }
 }, { tests: history(12) }); // prettier-ignore
 
+for (const [what, address, tests] of [['one test', '/my-results/test-1', 1], ['twelve tests', '/my-results/test-12', 12]] as const)
+  check(`Test result, ${what}: up to 600px wide, the details sit under the title and the guide cards are a list, and from 601px they don’t`, address, async (tab) => {
+    await tab.locator('.ct-rx').waitFor();
+    await tab.evaluate(() => document.fonts.ready.then(() => undefined));
+    for (const width of [360, 390, 440, 479, 480, 520, 600, 601]) {
+      await tab.setViewportSize({ width, height: 900 });
+      await frames(tab);
+      const at = await tab.evaluate(() => {
+        const box = (s: string) => document.querySelector(s)!.getBoundingClientRect();
+        const cards = [...document.querySelectorAll('.ct-guidecard')].map((e) => e.getBoundingClientRect().left);
+        return { under: box('.ct-rx__meta').top >= box('.ct-rx__title').bottom - 1, left: Math.abs(box('.ct-rx__meta').left - box('.ct-rx__title').left) < 2, cards: cards.length, columns: new Set(cards).size };
+      });
+      must(at.cards > 1, `It has ${at.cards} guide cards, so this check isn’t looking at anything`);
+      const phone = width <= 600;
+      must((at.under && at.left) === phone, `At ${width}px wide, the details ${phone ? 'aren’t under' : 'are under'} the title`);
+      must((at.columns === 1) === phone, `At ${width}px wide, the guide cards are in ${at.columns} ${at.columns === 1 ? 'column' : 'columns'}`);
+    }
+  }, { tests: history(tests) }); // prettier-ignore
+
 // ---------- Nothing wrong flashes up ----------
 type Look = { shows: string; title: string; marked: string };
 /** From before the first paint, notes what can be seen in the page after every single change to it, and in every frame */

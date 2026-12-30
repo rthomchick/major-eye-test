@@ -26,7 +26,7 @@ const { rounds, fields: chosen, showDescriptions } = student().settings(); // no
     <slot name="head" />
     <script is:inline>
       // A counselor's link opens the options, which moves everything under them. So the setup waits, unseen, until it's right.
-      if (/[?&](rounds|areas|desc)=/.test(location.search)) document.documentElement.dataset.setup = 'waiting';
+      if (/[?#&](rounds|areas|desc)=/.test(location.search + location.hash)) document.documentElement.dataset.setup = 'waiting';
     </script>
   </Fragment>
   <main class="ct-page home">

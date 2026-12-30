@@ -55,9 +55,10 @@ Other pages rely on these. If one has to change, stop and tell Richard, so it's 
 - Saved settings, such as the route, go through `student().saveSettings()`.
 - If a part reads saved settings when it starts and a press can change them, read them in a layout effect, as `src/home/Setup.tsx` does. On a slow phone, a plain effect runs after the first press and undoes it.
 - To open Home with a message, use `homeWith('canceled')` or `homeWith('deleted')`, from `src/home/message.ts`.
-- A counselor's setup reaches the Test page after the `#` in its address, and it's never saved. Read it with `readLink()` from `src/setup-link.ts`. Without one, the setup is in the saved settings.
+- A counselor's setup reaches the Test page after the `#` in its address, and it's never saved. Read it with `readLink()` from `src/setup-link.ts`. Without one, the setup is in the saved settings. Cancel test hands it back to Home the same way, with `homeWith()` from `src/home/message.ts`.
 - **Pausing the test:** the feedback sheet calls `const resume = pauseTest()` from `src/test/pause.ts` when it opens, and `resume()` when it closes. The test's keys and pick clock stop in between. On any other page it does nothing.
 - **Test result:** a finished test opens `/my-results/test-<number>`. The page is empty until the browser has looked for that test, then `src/results/TestResult.tsx` shows the result or Page not found. Don't put anything on it before that, or it can flash. `src/results/view.ts` works out the words for Test result and My results. To check a result against the scoring module, use `showsTheScores()` from `scripts/read-result.ts`. For a test no history has, add `plays` to its state in `src/dev/states/results.ts`. For a new page, add its address to `src/addresses.ts`, so capital letters still find it.
+- **Wrong addresses:** `src/right-address.ts` sees each request before Astro's own server does. It puts extra slashes right and makes a stray % Page not found. `src/addresses.ts` decides which page an address means. This runs only in a built site, not with `npm run dev`.
 - Nothing about the student leaves the browser. If a page would store or send anything new, stop and ask Richard.
 
 ## Feedback
@@ -156,6 +157,6 @@ State pages keep made-up tests in memory only, and exist only on the sample site
 | How each state looks, in three themes | `scripts/take-screenshots.ts`, by itself | Open `screenshots/index.html` |
 
 - The last five open the finished sample site, so run `npm run build:samples` first.
-- "Automatic test" states go in the first or second row.
+- "Automatic test" states go in the first or second row. If one has no page to open, name its test under `testedOnly` in `src/dev/built-states.js`, and `/dev/states` says "Automatic test only".
 - "First screenshots" states wait for Richard. Save one in `approved-screenshots/` only after he approves it.
 - `npm run check` runs everything. Show Richard its output, and each changed state beside its picture.

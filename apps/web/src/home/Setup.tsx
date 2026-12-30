@@ -38,7 +38,8 @@ export default function Setup({ fields, usual, messageStays }: Props) {
   useBeforePresses(() => {
     const saved = student();
     const { rounds, fields: chosen, showDescriptions } = saved.settings();
-    const asked = readLink(location.search, fields.map((f) => f.id));
+    const ids = fields.map((f) => f.id);
+    const asked = readLink(location.search, ids) ?? readLink(location.hash, ids); // a canceled test leaves its counselor's setup after the “#”
     setSetup({ rounds, fields: chosen, showDescriptions, ...asked });
     setLink(asked);
     setOpen(Boolean(asked));

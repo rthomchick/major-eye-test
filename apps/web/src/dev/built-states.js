@@ -17,6 +17,16 @@ const nav = (images) => Object.fromEntries(Object.entries(images).map(([image, n
 const crumbs = ['microbiology', 'geology', 'horticulture', 'music-education', 'studio-art', 'industrial-and-systems-engineering'];
 const menus = ['what-its-like', 'who-it-fits', 'careers', 'get-ready'];
 
+// States that only an automatic test can show, each with its test's file and name. /dev/states says “Automatic test only” for these.
+export const testedOnly = {
+  // Every major is in the test now, so each of these tests switches one off
+  'Test result': { 'Switched-off major': ['tests/results.mjs', 'a major that was switched off since still shows, with its link'] },
+  Major: {
+    'Switched-off major': ['tests/major.mjs', 'a switched-off major keeps its whole page'],
+    'Toss-up third letter': ['scripts/behavior/major.ts', 'Toss-up third letter'],
+  },
+};
+
 export default {
   'Shared parts': {
     'No tests': nav({ 'header-no-tests-yet': 'no-tests', 'header-menu-open-no-tests-yet': 'no-tests-menu' }),
@@ -174,6 +184,7 @@ export default {
   Major: {
     'No test yet': major('no-test'),
     'One or two tests': major('one-test'),
+    'Three or more tests': major('three-tests'),
     'With a video': major('video'),
     'No video': { 'major/no-video-for-this-major': major('no-video'), 'major/top-of-the-page': major('top') },
     'No quote or photo for the major': { 'major/top-of-the-page': major('no-quote-or-photo'), 'major/no-video-for-this-major': major('no-quote') },

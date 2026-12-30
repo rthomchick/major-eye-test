@@ -65,8 +65,32 @@ check('Capital letters or an extra slash: the right page opens, without looping'
   }
   must((await follow(site, '/my-results/TEST-3?a=B')).at === '/my-results/test-3?a=B', 'What comes after the question mark is lost');
 });
+check('Extra slashes in the middle: the address is put right, and a saved test opens', '/', async (tab, { site }) => {
+  const right: [string, string][] = [['/my-results//test-3', '/my-results/test-3'], ['//my-results///test-3//', '/my-results/test-3'], ['/My-Results//Test-3?a=B', '/my-results/test-3?a=B'], ['/majors//geology', '/majors/geology'], ['/majors//geology/', '/majors/geology'], ['//majors', '/majors'], ['/how-it-works//', '/how-it-works']]; // prettier-ignore
+  for (const [path, want] of right) {
+    const { code, at } = await follow(site, path);
+    must(code === 200 && at === want, `${path} answers ${code} at ${at}, not ${want}`);
+  }
+  await tab.goto(`${site}/my-results//test-3`, { waitUntil: 'networkidle' });
+  must((await text(tab, 'h1')) !== say('title'), 'A saved test’s address with an extra slash opens Page not found');
+  must(new URL(tab.url()).pathname === '/my-results/test-3', `The address is still ${tab.url()}`);
+}, { tests: history(12) }); // prettier-ignore
+check('A stray % in an address: Page not found, with its code, and the right page if only what’s after the ? is wrong', '/', async (tab, { site }) => {
+  for (const path of ['/majors/geology%', '/100%', '/%', '/%%', '/%zz', '/%E0%A4%A', '/%FF', '/my-results/test-1%', '/majors/%/geology', '/100%?a=50%']) {
+    const { code, page } = await follow(site, path);
+    must(code === 404 && page.includes(`<title>${J('data/pages/not-found.json').tabTitle}</title>`), `${path} answers ${code}: ${page.slice(0, 40)}`);
+  }
+  for (const path of ['/majors?a=100%', '/my-results/test-3?a=%FF']) must((await follow(site, path)).code === 200, `${path} doesn’t open`);
+  const errors: string[] = [];
+  tab.on('pageerror', (e) => errors.push(e.message));
+  await tab.goto(`${site}/majors/geology%`, { waitUntil: 'networkidle' });
+  must((await text(tab, 'h1')) === say('title') && new URL(tab.url()).pathname === '/majors/geology%', `It shows “${await text(tab, 'h1')}” at ${tab.url()}`);
+  must(!errors.length, `The page has an error: ${errors[0]}`);
+  await tab.getByRole('link', { name: say('home') }).click();
+  await tab.waitForURL((u) => u.pathname === '/');
+}); // prettier-ignore
 check('No address ever goes to another site', '/', async (_, { site }) => {
-  for (const path of ['//evil.example', '//evil.example/', '//evil.example/Test/', '//EVIL.example/majors/geology/', '/\\evil.example/', '/\\/evil.example/Test/', '/%2Fevil.example/', '/%5Cevil.example/Test/', '///evil.example/', '/https://evil.example/', '/Majors//evil.example/', '/.//evil.example/', '/test/..//evil.example/'])
+  for (const path of ['//evil.example', '//evil.example/', '//evil.example/Test/', '//EVIL.example/majors/geology/', '/\\evil.example/', '/\\/evil.example/Test/', '/%2Fevil.example/', '/%5Cevil.example/Test/', '///evil.example/', '/https://evil.example/', '/Majors//evil.example/', '/.//evil.example/', '/test/..//evil.example/', '//evil.example//majors', '//evil.example%', '/\\evil.example%//'])
     must((await follow(site, path)).code === 404, `${path} opened something`);
 }); // prettier-ignore
 // A Mac opens /Majors/Geology by itself, because it doesn't tell capital letters apart in file names. The live server does, and asks this.

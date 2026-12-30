@@ -92,9 +92,19 @@ What changed in Major Eye Test, newest first.
 - In high contrast, locked feedback questions have dashed edges, and locked text boxes are gray. (Carotte)
 - `docs/` now covers the list of corrected college websites, everything that “Delete all my tests” deletes, and the date on My results when every test was on one day.
 - “Your data” on How it works now covers everything the app keeps or sends: what goes with feedback, what stays in the browser, how long the server remembers an IP address, and what “Delete all my tests” leaves. Richard approved the words on Dec 29, 2026.
+- The approved pictures of “An outcome figure is missing” and “College list failed” now show the age note and the outline on Try again, on desktop and phone. Richard approved them on Dec 30, 2026.
 
 ### Fixed
 
+- If the college list can't load after “Show all”, the message and Try again come into view, screen readers read the message, and the keyboard is on Try again. Before, all of that was above the screen.
+- “Show fewer colleges” goes back to the end of the short list. It used to leave the student far down the page, in Sources.
+- The browser's own Print leaves out the college map if the country hasn't loaded yet. It used to print loose dots and numbers.
+- Test result, 440 to 600px wide: the date, picks and fields sit under the title, and the guide cards are a list, as on any phone.
+- After a canceled test, Home keeps the setup from a counselor's link for the rest of that visit. The student's own saved setup still never changes.
+- Each note about ages on a Major page shows with its own figure. Both used to go if either figure was missing.
+- An address with extra slashes in the middle goes to the page it means. `/my-results//test-3` was Page not found, and `/majors//geology` kept the wrong address.
+- An address with a stray % is Page not found. It was a bare “Bad request.”
+- `/dev/states` says “Automatic test only” for a state with a test and no page, and opens Major's “Three or more tests”.
 - A feedback comment can have any characters. One with a lone { or } was refused before.
 - A printed summary that needs a second page anyway keeps all three “love it” and all three “think twice” lines. Two of each is only for when that makes it fit on one page.
 - The printed table of jobs shows hourly pay as “$24.00 an hour”, not “$24.00 typical hourly pay”.

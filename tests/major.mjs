@@ -84,7 +84,13 @@ same('YouTube and Vimeo links become players that set no cookies', [embedded('ht
 // What hides when something is missing
 const careers = (change) => page('geology', change).guide.careers;
 let less = careers((c) => delete fed(c).inCollegeJobs);
-is('a missing outcome figure takes its card, sentence and ages note with it', less.outlook.length === 2 && !/need a college degree/.test(less.headline) && !/ages/.test(less.outlookNote), less);
+is('a missing outcome figure takes its card and sentence with it', less.outlook.length === 2 && !/need a college degree/.test(less.headline), less);
+const agesIn = (change) => careers(change).outlookNote.match(/(Recent graduates|Adults) are ages \d+ to \d+\./g) ?? [];
+const { inCollegeJobs: young, graduateDegree: older } = sampleContent().outcomeFigures.whoWasCounted;
+const [recentAges, adultAges] = [`Recent graduates are ages ${young}.`, `Adults are ages ${older}.`];
+same('each age note shows with its own figure', [agesIn(() => {}), agesIn((c) => delete fed(c).graduateDegree), agesIn((c) => delete fed(c).inCollegeJobs)], [[recentAges, adultAges], [recentAges], [adultAges]]);
+is('with both figures, the note ends the way it always has', careers(() => {}).outlookNote.endsWith(` ${recentAges} ${adultAges}`), careers(() => {}).outlookNote);
+is('with neither figure, no ages show', !agesIn((c) => { delete fed(c).inCollegeJobs; delete fed(c).graduateDegree; }).length);
 less = careers((c) => delete c.majors.geology.outcomeGroups);
 is('with no outcome figures, only the heading is left', !less.outlook.length && !less.headline && !less.outlookNote && !less.hired && less.paths.length === 4, less);
 is('a share under 5% keeps its card but gets no sentence', careers((c) => (fed(c).graduateDegree = 4)).headline.split('.').length === 2);

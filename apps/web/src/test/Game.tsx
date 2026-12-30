@@ -7,7 +7,7 @@ import { app } from '../app-words.ts';
 import { Button, ConfirmButton, GameHead, InlineMessage } from '../carotte.js';
 import type { SavedTest, Setup } from '../history.ts';
 import { homeWith } from '../home/message.ts';
-import { readLink } from '../setup-link.ts';
+import { readLink, toLink } from '../setup-link.ts';
 import { rules, student } from '../student.ts';
 import { numbersFrom, type TestState } from '../test-rules/index.ts';
 import Lenses from './Lenses.tsx';
@@ -77,10 +77,12 @@ export default function Game({ fields, usual, staged }: Props) {
   };
   const pick = (side: 'a' | 'b') => go(rules.pick(now.current.state, side, clock.current!.read()));
   const undo = () => go(rules.undo(now.current.state));
+  // A setup that came from a counselor's link goes back to Home, for the rest of this visit
+  const counselors = () => (readLink(location.hash, Object.keys(fields)) ? toLink(now.current.setup) : undefined);
   // The first press asks, if there are picks to lose. ConfirmButton times it.
   const cancel = (pressed: boolean) => {
     if (leaving.current) return;
-    if (!now.current.state.rounds.length) return pressed ? leave('/') : undefined;
+    if (!now.current.state.rounds.length) return pressed ? leave(homeWith(undefined, counselors())) : undefined;
     setArmed(pressed);
   };
 
@@ -153,7 +155,7 @@ export default function Game({ fields, usual, staged }: Props) {
       <Lenses key={String(ready)} state={state} showDescriptions={setup.showDescriptions} note={view.note} fields={fields} onPick={pick} holdBadge={staged?.holdBadge} />
       <div className="test-controls">
         <span ref={cancelBox} onBlur={() => armed && setArmed(false)}>
-          <ConfirmButton label={say('cancel')} armedLabel={view.discard} armed={armed} onArmedChange={cancel} onConfirm={() => leave(homeWith('canceled'))} />
+          <ConfirmButton label={say('cancel')} armedLabel={view.discard} armed={armed} onArmedChange={cancel} onConfirm={() => leave(homeWith('canceled', counselors()))} />
         </span>
         <Button variant="secondary" disabled={!view.canUndo} onClick={undo}>{say('undo')}</Button>
         {view.canFinish && <Button onClick={() => go(rules.stop(now.current.state))}>{say('seeResults')}</Button>}
