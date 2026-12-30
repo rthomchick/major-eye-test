@@ -41,7 +41,7 @@ This is the app’s one data statement. It replaces the section’s current text
 
 > **No sign-ups, no cookies.** Your tests and results stay in your browser.
 
-- **We collect only feedback,** and only when you choose to send it.
+- **We collect only the feedback you choose to send.** The company that hosts our site also keeps a log of visits.
 - **We use it only to make Major Eye Test better.**
 - **We don’t ask for your name or email.** Please leave personal details out of your comments.
 - **We never sell it or share it.** If we publish anything, it’s totals, never one person’s answers.
@@ -49,11 +49,14 @@ This is the app’s one data statement. It replaces the section’s current text
 
 > **The details**
 
-- With your answers, we save the page you were on, your type of device, your interest code, how many tests you’ve taken, a random ID for this browser and your tester code, if you have one.
-- The services that run the app store feedback for us. Like most websites, ours also keeps a log of visits, with IP addresses, for 90 days.
+- With your answers, we save the date and time, the page you were on, the guide and section you were reading, your type of device, your interest code, how many tests you’ve taken, random IDs for your note and this browser, and your tester code, if you have one.
+- Your browser also keeps your test setup, your high school or community college choice, a random ID and your tester code, if you have one.
+- If your feedback can’t send, it waits in your browser and sends the next time you open Major Eye Test.
+- When you send feedback, our server remembers your IP address for up to an hour, to limit repeat messages. We never save it with your feedback.
+- The services that run the app store feedback for us. Like most websites, ours also keeps a log of visits, with IP addresses, for 90 days. If you used a tester link, the log may include your tester code.
 - Some guides have a video from another website. If you play it, that site may use cookies or collect information about your visit.
 - “Near me” in Where to apply uses your location to sort colleges by distance. Your location stays on your device.
-- Using a shared or school computer? Use **Delete all my tests** on My results when you’re done. Clearing your browser data also erases everything.
+- Using a shared or school computer? Use **Delete all my tests** on My results when you’re done. It keeps only your high school or community college choice. Clearing your browser data erases everything.
 - Switching devices starts you fresh, because your history stays in this browser.
 
 The short version, for anywhere a single line is needed, is “No sign-ups, no cookies.”
