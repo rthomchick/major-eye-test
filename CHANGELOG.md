@@ -100,6 +100,7 @@ What changed in Major Eye Test, newest first.
 - “Show fewer colleges” goes back to the end of the short list. It used to leave the student far down the page, in Sources.
 - The browser's own Print leaves out the college map if the country hasn't loaded yet. It used to print loose dots and numbers.
 - Test result, 440 to 600px wide: the date, picks and fields sit under the title, and the guide cards are a list, as on any phone.
+- My results, on phones up to 600px wide: the combined card's details always sit under its title. On the widest phones, they were beside it.
 - After a canceled test, Home keeps the setup from a counselor's link for the rest of that visit. The student's own saved setup still never changes.
 - Each note about ages on a Major page shows with its own figure. Both used to go if either figure was missing.
 - An address with extra slashes in the middle goes to the page it means. `/my-results//test-3` was Page not found, and `/majors//geology` kept the wrong address.

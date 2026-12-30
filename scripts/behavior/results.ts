@@ -78,6 +78,22 @@ for (const [what, address, tests] of [['one test', '/my-results/test-1', 1], ['t
     }
   }, { tests: history(tests) }); // prettier-ignore
 
+for (const count of [3, 12])
+  check(`My results, ${count} tests: up to 600px wide, the combined card’s details sit under its title, and from 601px they’re beside it`, '/my-results', async (tab) => {
+    await tab.locator('.ct-rx').waitFor();
+    await tab.evaluate(() => document.fonts.ready.then(() => undefined));
+    for (const width of [360, 390, 440, 480, 520, 600, 601, 768]) {
+      await tab.setViewportSize({ width, height: 900 });
+      await frames(tab);
+      const at = await tab.evaluate(() => {
+        const [title, details] = ['.ct-rx__title', '.ct-rx__meta'].map((s) => document.querySelector(s)!.getBoundingClientRect());
+        return { under: details.top >= title.bottom - 1 && Math.abs(details.left - title.left) < 2, beside: details.top < title.bottom && details.left >= title.right };
+      });
+      const phone = width <= 600;
+      must(phone ? at.under : at.beside, `At ${width}px wide, the details aren’t ${phone ? 'under' : 'beside'} the title`);
+    }
+  }, { tests: history(count) }); // prettier-ignore
+
 // ---------- Nothing wrong flashes up ----------
 type Look = { shows: string; title: string; marked: string };
 /** From before the first paint, notes what can be seen in the page after every single change to it, and in every frame */
