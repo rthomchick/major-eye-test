@@ -28,9 +28,10 @@ html:root { --header-full: 0px; } /* no header */
   .test-controls { gap: 6px; }
   .test-controls .ct-btn { padding-inline: 11px; }
 }
-/* The question and the three buttons only just fit on one line here, and some phones draw letters a little wider. So they can use part
-   of the page's side margins. */
-@media (min-width: 320px) and (max-width: 399.98px) { .test-question, .test-controls { margin-inline: -12px; } }
+/* The three buttons only just fit on one row here, and some phones draw letters a little wider. So they can use part of the page's side
+   margins. On a short phone, so can the question, which has to stay on one line. On a taller one it's bigger, and takes two. */
+@media (min-width: 320px) and (max-width: 399.98px) { .test-controls { margin-inline: -12px; } }
+@media (min-width: 320px) and (max-width: 399.98px) and (max-height: 760px) { .test-question { margin-inline: -12px; } }
 /* No keyboard to speak of */
 @media (max-width: 600px), (hover: none) { .test-keys { display: none; } }
 /* A phone with its text at 200% is about 195px wide. The lenses never go under 170px, so they use the page's side margins too, and
