@@ -210,7 +210,8 @@ export function majorView(id: string, c: Content) {
     const counted = c.outcomeFigures?.whoWasCounted;
     const outlookNote = [
       pay && say('figureNote'),
-      fed.inCollegeJobs != null && fed.graduateDegree != null && say('agesNote', { recent: counted.inCollegeJobs, adults: counted.graduateDegree }),
+      fed.inCollegeJobs != null && say('agesRecent', { recent: counted.inCollegeJobs }),
+      fed.graduateDegree != null && say('agesAdults', { adults: counted.graduateDegree }),
     ].filter(Boolean).join(' '); // prettier-ignore
 
     const jobs = jobsOf(g);

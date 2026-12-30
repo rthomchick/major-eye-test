@@ -1,5 +1,5 @@
 // A test's setup, written as an address: rounds=20&areas=SCI,ENG,HLTH&desc=0. A counselor's link has it after the “?”. Home passes a
-// counselor's setup to the test after the “#”, which stays in the browser, so it's never saved or sent.
+// counselor's setup to the test after the “#”, and a canceled test passes it back. That part stays in the browser, so it's never saved or sent.
 import type { Setup } from './history.ts';
 
 const FEWEST = 3; // a test needs three picks

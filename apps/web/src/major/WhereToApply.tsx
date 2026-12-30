@@ -1,9 +1,10 @@
 // “Where to apply”: the college list and its map, with sorting and filters.
 // The page is built with the first five colleges. The rest are in the major's own data file, which loads as the list comes near, or as soon
 // as the student asks for it. With JavaScript off, the page shows its plain copy of the whole list instead (CollegeCopy.tsx).
-import { useEffect, useMemo, useRef, useState } from 'react';
+import { useEffect, useLayoutEffect, useMemo, useRef, useState } from 'react';
 import { Button, SchoolList } from '../carotte.js';
 import { app } from '../app-words.ts';
+import { bringInSight } from '../in-sight.ts';
 import { startCase } from '../words.ts';
 import {
   FOLD, NO_FILTERS, SIZE_WORDS, SORT_WORDS, TYPE_WORDS, filtered, schoolRow, sorted, typeLabels, withheldNote,
@@ -16,6 +17,8 @@ type Props = { id: string; inText: string; intro: string; markers: number[]; fir
 type Outlines = { nation: string; borders: string; states: Record<string, number[]> };
 const NO_OUTLINES: Outlines = { nation: '', borders: '', states: {} };
 const MOMENT = 400; // how long a wait has to be before it says so
+// Before the student sees the change. The server only draws, and React warns if it's asked for a layout effect there.
+const useBeforeShown = typeof window === 'undefined' ? useEffect : useLayoutEffect;
 
 export default function WhereToApply({ id, inText, intro, markers, first, number, states, offMap }: Props) {
   const [all, setAll] = useState<College[] | undefined>(first.length === number ? first : undefined);
@@ -28,6 +31,8 @@ export default function WhereToApply({ id, inText, intro, markers, first, number
   const [problem, setProblem] = useState<'loading' | 'failed'>();
   const box = useRef<HTMLDivElement>(null);
   const loading = useRef<Promise<void>>(undefined);
+  const closing = useRef(false); // “Show fewer colleges” was pressed
+  const retrying = useRef(false); // “Try again” was pressed
 
   // Asks for the whole list. A failure is only worth mentioning to a student who's waiting for it.
   const load = () =>
@@ -60,6 +65,31 @@ export default function WhereToApply({ id, inText, intro, markers, first, number
     near.observe(box.current!);
     return () => near.disconnect();
   }, []);
+
+  // A button that goes away takes the keyboard's place with it. These give it a new one, only if it was lost.
+  const lost = () => !document.activeElement || document.activeElement === document.body;
+  useBeforeShown(() => {
+    if (problem !== 'failed') return;
+    const says = box.current!.querySelector('.major-failed')!;
+    const tryAgain = says.nextElementSibling as HTMLElement;
+    if (lost()) tryAgain.focus({ preventScroll: true });
+    bringInSight(says, tryAgain);
+  }, [problem]);
+  useBeforeShown(() => {
+    if (!all || !retrying.current) return;
+    retrying.current = false;
+    // The first college that wasn't there before, or the first one if the list is sorted or filtered
+    const find = (s: string) => box.current!.querySelector<HTMLElement>(s);
+    if (lost()) (firstFive ? find(`.ct-schools__list li:nth-child(n + ${FOLD + 1}) a`) : find('.ct-schools__list a, .ct-schools select'))?.focus();
+  }, [all]);
+  // The list gets thousands of pixels shorter, so go back to its end
+  useBeforeShown(() => {
+    if (!closing.current) return;
+    closing.current = false;
+    const more = box.current!.querySelector<HTMLElement>('.ct-schools__more button');
+    more?.focus({ preventScroll: true });
+    more?.scrollIntoView({ block: 'center', behavior: 'instant' });
+  }, [open]);
 
   const change = (next: Partial<Filters>) => {
     need();
@@ -97,8 +127,9 @@ export default function WhereToApply({ id, inText, intro, markers, first, number
   const rows = problem && !firstFive ? [] : shown;
   const message = problem ? (
     <>
-      <p className={problem === 'failed' ? 'major-failed' : undefined}>{say(problem === 'failed' ? 'loadFailed' : 'loading')}</p>
-      {problem === 'failed' && <Button variant="secondary" size="sm" onClick={() => { setProblem(undefined); need(); }}>{app('common.tryAgain')}</Button>}
+      {problem === 'loading' && <p>{say('loading')}</p>}
+      {problem === 'failed' && <p className="major-failed" role="alert">{say('loadFailed')}</p>}
+      {problem === 'failed' && <Button variant="secondary" size="sm" onClick={() => { retrying.current = true; setProblem(undefined); need(); }}>{app('common.tryAgain')}</Button>}
     </>
   ) : !shown.length ? <p>{say('noMatch')}</p> : undefined; // prettier-ignore
   const territories = isFiltered ? shown.filter((c) => c.x == null).length : offMap;
@@ -109,7 +140,7 @@ export default function WhereToApply({ id, inText, intro, markers, first, number
     <p className="major-soft">
       <b>{bold}</b>{rest}<Cited parts={markers} /> {say('sorted', { sort: say(SORT_WORDS[sort][1]) })}
     </p>
-    <div ref={box} className="only-with-scripts">
+    <div ref={box} className={outlines.nation ? 'only-with-scripts' : 'only-with-scripts major-no-country'}>
       {nearFailed && <p className="major-near" role="alert">{say('nearFailed')}</p>}
       {sort === 'near' && <p className="major-near">{say('nearNote')}</p>}
       <SchoolList
@@ -127,6 +158,7 @@ export default function WhereToApply({ id, inText, intro, markers, first, number
         moreLabel={count > FOLD && !problem ? say(open ? 'showFewer' : 'showAll', { number: count }) : undefined}
         onMore={() => {
           need();
+          closing.current = open;
           setOpen(!open);
         }}
         message={message}

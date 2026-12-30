@@ -32,6 +32,10 @@ main.results--mine { padding-bottom: 64px; }
   .results-title, .results-message .ct-type-page-title { font-size: 2.4rem; }
   .results-lead { margin-top: 20px; }
   .results-delete { justify-content: flex-start; }
+  /* Test result, up to the widest phone: the date, picks and fields go under the title, and the guide cards are a list */
+  .results--one .ct-rx__head { flex-wrap: wrap; }
+  .results--one .ct-rx__meta { flex-basis: 100%; }
+  .results--one .ct-guidegrid { grid-template-columns: minmax(0, 1fr); }
 }
 
 /* On paper: the card alone, on white. Carotte leaves out its own buttons. */

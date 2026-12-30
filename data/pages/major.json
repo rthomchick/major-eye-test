@@ -265,10 +265,16 @@
       "when": "Pay figure exists"
     },
     {
-      "id": "agesNote",
+      "id": "agesRecent",
       "kind": "built-sentence",
-      "text": "Recent graduates are ages {recent}. Adults are ages {adults}.",
-      "when": "Those figures exist"
+      "text": "Recent graduates are ages {recent}.",
+      "when": "The figure for jobs that need a college degree exists"
+    },
+    {
+      "id": "agesAdults",
+      "kind": "built-sentence",
+      "text": "Adults are ages {adults}.",
+      "when": "The figure for graduate degrees exists"
     },
     {
       "id": "pathsTitle",

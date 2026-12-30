@@ -136,6 +136,87 @@ check('College list: Try again works after a failure', '/majors/geology', async 
   await tab.getByRole('button', { name: app('common.tryAgain') }).click();
   await tab.waitForFunction((n) => document.querySelectorAll('.ct-schools__name').length === n, all, { timeout: 4000 }).catch(() => must(false, 'Trying again didn’t load the list'));
 }, { before: (tab) => tab.route('**/colleges.json', (r) => r.abort()) }); // prettier-ignore
+/** Where something is, and the room between the pinned bars and the feedback bar */
+const inSight = (tab: Page, selector: string) =>
+  tab.evaluate((s) => {
+    const box = document.querySelector(s)!.getBoundingClientRect();
+    const from = Math.max(0, ...['[data-header]', '[data-crumb]', '[data-section-menu]'].map((bar) => document.querySelector(bar)?.getBoundingClientRect().bottom ?? 0));
+    const to = document.querySelector('.site-feedback')!.getBoundingClientRect().top;
+    return { ok: box.top >= from && box.bottom <= to, where: `${Math.round(box.top)} to ${Math.round(box.bottom)}px, and the room is ${Math.round(from)} to ${Math.round(to)}px` };
+  }, selector);
+const MORE = '.ct-schools__more button';
+const listEnd = (tab: Page) => tab.locator('.ct-schools__list li:not(.is-folded)').last().evaluate((e) => e.setAttribute('data-list-end', ''));
+for (const [screen, viewport] of [['desktop', DESKTOP], ['phone', PHONE]] as const) {
+  for (const how of ['at once', 'after a wait'] as const)
+    check(`College list, ${screen}, it fails ${how}: the message is read aloud and in sight, and the keyboard is on Try again`, '/majors/geology', async (tab) => {
+      const tryAgain = tab.getByRole('button', { name: app('common.tryAgain') });
+      const told = async (when: string) => {
+        await tab.getByRole('alert').getByText(say('loadFailed')).waitFor({ timeout: 6000 }).catch(() => must(false, `${when}, screen readers aren’t told`));
+        await frames(tab);
+        for (const part of ['.major-failed', '.major-failed + button']) {
+          const at = await inSight(tab, part);
+          must(at.ok, `${when}, ${part} is at ${at.where}`);
+        }
+        must(await tryAgain.evaluate((e) => e === document.activeElement), `${when}, the keyboard lost its place`);
+      };
+      await tab.locator(MORE).focus();
+      await tab.keyboard.press('Enter');
+      await told('After Show all');
+      await tab.keyboard.press('Enter');
+      await tab.waitForTimeout(how === 'at once' ? 100 : 900);
+      await told('After Try again fails too');
+      await tab.unroute('**/colleges.json');
+      await tab.keyboard.press('Enter');
+      await tab.waitForFunction((n) => document.querySelectorAll('.ct-schools__name').length === n, all, { timeout: 4000 });
+      await frames(tab);
+      must(await tab.evaluate(() => !!document.activeElement?.closest('.ct-schools__list li:nth-child(6)')), 'Once the list is there, the keyboard isn’t on the first college that’s new');
+    }, { viewport, before: (tab) => tab.route('**/colleges.json', async (r) => {
+      if (how === 'after a wait') await new Promise((done) => setTimeout(done, 700)); // long enough for “Loading…” to show first
+      await r.abort();
+    }) }); // prettier-ignore
+
+  for (const how of ['mouse', 'keyboard'] as const)
+    check(`College list, ${screen}, Show fewer by ${how}: it goes back to the end of the short list, and the keyboard stays there`, '/majors/geology', async (tab) => {
+      await tab.locator(MORE).click();
+      await tab.waitForFunction((n) => document.querySelectorAll('.ct-schools__list li:not(.is-folded)').length === n, all, { timeout: 4000 });
+      const fewer = tab.getByRole('button', { name: say('showFewer') });
+      await fewer.evaluate((e) => e.scrollIntoView({ block: 'center', behavior: 'instant' }));
+      const from = await tab.evaluate(() => scrollY);
+      if (how === 'mouse') await fewer.click();
+      else {
+        await fewer.evaluate((e: HTMLElement) => e.focus({ preventScroll: true }));
+        await tab.keyboard.press('Enter');
+      }
+      await tab.locator(MORE).getByText(`Show all ${all} colleges`).waitFor({ timeout: 2000 });
+      await tab.waitForTimeout(300);
+      must(from - (await tab.evaluate(() => scrollY)) > 1000, 'The list was too short to prove anything');
+      await listEnd(tab);
+      for (const part of [MORE, '[data-list-end]']) {
+        const at = await inSight(tab, part);
+        must(at.ok, `${part} is at ${at.where}`);
+      }
+      must(await tab.locator(MORE).evaluate((e) => e === document.activeElement), 'The keyboard lost its place');
+    }, { viewport }); // prettier-ignore
+}
+check('The browser’s own Print: the college map prints only with the country on it, and the list always prints', '/majors/geology', async (tab) => {
+  const printed = async () => {
+    await tab.emulateMedia({ media: 'print' });
+    const now = await tab.evaluate(() => {
+      const prints = (s: string) => !!document.querySelector(s)?.getClientRects().length;
+      const [list, card] = ['.ct-schools__col', '.ct-schools__body'].map((s) => document.querySelector(s)!.getBoundingClientRect().width);
+      return { map: prints('.ct-schools__map'), country: !!document.querySelector('.ct-cmap__land')!.getAttribute('d'), list: prints('.ct-schools__list'), wide: list > card - 3 };
+    });
+    await tab.emulateMedia({ media: 'screen' });
+    return now;
+  };
+  const early = await printed();
+  must(!early.country, 'The country is there from the start, so this check isn’t looking at anything');
+  must(!early.map && early.list && early.wide, `Before the country loads, ${early.map ? 'the map prints without it' : early.list ? 'the list leaves an empty column' : 'the list doesn’t print'}`);
+  await atColleges(tab);
+  await tab.waitForFunction(() => document.querySelector('.ct-cmap__land')!.getAttribute('d'));
+  const later = await printed();
+  must(later.map && later.list, 'With the country there, the map doesn’t print');
+});
 check('Near me: sorts by distance, says the location stays here, and sends it nowhere', '/majors/geology', async (tab, { requests }) => {
   await atColleges(tab);
   await tab.getByRole('button', { name: app('schools.nearMe') }).click();

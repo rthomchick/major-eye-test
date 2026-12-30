@@ -95,6 +95,15 @@ What changed in Major Eye Test, newest first.
 
 ### Fixed
 
+- If the college list can't load after “Show all”, the message and Try again come into view, screen readers read the message, and the keyboard is on Try again. Before, all of that was above the screen.
+- “Show fewer colleges” goes back to the end of the short list. It used to leave the student far down the page, in Sources.
+- The browser's own Print leaves out the college map if the country hasn't loaded yet. It used to print loose dots and numbers.
+- Test result, 440 to 600px wide: the date, picks and fields sit under the title, and the guide cards are a list, as on any phone.
+- After a canceled test, Home keeps the setup from a counselor's link for the rest of that visit. The student's own saved setup still never changes.
+- Each note about ages on a Major page shows with its own figure. Both used to go if either figure was missing.
+- An address with extra slashes in the middle goes to the page it means. `/my-results//test-3` was Page not found, and `/majors//geology` kept the wrong address.
+- An address with a stray % is Page not found. It was a bare “Bad request.”
+- `/dev/states` says “Automatic test only” for a state with a test and no page, and opens Major's “Three or more tests”.
 - A feedback comment can have any characters. One with a lone { or } was refused before.
 - A printed summary that needs a second page anyway keeps all three “love it” and all three “think twice” lines. Two of each is only for when that makes it fit on one page.
 - The printed table of jobs shows hourly pay as “$24.00 an hour”, not “$24.00 typical hourly pay”.

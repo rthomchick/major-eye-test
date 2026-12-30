@@ -259,6 +259,57 @@ for (const how of ['button', 'Esc'] as const) {
     must(!(await savedTests(tab)).length, 'The canceled test was saved');
   });
 }
+// A counselor's setup lasts until the student leaves by themselves, and never replaces their own
+const counselors = '/?rounds=20&areas=SCI,ENG,HLTH&desc=0';
+const own = { format: 1, rounds: 40, fields: ['ARTS', 'HUM'], showDescriptions: true };
+for (const picks of [0, 1])
+  check(`Counselor link, canceled with ${picks ? 'picks' : 'no picks'}: Home still has the counselor’s setup, also after a reload, and the student’s own stays saved`, counselors, async (tab, { requests, site }) => {
+    const card = () => text(tab, '.ct-startcard__sum');
+    const before = await card();
+    must(before.includes('20') && before.includes(J('data/app-text.json').find((t: any) => t.id === 'common.fields').text.replace('{number}', '3')), `The link’s setup isn’t there to start with: “${before}”`);
+    const begin = async () => {
+      await tab.getByRole('button', { name: home('start') }).click();
+      await tab.waitForURL((u) => u.pathname === '/test');
+      await tab.locator('[data-ready]').waitFor();
+    };
+    const canceled = async () => {
+      for (let n = 0; n < picks; n++) await pickNewest(tab);
+      await cancel(tab).click();
+      if (picks) await cancel(tab).click();
+      await tab.waitForURL((u) => u.pathname === '/');
+      await tab.waitForLoadState('networkidle');
+      await tab.waitForFunction(() => document.querySelector('.ct-options'), undefined, { timeout: 3000 }).catch(() => {});
+    };
+    const same = async (when: string) => {
+      must((await card()) === before, `${when}, the card says “${(await card()).replace('\n', ' / ')}”, not “${before.replace('\n', ' / ')}”`);
+      must((await tab.locator('.ct-seg button').allInnerTexts()).join() === `15,20,25,40,${home('untilDone')}`, `${when}, the number 20 isn’t in the rounds buttons`);
+      must(!(await tab.locator('.ct-options input[type=checkbox]').isChecked()), `${when}, descriptions are on`);
+      const { rounds, fields, showDescriptions } = await tab.evaluate(() => JSON.parse(localStorage.getItem('met:settings')!));
+      must(JSON.stringify({ format: 1, rounds, fields, showDescriptions }) === JSON.stringify(own), `${when}, the student’s own setup became ${rounds} rounds`);
+    };
+    await begin();
+    await canceled();
+    if (picks) await tab.getByText(home('canceled')).waitFor({ timeout: 3000 });
+    else must(!(await text(tab, '.ct-toast')), 'Home has a message');
+    await same('After Cancel');
+    await tab.reload({ waitUntil: 'networkidle' });
+    must(!(await text(tab, '.ct-toast')), 'The message came back after a reload');
+    await same('After a reload');
+    await begin(); // the next test has it too
+    await canceled();
+    await same('After a second test');
+    const sent = requests.filter((r) => new URL(r).search.includes('rounds='));
+    must(sent.length === 1, `Canceling sent the setup to the server: ${sent.at(-1)}`);
+    // The visit ends when the student opens Home again without the link
+    await tab.goto('about:blank');
+    await tab.goto(site, { waitUntil: 'networkidle' });
+    must((await card()).includes('40'), `On the next visit, the card says “${await card()}”`);
+  }, { before: (tab) => tab.addInitScript((s) => localStorage.getItem('met:settings') ?? localStorage.setItem('met:settings', s), JSON.stringify(own)) }); // prettier-ignore
+check('Canceling a test without a counselor’s link leaves nothing about the setup in the address', '/test', async (tab) => {
+  await cancel(tab).click();
+  await tab.waitForURL((u) => u.pathname === '/');
+  must(!/rounds|areas|desc/.test(tab.url()), `It went to ${tab.url()}`);
+});
 // On a small laptop, the button starts under the feedback bar. Its message has to show before a second Esc can count.
 /** Runs in the page. Says where the button is. With `press`, it presses Esc first and looks at once, before the browser can take another press. */
 const lookAtCancel = (press: boolean) => {
