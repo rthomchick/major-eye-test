@@ -1,6 +1,6 @@
 // Home: its setup, the links that open it, and what it saves
 import type { Page } from 'playwright';
-import { J, PHONE, app, check, fitsLargeText, frames, history, loadsQuietly, must, text, wordsOf, worksByKeyboard } from './kit.ts';
+import { J, PHONE, TAB, app, check, fitsLargeText, frames, history, loadsQuietly, must, text, wordsOf, worksByKeyboard } from './kit.ts';
 
 const say = wordsOf('home');
 const total = J('.samples/majors.json').filter((m: any) => m.inTheTest).length;
@@ -226,16 +226,16 @@ for (const [screen, viewport, first] of [['desktop', { width: 1280, height: 800 
   check(`Home by keyboard, ${screen}: Tab goes to ${first} first, as drawn, and the whole setup works without a mouse`, '/', async (tab) => {
     const focused = () => tab.evaluate(() => (document.activeElement as HTMLElement).innerText);
     await tab.locator('[data-header] :is(a, button)').locator('visible=true').last().focus();
-    await tab.keyboard.press('Tab');
+    await tab.keyboard.press(TAB);
     const [one, two] = first === 'Adjust' ? [app('start.adjust'), say('start')] : [say('start'), app('start.adjust')];
     must((await focused()) === one, `Tab went to “${await focused()}” first`);
-    await tab.keyboard.press('Tab');
+    await tab.keyboard.press(TAB);
     must((await focused()) === two, `Then Tab went to “${await focused()}”`);
     await adjust(tab).focus();
     await tab.keyboard.press('Enter');
-    for (let i = 0; i < 20 && (await focused()) !== '40'; i++) await tab.keyboard.press('Tab');
+    for (let i = 0; i < 20 && (await focused()) !== '40'; i++) await tab.keyboard.press(TAB);
     await tab.keyboard.press('Space');
-    for (let i = 0; i < 20 && !(await focused()).startsWith(nameOf('SCI')); i++) await tab.keyboard.press('Tab');
+    for (let i = 0; i < 20 && !(await focused()).startsWith(nameOf('SCI')); i++) await tab.keyboard.press(TAB);
     await tab.keyboard.press('Enter');
     await says(tab, 'yourTest', say('summaryFields', { number: 40, fields: app('common.fields', { number: 9 }), majors: app('common.majors', { number: total - inField('SCI') }) }));
     await tab.route('**/test', (r) => r.fulfill({ contentType: 'text/html', body: '<title>Stand-in</title>' }));

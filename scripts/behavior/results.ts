@@ -4,7 +4,7 @@ import type { Page } from 'playwright';
 import { myResultsStates, testResultStates } from '../../apps/web/src/dev/states/results.ts';
 import { readPdf, bare } from '../printed.ts';
 import { showsTheScores } from '../read-result.ts';
-import { DESKTOP, J, PHONE, app, check, fitsLargeText, frames, history, loadsQuietly, must, text, wordsOf, worksByKeyboard } from './kit.ts';
+import { DESKTOP, J, PHONE, app, check, fitsLargeText, frames, history, loadsQuietly, must, slowDown, text, wordsOf, worksByKeyboard } from './kit.ts';
 
 const say = wordsOf('test-result');
 const mine = wordsOf('my-results');
@@ -16,7 +16,7 @@ const settings = (tab: Page) => tab.evaluate(() => JSON.parse(localStorage.getIt
 const saved = (tab: Page) => tab.evaluate(() => JSON.parse(localStorage.getItem('met:sessions') ?? 'null')?.tests?.length ?? 0);
 const slowed = (times: number) => async (tab: Page) => {
   tab.setDefaultTimeout(60_000);
-  await (await tab.context().newCDPSession(tab)).send('Emulation.setCPUThrottlingRate', { rate: times });
+  await slowDown(tab, times);
 };
 
 loadsQuietly('/my-results/test-1');

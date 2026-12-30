@@ -1,10 +1,13 @@
 // What the behavior checks share. Each page has its own file here, and scripts/check-behavior.ts runs them all.
 import fs from 'node:fs';
 import type { BrowserContextOptions, Page } from 'playwright';
+import { engine } from '../browser.ts';
 
 export const J = (file: string) => JSON.parse(fs.readFileSync(file, 'utf8'));
 export const DESKTOP = { width: 1280, height: 800 };
 export const PHONE = { width: 390, height: 664 };
+/** Safari’s Tab key skips links unless the student changes a setting. Option and Tab always reaches them, so that’s what these checks press there. */
+export const TAB = engine === 'webkit' ? 'Alt+Tab' : 'Tab';
 export const history = (count: number) => J(`fixtures/histories/${count}-tests.json`).tests;
 const fillIn = (words: string, fill: Record<string, string | number>) => words.replace(/\{(\w+)\}/g, (_, key) => String(fill[key]));
 export const app = (id: string, fill: Record<string, string | number> = {}): string => fillIn(J('data/app-text.json').find((t: any) => t.id === id).text, fill);
@@ -25,6 +28,10 @@ export const check = (name: string, page: string, run: Check['run'], options: Op
 
 export const frames = (tab: Page) => tab.evaluate(() => new Promise((r) => requestAnimationFrame(() => requestAnimationFrame(r))));
 export const ready = (tab: Page) => tab.waitForFunction(() => !document.querySelector('astro-island[ssr]'));
+/** Makes the processor slower. Only Chromium can, so in another browser the check runs at normal speed. */
+export const slowDown = async (tab: Page, times: number) => {
+  if (engine === 'chromium') await (await tab.context().newCDPSession(tab)).send('Emulation.setCPUThrottlingRate', { rate: times });
+};
 export const scrollTo = async (tab: Page, y: number) => {
   await tab.evaluate((y) => window.scrollTo({ top: y, behavior: 'instant' }), y);
   await frames(tab);
@@ -102,7 +109,7 @@ export const worksByKeyboard = (page: string) => {
       const seen = new Set<string>();
       let last = '';
       for (let i = 0; i < 400; i++) {
-        await tab.keyboard.press('Tab');
+        await tab.keyboard.press(TAB);
         await tab.waitForTimeout(15);
         const at = await tab.evaluate(() => {
           const e = document.activeElement as HTMLElement;

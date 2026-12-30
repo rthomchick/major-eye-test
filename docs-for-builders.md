@@ -157,6 +157,7 @@ State pages keep made-up tests in memory only, and exist only on the sample site
 | How each state looks, in three themes | `scripts/take-screenshots.ts`, by itself | Open `screenshots/index.html` |
 
 - The last five open the finished sample site, so run `npm run build:samples` first.
+- The behavior checks use Chromium. `BROWSER=webkit` before the command uses the engine behind Safari instead, and `BROWSER=firefox` uses Firefox. Install either once with `npx playwright install webkit` or `firefox`. A few checks work only in Chromium, because they print, or slow the processor down.
 - "Automatic test" states go in the first or second row. If one has no page to open, name its test under `testedOnly` in `src/dev/built-states.js`, and `/dev/states` says "Automatic test only".
 - "First screenshots" states wait for Richard. Save one in `approved-screenshots/` only after he approves it.
 - `npm run check` runs everything. Show Richard its output, and each changed state beside its picture.

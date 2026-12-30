@@ -33,6 +33,9 @@ const { sections, faqs, contents } = howView(how, majors, pictures, say('faqs'))
     <script is:inline>
       // On a slow connection, the student may scroll before the page's scripts arrive. This notes it, so how/arrive.ts doesn't pull them back.
       (function () {
+        // Until the page has arrived, it goes to its address at once and doesn't glide. Contents.tsx turns gliding on. If a second glide starts
+        // before the first ends, Safari's engine stops halfway.
+        document.documentElement.dataset.arriving = '';
         var note = () => (document.documentElement.dataset.scrolled = '');
         var watch = () => addEventListener('scroll', note, { once: true });
         for (var way of ['wheel', 'touchmove', 'keydown', 'pointerdown']) addEventListener(way, watch, { once: true, passive: true });

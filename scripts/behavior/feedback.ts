@@ -2,7 +2,7 @@
 import type { Page } from 'playwright';
 import { feedbackSent } from '../../schema/records.ts';
 import { testRules } from '../../apps/web/src/test-rules/index.ts';
-import { J, PHONE, app, check, fitsLargeText, frames, history, loadsQuietly, must, scrollTo } from './kit.ts';
+import { J, PHONE, TAB, app, check, fitsLargeText, frames, history, loadsQuietly, must, scrollTo } from './kit.ts';
 import { standIn } from './notion.ts';
 
 // The sample site that these checks open sends its notes to a stand-in for Notion. check-behavior.ts starts it after this file is read.
@@ -53,7 +53,7 @@ check('Feedback, open: focus moves into the sheet, stays there, and comes back t
   must((await give(tab).getAttribute('aria-expanded')) === 'true', 'Give feedback doesn’t say it’s open');
   must(await sheet(tab).evaluate((s) => s.contains(document.activeElement)), 'Focus isn’t in the sheet');
   must(await sendIt(tab).isDisabled(), 'Send feedback is on with nothing answered');
-  for (const key of ['Tab', 'Shift+Tab'])
+  for (const key of new Set([TAB, `Shift+${TAB}`, 'Tab', 'Shift+Tab'])) // in Safari, a plain Tab skips links and most buttons, and still has to stay in
     for (let i = 0; i < 25; i++) {
       await tab.keyboard.press(key);
       must(await sheet(tab).evaluate((s) => s.contains(document.activeElement)), `${key} left the sheet`);
@@ -351,7 +351,7 @@ check('Feedback, sending: the button says so and a second press does nothing', '
   await sendIt(tab).click();
   must((await sendIt(tab).innerText()) === app('feedback.sending') && (await sendIt(tab).getAttribute('aria-disabled')) === 'true', 'The button doesn’t say it’s sending');
   await sendIt(tab).click({ force: true });
-  await tab.keyboard.press('Tab');
+  await tab.keyboard.press(TAB);
   // Closing doesn't stop it, and it says what happened the next time
   await tab.keyboard.press('Escape');
   await gone(tab);

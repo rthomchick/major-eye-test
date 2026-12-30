@@ -3,7 +3,7 @@ import { spawn } from 'node:child_process';
 import fs from 'node:fs';
 import net from 'node:net';
 import os from 'node:os';
-import { chromium } from 'playwright';
+import { chromium, firefox, webkit } from 'playwright';
 import builtStates, { realPages as real } from '../apps/web/src/dev/built-states.js';
 import { readStates } from '../apps/web/src/dev/states.js';
 
@@ -33,11 +33,16 @@ export const SIZES = [
 // How many tabs to use at once. The page checks and the screenshots run side by side, and leave some of the computer free.
 export const TABS = Math.max(2, Math.floor(os.availableParallelism() * 0.4));
 
+// The checks use Chromium. BROWSER=webkit or BROWSER=firefox uses that one instead, to look for faults that only it has.
+const engines = { chromium, firefox, webkit };
+export const engine = (process.env.BROWSER ?? 'chromium') as keyof typeof engines;
+if (!engines[engine]) throw new Error(`BROWSER is “${engine}”. It has to be ${Object.keys(engines).join(', ')}.`);
+
 /** Starts a finished site, the sample one unless told otherwise, and a browser. Runs `work`, then stops both. `args` go to the browser. */
 export async function withSite(work: (site: string, browser: import('playwright').Browser) => Promise<void>, args: string[] = [], entry = 'apps/web/dist-samples/server/entry.mjs') {
   if (!fs.existsSync(entry)) throw new Error(`There’s no build to open at ${entry}. Run “npm run build:samples” or “npm run build” first.`);
-  if (!fs.existsSync(chromium.executablePath()) && !process.env.CI) {
-    throw new Error('The checks need their own copy of the Chromium browser. Run “npx playwright install chromium” once.');
+  if (!fs.existsSync(engines[engine].executablePath()) && !process.env.CI) {
+    throw new Error(`The checks need their own copy of the browser. Run “npx playwright install ${engine}” once.`);
   }
   const port = await new Promise<number>((done) => {
     const s = net.createServer().listen(0, '127.0.0.1', () => {
@@ -47,7 +52,7 @@ export async function withSite(work: (site: string, browser: import('playwright'
   });
   const site = `http://127.0.0.1:${port}`;
   const server = spawn('node', [entry], { env: { ...process.env, HOST: '127.0.0.1', PORT: String(port) }, stdio: 'ignore' });
-  const browser = await chromium.launch({ args });
+  const browser = await engines[engine].launch({ args });
   try {
     for (let i = 0; ; i++) {
       if (await fetch(site).then(() => true, () => false)) break;

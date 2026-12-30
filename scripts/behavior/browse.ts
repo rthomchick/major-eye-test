@@ -2,7 +2,7 @@
 import type { Page } from 'playwright';
 import { find, listMajors, streak } from '../../apps/web/src/browse/view.ts';
 import { testRules } from '../../apps/web/src/test-rules/index.ts';
-import { J, PHONE, app, check, fitsLargeText, frames, history, loadsQuietly, must, near, ready, scrollTo, text, wordsOf, worksByKeyboard } from './kit.ts';
+import { J, PHONE, TAB, app, check, fitsLargeText, frames, history, loadsQuietly, must, near, ready, scrollTo, text, wordsOf, worksByKeyboard } from './kit.ts';
 
 const say = wordsOf('browse-majors');
 const fields: { id: string; name: string }[] = J('data/fields.json').sort((a: any, b: any) => a.order - b.order);
@@ -156,12 +156,12 @@ for (const how of ['mouse', 'keyboard'] as const)
   check(`Browse majors, field menu by ${how}: it never opens or stays open by itself while the student types`, ADDRESS, async (tab) => {
     const press = async () => {
       if (how === 'mouse') return menu(tab).click();
-      await tab.keyboard.press('Tab');
+      await tab.keyboard.press(TAB);
       await tab.keyboard.press('Enter');
     };
     const typeNew = async (words: string) => {
       if (how === 'mouse') await box(tab).click();
-      else await tab.keyboard.press('Shift+Tab');
+      else await tab.keyboard.press(`Shift+${TAB}`);
       await box(tab).selectText();
       await tab.keyboard.type(words);
       await frames(tab);
@@ -192,7 +192,7 @@ check('Browse majors, field menu by keyboard: arrows and Enter go to a field, an
   for (const key of ['Enter', 'ArrowDown', 'ArrowDown', 'ArrowDown', 'Enter']) await tab.keyboard.press(key);
   await frames(tab);
   await underHeader(tab, 'ENG');
-  await tab.keyboard.press('Tab');
+  await tab.keyboard.press(TAB);
   const at = await tab.evaluate(() => document.activeElement!.getAttribute('href'));
   must(at === field('ENG').majors[0].href, `Tab went to ${at}`);
 });
