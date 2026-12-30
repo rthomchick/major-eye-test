@@ -59,7 +59,7 @@ What changed in Major Eye Test, newest first.
 - Print a summary, on every finished guide: US Letter paper, black on white. It has the route the student chose and leaves out their interest code. It aims for one page, and a long one goes on to a second with its sections kept whole. A new check prints every finished guide, lists the ones that take two pages, and fails at three.
 - A check of the test's lenses: all 290 majors fit at five screen sizes, “5 in a row” shows only after a real fifth win, and a note on a phone makes the lenses smaller. It uses a new private page, `/dev/lenses`.
 - Home, at `/`: the eye chart, the setup card with its options, and Start. A counselor's link sets up the test for one visit and never replaces the student's own setup. A tester link saves its code and shows nothing.
-- Home's check: its links, messages, blocked saving, keyboard, and every width from 360 to 1366px. Each page's behavior checks now have their own file in `scripts/behavior/`.
+- Home's check: its links, messages, blocked saving, keyboard, and every width from 320 to 1366px. Each page's behavior checks now have their own file in `scripts/behavior/`.
 - Checks for small tablets, text at 200% on a phone, the feedback bar with JavaScript off, and how many pages a test result prints on. They're in `scripts/behavior/fits.ts`.
 - Checks for words that are cut off or on top of each other with text at 200% on a phone, on every kind of page, and for filling in the feedback form at that size by touch and by keyboard. They're in `scripts/behavior/large-text.ts`.
 - The Test page, at `/test`: one round at a time, by mouse, touch or keyboard, with Undo, Cancel and the playoff. A finished test is saved in the browser and opens its result.
@@ -108,6 +108,7 @@ What changed in Major Eye Test, newest first.
 - The AI table's job growth heading has its own source. It used to share the marker for the AI ratings. (Carotte and the app)
 - On short phones, the test's buttons no longer start under the feedback bar. On the narrowest ones, all three fit on one row. A note under the question can still push them down until the student scrolls.
 - On small tablets, the search box on Browse majors has the whole row.
+- In Safari's engine, a first visit to a section's address on How it works sometimes stopped halfway. The page now goes straight there, without gliding.
 - On small tablets, the labels in a major's banner stay inside their cards. (Carotte)
 - On small laptops, nothing in the AI table runs past its edge. (Carotte)
 - On small tablets, long names fit inside the test's lenses, with the streak badge too. (Carotte)

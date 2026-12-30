@@ -201,8 +201,8 @@ check('Home, JavaScript off: it asks for it in place of the setup', '/', async (
 check('Home, JavaScript on: the message for JavaScript off doesn’t show', '/', async (tab) => must(!(await tab.getByText(app('common.needsScripts')).isVisible()), 'It shows'));
 
 // ---------- Every size, and the keyboard ----------
-check('Home at every width from 360 to 1366px: the eye chart’s words stay inside it, and a counselor’s five rounds buttons stay on one line', '/?rounds=100', async (tab) => {
-  for (let width = 360; width <= 1366; width += 2) {
+check('Home at every width from 320 to 1366px: the eye chart’s words stay inside it, and a counselor’s five rounds buttons stay on one line', '/?rounds=100', async (tab) => {
+  for (let width = 320; width <= 1366; width += 2) {
     await tab.setViewportSize({ width, height: 800 });
     const past = await tab.evaluate(() => {
       const chart = document.querySelector('.ct-eyechart')!;
