@@ -2,7 +2,7 @@
 import type { Page } from 'playwright';
 import { find, listMajors, streak } from '../../apps/web/src/browse/view.ts';
 import { testRules } from '../../apps/web/src/test-rules/index.ts';
-import { J, PHONE, app, check, fitsLargeText, frames, history, loadsQuietly, must, near, ready, scrollTo, text, wordsOf, worksByKeyboard } from './kit.ts';
+import { J, PHONE, TAB, app, check, fitsLargeText, frames, history, loadsQuietly, must, near, ready, scrollTo, text, wordsOf, worksByKeyboard } from './kit.ts';
 
 const say = wordsOf('browse-majors');
 const fields: { id: string; name: string }[] = J('data/fields.json').sort((a: any, b: any) => a.order - b.order);
@@ -156,12 +156,12 @@ for (const how of ['mouse', 'keyboard'] as const)
   check(`Browse majors, field menu by ${how}: it never opens or stays open by itself while the student types`, ADDRESS, async (tab) => {
     const press = async () => {
       if (how === 'mouse') return menu(tab).click();
-      await tab.keyboard.press('Tab');
+      await tab.keyboard.press(TAB);
       await tab.keyboard.press('Enter');
     };
     const typeNew = async (words: string) => {
       if (how === 'mouse') await box(tab).click();
-      else await tab.keyboard.press('Shift+Tab');
+      else await tab.keyboard.press(`Shift+${TAB}`);
       await box(tab).selectText();
       await tab.keyboard.type(words);
       await frames(tab);
@@ -192,7 +192,7 @@ check('Browse majors, field menu by keyboard: arrows and Enter go to a field, an
   for (const key of ['Enter', 'ArrowDown', 'ArrowDown', 'ArrowDown', 'Enter']) await tab.keyboard.press(key);
   await frames(tab);
   await underHeader(tab, 'ENG');
-  await tab.keyboard.press('Tab');
+  await tab.keyboard.press(TAB);
   const at = await tab.evaluate(() => document.activeElement!.getAttribute('href'));
   must(at === field('ENG').majors[0].href, `Tab went to ${at}`);
 });
@@ -277,6 +277,24 @@ check('Browse majors, Recent picks: the arrows go both ways and stop at the ends
   await newer.click();
   await tab.waitForFunction(() => document.querySelector('.ct-recent__row')!.scrollLeft < 3);
 }, { tests: history(12) }); // prettier-ignore
+
+for (const [page, what] of [[ADDRESS, 'Recent picks'], ['/my-results', 'Test history']] as const)
+  check(`${what}: both arrows show, and can be pressed, from 601px wide, and neither does on phones`, page, async (tab) => {
+    await tab.locator('.ct-recent__row').waitFor();
+    for (const width of [390, 600, 601, 768, 1024, 1180, 1280]) {
+      await tab.setViewportSize({ width, height: 900 });
+      await frames(tab);
+      const arrows = await tab.evaluate(() => [...document.querySelectorAll<HTMLElement>('.ct-recent__arrow')].filter((e) => e.getClientRects().length).map((e) => {
+        e.scrollIntoView({ block: 'center', behavior: 'instant' });
+        const b = e.getBoundingClientRect();
+        const top = document.elementFromPoint(b.left + b.width / 2, b.top + b.height / 2);
+        return b.left >= 0 && b.right <= document.documentElement.clientWidth && !!top && (e === top || e.contains(top));
+      }));
+      const want = width > 600 ? 2 : 0;
+      must(arrows.length === want, `At ${width}px wide, ${arrows.length} arrows show, not ${want}`);
+      must(arrows.every(Boolean), `At ${width}px wide, an arrow is off the screen or covered`);
+    }
+  }, { tests: history(12) }); // prettier-ignore
 
 // ---------- Back from a major ----------
 const goodBack = async (tab: Page) => {

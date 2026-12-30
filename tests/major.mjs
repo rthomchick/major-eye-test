@@ -95,6 +95,12 @@ less = careers((c) => delete c.majors.geology.outcomeGroups);
 is('with no outcome figures, only the heading is left', !less.outlook.length && !less.headline && !less.outlookNote && !less.hired && less.paths.length === 4, less);
 is('a share under 5% keeps its card but gets no sentence', careers((c) => (fed(c).graduateDegree = 4)).headline.split('.').length === 2);
 is('a job with no rating says Not rated, and the rest still answer', (() => { const x = careers((c) => delete jobsOf(c)[0].aiRating); return x.ai && x.ai.rows[0].level === undefined && words(x.paths[0].facts.at(-1)[1]) === 'Not rated'; })()); // prettier-ignore
+{
+  // The table has two sources: one for the AI ratings, and one for job growth, which is the same as the growth figure's under Common career paths
+  const { ai, paths } = geology.guide.careers;
+  const growth = paths[0].facts[2][1].at(-1);
+  is('the AI table’s job growth has its own source', typeof growth === 'number' && ai.growthCite === growth && ai.cite !== growth, [ai.cite, ai.growthCite, growth]);
+}
 is('with no ratings, the AI part goes', !careers((c) => jobsOf(c).forEach((j) => delete j.aiRating)).ai);
 less = careers((c) => jobsOf(c).forEach((j) => (j.growth = -9)));
 is('new data that changes the answer hides the text written for the old one', less.ai.answer !== geology.guide.careers.ai.answer && geology.guide.careers.ai.changes && !less.ai.changes, less.ai);

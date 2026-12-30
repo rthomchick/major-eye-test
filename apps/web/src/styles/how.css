@@ -4,6 +4,8 @@
 .how-intro p { max-width: 749px; margin: 0; }
 .how-intro .how-lead { margin-bottom: 18px; font-size: 1.2rem; }
 .how-buttons { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 22px; }
+/* Until the page has arrived at its address, it doesn't glide. HowPage.astro says why. */
+[data-arriving]:root { scroll-behavior: auto; }
 /* A section's rule and picture take the whole column. Its text keeps Carotte's line length. */
 .how-text { margin-top: 8px; }
 .how-text .ct-prose { max-width: none; }

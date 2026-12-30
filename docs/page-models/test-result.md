@@ -123,7 +123,7 @@ Claude’s write-ups are in the backlog, so nothing shows in their place.
 
 ## 8. Title, link preview, headings and screen readers
 
-- **Page title:** Test result | Major Eye Test
+- **Page title:** Test result | Major Eye Test. With JavaScript off, it’s “Major Eye Test”.
 - **Link preview:** the same as Home. The page can’t show anyone’s result to someone else.
 - **Search engines:** told not to list any test result.
 - **H1:** Test result

@@ -8,7 +8,7 @@ Inside `RecentTests`. The newest card has `latest`. The headline clamps at three
 
 ## Props
 
-`number` · `date` · `latest` · `headline` · `pickedMost` · `pickedHref` · `stats` · `code` · `toss` (positions of toss-up letters, shown in gray) · `href` (makes View results a link) or `onView`.
+`number` · `date` · `latest` · `headline` · `pickedMost` · `pickedHref` · `stats` · `code` · `toss` (positions of toss-up letters, shown in gray and read aloud as “S is a toss-up”) · `href` (makes View results a link) or `onView`.
 
 ## Tokens
 

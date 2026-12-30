@@ -46,12 +46,14 @@ export default function Contents({ sections, reading }: Props) {
     const opened = openedThere();
     arrive(place(), !opened);
     // When the page's fonts arrive, the text gets shorter and the page is no longer where the link goes. So it goes there again, unless they've scrolled.
-    if (opened)
-      void document.fonts.ready.then(() => {
-        if (!openedThere()) return;
+    void document.fonts.ready.then(() => {
+      if (opened && openedThere()) {
         document.getElementById(place())?.scrollIntoView();
         arrive(place());
-      });
+      }
+      // It has arrived, so links on the page can glide from here on
+      requestAnimationFrame(() => requestAnimationFrame(() => delete document.documentElement.dataset.arriving));
+    });
     const stop = onArrive(arrive);
     window.addEventListener('scroll', look, { passive: true });
     window.addEventListener('resize', look);

@@ -4,7 +4,7 @@ A row of cards that scrolls sideways, with round arrows at both ends and faded e
 
 ## Use
 
-Test history (My results) and Recent picks (Browse majors) are both a CardRow. Give it a heading of its own above it. Cards are 232px wide; a PickTestCard at the start is 200px. The arrows scroll one row's width and show only while there is something to scroll to; on phones the row is swiped.
+Test history (My results) and Recent picks (Browse majors) are both a CardRow. Give it a heading of its own above it. Cards are 232px wide; a PickTestCard at the start is 200px. The arrows scroll one row's width and show only while there is something to scroll to; on phones (600px and under) the row is swiped and has no arrows.
 
 ## Props
 

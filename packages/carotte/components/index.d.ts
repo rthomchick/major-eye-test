@@ -108,7 +108,7 @@ export interface SalaryRangeProps { median: number; low?: number; high?: number;
 export interface WhoHiresProps { rows: Array<{ name: string; pct: number }>; cite?: number; onCite?: (n: number) => void }
 export interface CareerPath { name: string; image?: string; alt?: string; description?: string; descriptionCite?: number; /** The guide's own line about the job. */ line?: string; lineCite?: number; salary?: SalaryRangeProps; payNote?: string; /** Label, words and, if it has one, its source number. */ facts?: Array<[string, string, number?]>; hires?: WhoHiresProps['rows']; hiresCite?: number }
 export interface CareerPathsProps { paths: CareerPath[]; selected?: number; onSelect?: (i: number) => void; onCite?: (n: number) => void }
-export interface AIExposureTableProps { rows: Array<{ career: string; growth: string; /** Leave out when there is no rating. */ level?: 1 | 2 | 3 | 4; text?: string }>; notRated?: string; year?: number; cite?: number; onCite?: (n: number) => void }
+export interface AIExposureTableProps { rows: Array<{ career: string; growth: string; /** Leave out when there is no rating. */ level?: 1 | 2 | 3 | 4; text?: string }>; notRated?: string; year?: number; cite?: number; /** The source of the growth figures. */ growthCite?: number; onCite?: (n: number) => void }
 export interface PathwayStep { when: string; title: string; body?: ReactNode; items?: ReactNode[]; dest?: boolean; destLabel?: string }
 export interface PathwayProps { steps: PathwayStep[]; variant?: 'arrow' | 'track' }
 export interface StatCalloutProps { value: string; cite?: number; onCite?: (n: number) => void; children?: ReactNode }

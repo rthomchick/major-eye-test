@@ -43,6 +43,7 @@ Design each template at 1280px (desktop) and 390px (phone).
 - In `bundle.css`, a component's `--auto` rules repeat its `--phone` rules inside the breakpoint. Change both together.
 - With JavaScript off, folded content opens and controls that need a script are hidden, the feedback bar included.
 - Text at 200% on a phone leaves about 195px of room. At 300px and under, side-by-side parts stack and long headings get smaller, so nothing scrolls sideways.
+- Interest letters stack at 340px and under. The smallest phone width supported is 320px.
 
 ## On paper
 

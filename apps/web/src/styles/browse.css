@@ -28,4 +28,6 @@
   .browse-jump { display: none; }
   .browse-fields { margin: 22px calc(-1 * var(--gutter-phone)) 0; padding: 0; background: var(--surface-card); }
 }
+/* On a small tablet, the search box gets the whole row */
+@media (min-width: 600.02px) and (max-width: 769.98px) { .browse-find { grid-template-columns: minmax(0, 1fr); } }
 @media print { .browse-find { display: none; } }

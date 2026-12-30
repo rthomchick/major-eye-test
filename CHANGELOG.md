@@ -6,6 +6,8 @@ What changed in Major Eye Test, newest first.
 
 ### Added
 
+- Checks for the faults found in stage 5: labels in a major's banner and the AI table stay inside their boxes, the test's buttons clear the feedback bar on three short phones, with room for phones that draw letters wider, the longest names fit the lenses on small tablets, interest code names don't touch at 320px, feedback errors start with the × icon, the arrows on Recent picks and Test history show from 601px, and screen readers get the right words for a toss-up and a guide card.
+- The behavior checks can run in another browser: `BROWSER=webkit node scripts/check-behavior.ts` uses the engine behind Safari.
 - One workspace for the website (`apps/web`) and the Carotte design system (`packages/carotte`), with every package locked to an exact version.
 - The website's shell: Astro 7 with its Node server, React 18, Carotte's styles, and fonts served from the site itself.
 - The device's theme: high contrast first, then dark, otherwise light. It's set before the page appears.
@@ -57,7 +59,7 @@ What changed in Major Eye Test, newest first.
 - Print a summary, on every finished guide: US Letter paper, black on white. It has the route the student chose and leaves out their interest code. It aims for one page, and a long one goes on to a second with its sections kept whole. A new check prints every finished guide, lists the ones that take two pages, and fails at three.
 - A check of the test's lenses: all 290 majors fit at five screen sizes, “5 in a row” shows only after a real fifth win, and a note on a phone makes the lenses smaller. It uses a new private page, `/dev/lenses`.
 - Home, at `/`: the eye chart, the setup card with its options, and Start. A counselor's link sets up the test for one visit and never replaces the student's own setup. A tester link saves its code and shows nothing.
-- Home's check: its links, messages, blocked saving, keyboard, and every width from 360 to 1366px. Each page's behavior checks now have their own file in `scripts/behavior/`.
+- Home's check: its links, messages, blocked saving, keyboard, and every width from 320 to 1366px. Each page's behavior checks now have their own file in `scripts/behavior/`.
 - Checks for small tablets, text at 200% on a phone, the feedback bar with JavaScript off, and how many pages a test result prints on. They're in `scripts/behavior/fits.ts`.
 - Checks for words that are cut off or on top of each other with text at 200% on a phone, on every kind of page, and for filling in the feedback form at that size by touch and by keyboard. They're in `scripts/behavior/large-text.ts`.
 - The Test page, at `/test`: one round at a time, by mouse, touch or keyboard, with Undo, Cancel and the playoff. A finished test is saved in the browser and opens its result.
@@ -69,6 +71,14 @@ What changed in Major Eye Test, newest first.
 
 ### Changed
 
+- Twelve approved pictures are new. Eight on the Major page show job growth's own source, two of the feedback sheet show the × icon, and two of the Test page on a phone show the smaller question. Richard approved them on Dec 30, 2026.
+- The smallest screen is now 320px wide, not 360px. The page checks look for sideways scrolling from there. The private `/dev/components` page stays at 360px. Richard decided this on Dec 30, 2026.
+- How it works says that the test starts with the student's last setup, that the browser remembers which messages they've seen, that a tab remembers their last search, and to close the tab on a shared computer. The feedback sheet says that it sends the section and two random IDs. Richard approved the words on Dec 30, 2026.
+- The spec, content models and page models match what the app does: ages with each figure, Show fewer, the AI table's headings and light colors on paper.
+- The arrows on Recent picks and Test history show on small tablets too, not only on wide screens. (Carotte)
+- Screen readers hear which letter of an interest code is a toss-up on a test card, and “Read the Geology guide” on a guide card. (Carotte)
+- Feedback errors start with an × icon, so they don't depend on color. (Carotte)
+- In high contrast, the keyboard's outline is thicker. (Carotte)
 - “Delete all my tests” now also deletes feedback that's waiting to send, the tester code and the browser's random ID. The choice of high school or community college stays. Richard approved this on Dec 29, 2026.
 - While a feedback note is sending, its questions are locked, so an answer can't change without being sent.
 - When every test was taken on one day, combined results show that date once: “Dec 20, 2026”.
@@ -96,6 +106,17 @@ What changed in Major Eye Test, newest first.
 
 ### Fixed
 
+- The AI table's job growth heading has its own source. It used to share the marker for the AI ratings. (Carotte and the app)
+- On short phones, the test's buttons no longer start under the feedback bar. On the narrowest ones, all three fit on one row. A note under the question can still push them down until the student scrolls.
+- On small tablets, the search box on Browse majors has the whole row.
+- In Safari's engine, a first visit to a section's address on How it works sometimes stopped halfway. The page now goes straight there, without gliding.
+- On small tablets, the labels in a major's banner stay inside their cards. (Carotte)
+- On small laptops, nothing in the AI table runs past its edge. (Carotte)
+- On small tablets, long names fit inside the test's lenses, with the streak badge too. (Carotte)
+- On phones 320px wide, the names in an interest code no longer touch. (Carotte)
+- Source markers and the links on test cards are easier to tap, and the keyboard's outline goes around them. (Carotte)
+- Links in the header no longer push each other aside when the mouse is over one. (Carotte)
+- “Jump to a field” closes when the keyboard moves on, and the option it's on scrolls into view. (Carotte)
 - If the college list can't load after “Show all”, the message and Try again come into view, screen readers read the message, and the keyboard is on Try again. Before, all of that was above the screen.
 - “Show fewer colleges” goes back to the end of the short list. It used to leave the student far down the page, in Sources.
 - The browser's own Print leaves out the college map if the country hasn't loaded yet. It used to print loose dots and numbers.

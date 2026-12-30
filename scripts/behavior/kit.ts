@@ -1,10 +1,13 @@
 // What the behavior checks share. Each page has its own file here, and scripts/check-behavior.ts runs them all.
 import fs from 'node:fs';
 import type { BrowserContextOptions, Page } from 'playwright';
+import { engine } from '../browser.ts';
 
 export const J = (file: string) => JSON.parse(fs.readFileSync(file, 'utf8'));
 export const DESKTOP = { width: 1280, height: 800 };
 export const PHONE = { width: 390, height: 664 };
+/** Safari’s Tab key skips links unless the student changes a setting. Option and Tab always reaches them, so that’s what these checks press there. */
+export const TAB = engine === 'webkit' ? 'Alt+Tab' : 'Tab';
 export const history = (count: number) => J(`fixtures/histories/${count}-tests.json`).tests;
 const fillIn = (words: string, fill: Record<string, string | number>) => words.replace(/\{(\w+)\}/g, (_, key) => String(fill[key]));
 export const app = (id: string, fill: Record<string, string | number> = {}): string => fillIn(J('data/app-text.json').find((t: any) => t.id === id).text, fill);
@@ -25,6 +28,10 @@ export const check = (name: string, page: string, run: Check['run'], options: Op
 
 export const frames = (tab: Page) => tab.evaluate(() => new Promise((r) => requestAnimationFrame(() => requestAnimationFrame(r))));
 export const ready = (tab: Page) => tab.waitForFunction(() => !document.querySelector('astro-island[ssr]'));
+/** Makes the processor slower. Only Chromium can, so in another browser the check runs at normal speed. */
+export const slowDown = async (tab: Page, times: number) => {
+  if (engine === 'chromium') await (await tab.context().newCDPSession(tab)).send('Emulation.setCPUThrottlingRate', { rate: times });
+};
 export const scrollTo = async (tab: Page, y: number) => {
   await tab.evaluate((y) => window.scrollTo({ top: y, behavior: 'instant' }), y);
   await frames(tab);
@@ -43,6 +50,33 @@ export const longestNames = () => {
   const majors = (J('data/majors.json') as { id: string; name: string }[]).map(({ id, name }) => ({ id, letters: Math.max(...name.match(/\p{L}+/gu)!.map((w) => w.length)) }));
   const tenth = majors.map((m) => m.letters).sort((a, b) => b - a)[9];
   return majors.filter((m) => m.letters >= tenth).map((m) => `/majors/${m.id}`);
+};
+/** Runs in the page: every word in `inside` that goes past the edge of its own `box`, and how many words it looked at */
+export const wordsPast = ({ box, inside = '' }: { box: string; inside?: string }) => {
+  const past: string[] = [];
+  let words = 0;
+  for (const e of document.querySelectorAll<HTMLElement>(box)) {
+    if (!e.getClientRects().length) continue;
+    const edge = e.getBoundingClientRect();
+    const walk = document.createTreeWalker(e, NodeFilter.SHOW_TEXT);
+    while (walk.nextNode()) {
+      const node = walk.currentNode as Text;
+      const from = node.parentElement!;
+      if (from.closest('.ct-sr') || (inside && !from.closest(inside)) || !from.checkVisibility({ visibilityProperty: true })) continue;
+      for (const { 0: word, index } of node.data.matchAll(/\S+/g)) {
+        const range = document.createRange();
+        range.setStart(node, index);
+        range.setEnd(node, index + word.length);
+        for (const r of range.getClientRects()) {
+          if (!r.width) continue;
+          words++;
+          const by = Math.max(edge.left - r.left, r.right - edge.right, edge.top - r.top, r.bottom - edge.bottom);
+          if (by > 0.5) past.push(`“${word}” is ${by.toFixed(1)}px past the edge`);
+        }
+      }
+    }
+  }
+  return { words, past };
 };
 export const near = (a: number, b: number, by = 1.5) => Math.abs(a - b) <= by;
 
@@ -75,7 +109,7 @@ export const worksByKeyboard = (page: string) => {
       const seen = new Set<string>();
       let last = '';
       for (let i = 0; i < 400; i++) {
-        await tab.keyboard.press('Tab');
+        await tab.keyboard.press(TAB);
         await tab.waitForTimeout(15);
         const at = await tab.evaluate(() => {
           const e = document.activeElement as HTMLElement;

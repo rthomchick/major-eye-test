@@ -1,5 +1,5 @@
 import { React, useState, useEffect, useRef, cx, Icon, StateIcon } from './shared.jsx';
-import { Button, FieldErrorText } from './actions.jsx';
+import { Button, ErrorMark, FieldErrorText } from './actions.jsx';
 import { say } from './text.jsx';
 
 /** A short confirmation that floats above the feedback bar. Success only. */
@@ -179,7 +179,7 @@ export function FeedbackSheet({
             </div>
             <div className="ct-sheet__foot">
               <div className="ct-sheet__in ct-sheet__footin">
-                <p className={cx('ct-sheet__status', statusKind && `ct-sheet__status--${statusKind}`)} role="status">{status}</p>
+                <p className={cx('ct-sheet__status', statusKind && `ct-sheet__status--${statusKind}`)} role="status">{status && statusKind === 'error' ? <ErrorMark /> : null}{status}</p>
                 <div className="ct-sheet__actions">
                   <Button variant="text" onClick={onCancel || onClose}>{say('feedback.cancel')}</Button>
                   <button type="submit" className="ct-btn ct-btn--primary ct-btn--sheet" disabled={!canSend} aria-disabled={!canSend || sending || undefined}>

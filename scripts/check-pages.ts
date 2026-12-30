@@ -11,13 +11,15 @@ const off = new Set(states.flatMap(([name, a]) => (scriptsOff(name) ? addresses(
 // The private previews of a printed page. Nobody taps paper, so the size of tap targets is the one rule they skip.
 const onPaper = new Set(states.flatMap(([name, a]) => (name === 'Printed' ? addresses(a).filter((page) => page.startsWith('/dev/states/')) : [])));
 const pages = only > 0 ? [process.argv[only + 1]] : [...new Set(['/dev/components', ...realPages, ...states.flatMap(([, a]) => addresses(a))])];
-// Real pages are measured at every width from 360 to 1366px. Private states reuse their parts, so those get every 40th width, and each side
+// Real pages are measured at every width from 320 to 1366px. Private states reuse their parts, so those get every 40th width, and each side
 // of the widths where Carotte's layout changes.
 const everyWidth = new Set(only > 0 ? pages : ['/dev/components', ...realPages]);
+// The narrowest screen a student can have. Students never see /dev/components, so that one starts at 360px.
+const narrowest = (page: string) => (page === '/dev/components' ? 360 : 320);
 const EDGES = [600, 601, 799, 800, 860, 861, 1366];
 const RULES = {
   opens: 'Every page opens without errors',
-  sideways: 'No sideways scrolling from 360px to 1366px wide',
+  sideways: 'No sideways scrolling from 320px to 1366px wide',
   text: 'No text under 14px, except the lens description at 13px',
   tap: 'Tap targets of at least 44 by 44px, except links inside a sentence or in the Sources list',
 };
@@ -197,7 +199,7 @@ await withSite(async (site, browser) => {
   type Size = (typeof SIZES)[number];
   const jobs = pages.flatMap((page) =>
     [
-      { sizes: SIZES.filter(([w]) => w < 864), from: 360, to: 863 },
+      { sizes: SIZES.filter(([w]) => w < 864), from: narrowest(page), to: 863 },
       { sizes: SIZES.filter(([w]) => w >= 864), from: 864, to: 1366 },
     ].flatMap(({ sizes, from, to }): { page: string; start: Size; sizes: Size[]; from: number; to: number }[] => {
       if (!everyWidth.has(page)) return [{ page, start: sizes[0], sizes, from, to }];
@@ -263,5 +265,5 @@ for (const p of list) {
   console.log(`STOP  ${p.file}: ${RULES[p.rule]}. ${says}, on ${p.page} at ${ranges(p.widths)}px wide`);
 }
 if (!targets) console.log('STOP  scripts/check-pages.ts: nothing was measured');
-console.log(list.length ? `${list.length} to fix` : `${pages.length} ${pages.length === 1 ? 'page passes' : 'pages pass'} at ${SIZES.length} sizes${process.env.GROUP ? ` (this is share ${process.env.GROUP})` : ''}, and don’t scroll sideways from 360 to 1366px`);
+console.log(list.length ? `${list.length} to fix` : `${pages.length} ${pages.length === 1 ? 'page passes' : 'pages pass'} at ${SIZES.length} sizes${process.env.GROUP ? ` (this is share ${process.env.GROUP})` : ''}, and don’t scroll sideways from 320 to 1366px${pages.includes('/dev/components') ? ' (/dev/components: from 360px)' : ''}`);
 process.exit(list.length || !targets ? 1 : 0);

@@ -6,7 +6,7 @@ import { majorStates } from '../../apps/web/src/dev/states/major.ts';
 import { sharedStates } from '../../apps/web/src/dev/states/shared.ts';
 import type { Acts } from '../../apps/web/src/dev/states/steps.ts';
 import { testStates } from '../../apps/web/src/dev/states/test.ts';
-import { PHONE, check, must } from './kit.ts';
+import { PHONE, check, must, slowDown } from './kit.ts';
 
 const SLOWER = 20; // times
 const PATIENCE = 60_000; // ms, because every page takes longer when it's slowed
@@ -29,8 +29,7 @@ for (const [page, states] of Object.entries(pages))
       viewport: PHONE,
       before: async (tab) => {
         tab.setDefaultTimeout(PATIENCE);
-        const tools = await tab.context().newCDPSession(tab);
-        await tools.send('Emulation.setCPUThrottlingRate', { rate: SLOWER });
+        await slowDown(tab, SLOWER);
       },
     }); // prettier-ignore
   }

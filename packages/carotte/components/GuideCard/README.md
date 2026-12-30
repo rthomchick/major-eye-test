@@ -10,6 +10,8 @@ Under “Explore your top majors” on Test result, three in a row. For a major 
 
 `name` · `href` · `line`.
 
+Read aloud as “Read the Geology guide”, or “Geology. See this major” with another `line`.
+
 ## Tokens
 
 `guidecard-bg`, `guidecard-bg-hover`, `guidecard-border`.

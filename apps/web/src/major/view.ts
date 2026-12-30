@@ -276,6 +276,7 @@ export function majorView(id: string, c: Content) {
       artNote: jobs.some((j) => j.written.artOrDesign) ? say('artNote') : undefined,
       year: span.length > 4 ? Number(lastYear(span)) : undefined,
       cite: cite(rated[0].figures.sources.aiRating),
+      growthCite: cite(first.outlook),
       rows: jobs.map((j) => {
         const level = LEVELS.indexOf(j.figures.aiRating);
         return { career: j.name, growth: signed(j.figures.growth), level: (level + 1 || undefined) as 1 | 2 | 3 | 4 | undefined, text: level < 0 ? undefined : say(LEVEL_WORDS[level]) };

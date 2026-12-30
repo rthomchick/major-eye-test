@@ -248,7 +248,7 @@ export function FieldDots({ title = 'Fields you showed interest in', note = 'Eac
 /** A large link to a major’s guide: the name, a line under it and an arrow. */
 export function GuideCard({ name, href = '#', line = say('map.read'), className }) {
   return (
-    <a className={cx('ct-guidecard', className)} href={href}>
+    <a className={cx('ct-guidecard', className)} href={href} aria-label={line === say('map.read') ? say('guideCard.label', { major: name }) : `${name}. ${line}`}>
       <span className="ct-guidecard__t"><b>{name}</b><span>{line}</span></span>
       <Icon name="arrow-right" size={22} />
     </a>
@@ -261,7 +261,7 @@ export function TestCard({ number, date, latest = false, headline, pickedMost, p
     <article className={cx('ct-testcard', className)} aria-label={say('testCard.label', { number, date })}>
       <div className="ct-testcard__top"><span><b>{say('testCard.number', { number })}</b>, {date}</span>{latest ? <Badge>{say('testCard.latest')}</Badge> : null}</div>
       <p className="ct-testcard__h">{headline}</p>
-      <p className="ct-testcard__meta">{say('testCard.pickedMost')} <a href={pickedHref}>{pickedMost}</a><br />{stats}<br />{say('testCard.code')} <b className="ct-code" aria-label={code}>{String(code).split('').map((l, i) => <span key={i} className={toss.includes(i) ? 'is-toss' : undefined}>{l}</span>)}</b></p>
+      <p className="ct-testcard__meta">{say('testCard.pickedMost')} <a href={pickedHref}>{pickedMost}</a><br />{stats}<br />{say('testCard.code')} <b className="ct-code" aria-hidden="true">{String(code).split('').map((l, i) => <span key={i} className={toss.includes(i) ? 'is-toss' : undefined}>{l}</span>)}</b><span className="ct-sr">{String(code).split('').join(' ')}{toss.map((i) => ` ${say('testCard.tossUp', { letter: String(code)[i] })}`).join('')}</span></p>
       <div className="ct-testcard__act">{href ? <a className="ct-textbtn" href={href} onClick={onView}>{say('common.viewResults')}</a> : <button type="button" className="ct-textbtn" onClick={onView}>{say('common.viewResults')}</button>}</div>
     </article>
   );

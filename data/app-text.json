@@ -649,6 +649,18 @@
     "when": "In Carotte: TestCard"
   },
   {
+    "id": "testCard.tossUp",
+    "kind": "screen-reader",
+    "text": "({letter} is a toss-up)",
+    "when": "In Carotte: TestCard"
+  },
+  {
+    "id": "guideCard.label",
+    "kind": "screen-reader",
+    "text": "Read the {major} guide",
+    "when": "In Carotte: GuideCard"
+  },
+  {
     "id": "common.takeAnother",
     "kind": "label",
     "text": "Take another test",
@@ -1330,7 +1342,7 @@
   {
     "id": "feedback.alsoSent",
     "kind": "message",
-    "text": "With your answers, we send the page you’re on, your device type, how many tests you’ve taken, your interest code and a random ID.",
+    "text": "With your answers, we send the page and section you’re on, your device type, how many tests you’ve taken, your interest code, and random IDs for your note and this browser.",
     "when": "Always"
   },
   {

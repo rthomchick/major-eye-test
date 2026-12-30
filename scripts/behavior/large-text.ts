@@ -2,7 +2,7 @@
 // fits.ts checks that nothing scrolls sideways. That misses words a card hides, which is why this looks at every word.
 import type { Page } from 'playwright';
 import { addresses, built, realPages, scriptsOff, staged } from '../browser.ts';
-import { PHONE, app, check, frames, longestNames, must } from './kit.ts';
+import { PHONE, TAB, app, check, frames, longestNames, must } from './kit.ts';
 
 // A 390px phone with everything twice as big has 195px of room
 const LARGE_TEXT = { viewport: { width: PHONE.width / 2, height: PHONE.height / 2 }, deviceScaleFactor: 2 };
@@ -130,7 +130,8 @@ check('Text at 200% on a 390px phone, the feedback form by keyboard: Tab reaches
   await sheet(tab).getByRole('radio').first().click(); // turns Send feedback on
   let reached = false;
   for (let i = 0; i < 20 && !reached; i++) {
-    await tab.keyboard.press('Tab');
+    await tab.keyboard.press(TAB);
+    await frames(tab); // Safari scrolls to it a moment later
     const at = await tab.evaluate(() => {
       const e = document.activeElement as HTMLElement;
       const box = e.getBoundingClientRect();
