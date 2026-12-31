@@ -1,0 +1,14 @@
+---
+// Every link to another site goes through here. Nothing has checked a draft's links yet, so one that isn't an ordinary web address shows as
+// text with a warning, and can't be pressed. Its address prints, for a reviewer who reads on paper.
+import { webAddress } from './view.ts';
+
+interface Props {
+  to: unknown;
+  text: string;
+}
+const { to, text } = Astro.props;
+const address = webAddress(to);
+---
+
+{address ? <Fragment><a class="ct-link" href={address}>{text}</a><span class="review-address">{address.replace(/^https?:\/\/(www\.)?/, '').replace(/\/$/, '')}</span></Fragment> : <Fragment>{text} <b>This link isn’t a web address: {String(to ?? 'it’s empty')}</b></Fragment>}

@@ -4,7 +4,7 @@ import fs from 'node:fs';
 import os from 'node:os';
 import path from 'node:path';
 import { addressOf, reader, reviewable, whatIs } from '../apps/web/src/dev/review/read.ts';
-import { reviewView } from '../apps/web/src/dev/review/view.ts';
+import { reviewView, webAddress } from '../apps/web/src/dev/review/view.ts';
 import { current, placeOf } from '../apps/web/src/dev/review/match.ts';
 const T = fs.mkdtempSync(path.join(os.tmpdir(), 'met-review-'));
 process.on('exit', () => fs.rmSync(T, { recursive: true, force: true }));
@@ -112,6 +112,12 @@ page('guide', 'geology', () => fs.copyFileSync(path.join(T, 'jobs/hydrologist.js
 is('a guide and a job with one ID each get an address', whatIs('geology', folders).kind === 'guide' && addressOf('job', 'geology', folders) === '/dev/review/job-geology' && whatIs('job-geology', folders).kind === 'job');
 is('an unknown ID, or one with a path in it, opens nothing', !whatIs('nothing', folders) && !whatIs('../majors', folders));
 is('every guide and job has a page', reviewable(folders).guides.length >= 3 && reviewable(folders).jobs.length >= 7);
+
+// ---------- Links ----------
+is('only ordinary web addresses can be pressed', webAddress('https://example.org/survey') === 'https://example.org/survey' && ['javascript:alert(1)', ' JavaScript:alert(1)', 'java\nscript:alert(1)', 'data:text/html,x', 'file:///etc', 'example.org', '', undefined].every((x) => webAddress(x) === undefined));
+const drawn = fs.readFileSync('apps/web/src/dev/review/ReviewPage.astro', 'utf8');
+const unchecked = [...drawn.matchAll(/href=\{([^}]*)/g)].map((m) => m[1]).filter((x) => !x.startsWith('`#') && !['j.href', 'v.twin'].includes(x));
+is('every link to another site is checked first', !unchecked.length && drawn.includes('<WebLink'), unchecked);
 
 console.log(`\n${good} of ${n} came out right`);
 process.exitCode = good === n ? 0 : 1;

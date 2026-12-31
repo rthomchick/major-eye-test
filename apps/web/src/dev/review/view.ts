@@ -1,5 +1,6 @@
 // Works out everything the private review page shows for one guide or job. The page then only draws it.
 // Drafts come here too, so any part can be missing.
+import { link } from '../../../../../schema/shared.ts';
 import { fingerprint } from '../../../../../scripts/fingerprint.ts';
 import { app } from '../../app-words.ts';
 import { spotValue } from '../../major/spots.ts';
@@ -8,6 +9,9 @@ import { addressOf, type Folders, type Reader } from './read.ts';
 
 /** Text in pieces: plain words, a source letter, a figure the site fills in, or a figure that isn't there yet */
 export type Piece = { kind: 'text' | 'letter' | 'figure' | 'no-figure'; text: string };
+/** The address, if it's an ordinary web one. A “javascript:” link would run code when it's pressed. */
+export const webAddress = (s: unknown): string | undefined => link.safeParse(s).data;
+
 export type Source = { title: string; organization: string; link: string; about: string };
 export type Said = { result: string; why: string; round: number; /** Only when it isn't word for word what the text says now */ read?: string };
 export type Proof = { letter?: string; passage: string; source?: Source; sourceId: string; covers?: string; unsure: boolean; said: Said[] };

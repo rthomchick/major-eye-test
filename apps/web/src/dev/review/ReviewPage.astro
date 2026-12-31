@@ -5,6 +5,7 @@ import Page from '../../layouts/Page.astro';
 import Checked from './Checked.astro';
 import './review.css';
 import { RESULTS, dayOf, type Block, type Estimate, type ReviewView, type ToDo } from './view.ts';
+import WebLink from './WebLink.astro';
 import Words from './Words.astro';
 
 interface Props {
@@ -16,7 +17,6 @@ const { view: v, banner } = Astro.props;
 const guide = v.kind === 'guide';
 const count = (what: string, n: number) => `${what} (${n})`;
 const bySection = (blocks: Block[]) => [...new Set(blocks.map((b) => b.section))].map((name) => ({ name, blocks: blocks.filter((b) => b.section === name) }));
-const site = (link: string) => link.replace(/^https?:\/\/(www\.)?/, '').replace(/\/$/, '');
 const start = (s: string) => s.charAt(0).toUpperCase() + s.slice(1);
 const nothing = !v.unchecked.length && !v.noResult.length && !v.problems.length && !v.notes.length && !v.changes.length;
 const estimates: [string, string, Estimate[]][] = [
@@ -69,7 +69,7 @@ const contents = [
               <div>
                 <h4 class="ct-type-label">{t.where}</h4>
                 <p>“{t.claim}”</p>
-                {t.source ? <p><a class="ct-link" href={t.source.link}>{t.source.title}</a><span class="review-address">{site(t.source.link)}</span></p> : <p>Its source is missing: {t.sourceId}</p>}
+                {t.source ? <p><WebLink to={t.source.link} text={t.source.title} /></p> : <p>Its source is missing: {t.sourceId}</p>}
                 {t.passage && <p class="review-soft">Look for: “{t.passage}”</p>}
                 <p class="review-soft">Why Claude couldn’t check it: {t.why}</p>
               </div>
@@ -133,7 +133,7 @@ const contents = [
                   <div class="review-proof">
                     {p.source ? (
                       <Fragment>
-                        <p>{p.letter && `[${p.letter}] `}<a class="ct-link" href={p.source.link}>{p.source.title}</a><span class="review-address">{site(p.source.link)}</span></p>
+                        <p>{p.letter && `[${p.letter}] `}<WebLink to={p.source.link} text={p.source.title} /></p>
                         <p class="review-soft">{p.source.organization}. {p.source.about}.</p>
                       </Fragment>
                     ) : <p><b>This source is missing: {p.sourceId}</b></p>}
@@ -185,7 +185,7 @@ const contents = [
       <section id="photo" data-part="photo">
         <h2 class="ct-type-section-title">Photo</h2>
         <p>{banner.missing ?? 'This is the top of the page as students will see it. Your sign-off approves the photo and its crop too. Check that no face or logo is recognizable, and that the crop keeps what matters.'}</p>
-        {v.photoReason && <p><b>Why Claude picked {banner.missing ? 'the photo it suggests' : 'it'}:</b> {v.photoReason.why} <a class="ct-link" href={v.photoReason.page}>See the whole photo on Unsplash</a></p>}
+        {v.photoReason && <p><b>Why Claude picked {banner.missing ? 'the photo it suggests' : 'it'}:</b> {v.photoReason.why} <WebLink to={v.photoReason.page} text="See the whole photo on Unsplash" /></p>}
         <div class="review-banner"><MajorBanner name={banner.name} lede={banner.lede} stats={banner.stats} photo={banner.photo} /></div>
       </section>
     )}
@@ -203,7 +203,7 @@ const contents = [
               <p class="review-soft">{q.why}</p>
             </div>
             <div>
-              <p><a class="ct-link" href={q.link}>Where they said it</a><span class="review-address">{site(q.link)}</span></p>
+              <p><WebLink to={q.link} text="Where they said it" /></p>
               <p class="review-soft">Saved passage: “{q.passage}”</p>
               <Checked said={q.checked ? [{ ...q.checked, round: 1 }] : []} none="The checker hasn’t looked at this one." />
               {q.checked && q.checked.result !== 'supported' && <p><b>Don’t pick this one.</b></p>}
@@ -213,7 +213,7 @@ const contents = [
         {v.videos.length > 0 && <Fragment><h3 class="ct-type-subhead">{count('Videos', v.videos.length)}</h3><p>Play the one you like, and check that it has captions.</p></Fragment>}
         {v.videos.map((m) => (
           <article class="review-row">
-            <div><p><a class="ct-link" href={m.link}>{m.title}</a><span class="review-address">{site(m.link)}</span></p><p>{m.madeBy}</p></div>
+            <div><p><WebLink to={m.link} text={m.title} /></p><p>{m.madeBy}</p></div>
             <div><p class="review-soft">{m.why}</p></div>
           </article>
         ))}
@@ -232,7 +232,7 @@ const contents = [
                 <h4 class="ct-type-label">{b.label}</h4>
                 <div>
                   <Words lines={b.lines} list={b.list} />
-                  {b.link && <p><a class="ct-link" href={b.link}>Play it on its own site</a><span class="review-address">{site(b.link)}</span></p>}
+                  {b.link && <p><WebLink to={b.link} text="Play it on its own site" /></p>}
                   <Checked said={b.other} />
                 </div>
               </article>

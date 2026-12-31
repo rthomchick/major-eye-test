@@ -7,7 +7,7 @@ import Page from '../layouts/Page.astro';
 import { majorView } from '../major/view.ts';
 import { addressOf, reader, reviewable, whatIs } from './review/read.ts';
 import ReviewPage from './review/ReviewPage.astro';
-import { reviewView } from './review/view.ts';
+import { reviewView, webAddress } from './review/view.ts';
 import './review/review.css';
 
 const root = path.resolve('../..');
@@ -32,7 +32,7 @@ if (view?.kind === 'guide') {
   const picture = view.photo && files.picture(view.photo.id);
   const { photographer, page: photoPage } = view.photo ?? {};
   // The photo can still be waiting for this sign-off, so it isn't among the site's own files yet
-  const own = picture && { src: `data:image/webp;base64,${picture.toString('base64')}`, credit: photographer.name, creditHref: photographer.profile, photoHref: photoPage };
+  const own = picture && { src: `data:image/webp;base64,${picture.toString('base64')}`, credit: photographer.name, creditHref: webAddress(photographer.profile), photoHref: webAddress(photoPage) };
   const missing = own
     ? undefined
     : `${view.photo ? 'The photo is on the list, but its picture hasn’t been cropped yet.' : 'This guide has no photo of its own yet.'} Without one, students see the photo for its whole field, or no photo. That doesn’t hold up the guide.`;
