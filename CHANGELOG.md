@@ -74,6 +74,7 @@ What changed in Major Eye Test, newest first.
 
 ### Changed
 
+- The approved picture of the Major page with JavaScript off, on a phone, is new, because a day in the life has more room for its times. Richard approved it on Dec 31, 2026.
 - On small tablets, up to 860px wide, a day in the life and the pathway run down the page, as they do on phones. Up to 1040px, so do the AI table and the steps before your first job. The notes in `character-limits.json` say so, and no limit changed. (Carotte)
 - The spec, content models and content schema say that every character limit is decided, and that the AI table's third heading has its own line up to 1040px.
 - Four more approved pictures of the Major page on a phone are new, because the AI table keeps its third heading. Richard approved them on Dec 30, 2026.
