@@ -14,6 +14,7 @@
     "dev": "node scripts/make-samples.ts && CONTENT=samples npm run dev --workspace=web",
     "sign-off": "node scripts/sign-off.ts",
     "review": "CONTENT=review npm run dev --workspace=web -- --open /dev/review",
+    "check-links": "node scripts/check-links.ts",
     "majors": "node scripts/make-majors.ts",
     "colleges": "node scripts/get-colleges.ts",
     "photos": "node scripts/crop-photos.ts",
