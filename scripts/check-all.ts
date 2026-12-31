@@ -63,6 +63,8 @@ for (const r of failed) {
 }
 const look = new Set(results.flatMap((r) => r.out.split('\n').filter((l) => /^(WARN|LOOK)\b/.test(l))));
 if (look.size) console.log(`\nTo look at (these don’t stop anything):\n${[...look].map((l) => '  ' + l.replace(/^(WARN|LOOK)\s+/, '')).join('\n')}`);
+// What a check says it covered, when that's not everything
+for (const l of results.flatMap((r) => r.out.split('\n').filter((l) => /^NOTE\b/.test(l)))) console.log(`\n${l.replace(/^NOTE\s+/, '')}`);
 const later = results.find((r) => r.step === data)?.out.match(/(\d+) missing until a later stage/)?.[1];
 if (Number(later)) console.log(`\n${later} things are missing from data/ until a later stage. “npm run validate” lists them.`);
 console.log(failed.length ? `\n${failed.length} of ${results.length} checks failed` : `\nAll ${results.length} checks passed`);

@@ -2,8 +2,9 @@
 // on white, with no text under 11 point. One page is the aim, with two lines in each list if that makes it fit. Two pages are fine, with all three
 // lines, and get listed. Three or more fail.
 // Checks the sample guides, three made-up long ones, and the real guides in the live build once there are any.
-// Then it prints each guide's whole page, as the browser's own Print does from a computer, on two papers at many scales. The sources and photo
-// credits come last, so they're what goes missing if the page gets longer after the browser has counted its sheets.
+// Then it prints whole pages, as the browser's own Print does from a computer, on two papers at many scales. The sources and photo credits come
+// last, so they're what goes missing if the page gets longer after the browser has counted its sheets. It prints every sample guide from three
+// widths. Of the real guides, it prints only the three with the longest pages, from one width, so it stays quick when there are many.
 //   node scripts/check-print.ts [--save <folder>]   also saves each PDF
 import fs from 'node:fs';
 import path from 'node:path';
@@ -97,11 +98,12 @@ const checkAll = (jobs: Job[], entry: string) =>
 
 // The fault this looks for only shows when the last sheet is nearly full. Which scale does that depends on the guide's length, so it tries many.
 const COMPUTERS = [1024, 1366, 1920];
+const ONE_COMPUTER = 1366; // a common Chromebook, for the real guides
+const LONGEST = 3;
 const SCALES = Array.from({ length: 21 }, (_, i) => 50 + i * 5); // percent
-/** Guides under construction too: they have sources, and the map of related majors */
-const checkWhole = (folder: string, entry: string) =>
+const checkWhole = (folder: string, ids: string[], widths: number[], entry: string) =>
   withSite(async (site, browser) => {
-    const jobs = guidesIn(folder).flatMap((file) => COMPUTERS.flatMap((width) => (['Letter', 'A4'] as const).map((paper) => ({ id: file.slice(0, -5), width, paper }))));
+    const jobs = ids.flatMap((id) => widths.flatMap((width) => (['Letter', 'A4'] as const).map((paper) => ({ id, width, paper }))));
     await each(jobs, TABS, async ({ id, width, paper }) => {
       const where = `${folder}/guides/${id}.json, the whole page on ${paper} from a ${width}px window`;
       const context = await browser.newContext({ viewport: { width, height: 800 }, reducedMotion: 'reduce' });
@@ -129,6 +131,31 @@ const checkWhole = (folder: string, entry: string) =>
       await context.close();
     });
   }, [], entry);
+
+/** The guides with the longest pages, longest first. A page that won't open is a fault, not a short page. */
+async function longest(ids: string[], entry: string): Promise<string[]> {
+  const pages: { id: string; height: number }[] = [];
+  await withSite(async (site, browser) => {
+    await each(ids, TABS, async (id) => {
+      const context = await browser.newContext({ viewport: { width: ONE_COMPUTER, height: 800 }, reducedMotion: 'reduce' });
+      try {
+        const tab = await context.newPage();
+        const answer = await tab.goto(`${site}/majors/${id}`);
+        if (!answer?.ok()) throw new Error(`The page didn’t open: ${answer?.status()}`);
+        await tab.waitForFunction(() => !document.querySelector('astro-island[ssr]'));
+        await tab.evaluate(() => document.fonts.ready.then(() => undefined));
+        pages.push({ id, height: await tab.evaluate(() => document.documentElement.scrollHeight) });
+      } catch (e) {
+        stops.push(`data/guides/${id}.json, measuring the page: ${(e as Error).message.split('\n')[0]}`);
+      }
+      await context.close();
+    });
+  }, [], entry);
+  const picked = pages.sort((a, b) => b.height - a.height || a.id.localeCompare(b.id)).slice(0, LONGEST);
+  const names = picked.map((p) => `${p.id} (${p.height.toLocaleString('en-US')}px)`).join(', ');
+  console.log(`NOTE  Real guides, the whole page: checked the ${picked.length} longest of ${ids.length} finished, from a ${ONE_COMPUTER}px window: ${names}`);
+  return picked.map((p) => p.id);
+}
 
 const J = (file: string) => JSON.parse(fs.readFileSync(file, 'utf8'));
 const guidesIn = (folder: string): string[] => {
@@ -161,12 +188,14 @@ const madeUp: Job[] = ([['one-page', 1], ['two-pages', 2], ['three-pages', 3]] a
   })),
 );
 await checkAll([...samples, ...madeUp], 'apps/web/dist-samples/server/entry.mjs');
-await checkWhole('fixtures', 'apps/web/dist-samples/server/entry.mjs');
+// Samples under construction too: they have sources, and the map of related majors
+await checkWhole('fixtures', guidesIn('fixtures').map((f) => f.slice(0, -5)), COMPUTERS, 'apps/web/dist-samples/server/entry.mjs');
 const real = finished('data');
 if (real.length) {
   await checkAll(real, 'apps/web/dist/server/entry.mjs');
-  await checkWhole('data', 'apps/web/dist/server/entry.mjs');
-} else console.log('Real guides: none are finished yet');
+  const ids = [...new Set(real.map((job) => job.name))];
+  await checkWhole('data', await longest(ids, 'apps/web/dist/server/entry.mjs'), [ONE_COMPUTER], 'apps/web/dist/server/entry.mjs');
+} else console.log('NOTE  Real guides, printing: none are finished yet');
 seen.sort().forEach((s) => console.log('  ok  ' + s));
 long.sort().forEach((s) => console.log('LOOK  ' + s));
 stops.sort().forEach((s) => console.log('STOP  ' + s));

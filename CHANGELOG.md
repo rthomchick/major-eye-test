@@ -109,7 +109,7 @@ What changed in Major Eye Test, newest first.
 
 ### Fixed
 
-- Printing a whole Major page from a computer, with the browser's own Print, no longer leaves out the end of the page, such as the Sources list. The map of related majors used to change to its taller phone drawing after the browser had counted the sheets. The print check now prints each guide at 21 scales, on Letter and A4. (Carotte)
+- Printing a whole Major page from a computer, with the browser's own Print, no longer leaves out the end of the page, such as the Sources list. The map of related majors used to change to its taller phone drawing after the browser had counted the sheets. The print check now prints whole pages at 21 scales, on Letter and A4: every sample guide, and the three real guides with the longest pages. (Carotte)
 - In Safari, the Tab key no longer leaves the open feedback sheet. In every browser, Tab still skips what's locked while a note sends, keeps its place after an answer is cleared, selects the tester code and shows its outline. (Carotte)
 - On phones and small laptops, the AI table keeps its third heading, “How much AI can do”, on its own line with its source marker. (Carotte)
 - On the smallest tablets, the “5 in a row” badge clears the edge of the lens, also while it moves. (Carotte)

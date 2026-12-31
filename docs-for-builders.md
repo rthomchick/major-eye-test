@@ -47,6 +47,7 @@ Other pages rely on these. If one has to change, stop and tell Richard, so it's 
 - **Print a summary** marks the page with `data-print="summary"`, then opens the print window: `src/major/print-summary.ts`, `Summary.astro` and `src/styles/summary.css`. The browser's own Print never sets that mark, so it prints the full page.
 - Each part marked `data-whole` stays on one page. Mark any part you add, and never make the text smaller than 11 point.
 - `scripts/check-print.ts` fails at three pages. Then ask Richard what to cut. To save the PDFs, add `--save <folder>`.
+- That check also prints whole pages with the browser's own Print, and looks for every source and photo credit. It prints every sample guide from three computer widths. Of the finished guides in `data/`, it prints only the three with the longest pages, from one width, so it stays quick when there are many. Its output names the three, and so does `npm run check`.
 
 ## The student's own results
 
@@ -153,7 +154,7 @@ State pages keep made-up tests in memory only, and exist only on the sample site
 | The related-majors map, for all 290 majors | `scripts/check-map.ts` | `node scripts/check-map.ts geology` |
 | Scrolling sideways, text size, tap targets, at every page size | `scripts/check-pages.ts`, by itself | `node scripts/check-pages.ts --page /majors/geology` |
 | The test's lenses, for all 290 majors: nothing cut, “5 in a row” only after a fifth win and inside the glass, room for a note | `scripts/check-lenses.ts`, on `/dev/lenses` | `node scripts/check-lenses.ts 1366x641` |
-| The printed summary: two pages at most, sections whole, black, 11 point or bigger. The browser's own Print: every source, at 21 scales on Letter and A4 | `scripts/check-print.ts`, by itself | `node scripts/check-print.ts` |
+| The printed summary: two pages at most, sections whole, black, 11 point or bigger. The browser's own Print: every source, at 21 scales on Letter and A4, for every sample guide and the three real guides with the longest pages | `scripts/check-print.ts`, by itself | `node scripts/check-print.ts` |
 | How each state looks, in three themes | `scripts/take-screenshots.ts`, by itself | Open `screenshots/index.html` |
 
 - The last five open the finished sample site, so run `npm run build:samples` first.
