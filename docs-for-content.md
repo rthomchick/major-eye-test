@@ -48,4 +48,19 @@ npm run sign-off -- guide geology "Richard"
 
 **After the sign-off:** if the text, the photo, its crop center or the picture itself changes, the build stops until Richard signs off again. Run the same command. A typo fix can renew the text's sign-off, but not the photo's.
 
+**Checking links:** run it before a guide is published, and once a year. It needs the internet.
+
+```sh
+npm run check-links -- --guide geology   # one guide: its sources, jobs, photo, quote and video
+npm run check-links                      # every link in data/, which takes several minutes
+```
+
+- It opens one page at a time on each site, with a pause between them. It tries a link with no answer once more at the end.
+- **Broken:** the page or site is gone, a browser would show a security warning, or a source's page now goes to the site's front page. Open it to be sure, then find a better link.
+- **Open these yourself:** the site turns scripts away, so the check can't tell. Don't disguise the script to get in.
+- **No answer:** run it again another day before changing anything.
+- It only warns. It never changes a file or stops a build, and it isn't part of `npm run check`.
+- For a college's broken address, follow "College addresses that don't work" above. The check leaves out college addresses that the site doesn't use.
+- A link that opens can still show the wrong page. The check can't tell, so a person still reads each source.
+
 Get a picture's address from `virtual:photo-files`, by its Unsplash ID.
