@@ -48,7 +48,7 @@ If a required field has no evidence, leave it out, add a reviewer note, finish t
 
 1. Run `node scripts/check.ts --guide <id>`, then `node scripts/check.ts`. Run both, because the first one misses some problems. A job only has the second.
 2. Fix every problem in your own file. Don't fix anyone else's. The shared rules say what to do about those.
-3. Compare each field with `data/character-limits.json`. The script doesn't measure most guide and job fields yet, so count the characters with a short command. Don't count source markers such as `[a]`.
+3. Fix every field that the check script says is too long.
 4. Answer lines 1–10 and 15–22 of the style guide's review checklist. Every answer has to be yes. Name any line you weren't sure about in your summary.
 5. Read each warning. Fix it, or be able to say why it's fine.
 

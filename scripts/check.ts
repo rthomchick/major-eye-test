@@ -216,7 +216,8 @@ for (const d of M.LATER_DETAILS) {
 }
 
 // 2. Between files. Only runs on files that are fine by themselves, so one mistake gives one message.
-if (!stops.length) {
+const first = [...stops]; // what has to be fixed before these can run
+if (!first.length) {
   const by = (a: any[]) => Object.fromEntries(a.map((x) => [x.id, x])),
     mj = by(majors),
     mf = by(majorFig),
@@ -676,8 +677,20 @@ if (!stops.length) {
 const one = arg('guide');
 if (one) {
   const w = `guides/${one}.json`;
-  console.log(`${one}: ${guides[String(one)]?.status ?? 'no guide yet'}`);
+  const exists = fs.existsSync(path.join(dir, w));
+  console.log(`${one}: ${guides[String(one)]?.status ?? (exists ? 'the guide’s file can’t be read, or has no status' : 'no guide yet')}`);
   const mine = (a: string[]) => a.filter((x) => x.startsWith(w)).map((x) => x.slice(w.length + 2));
+  // A short list can mean that the guide is nearly done, or that most checks never ran. So say which.
+  if (exists && first.length) {
+    const others = first.filter((x) => !x.startsWith(w));
+    console.log('NOT FULLY CHECKED. Most checks on this guide were skipped, so the lists below can be missing things.');
+    if (others.length) {
+      console.log(`Fix this in ${others.length === 1 ? 'another file' : 'other files'} first (${others.length})`);
+      others.slice(0, 10).forEach((x) => console.log('  - ' + x));
+      if (others.length > 10) console.log(`  - and ${others.length - 10} more. “node scripts/check.ts” lists them all`);
+    }
+    if (others.length < first.length) console.log('Fix what’s under “To fix” first, then run this again.');
+  }
   [
     ['To fix', mine(stops)],
     ['Still to write', gaps[String(one)] ?? []],
