@@ -83,7 +83,7 @@
     "fewest": 3,
     "most": 5,
     "ifTooLong": "fails-the-check",
-    "setBy": "Five courses in the last step at 601px. Five are drawn",
+    "setBy": "Five courses in the last step, back when it was a column at 601px. The steps stack there now, and that column is at least 150px, at 861px. Five are drawn",
     "status": "decided",
     "source": "Measured in the real pages. Approved by Richard, Dec 30, 2026."
   },
@@ -151,7 +151,7 @@
     "fewest": 4,
     "most": 5,
     "ifTooLong": "wraps",
-    "setBy": "71px columns at 601px with five stops",
+    "setBy": "Five stops in 71px columns at 601px. They stack there now, and their columns are at least 123px, at 861px",
     "status": "decided",
     "source": "Measured in the real pages. Approved by Richard, Dec 30, 2026."
   },
@@ -171,7 +171,7 @@
     "device": "both",
     "limit": 25,
     "ifTooLong": "fails-the-check",
-    "setBy": "71px columns at 601px",
+    "setBy": "71px columns at 601px. The stops stack there now, and their columns are at least 123px, at 861px",
     "status": "decided",
     "source": "Measured in the real pages. Approved by Richard, Dec 30, 2026."
   },
@@ -269,7 +269,7 @@
     "device": "both",
     "limit": 20,
     "ifTooLong": "fails-the-check",
-    "setBy": "85px columns at 861px",
+    "setBy": "85px columns at 861px. The steps stack there now, and their columns are at least 145px, at 1041px",
     "status": "decided",
     "source": "Measured in the real pages. Approved by Richard, Dec 30, 2026."
   },
@@ -279,7 +279,7 @@
     "device": "both",
     "limit": 40,
     "ifTooLong": "fails-the-check",
-    "setBy": "85px columns at 861px",
+    "setBy": "85px columns at 861px. The steps stack there now, and their columns are at least 145px, at 1041px",
     "status": "decided",
     "source": "Measured in the real pages. Approved by Richard, Dec 30, 2026."
   },
@@ -289,7 +289,7 @@
     "device": "both",
     "limit": 120,
     "ifTooLong": "fails-the-check",
-    "setBy": "85px columns at 861px",
+    "setBy": "85px columns at 861px. The steps stack there now, and their columns are at least 145px, at 1041px",
     "status": "decided",
     "source": "Measured in the real pages. Approved by Richard, Dec 30, 2026."
   },

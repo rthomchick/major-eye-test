@@ -31,7 +31,7 @@ Use the `space-…` steps for padding and gaps. The number in the name is the pi
 ## Breakpoints
 
 - `bp-phone` (600px): the phone layout, on every page and component. Three exceptions: the header shows its Menu button below 800px, the results card has one column below 800px (on screens only), and the lenses keep their phone form on a phone turned sideways.
-- `bp-narrow` (860px): two-column heroes and card grids stack or drop to two columns.
+- `bp-narrow` (860px): two-column heroes and card grids stack or drop to two columns. A major’s day and pathway run down the page. The AI table and the first-job steps do so up to 1040px.
 - `bp-wide` (1099px): the section rail on a major guide gives way to the section bar.
 
 Design each template at 1280px (desktop) and 390px (phone).

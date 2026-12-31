@@ -6,6 +6,7 @@ What changed in Major Eye Test, newest first.
 
 ### Added
 
+- Checks for long names and long words. All 290 majors' names stay inside the banner's text column at eight widths, from 320 to 1280px. A word as long as “recommendations” in a day in the life, a pathway step, a first-job step or the AI table never sticks out on small tablets and small laptops, and never makes the page scroll sideways with text at 200%.
 - Character limits for guides, jobs, quotes and slider labels, in `data/character-limits.json`, plus the fewest and most of each thing that repeats. The build stops if text is too long, or if a finished guide has too few or too many. A test breaks each limit once.
 - Checks for the faults found in stage 5: labels in a major's banner and the AI table stay inside their boxes, the test's buttons clear the feedback bar on three short phones, with room for phones that draw letters wider, the longest names fit the lenses on small tablets, interest code names don't touch at 320px, feedback errors start with the × icon, the arrows on Recent picks and Test history show from 601px, and screen readers get the right words for a toss-up and a guide card.
 - The behavior checks can run in another browser: `BROWSER=webkit node scripts/check-behavior.ts` uses the engine behind Safari.
@@ -73,6 +74,9 @@ What changed in Major Eye Test, newest first.
 
 ### Changed
 
+- The approved picture of the Major page with JavaScript off, on a phone, is new, because a day in the life has more room for its times. Richard approved it on Dec 31, 2026.
+- On small tablets, up to 860px wide, a day in the life and the pathway run down the page, as they do on phones. Up to 1040px, so do the AI table and the steps before your first job. The notes in `character-limits.json` say so, and no limit changed. (Carotte)
+- The spec, content models and content schema say that every character limit is decided, and that the AI table's third heading has its own line up to 1040px.
 - Four more approved pictures of the Major page on a phone are new, because the AI table keeps its third heading. Richard approved them on Dec 30, 2026.
 - Twelve approved pictures are new. Eight on the Major page show job growth's own source, two of the feedback sheet show the × icon, and two of the Test page on a phone show the smaller question. Richard approved them on Dec 30, 2026.
 - The smallest screen is now 320px wide, not 360px. The page checks look for sideways scrolling from there. The private `/dev/components` page stays at 360px. Richard decided this on Dec 30, 2026.
@@ -110,6 +114,10 @@ What changed in Major Eye Test, newest first.
 
 ### Fixed
 
+- A long major name in the banner gets smaller until its longest word fits. (Carotte)
+- In a day in the life, a time as long as “12:30 pm” has room beside the timeline. (Carotte)
+- A word too long for its line breaks, also with text at 200%, so it doesn't stick out or make the page scroll sideways. (Carotte)
+- With JavaScript off and text at 200%, a long job name no longer runs into its card's margin. The large text check used to let that one pass, and now it doesn't. (Carotte)
 - On small laptop windows, from 861 to 1040px wide, a guide's Career outlook heading was squeezed into a narrow column. The figures now go under it there.
 - Source markers, such as [2], are real links, so they go to their source with JavaScript off. They used to be buttons that did nothing. With JavaScript on, they still open a folded list and move to the source, and Command, Control or Shift opens the source in a tab or window of its own. When two markers are on neighboring lines, a press on either number now goes to its own source. The lower one used to cover the upper one. The page check now measures every marker, and a new check presses every one on two finished guides. (Carotte and the app)
 - Printing a whole Major page from a computer, with the browser's own Print, no longer leaves out the end of the page, such as the Sources list. The map of related majors used to change to its taller phone drawing after the browser had counted the sheets. The print check now prints whole pages at 21 scales, on Letter and A4: every sample guide, and the three real guides with the longest pages. (Carotte)

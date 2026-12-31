@@ -6,7 +6,7 @@ Will AI take my job: each career’s growth and how much of its work AI can do, 
 
 Beside the “Will AI take my job?” answer in Careers. Levels 1–4 read Low, Moderate, High, Very high. The words always come with the squares. A job with no `level` shows `notRated` instead, the page's text for it. Keep the note that the rating compares jobs with each other.
 
-On phones, and from 861 to 1040px where the table sits in half a page, each row stacks: career and growth on one line, the squares and words below. The headings stack the same way: Career and Job growth by {year} on one line, How much AI can do below. Both source markers show at every size.
+At 1040px wide and under, each row stacks: career and growth on one line, the squares and words below. The headings stack the same way: Career and Job growth by {year} on one line, How much AI can do below. Both source markers show at every size.
 
 ## Props
 

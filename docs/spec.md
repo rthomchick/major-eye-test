@@ -681,7 +681,7 @@ Every pull request must keep the whole-product checks green; the hero banner par
 - [ ] The phone layout starts at 600px on every page and component, checked at 600px and 601px. The header and the results card’s columns are the exceptions, checked at 799px and 800px
 - [ ] Every tap target is at least 44×44px, including the wordmark, breadcrumb, chips, map buttons, the High school / Community college switch and citation markers; links inside a sentence are exempt, and so are links in the Sources list. Two source markers side by side share the space between them, so each can be as narrow as 30px. Markers on neighboring lines share it too, so each can be as small as 24×24px, and a press on a number always goes to its own source
 - [ ] No text is under 14px except the 13px lens description. Today the phone wordmark, the chart axis and key labels, and the map labels are too small
-- [ ] On phones and small laptops, the AI table keeps all three headings, with “How much AI can do” on its own line
+- [ ] Up to 1040px wide, the AI table keeps all three headings, with “How much AI can do” on its own line
 - [ ] With the keyboard open, the feedback comment box and Send feedback stay in view
 - [ ] No page scrolls sideways from 320px to 1366px wide
 - [ ] With text enlarged to 200%, no page scrolls sideways and both majors’ names stay readable in the lenses

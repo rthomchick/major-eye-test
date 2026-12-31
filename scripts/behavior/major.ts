@@ -241,9 +241,9 @@ check('AI table: its three headings show at every size, and both source markers 
     must(says.length === 3 && says[0] === app('ai.career') && /^Job growth by \d{4}$/.test(says[1]) && says[2] === app('ai.exposure'), `At ${width}px wide, the headings that show are “${says.join('”, “')}”`);
     must(shown.every((h) => h.inside), `At ${width}px wide, “${shown.find((h) => !h.inside)?.says}” goes past the table’s edge`);
     for (const [i, a] of shown.entries()) for (const b of shown.slice(i + 1)) must(a.box[2] <= b.box[0] || b.box[2] <= a.box[0] || a.box[3] <= b.box[1] + 1 || b.box[3] <= a.box[1] + 1, `At ${width}px wide, “${a.says}” and “${b.says}” overlap`);
-    // On phones and small laptops, “How much AI can do” has a line of its own under the other two. Anywhere else, all three share one. (docs/spec.md)
+    // Up to 1040px wide, “How much AI can do” has a line of its own under the other two. Anywhere wider, all three share one. (docs/spec.md)
     const [career, , exposure] = shown.map((h) => h.box);
-    const ownLine = width <= 600 || (width >= 861 && width <= 1040);
+    const ownLine = width <= 1040;
     must(ownLine ? exposure[1] >= career[3] - 1 && Math.abs(exposure[0] - career[0]) < 1 : exposure[1] < career[3], `At ${width}px wide, “${says[2]}” ${ownLine ? 'isn’t on a line of its own' : 'isn’t beside the others'}`);
     const firstJob = await tab.locator('.ct-aitable li').first().evaluate((e) => e.getBoundingClientRect().top);
     must(shown.every((h) => h.box[3] <= firstJob), `At ${width}px wide, a heading runs into the first job`);
@@ -259,6 +259,70 @@ check('AI table: its three headings show at every size, and both source markers 
     }
   }
 }); // prettier-ignore
+
+// ---------- Long names and long words ----------
+check(`All ${majors.length} majors: the name stays inside the banner’s text column`, '/majors/geology', async (tab) => {
+  // Opening 290 pages at eight widths is slow. So this puts the banner from every major's own page on this one, and measures them together.
+  const names = await tab.evaluate(async (ids) => {
+    const banner = async (id: string) => new DOMParser().parseFromString(await (await fetch(`/majors/${id}`)).text(), 'text/html').querySelector('.ct-banner')!;
+    document.querySelector('.ct-banner')!.replaceWith(...(await Promise.all(ids.map(banner))));
+    await document.fonts.ready;
+    return [...document.querySelectorAll('.ct-banner h1')].map((h) => h.textContent);
+  }, majors.map((m: any) => m.id));
+  must(names.join('|') === majors.map((m: any) => m.name).join('|'), `It found ${names.length} names, and they aren’t the ${majors.length} majors`);
+  for (const width of [320, 360, 390, 601, 768, 861, 1024, 1280]) {
+    await tab.setViewportSize({ width, height: 800 });
+    await frames(tab);
+    const { words, past } = await tab.evaluate(wordsPast, { box: '.ct-banner__text', inside: 'h1', across: true });
+    must(words >= majors.length, `It found ${words} words, so it isn’t looking at every name`);
+    must(!past.length, `At ${width}px wide, ${past.length} words in names don’t fit. ${past.slice(0, 3).join('; ')}`);
+    // A long name can’t make room for itself by pushing the photo aside either
+    const pushed = await tab.evaluate(() => {
+      const columns = [...document.querySelectorAll('.ct-banner__text')].map((e) => ({ name: e.querySelector('h1')!.textContent, wide: e.getBoundingClientRect().width }));
+      const usual = Math.min(...columns.map((c) => c.wide));
+      return columns.filter((c) => c.wide > usual + 0.5).map((c) => `“${c.name}” makes its column ${Math.round(c.wide - usual)}px wider`);
+    });
+    must(!pushed.length, `At ${width}px wide, ${pushed.length} names don’t fit. ${pushed.slice(0, 3).join('; ')}`);
+  }
+}); // prettier-ignore
+
+// Where a long word goes, the box each part has to stay in, and the whole component, which can't be stretched either
+const LONG = 'recommendations';
+const PLACES = {
+  'a day in the life': { words: '.ct-day li b, .ct-day li div span', boxes: '.ct-day li div', whole: '.ct-day' },
+  'a pathway step': { words: '.ct-path--track :is(.ct-path__h, .ct-path__items li)', boxes: '.ct-path--track :is(.ct-path__h, .ct-path__items li)', whole: '.ct-path--track' },
+  'a first-job step': { words: '.ct-path--arrow :is(.ct-path__when, .ct-path__h, .ct-path__body)', boxes: '.ct-path--arrow :is(.ct-path__when, .ct-path__h, .ct-path__body)', whole: '.ct-path--arrow' },
+  'the AI table': { words: '.ct-aitable__c, .ct-aitable__x > span:last-child', boxes: '.ct-aitable li > span', whole: '.ct-aitable' },
+};
+/** Runs in the page: starts every one of these with the long word, and says how many there are */
+const lengthen = ({ words, long }: { words: string; long: string }) => {
+  const all = [...document.querySelectorAll(words)].filter((e) => e.getClientRects().length);
+  for (const e of all) {
+    const first = document.createTreeWalker(e, NodeFilter.SHOW_TEXT).nextNode() as Text;
+    first.data = `${long} ${first.data}`;
+  }
+  return document.fonts.ready.then(() => all.length);
+};
+for (const [place, { words, boxes, whole }] of Object.entries(PLACES)) {
+  const withLongWord = async (tab: Page, widths: number[], screen: (width: number) => string) => {
+    const count = await tab.evaluate(lengthen, { words, long: LONG });
+    must(count > 2, `It’s in ${count} places, so this proves nothing`);
+    for (const width of widths) {
+      await tab.setViewportSize({ width, height: 1000 });
+      await frames(tab);
+      const by = await tab.evaluate(() => document.documentElement.scrollWidth - document.documentElement.clientWidth);
+      must(by <= 0, `${screen(width)}, it scrolls ${by}px sideways`);
+      for (const box of [boxes, whole]) {
+        const seen = await tab.evaluate(wordsPast, { box, across: true });
+        must(seen.words > count, `It found ${seen.words} words, so it isn’t looking at ${place}`);
+        must(!seen.past.length, `${screen(width)}, ${seen.past.length} words stick out. ${seen.past.slice(0, 2).join('; ')}`);
+      }
+    }
+  };
+  check(`A long word in ${place}: nothing sticks out on small tablets and small laptops`, '/majors/geology', (tab) => withLongWord(tab, [601, 768, 861, 960], (width) => `At ${width}px wide`));
+  // Text at 200% is the same as a screen half as wide
+  check(`A long word in ${place}, text at 200%: nothing sticks out or scrolls sideways`, '/majors/geology', (tab) => withLongWord(tab, [390, 601, 768, 861, 960, 1280].map((width) => Math.floor(width / 2)), (width) => `On a screen ${width * 2}px wide`), { deviceScaleFactor: 2 }); // prettier-ignore
+}
 
 // ---------- Where to apply ----------
 const names = (tab: Page) => tab.locator('.ct-schools__name').allInnerTexts();

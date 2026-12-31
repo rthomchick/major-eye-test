@@ -61,9 +61,8 @@ Every kind of content in Major Eye Test has a model here: what it’s for, its f
 **Still to be written or checked**
 
 1. A reliable national source for high school classes. The rest of the official source list was approved on Dec 25, 2026.
-2. The remaining character limits. Claude Code measures them in the build, and Richard approves them.
-3. Which majors share a federal code.
-4. Whether College Scorecard’s likely national pay figure separates bachelor’s degrees.
+2. Which majors share a federal code.
+3. Whether College Scorecard’s likely national pay figure separates bachelor’s degrees.
 
 # 2. Relationships
 
@@ -268,7 +267,7 @@ The researched content for one major. The guide skills plan, research, draft and
 | **Last checked** | Yes | Fills in lines such as “Checked December 2026” | Models |
 | **Reviewer notes** | No | Anything flagged. Students never see these, or the reasons beside each estimate. | Models |
 
-**Open:** how many tags, tips and list items each part holds. That’s set with the character limits.
+**Decided:** how many tags, tips and list items each part holds. It’s in `character-limits.json`, with the character limits.
 
 ## Where it appears
 
@@ -986,9 +985,9 @@ The canvases still say “283 majors”. That’s sample content, so it stays as
 
 # 13. Character limits
 
-One list covers the whole app, with an entry for each field in each place. It’s saved in `data/character-limits.json`. Writers and the guide drafter follow one number per field: the tightest limit among its places. Claude Code measures the remaining limits in the real app, and Richard approves them.
+One list covers the whole app, with an entry for each field in each place. It’s saved in `data/character-limits.json`. Writers and the guide drafter follow one number per field: the tightest limit among its places. Claude Code measured the rest in the real app, and Richard approved them on Dec 30, 2026.
 
-## Limits already decided
+## Limits decided before the build
 
 | Field | Place | Device | Limit | If it’s too long |
 | --- | --- | --- | --- | --- |
@@ -1033,4 +1032,4 @@ One list covers the whole app, with an entry for each field in each place. It’
 - **The build** stops if any text is over.
 - **Carotte** links to the table and doesn’t repeat the numbers.
 
-**Open:** the limits not listed under “Limits already decided”.
+**Decided:** every limit, on Dec 30, 2026. The full list is only in `character-limits.json`, so no document repeats it. “Questions to ask” isn’t built yet, so its limit comes later.
