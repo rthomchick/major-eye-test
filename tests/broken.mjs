@@ -785,6 +785,66 @@ run(
   /isn’t decided yet/,
   ['--launch'],
 );
+// Every saved limit has to stop the build, so a row with a mistyped field can't go unnoticed. The feedback form keeps its own two.
+const LIMITS = JSON.parse(fs.readFileSync(path.join(process.env.DATA ?? 'fixtures', 'character-limits.json'), 'utf8')).filter((l) => !l.field.startsWith('feedback.'));
+const HOME = { major: 'majors.json', quote: 'quotes.json', sliderPair: 'slider-pairs.json', job: 'jobs/hydrologist.json', guide: G };
+const letters = (v) => [...v.replace(/\[[a-z]\]/g, '').replace(/^Made-up [a-z -]+\. /, '')].length;
+// Finds the first place a field shows in, and changes it
+const first = (o, [k, ...rest], fn) => {
+  if (Array.isArray(o)) return first(o.find((x) => x[k] !== undefined), [k, ...rest], fn);
+  const key = k === '*' ? Object.keys(o)[0] : k;
+  if (rest.length) first(o[key], rest, fn);
+  else o[key] = fn(o[key]);
+};
+const change = (field, fn) => {
+  const [kind, ...steps] = field.split('.');
+  ed(HOME[kind], (o) => first(o, steps, fn))();
+  if (kind === 'guide' || kind === 'job') sign(HOME[kind]);
+};
+const longer = (v, n) => {
+  if (Array.isArray(v)) return [...v.slice(0, -1), longer(v.at(-1), n)];
+  if (typeof v !== 'string') return { ...v, text: longer(v.text, n) };
+  return v + 'x'.repeat(Math.max(0, n - letters(v)));
+};
+const BY_SCHEMA = ['guide.whatItsLike.sliders', 'guide.careers.jobs', 'guide.careers.beforeFirstJob'];
+const short = (f) => f.replace(/^guide\.(whatItsLike|whoItFits|careers|getReady)\./, '');
+// A guide without the samples' mark is held to the fewest
+const real = (g) => {
+  g.getReady.tips[1].for = 'both';
+  return JSON.parse(JSON.stringify(g).replaceAll('Made-up ', ''));
+};
+for (const { field, limit } of LIMITS.filter((l) => l.limit !== 'none'))
+  run('Limits', `${short(field)} one over`, () => change(field, (v) => longer(v, limit + 1)), new RegExp(`is ${limit + 1} characters; the limit is ${limit}$`));
+for (const { field, most } of LIMITS.filter((l) => l.most && !BY_SCHEMA.includes(l.field)))
+  run(
+    'Limits',
+    `${short(field)}, too many`,
+    () => {
+      const others = J('majors.json').map((m) => m.id);
+      change(field, (v) =>
+        Array.from({ length: most + 1 }, (_, i) =>
+          field === 'guide.relatedMajors'
+            ? { ...v[0], major: others.filter((x) => x !== g0)[i] }
+            : field === 'guide.getReady.tips'
+              ? { ...v[1], for: 'high-school' }
+              : field === 'major.usuallyOfferedWithin'
+                ? others[i]
+                : (v[i] ?? v[0]),
+        ).concat(field === 'guide.getReady.tips' ? J(G).getReady.tips[0] : []),
+      );
+    },
+    new RegExp(`has ${most + 1}; the most is ${most}$`),
+  );
+for (const { field, fewest } of LIMITS.filter((l) => l.fewest > 1 && !BY_SCHEMA.includes(l.field)))
+  run(
+    'Limits',
+    `${short(field)}, too few`,
+    () => {
+      ed(G, real)();
+      change(field, (v) => (field === 'guide.getReady.tips' ? v.slice(0, 2) : v.slice(0, fewest - 1)));
+    },
+    new RegExp(`is published, but .* has ${fewest - 1}; the fewest is ${fewest}$`),
+  );
 run('Files', 'a file isn’t a list', () => W('quotes.json', {}), /has to be a list/);
 run(
   'Major',
@@ -805,6 +865,7 @@ run(
   /Check the ID/,
   ...V,
 );
+run('Limits', 'every field right at its limit', () => LIMITS.filter((l) => l.limit !== 'none').forEach((l) => change(l.field, (v) => longer(v, l.limit))), /./, ...V);
 const address = (fn) =>
   ed('college-websites.json', (l) => {
     fn(l[0]);
@@ -896,7 +957,8 @@ run(
   'Guide',
   'sentence of 25 words',
   guide((g) => {
-    g.getReady.whereToCheck = Array(26).fill('word').join(' ') + '.';
+    const o = g.whatItsLike.overview;
+    o.text = Array(26).fill('word').join(' ') + '.' + Object.keys(o.proof).map((k) => `[${k}]`).join('');
   }),
   /25 words or more/,
   ...V,

@@ -36,6 +36,8 @@ node scripts/check.ts --photo-fingerprint geology          # the code for the gu
 
 The options are listed at the top of `scripts/check.ts`.
 
+Each row in `character-limits.json` names a field by its place in the file, such as `guide.whoItFits.loveIt`. A `*` stands for any name. The check reads the rows as they are, so a new limit needs no code. Source markers don't count, and the samples' “Made-up …” openings don't either. A guide with that mark may have fewer than the fewest, because one sample shows a guide with little in it.
+
 ## What's missing, and what has to be fixed
 
 The check script sorts what it finds into three lists:
