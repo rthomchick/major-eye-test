@@ -153,7 +153,7 @@ State pages keep made-up tests in memory only, and exist only on the sample site
 | The related-majors map, for all 290 majors | `scripts/check-map.ts` | `node scripts/check-map.ts geology` |
 | Scrolling sideways, text size, tap targets, at every page size | `scripts/check-pages.ts`, by itself | `node scripts/check-pages.ts --page /majors/geology` |
 | The test's lenses, for all 290 majors: nothing cut, “5 in a row” only after a fifth win and inside the glass, room for a note | `scripts/check-lenses.ts`, on `/dev/lenses` | `node scripts/check-lenses.ts 1366x641` |
-| The printed summary: two pages at most, sections whole, black, 11 point or bigger | `scripts/check-print.ts`, by itself | `node scripts/check-print.ts` |
+| The printed summary: two pages at most, sections whole, black, 11 point or bigger. The browser's own Print: every source, at 21 scales on Letter and A4 | `scripts/check-print.ts`, by itself | `node scripts/check-print.ts` |
 | How each state looks, in three themes | `scripts/take-screenshots.ts`, by itself | Open `screenshots/index.html` |
 
 - The last five open the finished sample site, so run `npm run build:samples` first.

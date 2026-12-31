@@ -2,12 +2,14 @@
 // on white, with no text under 11 point. One page is the aim, with two lines in each list if that makes it fit. Two pages are fine, with all three
 // lines, and get listed. Three or more fail.
 // Checks the sample guides, three made-up long ones, and the real guides in the live build once there are any.
+// Then it prints each guide's whole page, as the browser's own Print does from a computer, on two papers at many scales. The sources and photo
+// credits come last, so they're what goes missing if the page gets longer after the browser has counted its sheets.
 //   node scripts/check-print.ts [--save <folder>]   also saves each PDF
 import fs from 'node:fs';
 import path from 'node:path';
 import type { Page } from 'playwright';
 import { TABS, each, staged, withSite } from './browser.ts';
-import { problemsWith, readPdf } from './printed.ts';
+import { bare, problemsWith, readPdf } from './printed.ts';
 
 const at = process.argv.indexOf('--save');
 const save = at > 0 ? process.argv[at + 1] : undefined;
@@ -93,12 +95,50 @@ const checkAll = (jobs: Job[], entry: string) =>
     });
   }, [], entry);
 
+// The fault this looks for only shows when the last sheet is nearly full. Which scale does that depends on the guide's length, so it tries many.
+const COMPUTERS = [1024, 1366, 1920];
+const SCALES = Array.from({ length: 21 }, (_, i) => 50 + i * 5); // percent
+/** Guides under construction too: they have sources, and the map of related majors */
+const checkWhole = (folder: string, entry: string) =>
+  withSite(async (site, browser) => {
+    const jobs = guidesIn(folder).flatMap((file) => COMPUTERS.flatMap((width) => (['Letter', 'A4'] as const).map((paper) => ({ id: file.slice(0, -5), width, paper }))));
+    await each(jobs, TABS, async ({ id, width, paper }) => {
+      const where = `${folder}/guides/${id}.json, the whole page on ${paper} from a ${width}px window`;
+      const context = await browser.newContext({ viewport: { width, height: 800 }, reducedMotion: 'reduce' });
+      try {
+        const tab = await context.newPage();
+        await tab.goto(`${site}/majors/${id}`, { waitUntil: 'networkidle' });
+        await tab.waitForFunction(() => !document.querySelector('astro-island[ssr]'));
+        await tab.evaluate(() => document.fonts.ready.then(() => undefined));
+        const sources = (await tab.locator('.major-sources li').allTextContents()).map(bare).filter(Boolean);
+        if (!sources.length) throw new Error('The page has no sources, so this proves nothing');
+        const short: string[] = [];
+        for (const percent of SCALES) {
+          const margin = '0.4in'; // what Chrome starts with
+          const pdf = await tab.pdf({ format: paper, scale: percent / 100, margin: { top: margin, right: margin, bottom: margin, left: margin }, printBackground: true });
+          if (save) fs.writeFileSync(path.join(save, `${id}-whole-${width}-${paper}-${percent}.pdf`), pdf);
+          const printed = readPdf(pdf).map((sheet) => sheet.text).join('');
+          const there = sources.filter((s) => printed.includes(s)).length;
+          if (there < sources.length) short.push(`${there} of ${sources.length} at ${percent}%`);
+        }
+        if (short.length) stops.push(`${where}: The browser’s own Print has every source and photo credit. It has ${short.join(', ')}`);
+        else seen.push(`${where}: all ${sources.length} sources and photo credits, at ${SCALES.length} scales`);
+      } catch (e) {
+        stops.push(`${where}: ${(e as Error).message.split('\n')[0]}`);
+      }
+      await context.close();
+    });
+  }, [], entry);
+
 const J = (file: string) => JSON.parse(fs.readFileSync(file, 'utf8'));
+const guidesIn = (folder: string): string[] => {
+  const guides = path.join(folder, 'guides');
+  return fs.existsSync(guides) ? fs.readdirSync(guides).filter((f) => f.endsWith('.json')) : [];
+};
 /** Every finished guide in a folder, once for each route */
 const finished = (folder: string): Job[] => {
   const guides = path.join(folder, 'guides');
-  const files = fs.existsSync(guides) ? fs.readdirSync(guides).filter((f) => f.endsWith('.json')) : [];
-  return files.flatMap((f) => {
+  return guidesIn(folder).flatMap((f) => {
     const [id, guide] = [f.slice(0, -5), J(path.join(guides, f))];
     if (guide.status !== 'published') return [];
     const plain = (o: any) => o.text.replace(/\[[a-z]\]/g, '');
@@ -121,9 +161,12 @@ const madeUp: Job[] = ([['one-page', 1], ['two-pages', 2], ['three-pages', 3]] a
   })),
 );
 await checkAll([...samples, ...madeUp], 'apps/web/dist-samples/server/entry.mjs');
+await checkWhole('fixtures', 'apps/web/dist-samples/server/entry.mjs');
 const real = finished('data');
-if (real.length) await checkAll(real, 'apps/web/dist/server/entry.mjs');
-else console.log('Real guides: none are finished yet');
+if (real.length) {
+  await checkAll(real, 'apps/web/dist/server/entry.mjs');
+  await checkWhole('data', 'apps/web/dist/server/entry.mjs');
+} else console.log('Real guides: none are finished yet');
 seen.sort().forEach((s) => console.log('  ok  ' + s));
 long.sort().forEach((s) => console.log('LOOK  ' + s));
 stops.sort().forEach((s) => console.log('STOP  ' + s));
