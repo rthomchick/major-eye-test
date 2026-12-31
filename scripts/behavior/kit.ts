@@ -51,8 +51,8 @@ export const longestNames = () => {
   const tenth = majors.map((m) => m.letters).sort((a, b) => b - a)[9];
   return majors.filter((m) => m.letters >= tenth).map((m) => `/majors/${m.id}`);
 };
-/** Runs in the page: every word in `inside` that goes past the edge of its own `box`, and how many words it looked at */
-export const wordsPast = ({ box, inside = '' }: { box: string; inside?: string }) => {
+/** Runs in the page: every word in `inside` that goes past the edge of its own `box`, and how many words it looked at. `across` leaves out the top and bottom, for words set in lines so tight that their letters reach past them. */
+export const wordsPast = ({ box, inside = '', across = false }: { box: string; inside?: string; across?: boolean }) => {
   const past: string[] = [];
   let words = 0;
   for (const e of document.querySelectorAll<HTMLElement>(box)) {
@@ -70,7 +70,7 @@ export const wordsPast = ({ box, inside = '' }: { box: string; inside?: string }
         for (const r of range.getClientRects()) {
           if (!r.width) continue;
           words++;
-          const by = Math.max(edge.left - r.left, r.right - edge.right, edge.top - r.top, r.bottom - edge.bottom);
+          const by = Math.max(edge.left - r.left, r.right - edge.right, ...(across ? [] : [edge.top - r.top, r.bottom - edge.bottom]));
           if (by > 0.5) past.push(`“${word}” is ${by.toFixed(1)}px past the edge`);
         }
       }

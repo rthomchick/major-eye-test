@@ -23,7 +23,7 @@ export function MajorBanner({ name, lede, stats = [], photo, layout, className }
   return (
     <section className={cx('ct-banner', isAuto(layout) ? 'ct-banner--auto' : layout === 'phone' && 'ct-banner--phone', className)}>
       <div className="ct-banner__text">
-        <h1>{name}</h1>
+        <h1 style={{ '--word': Math.max(...String(name || ' ').split(/[\s-]+/).map((w) => w.length), 1) }}>{name}</h1>
         {lede ? <p className="ct-banner__lede">{lede}</p> : null}
         {facts.length ? <div className="ct-banner__stats">{facts.map((s) => <div key={s.label} className="ct-stat"><span>{s.label}</span><b>{s.value}</b></div>)}</div> : null}
       </div>

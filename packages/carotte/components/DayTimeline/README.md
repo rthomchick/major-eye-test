@@ -4,7 +4,7 @@ A day in the life: times down the left and a line of rings.
 
 ## Use
 
-Under “A day in the life”. It shows a student’s day only. Five stops is typical. It lies across on wide screens and runs down the left on phones.
+Under “A day in the life”. It shows a student’s day only. Five stops is typical. It lies across from 861px and runs down the left on phones and small tablets.
 
 ## Motion
 

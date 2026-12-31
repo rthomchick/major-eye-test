@@ -4,7 +4,7 @@ The top of a major guide: its name, a one-line pitch, three figures (Fast Facts)
 
 ## Use
 
-First block of every guide, under the breadcrumb. On phones the photo goes first and the figures shrink.
+First block of every guide, under the breadcrumb. On phones the photo goes first and the figures shrink. A long name gets smaller until its longest word fits beside the photo, or on a phone. All 290 names fit from 320px up, measured in Chromium.
 
 **Fast Facts.** Three figures, always in this order: Colleges offering it, Graduates per year, Growth since 2019 (label decided Dec 17). The component formats every value:
 

@@ -740,7 +740,9 @@ button.ct-heat__c { width: 100%; padding: 0; font: inherit; cursor: pointer; scr
 
 /* ---------- Major banner ---------- */
 .ct-banner { display: grid; grid-template-columns: 1.25fr 1fr; gap: 40px; align-items: center; padding: 44px 0 52px; font-family: var(--font-body); color: var(--text-primary); }
-.ct-banner h1 { font-family: var(--font-display); font-weight: 700; font-size: 62px; line-height: 1.02; margin: 0 0 18px; text-wrap: balance; }
+/* The name shrinks until its longest word fits: --word is that word's length, and a letter is at most about .6 of the size */
+.ct-banner__text { container-type: inline-size; min-width: 0; }
+.ct-banner h1 { --fit: calc(100cqi / (var(--word, 1) * .6)); font-family: var(--font-display); font-weight: 700; font-size: min(62px, var(--fit)); line-height: 1.02; margin: 0 0 18px; text-wrap: balance; }
 .ct-banner__lede { font-size: 22px; line-height: 1.45; max-width: 40ch; margin: 0 0 32px; }
 .ct-banner__stats { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; }
 .ct-stat { background: var(--banner-stat-bg); border-radius: var(--radius-md, 12px); padding: 16px; }
@@ -753,14 +755,14 @@ button.ct-heat__c { width: 100%; padding: 0; font: inherit; cursor: pointer; scr
 .ct-banner__fig figcaption { margin-top: 8px; font-size: 14px; color: var(--banner-credit); text-align: right; }
 .ct-banner__fig figcaption a { color: inherit; }
 .ct-banner--phone { grid-template-columns: 1fr; gap: 24px; padding: 24px 0 32px; }
-.ct-banner--phone h1 { font-size: 44px; margin-bottom: 12px; }
+.ct-banner--phone h1 { font-size: min(44px, var(--fit)); margin-bottom: 12px; }
 .ct-banner--phone .ct-banner__lede { font-size: 19px; margin-bottom: 20px; }
 .ct-banner--phone .ct-banner__stats { gap: 8px; }
 .ct-banner--phone .ct-stat { padding: 12px; } .ct-banner--phone .ct-stat span { font-size: 14px; } .ct-banner--phone .ct-stat b { font-size: 26px; }
 .ct-banner--phone .ct-banner__fig { order: -1; }
 @media (max-width: 600px) {
   .ct-banner--auto { grid-template-columns: 1fr; gap: 24px; padding: 24px 0 32px; }
-  .ct-banner--auto h1 { font-size: 44px; margin-bottom: 12px; }
+  .ct-banner--auto h1 { font-size: min(44px, var(--fit)); margin-bottom: 12px; }
   .ct-banner--auto .ct-banner__lede { font-size: 19px; margin-bottom: 20px; }
   .ct-banner--auto .ct-banner__stats { gap: 8px; }
   .ct-banner--auto .ct-stat { padding: 12px; }
@@ -814,9 +816,9 @@ button.ct-heat__c { width: 100%; padding: 0; font: inherit; cursor: pointer; scr
 .ct-day__t { font-family: var(--font-display); font-weight: 700; font-size: 22px; margin: 0 0 4px; }
 .ct-day__n { margin: 0; font-size: 14px; color: var(--text-muted); }
 .ct-day ol { list-style: none; margin: 14px 0 0; padding: 0; position: relative; }
-.ct-day ol::before { content: ""; position: absolute; left: 92px; top: 6px; bottom: 6px; width: 2px; background: var(--day-line); }
-.ct-day li { display: grid; grid-template-columns: 70px 1fr; column-gap: 44px; padding: 10px 0; position: relative; }
-.ct-day__dot { position: absolute; left: 85px; top: 18px; width: 14px; height: 14px; border-radius: 50%; background: var(--day-dot-fill); border: 3px solid var(--day-dot); box-sizing: border-box; }
+.ct-day ol::before { content: ""; position: absolute; left: 122px; top: 6px; bottom: 6px; width: 2px; background: var(--day-line); }
+.ct-day li { display: grid; grid-template-columns: 100px minmax(0, 1fr); column-gap: 44px; padding: 10px 0; position: relative; }
+.ct-day__dot { position: absolute; left: 115px; top: 18px; width: 14px; height: 14px; border-radius: 50%; background: var(--day-dot-fill); border: 3px solid var(--day-dot); box-sizing: border-box; }
 .ct-day time { font-family: var(--font-display); font-weight: 700; font-size: 24px; text-align: right; white-space: nowrap; }
 .ct-day li b { display: block; font-size: 18px; }
 .ct-day li div span { font-size: 17px; }
@@ -829,7 +831,8 @@ button.ct-heat__c { width: 100%; padding: 0; font: inherit; cursor: pointer; scr
 .ct-day--across li:last-child::after { display: none; }
 .ct-day--across .ct-day__dot { z-index: 1; }
 .ct-day--across li div { order: 2; } .ct-day--across li b { line-height: 1.3; } .ct-day--across li div span { display: block; margin-top: 4px; font-size: 16px; line-height: 1.45; }
-@media (min-width: 600.02px) {
+/* Small tablets keep the stacked timeline: five stops side by side left about 71px for each (Dec 31) */
+@media (min-width: 860.02px) {
   .ct-day--auto ol { display: grid; grid-auto-flow: column; grid-auto-columns: minmax(0, 1fr); column-gap: 24px; margin-top: 20px; }
   .ct-day--auto ol::before { display: none; }
   .ct-day--auto li { display: flex; flex-direction: column; padding: 0; }
@@ -842,7 +845,7 @@ button.ct-heat__c { width: 100%; padding: 0; font: inherit; cursor: pointer; scr
   .ct-day--auto li b { line-height: 1.3; }
   .ct-day--auto li div span { display: block; margin-top: 4px; font-size: 16px; line-height: 1.45; }
 }
-@media (max-width: 600px) { .ct-day { padding: 18px 16px; } .ct-day ol::before { left: 87px; } .ct-day li { grid-template-columns: 70px 1fr; column-gap: 34px; } .ct-day__dot { left: 80px; } .ct-day time { font-size: 20px; } }
+@media (max-width: 600px) { .ct-day { padding: 18px 16px; } .ct-day ol::before { left: 101px; } .ct-day li { grid-template-columns: 82px minmax(0, 1fr); column-gap: 34px; } .ct-day__dot { left: 94px; } .ct-day time { font-size: 20px; } }
 
 /* ---------- Fit bars ---------- */
 .ct-fitbars { list-style: none; margin: 0; padding: 0; border-bottom: 1px solid var(--rule-default); font-family: var(--font-body); }
@@ -960,8 +963,8 @@ button.ct-heat__c { width: 100%; padding: 0; font: inherit; cursor: pointer; scr
 .ct-meter4 { display: inline-grid; grid-template-columns: repeat(4, 12px); gap: 3px; margin-top: 4px; flex: 0 0 auto; }
 .ct-meter4 i { height: 9px; border-radius: 2px; background: var(--meter4-off); box-shadow: inset 0 0 0 1px var(--meter4-edge); }
 .ct-meter4 i.is-on { background: var(--meter4-on); box-shadow: none; }
-/* From 861 to 1040px the table sits in half a page, so it takes its phone layout there too */
-@media (max-width: 600px), (min-width: 860.02px) and (max-width: 1040px) { .ct-aitable { padding: 16px; } .ct-aitable__head { grid-template-columns: minmax(0, 1fr) auto; } .ct-aitable__head > span:nth-child(3) { grid-column: 1 / -1; } .ct-aitable li { grid-template-columns: minmax(0, 1fr) auto; } .ct-aitable__x { grid-column: 1 / -1; } }
+/* Three columns need a wide screen. Up to 1040px, each job stacks */
+@media (max-width: 1040px) { .ct-aitable { padding: 16px; } .ct-aitable__head { grid-template-columns: minmax(0, 1fr) auto; } .ct-aitable__head > span:nth-child(3) { grid-column: 1 / -1; } .ct-aitable li { grid-template-columns: minmax(0, 1fr) auto; } .ct-aitable__x { grid-column: 1 / -1; } }
 
 /* ---------- Pathway ---------- */
 .ct-path { list-style: none; margin: 0; padding: 0; position: relative; display: grid; grid-template-columns: repeat(var(--n, 3), minmax(0, 1fr)); font-family: var(--font-body); }
@@ -984,13 +987,9 @@ button.ct-heat__c { width: 100%; padding: 0; font: inherit; cursor: pointer; scr
 .ct-path__items { list-style: none; margin: 10px 0 0; padding: 0; }
 .ct-path__items li { position: relative; padding-left: 16px; margin: 0 0 8px; font-size: 15.5px; line-height: 1.45; }
 .ct-path__items li::before { content: ""; position: absolute; left: 0; top: .62em; width: 6px; height: 6px; border-radius: 1px; background: var(--path-dot); }
-@media (max-width: 600px) {
-  .ct-path { grid-template-columns: 1fr; }
-  .ct-path--arrow { padding-top: 0; padding-left: 28px; padding-bottom: 18px; gap: 18px; }
-  .ct-path--arrow::before { left: 5px; right: auto; top: 6px; bottom: 10px; width: 2px; height: auto; }
-  /* Vertical, the line still ends in an arrowhead, pointing down */
-  .ct-path--arrow::after { left: 0; right: auto; top: auto; bottom: 0; border-top: 11px solid var(--path-line); border-left: 6px solid transparent; border-right: 6px solid transparent; border-bottom: 0; }
-  .ct-path--arrow .ct-path__dot { top: 4px; left: -28px; }
+/* Phones and small tablets */
+@media (max-width: 860px) {
+  .ct-path { grid-template-columns: minmax(0, 1fr); }
   /* Every dot sits on one vertical line, the same distance in from the edge as the dot inside the tinted College starts box,
      and every step's text starts at the same indent. The line runs from the first dot into the box, drawn over its tint. */
   .ct-path--track .ct-path__step { padding: 0 0 20px 42px; }
@@ -1002,6 +1001,15 @@ button.ct-heat__c { width: 100%; padding: 0; font: inherit; cursor: pointer; scr
   .ct-path--track .ct-path__step.is-dest:first-child::before { display: none; }
   .ct-path--track .ct-path__step.is-dest .ct-path__dot { left: 14px; top: 18px; }
   .ct-path__starts { position: static; display: block; margin-bottom: 4px; }
+}
+/* Steps on an arrow sit in half a page on small laptops, so they stack there too */
+@media (max-width: 1040px) {
+  .ct-path--arrow { grid-template-columns: minmax(0, 1fr); }
+  .ct-path--arrow { padding-top: 0; padding-left: 28px; padding-bottom: 18px; gap: 18px; }
+  .ct-path--arrow::before { left: 5px; right: auto; top: 6px; bottom: 10px; width: 2px; height: auto; }
+  /* Vertical, the line still ends in an arrowhead, pointing down */
+  .ct-path--arrow::after { left: 0; right: auto; top: auto; bottom: 0; border-top: 11px solid var(--path-line); border-left: 6px solid transparent; border-right: 6px solid transparent; border-bottom: 0; }
+  .ct-path--arrow .ct-path__dot { top: 4px; left: -28px; }
 }
 
 /* ---------- Stat callout and share band ---------- */
@@ -1926,7 +1934,7 @@ a.ct-pickcard__name::after { content: ""; position: absolute; inset: 0; border-r
   .ct-sources__t { flex-wrap: wrap; gap: 0 12px; }
   .ct-sources__t h2 { font-size: 26px; }
   .ct-banner--auto { grid-template-columns: minmax(0, 1fr); }
-  .ct-banner--auto h1 { font-size: 24px; hyphens: auto; overflow-wrap: break-word; }
+  .ct-banner--auto h1 { font-size: min(24px, var(--fit)); hyphens: auto; overflow-wrap: break-word; }
   .ct-banner--auto .ct-banner__stats { grid-template-columns: minmax(0, 1fr); }
 }
 @media (max-width: 600px) { .ct-eyechart__l1 { font-size: min(3.6rem, 18vw); } }
@@ -2072,7 +2080,6 @@ a.ct-pickcard__name::after { content: ""; position: absolute; inset: 0; border-r
 }
 /* Less housing, more lens, so the longest names fit with a streak badge */
 @media (min-width: 600.02px) and (max-width: 680px) { .ct-phoropter--auto { gap: 40px; padding: 18px; } }
-@media (min-width: 600.02px) and (max-width: 640px) { .ct-path__starts { top: 9px; left: 36px; line-height: 1.1; } }
 
 /* 12. Narrow phones */
 @media (max-width: 370px) { .ct-schools__grp:first-child .ct-toolbtn b { white-space: normal; } }
@@ -2087,3 +2094,7 @@ a.ct-pickcard__name::after { content: ""; position: absolute; inset: 0; border-r
 
 /* 13. Paper in high contrast: the results card has no edge, so none runs through its words */
 @media print { [data-theme="high-contrast"] .ct-rx { outline: 0 !important; } }
+
+/* 14. A word too long for its line breaks, so it never sticks out or makes the page scroll sideways */
+.ct-day, .ct-path, .ct-aitable, .ct-tagcard, .ct-fitlist, .ct-ready, .ct-figures, .ct-quote, .ct-spectrum, .ct-callout, .ct-paths, .ct-schools { overflow-wrap: break-word; }
+@media (max-width: 300px) { :where(html) { overflow-wrap: anywhere; } .ct-day, .ct-path, .ct-aitable, .ct-tagcard, .ct-fitlist, .ct-ready, .ct-figures, .ct-quote, .ct-spectrum, .ct-callout, .ct-paths, .ct-schools { overflow-wrap: anywhere; } }

@@ -77,11 +77,10 @@ Every other file in `data/` has to be there from the start. Page 11 explains wha
 
 None of these blocks the schema. Each has a place waiting for it.
 
-1. The rest of the character limits. Claude Code measures them in the build, and Richard approves them.
-2. The lists that match jobs to BLS codes and majors to outcome groups.
-3. A final check of each major’s federal codes.
-4. “Usually offered within” for the 13 majors with no reported graduates.
-5. Whether College Scorecard’s national pay figure, `EARN_MDN_4YR_NAT`, separates bachelor’s degrees.
+1. The lists that match jobs to BLS codes and majors to outcome groups.
+2. A final check of each major’s federal codes.
+3. “Usually offered within” for the 13 majors with no reported graduates.
+4. Whether College Scorecard’s national pay figure, `EARN_MDN_4YR_NAT`, separates bachelor’s degrees.
 
 # 2. Shared rules
 

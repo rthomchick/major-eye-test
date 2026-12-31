@@ -78,13 +78,10 @@ const hiddenWords = () => {
   }
   return { words: words.length, wrong: [...new Set(wrong)] };
 };
-// With JavaScript off, a long job's name runs 9px into its card's empty side margin. It can still be read, and Carotte would have to change.
-const KNOWN = [/^“Environmental” is \d+px past its box in \.ct-paths__name$/];
 const noWordsHidden = async (tab: Page, scripts = true) => {
   // With JavaScript off, a page never gets a next frame, but it doesn't change after it loads either
   if (scripts) await tab.evaluate(() => document.fonts.ready.then(() => undefined)).then(() => frames(tab));
-  const { words, wrong: all } = await tab.evaluate(hiddenWords);
-  const wrong = scripts ? all : all.filter((w) => !KNOWN.some((k) => k.test(w)));
+  const { words, wrong } = await tab.evaluate(hiddenWords);
   must(words > 10, `It found only ${words} words, so it didn’t check the page`);
   must(!wrong.length, `${wrong.length} in all: ${wrong.slice(0, 3).join('; ')}`);
 };
