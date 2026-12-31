@@ -6,6 +6,7 @@ What changed in Major Eye Test, newest first.
 
 ### Added
 
+- `npm run sign-off`, which saves a reviewer's approval of a guide or a job and marks the guide published. It tries everything on a copy first, and changes nothing if a check fails, the text changed after the checker's last report, or one of the guide's jobs isn't signed.
 - A private review page for each guide and job, opened with `npm run review`. It puts what needs the reviewer first, then shows each claim beside its source, saved passage and the checker's result, every slider and interest score with its reason, the photo, and suggested quotes and videos. It prints, with each source's address. The live build stops if the page is in it.
 - The check script's report on one guide says when a problem in another file made it skip checks, and names the file. Before, the list just got shorter. A guide file that can't be read no longer shows as “no guide yet”.
 - Checks for long names and long words. All 290 majors' names stay inside the banner's text column at eight widths, from 320 to 1280px. A word as long as “recommendations” in a day in the life, a pathway step, a first-job step or the AI table never sticks out on small tablets and small laptops, and never makes the page scroll sideways with text at 200%.
