@@ -1,0 +1,1466 @@
+[
+  {
+    "id": "nyfed-accounting",
+    "from": "new-york-fed",
+    "officialName": "Accounting",
+    "nameInSentence": "accounting"
+  },
+  {
+    "id": "nyfed-advertising-and-public-relations",
+    "from": "new-york-fed",
+    "officialName": "Advertising and Public Relations",
+    "nameInSentence": "advertising and public relations"
+  },
+  {
+    "id": "nyfed-aerospace-engineering",
+    "from": "new-york-fed",
+    "officialName": "Aerospace Engineering",
+    "nameInSentence": "aerospace engineering"
+  },
+  {
+    "id": "nyfed-agriculture",
+    "from": "new-york-fed",
+    "officialName": "Agriculture",
+    "nameInSentence": "agriculture"
+  },
+  {
+    "id": "nyfed-animal-and-plant-sciences",
+    "from": "new-york-fed",
+    "officialName": "Animal and Plant Sciences",
+    "nameInSentence": "animal and plant sciences"
+  },
+  {
+    "id": "nyfed-anthropology",
+    "from": "new-york-fed",
+    "officialName": "Anthropology",
+    "nameInSentence": "anthropology"
+  },
+  {
+    "id": "nyfed-architecture",
+    "from": "new-york-fed",
+    "officialName": "Architecture",
+    "nameInSentence": "architecture"
+  },
+  {
+    "id": "nyfed-art-history",
+    "from": "new-york-fed",
+    "officialName": "Art History",
+    "nameInSentence": "art history"
+  },
+  {
+    "id": "nyfed-biochemistry",
+    "from": "new-york-fed",
+    "officialName": "Biochemistry",
+    "nameInSentence": "biochemistry"
+  },
+  {
+    "id": "nyfed-biology",
+    "from": "new-york-fed",
+    "officialName": "Biology",
+    "nameInSentence": "biology"
+  },
+  {
+    "id": "nyfed-business-management",
+    "from": "new-york-fed",
+    "officialName": "Business Management",
+    "nameInSentence": "business management"
+  },
+  {
+    "id": "nyfed-chemical-engineering",
+    "from": "new-york-fed",
+    "officialName": "Chemical Engineering",
+    "nameInSentence": "chemical engineering"
+  },
+  {
+    "id": "nyfed-chemistry",
+    "from": "new-york-fed",
+    "officialName": "Chemistry",
+    "nameInSentence": "chemistry"
+  },
+  {
+    "id": "nyfed-civil-engineering",
+    "from": "new-york-fed",
+    "officialName": "Civil Engineering",
+    "nameInSentence": "civil engineering"
+  },
+  {
+    "id": "nyfed-commercial-art-and-graphic-design",
+    "from": "new-york-fed",
+    "officialName": "Commercial Art & Graphic Design",
+    "nameInSentence": "commercial art and graphic design"
+  },
+  {
+    "id": "nyfed-communications",
+    "from": "new-york-fed",
+    "officialName": "Communications",
+    "nameInSentence": "communications"
+  },
+  {
+    "id": "nyfed-computer-engineering",
+    "from": "new-york-fed",
+    "officialName": "Computer Engineering",
+    "nameInSentence": "computer engineering"
+  },
+  {
+    "id": "nyfed-computer-science",
+    "from": "new-york-fed",
+    "officialName": "Computer Science",
+    "nameInSentence": "computer science"
+  },
+  {
+    "id": "nyfed-construction-services",
+    "from": "new-york-fed",
+    "officialName": "Construction Services",
+    "nameInSentence": "construction services"
+  },
+  {
+    "id": "nyfed-criminal-justice",
+    "from": "new-york-fed",
+    "officialName": "Criminal Justice",
+    "nameInSentence": "criminal justice"
+  },
+  {
+    "id": "nyfed-early-childhood-education",
+    "from": "new-york-fed",
+    "officialName": "Early Childhood Education",
+    "nameInSentence": "early childhood education"
+  },
+  {
+    "id": "nyfed-earth-sciences",
+    "from": "new-york-fed",
+    "officialName": "Earth Sciences",
+    "nameInSentence": "earth sciences"
+  },
+  {
+    "id": "nyfed-economics",
+    "from": "new-york-fed",
+    "officialName": "Economics",
+    "nameInSentence": "economics"
+  },
+  {
+    "id": "nyfed-education",
+    "from": "new-york-fed",
+    "officialName": "General Education",
+    "nameInSentence": "education"
+  },
+  {
+    "id": "nyfed-electrical-engineering",
+    "from": "new-york-fed",
+    "officialName": "Electrical Engineering",
+    "nameInSentence": "electrical engineering"
+  },
+  {
+    "id": "nyfed-elementary-education",
+    "from": "new-york-fed",
+    "officialName": "Elementary Education",
+    "nameInSentence": "elementary education"
+  },
+  {
+    "id": "nyfed-engineering-technology",
+    "from": "new-york-fed",
+    "officialName": "Engineering Technologies",
+    "nameInSentence": "engineering technology"
+  },
+  {
+    "id": "nyfed-english-language",
+    "from": "new-york-fed",
+    "officialName": "English Language",
+    "nameInSentence": "English language"
+  },
+  {
+    "id": "nyfed-environmental-studies",
+    "from": "new-york-fed",
+    "officialName": "Environmental Studies",
+    "nameInSentence": "environmental studies"
+  },
+  {
+    "id": "nyfed-ethnic-studies",
+    "from": "new-york-fed",
+    "officialName": "Ethnic Studies",
+    "nameInSentence": "ethnic studies"
+  },
+  {
+    "id": "nyfed-family-and-consumer-sciences",
+    "from": "new-york-fed",
+    "officialName": "Family and Consumer Sciences",
+    "nameInSentence": "family and consumer sciences"
+  },
+  {
+    "id": "nyfed-finance",
+    "from": "new-york-fed",
+    "officialName": "Finance",
+    "nameInSentence": "finance"
+  },
+  {
+    "id": "nyfed-fine-arts",
+    "from": "new-york-fed",
+    "officialName": "Fine Arts",
+    "nameInSentence": "fine arts"
+  },
+  {
+    "id": "nyfed-foreign-language",
+    "from": "new-york-fed",
+    "officialName": "Foreign Language",
+    "nameInSentence": "foreign language"
+  },
+  {
+    "id": "nyfed-general-engineering",
+    "from": "new-york-fed",
+    "officialName": "General Engineering",
+    "nameInSentence": "general engineering"
+  },
+  {
+    "id": "nyfed-general-social-sciences",
+    "from": "new-york-fed",
+    "officialName": "General Social Sciences",
+    "nameInSentence": "general social sciences"
+  },
+  {
+    "id": "nyfed-geography",
+    "from": "new-york-fed",
+    "officialName": "Geography",
+    "nameInSentence": "geography"
+  },
+  {
+    "id": "nyfed-health-services",
+    "from": "new-york-fed",
+    "officialName": "Health Services",
+    "nameInSentence": "health services"
+  },
+  {
+    "id": "nyfed-history",
+    "from": "new-york-fed",
+    "officialName": "History",
+    "nameInSentence": "history"
+  },
+  {
+    "id": "nyfed-industrial-engineering",
+    "from": "new-york-fed",
+    "officialName": "Industrial Engineering",
+    "nameInSentence": "industrial engineering"
+  },
+  {
+    "id": "nyfed-information-systems-and-management",
+    "from": "new-york-fed",
+    "officialName": "Information Systems & Management",
+    "nameInSentence": "information systems and management"
+  },
+  {
+    "id": "nyfed-interdisciplinary-studies",
+    "from": "new-york-fed",
+    "officialName": "Interdisciplinary Studies",
+    "nameInSentence": "interdisciplinary studies"
+  },
+  {
+    "id": "nyfed-international-affairs",
+    "from": "new-york-fed",
+    "officialName": "International Affairs",
+    "nameInSentence": "international affairs"
+  },
+  {
+    "id": "nyfed-journalism",
+    "from": "new-york-fed",
+    "officialName": "Journalism",
+    "nameInSentence": "journalism"
+  },
+  {
+    "id": "nyfed-leisure-and-hospitality",
+    "from": "new-york-fed",
+    "officialName": "Leisure and Hospitality",
+    "nameInSentence": "leisure and hospitality"
+  },
+  {
+    "id": "nyfed-liberal-arts",
+    "from": "new-york-fed",
+    "officialName": "Liberal Arts",
+    "nameInSentence": "liberal arts"
+  },
+  {
+    "id": "nyfed-marketing",
+    "from": "new-york-fed",
+    "officialName": "Marketing",
+    "nameInSentence": "marketing"
+  },
+  {
+    "id": "nyfed-mass-media",
+    "from": "new-york-fed",
+    "officialName": "Mass Media",
+    "nameInSentence": "mass media"
+  },
+  {
+    "id": "nyfed-mathematics",
+    "from": "new-york-fed",
+    "officialName": "Mathematics",
+    "nameInSentence": "mathematics"
+  },
+  {
+    "id": "nyfed-mechanical-engineering",
+    "from": "new-york-fed",
+    "officialName": "Mechanical Engineering",
+    "nameInSentence": "mechanical engineering"
+  },
+  {
+    "id": "nyfed-medical-technology",
+    "from": "new-york-fed",
+    "officialName": "Medical Technicians",
+    "nameInSentence": "medical technology"
+  },
+  {
+    "id": "nyfed-miscellaneous-biological-science",
+    "from": "new-york-fed",
+    "officialName": "Miscellaneous Biological Science",
+    "nameInSentence": "miscellaneous biological science"
+  },
+  {
+    "id": "nyfed-miscellaneous-engineering",
+    "from": "new-york-fed",
+    "officialName": "Miscellaneous Engineering",
+    "nameInSentence": "miscellaneous engineering"
+  },
+  {
+    "id": "nyfed-nursing",
+    "from": "new-york-fed",
+    "officialName": "Nursing",
+    "nameInSentence": "nursing"
+  },
+  {
+    "id": "nyfed-nutrition-science",
+    "from": "new-york-fed",
+    "officialName": "Nutrition Sciences",
+    "nameInSentence": "nutrition science"
+  },
+  {
+    "id": "nyfed-performing-arts",
+    "from": "new-york-fed",
+    "officialName": "Performing Arts",
+    "nameInSentence": "performing arts"
+  },
+  {
+    "id": "nyfed-pharmacy",
+    "from": "new-york-fed",
+    "officialName": "Pharmacy",
+    "nameInSentence": "pharmacy"
+  },
+  {
+    "id": "nyfed-philosophy",
+    "from": "new-york-fed",
+    "officialName": "Philosophy",
+    "nameInSentence": "philosophy"
+  },
+  {
+    "id": "nyfed-physics",
+    "from": "new-york-fed",
+    "officialName": "Physics",
+    "nameInSentence": "physics"
+  },
+  {
+    "id": "nyfed-political-science",
+    "from": "new-york-fed",
+    "officialName": "Political Science",
+    "nameInSentence": "political science"
+  },
+  {
+    "id": "nyfed-psychology",
+    "from": "new-york-fed",
+    "officialName": "Psychology",
+    "nameInSentence": "psychology"
+  },
+  {
+    "id": "nyfed-public-policy-and-law",
+    "from": "new-york-fed",
+    "officialName": "Public Policy and Law",
+    "nameInSentence": "public policy and law"
+  },
+  {
+    "id": "nyfed-secondary-education",
+    "from": "new-york-fed",
+    "officialName": "Secondary Education",
+    "nameInSentence": "secondary education"
+  },
+  {
+    "id": "nyfed-social-services",
+    "from": "new-york-fed",
+    "officialName": "Social Services",
+    "nameInSentence": "social services"
+  },
+  {
+    "id": "nyfed-sociology",
+    "from": "new-york-fed",
+    "officialName": "Sociology",
+    "nameInSentence": "sociology"
+  },
+  {
+    "id": "nyfed-special-education",
+    "from": "new-york-fed",
+    "officialName": "Special Education",
+    "nameInSentence": "special education"
+  },
+  {
+    "id": "nyfed-theology-and-religion",
+    "from": "new-york-fed",
+    "officialName": "Theology and Religion",
+    "nameInSentence": "theology and religion"
+  },
+  {
+    "id": "nyfed-treatment-therapy",
+    "from": "new-york-fed",
+    "officialName": "Treatment Therapy",
+    "nameInSentence": "treatment therapy"
+  },
+  {
+    "id": "scorecard-accounting",
+    "from": "college-scorecard",
+    "officialName": "Accounting and Related Services",
+    "nameInSentence": "accounting"
+  },
+  {
+    "id": "scorecard-aerospace-engineering",
+    "from": "college-scorecard",
+    "officialName": "Aerospace, Aeronautical, and Astronautical/Space Engineering",
+    "nameInSentence": "aerospace engineering"
+  },
+  {
+    "id": "scorecard-agricultural-and-domestic-animal-services",
+    "from": "college-scorecard",
+    "officialName": "Agricultural and Domestic Animal Services",
+    "nameInSentence": "agricultural and domestic animal services"
+  },
+  {
+    "id": "scorecard-agricultural-business-and-management",
+    "from": "college-scorecard",
+    "officialName": "Agricultural Business and Management",
+    "nameInSentence": "agricultural business and management"
+  },
+  {
+    "id": "scorecard-agricultural-engineering",
+    "from": "college-scorecard",
+    "officialName": "Agricultural Engineering",
+    "nameInSentence": "agricultural engineering"
+  },
+  {
+    "id": "scorecard-air-transportation",
+    "from": "college-scorecard",
+    "officialName": "Air Transportation",
+    "nameInSentence": "air transportation"
+  },
+  {
+    "id": "scorecard-allied-health-diagnosis-and-treatment",
+    "from": "college-scorecard",
+    "officialName": "Allied Health Diagnostic, Intervention, and Treatment Professions",
+    "nameInSentence": "allied health diagnosis and treatment"
+  },
+  {
+    "id": "scorecard-american-sign-language",
+    "from": "college-scorecard",
+    "officialName": "American Sign Language",
+    "nameInSentence": "American Sign Language"
+  },
+  {
+    "id": "scorecard-animal-science",
+    "from": "college-scorecard",
+    "officialName": "Animal Sciences",
+    "nameInSentence": "animal science"
+  },
+  {
+    "id": "scorecard-anthropology",
+    "from": "college-scorecard",
+    "officialName": "Anthropology",
+    "nameInSentence": "anthropology"
+  },
+  {
+    "id": "scorecard-applied-horticulture-and-horticultural-business",
+    "from": "college-scorecard",
+    "officialName": "Applied Horticulture and Horticultural Business Services",
+    "nameInSentence": "applied horticulture and horticultural business"
+  },
+  {
+    "id": "scorecard-applied-mathematics",
+    "from": "college-scorecard",
+    "officialName": "Applied Mathematics",
+    "nameInSentence": "applied mathematics"
+  },
+  {
+    "id": "scorecard-archaeology",
+    "from": "college-scorecard",
+    "officialName": "Archeology",
+    "nameInSentence": "archaeology"
+  },
+  {
+    "id": "scorecard-architectural-engineering",
+    "from": "college-scorecard",
+    "officialName": "Architectural Engineering",
+    "nameInSentence": "architectural engineering"
+  },
+  {
+    "id": "scorecard-architecture",
+    "from": "college-scorecard",
+    "officialName": "Architecture",
+    "nameInSentence": "architecture"
+  },
+  {
+    "id": "scorecard-area-studies",
+    "from": "college-scorecard",
+    "officialName": "Area Studies",
+    "nameInSentence": "area studies"
+  },
+  {
+    "id": "scorecard-arts-entertainment-and-media-management",
+    "from": "college-scorecard",
+    "officialName": "Arts, Entertainment, and Media Management",
+    "nameInSentence": "arts, entertainment and media management"
+  },
+  {
+    "id": "scorecard-astronomy-and-astrophysics",
+    "from": "college-scorecard",
+    "officialName": "Astronomy and Astrophysics",
+    "nameInSentence": "astronomy and astrophysics"
+  },
+  {
+    "id": "scorecard-atmospheric-science-and-meteorology",
+    "from": "college-scorecard",
+    "officialName": "Atmospheric Sciences and Meteorology",
+    "nameInSentence": "atmospheric science and meteorology"
+  },
+  {
+    "id": "scorecard-biochemistry-biophysics-and-molecular-biology",
+    "from": "college-scorecard",
+    "officialName": "Biochemistry, Biophysics and Molecular Biology",
+    "nameInSentence": "biochemistry, biophysics and molecular biology"
+  },
+  {
+    "id": "scorecard-biological-and-physical-sciences",
+    "from": "college-scorecard",
+    "officialName": "Biological and Physical Sciences",
+    "nameInSentence": "biological and physical sciences"
+  },
+  {
+    "id": "scorecard-biomathematics-bioinformatics-and-computational-biology",
+    "from": "college-scorecard",
+    "officialName": "Biomathematics, Bioinformatics, and Computational Biology",
+    "nameInSentence": "biomathematics, bioinformatics and computational biology"
+  },
+  {
+    "id": "scorecard-biomedical-engineering",
+    "from": "college-scorecard",
+    "officialName": "Biomedical/Medical Engineering",
+    "nameInSentence": "biomedical engineering"
+  },
+  {
+    "id": "scorecard-biotechnology",
+    "from": "college-scorecard",
+    "officialName": "Biotechnology",
+    "nameInSentence": "biotechnology"
+  },
+  {
+    "id": "scorecard-business-administration-and-management",
+    "from": "college-scorecard",
+    "officialName": "Business Administration, Management and Operations",
+    "nameInSentence": "business administration and management"
+  },
+  {
+    "id": "scorecard-business-economics",
+    "from": "college-scorecard",
+    "officialName": "Business/Managerial Economics",
+    "nameInSentence": "business economics"
+  },
+  {
+    "id": "scorecard-cell-biology-and-anatomy",
+    "from": "college-scorecard",
+    "officialName": "Cell/Cellular Biology and Anatomical Sciences",
+    "nameInSentence": "cell biology and anatomy"
+  },
+  {
+    "id": "scorecard-chemical-engineering",
+    "from": "college-scorecard",
+    "officialName": "Chemical Engineering",
+    "nameInSentence": "chemical engineering"
+  },
+  {
+    "id": "scorecard-chemistry",
+    "from": "college-scorecard",
+    "officialName": "Chemistry",
+    "nameInSentence": "chemistry"
+  },
+  {
+    "id": "scorecard-city-and-regional-planning",
+    "from": "college-scorecard",
+    "officialName": "City/Urban, Community, and Regional Planning",
+    "nameInSentence": "city and regional planning"
+  },
+  {
+    "id": "scorecard-civil-engineering",
+    "from": "college-scorecard",
+    "officialName": "Civil Engineering",
+    "nameInSentence": "civil engineering"
+  },
+  {
+    "id": "scorecard-classics",
+    "from": "college-scorecard",
+    "officialName": "Classics and Classical Languages, Literatures, and Linguistics",
+    "nameInSentence": "classics"
+  },
+  {
+    "id": "scorecard-climate-science",
+    "from": "college-scorecard",
+    "officialName": "Climate Science",
+    "nameInSentence": "climate science"
+  },
+  {
+    "id": "scorecard-clinical-laboratory-science",
+    "from": "college-scorecard",
+    "officialName": "Clinical/Medical Laboratory Science/Research and Allied Professions",
+    "nameInSentence": "clinical laboratory science"
+  },
+  {
+    "id": "scorecard-cognitive-science",
+    "from": "college-scorecard",
+    "officialName": "Cognitive Science",
+    "nameInSentence": "cognitive science"
+  },
+  {
+    "id": "scorecard-communication-and-media-studies",
+    "from": "college-scorecard",
+    "officialName": "Communication and Media Studies",
+    "nameInSentence": "communication and media studies"
+  },
+  {
+    "id": "scorecard-communication-disorders",
+    "from": "college-scorecard",
+    "officialName": "Communication Disorders Sciences and Services",
+    "nameInSentence": "communication disorders"
+  },
+  {
+    "id": "scorecard-computer-engineering",
+    "from": "college-scorecard",
+    "officialName": "Computer Engineering",
+    "nameInSentence": "computer engineering"
+  },
+  {
+    "id": "scorecard-computer-science",
+    "from": "college-scorecard",
+    "officialName": "Computer Science",
+    "nameInSentence": "computer science"
+  },
+  {
+    "id": "scorecard-computer-software-and-media-applications",
+    "from": "college-scorecard",
+    "officialName": "Computer Software and Media Applications",
+    "nameInSentence": "computer software and media applications"
+  },
+  {
+    "id": "scorecard-construction-management",
+    "from": "college-scorecard",
+    "officialName": "Construction Management",
+    "nameInSentence": "construction management"
+  },
+  {
+    "id": "scorecard-criminal-justice-and-corrections",
+    "from": "college-scorecard",
+    "officialName": "Criminal Justice and Corrections",
+    "nameInSentence": "criminal justice and corrections"
+  },
+  {
+    "id": "scorecard-criminology",
+    "from": "college-scorecard",
+    "officialName": "Criminology",
+    "nameInSentence": "criminology"
+  },
+  {
+    "id": "scorecard-culinary-arts",
+    "from": "college-scorecard",
+    "officialName": "Culinary Arts and Related Services",
+    "nameInSentence": "culinary arts"
+  },
+  {
+    "id": "scorecard-dance",
+    "from": "college-scorecard",
+    "officialName": "Dance",
+    "nameInSentence": "dance"
+  },
+  {
+    "id": "scorecard-data-analytics",
+    "from": "college-scorecard",
+    "officialName": "Data Analytics",
+    "nameInSentence": "data analytics"
+  },
+  {
+    "id": "scorecard-data-science",
+    "from": "college-scorecard",
+    "officialName": "Data Science",
+    "nameInSentence": "data science"
+  },
+  {
+    "id": "scorecard-dental-support-services",
+    "from": "college-scorecard",
+    "officialName": "Dental Support Services and Allied Professions",
+    "nameInSentence": "dental support services"
+  },
+  {
+    "id": "scorecard-design-and-applied-arts",
+    "from": "college-scorecard",
+    "officialName": "Design and Applied Arts",
+    "nameInSentence": "design and applied arts"
+  },
+  {
+    "id": "scorecard-digital-humanities-and-textual-studies",
+    "from": "college-scorecard",
+    "officialName": "Digital Humanities and Textual Studies",
+    "nameInSentence": "digital humanities and textual studies"
+  },
+  {
+    "id": "scorecard-east-asian-languages",
+    "from": "college-scorecard",
+    "officialName": "East Asian Languages, Literatures, and Linguistics",
+    "nameInSentence": "East Asian languages"
+  },
+  {
+    "id": "scorecard-ecology-and-evolution",
+    "from": "college-scorecard",
+    "officialName": "Ecology, Evolution, Systematics, and Population Biology",
+    "nameInSentence": "ecology and evolution"
+  },
+  {
+    "id": "scorecard-economics",
+    "from": "college-scorecard",
+    "officialName": "Economics",
+    "nameInSentence": "economics"
+  },
+  {
+    "id": "scorecard-education",
+    "from": "college-scorecard",
+    "officialName": "Education, General",
+    "nameInSentence": "education"
+  },
+  {
+    "id": "scorecard-educational-media-design",
+    "from": "college-scorecard",
+    "officialName": "Educational/Instructional Media Design",
+    "nameInSentence": "educational media design"
+  },
+  {
+    "id": "scorecard-electrical-electronics-and-communications-engineering",
+    "from": "college-scorecard",
+    "officialName": "Electrical, Electronics, and Communications Engineering",
+    "nameInSentence": "electrical, electronics and communications engineering"
+  },
+  {
+    "id": "scorecard-electrical-engineering-technology",
+    "from": "college-scorecard",
+    "officialName": "Electrical/Electronic Engineering Technologies/Technicians",
+    "nameInSentence": "electrical engineering technology"
+  },
+  {
+    "id": "scorecard-energy-systems-engineering",
+    "from": "college-scorecard",
+    "officialName": "Energy Systems Engineering",
+    "nameInSentence": "energy systems engineering"
+  },
+  {
+    "id": "scorecard-engineering-physics",
+    "from": "college-scorecard",
+    "officialName": "Engineering Physics",
+    "nameInSentence": "engineering physics"
+  },
+  {
+    "id": "scorecard-engineering-related",
+    "from": "college-scorecard",
+    "officialName": "Engineering-Related Fields",
+    "nameInSentence": "engineering-related"
+  },
+  {
+    "id": "scorecard-engineering-related-technology",
+    "from": "college-scorecard",
+    "officialName": "Engineering-Related Technologies/Technicians",
+    "nameInSentence": "engineering-related technology"
+  },
+  {
+    "id": "scorecard-english-language-and-literature",
+    "from": "college-scorecard",
+    "officialName": "English Language and Literature, General",
+    "nameInSentence": "English language and literature"
+  },
+  {
+    "id": "scorecard-entrepreneurship",
+    "from": "college-scorecard",
+    "officialName": "Entrepreneurial and Small Business Operations",
+    "nameInSentence": "entrepreneurship"
+  },
+  {
+    "id": "scorecard-environmental-and-natural-resources-management-and-policy",
+    "from": "college-scorecard",
+    "officialName": "Environmental/Natural Resources Management and Policy",
+    "nameInSentence": "environmental and natural resources management and policy"
+  },
+  {
+    "id": "scorecard-environmental-engineering",
+    "from": "college-scorecard",
+    "officialName": "Environmental/Environmental Health Engineering",
+    "nameInSentence": "environmental engineering"
+  },
+  {
+    "id": "scorecard-ethnic-gender-and-group-studies",
+    "from": "college-scorecard",
+    "officialName": "Ethnic, Cultural Minority, Gender, and Group Studies",
+    "nameInSentence": "ethnic, gender and group studies"
+  },
+  {
+    "id": "scorecard-film-video-and-photography",
+    "from": "college-scorecard",
+    "officialName": "Film/Video and Photographic Arts",
+    "nameInSentence": "film, video and photography"
+  },
+  {
+    "id": "scorecard-finance",
+    "from": "college-scorecard",
+    "officialName": "Finance and Financial Management Services",
+    "nameInSentence": "finance"
+  },
+  {
+    "id": "scorecard-fine-and-studio-arts",
+    "from": "college-scorecard",
+    "officialName": "Fine and Studio Arts",
+    "nameInSentence": "fine and studio arts"
+  },
+  {
+    "id": "scorecard-fire-protection",
+    "from": "college-scorecard",
+    "officialName": "Fire Protection",
+    "nameInSentence": "fire protection"
+  },
+  {
+    "id": "scorecard-food-science-and-technology",
+    "from": "college-scorecard",
+    "officialName": "Food Science and Technology",
+    "nameInSentence": "food science and technology"
+  },
+  {
+    "id": "scorecard-forestry",
+    "from": "college-scorecard",
+    "officialName": "Forestry",
+    "nameInSentence": "forestry"
+  },
+  {
+    "id": "scorecard-general-biology",
+    "from": "college-scorecard",
+    "officialName": "Biology, General",
+    "nameInSentence": "general biology"
+  },
+  {
+    "id": "scorecard-general-computer-and-information-science",
+    "from": "college-scorecard",
+    "officialName": "Computer and Information Sciences, General",
+    "nameInSentence": "general computer and information science"
+  },
+  {
+    "id": "scorecard-general-engineering",
+    "from": "college-scorecard",
+    "officialName": "Engineering, General",
+    "nameInSentence": "general engineering"
+  },
+  {
+    "id": "scorecard-general-health-sciences",
+    "from": "college-scorecard",
+    "officialName": "Health Services/Allied Health/Health Sciences, General",
+    "nameInSentence": "general health sciences"
+  },
+  {
+    "id": "scorecard-general-psychology",
+    "from": "college-scorecard",
+    "officialName": "Psychology, General",
+    "nameInSentence": "general psychology"
+  },
+  {
+    "id": "scorecard-general-sales-and-merchandising",
+    "from": "college-scorecard",
+    "officialName": "General Sales, Merchandising and Related Marketing Operations",
+    "nameInSentence": "general sales and merchandising"
+  },
+  {
+    "id": "scorecard-general-social-sciences",
+    "from": "college-scorecard",
+    "officialName": "Social Sciences, General",
+    "nameInSentence": "general social sciences"
+  },
+  {
+    "id": "scorecard-genetics",
+    "from": "college-scorecard",
+    "officialName": "Genetics",
+    "nameInSentence": "genetics"
+  },
+  {
+    "id": "scorecard-geography-and-cartography",
+    "from": "college-scorecard",
+    "officialName": "Geography and Cartography",
+    "nameInSentence": "geography and cartography"
+  },
+  {
+    "id": "scorecard-geological-and-earth-sciences",
+    "from": "college-scorecard",
+    "officialName": "Geological and Earth Sciences/Geosciences",
+    "nameInSentence": "geological and earth sciences"
+  },
+  {
+    "id": "scorecard-germanic-languages",
+    "from": "college-scorecard",
+    "officialName": "Germanic Languages, Literatures, and Linguistics",
+    "nameInSentence": "Germanic languages"
+  },
+  {
+    "id": "scorecard-gerontology",
+    "from": "college-scorecard",
+    "officialName": "Gerontology",
+    "nameInSentence": "gerontology"
+  },
+  {
+    "id": "scorecard-grade-level-teaching",
+    "from": "college-scorecard",
+    "officialName": "Teacher Education and Professional Development, Specific Levels and Methods",
+    "nameInSentence": "grade-level teaching"
+  },
+  {
+    "id": "scorecard-graphic-communications",
+    "from": "college-scorecard",
+    "officialName": "Graphic Communications",
+    "nameInSentence": "graphic communications"
+  },
+  {
+    "id": "scorecard-health-and-medical-administration",
+    "from": "college-scorecard",
+    "officialName": "Health and Medical Administrative Services",
+    "nameInSentence": "health and medical administration"
+  },
+  {
+    "id": "scorecard-history",
+    "from": "college-scorecard",
+    "officialName": "History",
+    "nameInSentence": "history"
+  },
+  {
+    "id": "scorecard-homeland-security",
+    "from": "college-scorecard",
+    "officialName": "Homeland Security",
+    "nameInSentence": "homeland security"
+  },
+  {
+    "id": "scorecard-hospitality-management",
+    "from": "college-scorecard",
+    "officialName": "Hospitality Administration/Management",
+    "nameInSentence": "hospitality management"
+  },
+  {
+    "id": "scorecard-human-computer-interaction",
+    "from": "college-scorecard",
+    "officialName": "Human Computer Interaction",
+    "nameInSentence": "human-computer interaction"
+  },
+  {
+    "id": "scorecard-human-development-and-family-studies",
+    "from": "college-scorecard",
+    "officialName": "Human Development, Family Studies, and Related Services",
+    "nameInSentence": "human development and family studies"
+  },
+  {
+    "id": "scorecard-human-resources",
+    "from": "college-scorecard",
+    "officialName": "Human Resources Management and Services",
+    "nameInSentence": "human resources"
+  },
+  {
+    "id": "scorecard-human-services",
+    "from": "college-scorecard",
+    "officialName": "Human Services, General",
+    "nameInSentence": "human services"
+  },
+  {
+    "id": "scorecard-industrial-engineering",
+    "from": "college-scorecard",
+    "officialName": "Industrial Engineering",
+    "nameInSentence": "industrial engineering"
+  },
+  {
+    "id": "scorecard-information-science",
+    "from": "college-scorecard",
+    "officialName": "Information Science/Studies",
+    "nameInSentence": "information science"
+  },
+  {
+    "id": "scorecard-information-technology-administration",
+    "from": "college-scorecard",
+    "officialName": "Computer/Information Technology Administration and Management",
+    "nameInSentence": "information technology administration"
+  },
+  {
+    "id": "scorecard-insurance",
+    "from": "college-scorecard",
+    "officialName": "Insurance",
+    "nameInSentence": "insurance"
+  },
+  {
+    "id": "scorecard-intelligence-and-information-operations",
+    "from": "college-scorecard",
+    "officialName": "Intelligence, Command Control and Information Operations",
+    "nameInSentence": "intelligence and information operations"
+  },
+  {
+    "id": "scorecard-international-and-globalization-studies",
+    "from": "college-scorecard",
+    "officialName": "International/Globalization Studies",
+    "nameInSentence": "international and globalization studies"
+  },
+  {
+    "id": "scorecard-international-business",
+    "from": "college-scorecard",
+    "officialName": "International Business",
+    "nameInSentence": "international business"
+  },
+  {
+    "id": "scorecard-international-relations-and-national-security",
+    "from": "college-scorecard",
+    "officialName": "International Relations and National Security Studies",
+    "nameInSentence": "international relations and national security"
+  },
+  {
+    "id": "scorecard-journalism",
+    "from": "college-scorecard",
+    "officialName": "Journalism",
+    "nameInSentence": "journalism"
+  },
+  {
+    "id": "scorecard-landscape-architecture",
+    "from": "college-scorecard",
+    "officialName": "Landscape Architecture",
+    "nameInSentence": "landscape architecture"
+  },
+  {
+    "id": "scorecard-legal-studies",
+    "from": "college-scorecard",
+    "officialName": "Non-Professional Legal Studies",
+    "nameInSentence": "legal studies"
+  },
+  {
+    "id": "scorecard-legal-support-services",
+    "from": "college-scorecard",
+    "officialName": "Legal Support Services",
+    "nameInSentence": "legal support services"
+  },
+  {
+    "id": "scorecard-liberal-arts",
+    "from": "college-scorecard",
+    "officialName": "Liberal Arts and Sciences, General Studies and Humanities",
+    "nameInSentence": "liberal arts"
+  },
+  {
+    "id": "scorecard-library-science",
+    "from": "college-scorecard",
+    "officialName": "Library Science and Administration",
+    "nameInSentence": "library science"
+  },
+  {
+    "id": "scorecard-linguistics-and-language-studies",
+    "from": "college-scorecard",
+    "officialName": "Linguistic, Comparative, and Related Language Studies and Services",
+    "nameInSentence": "linguistics and language studies"
+  },
+  {
+    "id": "scorecard-management-information-systems",
+    "from": "college-scorecard",
+    "officialName": "Management Information Systems and Services",
+    "nameInSentence": "management information systems"
+  },
+  {
+    "id": "scorecard-management-science-and-quantitative-methods",
+    "from": "college-scorecard",
+    "officialName": "Management Sciences and Quantitative Methods",
+    "nameInSentence": "management science and quantitative methods"
+  },
+  {
+    "id": "scorecard-manufacturing-engineering",
+    "from": "college-scorecard",
+    "officialName": "Manufacturing Engineering",
+    "nameInSentence": "manufacturing engineering"
+  },
+  {
+    "id": "scorecard-marketing",
+    "from": "college-scorecard",
+    "officialName": "Marketing",
+    "nameInSentence": "marketing"
+  },
+  {
+    "id": "scorecard-materials-engineering",
+    "from": "college-scorecard",
+    "officialName": "Materials Engineering",
+    "nameInSentence": "materials engineering"
+  },
+  {
+    "id": "scorecard-mathematics",
+    "from": "college-scorecard",
+    "officialName": "Mathematics",
+    "nameInSentence": "mathematics"
+  },
+  {
+    "id": "scorecard-mechanical-engineering",
+    "from": "college-scorecard",
+    "officialName": "Mechanical Engineering",
+    "nameInSentence": "mechanical engineering"
+  },
+  {
+    "id": "scorecard-mechanical-engineering-technology",
+    "from": "college-scorecard",
+    "officialName": "Mechanical Engineering Related Technologies/Technicians",
+    "nameInSentence": "mechanical engineering technology"
+  },
+  {
+    "id": "scorecard-medieval-and-renaissance-studies",
+    "from": "college-scorecard",
+    "officialName": "Medieval and Renaissance Studies",
+    "nameInSentence": "medieval and Renaissance studies"
+  },
+  {
+    "id": "scorecard-microbiology-and-immunology",
+    "from": "college-scorecard",
+    "officialName": "Microbiological Sciences and Immunology",
+    "nameInSentence": "microbiology and immunology"
+  },
+  {
+    "id": "scorecard-middle-eastern-languages",
+    "from": "college-scorecard",
+    "officialName": "Middle/Near Eastern and Semitic Languages, Literatures, and Linguistics",
+    "nameInSentence": "Middle Eastern languages"
+  },
+  {
+    "id": "scorecard-mining-and-mineral-engineering",
+    "from": "college-scorecard",
+    "officialName": "Mining and Mineral Engineering",
+    "nameInSentence": "mining and mineral engineering"
+  },
+  {
+    "id": "scorecard-museum-studies",
+    "from": "college-scorecard",
+    "officialName": "Museology/Museum Studies",
+    "nameInSentence": "museum studies"
+  },
+  {
+    "id": "scorecard-music",
+    "from": "college-scorecard",
+    "officialName": "Music",
+    "nameInSentence": "music"
+  },
+  {
+    "id": "scorecard-natural-resources-conservation-and-research",
+    "from": "college-scorecard",
+    "officialName": "Natural Resources Conservation and Research",
+    "nameInSentence": "natural resources conservation and research"
+  },
+  {
+    "id": "scorecard-naval-architecture-and-marine-engineering",
+    "from": "college-scorecard",
+    "officialName": "Naval Architecture and Marine Engineering",
+    "nameInSentence": "naval architecture and marine engineering"
+  },
+  {
+    "id": "scorecard-neuroscience",
+    "from": "college-scorecard",
+    "officialName": "Neurobiology and Neurosciences",
+    "nameInSentence": "neuroscience"
+  },
+  {
+    "id": "scorecard-nuclear-engineering",
+    "from": "college-scorecard",
+    "officialName": "Nuclear Engineering",
+    "nameInSentence": "nuclear engineering"
+  },
+  {
+    "id": "scorecard-nursing",
+    "from": "college-scorecard",
+    "officialName": "Registered Nursing, Nursing Administration, Nursing Research and Clinical Nursing",
+    "nameInSentence": "nursing"
+  },
+  {
+    "id": "scorecard-nutrition-science",
+    "from": "college-scorecard",
+    "officialName": "Nutrition Sciences",
+    "nameInSentence": "nutrition science"
+  },
+  {
+    "id": "scorecard-operations-research",
+    "from": "college-scorecard",
+    "officialName": "Operations Research",
+    "nameInSentence": "operations research"
+  },
+  {
+    "id": "scorecard-other-interdisciplinary-studies",
+    "from": "college-scorecard",
+    "officialName": "Multi/Interdisciplinary Studies, Other",
+    "nameInSentence": "other interdisciplinary studies"
+  },
+  {
+    "id": "scorecard-outdoor-education",
+    "from": "college-scorecard",
+    "officialName": "Outdoor Education",
+    "nameInSentence": "outdoor education"
+  },
+  {
+    "id": "scorecard-parks-and-recreation-facilities-management",
+    "from": "college-scorecard",
+    "officialName": "Parks, Recreation, and Leisure Facilities Management",
+    "nameInSentence": "parks and recreation facilities management"
+  },
+  {
+    "id": "scorecard-parks-recreation-and-leisure-studies",
+    "from": "college-scorecard",
+    "officialName": "Parks, Recreation, and Leisure Studies",
+    "nameInSentence": "parks, recreation and leisure studies"
+  },
+  {
+    "id": "scorecard-peace-studies-and-conflict-resolution",
+    "from": "college-scorecard",
+    "officialName": "Peace Studies and Conflict Resolution",
+    "nameInSentence": "peace studies and conflict resolution"
+  },
+  {
+    "id": "scorecard-petroleum-engineering",
+    "from": "college-scorecard",
+    "officialName": "Petroleum Engineering",
+    "nameInSentence": "petroleum engineering"
+  },
+  {
+    "id": "scorecard-pharmacology-and-toxicology",
+    "from": "college-scorecard",
+    "officialName": "Pharmacology and Toxicology",
+    "nameInSentence": "pharmacology and toxicology"
+  },
+  {
+    "id": "scorecard-pharmacy-and-pharmaceutical-sciences",
+    "from": "college-scorecard",
+    "officialName": "Pharmacy, Pharmaceutical Sciences, and Administration",
+    "nameInSentence": "pharmacy and pharmaceutical sciences"
+  },
+  {
+    "id": "scorecard-philosophy",
+    "from": "college-scorecard",
+    "officialName": "Philosophy",
+    "nameInSentence": "philosophy"
+  },
+  {
+    "id": "scorecard-philosophy-politics-and-economics",
+    "from": "college-scorecard",
+    "officialName": "Philosophy, Politics, and Economics",
+    "nameInSentence": "philosophy, politics and economics"
+  },
+  {
+    "id": "scorecard-physics",
+    "from": "college-scorecard",
+    "officialName": "Physics",
+    "nameInSentence": "physics"
+  },
+  {
+    "id": "scorecard-physiology-and-related-sciences",
+    "from": "college-scorecard",
+    "officialName": "Physiology, Pathology and Related Sciences",
+    "nameInSentence": "physiology and related sciences"
+  },
+  {
+    "id": "scorecard-plant-biology",
+    "from": "college-scorecard",
+    "officialName": "Botany/Plant Biology",
+    "nameInSentence": "plant biology"
+  },
+  {
+    "id": "scorecard-plant-science",
+    "from": "college-scorecard",
+    "officialName": "Plant Sciences",
+    "nameInSentence": "plant science"
+  },
+  {
+    "id": "scorecard-political-science-and-government",
+    "from": "college-scorecard",
+    "officialName": "Political Science and Government",
+    "nameInSentence": "political science and government"
+  },
+  {
+    "id": "scorecard-public-administration",
+    "from": "college-scorecard",
+    "officialName": "Public Administration",
+    "nameInSentence": "public administration"
+  },
+  {
+    "id": "scorecard-public-health",
+    "from": "college-scorecard",
+    "officialName": "Public Health",
+    "nameInSentence": "public health"
+  },
+  {
+    "id": "scorecard-public-policy",
+    "from": "college-scorecard",
+    "officialName": "Public Policy Analysis",
+    "nameInSentence": "public policy"
+  },
+  {
+    "id": "scorecard-public-relations-advertising-and-applied-communication",
+    "from": "college-scorecard",
+    "officialName": "Public Relations, Advertising, and Applied Communication",
+    "nameInSentence": "public relations, advertising and applied communication"
+  },
+  {
+    "id": "scorecard-quality-control-and-safety-technology",
+    "from": "college-scorecard",
+    "officialName": "Quality Control and Safety Technologies/Technicians",
+    "nameInSentence": "quality control and safety technology"
+  },
+  {
+    "id": "scorecard-radio-television-and-digital-communication",
+    "from": "college-scorecard",
+    "officialName": "Radio, Television, and Digital Communication",
+    "nameInSentence": "radio, television and digital communication"
+  },
+  {
+    "id": "scorecard-real-estate",
+    "from": "college-scorecard",
+    "officialName": "Real Estate",
+    "nameInSentence": "real estate"
+  },
+  {
+    "id": "scorecard-rehabilitation-and-therapy",
+    "from": "college-scorecard",
+    "officialName": "Rehabilitation and Therapeutic Professions",
+    "nameInSentence": "rehabilitation and therapy"
+  },
+  {
+    "id": "scorecard-religious-studies",
+    "from": "college-scorecard",
+    "officialName": "Religion/Religious Studies",
+    "nameInSentence": "religious studies"
+  },
+  {
+    "id": "scorecard-research-psychology",
+    "from": "college-scorecard",
+    "officialName": "Research and Experimental Psychology",
+    "nameInSentence": "research psychology"
+  },
+  {
+    "id": "scorecard-robotics-and-automation-engineering",
+    "from": "college-scorecard",
+    "officialName": "Mechatronics, Robotics, and Automation Engineering",
+    "nameInSentence": "robotics and automation engineering"
+  },
+  {
+    "id": "scorecard-romance-languages",
+    "from": "college-scorecard",
+    "officialName": "Romance Languages, Literatures, and Linguistics",
+    "nameInSentence": "Romance languages"
+  },
+  {
+    "id": "scorecard-science-technology-and-society",
+    "from": "college-scorecard",
+    "officialName": "Science, Technology and Society",
+    "nameInSentence": "science, technology and society"
+  },
+  {
+    "id": "scorecard-second-language-teaching",
+    "from": "college-scorecard",
+    "officialName": "Teaching English or French as a Second or Foreign Language",
+    "nameInSentence": "second-language teaching"
+  },
+  {
+    "id": "scorecard-security-science-and-technology",
+    "from": "college-scorecard",
+    "officialName": "Security Science and Technology",
+    "nameInSentence": "security science and technology"
+  },
+  {
+    "id": "scorecard-slavic-baltic-and-albanian-languages",
+    "from": "college-scorecard",
+    "officialName": "Slavic, Baltic and Albanian Languages, Literatures, and Linguistics",
+    "nameInSentence": "Slavic, Baltic and Albanian languages"
+  },
+  {
+    "id": "scorecard-social-work",
+    "from": "college-scorecard",
+    "officialName": "Social Work",
+    "nameInSentence": "social work"
+  },
+  {
+    "id": "scorecard-sociology",
+    "from": "college-scorecard",
+    "officialName": "Sociology",
+    "nameInSentence": "sociology"
+  },
+  {
+    "id": "scorecard-soil-science",
+    "from": "college-scorecard",
+    "officialName": "Soil Sciences",
+    "nameInSentence": "soil science"
+  },
+  {
+    "id": "scorecard-special-education",
+    "from": "college-scorecard",
+    "officialName": "Special Education and Teaching",
+    "nameInSentence": "special education"
+  },
+  {
+    "id": "scorecard-specialized-sales-and-merchandising",
+    "from": "college-scorecard",
+    "officialName": "Specialized Sales, Merchandising and Marketing Operations",
+    "nameInSentence": "specialized sales and merchandising"
+  },
+  {
+    "id": "scorecard-sports-kinesiology-and-physical-education",
+    "from": "college-scorecard",
+    "officialName": "Sports, Kinesiology, and Physical Education/Fitness",
+    "nameInSentence": "sports, kinesiology and physical education"
+  },
+  {
+    "id": "scorecard-statistics",
+    "from": "college-scorecard",
+    "officialName": "Statistics",
+    "nameInSentence": "statistics"
+  },
+  {
+    "id": "scorecard-subject-area-teaching",
+    "from": "college-scorecard",
+    "officialName": "Teacher Education and Professional Development, Specific Subject Areas",
+    "nameInSentence": "subject-area teaching"
+  },
+  {
+    "id": "scorecard-sustainability-studies",
+    "from": "college-scorecard",
+    "officialName": "Sustainability Studies",
+    "nameInSentence": "sustainability studies"
+  },
+  {
+    "id": "scorecard-theatre-arts",
+    "from": "college-scorecard",
+    "officialName": "Drama/Theatre Arts and Stagecraft",
+    "nameInSentence": "theatre arts"
+  },
+  {
+    "id": "scorecard-theology-and-ministry",
+    "from": "college-scorecard",
+    "officialName": "Theological and Ministerial Studies",
+    "nameInSentence": "theology and ministry"
+  },
+  {
+    "id": "scorecard-veterinary-technology",
+    "from": "college-scorecard",
+    "officialName": "Veterinary/Animal Health Technologies/Technicians",
+    "nameInSentence": "veterinary technology"
+  },
+  {
+    "id": "scorecard-wildlife-science-and-management",
+    "from": "college-scorecard",
+    "officialName": "Wildlife and Wildlands Science and Management",
+    "nameInSentence": "wildlife science and management"
+  },
+  {
+    "id": "scorecard-writing-studies",
+    "from": "college-scorecard",
+    "officialName": "Rhetoric and Composition/Writing Studies",
+    "nameInSentence": "writing studies"
+  },
+  {
+    "id": "scorecard-zoology-and-animal-biology",
+    "from": "college-scorecard",
+    "officialName": "Zoology/Animal Biology",
+    "nameInSentence": "zoology and animal biology"
+  }
+]

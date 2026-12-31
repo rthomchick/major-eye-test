@@ -19,6 +19,10 @@
         "26.0708"
       ]
     },
+    "outcomeGroups": {
+      "collegeScorecard": "scorecard-zoology-and-animal-biology",
+      "newYorkFed": "none"
+    },
     "inTheTest": true
   },
   {
@@ -43,6 +47,10 @@
         "40.0202"
       ]
     },
+    "outcomeGroups": {
+      "collegeScorecard": "scorecard-astronomy-and-astrophysics",
+      "newYorkFed": "none"
+    },
     "inTheTest": true
   },
   {
@@ -66,6 +74,10 @@
         "40.0401",
         "40.0404"
       ]
+    },
+    "outcomeGroups": {
+      "collegeScorecard": "scorecard-atmospheric-science-and-meteorology",
+      "newYorkFed": "none"
     },
     "inTheTest": true
   },
@@ -93,6 +105,10 @@
         "26.0210"
       ]
     },
+    "outcomeGroups": {
+      "collegeScorecard": "scorecard-biochemistry-biophysics-and-molecular-biology",
+      "newYorkFed": "nyfed-biochemistry"
+    },
     "inTheTest": true
   },
   {
@@ -114,6 +130,10 @@
       "codes2010": [
         "26.0101"
       ]
+    },
+    "outcomeGroups": {
+      "collegeScorecard": "scorecard-general-biology",
+      "newYorkFed": "nyfed-biology"
     },
     "inTheTest": true
   },
@@ -137,6 +157,10 @@
         "26.0203"
       ]
     },
+    "outcomeGroups": {
+      "collegeScorecard": "scorecard-biochemistry-biophysics-and-molecular-biology",
+      "newYorkFed": "none"
+    },
     "inTheTest": true
   },
   {
@@ -159,6 +183,10 @@
         "26.1201"
       ]
     },
+    "outcomeGroups": {
+      "collegeScorecard": "scorecard-biotechnology",
+      "newYorkFed": "nyfed-miscellaneous-biological-science"
+    },
     "inTheTest": true
   },
   {
@@ -180,6 +208,10 @@
       "codes2010": [
         "40.0501"
       ]
+    },
+    "outcomeGroups": {
+      "collegeScorecard": "scorecard-chemistry",
+      "newYorkFed": "nyfed-chemistry"
     },
     "inTheTest": true
   },
@@ -207,6 +239,10 @@
         "26.1310"
       ]
     },
+    "outcomeGroups": {
+      "collegeScorecard": "scorecard-ecology-and-evolution",
+      "newYorkFed": "nyfed-miscellaneous-biological-science"
+    },
     "inTheTest": true
   },
   {
@@ -228,6 +264,10 @@
       "codes2010": [
         "26.0702"
       ]
+    },
+    "outcomeGroups": {
+      "collegeScorecard": "scorecard-zoology-and-animal-biology",
+      "newYorkFed": "none"
     },
     "inTheTest": true
   },
@@ -255,6 +295,10 @@
         "43.0111"
       ]
     },
+    "outcomeGroups": {
+      "collegeScorecard": "scorecard-security-science-and-technology",
+      "newYorkFed": "none"
+    },
     "inTheTest": true
   },
   {
@@ -279,6 +323,10 @@
         "26.0802"
       ]
     },
+    "outcomeGroups": {
+      "collegeScorecard": "scorecard-genetics",
+      "newYorkFed": "nyfed-miscellaneous-biological-science"
+    },
     "inTheTest": true
   },
   {
@@ -301,6 +349,10 @@
         "40.0601"
       ]
     },
+    "outcomeGroups": {
+      "collegeScorecard": "scorecard-geological-and-earth-sciences",
+      "newYorkFed": "nyfed-earth-sciences"
+    },
     "inTheTest": true
   },
   {
@@ -322,6 +374,10 @@
       "codes2010": [
         "40.0603"
       ]
+    },
+    "outcomeGroups": {
+      "collegeScorecard": "scorecard-geological-and-earth-sciences",
+      "newYorkFed": "nyfed-earth-sciences"
     },
     "inTheTest": true
   },
@@ -346,6 +402,10 @@
       ]
     },
     "showGrowth": true,
+    "outcomeGroups": {
+      "collegeScorecard": "scorecard-geological-and-earth-sciences",
+      "newYorkFed": "nyfed-earth-sciences"
+    },
     "inTheTest": true
   },
   {
@@ -368,6 +428,10 @@
         "26.1302"
       ]
     },
+    "outcomeGroups": {
+      "collegeScorecard": "scorecard-ecology-and-evolution",
+      "newYorkFed": "nyfed-miscellaneous-biological-science"
+    },
     "inTheTest": true
   },
   {
@@ -389,6 +453,10 @@
       "codes2010": [
         "26.0502"
       ]
+    },
+    "outcomeGroups": {
+      "collegeScorecard": "scorecard-microbiology-and-immunology",
+      "newYorkFed": "nyfed-miscellaneous-biological-science"
     },
     "inTheTest": true
   },
@@ -416,6 +484,10 @@
         "26.0406"
       ]
     },
+    "outcomeGroups": {
+      "collegeScorecard": "scorecard-cell-biology-and-anatomy",
+      "newYorkFed": "none"
+    },
     "inTheTest": true
   },
   {
@@ -439,6 +511,10 @@
         "30.0101",
         "30.1801"
       ]
+    },
+    "outcomeGroups": {
+      "collegeScorecard": "scorecard-biological-and-physical-sciences",
+      "newYorkFed": "none"
     },
     "inTheTest": true
   },
@@ -466,6 +542,10 @@
         "26.1504"
       ]
     },
+    "outcomeGroups": {
+      "collegeScorecard": "scorecard-neuroscience",
+      "newYorkFed": "nyfed-miscellaneous-biological-science"
+    },
     "inTheTest": true
   },
   {
@@ -487,6 +567,10 @@
       "codes2010": [
         "40.0607"
       ]
+    },
+    "outcomeGroups": {
+      "collegeScorecard": "scorecard-geological-and-earth-sciences",
+      "newYorkFed": "none"
     },
     "inTheTest": true
   },
@@ -511,6 +595,10 @@
       ]
     },
     "showGrowth": true,
+    "outcomeGroups": {
+      "collegeScorecard": "scorecard-geological-and-earth-sciences",
+      "newYorkFed": "nyfed-earth-sciences"
+    },
     "inTheTest": true
   },
   {
@@ -533,6 +621,10 @@
         "40.0801"
       ]
     },
+    "outcomeGroups": {
+      "collegeScorecard": "scorecard-physics",
+      "newYorkFed": "nyfed-physics"
+    },
     "inTheTest": true
   },
   {
@@ -554,6 +646,10 @@
       "codes2010": [
         "26.0901"
       ]
+    },
+    "outcomeGroups": {
+      "collegeScorecard": "scorecard-physiology-and-related-sciences",
+      "newYorkFed": "nyfed-miscellaneous-biological-science"
     },
     "inTheTest": true
   },
@@ -578,6 +674,10 @@
       ]
     },
     "showGrowth": true,
+    "outcomeGroups": {
+      "collegeScorecard": "scorecard-astronomy-and-astrophysics",
+      "newYorkFed": "none"
+    },
     "inTheTest": true
   },
   {
@@ -599,6 +699,10 @@
       "codes2010": [
         "26.0301"
       ]
+    },
+    "outcomeGroups": {
+      "collegeScorecard": "scorecard-plant-biology",
+      "newYorkFed": "none"
     },
     "inTheTest": true
   },
@@ -623,6 +727,10 @@
       ]
     },
     "showGrowth": true,
+    "outcomeGroups": {
+      "collegeScorecard": "scorecard-pharmacology-and-toxicology",
+      "newYorkFed": "none"
+    },
     "inTheTest": true
   },
   {
@@ -644,6 +752,10 @@
       "codes2010": [
         "26.0701"
       ]
+    },
+    "outcomeGroups": {
+      "collegeScorecard": "scorecard-zoology-and-animal-biology",
+      "newYorkFed": "none"
     },
     "inTheTest": true
   },
@@ -671,6 +783,10 @@
         "01.0103"
       ]
     },
+    "outcomeGroups": {
+      "collegeScorecard": "scorecard-agricultural-business-and-management",
+      "newYorkFed": "nyfed-agriculture"
+    },
     "inTheTest": true
   },
   {
@@ -692,6 +808,10 @@
       "codes2010": [
         "13.1301"
       ]
+    },
+    "outcomeGroups": {
+      "collegeScorecard": "scorecard-subject-area-teaching",
+      "newYorkFed": "none"
     },
     "inTheTest": true
   },
@@ -717,6 +837,10 @@
         "01.1102"
       ]
     },
+    "outcomeGroups": {
+      "collegeScorecard": "scorecard-plant-science",
+      "newYorkFed": "nyfed-animal-and-plant-sciences"
+    },
     "inTheTest": true
   },
   {
@@ -739,6 +863,10 @@
         "01.0901"
       ]
     },
+    "outcomeGroups": {
+      "collegeScorecard": "scorecard-animal-science",
+      "newYorkFed": "nyfed-animal-and-plant-sciences"
+    },
     "inTheTest": true
   },
   {
@@ -757,6 +885,10 @@
     "usuallyOfferedWithin": [
       "food-science"
     ],
+    "outcomeGroups": {
+      "collegeScorecard": "none",
+      "newYorkFed": "none"
+    },
     "inTheTest": true
   },
   {
@@ -776,6 +908,10 @@
         "30.3501"
       ],
       "codes2010": "none"
+    },
+    "outcomeGroups": {
+      "collegeScorecard": "scorecard-climate-science",
+      "newYorkFed": "none"
     },
     "inTheTest": true
   },
@@ -799,6 +935,10 @@
         "26.1307"
       ]
     },
+    "outcomeGroups": {
+      "collegeScorecard": "scorecard-ecology-and-evolution",
+      "newYorkFed": "nyfed-miscellaneous-biological-science"
+    },
     "inTheTest": true
   },
   {
@@ -820,6 +960,10 @@
       "codes2010": [
         "01.0905"
       ]
+    },
+    "outcomeGroups": {
+      "collegeScorecard": "scorecard-animal-science",
+      "newYorkFed": "nyfed-animal-and-plant-sciences"
     },
     "inTheTest": true
   },
@@ -843,6 +987,10 @@
         "03.0104"
       ]
     },
+    "outcomeGroups": {
+      "collegeScorecard": "scorecard-natural-resources-conservation-and-research",
+      "newYorkFed": "nyfed-environmental-studies"
+    },
     "inTheTest": true
   },
   {
@@ -864,6 +1012,10 @@
       "codes2010": [
         "03.0103"
       ]
+    },
+    "outcomeGroups": {
+      "collegeScorecard": "scorecard-natural-resources-conservation-and-research",
+      "newYorkFed": "nyfed-environmental-studies"
     },
     "inTheTest": true
   },
@@ -889,6 +1041,10 @@
         "01.0507"
       ]
     },
+    "outcomeGroups": {
+      "collegeScorecard": "scorecard-agricultural-and-domestic-animal-services",
+      "newYorkFed": "none"
+    },
     "inTheTest": true
   },
   {
@@ -909,6 +1065,10 @@
         "01.1003"
       ],
       "codes2010": "none"
+    },
+    "outcomeGroups": {
+      "collegeScorecard": "none",
+      "newYorkFed": "none"
     },
     "inTheTest": true
   },
@@ -936,6 +1096,10 @@
         "26.0709"
       ]
     },
+    "outcomeGroups": {
+      "collegeScorecard": "scorecard-wildlife-science-and-management",
+      "newYorkFed": "none"
+    },
     "inTheTest": true
   },
   {
@@ -957,6 +1121,10 @@
       "codes2010": [
         "01.1001"
       ]
+    },
+    "outcomeGroups": {
+      "collegeScorecard": "scorecard-food-science-and-technology",
+      "newYorkFed": "none"
     },
     "inTheTest": true
   },
@@ -984,6 +1152,10 @@
         "03.0506"
       ]
     },
+    "outcomeGroups": {
+      "collegeScorecard": "scorecard-forestry",
+      "newYorkFed": "none"
+    },
     "inTheTest": true
   },
   {
@@ -1005,6 +1177,10 @@
       "codes2010": [
         "01.1103"
       ]
+    },
+    "outcomeGroups": {
+      "collegeScorecard": "scorecard-plant-science",
+      "newYorkFed": "nyfed-animal-and-plant-sciences"
     },
     "inTheTest": true
   },
@@ -1029,6 +1205,10 @@
       ]
     },
     "showGrowth": true,
+    "outcomeGroups": {
+      "collegeScorecard": "scorecard-environmental-and-natural-resources-management-and-policy",
+      "newYorkFed": "none"
+    },
     "inTheTest": true
   },
   {
@@ -1053,6 +1233,10 @@
         "03.0201"
       ]
     },
+    "outcomeGroups": {
+      "collegeScorecard": "scorecard-natural-resources-conservation-and-research",
+      "newYorkFed": "none"
+    },
     "inTheTest": true
   },
   {
@@ -1074,6 +1258,10 @@
       "codes2010": [
         "31.0601"
       ]
+    },
+    "outcomeGroups": {
+      "collegeScorecard": "scorecard-outdoor-education",
+      "newYorkFed": "nyfed-leisure-and-hospitality"
     },
     "inTheTest": true
   },
@@ -1098,6 +1286,10 @@
       ]
     },
     "showGrowth": true,
+    "outcomeGroups": {
+      "collegeScorecard": "scorecard-plant-biology",
+      "newYorkFed": "none"
+    },
     "inTheTest": true
   },
   {
@@ -1119,6 +1311,10 @@
       "codes2010": [
         "01.1106"
       ]
+    },
+    "outcomeGroups": {
+      "collegeScorecard": "scorecard-plant-science",
+      "newYorkFed": "nyfed-animal-and-plant-sciences"
     },
     "inTheTest": true
   },
@@ -1142,6 +1338,10 @@
         "01.1201"
       ]
     },
+    "outcomeGroups": {
+      "collegeScorecard": "scorecard-soil-science",
+      "newYorkFed": "none"
+    },
     "inTheTest": true
   },
   {
@@ -1163,6 +1363,10 @@
       "codes2010": [
         "30.3301"
       ]
+    },
+    "outcomeGroups": {
+      "collegeScorecard": "scorecard-sustainability-studies",
+      "newYorkFed": "none"
     },
     "inTheTest": true
   },
@@ -1186,6 +1390,10 @@
         "01.0607"
       ]
     },
+    "outcomeGroups": {
+      "collegeScorecard": "scorecard-applied-horticulture-and-horticultural-business",
+      "newYorkFed": "none"
+    },
     "inTheTest": true
   },
   {
@@ -1205,6 +1413,10 @@
         "01.0610"
       ],
       "codes2010": "none"
+    },
+    "outcomeGroups": {
+      "collegeScorecard": "none",
+      "newYorkFed": "none"
     },
     "inTheTest": true
   },
@@ -1227,6 +1439,10 @@
       "codes2010": [
         "01.0309"
       ]
+    },
+    "outcomeGroups": {
+      "collegeScorecard": "scorecard-food-science-and-technology",
+      "newYorkFed": "none"
     },
     "inTheTest": true
   },
@@ -1254,6 +1470,10 @@
       "forestry",
       "fire-science"
     ],
+    "outcomeGroups": {
+      "collegeScorecard": "none",
+      "newYorkFed": "none"
+    },
     "inTheTest": true
   },
   {
@@ -1276,6 +1496,10 @@
         "09.0903"
       ]
     },
+    "outcomeGroups": {
+      "collegeScorecard": "scorecard-public-relations-advertising-and-applied-communication",
+      "newYorkFed": "nyfed-advertising-and-public-relations"
+    },
     "inTheTest": true
   },
   {
@@ -1297,6 +1521,10 @@
       "codes2010": [
         "10.0304"
       ]
+    },
+    "outcomeGroups": {
+      "collegeScorecard": "scorecard-graphic-communications",
+      "newYorkFed": "none"
     },
     "inTheTest": true
   },
@@ -1321,6 +1549,10 @@
         "04.0201",
         "04.0902"
       ]
+    },
+    "outcomeGroups": {
+      "collegeScorecard": "scorecard-architecture",
+      "newYorkFed": "nyfed-architecture"
     },
     "inTheTest": true
   },
@@ -1348,6 +1580,10 @@
         "50.1004"
       ]
     },
+    "outcomeGroups": {
+      "collegeScorecard": "scorecard-arts-entertainment-and-media-management",
+      "newYorkFed": "none"
+    },
     "inTheTest": true
   },
   {
@@ -1374,6 +1610,10 @@
         "10.0202"
       ]
     },
+    "outcomeGroups": {
+      "collegeScorecard": "scorecard-radio-television-and-digital-communication",
+      "newYorkFed": "nyfed-mass-media"
+    },
     "inTheTest": true
   },
   {
@@ -1394,6 +1634,10 @@
       ],
       "codes2010": "none"
     },
+    "outcomeGroups": {
+      "collegeScorecard": "none",
+      "newYorkFed": "none"
+    },
     "inTheTest": true
   },
   {
@@ -1412,6 +1656,10 @@
     "usuallyOfferedWithin": [
       "illustration"
     ],
+    "outcomeGroups": {
+      "collegeScorecard": "none",
+      "newYorkFed": "none"
+    },
     "inTheTest": true
   },
   {
@@ -1436,6 +1684,10 @@
         "09.0101"
       ]
     },
+    "outcomeGroups": {
+      "collegeScorecard": "scorecard-communication-and-media-studies",
+      "newYorkFed": "nyfed-communications"
+    },
     "inTheTest": true
   },
   {
@@ -1454,6 +1706,10 @@
     "usuallyOfferedWithin": [
       "advertising"
     ],
+    "outcomeGroups": {
+      "collegeScorecard": "none",
+      "newYorkFed": "none"
+    },
     "inTheTest": true
   },
   {
@@ -1476,6 +1732,10 @@
         "50.0301"
       ]
     },
+    "outcomeGroups": {
+      "collegeScorecard": "scorecard-dance",
+      "newYorkFed": "nyfed-performing-arts"
+    },
     "inTheTest": true
   },
   {
@@ -1497,6 +1757,10 @@
       "codes2010": [
         "09.0702"
       ]
+    },
+    "outcomeGroups": {
+      "collegeScorecard": "scorecard-radio-television-and-digital-communication",
+      "newYorkFed": "nyfed-mass-media"
     },
     "inTheTest": true
   },
@@ -1521,6 +1785,10 @@
       ]
     },
     "showGrowth": true,
+    "outcomeGroups": {
+      "collegeScorecard": "scorecard-music",
+      "newYorkFed": "nyfed-performing-arts"
+    },
     "inTheTest": true
   },
   {
@@ -1542,6 +1810,10 @@
       "codes2010": [
         "50.0407"
       ]
+    },
+    "outcomeGroups": {
+      "collegeScorecard": "scorecard-design-and-applied-arts",
+      "newYorkFed": "none"
     },
     "inTheTest": true
   },
@@ -1565,6 +1837,10 @@
         "50.0601"
       ]
     },
+    "outcomeGroups": {
+      "collegeScorecard": "scorecard-film-video-and-photography",
+      "newYorkFed": "none"
+    },
     "inTheTest": true
   },
   {
@@ -1587,6 +1863,10 @@
         "50.0602"
       ]
     },
+    "outcomeGroups": {
+      "collegeScorecard": "scorecard-film-video-and-photography",
+      "newYorkFed": "none"
+    },
     "inTheTest": true
   },
   {
@@ -1606,6 +1886,10 @@
       "game-design-and-development",
       "animation"
     ],
+    "outcomeGroups": {
+      "collegeScorecard": "none",
+      "newYorkFed": "none"
+    },
     "inTheTest": true
   },
   {
@@ -1632,6 +1916,10 @@
         "50.0409"
       ]
     },
+    "outcomeGroups": {
+      "collegeScorecard": "scorecard-design-and-applied-arts",
+      "newYorkFed": "nyfed-commercial-art-and-graphic-design"
+    },
     "inTheTest": true
   },
   {
@@ -1654,6 +1942,10 @@
         "50.0410"
       ]
     },
+    "outcomeGroups": {
+      "collegeScorecard": "scorecard-design-and-applied-arts",
+      "newYorkFed": "none"
+    },
     "inTheTest": true
   },
   {
@@ -1675,6 +1967,10 @@
       "codes2010": [
         "50.0404"
       ]
+    },
+    "outcomeGroups": {
+      "collegeScorecard": "scorecard-design-and-applied-arts",
+      "newYorkFed": "none"
     },
     "inTheTest": true
   },
@@ -1700,6 +1996,10 @@
         "50.0408"
       ]
     },
+    "outcomeGroups": {
+      "collegeScorecard": "scorecard-design-and-applied-arts",
+      "newYorkFed": "none"
+    },
     "inTheTest": true
   },
   {
@@ -1724,6 +2024,10 @@
       ]
     },
     "showGrowth": false,
+    "outcomeGroups": {
+      "collegeScorecard": "scorecard-fine-and-studio-arts",
+      "newYorkFed": "nyfed-fine-arts"
+    },
     "inTheTest": true
   },
   {
@@ -1745,6 +2049,10 @@
       "codes2010": [
         "09.0401"
       ]
+    },
+    "outcomeGroups": {
+      "collegeScorecard": "scorecard-journalism",
+      "newYorkFed": "nyfed-journalism"
     },
     "inTheTest": true
   },
@@ -1768,6 +2076,10 @@
         "04.0601"
       ]
     },
+    "outcomeGroups": {
+      "collegeScorecard": "scorecard-landscape-architecture",
+      "newYorkFed": "nyfed-architecture"
+    },
     "inTheTest": true
   },
   {
@@ -1789,6 +2101,10 @@
       "codes2010": [
         "09.0102"
       ]
+    },
+    "outcomeGroups": {
+      "collegeScorecard": "scorecard-communication-and-media-studies",
+      "newYorkFed": "nyfed-mass-media"
     },
     "inTheTest": true
   },
@@ -1812,6 +2128,10 @@
         "50.0901"
       ]
     },
+    "outcomeGroups": {
+      "collegeScorecard": "scorecard-music",
+      "newYorkFed": "nyfed-performing-arts"
+    },
     "inTheTest": true
   },
   {
@@ -1833,6 +2153,10 @@
       "codes2010": [
         "50.0904"
       ]
+    },
+    "outcomeGroups": {
+      "collegeScorecard": "scorecard-music",
+      "newYorkFed": "nyfed-performing-arts"
     },
     "inTheTest": true
   },
@@ -1870,6 +2194,10 @@
         "50.0916"
       ]
     },
+    "outcomeGroups": {
+      "collegeScorecard": "scorecard-music",
+      "newYorkFed": "nyfed-performing-arts"
+    },
     "inTheTest": true
   },
   {
@@ -1894,6 +2222,10 @@
         "50.0913"
       ]
     },
+    "outcomeGroups": {
+      "collegeScorecard": "scorecard-music",
+      "newYorkFed": "none"
+    },
     "inTheTest": true
   },
   {
@@ -1915,6 +2247,10 @@
       "codes2010": [
         "50.0509"
       ]
+    },
+    "outcomeGroups": {
+      "collegeScorecard": "scorecard-theatre-arts",
+      "newYorkFed": "nyfed-performing-arts"
     },
     "inTheTest": true
   },
@@ -1938,6 +2274,10 @@
         "50.0605"
       ]
     },
+    "outcomeGroups": {
+      "collegeScorecard": "scorecard-film-video-and-photography",
+      "newYorkFed": "none"
+    },
     "inTheTest": true
   },
   {
@@ -1959,6 +2299,10 @@
       "codes2010": [
         "09.0902"
       ]
+    },
+    "outcomeGroups": {
+      "collegeScorecard": "scorecard-public-relations-advertising-and-applied-communication",
+      "newYorkFed": "nyfed-advertising-and-public-relations"
     },
     "inTheTest": true
   },
@@ -1982,6 +2326,10 @@
         "50.0504"
       ]
     },
+    "outcomeGroups": {
+      "collegeScorecard": "scorecard-theatre-arts",
+      "newYorkFed": "none"
+    },
     "inTheTest": true
   },
   {
@@ -2003,6 +2351,10 @@
       "codes2010": [
         "50.0702"
       ]
+    },
+    "outcomeGroups": {
+      "collegeScorecard": "scorecard-fine-and-studio-arts",
+      "newYorkFed": "nyfed-fine-arts"
     },
     "inTheTest": true
   },
@@ -2032,6 +2384,10 @@
       ]
     },
     "showGrowth": false,
+    "outcomeGroups": {
+      "collegeScorecard": "scorecard-theatre-arts",
+      "newYorkFed": "nyfed-performing-arts"
+    },
     "inTheTest": true
   },
   {
@@ -2054,6 +2410,10 @@
         "50.0502"
       ]
     },
+    "outcomeGroups": {
+      "collegeScorecard": "scorecard-theatre-arts",
+      "newYorkFed": "nyfed-performing-arts"
+    },
     "inTheTest": true
   },
   {
@@ -2072,6 +2432,10 @@
     "usuallyOfferedWithin": [
       "industrial-design"
     ],
+    "outcomeGroups": {
+      "collegeScorecard": "none",
+      "newYorkFed": "none"
+    },
     "inTheTest": true
   },
   {
@@ -2092,6 +2456,10 @@
       ],
       "codes2010": "none"
     },
+    "outcomeGroups": {
+      "collegeScorecard": "none",
+      "newYorkFed": "none"
+    },
     "inTheTest": true
   },
   {
@@ -2111,6 +2479,10 @@
       "animation",
       "film-and-video-production"
     ],
+    "outcomeGroups": {
+      "collegeScorecard": "none",
+      "newYorkFed": "none"
+    },
     "inTheTest": true
   },
   {
@@ -2132,6 +2504,10 @@
       "codes2010": [
         "52.0301"
       ]
+    },
+    "outcomeGroups": {
+      "collegeScorecard": "scorecard-accounting",
+      "newYorkFed": "nyfed-accounting"
     },
     "inTheTest": true
   },
@@ -2157,6 +2533,10 @@
         "52.0201"
       ]
     },
+    "outcomeGroups": {
+      "collegeScorecard": "scorecard-business-administration-and-management",
+      "newYorkFed": "nyfed-business-management"
+    },
     "inTheTest": true
   },
   {
@@ -2176,6 +2556,10 @@
         "30.7102"
       ],
       "codes2010": "none"
+    },
+    "outcomeGroups": {
+      "collegeScorecard": "scorecard-data-analytics",
+      "newYorkFed": "none"
     },
     "inTheTest": true
   },
@@ -2199,6 +2583,10 @@
         "52.0601"
       ]
     },
+    "outcomeGroups": {
+      "collegeScorecard": "scorecard-business-economics",
+      "newYorkFed": "none"
+    },
     "inTheTest": true
   },
   {
@@ -2220,6 +2608,10 @@
       "codes2010": [
         "12.0503"
       ]
+    },
+    "outcomeGroups": {
+      "collegeScorecard": "scorecard-culinary-arts",
+      "newYorkFed": "none"
     },
     "inTheTest": true
   },
@@ -2245,6 +2637,10 @@
         "52.0703"
       ]
     },
+    "outcomeGroups": {
+      "collegeScorecard": "scorecard-entrepreneurship",
+      "newYorkFed": "none"
+    },
     "inTheTest": true
   },
   {
@@ -2264,6 +2660,10 @@
       "sport-management",
       "business-administration"
     ],
+    "outcomeGroups": {
+      "collegeScorecard": "none",
+      "newYorkFed": "none"
+    },
     "inTheTest": true
   },
   {
@@ -2288,6 +2688,10 @@
         "52.1902"
       ]
     },
+    "outcomeGroups": {
+      "collegeScorecard": "scorecard-specialized-sales-and-merchandising",
+      "newYorkFed": "none"
+    },
     "inTheTest": true
   },
   {
@@ -2310,6 +2714,10 @@
         "52.0801"
       ]
     },
+    "outcomeGroups": {
+      "collegeScorecard": "scorecard-finance",
+      "newYorkFed": "nyfed-finance"
+    },
     "inTheTest": true
   },
   {
@@ -2331,6 +2739,10 @@
       "codes2010": [
         "52.0804"
       ]
+    },
+    "outcomeGroups": {
+      "collegeScorecard": "scorecard-finance",
+      "newYorkFed": "nyfed-finance"
     },
     "inTheTest": true
   },
@@ -2366,6 +2778,10 @@
         "52.0909"
       ]
     },
+    "outcomeGroups": {
+      "collegeScorecard": "scorecard-hospitality-management",
+      "newYorkFed": "nyfed-leisure-and-hospitality"
+    },
     "inTheTest": true
   },
   {
@@ -2390,6 +2806,10 @@
         "52.1005"
       ]
     },
+    "outcomeGroups": {
+      "collegeScorecard": "scorecard-human-resources",
+      "newYorkFed": "none"
+    },
     "inTheTest": true
   },
   {
@@ -2411,6 +2831,10 @@
       "codes2010": [
         "52.1101"
       ]
+    },
+    "outcomeGroups": {
+      "collegeScorecard": "scorecard-international-business",
+      "newYorkFed": "none"
     },
     "inTheTest": true
   },
@@ -2434,6 +2858,10 @@
         "52.1401"
       ]
     },
+    "outcomeGroups": {
+      "collegeScorecard": "scorecard-marketing",
+      "newYorkFed": "nyfed-marketing"
+    },
     "inTheTest": true
   },
   {
@@ -2455,6 +2883,10 @@
       "codes2010": [
         "50.1003"
       ]
+    },
+    "outcomeGroups": {
+      "collegeScorecard": "scorecard-arts-entertainment-and-media-management",
+      "newYorkFed": "none"
     },
     "inTheTest": true
   },
@@ -2478,6 +2910,10 @@
         "52.0206"
       ]
     },
+    "outcomeGroups": {
+      "collegeScorecard": "scorecard-business-administration-and-management",
+      "newYorkFed": "nyfed-business-management"
+    },
     "inTheTest": true
   },
   {
@@ -2500,6 +2936,10 @@
         "52.0205"
       ]
     },
+    "outcomeGroups": {
+      "collegeScorecard": "scorecard-business-administration-and-management",
+      "newYorkFed": "none"
+    },
     "inTheTest": true
   },
   {
@@ -2521,6 +2961,10 @@
       "codes2010": [
         "52.0213"
       ]
+    },
+    "outcomeGroups": {
+      "collegeScorecard": "scorecard-business-administration-and-management",
+      "newYorkFed": "nyfed-business-management"
     },
     "inTheTest": true
   },
@@ -2546,6 +2990,10 @@
         "31.0301"
       ]
     },
+    "outcomeGroups": {
+      "collegeScorecard": "scorecard-parks-recreation-and-leisure-studies",
+      "newYorkFed": "nyfed-leisure-and-hospitality"
+    },
     "inTheTest": true
   },
   {
@@ -2569,6 +3017,10 @@
       ]
     },
     "showGrowth": true,
+    "outcomeGroups": {
+      "collegeScorecard": "scorecard-parks-and-recreation-facilities-management",
+      "newYorkFed": "nyfed-leisure-and-hospitality"
+    },
     "inTheTest": true
   },
   {
@@ -2590,6 +3042,10 @@
       "codes2010": [
         "52.1804"
       ]
+    },
+    "outcomeGroups": {
+      "collegeScorecard": "scorecard-general-sales-and-merchandising",
+      "newYorkFed": "none"
     },
     "inTheTest": true
   },
@@ -2613,6 +3069,10 @@
         "52.0211"
       ]
     },
+    "outcomeGroups": {
+      "collegeScorecard": "scorecard-business-administration-and-management",
+      "newYorkFed": "nyfed-business-management"
+    },
     "inTheTest": true
   },
   {
@@ -2634,6 +3094,10 @@
       "codes2010": [
         "52.1501"
       ]
+    },
+    "outcomeGroups": {
+      "collegeScorecard": "scorecard-real-estate",
+      "newYorkFed": "none"
     },
     "inTheTest": true
   },
@@ -2659,6 +3123,10 @@
       ]
     },
     "showGrowth": false,
+    "outcomeGroups": {
+      "collegeScorecard": "scorecard-insurance",
+      "newYorkFed": "none"
+    },
     "inTheTest": true
   },
   {
@@ -2680,6 +3148,10 @@
       "codes2010": [
         "31.0504"
       ]
+    },
+    "outcomeGroups": {
+      "collegeScorecard": "scorecard-sports-kinesiology-and-physical-education",
+      "newYorkFed": "none"
     },
     "inTheTest": true
   },
@@ -2703,6 +3175,10 @@
         "52.0203"
       ]
     },
+    "outcomeGroups": {
+      "collegeScorecard": "scorecard-business-administration-and-management",
+      "newYorkFed": "none"
+    },
     "inTheTest": true
   },
   {
@@ -2721,6 +3197,10 @@
     "usuallyOfferedWithin": [
       "hospitality-and-tourism-management"
     ],
+    "outcomeGroups": {
+      "collegeScorecard": "none",
+      "newYorkFed": "none"
+    },
     "inTheTest": true
   },
   {
@@ -2743,6 +3223,10 @@
         "13.1302"
       ]
     },
+    "outcomeGroups": {
+      "collegeScorecard": "scorecard-subject-area-teaching",
+      "newYorkFed": "none"
+    },
     "inTheTest": true
   },
   {
@@ -2761,6 +3245,10 @@
     "usuallyOfferedWithin": [
       "human-development-and-family-studies"
     ],
+    "outcomeGroups": {
+      "collegeScorecard": "none",
+      "newYorkFed": "none"
+    },
     "inTheTest": true
   },
   {
@@ -2791,6 +3279,10 @@
       ]
     },
     "showGrowth": false,
+    "outcomeGroups": {
+      "collegeScorecard": "scorecard-criminal-justice-and-corrections",
+      "newYorkFed": "nyfed-criminal-justice"
+    },
     "inTheTest": true
   },
   {
@@ -2815,6 +3307,10 @@
         "13.1210"
       ]
     },
+    "outcomeGroups": {
+      "collegeScorecard": "scorecard-grade-level-teaching",
+      "newYorkFed": "nyfed-early-childhood-education"
+    },
     "inTheTest": true
   },
   {
@@ -2836,6 +3332,10 @@
       "codes2010": [
         "13.0101"
       ]
+    },
+    "outcomeGroups": {
+      "collegeScorecard": "scorecard-education",
+      "newYorkFed": "nyfed-education"
     },
     "inTheTest": true
   },
@@ -2859,6 +3359,10 @@
         "13.1202"
       ]
     },
+    "outcomeGroups": {
+      "collegeScorecard": "scorecard-grade-level-teaching",
+      "newYorkFed": "nyfed-elementary-education"
+    },
     "inTheTest": true
   },
   {
@@ -2880,6 +3384,10 @@
       "codes2010": [
         "43.0302"
       ]
+    },
+    "outcomeGroups": {
+      "collegeScorecard": "scorecard-homeland-security",
+      "newYorkFed": "none"
     },
     "inTheTest": true
   },
@@ -2907,6 +3415,10 @@
         "43.0203"
       ]
     },
+    "outcomeGroups": {
+      "collegeScorecard": "scorecard-fire-protection",
+      "newYorkFed": "none"
+    },
     "inTheTest": true
   },
   {
@@ -2929,6 +3441,10 @@
         "43.0301"
       ]
     },
+    "outcomeGroups": {
+      "collegeScorecard": "scorecard-homeland-security",
+      "newYorkFed": "none"
+    },
     "inTheTest": true
   },
   {
@@ -2950,6 +3466,10 @@
       "codes2010": [
         "44.0000"
       ]
+    },
+    "outcomeGroups": {
+      "collegeScorecard": "scorecard-human-services",
+      "newYorkFed": "nyfed-social-services"
     },
     "inTheTest": true
   },
@@ -2974,6 +3494,10 @@
       ]
     },
     "showGrowth": true,
+    "outcomeGroups": {
+      "collegeScorecard": "scorecard-educational-media-design",
+      "newYorkFed": "none"
+    },
     "inTheTest": true
   },
   {
@@ -2998,6 +3522,10 @@
         "43.0118"
       ]
     },
+    "outcomeGroups": {
+      "collegeScorecard": "scorecard-intelligence-and-information-operations",
+      "newYorkFed": "none"
+    },
     "inTheTest": true
   },
   {
@@ -3021,6 +3549,10 @@
       ]
     },
     "showGrowth": true,
+    "outcomeGroups": {
+      "collegeScorecard": "scorecard-library-science",
+      "newYorkFed": "none"
+    },
     "inTheTest": true
   },
   {
@@ -3042,6 +3574,10 @@
       "codes2010": [
         "13.1203"
       ]
+    },
+    "outcomeGroups": {
+      "collegeScorecard": "scorecard-grade-level-teaching",
+      "newYorkFed": "none"
     },
     "inTheTest": true
   },
@@ -3065,6 +3601,10 @@
         "13.1312"
       ]
     },
+    "outcomeGroups": {
+      "collegeScorecard": "scorecard-subject-area-teaching",
+      "newYorkFed": "none"
+    },
     "inTheTest": true
   },
   {
@@ -3086,6 +3626,10 @@
       "codes2010": [
         "22.0302"
       ]
+    },
+    "outcomeGroups": {
+      "collegeScorecard": "scorecard-legal-support-services",
+      "newYorkFed": "nyfed-public-policy-and-law"
     },
     "inTheTest": true
   },
@@ -3111,6 +3655,10 @@
         "13.1314"
       ]
     },
+    "outcomeGroups": {
+      "collegeScorecard": "scorecard-subject-area-teaching",
+      "newYorkFed": "none"
+    },
     "inTheTest": true
   },
   {
@@ -3132,6 +3680,10 @@
       "codes2010": [
         "44.0401"
       ]
+    },
+    "outcomeGroups": {
+      "collegeScorecard": "scorecard-public-administration",
+      "newYorkFed": "nyfed-public-policy-and-law"
     },
     "inTheTest": true
   },
@@ -3179,6 +3731,10 @@
         "13.1337"
       ]
     },
+    "outcomeGroups": {
+      "collegeScorecard": "scorecard-subject-area-teaching",
+      "newYorkFed": "nyfed-secondary-education"
+    },
     "inTheTest": true
   },
   {
@@ -3200,6 +3756,10 @@
       "codes2010": [
         "44.0701"
       ]
+    },
+    "outcomeGroups": {
+      "collegeScorecard": "scorecard-social-work",
+      "newYorkFed": "nyfed-social-services"
     },
     "inTheTest": true
   },
@@ -3237,6 +3797,10 @@
         "13.1099"
       ]
     },
+    "outcomeGroups": {
+      "collegeScorecard": "scorecard-special-education",
+      "newYorkFed": "nyfed-special-education"
+    },
     "inTheTest": true
   },
   {
@@ -3258,6 +3822,10 @@
       "codes2010": [
         "13.1401"
       ]
+    },
+    "outcomeGroups": {
+      "collegeScorecard": "scorecard-second-language-teaching",
+      "newYorkFed": "none"
     },
     "inTheTest": true
   },
@@ -3281,6 +3849,10 @@
         "44.0702"
       ]
     },
+    "outcomeGroups": {
+      "collegeScorecard": "scorecard-social-work",
+      "newYorkFed": "none"
+    },
     "inTheTest": true
   },
   {
@@ -3302,6 +3874,10 @@
       "codes2010": [
         "14.0201"
       ]
+    },
+    "outcomeGroups": {
+      "collegeScorecard": "scorecard-aerospace-engineering",
+      "newYorkFed": "nyfed-aerospace-engineering"
     },
     "inTheTest": true
   },
@@ -3327,6 +3903,10 @@
         "14.4501"
       ]
     },
+    "outcomeGroups": {
+      "collegeScorecard": "scorecard-agricultural-engineering",
+      "newYorkFed": "nyfed-miscellaneous-engineering"
+    },
     "inTheTest": true
   },
   {
@@ -3348,6 +3928,10 @@
       "codes2010": [
         "14.0401"
       ]
+    },
+    "outcomeGroups": {
+      "collegeScorecard": "scorecard-architectural-engineering",
+      "newYorkFed": "nyfed-miscellaneous-engineering"
     },
     "inTheTest": true
   },
@@ -3371,6 +3955,10 @@
         "15.0803"
       ]
     },
+    "outcomeGroups": {
+      "collegeScorecard": "scorecard-mechanical-engineering-technology",
+      "newYorkFed": "nyfed-engineering-technology"
+    },
     "inTheTest": true
   },
   {
@@ -3392,6 +3980,10 @@
       "codes2010": [
         "49.0102"
       ]
+    },
+    "outcomeGroups": {
+      "collegeScorecard": "scorecard-air-transportation",
+      "newYorkFed": "none"
     },
     "inTheTest": true
   },
@@ -3415,6 +4007,10 @@
         "49.0104"
       ]
     },
+    "outcomeGroups": {
+      "collegeScorecard": "scorecard-air-transportation",
+      "newYorkFed": "none"
+    },
     "inTheTest": true
   },
   {
@@ -3436,6 +4032,10 @@
       "codes2010": [
         "14.0501"
       ]
+    },
+    "outcomeGroups": {
+      "collegeScorecard": "scorecard-biomedical-engineering",
+      "newYorkFed": "nyfed-miscellaneous-engineering"
     },
     "inTheTest": true
   },
@@ -3461,6 +4061,10 @@
         "14.0702"
       ]
     },
+    "outcomeGroups": {
+      "collegeScorecard": "scorecard-chemical-engineering",
+      "newYorkFed": "nyfed-chemical-engineering"
+    },
     "inTheTest": true
   },
   {
@@ -3482,6 +4086,10 @@
       "codes2010": [
         "14.0801"
       ]
+    },
+    "outcomeGroups": {
+      "collegeScorecard": "scorecard-civil-engineering",
+      "newYorkFed": "nyfed-civil-engineering"
     },
     "inTheTest": true
   },
@@ -3507,6 +4115,10 @@
       ]
     },
     "showGrowth": false,
+    "outcomeGroups": {
+      "collegeScorecard": "scorecard-computer-engineering",
+      "newYorkFed": "nyfed-computer-engineering"
+    },
     "inTheTest": true
   },
   {
@@ -3533,6 +4145,10 @@
         "52.2001"
       ]
     },
+    "outcomeGroups": {
+      "collegeScorecard": "scorecard-construction-management",
+      "newYorkFed": "nyfed-construction-services"
+    },
     "inTheTest": true
   },
   {
@@ -3554,6 +4170,10 @@
       "codes2010": [
         "14.1001"
       ]
+    },
+    "outcomeGroups": {
+      "collegeScorecard": "scorecard-electrical-electronics-and-communications-engineering",
+      "newYorkFed": "nyfed-electrical-engineering"
     },
     "inTheTest": true
   },
@@ -3577,6 +4197,10 @@
         "15.0303"
       ]
     },
+    "outcomeGroups": {
+      "collegeScorecard": "scorecard-electrical-engineering-technology",
+      "newYorkFed": "nyfed-engineering-technology"
+    },
     "inTheTest": true
   },
   {
@@ -3596,6 +4220,10 @@
         "14.4801"
       ],
       "codes2010": "none"
+    },
+    "outcomeGroups": {
+      "collegeScorecard": "scorecard-energy-systems-engineering",
+      "newYorkFed": "nyfed-miscellaneous-engineering"
     },
     "inTheTest": true
   },
@@ -3619,6 +4247,10 @@
         "14.0101"
       ]
     },
+    "outcomeGroups": {
+      "collegeScorecard": "scorecard-general-engineering",
+      "newYorkFed": "nyfed-general-engineering"
+    },
     "inTheTest": true
   },
   {
@@ -3640,6 +4272,10 @@
       "codes2010": [
         "15.1501"
       ]
+    },
+    "outcomeGroups": {
+      "collegeScorecard": "scorecard-engineering-related",
+      "newYorkFed": "none"
     },
     "inTheTest": true
   },
@@ -3663,6 +4299,10 @@
         "14.1201"
       ]
     },
+    "outcomeGroups": {
+      "collegeScorecard": "scorecard-engineering-physics",
+      "newYorkFed": "nyfed-miscellaneous-engineering"
+    },
     "inTheTest": true
   },
   {
@@ -3684,6 +4324,10 @@
       "codes2010": [
         "14.1401"
       ]
+    },
+    "outcomeGroups": {
+      "collegeScorecard": "scorecard-environmental-engineering",
+      "newYorkFed": "nyfed-miscellaneous-engineering"
     },
     "inTheTest": true
   },
@@ -3709,6 +4353,10 @@
         "14.3501"
       ]
     },
+    "outcomeGroups": {
+      "collegeScorecard": "scorecard-industrial-engineering",
+      "newYorkFed": "nyfed-industrial-engineering"
+    },
     "inTheTest": true
   },
   {
@@ -3730,6 +4378,10 @@
       "codes2010": [
         "14.3601"
       ]
+    },
+    "outcomeGroups": {
+      "collegeScorecard": "scorecard-manufacturing-engineering",
+      "newYorkFed": "nyfed-industrial-engineering"
     },
     "inTheTest": true
   },
@@ -3755,6 +4407,10 @@
         "40.1001"
       ]
     },
+    "outcomeGroups": {
+      "collegeScorecard": "scorecard-materials-engineering",
+      "newYorkFed": "nyfed-miscellaneous-engineering"
+    },
     "inTheTest": true
   },
   {
@@ -3776,6 +4432,10 @@
       "codes2010": [
         "14.1901"
       ]
+    },
+    "outcomeGroups": {
+      "collegeScorecard": "scorecard-mechanical-engineering",
+      "newYorkFed": "nyfed-mechanical-engineering"
     },
     "inTheTest": true
   },
@@ -3799,6 +4459,10 @@
         "15.0805"
       ]
     },
+    "outcomeGroups": {
+      "collegeScorecard": "scorecard-mechanical-engineering-technology",
+      "newYorkFed": "nyfed-engineering-technology"
+    },
     "inTheTest": true
   },
   {
@@ -3820,6 +4484,10 @@
       "codes2010": [
         "14.2101"
       ]
+    },
+    "outcomeGroups": {
+      "collegeScorecard": "scorecard-mining-and-mineral-engineering",
+      "newYorkFed": "nyfed-miscellaneous-engineering"
     },
     "inTheTest": true
   },
@@ -3845,6 +4513,10 @@
       "mechanical-engineering",
       "automotive-engineering-technology"
     ],
+    "outcomeGroups": {
+      "collegeScorecard": "none",
+      "newYorkFed": "none"
+    },
     "inTheTest": true
   },
   {
@@ -3866,6 +4538,10 @@
       "codes2010": [
         "14.2201"
       ]
+    },
+    "outcomeGroups": {
+      "collegeScorecard": "scorecard-naval-architecture-and-marine-engineering",
+      "newYorkFed": "nyfed-miscellaneous-engineering"
     },
     "inTheTest": true
   },
@@ -3889,6 +4565,10 @@
         "14.2301"
       ]
     },
+    "outcomeGroups": {
+      "collegeScorecard": "scorecard-nuclear-engineering",
+      "newYorkFed": "nyfed-miscellaneous-engineering"
+    },
     "inTheTest": true
   },
   {
@@ -3910,6 +4590,10 @@
       "codes2010": [
         "15.0701"
       ]
+    },
+    "outcomeGroups": {
+      "collegeScorecard": "scorecard-quality-control-and-safety-technology",
+      "newYorkFed": "none"
     },
     "inTheTest": true
   },
@@ -3936,6 +4620,10 @@
       ]
     },
     "showGrowth": true,
+    "outcomeGroups": {
+      "collegeScorecard": "scorecard-electrical-electronics-and-communications-engineering",
+      "newYorkFed": "none"
+    },
     "inTheTest": true
   },
   {
@@ -3957,6 +4645,10 @@
       "codes2010": [
         "15.1503"
       ]
+    },
+    "outcomeGroups": {
+      "collegeScorecard": "scorecard-engineering-related",
+      "newYorkFed": "none"
     },
     "inTheTest": true
   },
@@ -3980,6 +4672,10 @@
         "14.2501"
       ]
     },
+    "outcomeGroups": {
+      "collegeScorecard": "scorecard-petroleum-engineering",
+      "newYorkFed": "nyfed-miscellaneous-engineering"
+    },
     "inTheTest": true
   },
   {
@@ -4001,6 +4697,10 @@
       "codes2010": [
         "14.4201"
       ]
+    },
+    "outcomeGroups": {
+      "collegeScorecard": "scorecard-robotics-and-automation-engineering",
+      "newYorkFed": "nyfed-miscellaneous-engineering"
     },
     "inTheTest": true
   },
@@ -4026,6 +4726,10 @@
         "15.1102"
       ]
     },
+    "outcomeGroups": {
+      "collegeScorecard": "scorecard-engineering-related-technology",
+      "newYorkFed": "none"
+    },
     "inTheTest": true
   },
   {
@@ -4047,6 +4751,10 @@
       "codes2010": [
         "51.2301"
       ]
+    },
+    "outcomeGroups": {
+      "collegeScorecard": "scorecard-rehabilitation-and-therapy",
+      "newYorkFed": "nyfed-treatment-therapy"
     },
     "inTheTest": true
   },
@@ -4070,6 +4778,10 @@
         "26.0102"
       ]
     },
+    "outcomeGroups": {
+      "collegeScorecard": "scorecard-general-biology",
+      "newYorkFed": "none"
+    },
     "inTheTest": true
   },
   {
@@ -4091,6 +4803,10 @@
       "codes2010": [
         "51.0901"
       ]
+    },
+    "outcomeGroups": {
+      "collegeScorecard": "scorecard-allied-health-diagnosis-and-treatment",
+      "newYorkFed": "nyfed-medical-technology"
     },
     "inTheTest": true
   },
@@ -4120,6 +4836,10 @@
         "51.0204"
       ]
     },
+    "outcomeGroups": {
+      "collegeScorecard": "scorecard-communication-disorders",
+      "newYorkFed": "none"
+    },
     "inTheTest": true
   },
   {
@@ -4144,6 +4864,10 @@
         "51.2208"
       ]
     },
+    "outcomeGroups": {
+      "collegeScorecard": "scorecard-public-health",
+      "newYorkFed": "nyfed-health-services"
+    },
     "inTheTest": true
   },
   {
@@ -4165,6 +4889,10 @@
       "codes2010": [
         "51.0602"
       ]
+    },
+    "outcomeGroups": {
+      "collegeScorecard": "scorecard-dental-support-services",
+      "newYorkFed": "none"
     },
     "inTheTest": true
   },
@@ -4188,6 +4916,10 @@
         "51.0910"
       ]
     },
+    "outcomeGroups": {
+      "collegeScorecard": "scorecard-allied-health-diagnosis-and-treatment",
+      "newYorkFed": "nyfed-medical-technology"
+    },
     "inTheTest": true
   },
   {
@@ -4209,6 +4941,10 @@
       "codes2010": [
         "51.2202"
       ]
+    },
+    "outcomeGroups": {
+      "collegeScorecard": "scorecard-public-health",
+      "newYorkFed": "nyfed-health-services"
     },
     "inTheTest": true
   },
@@ -4232,6 +4968,10 @@
         "30.1101"
       ]
     },
+    "outcomeGroups": {
+      "collegeScorecard": "scorecard-gerontology",
+      "newYorkFed": "none"
+    },
     "inTheTest": true
   },
   {
@@ -4253,6 +4993,10 @@
       "codes2010": [
         "51.2210"
       ]
+    },
+    "outcomeGroups": {
+      "collegeScorecard": "scorecard-public-health",
+      "newYorkFed": "nyfed-health-services"
     },
     "inTheTest": true
   },
@@ -4280,6 +5024,10 @@
         "51.2211"
       ]
     },
+    "outcomeGroups": {
+      "collegeScorecard": "scorecard-health-and-medical-administration",
+      "newYorkFed": "nyfed-health-services"
+    },
     "inTheTest": true
   },
   {
@@ -4303,6 +5051,10 @@
         "51.0706",
         "51.2706"
       ]
+    },
+    "outcomeGroups": {
+      "collegeScorecard": "scorecard-health-and-medical-administration",
+      "newYorkFed": "none"
     },
     "inTheTest": true
   },
@@ -4328,6 +5080,10 @@
         "51.2207"
       ]
     },
+    "outcomeGroups": {
+      "collegeScorecard": "scorecard-public-health",
+      "newYorkFed": "nyfed-health-services"
+    },
     "inTheTest": true
   },
   {
@@ -4349,6 +5105,10 @@
       "codes2010": [
         "51.0000"
       ]
+    },
+    "outcomeGroups": {
+      "collegeScorecard": "scorecard-general-health-sciences",
+      "newYorkFed": "nyfed-health-services"
     },
     "inTheTest": true
   },
@@ -4376,6 +5136,10 @@
         "31.0505"
       ]
     },
+    "outcomeGroups": {
+      "collegeScorecard": "scorecard-sports-kinesiology-and-physical-education",
+      "newYorkFed": "none"
+    },
     "inTheTest": true
   },
   {
@@ -4397,6 +5161,10 @@
       "codes2010": [
         "51.1005"
       ]
+    },
+    "outcomeGroups": {
+      "collegeScorecard": "scorecard-clinical-laboratory-science",
+      "newYorkFed": "nyfed-medical-technology"
     },
     "inTheTest": true
   },
@@ -4420,6 +5188,10 @@
         "51.2305"
       ]
     },
+    "outcomeGroups": {
+      "collegeScorecard": "scorecard-rehabilitation-and-therapy",
+      "newYorkFed": "nyfed-treatment-therapy"
+    },
     "inTheTest": true
   },
   {
@@ -4442,6 +5214,10 @@
         "51.0905"
       ]
     },
+    "outcomeGroups": {
+      "collegeScorecard": "scorecard-allied-health-diagnosis-and-treatment",
+      "newYorkFed": "nyfed-medical-technology"
+    },
     "inTheTest": true
   },
   {
@@ -4463,6 +5239,10 @@
       "codes2010": [
         "51.3801"
       ]
+    },
+    "outcomeGroups": {
+      "collegeScorecard": "scorecard-nursing",
+      "newYorkFed": "nyfed-nursing"
     },
     "inTheTest": true
   },
@@ -4494,6 +5274,10 @@
         "51.3102"
       ]
     },
+    "outcomeGroups": {
+      "collegeScorecard": "scorecard-nutrition-science",
+      "newYorkFed": "nyfed-nutrition-science"
+    },
     "inTheTest": true
   },
   {
@@ -4515,6 +5299,10 @@
       "codes2010": [
         "51.2306"
       ]
+    },
+    "outcomeGroups": {
+      "collegeScorecard": "scorecard-rehabilitation-and-therapy",
+      "newYorkFed": "nyfed-treatment-therapy"
     },
     "inTheTest": true
   },
@@ -4538,6 +5326,10 @@
         "51.0904"
       ]
     },
+    "outcomeGroups": {
+      "collegeScorecard": "scorecard-allied-health-diagnosis-and-treatment",
+      "newYorkFed": "none"
+    },
     "inTheTest": true
   },
   {
@@ -4559,6 +5351,10 @@
       "codes2010": [
         "51.2010"
       ]
+    },
+    "outcomeGroups": {
+      "collegeScorecard": "scorecard-pharmacy-and-pharmaceutical-sciences",
+      "newYorkFed": "nyfed-pharmacy"
     },
     "inTheTest": true
   },
@@ -4583,6 +5379,10 @@
       ]
     },
     "showGrowth": true,
+    "outcomeGroups": {
+      "collegeScorecard": "scorecard-rehabilitation-and-therapy",
+      "newYorkFed": "none"
+    },
     "inTheTest": true
   },
   {
@@ -4604,6 +5404,10 @@
       "codes2010": [
         "51.2201"
       ]
+    },
+    "outcomeGroups": {
+      "collegeScorecard": "scorecard-public-health",
+      "newYorkFed": "nyfed-health-services"
     },
     "inTheTest": true
   },
@@ -4627,6 +5431,10 @@
         "51.0911"
       ]
     },
+    "outcomeGroups": {
+      "collegeScorecard": "scorecard-allied-health-diagnosis-and-treatment",
+      "newYorkFed": "nyfed-medical-technology"
+    },
     "inTheTest": true
   },
   {
@@ -4648,6 +5456,10 @@
       "codes2010": [
         "51.2309"
       ]
+    },
+    "outcomeGroups": {
+      "collegeScorecard": "scorecard-rehabilitation-and-therapy",
+      "newYorkFed": "nyfed-treatment-therapy"
     },
     "inTheTest": true
   },
@@ -4671,6 +5483,10 @@
         "51.0908"
       ]
     },
+    "outcomeGroups": {
+      "collegeScorecard": "scorecard-allied-health-diagnosis-and-treatment",
+      "newYorkFed": "none"
+    },
     "inTheTest": true
   },
   {
@@ -4693,6 +5509,10 @@
         "51.0808"
       ]
     },
+    "outcomeGroups": {
+      "collegeScorecard": "scorecard-veterinary-technology",
+      "newYorkFed": "none"
+    },
     "inTheTest": true
   },
   {
@@ -4714,6 +5534,10 @@
       "codes2010": [
         "05.0201"
       ]
+    },
+    "outcomeGroups": {
+      "collegeScorecard": "scorecard-ethnic-gender-and-group-studies",
+      "newYorkFed": "nyfed-ethnic-studies"
     },
     "inTheTest": true
   },
@@ -4738,6 +5562,10 @@
       ]
     },
     "showGrowth": true,
+    "outcomeGroups": {
+      "collegeScorecard": "scorecard-area-studies",
+      "newYorkFed": "nyfed-ethnic-studies"
+    },
     "inTheTest": true
   },
   {
@@ -4762,6 +5590,10 @@
         "16.1601"
       ]
     },
+    "outcomeGroups": {
+      "collegeScorecard": "scorecard-american-sign-language",
+      "newYorkFed": "none"
+    },
     "inTheTest": true
   },
   {
@@ -4783,6 +5615,10 @@
       "codes2010": [
         "05.0102"
       ]
+    },
+    "outcomeGroups": {
+      "collegeScorecard": "scorecard-area-studies",
+      "newYorkFed": "nyfed-ethnic-studies"
     },
     "inTheTest": true
   },
@@ -4806,6 +5642,10 @@
         "16.1101"
       ]
     },
+    "outcomeGroups": {
+      "collegeScorecard": "scorecard-middle-eastern-languages",
+      "newYorkFed": "nyfed-foreign-language"
+    },
     "inTheTest": true
   },
   {
@@ -4827,6 +5667,10 @@
       "codes2010": [
         "50.0703"
       ]
+    },
+    "outcomeGroups": {
+      "collegeScorecard": "scorecard-fine-and-studio-arts",
+      "newYorkFed": "nyfed-art-history"
     },
     "inTheTest": true
   },
@@ -4850,6 +5694,10 @@
         "05.0206"
       ]
     },
+    "outcomeGroups": {
+      "collegeScorecard": "scorecard-ethnic-gender-and-group-studies",
+      "newYorkFed": "nyfed-ethnic-studies"
+    },
     "inTheTest": true
   },
   {
@@ -4872,6 +5720,10 @@
         "05.0203"
       ]
     },
+    "outcomeGroups": {
+      "collegeScorecard": "scorecard-ethnic-gender-and-group-studies",
+      "newYorkFed": "nyfed-ethnic-studies"
+    },
     "inTheTest": true
   },
   {
@@ -4893,6 +5745,10 @@
       "codes2010": [
         "16.0301"
       ]
+    },
+    "outcomeGroups": {
+      "collegeScorecard": "scorecard-east-asian-languages",
+      "newYorkFed": "nyfed-foreign-language"
     },
     "inTheTest": true
   },
@@ -4920,6 +5776,10 @@
         "16.1203"
       ]
     },
+    "outcomeGroups": {
+      "collegeScorecard": "scorecard-classics",
+      "newYorkFed": "nyfed-foreign-language"
+    },
     "inTheTest": true
   },
   {
@@ -4941,6 +5801,10 @@
       "codes2010": [
         "16.0104"
       ]
+    },
+    "outcomeGroups": {
+      "collegeScorecard": "scorecard-linguistics-and-language-studies",
+      "newYorkFed": "none"
     },
     "inTheTest": true
   },
@@ -4964,6 +5828,10 @@
         "23.1302"
       ]
     },
+    "outcomeGroups": {
+      "collegeScorecard": "scorecard-writing-studies",
+      "newYorkFed": "nyfed-english-language"
+    },
     "inTheTest": true
   },
   {
@@ -4983,6 +5851,10 @@
         "30.5202"
       ],
       "codes2010": "none"
+    },
+    "outcomeGroups": {
+      "collegeScorecard": "scorecard-digital-humanities-and-textual-studies",
+      "newYorkFed": "none"
     },
     "inTheTest": true
   },
@@ -5005,6 +5877,10 @@
       "codes2010": [
         "05.0104"
       ]
+    },
+    "outcomeGroups": {
+      "collegeScorecard": "scorecard-area-studies",
+      "newYorkFed": "nyfed-ethnic-studies"
     },
     "inTheTest": true
   },
@@ -5030,6 +5906,10 @@
         "23.1404"
       ]
     },
+    "outcomeGroups": {
+      "collegeScorecard": "scorecard-english-language-and-literature",
+      "newYorkFed": "nyfed-english-language"
+    },
     "inTheTest": true
   },
   {
@@ -5051,6 +5931,10 @@
       "codes2010": [
         "16.0901"
       ]
+    },
+    "outcomeGroups": {
+      "collegeScorecard": "scorecard-romance-languages",
+      "newYorkFed": "nyfed-foreign-language"
     },
     "inTheTest": true
   },
@@ -5074,6 +5958,10 @@
         "16.0501"
       ]
     },
+    "outcomeGroups": {
+      "collegeScorecard": "scorecard-germanic-languages",
+      "newYorkFed": "nyfed-foreign-language"
+    },
     "inTheTest": true
   },
   {
@@ -5095,6 +5983,10 @@
       "codes2010": [
         "54.0101"
       ]
+    },
+    "outcomeGroups": {
+      "collegeScorecard": "scorecard-history",
+      "newYorkFed": "nyfed-history"
     },
     "inTheTest": true
   },
@@ -5120,6 +6012,10 @@
         "30.9999"
       ]
     },
+    "outcomeGroups": {
+      "collegeScorecard": "scorecard-other-interdisciplinary-studies",
+      "newYorkFed": "nyfed-interdisciplinary-studies"
+    },
     "inTheTest": true
   },
   {
@@ -5141,6 +6037,10 @@
       "codes2010": [
         "16.0902"
       ]
+    },
+    "outcomeGroups": {
+      "collegeScorecard": "scorecard-romance-languages",
+      "newYorkFed": "nyfed-foreign-language"
     },
     "inTheTest": true
   },
@@ -5164,6 +6064,10 @@
         "16.0302"
       ]
     },
+    "outcomeGroups": {
+      "collegeScorecard": "scorecard-east-asian-languages",
+      "newYorkFed": "nyfed-foreign-language"
+    },
     "inTheTest": true
   },
   {
@@ -5185,6 +6089,10 @@
       "codes2010": [
         "38.0206"
       ]
+    },
+    "outcomeGroups": {
+      "collegeScorecard": "scorecard-religious-studies",
+      "newYorkFed": "none"
     },
     "inTheTest": true
   },
@@ -5209,6 +6117,10 @@
       ]
     },
     "showGrowth": true,
+    "outcomeGroups": {
+      "collegeScorecard": "scorecard-east-asian-languages",
+      "newYorkFed": "nyfed-foreign-language"
+    },
     "inTheTest": true
   },
   {
@@ -5233,6 +6145,10 @@
         "05.0134"
       ]
     },
+    "outcomeGroups": {
+      "collegeScorecard": "scorecard-area-studies",
+      "newYorkFed": "nyfed-ethnic-studies"
+    },
     "inTheTest": true
   },
   {
@@ -5254,6 +6170,10 @@
       "codes2010": [
         "24.0101"
       ]
+    },
+    "outcomeGroups": {
+      "collegeScorecard": "scorecard-liberal-arts",
+      "newYorkFed": "nyfed-liberal-arts"
     },
     "inTheTest": true
   },
@@ -5277,6 +6197,10 @@
         "16.0102"
       ]
     },
+    "outcomeGroups": {
+      "collegeScorecard": "scorecard-linguistics-and-language-studies",
+      "newYorkFed": "none"
+    },
     "inTheTest": true
   },
   {
@@ -5296,6 +6220,10 @@
         "51.3204"
       ],
       "codes2010": "none"
+    },
+    "outcomeGroups": {
+      "collegeScorecard": "none",
+      "newYorkFed": "none"
     },
     "inTheTest": true
   },
@@ -5320,6 +6248,10 @@
       ]
     },
     "showGrowth": true,
+    "outcomeGroups": {
+      "collegeScorecard": "scorecard-medieval-and-renaissance-studies",
+      "newYorkFed": "none"
+    },
     "inTheTest": true
   },
   {
@@ -5341,6 +6273,10 @@
       "codes2010": [
         "05.0108"
       ]
+    },
+    "outcomeGroups": {
+      "collegeScorecard": "scorecard-area-studies",
+      "newYorkFed": "nyfed-ethnic-studies"
     },
     "inTheTest": true
   },
@@ -5365,6 +6301,10 @@
       ]
     },
     "showGrowth": true,
+    "outcomeGroups": {
+      "collegeScorecard": "scorecard-museum-studies",
+      "newYorkFed": "none"
+    },
     "inTheTest": true
   },
   {
@@ -5387,6 +6327,10 @@
         "05.0202"
       ]
     },
+    "outcomeGroups": {
+      "collegeScorecard": "scorecard-ethnic-gender-and-group-studies",
+      "newYorkFed": "nyfed-ethnic-studies"
+    },
     "inTheTest": true
   },
   {
@@ -5408,6 +6352,10 @@
       "codes2010": [
         "38.0101"
       ]
+    },
+    "outcomeGroups": {
+      "collegeScorecard": "scorecard-philosophy",
+      "newYorkFed": "nyfed-philosophy"
     },
     "inTheTest": true
   },
@@ -5432,6 +6380,10 @@
       ]
     },
     "showGrowth": true,
+    "outcomeGroups": {
+      "collegeScorecard": "scorecard-romance-languages",
+      "newYorkFed": "nyfed-foreign-language"
+    },
     "inTheTest": true
   },
   {
@@ -5453,6 +6405,10 @@
       "codes2010": [
         "38.0201"
       ]
+    },
+    "outcomeGroups": {
+      "collegeScorecard": "scorecard-religious-studies",
+      "newYorkFed": "none"
     },
     "inTheTest": true
   },
@@ -5478,6 +6434,10 @@
         "23.1304"
       ]
     },
+    "outcomeGroups": {
+      "collegeScorecard": "scorecard-writing-studies",
+      "newYorkFed": "nyfed-english-language"
+    },
     "inTheTest": true
   },
   {
@@ -5500,6 +6460,10 @@
         "16.0402"
       ]
     },
+    "outcomeGroups": {
+      "collegeScorecard": "scorecard-slavic-baltic-and-albanian-languages",
+      "newYorkFed": "nyfed-foreign-language"
+    },
     "inTheTest": true
   },
   {
@@ -5521,6 +6485,10 @@
       "codes2010": [
         "16.0905"
       ]
+    },
+    "outcomeGroups": {
+      "collegeScorecard": "scorecard-romance-languages",
+      "newYorkFed": "nyfed-foreign-language"
     },
     "inTheTest": true
   },
@@ -5545,6 +6513,10 @@
         "09.0908",
         "23.1303"
       ]
+    },
+    "outcomeGroups": {
+      "collegeScorecard": "scorecard-writing-studies",
+      "newYorkFed": "none"
     },
     "inTheTest": true
   },
@@ -5572,6 +6544,10 @@
         "39.0602"
       ]
     },
+    "outcomeGroups": {
+      "collegeScorecard": "scorecard-theology-and-ministry",
+      "newYorkFed": "nyfed-theology-and-religion"
+    },
     "inTheTest": true
   },
   {
@@ -5596,6 +6572,10 @@
         "16.1603"
       ]
     },
+    "outcomeGroups": {
+      "collegeScorecard": "scorecard-american-sign-language",
+      "newYorkFed": "none"
+    },
     "inTheTest": true
   },
   {
@@ -5617,6 +6597,10 @@
       "codes2010": [
         "52.1304"
       ]
+    },
+    "outcomeGroups": {
+      "collegeScorecard": "scorecard-management-science-and-quantitative-methods",
+      "newYorkFed": "none"
     },
     "inTheTest": true
   },
@@ -5644,6 +6628,10 @@
         "27.0304"
       ]
     },
+    "outcomeGroups": {
+      "collegeScorecard": "scorecard-applied-mathematics",
+      "newYorkFed": "nyfed-mathematics"
+    },
     "inTheTest": true
   },
   {
@@ -5667,6 +6655,10 @@
       ]
     },
     "showGrowth": true,
+    "outcomeGroups": {
+      "collegeScorecard": "scorecard-general-computer-and-information-science",
+      "newYorkFed": "none"
+    },
     "inTheTest": true
   },
   {
@@ -5691,6 +6683,10 @@
         "26.1104"
       ]
     },
+    "outcomeGroups": {
+      "collegeScorecard": "scorecard-biomathematics-bioinformatics-and-computational-biology",
+      "newYorkFed": "none"
+    },
     "inTheTest": true
   },
   {
@@ -5712,6 +6708,10 @@
       "codes2010": [
         "11.0803"
       ]
+    },
+    "outcomeGroups": {
+      "collegeScorecard": "scorecard-computer-software-and-media-applications",
+      "newYorkFed": "none"
     },
     "inTheTest": true
   },
@@ -5737,6 +6737,10 @@
         "11.0701"
       ]
     },
+    "outcomeGroups": {
+      "collegeScorecard": "scorecard-computer-science",
+      "newYorkFed": "nyfed-computer-science"
+    },
     "inTheTest": true
   },
   {
@@ -5759,6 +6763,10 @@
         "11.1003"
       ]
     },
+    "outcomeGroups": {
+      "collegeScorecard": "scorecard-information-technology-administration",
+      "newYorkFed": "none"
+    },
     "inTheTest": true
   },
   {
@@ -5779,6 +6787,10 @@
         "30.7101"
       ],
       "codes2010": "none"
+    },
+    "outcomeGroups": {
+      "collegeScorecard": "scorecard-data-science",
+      "newYorkFed": "none"
     },
     "inTheTest": true
   },
@@ -5801,6 +6813,10 @@
       "codes2010": [
         "27.0305"
       ]
+    },
+    "outcomeGroups": {
+      "collegeScorecard": "scorecard-applied-mathematics",
+      "newYorkFed": "nyfed-mathematics"
     },
     "inTheTest": true
   },
@@ -5826,6 +6842,10 @@
       ]
     },
     "showGrowth": false,
+    "outcomeGroups": {
+      "collegeScorecard": "scorecard-design-and-applied-arts",
+      "newYorkFed": "none"
+    },
     "inTheTest": true
   },
   {
@@ -5847,6 +6867,10 @@
       "codes2010": [
         "30.3101"
       ]
+    },
+    "outcomeGroups": {
+      "collegeScorecard": "scorecard-human-computer-interaction",
+      "newYorkFed": "none"
     },
     "inTheTest": true
   },
@@ -5872,6 +6896,10 @@
         "11.0401"
       ]
     },
+    "outcomeGroups": {
+      "collegeScorecard": "scorecard-information-science",
+      "newYorkFed": "none"
+    },
     "inTheTest": true
   },
   {
@@ -5893,6 +6921,10 @@
       "codes2010": [
         "52.1201"
       ]
+    },
+    "outcomeGroups": {
+      "collegeScorecard": "scorecard-management-information-systems",
+      "newYorkFed": "nyfed-information-systems-and-management"
     },
     "inTheTest": true
   },
@@ -5916,6 +6948,10 @@
         "11.0103"
       ]
     },
+    "outcomeGroups": {
+      "collegeScorecard": "scorecard-general-computer-and-information-science",
+      "newYorkFed": "none"
+    },
     "inTheTest": true
   },
   {
@@ -5937,6 +6973,10 @@
       "codes2010": [
         "27.0101"
       ]
+    },
+    "outcomeGroups": {
+      "collegeScorecard": "scorecard-mathematics",
+      "newYorkFed": "nyfed-mathematics"
     },
     "inTheTest": true
   },
@@ -5960,6 +7000,10 @@
         "14.3701"
       ]
     },
+    "outcomeGroups": {
+      "collegeScorecard": "scorecard-operations-research",
+      "newYorkFed": "none"
+    },
     "inTheTest": true
   },
   {
@@ -5982,6 +7026,10 @@
         "14.0903"
       ]
     },
+    "outcomeGroups": {
+      "collegeScorecard": "scorecard-computer-engineering",
+      "newYorkFed": "none"
+    },
     "inTheTest": true
   },
   {
@@ -6002,6 +7050,10 @@
       "data-science",
       "statistics"
     ],
+    "outcomeGroups": {
+      "collegeScorecard": "none",
+      "newYorkFed": "none"
+    },
     "inTheTest": true
   },
   {
@@ -6028,6 +7080,10 @@
       ]
     },
     "showGrowth": false,
+    "outcomeGroups": {
+      "collegeScorecard": "scorecard-statistics",
+      "newYorkFed": "none"
+    },
     "inTheTest": true
   },
   {
@@ -6049,6 +7105,10 @@
       "codes2010": [
         "11.0801"
       ]
+    },
+    "outcomeGroups": {
+      "collegeScorecard": "scorecard-computer-software-and-media-applications",
+      "newYorkFed": "none"
     },
     "inTheTest": true
   },
@@ -6072,6 +7132,10 @@
         "45.0201"
       ]
     },
+    "outcomeGroups": {
+      "collegeScorecard": "scorecard-anthropology",
+      "newYorkFed": "nyfed-anthropology"
+    },
     "inTheTest": true
   },
   {
@@ -6094,6 +7158,10 @@
         "45.0301"
       ]
     },
+    "outcomeGroups": {
+      "collegeScorecard": "scorecard-archaeology",
+      "newYorkFed": "nyfed-anthropology"
+    },
     "inTheTest": true
   },
   {
@@ -6113,6 +7181,10 @@
       "economics",
       "psychology"
     ],
+    "outcomeGroups": {
+      "collegeScorecard": "none",
+      "newYorkFed": "none"
+    },
     "inTheTest": true
   },
   {
@@ -6135,6 +7207,10 @@
         "30.2501"
       ]
     },
+    "outcomeGroups": {
+      "collegeScorecard": "scorecard-cognitive-science",
+      "newYorkFed": "none"
+    },
     "inTheTest": true
   },
   {
@@ -6156,6 +7232,10 @@
       "codes2010": [
         "45.0401"
       ]
+    },
+    "outcomeGroups": {
+      "collegeScorecard": "scorecard-criminology",
+      "newYorkFed": "none"
     },
     "inTheTest": true
   },
@@ -6180,6 +7260,10 @@
       ]
     },
     "showGrowth": true,
+    "outcomeGroups": {
+      "collegeScorecard": "scorecard-ethnic-gender-and-group-studies",
+      "newYorkFed": "none"
+    },
     "inTheTest": true
   },
   {
@@ -6204,6 +7288,10 @@
         "45.0603"
       ]
     },
+    "outcomeGroups": {
+      "collegeScorecard": "scorecard-economics",
+      "newYorkFed": "nyfed-economics"
+    },
     "inTheTest": true
   },
   {
@@ -6225,6 +7313,10 @@
       "codes2010": [
         "05.0207"
       ]
+    },
+    "outcomeGroups": {
+      "collegeScorecard": "scorecard-ethnic-gender-and-group-studies",
+      "newYorkFed": "none"
     },
     "inTheTest": true
   },
@@ -6248,6 +7340,10 @@
         "45.0702"
       ]
     },
+    "outcomeGroups": {
+      "collegeScorecard": "scorecard-geography-and-cartography",
+      "newYorkFed": "nyfed-geography"
+    },
     "inTheTest": true
   },
   {
@@ -6269,6 +7365,10 @@
       "codes2010": [
         "45.0701"
       ]
+    },
+    "outcomeGroups": {
+      "collegeScorecard": "scorecard-geography-and-cartography",
+      "newYorkFed": "nyfed-geography"
     },
     "inTheTest": true
   },
@@ -6292,6 +7392,10 @@
         "30.2001"
       ]
     },
+    "outcomeGroups": {
+      "collegeScorecard": "scorecard-international-and-globalization-studies",
+      "newYorkFed": "none"
+    },
     "inTheTest": true
   },
   {
@@ -6313,6 +7417,10 @@
       "codes2010": [
         "19.0701"
       ]
+    },
+    "outcomeGroups": {
+      "collegeScorecard": "scorecard-human-development-and-family-studies",
+      "newYorkFed": "nyfed-family-and-consumer-sciences"
     },
     "inTheTest": true
   },
@@ -6336,6 +7444,10 @@
         "45.0604"
       ]
     },
+    "outcomeGroups": {
+      "collegeScorecard": "scorecard-economics",
+      "newYorkFed": "none"
+    },
     "inTheTest": true
   },
   {
@@ -6357,6 +7469,10 @@
       "codes2010": [
         "45.0901"
       ]
+    },
+    "outcomeGroups": {
+      "collegeScorecard": "scorecard-international-relations-and-national-security",
+      "newYorkFed": "nyfed-international-affairs"
     },
     "inTheTest": true
   },
@@ -6380,6 +7496,10 @@
         "22.0000"
       ]
     },
+    "outcomeGroups": {
+      "collegeScorecard": "scorecard-legal-studies",
+      "newYorkFed": "nyfed-public-policy-and-law"
+    },
     "inTheTest": true
   },
   {
@@ -6402,6 +7522,10 @@
         "30.0501"
       ]
     },
+    "outcomeGroups": {
+      "collegeScorecard": "scorecard-peace-studies-and-conflict-resolution",
+      "newYorkFed": "none"
+    },
     "inTheTest": true
   },
   {
@@ -6421,6 +7545,10 @@
         "30.5101"
       ],
       "codes2010": "none"
+    },
+    "outcomeGroups": {
+      "collegeScorecard": "scorecard-philosophy-politics-and-economics",
+      "newYorkFed": "none"
     },
     "inTheTest": true
   },
@@ -6443,6 +7571,10 @@
       "codes2010": [
         "45.1001"
       ]
+    },
+    "outcomeGroups": {
+      "collegeScorecard": "scorecard-political-science-and-government",
+      "newYorkFed": "nyfed-political-science"
     },
     "inTheTest": true
   },
@@ -6470,6 +7602,10 @@
         "42.2799"
       ]
     },
+    "outcomeGroups": {
+      "collegeScorecard": "scorecard-general-psychology",
+      "newYorkFed": "nyfed-psychology"
+    },
     "inTheTest": true
   },
   {
@@ -6491,6 +7627,10 @@
       "codes2010": [
         "44.0501"
       ]
+    },
+    "outcomeGroups": {
+      "collegeScorecard": "scorecard-public-policy",
+      "newYorkFed": "nyfed-public-policy-and-law"
     },
     "inTheTest": true
   },
@@ -6514,6 +7654,10 @@
         "30.1501"
       ]
     },
+    "outcomeGroups": {
+      "collegeScorecard": "scorecard-science-technology-and-society",
+      "newYorkFed": "none"
+    },
     "inTheTest": true
   },
   {
@@ -6535,6 +7679,10 @@
       "codes2010": [
         "42.2707"
       ]
+    },
+    "outcomeGroups": {
+      "collegeScorecard": "scorecard-research-psychology",
+      "newYorkFed": "nyfed-psychology"
     },
     "inTheTest": true
   },
@@ -6558,6 +7706,10 @@
         "45.0101"
       ]
     },
+    "outcomeGroups": {
+      "collegeScorecard": "scorecard-general-social-sciences",
+      "newYorkFed": "nyfed-general-social-sciences"
+    },
     "inTheTest": true
   },
   {
@@ -6580,6 +7732,10 @@
         "45.1101"
       ]
     },
+    "outcomeGroups": {
+      "collegeScorecard": "scorecard-sociology",
+      "newYorkFed": "nyfed-sociology"
+    },
     "inTheTest": true
   },
   {
@@ -6601,6 +7757,10 @@
       "codes2010": [
         "04.0301"
       ]
+    },
+    "outcomeGroups": {
+      "collegeScorecard": "scorecard-city-and-regional-planning",
+      "newYorkFed": "none"
     },
     "inTheTest": true
   }
