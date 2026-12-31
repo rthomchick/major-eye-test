@@ -728,15 +728,15 @@ button.ct-heat__c { width: 100%; padding: 0; font: inherit; cursor: pointer; scr
 /* ============================ Major content ============================ */
 
 .ct-cite { font-family: var(--font-body); font-weight: 400; font-size: .875rem; line-height: 0; margin-left: 2px; vertical-align: super; }
-.ct-cite button { font: inherit; color: var(--cite-fg); background: none; border: 0; padding: 0; cursor: pointer; position: relative; text-decoration: underline; text-underline-offset: 2px; }
+.ct-cite a { display: inline-block; color: var(--cite-fg); position: relative; text-decoration: underline; text-underline-offset: 2px; }
 /* The marker stays small, but its tap area is 44 × 44px, centered on it (decided Dec 17). */
-.ct-cite button::before { content: ''; position: absolute; left: 50%; top: 50%; width: 44px; height: 44px; transform: translate(-50%, -50%); }
+.ct-cite a::before { content: ''; position: absolute; left: 50%; top: 50%; width: 44px; height: 44px; transform: translate(-50%, -50%); }
 /* Side by side, two markers' tap areas overlap. Each number, and the space above and below it, belongs to its own marker. */
-.ct-cite button > span { position: relative; z-index: 1; }
-.ct-cite button > span::before { content: ''; position: absolute; left: -1px; right: -1px; top: 50%; height: 44px; transform: translateY(-50%); }
+.ct-cite a > span { position: relative; z-index: 1; }
+.ct-cite a > span::before { content: ''; position: absolute; left: -1px; right: -1px; top: 50%; height: 44px; transform: translateY(-50%); }
 /* The marker's line has no height, so its ring is drawn around the number instead */
-.ct-cite button:focus-visible { outline: 3px solid transparent; }
-.ct-cite button:focus-visible > span::after { content: ''; position: absolute; left: -3px; right: -3px; top: 50%; height: 1.5em; transform: translateY(-50%); outline: 3px solid var(--focus-ring); border-radius: 2px; pointer-events: none; }
+.ct-cite a:focus-visible { outline: 3px solid transparent; }
+.ct-cite a:focus-visible > span::after { content: ''; position: absolute; left: -3px; right: -3px; top: 50%; height: 1.5em; transform: translateY(-50%); outline: 3px solid var(--focus-ring); border-radius: 2px; pointer-events: none; }
 
 /* ---------- Major banner ---------- */
 .ct-banner { display: grid; grid-template-columns: 1.25fr 1fr; gap: 40px; align-items: center; padding: 44px 0 52px; font-family: var(--font-body); color: var(--text-primary); }
@@ -2055,7 +2055,7 @@ a.ct-pickcard__name::after { content: ""; position: absolute; inset: 0; border-r
 /* 10. Every link and control has the focus ring. A part's own rule still wins. */
 :where(a, button, input, select, textarea, summary):focus-visible { outline: 3px solid var(--focus-ring); outline-offset: 2px; }
 [data-theme="high-contrast"] :focus-visible { outline-width: 4px; }
-[data-theme="high-contrast"] .ct-cite button:focus-visible > span::after { outline-width: 4px; }
+[data-theme="high-contrast"] .ct-cite a:focus-visible > span::after { outline-width: 4px; }
 .ct-testcard__meta a::after { content: ''; position: absolute; left: 0; right: 0; top: 50%; height: var(--tap-min, 44px); transform: translateY(-50%); }
 
 /* 11. Small tablets, 601 to 860px */

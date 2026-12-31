@@ -52,9 +52,9 @@
  ],
  "lastChange": {
   "by": "Richard Thomchick",
-  "at": "2026-12-31T00:29:00Z",
+  "at": "2026-12-31T05:42:00Z",
   "via": "Claude",
-  "note": "Tab stays in the feedback sheet in Safari, the AI ratings show their source on phones, the “5 in a row” badge clears the lens edge on small tablets, and no dead buttons show with JavaScript off."
+  "note": "Source markers are links that work with JavaScript off. A page keeps its map while it prints, so its end is never lost. Tab in the feedback sheet skips what’s locked and keeps its place."
  },
  "layout": "files",
  "libraries": [

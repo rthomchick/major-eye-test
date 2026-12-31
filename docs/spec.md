@@ -679,7 +679,7 @@ Every pull request must keep the whole-product checks green; the hero banner par
 - [ ] Every page sets `<meta name="viewport" content="width=device-width, initial-scale=1">`
 - [ ] Checks run at page sizes with the browser’s bars showing: 375×629, 390×664, 440×763, 360×676 and 1366×641, plus 1280×800. 390×844 is a phone’s screen size, not its page size
 - [ ] The phone layout starts at 600px on every page and component, checked at 600px and 601px. The header and the results card’s columns are the exceptions, checked at 799px and 800px
-- [ ] Every tap target is at least 44×44px, including the wordmark, breadcrumb, chips, map buttons, the High school / Community college switch and citation markers; links inside a sentence are exempt, and so are links in the Sources list
+- [ ] Every tap target is at least 44×44px, including the wordmark, breadcrumb, chips, map buttons, the High school / Community college switch and citation markers; links inside a sentence are exempt, and so are links in the Sources list. Two source markers side by side share the space between them, so each can be as narrow as 30px
 - [ ] No text is under 14px except the 13px lens description. Today the phone wordmark, the chart axis and key labels, and the map labels are too small
 - [ ] On phones and small laptops, the AI table keeps all three headings, with “How much AI can do” on its own line
 - [ ] With the keyboard open, the feedback comment box and Send feedback stay in view
