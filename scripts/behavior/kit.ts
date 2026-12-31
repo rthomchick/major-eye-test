@@ -159,7 +159,7 @@ export const fitsLargeText = (page: string) => {
 };
 
 /** With JavaScript off, a button can't do anything. This page shows none, all its questions and sources can be read, and its headings keep their levels. */
-export const readsWithScriptsOff = (page: string, questions: { question: string; answer: string }[], sources = false) => {
+export const readsWithScriptsOff = (page: string, questions: { question: string; answer: string[] }[], sources = false) => {
   // Runs in the page. A heading's words are only the ones that show. The map of related majors needs JavaScript, so its headings don't count.
   const headings = () => [...document.querySelectorAll<HTMLElement>('h1, h2, h3, h4, h5, h6')].filter((h) => !h.closest('.ct-mmap') && h.innerText.trim() && h.checkVisibility({ visibilityProperty: true })).map((h) => ({ level: Number(h.tagName[1]), words: h.innerText.trim().replace(/\s+/g, ' ') }));
   for (const [screen, viewport] of [['desktop', DESKTOP], ['phone', PHONE]] as const)
@@ -186,7 +186,7 @@ export const readsWithScriptsOff = (page: string, questions: { question: string;
       for (const { question, answer } of questions) {
         const it = seen.find((s) => s.question === question);
         must(it, `“${question}” isn’t a heading. The questions are ${seen.map((s) => `“${s.question}”`).join(', ')}`);
-        must(it!.clear && it!.answer.includes(answer), `The answer to “${question}” can’t be read. It shows “${it!.answer}”`);
+        must(it!.clear && answer.length && answer.every((words) => it!.answer.includes(words)), `The answer to “${question}” can’t be read. It shows “${it!.answer}”`);
       }
       must(seen.length === questions.length, `It has ${seen.length} questions, not ${questions.length}`);
 

@@ -292,7 +292,9 @@ for (const [screen, viewport] of [['desktop', DESKTOP], ['phone', PHONE]] as con
     await tab.locator('.ct-toc a[href="#privacy"]').click();
     must(new URL(tab.url()).hash === '#privacy', 'The link in “On this page” doesn’t work');
   }, { viewport, javaScriptEnabled: false }); // prettier-ignore
-readsWithScriptsOff(PAGE, how.faqs.filter((f: any) => f.shown).map((f: any) => ({ question: f.title, answer: f.text.map((t: any) => t.paragraph.replaceAll('**', '')).join(' ') })));
+// Everything an answer says: its paragraphs, bullets and highlighted boxes, without the marks for bold and italic, and cut where the page fills in a number
+const wordsIn = (text: any[]): string[] => text.flatMap((t) => t.bullets ?? [t.highlight ?? t.paragraph]).flatMap((line: string) => line.replaceAll('*', '').split(/\{[^{}]+\}/)).map((words: string) => words.trim()).filter(Boolean); // prettier-ignore
+readsWithScriptsOff(PAGE, how.faqs.filter((f: any) => f.shown).map((f: any) => ({ question: f.title, answer: wordsIn(f.text) })));
 check('How it works, printed: every answer is open, and the header, “On this page” and the feedback bar are left out', PAGE, async (tab) => {
   await tab.locator(`#${FAQS[1].id} button`).click();
   await tab.emulateMedia({ media: 'print' });

@@ -132,7 +132,7 @@ check('AI table: its three headings show at every size, and both source markers 
   const [growth, ai] = [await factSource(say('growth')), await factSource(app('ai.exposure'))];
   must(growth !== ai, 'Both have the same source, so this proves nothing');
   await tab.evaluate(() => document.fonts.ready.then(() => undefined));
-  for (const width of [390, 700, 960, 1280]) {
+  for (const width of [390, 600, 601, 700, 860, 861, 960, 1040, 1041, 1280]) {
     await tab.setViewportSize({ width, height: 800 });
     await frames(tab);
     const shown = await heads.evaluateAll((all) => all.map((e) => {
@@ -146,6 +146,12 @@ check('AI table: its three headings show at every size, and both source markers 
     must(says.length === 3 && says[0] === app('ai.career') && /^Job growth by \d{4}$/.test(says[1]) && says[2] === app('ai.exposure'), `At ${width}px wide, the headings that show are “${says.join('”, “')}”`);
     must(shown.every((h) => h.inside), `At ${width}px wide, “${shown.find((h) => !h.inside)?.says}” goes past the table’s edge`);
     for (const [i, a] of shown.entries()) for (const b of shown.slice(i + 1)) must(a.box[2] <= b.box[0] || b.box[2] <= a.box[0] || a.box[3] <= b.box[1] + 1 || b.box[3] <= a.box[1] + 1, `At ${width}px wide, “${a.says}” and “${b.says}” overlap`);
+    // On phones and small laptops, “How much AI can do” has a line of its own under the other two. Anywhere else, all three share one. (docs/spec.md)
+    const [career, , exposure] = shown.map((h) => h.box);
+    const ownLine = width <= 600 || (width >= 861 && width <= 1040);
+    must(ownLine ? exposure[1] >= career[3] - 1 && Math.abs(exposure[0] - career[0]) < 1 : exposure[1] < career[3], `At ${width}px wide, “${says[2]}” ${ownLine ? 'isn’t on a line of its own' : 'isn’t beside the others'}`);
+    const firstJob = await tab.locator('.ct-aitable li').first().evaluate((e) => e.getBoundingClientRect().top);
+    must(shown.every((h) => h.box[3] <= firstJob), `At ${width}px wide, a heading runs into the first job`);
     for (const [i, number] of [[1, growth], [2, ai]] as const) {
       const marks = await heads.nth(i).locator('.ct-cite').locator('visible=true').allInnerTexts();
       must(marks.join() === `[${number}]`, `At ${width}px wide, “${says[i]}” has the markers “${marks.join()}”, not “[${number}]”`);
@@ -325,4 +331,4 @@ check('JavaScript off: everything that can be read shows, and the rest hides', '
   const { link, title } = guide.whatItsLike.video;
   must((await tab.getByRole('link', { name: title }).getAttribute('href', { timeout: 2000 }).catch(() => '')) === link, 'The video’s title isn’t a link to it');
 }, { javaScriptEnabled: false }); // prettier-ignore
-readsWithScriptsOff('/majors/geology', J('fixtures/guides/geology.json').getReady.tips, true);
+readsWithScriptsOff('/majors/geology', J('fixtures/guides/geology.json').getReady.tips.map((t: any) => ({ question: t.question, answer: [t.answer] })), true);
