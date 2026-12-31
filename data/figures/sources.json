@@ -49,5 +49,119 @@
     "dataYears": [
       "2023-24"
     ]
+  },
+  {
+    "id": "bls-pay",
+    "title": "Occupational Employment and Wage Statistics",
+    "organization": "U.S. Bureau of Labor Statistics",
+    "link": "https://www.bls.gov/oes/tables.htm",
+    "kind": "official",
+    "covers": {
+      "area": "country"
+    },
+    "dataYears": [
+      "2025"
+    ],
+    "lastChecked": "2026-12-31",
+    "fileName": "oesm25nat.zip",
+    "downloaded": "2026-12-31"
+  },
+  {
+    "id": "bls-outlook",
+    "title": "Employment Projections data tables",
+    "organization": "U.S. Bureau of Labor Statistics",
+    "link": "https://www.bls.gov/emp/tables.htm",
+    "kind": "official",
+    "covers": {
+      "area": "country"
+    },
+    "dataYears": [
+      "2025-35"
+    ],
+    "lastChecked": "2026-12-31",
+    "fileName": "occupation.xlsx",
+    "downloaded": "2026-12-31"
+  },
+  {
+    "id": "bls-ai",
+    "title": "Super Intelligence (SI) exposure categories",
+    "organization": "U.S. Bureau of Labor Statistics",
+    "link": "https://www.bls.gov/emp/publications/ai-exposure-categories.htm",
+    "kind": "official",
+    "covers": {
+      "area": "country"
+    },
+    "dataYears": [
+      "2025-35"
+    ],
+    "lastChecked": "2026-12-31",
+    "fileName": "ai-exposure-categories.xlsx",
+    "downloaded": "2026-12-31"
+  },
+  {
+    "id": "bls-employers",
+    "title": "National Employment Matrix",
+    "organization": "U.S. Bureau of Labor Statistics",
+    "link": "https://www.bls.gov/emp/data/occupational-data.htm",
+    "kind": "official",
+    "covers": {
+      "area": "country"
+    },
+    "dataYears": [
+      "2025-35"
+    ],
+    "lastChecked": "2026-12-31",
+    "fileName": "matrix.xlsx",
+    "downloaded": "2026-12-31"
+  },
+  {
+    "id": "nyfed-outcomes",
+    "title": "The Labor Market for Recent College Graduates",
+    "organization": "Federal Reserve Bank of New York",
+    "link": "https://www.newyorkfed.org/research/college-labor-market",
+    "kind": "official",
+    "covers": {
+      "area": "country"
+    },
+    "dataYears": [
+      "2024"
+    ],
+    "lastChecked": "2026-12-31",
+    "fileName": "College-labor-data.xlsx",
+    "downloaded": "2026-12-31"
+  },
+  {
+    "id": "scorecard-field-of-study",
+    "title": "College Scorecard data by field of study",
+    "organization": "U.S. Department of Education",
+    "link": "https://collegescorecard.ed.gov/data/",
+    "kind": "official",
+    "covers": {
+      "area": "country"
+    },
+    "dataYears": [
+      "2017-18",
+      "2018-19"
+    ],
+    "lastChecked": "2026-12-31",
+    "fileName": "Most-Recent-Cohorts-Field-of-Study_10152026.zip",
+    "downloaded": "2026-12-31"
+  },
+  {
+    "id": "scorecard-dictionary",
+    "title": "College Scorecard data dictionary",
+    "organization": "U.S. Department of Education",
+    "link": "https://collegescorecard.ed.gov/data/data-documentation/",
+    "kind": "official",
+    "covers": {
+      "area": "country"
+    },
+    "dataYears": [
+      "2017-18",
+      "2018-19"
+    ],
+    "lastChecked": "2026-12-31",
+    "fileName": "CollegeScorecardDataDictionary.xlsx",
+    "downloaded": "2026-12-31"
   }
 ]

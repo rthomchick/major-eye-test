@@ -24,6 +24,7 @@ const jobs = [
   ['tests/review.mjs'],
   ['tests/sign-off.mjs'],
   ['tests/links.mjs'],
+  ['tests/downloads.mjs'],
   ['tests/states.mjs'],
   ['tests/tokens.mjs'],
   ['tests/screenshots.mjs'],
