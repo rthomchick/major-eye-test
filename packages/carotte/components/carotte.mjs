@@ -741,10 +741,13 @@ function FeedbackSheet({
   const trap = (e) => {
     if (e.key !== "Tab" || e.ctrlKey || e.metaKey || !sheet.current) return;
     e.preventDefault();
-    const els = [...sheet.current.querySelectorAll(SHEET_FOCUSABLE)].filter((el) => el.tabIndex >= 0 && el.getClientRects().length);
+    const here = document.activeElement;
+    const els = [...sheet.current.querySelectorAll(SHEET_FOCUSABLE)].filter((el) => (el.tabIndex >= 0 || el === here) && !el.matches(":disabled") && el.getClientRects().length);
     if (!els.length) return;
-    const at = els.indexOf(document.activeElement), z = els.length - 1;
-    els[e.shiftKey ? at <= 0 ? z : at - 1 : at === z ? 0 : at + 1].focus();
+    const at = els.indexOf(here), z = els.length - 1;
+    const next = els[e.shiftKey ? at <= 0 ? z : at - 1 : at === z ? 0 : at + 1];
+    next.focus({ focusVisible: true });
+    if (next.matches("input")) next.select();
   };
   if (!open && !leaving) return null;
   return /* @__PURE__ */ React.createElement("div", { className: cx("ct-sheetwrap", contained && "ct-sheetwrap--contained", !open && "is-leaving", className), "aria-hidden": open ? void 0 : "true", onKeyDown: trap }, /* @__PURE__ */ React.createElement("div", { className: "ct-sheet__scrim", "aria-hidden": "true", onClick: onClose }), /* @__PURE__ */ React.createElement("section", { ref: sheet, tabIndex: -1, className: cx("ct-sheet", done && "is-sent"), role: "dialog", "aria-modal": "true", "aria-labelledby": "ct-sheet-title", style: height ? { height } : void 0 }, done ? /* @__PURE__ */ React.createElement("div", { className: "ct-sheet__done" }, /* @__PURE__ */ React.createElement("h2", { id: "ct-sheet-title", ref: doneHead, tabIndex: -1, "aria-describedby": "ct-sheet-done" }, doneTitle), /* @__PURE__ */ React.createElement("p", { id: "ct-sheet-done" }, doneText), /* @__PURE__ */ React.createElement("p", null, /* @__PURE__ */ React.createElement(Button, { onClick: onClose }, doneAction))) : /* @__PURE__ */ React.createElement("form", { className: "ct-sheet__form", onSubmit: (e) => {

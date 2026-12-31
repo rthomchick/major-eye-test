@@ -140,10 +140,15 @@ export function FeedbackSheet({
     // Every step is made here, not only at the ends. Safari's Tab key skips buttons and links, so it never
     // lands on the last one, and it used to go past it and out of the sheet (Dec 30).
     e.preventDefault();
-    const els = [...sheet.current.querySelectorAll(SHEET_FOCUSABLE)].filter((el) => el.tabIndex >= 0 && el.getClientRects().length);
+    // Skips what's locked while a note sends. Keeps its place on a choice that was just cleared, which isn't a stop of its own.
+    const here = document.activeElement;
+    const els = [...sheet.current.querySelectorAll(SHEET_FOCUSABLE)].filter((el) => (el.tabIndex >= 0 || el === here) && !el.matches(':disabled') && el.getClientRects().length);
     if (!els.length) return;
-    const at = els.indexOf(document.activeElement), z = els.length - 1;
-    els[e.shiftKey ? (at <= 0 ? z : at - 1) : (at === z ? 0 : at + 1)].focus();
+    const at = els.indexOf(here), z = els.length - 1;
+    const next = els[e.shiftKey ? (at <= 0 ? z : at - 1) : (at === z ? 0 : at + 1)];
+    // As the browser's own Tab does: show the outline, and select what's in a one-line box
+    next.focus({ focusVisible: true });
+    if (next.matches('input')) next.select();
   };
   if (!open && !leaving) return null;
   return (
