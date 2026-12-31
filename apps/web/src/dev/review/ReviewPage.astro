@@ -1,0 +1,257 @@
+---
+// The private review page for one guide or job. What the reviewer has to act on comes first. Everything it shows is worked out in view.ts.
+import { Badge, Button, InlineMessage, MajorBanner } from '../../carotte.js';
+import Page from '../../layouts/Page.astro';
+import Checked from './Checked.astro';
+import './review.css';
+import { RESULTS, dayOf, type Block, type Estimate, type ReviewView, type ToDo } from './view.ts';
+import Words from './Words.astro';
+
+interface Props {
+  view: ReviewView;
+  /** The banner as the major's page draws it, with the guide's own photo. Guides only. */
+  banner?: { name: string; lede: string; stats: any[]; photo?: any; missing?: string };
+}
+const { view: v, banner } = Astro.props;
+const guide = v.kind === 'guide';
+const count = (what: string, n: number) => `${what} (${n})`;
+const bySection = (blocks: Block[]) => [...new Set(blocks.map((b) => b.section))].map((name) => ({ name, blocks: blocks.filter((b) => b.section === name) }));
+const site = (link: string) => link.replace(/^https?:\/\/(www\.)?/, '').replace(/\/$/, '');
+const start = (s: string) => s.charAt(0).toUpperCase() + s.slice(1);
+const nothing = !v.unchecked.length && !v.noResult.length && !v.problems.length && !v.notes.length && !v.changes.length;
+const estimates: [string, string, Estimate[]][] = [
+  ['Sliders', 'Each one is Claude’s estimate, from 1 on the left to 5 on the right. Ask whether the reason fits the number.', v.sliders],
+  ['Interest scores', 'Each one is Claude’s estimate, from 1 to 5. The major’s own two types have to score highest.', v.scores],
+];
+const more = v.gaps.length + v.flags.length + v.unplaced.length;
+const contents = [
+  ['first', 'Look at these first'],
+  ['claims', 'Claims and their sources'],
+  v.sliders.length + v.scores.length > 0 && ['estimates', 'Sliders and interest scores'],
+  guide && ['photo', 'Photo'],
+  v.quotes.length + v.videos.length > 0 && ['suggestions', 'Suggested quotes and videos'],
+  v.rest.length > 0 && ['rest', 'The rest of the text'],
+  more > 0 && ['more', 'More from the research'],
+].filter(Boolean) as [string, string][];
+---
+
+<Page title={`Review: ${v.name} (private)`} hidden>
+  <main class="ct-page review">
+    <header class="review-top">
+      <p class="ct-type-label">{guide ? 'Guide to review' : 'Job text to review'}</p>
+      <h1 class="ct-type-page-title">{v.name}</h1>
+      <p><b>{v.status}</b> {v.signature} {v.checked && `Claude last checked it on ${v.checked}.`}</p>
+      {v.facts.length > 0 && <ul class="review-list">{v.facts.map(([what, answer]) => <li>{what}: <b>{answer}</b></li>)}</ul>}
+      {v.jobs.length > 0 && (
+        <div>
+          <p>Each job has its own text to review:</p>
+          <ul class="review-list">{v.jobs.map((j) => <li>{j.href ? <a class="ct-link" href={j.href}>{j.name}</a> : j.name}, {j.says}</li>)}</ul>
+        </div>
+      )}
+      {v.twin && <p>A job has the same ID. <a class="ct-link" href={v.twin}>Review the job</a></p>}
+      <div class="review-print ct-no-print"><Button variant="secondary" data-print>Print or save as a PDF</Button></div>
+      <nav class="ct-no-print" aria-label="On this page"><ul class="review-contents">{contents.map(([id, what]) => <li><a class="ct-link" href={`#${id}`}>{what}</a></li>)}</ul></nav>
+    </header>
+
+    {v.unreadable.length > 0 && <InlineMessage kind="error" title="Some files can’t be read.">{`This page is missing what they hold: ${v.unreadable.join(', ')}.`}</InlineMessage>}
+    {v.alerts.map((a) => <InlineMessage kind={a.kind} title={a.title}>{a.text}</InlineMessage>)}
+
+    <section id="first" data-part="first">
+      <h2 class="ct-type-section-title">Look at these first</h2>
+      {nothing && <p>{v.ready ? 'Nothing here is waiting for you. Read everything below before you sign.' : 'There’s nothing for you to do until it’s ready for review.'}</p>}
+      {v.unchecked.length > 0 && (
+        <div>
+          <h3 class="ct-type-subhead">{count('Claude couldn’t check these', v.unchecked.length)}</h3>
+          <p>Open each source and find the passage. Don’t sign until you’ve seen that it proves the claim.</p>
+          {v.unchecked.map((t: ToDo) => (
+            <article class="review-todo">
+              <span class="review-box" aria-hidden="true"></span>
+              <div>
+                <h4 class="ct-type-label">{t.where}</h4>
+                <p>“{t.claim}”</p>
+                {t.source ? <p><a class="ct-link" href={t.source.link}>{t.source.title}</a><span class="review-address">{site(t.source.link)}</span></p> : <p>Its source is missing: {t.sourceId}</p>}
+                {t.passage && <p class="review-soft">Look for: “{t.passage}”</p>}
+                <p class="review-soft">Why Claude couldn’t check it: {t.why}</p>
+              </div>
+            </article>
+          ))}
+        </div>
+      )}
+      {v.noResult.length > 0 && (
+        <div>
+          <h3 class="ct-type-subhead">{count('The checker’s report doesn’t cover these', v.noResult.length)}</h3>
+          <p>Check each one against its source yourself, or ask for a recheck.</p>
+          <ul class="review-list">{v.noResult.map((c) => <li><span class="review-box" aria-hidden="true"></span><a class="ct-link" href={`#${c.anchor}`}>{c.label}</a></li>)}</ul>
+        </div>
+      )}
+      {v.problems.length > 0 && (
+        <div>
+          <h3 class="ct-type-subhead">{count('Problems that aren’t solved', v.problems.length)}</h3>
+          <p>Claude found these and didn’t fix them. Ask for a change, or decide that the text is fine as it is.</p>
+          {v.problems.map((t: ToDo) => (
+            <article class="review-todo">
+              <span class="review-box" aria-hidden="true"></span>
+              <div>
+                <h4 class="ct-type-label">{t.anchor ? <a class="ct-link" href={`#${t.anchor}`}>{t.where}</a> : <Fragment>{start(t.where)}<span class="review-soft">{' (this page couldn’t tell where that is)'}</span></Fragment>}</h4>
+                <p>“{t.claim}”</p>
+                <p><b>{RESULTS[t.result] ?? t.result}.</b> {t.why}</p>
+              </div>
+            </article>
+          ))}
+        </div>
+      )}
+      {v.notes.length > 0 && (
+        <div>
+          <h3 class="ct-type-subhead">{count('Notes for you', v.notes.length)}</h3>
+          {v.notes.map((n) => <article class="review-todo"><span class="review-box" aria-hidden="true"></span><div><h4 class="ct-type-label">{start(n.about)}</h4><p>{n.note}</p></div></article>)}
+        </div>
+      )}
+      {v.changes.length > 0 && (
+        <div>
+          <h3 class="ct-type-subhead">{count('Changes asked for last time', v.changes.length)}</h3>
+          <p>Check that each one was made.</p>
+          {v.changes.map((c) => <article class="review-todo"><span class="review-box" aria-hidden="true"></span><div><h4 class="ct-type-label">{c.where}</h4><p>{c.change}</p><p class="review-soft">{c.by}, {dayOf(c.date)}</p></div></article>)}
+        </div>
+      )}
+    </section>
+
+    <section id="claims" data-part="claims">
+      <h2 class="ct-type-section-title">Claims and their sources</h2>
+      <p>{v.claims.length ? 'Each piece of text comes with its source, the passage Claude saved and what the checker found. A letter such as [a] shows which source goes with which sentence.' : 'Nothing has been written with a source yet.'}</p>
+      {bySection(v.claims).map(({ name, blocks }) => (
+        <div>
+          <h3 class="ct-type-subhead">{name}</h3>
+          {blocks.map((b) => (
+            <article class="review-row" id={b.id}>
+              <div>
+                <h4 class="ct-type-label">{b.label}</h4>
+                {b.before && <p class="review-soft">Follows: “{b.before}”</p>}
+                <Words lines={b.lines} list={b.list} />
+              </div>
+              <div>
+                {b.proofs.map((p) => (
+                  <div class="review-proof">
+                    {p.source ? (
+                      <Fragment>
+                        <p>{p.letter && `[${p.letter}] `}<a class="ct-link" href={p.source.link}>{p.source.title}</a><span class="review-address">{site(p.source.link)}</span></p>
+                        <p class="review-soft">{p.source.organization}. {p.source.about}.</p>
+                      </Fragment>
+                    ) : <p><b>This source is missing: {p.sourceId}</b></p>}
+                    <blockquote>“{p.passage}”</blockquote>
+                    {p.unsure && <p class="review-soft"><b>These may not be the page’s exact words.</b> Compare them with the page.</p>}
+                    {p.covers && <p class="review-soft">True for: {p.covers}</p>}
+                    <Checked said={p.said} none="No result from the checker." />
+                  </div>
+                ))}
+                <Checked said={b.other} />
+              </div>
+            </article>
+          ))}
+        </div>
+      ))}
+    </section>
+
+    {v.sliders.length + v.scores.length > 0 && (
+      <section id="estimates" data-part="estimates">
+        <h2 class="ct-type-section-title">Sliders and interest scores</h2>
+        <p>Students see the number as a picture, with the note beside it. They never see the reason.</p>
+        {estimates.filter(([, , all]) => all.length).map(([title, intro, all]) => (
+          <div>
+            <h3 class="ct-type-subhead">{title}</h3>
+            <p>{intro}</p>
+            {all.map((e) => (
+              <article class="review-row" id={e.id}>
+                <div>
+                  <h4 class="ct-type-label">{e.label} {e.own && <Badge variant="outline">Major’s own type</Badge>}</h4>
+                  <div class="review-scale" role="img" aria-label={`${e.step ?? 'No number'} of 5`}>
+                    {e.ends && <span>{e.ends[0]}</span>}
+                    {[1, 2, 3, 4, 5].map((n) => <span class:list={['review-step', n === e.step && 'is-on']}>{n}</span>)}
+                    {e.ends && <span>{e.ends[1]}</span>}
+                  </div>
+                  <Words lines={e.text} />
+                </div>
+                <div>
+                  <p><b>Reason:</b> {e.reason || 'None given.'}</p>
+                  <Checked said={e.said} />
+                </div>
+              </article>
+            ))}
+          </div>
+        ))}
+      </section>
+    )}
+
+    {guide && banner && (
+      <section id="photo" data-part="photo">
+        <h2 class="ct-type-section-title">Photo</h2>
+        <p>{banner.missing ?? 'This is the top of the page as students will see it. Your sign-off approves the photo and its crop too. Check that no face or logo is recognizable, and that the crop keeps what matters.'}</p>
+        {v.photoReason && <p><b>Why Claude picked {banner.missing ? 'the photo it suggests' : 'it'}:</b> {v.photoReason.why} <a class="ct-link" href={v.photoReason.page}>See the whole photo on Unsplash</a></p>}
+        <div class="review-banner"><MajorBanner name={banner.name} lede={banner.lede} stats={banner.stats} photo={banner.photo} /></div>
+      </section>
+    )}
+
+    {v.quotes.length + v.videos.length > 0 && (
+      <section id="suggestions" data-part="suggestions">
+        <h2 class="ct-type-section-title">Suggested quotes and videos</h2>
+        <p>These aren’t in the guide. Pick one of each, or none. A guide can go live without them.</p>
+        {v.quotes.length > 0 && <h3 class="ct-type-subhead">{count('Quotes', v.quotes.length)}</h3>}
+        {v.quotes.map((q) => (
+          <article class="review-row">
+            <div>
+              <blockquote>“{q.words}”</blockquote>
+              <p>{q.name}, {q.whoTheyAre}, {q.setup}</p>
+              <p class="review-soft">{q.why}</p>
+            </div>
+            <div>
+              <p><a class="ct-link" href={q.link}>Where they said it</a><span class="review-address">{site(q.link)}</span></p>
+              <p class="review-soft">Saved passage: “{q.passage}”</p>
+              <Checked said={q.checked ? [{ ...q.checked, round: 1 }] : []} none="The checker hasn’t looked at this one." />
+              {q.checked && q.checked.result !== 'supported' && <p><b>Don’t pick this one.</b></p>}
+            </div>
+          </article>
+        ))}
+        {v.videos.length > 0 && <Fragment><h3 class="ct-type-subhead">{count('Videos', v.videos.length)}</h3><p>Play the one you like, and check that it has captions.</p></Fragment>}
+        {v.videos.map((m) => (
+          <article class="review-row">
+            <div><p><a class="ct-link" href={m.link}>{m.title}</a><span class="review-address">{site(m.link)}</span></p><p>{m.madeBy}</p></div>
+            <div><p class="review-soft">{m.why}</p></div>
+          </article>
+        ))}
+      </section>
+    )}
+
+    {v.rest.length > 0 && (
+      <section id="rest" data-part="rest">
+        <h2 class="ct-type-section-title">The rest of the text</h2>
+        <p>Advice and examples, with no source. If one of these states a fact, ask for a source or for it to be cut.</p>
+        {bySection(v.rest).map(({ name, blocks }) => (
+          <div>
+            <h3 class="ct-type-subhead">{name}</h3>
+            {blocks.map((b) => (
+              <article class="review-row review-row--rest" id={b.id}>
+                <h4 class="ct-type-label">{b.label}</h4>
+                <div>
+                  <Words lines={b.lines} list={b.list} />
+                  {b.link && <p><a class="ct-link" href={b.link}>Play it on its own site</a><span class="review-address">{site(b.link)}</span></p>}
+                  <Checked said={b.other} />
+                </div>
+              </article>
+            ))}
+          </div>
+        ))}
+      </section>
+    )}
+
+    {more > 0 && (
+      <section id="more" data-part="more">
+        <h2 class="ct-type-section-title">More from the research</h2>
+        {v.gaps.length > 0 && <div><h3 class="ct-type-subhead">{count('What Claude looked for and didn’t find', v.gaps.length)}</h3><ul class="review-bullets">{v.gaps.map((g) => <li>{g.needs}{g.required && <b> (the guide needs this)</b>}</li>)}</ul></div>}
+        {v.flags.length > 0 && <div><h3 class="ct-type-subhead">{count('Flagged during research', v.flags.length)}</h3><ul class="review-bullets">{v.flags.map((f) => <li>{f}</li>)}</ul></div>}
+        {v.unplaced.length > 0 && <div><h3 class="ct-type-subhead">{count('Checked, but this page couldn’t tell where', v.unplaced.length)}</h3><ul class="review-bullets">{v.unplaced.map((t) => <li><b>{t.where}:</b> “{t.claim}” {RESULTS[t.result]}. {t.why}</li>)}</ul></div>}
+      </section>
+    )}
+  </main>
+</Page>
+<script>
+  document.querySelector('[data-print]')?.addEventListener('click', () => window.print());
+</script>

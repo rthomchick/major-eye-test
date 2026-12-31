@@ -11,6 +11,7 @@ You need Node 22.23.4 or newer.
 3. Open one of the private pages:
    - <http://localhost:4321/dev/states> lists every state in `docs/state-checks.md`. A state opens once its page is built.
    - <http://localhost:4321/dev/components> shows every component in every state.
+   - <http://localhost:4321/dev/review> shows the review page with made-up guides and jobs.
 
 There are no product pages yet, so the home page says "not found".
 
@@ -43,6 +44,7 @@ GitHub runs the same checks on every pull request and every push to `main`. Six 
 |---|---|
 | `npm run check` | Runs every check, and takes the screenshots |
 | `npm run dev` | Runs the site on your computer, with the samples and the private `/dev` pages |
+| `npm run review` | Opens the private review page for the real guides and jobs. `docs-for-content.md` says how to use it |
 | `npm run build` | Checks `data/`, makes the live build, then looks through it for samples |
 | `npm run build:samples` | Makes the sample build |
 | `npm start` | Serves the last live build |

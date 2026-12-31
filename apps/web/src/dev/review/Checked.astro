@@ -1,0 +1,26 @@
+---
+// What the checker said about one claim. An icon and words, so it never depends on color.
+import * as Carotte from '../../carotte.js';
+import { RESULTS, type Said } from './view.ts';
+
+interface Props {
+  said: Said[];
+  /** What to say when the checker said nothing */
+  none?: string;
+}
+const { said, none } = Astro.props;
+// Carotte has it, but leaves it out of its list of types
+const { StateIcon } = Carotte as any;
+const icon = (result: string) => (result === 'supported' ? 'success' : result === 'couldnt-check' ? 'warning' : 'error');
+---
+
+{said.map((s) => (
+  <div class:list={['review-said', icon(s.result) === 'error' && 'is-wrong']}>
+    <StateIcon kind={icon(s.result)} />
+    <div>
+      <p><b>{RESULTS[s.result] ?? s.result}.</b> {s.why}</p>
+      {s.read && <p class="review-soft">The checker read this as “{s.read}” Compare it with the text now.</p>}
+    </div>
+  </div>
+))}
+{!said.length && none && <div class="review-said"><StateIcon kind="warning" /><p><b>{none}</b></p></div>}

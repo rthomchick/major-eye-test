@@ -1,0 +1,16 @@
+---
+// A guide's text as students will read it, with its figures filled in. Source letters stay, so each one can be found beside it.
+import type { Piece } from './view.ts';
+
+interface Props {
+  lines: Piece[][];
+  list?: boolean;
+}
+const { lines, list } = Astro.props;
+const Line = list ? 'li' : 'p';
+const All = list ? 'ul' : 'div';
+---
+
+<All class="review-words">
+  {lines.map((line) => <Line>{line.map((p) => (p.kind === 'text' ? p.text : p.kind === 'letter' ? <sup>{p.text}</sup> : p.kind === 'figure' ? <span class="review-figure">{p.text}</span> : <b>{p.text}</b>))}</Line>)}
+</All>

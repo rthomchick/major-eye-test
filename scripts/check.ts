@@ -11,7 +11,6 @@
 //   --data <folder>, --carotte <file>          use other locations
 import fs from 'node:fs';
 import path from 'node:path';
-import { createHash } from 'node:crypto';
 import { z } from 'zod';
 import * as S from '../schema/shared.ts';
 import * as M from '../schema/major.ts';
@@ -22,6 +21,7 @@ import * as P from '../schema/media.ts';
 import * as X from '../schema/text.ts';
 import { page, PAGES } from '../schema/pages.ts';
 import { aiAnswer } from '../schema/ai-answer.ts';
+import { fingerprint, photoFingerprint as photoCode } from './fingerprint.ts';
 const arg = (n: string) => {
     const i = process.argv.indexOf('--' + n);
     return i < 0 ? undefined : (process.argv[i + 1] ?? true);
@@ -112,24 +112,12 @@ const folder = (d: string, schema?: any) =>
       })
       .filter((x) => x[1]),
   );
-export const fingerprint = (o: any) => {
-  const { status, lastChecked, signOff, typoFix, reviewerNotes, ...rest } = o;
-  return createHash('sha256').update(JSON.stringify(rest)).digest('hex').slice(0, 12);
-};
 if (arg('fingerprint')) {
   console.log(fingerprint(read(String(arg('fingerprint')))));
   process.exit();
 }
 
-/** Changes when a major's own photo, its crop center or the picture itself does. Undefined if it has no photo. */
-const photoFingerprint = (id: string, photos: any[]) => {
-  const p = photos.find((x) => x.subject === `major-${id}`);
-  if (!p) return undefined;
-  const picture = path.join(dir, 'images', p.id + '.webp');
-  const hash = createHash('sha256').update(JSON.stringify([p.id, p.cropCenter?.x, p.cropCenter?.y]));
-  if (fs.existsSync(picture)) hash.update(fs.readFileSync(picture));
-  return hash.digest('hex').slice(0, 12);
-};
+const photoFingerprint = (id: string, photos: any[]) => photoCode(dir, id, photos);
 if (arg('photo-fingerprint')) {
   console.log(photoFingerprint(String(arg('photo-fingerprint')), read('photos.json') ?? []) ?? 'This major has no photo of its own');
   process.exit();

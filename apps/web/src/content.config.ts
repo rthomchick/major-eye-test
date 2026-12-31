@@ -14,6 +14,9 @@ import { page } from '../../../schema/pages.ts';
 const base = process.env.CONTENT === 'samples' ? '../../.samples' : '../../data';
 const list = (name: string, schema: any, key?: string) =>
   defineCollection({ loader: file(`${base}/${name}.json`, key ? { parser: (t: string) => JSON.parse(t)[key] } : undefined), schema });
+// “npm run review” leaves out guides and jobs. The review page reads those files itself, so one broken file can't stop the rest from opening.
+const review = process.env.CONTENT === 'review';
+const written = (name: string, schema: any) => (review ? defineCollection({ loader: () => [], schema }) : folder(name, schema));
 const folder = (name: string, schema: any) => defineCollection({ loader: glob({ base: `${base}/${name}`, pattern: '*.json' }), schema });
 
 // A file that's one record, not a list. It gets the ID “all”.
@@ -28,8 +31,8 @@ export const collections = {
   fields: list('fields', M.field),
   interestTypes: list('interest-types', M.interestType),
   sliderPairs: list('slider-pairs', M.sliderPair),
-  guides: folder('guides', guideFile),
-  jobs: folder('jobs', J.job),
+  guides: written('guides', guideFile),
+  jobs: written('jobs', J.job),
   jobFigures: list('figures/jobs', J.jobFigures),
   employerNames: defineCollection({ loader: file(`${base}/employer-names.json`, { parser: numbered }), schema: J.employerName.extend({ id: z.string() }) }),
   comparisons: one('figures/comparisons', J.comparisons),

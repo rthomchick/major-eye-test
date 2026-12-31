@@ -10,7 +10,9 @@ const states = Object.values(built).flatMap((p) => Object.entries(p));
 const off = new Set(states.flatMap(([name, a]) => (scriptsOff(name) ? addresses(a) : [])));
 // The private previews of a printed page. Nobody taps paper, so the size of tap targets is the one rule they skip.
 const onPaper = new Set(states.flatMap(([name, a]) => (name === 'Printed' ? addresses(a).filter((page) => page.startsWith('/dev/states/')) : [])));
-const pages = only > 0 ? [process.argv[only + 1]] : [...new Set(['/dev/components', ...realPages, ...states.flatMap(([, a]) => addresses(a))])];
+// The private review page: a full guide, a draft that stopped, and a job
+const REVIEW = ['/dev/review', '/dev/review/geology', '/dev/review/hydrology', '/dev/review/geological-technician'];
+const pages = only > 0 ? [process.argv[only + 1]] : [...new Set(['/dev/components', ...REVIEW, ...realPages, ...states.flatMap(([, a]) => addresses(a))])];
 // Real pages are measured at every width from 320 to 1366px. Private states reuse their parts, so those get every 40th width, and each side
 // of the widths where Carotte's layout changes.
 const everyWidth = new Set(only > 0 ? pages : ['/dev/components', ...realPages]);

@@ -34,6 +34,9 @@ Give every new sample at least one of them.
 | Under construction, with a half-written draft | Hydrology |
 | Under construction, with no guide at all | Microbiology |
 | No federal code, "usually offered within" another major | Motorsport Engineering |
+| A review page with every kind of result, a problem, a note and a claim Claude couldn't check | Geology, at `/dev/review/geology` |
+| A review page for a draft that stopped, with no checker's report | Hydrology, at `/dev/review/hydrology` |
+| A job's review page | Geological technician, at `/dev/review/geological-technician` |
 | No samples at all | Any major not in `majors.json`, such as Biology |
 | Five or fewer colleges | Hydrology, Italian |
 | All 60 colleges, including two closed and three in U.S. territories | Studio Art |
@@ -48,6 +51,8 @@ Give every new sample at least one of them.
 - **12 and 51:** made-up students from a copy of the approved simulator in `tests/test-rules/simulator/`, so their matchups follow the test rules. After 51 tests, the browser keeps the newest 50, numbered 2 to 51.
 
 ## Other files
+
+`research/` has made-up research files, in the format that `research/README.md` explains. Only the review page and its tests read them.
 
 `feedback.json` has made-up answers for the feedback sheet's private state pages. `longComment` repeats until the box is full.
 
