@@ -200,6 +200,26 @@ for (const page of ['/majors/geology', '/majors/italian'])
       must(!out.length, `At ${width}px wide, ${out[0]} is past the table’s edge`);
     }
   });
+for (const page of ['/majors/geology', '/majors/italian'])
+  check(`Small laptops, ${page}: the Career outlook heading has room beside its figures`, page, async (tab) => {
+    await tab.evaluate(() => document.fonts.ready.then(() => undefined));
+    for (const width of [861, 900, 960, 1024, 1040, 1041, 1100, 1280]) {
+      await tab.setViewportSize({ width, height: 800 });
+      await frames(tab);
+      const { room, past } = await tab.evaluate(() => {
+        const parts = [...document.querySelectorAll('.major-outlook h2, .major-headline')];
+        const past = parts.filter((e) => {
+          const words = document.createRange();
+          words.selectNodeContents(e);
+          return [...words.getClientRects()].some((r) => r.right > e.getBoundingClientRect().right + 0.5);
+        });
+        return { room: Math.min(...parts.map((e) => e.getBoundingClientRect().width)), past: past.map((e) => e.textContent) };
+      });
+      must(Number.isFinite(room), 'It found no heading, so this proves nothing');
+      must(!past.length, `At ${width}px wide, a word in “${past[0]}” is past its edge`);
+      must(room >= 300, `At ${width}px wide, the heading has only ${Math.round(room)}px`);
+    }
+  });
 check('AI table: its three headings show at every size, and both source markers go to their own source', '/majors/geology', async (tab) => {
   const heads = tab.locator('.ct-aitable__head > *');
   // The first job's facts, under Common career paths, have the same two sources
