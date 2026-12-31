@@ -21,7 +21,7 @@ const RULES = {
   opens: 'Every page opens without errors',
   sideways: 'No sideways scrolling from 320px to 1366px wide',
   text: 'No text under 14px, except the lens description at 13px',
-  tap: 'Tap targets of at least 44 by 44px, except links inside a sentence or in the Sources list',
+  tap: 'Tap targets of at least 44 by 44px, except links inside a sentence or in the Sources list. A source marker right beside another can be 30px wide, and one with another on the next line can be 24 by 24px',
 };
 type Rule = keyof typeof RULES;
 type Found = { rule: Rule; classes: string[]; what: string; size: string };
@@ -88,10 +88,27 @@ function measure() {
     const { clientWidth, clientHeight } = document.documentElement;
     return !!box && box.left <= 0 && box.top <= 0 && box.right >= clientWidth && box.bottom >= clientHeight;
   };
+  // Source markers, such as [5]. A marker's own box has no height, so it's measured from its number. Two with no words between them, on the
+  // same line, share the space, so each can be as narrow as 30px. Two on neighboring lines share it too, so each can be as small as 24 by 24px.
+  const markers = [...document.querySelectorAll('.ct-cite a')].filter((e) => shown(e.querySelector('span')!));
+  const rightBeside = (a: Element, b?: Element) => {
+    if (!b) return false;
+    const [one, two] = [a, b].map((e) => e.querySelector('span')!.getBoundingClientRect());
+    const between = document.createRange();
+    between.setStartAfter(a);
+    between.setEndBefore(b);
+    return !between.toString().trim() && Math.abs(one.top + one.height / 2 - two.top - two.height / 2) < 4 && two.left - one.right < 44;
+  };
+  const nextLine = (a: Element, b: Element) => {
+    const [one, two] = [a, b].map((e) => e.querySelector('span')!.getBoundingClientRect());
+    const [across, down] = [one.left + one.width / 2 - two.left - two.width / 2, one.top + one.height / 2 - two.top - two.height / 2].map(Math.abs);
+    return down >= 4 && down < 44 && across < 44;
+  };
   const openSheet = [...document.querySelectorAll('[aria-modal=true]')].filter(covers).at(-1);
   for (const e of document.querySelectorAll<HTMLElement>(TARGETS)) {
     const label = e.matches('[type=checkbox], [type=radio]') ? (e.closest('label') ?? (e.id ? document.querySelector<HTMLElement>(`label[for="${CSS.escape(e.id)}"]`) : null)) : null;
-    const own = label ?? e;
+    const marker = e.matches('.ct-cite a');
+    const own = marker ? e.querySelector<HTMLElement>('span')! : (label ?? e);
     if (!shown(own)) continue;
     if (e.closest('.ct-sources__list')) continue;
     if (openSheet && !openSheet.contains(e)) continue;
@@ -114,28 +131,31 @@ function measure() {
       return false;
     };
     // How far a tap can land from the middle, both ways together. It stops at 44px, which is enough to pass.
-    const reach = (x: number, y: number, dx: number, dy: number) => {
+    const reach = (x: number, y: number, dx: number, dy: number, step = 0.5) => {
       let total = 0;
-      for (const way of [-1, 1]) for (let i = 0; total < 44 && presses(x + way * dx * (i + 0.5), y + way * dy * (i + 0.5)); i += 0.5) total += 0.5;
+      for (const way of [-1, 1]) for (let i = step; total < 44 && presses(x + way * dx * i, y + way * dy * i); i += step) total += step;
       return total;
     };
+    const at = markers.indexOf(e);
+    const stacked = marker && markers.some((other) => other !== e && nextLine(e, other));
+    const wide = stacked ? 24 : marker && ((at > 0 && rightBeside(markers[at - 1], e)) || rightBeside(e, markers[at + 1])) ? 30 : 44;
     const boxes = [...own.getClientRects(), own.getBoundingClientRect()];
     let best = [0, 0];
     for (const b of boxes) {
       const x = b.left + b.width / 2;
       const y = b.top + b.height / 2;
       if (!presses(x, y)) continue;
-      const size = [reach(x, y, 1, 0), reach(x, y, 0, 1)];
+      const size = [reach(x, y, 1, 0, wide < 44 ? 0.1 : 0.5), reach(x, y, 0, 1)]; // the narrowest marker is 30.2px, too close for half steps
       if (Math.min(...size) > Math.min(...best)) best = size;
       if (Math.min(...best) >= 43.5) break;
     }
-    if (Math.min(...best) < 43.5) {
+    if (best[0] < wide - 0.5 || best[1] < (stacked ? 24 : 44) - 0.5) {
       const full = own.getBoundingClientRect();
       const [w, h] = [full.width, full.height].map((whole, i) => (best[i] >= 43.5 ? Math.max(best[i], whole) : best[i]));
       found.push({ rule: 'tap', classes: classes(e), what: `“${words(e.getAttribute('aria-label') || e.textContent) || e.tagName.toLowerCase()}”`, size: `${Math.round(w)} × ${Math.round(h)}px` });
     }
   }
-  return { found, targets: document.querySelectorAll(TARGETS).length };
+  return { found, targets: document.querySelectorAll(TARGETS).length, markers: markers.length };
 }
 
 // Finds what sticks out past the right edge
@@ -193,6 +213,7 @@ const ranges = (widths: Set<number>) => {
 };
 
 let targets = 0;
+let markers = 0;
 await withSite(async (site, browser) => {
   // Each page opens as a phone and as a computer, then changes size. A page measured at every width shares its sizes out between more tabs,
   // because /dev/components alone would keep one busy for two minutes.
@@ -239,6 +260,7 @@ await withSite(async (site, browser) => {
       await tab.setViewportSize({ width, height });
       const m = await steady(width, measure);
       targets += m.targets;
+      markers += m.markers;
       m.found.filter((f) => f.rule !== 'tap' || !onPaper.has(page)).forEach((f) => add(page, width, f));
     }
     for (let w = from; w <= to; w++) {

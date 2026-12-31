@@ -1233,7 +1233,10 @@ function TestPromo({ title, text, actionLabel = say("common.takeTest"), href, on
 
 // src/major.jsx
 function Cite({ n, onClick, className }) {
-  return /* @__PURE__ */ React.createElement("sup", { className: cx("ct-cite", className) }, /* @__PURE__ */ React.createElement("button", { type: "button", "aria-label": say("cite.source", { number: n }), onClick: () => onClick && onClick(n) }, /* @__PURE__ */ React.createElement("span", null, "[", n, "]")));
+  return /* @__PURE__ */ React.createElement("sup", { className: cx("ct-cite", className) }, /* @__PURE__ */ React.createElement("a", { href: `#source-${n}`, "aria-label": say("cite.source", { number: n }), onClick: onClick ? (e) => {
+    e.preventDefault();
+    onClick(n);
+  } : void 0 }, /* @__PURE__ */ React.createElement("span", null, "[", n, "]")));
 }
 function PhotoCredit({ credit, creditHref, photoHref }) {
   const on = say("banner.onUnsplash"), at = on.indexOf("Unsplash");

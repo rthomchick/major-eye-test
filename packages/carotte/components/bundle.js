@@ -1368,7 +1368,10 @@
 
   // src/major.jsx
   function Cite({ n, onClick, className }) {
-    return /* @__PURE__ */ import_react.default.createElement("sup", { className: cx("ct-cite", className) }, /* @__PURE__ */ import_react.default.createElement("button", { type: "button", "aria-label": say("cite.source", { number: n }), onClick: () => onClick && onClick(n) }, /* @__PURE__ */ import_react.default.createElement("span", null, "[", n, "]")));
+    return /* @__PURE__ */ import_react.default.createElement("sup", { className: cx("ct-cite", className) }, /* @__PURE__ */ import_react.default.createElement("a", { href: `#source-${n}`, "aria-label": say("cite.source", { number: n }), onClick: onClick ? (e) => {
+      e.preventDefault();
+      onClick(n);
+    } : void 0 }, /* @__PURE__ */ import_react.default.createElement("span", null, "[", n, "]")));
   }
   function PhotoCredit({ credit, creditHref, photoHref }) {
     const on = say("banner.onUnsplash"), at = on.indexOf("Unsplash");

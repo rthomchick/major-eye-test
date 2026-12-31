@@ -1,7 +1,7 @@
 // The Major page
 import type { Page } from 'playwright';
 import { testRules } from '../../apps/web/src/test-rules/index.ts';
-import { DESKTOP, J, PHONE, app, check, fitsLargeText, frames, history, loadsQuietly, must, readsWithScriptsOff, text, wordsOf, wordsPast, worksByKeyboard } from './kit.ts';
+import { DESKTOP, J, PHONE, app, check, fitsLargeText, frames, history, loadsQuietly, must, readsWithScriptsOff, ready, text, wordsOf, wordsPast, worksByKeyboard } from './kit.ts';
 
 const say = wordsOf('major');
 const majors = J('.samples/majors.json');
@@ -41,10 +41,85 @@ else check('Toss-up third letter', '/majors/geology', async () => must(false, 'N
 // A switched-off major is tested in tests/major.mjs, because no sample major is switched off
 
 // ---------- Sources, sharing and route ----------
+/** Runs in the page: scrolls to the marker at `i`, and says its number and the middle of that number. Its own box has no height, so the browser tool can’t click it by itself. */
+const markerAt = (i: number) => {
+  const marker = [...document.querySelectorAll('.ct-cite a')].filter((e) => e.querySelector('span')!.checkVisibility({ visibilityProperty: true }))[i];
+  if (!marker) return null;
+  marker.scrollIntoView({ block: 'center', behavior: 'instant' });
+  const box = marker.querySelector('span')!.getBoundingClientRect();
+  return { number: Number(marker.textContent!.match(/\d+/)![0]), x: box.left + box.width / 2, y: box.top + box.height / 2 };
+};
+/** Runs in the page: what’s wrong with where a press on marker `n` ended up. Nothing, if source `n` can be read and is the nth in the list. */
+const missedSource = (n: number) => {
+  const item = document.querySelectorAll('ol.ct-sources__list > li')[n - 1];
+  if (item?.id !== `source-${n}`) return 'isn’t in its place in the list';
+  const link = item.querySelector('a')!.getClientRects()[0];
+  if (!link) return 'is folded away';
+  return item.contains(document.elementFromPoint(link.left + link.width / 2, link.top + link.height / 2)) ? '' : 'didn’t come into view, or a pinned bar covers it';
+};
+for (const page of ['/majors/geology', '/majors/italian'])
+  for (const [screen, viewport] of [['desktop', DESKTOP], ['phone', PHONE]] as const) {
+    check(`Source markers, JavaScript off, ${screen}, ${page}: every one goes to its own source`, page, async (tab, { site }) => {
+      let count = 0;
+      for (let at; (at = await tab.evaluate(markerAt, count)); count++) {
+        await tab.mouse.click(at.x, at.y);
+        let missed = 'didn’t open';
+        for (let tries = 0; missed && tries < 40; tries++) {
+          await tab.waitForTimeout(25); // with JavaScript off, the page can’t say when it’s done
+          missed = tab.url() === `${site}${page}#source-${at.number}` ? await tab.evaluate(missedSource, at.number) : `isn’t where it went. The address is ${tab.url().replace(site, '')}`;
+        }
+        must(!missed, `Marker ${count + 1} is [${at.number}], and source ${at.number} ${missed}`);
+        await tab.evaluate(() => history.replaceState(null, '', location.pathname)); // so the next one can’t pass on this one’s address
+      }
+      must(count > 5, `It found ${count} markers, so this proves nothing`);
+    }, { viewport, javaScriptEnabled: false }); // prettier-ignore
+    check(`Source markers, ${screen}, ${page}: every one opens the folded list, moves to its own source and puts the focus there`, page, async (tab, { site }) => {
+      const heading = tab.locator('.ct-sources__acc');
+      let count = 0;
+      for (let at; ; count++) {
+        await heading.evaluate((e) => e.getAttribute('aria-expanded') === 'true' && (e as HTMLElement).click());
+        await tab.locator('#source-1').waitFor({ state: 'hidden' });
+        if (!(at = await tab.evaluate(markerAt, count))) break;
+        await tab.mouse.click(at.x, at.y);
+        const n = at.number;
+        await tab.waitForFunction((n) => document.activeElement === document.querySelector(`#source-${n} a`), n, { timeout: 4000 }).catch(() => must(false, `Marker ${count + 1} is [${n}], and the focus didn’t go to source ${n}`));
+        const missed = await tab.evaluate(missedSource, n);
+        must(!missed, `Marker ${count + 1} is [${n}], and source ${n} ${missed}`);
+        must((await heading.getAttribute('aria-expanded')) === 'true', 'The list’s heading still says it’s folded');
+        must(tab.url() === site + page, `The browser made its own jump too, to ${tab.url().replace(site, '')}`);
+      }
+      must(count > 5, `It found ${count} markers, so this proves nothing`);
+    }, { viewport }); // prettier-ignore
+  }
+check('Source markers: Command, Control and Shift leave this page alone, and the source opens in a tab of its own', '/majors/geology', async (tab, { site }) => {
+  await tab.locator('.ct-sources__acc').click();
+  const at = (await tab.evaluate(markerAt, 0))!;
+  // Whether the page stopped the browser from following the link, for each key. Then this stops it, so nothing opens yet.
+  const stopped = await tab.evaluate(({ x, y }) => ['metaKey', 'ctrlKey', 'shiftKey'].filter((key) => {
+    let was = false;
+    window.addEventListener('click', (e) => ((was = e.defaultPrevented), e.preventDefault()), { once: true });
+    document.elementFromPoint(x, y)!.dispatchEvent(new MouseEvent('click', { bubbles: true, cancelable: true, [key]: true }));
+    return was;
+  }), at);
+  must(!stopped.length, `The page stops the browser with ${stopped.join(', ')}`);
+  // A real press
+  const opened = tab.context().waitForEvent('page', { timeout: 4000 });
+  await tab.keyboard.down('ControlOrMeta');
+  await tab.mouse.click(at.x, at.y);
+  await tab.keyboard.up('ControlOrMeta');
+  const other = await opened.catch(() => must(false, 'No tab opened') as never);
+  await other.waitForLoadState('networkidle');
+  await ready(other);
+  must(other.url() === `${site}/majors/geology#source-${at.number}`, `The new tab is at ${other.url().replace(site, '')}`);
+  const missed = await other.evaluate(missedSource, at.number);
+  must(!missed, `In the new tab, source ${at.number} ${missed}`);
+  await frames(tab);
+  must(tab.url() === `${site}/majors/geology` && !(await tab.locator('#source-1').isVisible()), 'This page moved, or its list opened');
+}); // prettier-ignore
 check('Source markers: a press opens the list if it’s folded, and moves to that source', '/majors/geology', async (tab) => {
   await tab.locator('.ct-sources__acc').click();
   must(!(await tab.locator('#source-1').isVisible()), 'The list didn’t fold');
-  const marker = tab.locator('#careers .ct-cite button').first();
+  const marker = tab.locator('#careers .ct-cite a').first();
   const number = (await marker.innerText()).match(/\d+/)![0];
   await marker.focus(); // the browser tool can’t click it, because its line has no height
   await tab.keyboard.press('Enter');
@@ -155,7 +230,7 @@ check('AI table: its three headings show at every size, and both source markers 
     for (const [i, number] of [[1, growth], [2, ai]] as const) {
       const marks = await heads.nth(i).locator('.ct-cite').locator('visible=true').allInnerTexts();
       must(marks.join() === `[${number}]`, `At ${width}px wide, “${says[i]}” has the markers “${marks.join()}”, not “[${number}]”`);
-      await heads.nth(i).locator('.ct-cite button').focus(); // as in “Source markers” above
+      await heads.nth(i).locator('.ct-cite a').focus(); // as in “Source markers” above
       await tab.keyboard.press('Enter');
       await tab.waitForFunction((n) => {
         const box = document.getElementById(`source-${n}`)?.getBoundingClientRect();

@@ -109,6 +109,7 @@ What changed in Major Eye Test, newest first.
 
 ### Fixed
 
+- Source markers, such as [2], are real links, so they go to their source with JavaScript off. They used to be buttons that did nothing. With JavaScript on, they still open a folded list and move to the source, and Command, Control or Shift opens the source in a tab or window of its own. When two markers are on neighboring lines, a press on either number now goes to its own source. The lower one used to cover the upper one. The page check now measures every marker, and a new check presses every one on two finished guides. (Carotte and the app)
 - Printing a whole Major page from a computer, with the browser's own Print, no longer leaves out the end of the page, such as the Sources list. The map of related majors used to change to its taller phone drawing after the browser had counted the sheets. The print check now prints whole pages at 21 scales, on Letter and A4: every sample guide, and the three real guides with the longest pages. (Carotte)
 - In Safari, the Tab key no longer leaves the open feedback sheet. In every browser, Tab still skips what's locked while a note sends, keeps its place after an answer is cleared, selects the tester code and shows its outline. (Carotte)
 - On phones and small laptops, the AI table keeps its third heading, “How much AI can do”, on its own line with its source marker. (Carotte)

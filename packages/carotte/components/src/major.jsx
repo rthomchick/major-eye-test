@@ -5,7 +5,8 @@ import { say, fill } from './text.jsx';
 
 /** A numbered source marker, [5], that jumps to the source list. */
 export function Cite({ n, onClick, className }) {
-  return <sup className={cx('ct-cite', className)}><button type="button" aria-label={say('cite.source', { number: n })} onClick={() => onClick && onClick(n)}><span>[{n}]</span></button></sup>;
+  // A real link, so it still goes to its source with JavaScript off (Dec 30)
+  return <sup className={cx('ct-cite', className)}><a href={`#source-${n}`} aria-label={say('cite.source', { number: n })} onClick={onClick ? (e) => { e.preventDefault(); onClick(n); } : undefined}><span>[{n}]</span></a></sup>;
 }
 
 // “Photo: Name on Unsplash”, with a link on the name (the photographer's page) and on “Unsplash” (the photo's page).
