@@ -732,8 +732,8 @@ button.ct-heat__c { width: 100%; padding: 0; font: inherit; cursor: pointer; scr
 /* The marker stays small, but its tap area is 44 × 44px, centered on it (decided Dec 17). */
 .ct-cite a::before { content: ''; position: absolute; left: 50%; top: 50%; width: 44px; height: 44px; transform: translate(-50%, -50%); }
 /* Side by side, two markers' tap areas overlap. Each number, and the space above and below it, belongs to its own marker. */
-.ct-cite a > span { position: relative; z-index: 1; }
-.ct-cite a > span::before { content: ''; position: absolute; left: -1px; right: -1px; top: 50%; height: 44px; transform: translateY(-50%); }
+.ct-cite a > span { position: relative; z-index: 2; }
+.ct-cite a::after { content: ''; position: absolute; z-index: 1; left: -1px; right: -1px; top: 50%; height: 44px; transform: translateY(-50%); }
 /* The marker's line has no height, so its ring is drawn around the number instead */
 .ct-cite a:focus-visible { outline: 3px solid transparent; }
 .ct-cite a:focus-visible > span::after { content: ''; position: absolute; left: -3px; right: -3px; top: 50%; height: 1.5em; transform: translateY(-50%); outline: 3px solid var(--focus-ring); border-radius: 2px; pointer-events: none; }
