@@ -53,11 +53,28 @@ check('Feedback, open: focus moves into the sheet, stays there, and comes back t
   must((await give(tab).getAttribute('aria-expanded')) === 'true', 'Give feedback doesn’t say it’s open');
   must(await sheet(tab).evaluate((s) => s.contains(document.activeElement)), 'Focus isn’t in the sheet');
   must(await sendIt(tab).isDisabled(), 'Send feedback is on with nothing answered');
-  for (const key of new Set([TAB, `Shift+${TAB}`, 'Tab', 'Shift+Tab'])) // in Safari, a plain Tab skips links and most buttons, and still has to stay in
+  // In Safari, a plain Tab skips links and most buttons, and used to go past the last one and out. Now every press is one step, in order, and the end joins the start.
+  const wrong: string[] = [];
+  for (const key of ['Tab', 'Shift+Tab', 'Alt+Tab', 'Shift+Alt+Tab']) {
+    const all = await sheet(tab).evaluate((s) => {
+      const stops = [...s.querySelectorAll<HTMLElement>('a[href], button, input, select, textarea, [tabindex]')].filter((e) => e.tabIndex >= 0 && !(e as HTMLButtonElement).disabled && e.getClientRects().length);
+      stops.forEach((e, i) => (e.dataset.stop = String(i)));
+      s.focus();
+      return stops.length;
+    });
+    must(all > 8, `The sheet has ${all} places to stop, so this proves nothing`);
+    const stops: (number | undefined)[] = [];
     for (let i = 0; i < 25; i++) {
       await tab.keyboard.press(key);
-      must(await sheet(tab).evaluate((s) => s.contains(document.activeElement)), `${key} left the sheet`);
+      stops.push(await sheet(tab).evaluate((s) => (s.contains(document.activeElement) ? Number((document.activeElement as HTMLElement).dataset.stop ?? NaN) : undefined)));
     }
+    const out = stops.filter((n) => n === undefined).length;
+    const back = key.includes('Shift');
+    const want = stops.map((_, i) => (back ? (all * 25 - 1 - i) % all : i % all));
+    if (out) wrong.push(`${key} left the sheet on press ${stops.indexOf(undefined) + 1}, and ${out} of 25 presses were outside it`);
+    else if (stops.join() !== want.join()) wrong.push(`${key} stops at ${stops.join(' ')}, not ${want.join(' ')}`);
+  }
+  must(!wrong.length, wrong.join('. '));
   await tab.keyboard.press('Escape');
   await gone(tab);
   must(await give(tab).evaluate((b) => b === document.activeElement), 'Focus didn’t come back');

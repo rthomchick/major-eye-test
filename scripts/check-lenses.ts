@@ -256,6 +256,23 @@ for (const [w, h] of [[390, 664], [390, 844], [844, 390], [1024, 600], [1366, 64
     },
   });
 
+// The smallest lenses on a tablet. Here it never even touches the ring, at any moment, as it grows, rests and fades.
+for (const [w, h] of [[601, 962], [610, 1000], [640, 1000]] as const)
+  checks.push({
+    name: `The gold badge at ${w}x${h} never touches the lens’s ring, from its first moment to its last`,
+    size: [w, h],
+    motion: true,
+    run: async (tab) => {
+      await play(tab, { rounds: 25 });
+      await winRow(tab, 5, 'key');
+      const { size, moments } = await tab.evaluate(badgeEdge);
+      must(moments.length > 80 && new Set(moments.map((m) => m.past.toFixed(1))).size > 5, 'It doesn’t move, so this check is wrong');
+      const worst = moments.reduce((a, b) => (b.past > a.past ? b : a));
+      must(worst.past < 0, `In a ${size}px lens, its corners reach ${worst.past.toFixed(1)}px past the ring’s inside edge, ${worst.ms}ms in`);
+      seen.push(`The gold badge at ${w}x${h}: at least ${(-worst.past).toFixed(1)}px from the ring of a ${size}px lens, the whole time`);
+    },
+  });
+
 // ---------- Notes on a phone ----------
 const lensWidth = async (tab: Page, note?: 'playoff' | 'familiar') => {
   await tab.evaluate((n) => window.lab!.note(n), note);

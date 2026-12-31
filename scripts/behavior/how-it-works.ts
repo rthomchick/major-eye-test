@@ -1,6 +1,6 @@
 // How it works: the address of each section and question, “On this page”, JavaScript off and printing
 import type { Page } from 'playwright';
-import { DESKTOP, J, PHONE, app, check, fitsLargeText, frames, loadsQuietly, must, near, ready, scrollTo, text, wordsOf, worksByKeyboard } from './kit.ts';
+import { DESKTOP, J, PHONE, app, check, fitsLargeText, frames, loadsQuietly, must, near, readsWithScriptsOff, ready, scrollTo, text, wordsOf, worksByKeyboard } from './kit.ts';
 
 const PAGE = '/how-it-works';
 const say = wordsOf('how-it-works');
@@ -292,6 +292,7 @@ for (const [screen, viewport] of [['desktop', DESKTOP], ['phone', PHONE]] as con
     await tab.locator('.ct-toc a[href="#privacy"]').click();
     must(new URL(tab.url()).hash === '#privacy', 'The link in “On this page” doesn’t work');
   }, { viewport, javaScriptEnabled: false }); // prettier-ignore
+readsWithScriptsOff(PAGE, how.faqs.filter((f: any) => f.shown).map((f: any) => ({ question: f.title, answer: f.text.map((t: any) => t.paragraph.replaceAll('**', '')).join(' ') })));
 check('How it works, printed: every answer is open, and the header, “On this page” and the feedback bar are left out', PAGE, async (tab) => {
   await tab.locator(`#${FAQS[1].id} button`).click();
   await tab.emulateMedia({ media: 'print' });
