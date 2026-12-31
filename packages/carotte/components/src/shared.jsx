@@ -41,9 +41,12 @@ export function usePhone(layout, query = PHONE) {
   const [narrow, setNarrow] = useState(false);
   useLayoutEffect(() => {
     if (!auto || !window.matchMedia) return undefined;
-    const q = window.matchMedia(query), set = () => setNarrow(q.matches);
-    set(); q.addEventListener('change', set);
-    return () => q.removeEventListener('change', set);
+    // Paper is narrower than most screens. Changing then would make the page longer after the browser has counted
+    // its sheets, and the end of the page wouldn't print. So the screen's layout stays while it prints (Dec 30).
+    const q = window.matchMedia(query), paper = window.matchMedia('print');
+    const set = () => setNarrow(q.matches), follow = () => { if (!paper.matches) set(); };
+    set(); q.addEventListener('change', follow);
+    return () => q.removeEventListener('change', follow);
   }, [auto, query]);
   return auto ? narrow : layout === 'phone';
 }
