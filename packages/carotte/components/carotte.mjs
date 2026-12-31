@@ -31,10 +31,13 @@ function usePhone(layout, query = PHONE) {
   const [narrow, setNarrow] = useState(false);
   useLayoutEffect(() => {
     if (!auto || !window.matchMedia) return void 0;
-    const q = window.matchMedia(query), set = () => setNarrow(q.matches);
+    const q = window.matchMedia(query), paper = window.matchMedia("print");
+    const set = () => setNarrow(q.matches), follow = () => {
+      if (!paper.matches) set();
+    };
     set();
-    q.addEventListener("change", set);
-    return () => q.removeEventListener("change", set);
+    q.addEventListener("change", follow);
+    return () => q.removeEventListener("change", follow);
   }, [auto, query]);
   return auto ? narrow : layout === "phone";
 }
