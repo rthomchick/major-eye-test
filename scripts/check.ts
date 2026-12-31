@@ -21,7 +21,7 @@ import * as P from '../schema/media.ts';
 import * as X from '../schema/text.ts';
 import { page, PAGES } from '../schema/pages.ts';
 import { aiAnswer } from '../schema/ai-answer.ts';
-import { fingerprint, photoFingerprint as photoCode } from './fingerprint.ts';
+import { fingerprint, photoFingerprint as photoCode, signed } from './fingerprint.ts';
 const arg = (n: string) => {
     const i = process.argv.indexOf('--' + n);
     return i < 0 ? undefined : (process.argv[i + 1] ?? true);
@@ -377,8 +377,7 @@ if (!first.length) {
     if (!S.JOB_SPOTS.includes(s)) stop(w, `{${s}} isn’t a figure`);
     else if (f && value[s](f) === undefined) stop(w, `{${s}} has no data for this job`);
   };
-  const blsUsed: any = {},
-    signed = (o: any) => [o.signOff?.version, o.typoFix?.version].includes(fingerprint(o));
+  const blsUsed: any = {};
   for (const [n, j] of Object.entries<any>(jobs)) {
     const w = `jobs/${n}.json`,
       f = jf[n];

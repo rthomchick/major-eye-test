@@ -11,6 +11,9 @@ export const fingerprint = (o: any): string => {
   return code(createHash('sha256').update(JSON.stringify(rest)));
 };
 
+/** Someone signed the guide or job, and its text hasn't changed since. A typo fix renews an older sign-off. */
+export const signed = (o: any): boolean => !!o.signOff && [o.signOff.version, o.typoFix?.version].includes(fingerprint(o));
+
 /** Changes when a major's own photo, its crop center or the picture itself does. Undefined if it has no photo. */
 export const photoFingerprint = (dir: string, id: string, photos: any[]): string | undefined => {
   const p = photos.find((x) => x.subject === `major-${id}`);

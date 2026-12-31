@@ -1,7 +1,7 @@
 // Works out everything the private review page shows for one guide or job. The page then only draws it.
 // Drafts come here too, so any part can be missing.
 import { link } from '../../../../../schema/shared.ts';
-import { fingerprint } from '../../../../../scripts/fingerprint.ts';
+import { fingerprint, signed } from '../../../../../scripts/fingerprint.ts';
 import { app } from '../../app-words.ts';
 import { spotValue } from '../../major/spots.ts';
 import { current, placeOf, sourcesFor, plain, type Finding, type Place } from './match.ts';
@@ -233,7 +233,7 @@ export function reviewView(kind: 'guide' | 'job', id: string, r: Reader, folders
   const reads = !r.problems.includes(`data/${isGuide ? 'guides' : 'jobs'}/${id}.json`);
   if (!report) alert('warning', 'There’s no checker’s report yet.', 'Claude hasn’t checked these claims against their sources, so it isn’t ready to sign.');
   else if (reads && report.version !== now) alert('error', 'The text changed after the checker’s last report.', 'Some results below may be about older words. Ask for a recheck before you sign.');
-  if (written.signOff && ![written.signOff.version, written.typoFix?.version].includes(now)) alert('error', 'The text changed after it was signed.', 'It needs a new sign-off.');
+  if (written.signOff && !signed(written)) alert('error', 'The text changed after it was signed.', 'It needs a new sign-off.');
   const twin = isGuide && r.data(`jobs/${id}.json`) ? addressOf('job', id, folders) : undefined;
 
   const ready = isGuide ? written.status !== 'draft' : true;
@@ -241,8 +241,7 @@ export function reviewView(kind: 'guide' | 'job', id: string, r: Reader, folders
   const signature = written.signOff && `${written.signOff.name} signed it on ${dayOf(written.signOff.date)}.`;
   const usedBy = list(written.careers?.jobs).map(({ job: x }) => {
     const j = job(x);
-    const signed = j?.signOff && [j.signOff.version, j.typoFix?.version].includes(fingerprint(j));
-    return { name: j?.name ?? x, href: j && addressOf('job', x, folders), says: !j ? 'has no text yet' : signed ? 'signed' : j.signOff ? 'changed after it was signed' : 'waiting for a sign-off' };
+    return { name: j?.name ?? x, href: j && addressOf('job', x, folders), says: !j ? 'has no text yet' : signed(j) ? 'signed' : j.signOff ? 'changed after it was signed' : 'waiting for a sign-off' };
   });
   const yesNo = (v: any) => (v === true ? 'Yes' : v === false ? 'No' : 'Not answered');
   const photo = isGuide ? list(r.data('photos.json')).find((p) => p.subject === `major-${id}`) : undefined;

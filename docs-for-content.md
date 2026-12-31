@@ -32,6 +32,20 @@ A major's photo shows only once it has an `approved` date or its guide is publis
 - One broken file doesn't stop the others from opening. Its own page names it.
 - In this mode, a major's real page shows as under construction, even with a finished guide. The review page has the top of it, with the photo.
 
-**After the sign-off:** a guide's `signOff` has a `photo` code as well as its `version`. The code covers the photo, its crop center and the picture itself. If any of them changes, the build stops until Richard signs off again. A typo fix can't renew it. Get the code with `node scripts/check.ts --photo-fingerprint geology`, and add it only when he signs off. Leave `photo` out if the major has no photo of its own.
+**Signing a guide or job:** only Richard runs this. Claude never does, and the project's settings block it.
+
+```sh
+npm run sign-off -- job hydrologist "Richard"
+npm run sign-off -- guide geology "Richard"
+```
+
+- It saves the reviewer, the date and the approved version in the guide or job. If the major has its own photo, it saves the photo's code too. It also marks the guide published. A job has no published status.
+- Sign a guide's jobs first.
+- It tries the sign-off on a temporary copy of `data/`. If anything fails, it says `NOT SIGNED`, lists what to fix and changes nothing.
+- It refuses if the reviewer isn't in `data/reviewers.json`, the checker hasn't reported on the text as it is now, the guide is still a draft, one of its jobs isn't signed, its photo's picture is missing, or a content check fails.
+- One kind of problem in another file doesn't block it: a guide or job that changed after its own sign-off. Otherwise, two that changed in the same week could never be signed. It names them, and the build still stops until they're signed.
+- Only the file on this computer changes. Students see the guide after its pull request is merged.
+
+**After the sign-off:** if the text, the photo, its crop center or the picture itself changes, the build stops until Richard signs off again. Run the same command. A typo fix can renew the text's sign-off, but not the photo's.
 
 Get a picture's address from `virtual:photo-files`, by its Unsplash ID.
