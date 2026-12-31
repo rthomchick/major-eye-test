@@ -1,0 +1,28 @@
+{
+  "id": "geological-technician",
+  "version": "b0d35133657f",
+  "rounds": [
+    {
+      "round": 1,
+      "date": "2026-12-23",
+      "results": [
+        {
+          "where": "description a",
+          "claim": "Made-up line about the work.",
+          "source": "example-association",
+          "result": "supported",
+          "why": "Made-up reason. The page says the same thing.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "license a",
+          "claim": "Usually no license is needed. Rules vary by state.",
+          "source": "example-association",
+          "result": "couldnt-check",
+          "why": "Made-up reason. The page wouldn’t open.",
+          "sendTo": "reviewer"
+        }
+      ]
+    }
+  ]
+}

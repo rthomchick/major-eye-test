@@ -1,0 +1,68 @@
+---
+// The private review page: /dev/review lists every guide and job, and /dev/review/<id> opens one. "npm run review" starts it on the real
+// content, where it reads the files again on every visit. The sample site has it too, for the checks. The live site never does.
+import path from 'node:path';
+import { loadContent } from '../content.ts';
+import Page from '../layouts/Page.astro';
+import { majorView } from '../major/view.ts';
+import { addressOf, reader, reviewable, whatIs } from './review/read.ts';
+import ReviewPage from './review/ReviewPage.astro';
+import { reviewView, webAddress } from './review/view.ts';
+import './review/review.css';
+
+const root = path.resolve('../..');
+const folders = import.meta.env.SAMPLES ? { data: path.join(root, '.samples'), research: path.join(root, '.samples/research') } : { data: path.join(root, 'data'), research: path.join(root, 'research') };
+
+export function getStaticPaths() {
+  const base = path.resolve('../../.samples');
+  const samples = { data: base, research: path.join(base, 'research') };
+  const { guides, jobs } = reviewable(samples);
+  return [undefined, ...guides, ...jobs].map((id) => ({ params: { id } }));
+}
+
+const id = Astro.params.id;
+const found = id ? whatIs(id, folders) : undefined;
+const files = reader(folders, found?.id);
+const view = found && reviewView(found.kind, found.id, files, folders);
+
+let banner;
+if (view?.kind === 'guide') {
+  // Only the major's own facts. A draft can have mistakes that stop the major's page, and this page has to open so someone can see them.
+  const page = majorView(view.id, { ...(await loadContent()), guides: {} });
+  const picture = view.photo && files.picture(view.photo.id);
+  const { photographer, page: photoPage } = view.photo ?? {};
+  // The photo can still be waiting for this sign-off, so it isn't among the site's own files yet
+  const own = picture && { src: `data:image/webp;base64,${picture.toString('base64')}`, credit: photographer.name, creditHref: webAddress(photographer.profile), photoHref: webAddress(photoPage) };
+  const missing = own
+    ? undefined
+    : `${view.photo ? 'The photo is on the list, but its picture hasn’t been cropped yet.' : 'This guide has no photo of its own yet.'} Without one, students see the photo for its whole field, or no photo. That doesn’t hold up the guide.`;
+  banner = { name: view.name, lede: view.tagline ?? page.tagline, stats: page.stats, photo: own, missing };
+}
+const { guides, jobs } = reviewable(folders);
+const row = (kind: 'guide' | 'job', x: string) => {
+  const v = reviewView(kind, x, reader(folders, x), folders);
+  return { name: v.name, status: v.status, href: addressOf(kind, x, folders) };
+};
+const lists = view ? [] : [
+  { title: 'Guides', none: 'No guides have been started yet.', rows: guides.map((x) => row('guide', x)) },
+  { title: 'Jobs', none: 'No jobs have been written yet.', rows: jobs.map((x) => row('job', x)) },
+]; // prettier-ignore
+if (id && !view) Astro.response.status = 404;
+---
+
+{view ? <ReviewPage view={view} banner={banner} /> : (
+  <Page title="Review (private)" hidden>
+    <main class="ct-page review">
+      <header class="review-top">
+        <h1 class="ct-type-page-title">Review</h1>
+        <p>{id ? `There’s no guide or job called “${id}”. These are the ones to review.` : 'Pick a guide or a job. Review a guide’s jobs before the guide.'}</p>
+      </header>
+      {lists.map(({ title, none, rows }) => (
+        <section>
+          <h2 class="ct-type-section-title">{title}</h2>
+          {rows.length ? <ul class="review-list">{rows.map((r) => <li><a class="ct-link" href={r.href}>{r.name}</a> {r.status}</li>)}</ul> : <p>{none}</p>}
+        </section>
+      ))}
+    </main>
+  </Page>
+)}

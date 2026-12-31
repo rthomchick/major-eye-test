@@ -1,0 +1,68 @@
+/* Only for the private review page. It has to read well on a phone, on a computer and on paper. */
+/* The icons take their mark's color from what's behind them. Here, that's the page. */
+.review { padding-bottom: var(--space-64); --ct-icon-knockout: var(--surface-page); }
+.review-top { padding-top: var(--space-40); }
+.review-top h1 { margin: 0; overflow-wrap: break-word; }
+/* :where() keeps this weaker than Carotte's own rules, so the banner looks just as it does on the major's page */
+:where(.review) p { margin: var(--space-6) 0 0; max-width: 68ch; overflow-wrap: anywhere; }
+.review section { margin-top: var(--space-64); scroll-margin-top: var(--space-16); }
+.review h2 { margin: 0; padding-top: var(--space-16); border-top: 2px solid var(--rule-strong); }
+.review h3 { margin: var(--space-32) 0 0; }
+.review h4 { margin: 0; }
+.review .ct-msg { margin-top: var(--space-16); }
+.review .ct-link { display: inline-block; min-width: var(--tap-min); padding: var(--space-12) 0; margin: calc(-1 * var(--space-10)) 0; }
+/* These sit close to the text below, which would cover part of the link */
+.review-todo h4 .ct-link { margin-bottom: 0; }
+.review-soft { color: var(--text-muted); }
+.review-list, .review-contents { margin: var(--space-8) 0 0; padding: 0; list-style: none; }
+.review-list li { padding: var(--space-10) 0; }
+.review-contents { display: flex; flex-wrap: wrap; gap: var(--space-16) var(--space-24); }
+.review-contents li { padding: var(--space-6) 0; }
+.review-bullets, ul.review-words { margin: var(--space-8) 0 0; padding-left: var(--space-20); }
+.review-print { margin-top: var(--space-24); }
+
+/* The text on one side, and what backs it up on the other */
+.review-row { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: var(--space-12) var(--space-40); padding: var(--space-20) 0; border-bottom: 1px solid var(--rule-default); scroll-margin-top: var(--space-16); }
+.review-row:target { background: var(--surface-selected); }
+/* Both columns start on the same line */
+.review-row > div > p:first-child, .review-row > div > .review-words:first-child > :first-child { margin-top: 0; }
+.review-row > div > ul.review-words:first-child, .review-row > div > blockquote:first-child { margin-top: 0; }
+.review-proof:first-child > p:first-child { margin-top: calc(-1 * var(--space-4)); }
+.review-row--rest { grid-template-columns: minmax(0, 1fr) minmax(0, 2fr); }
+.review-proof + .review-proof { margin-top: var(--space-20); padding-top: var(--space-16); border-top: 1px solid var(--rule-quiet); }
+.review blockquote { margin: var(--space-10) 0 0; padding-left: var(--space-14); border-left: 4px solid var(--rule-control); overflow-wrap: anywhere; }
+.review-figure { font-weight: 700; }
+.review sup { line-height: 1; color: var(--text-muted); font-size: 1em; vertical-align: baseline; }
+.review-said { display: flex; gap: var(--space-8); margin-top: var(--space-10); }
+.review-said > svg { flex: none; margin-top: var(--space-10); color: var(--text-primary); }
+.review-said.is-wrong > svg { color: var(--feedback-error); }
+.review-todo { display: flex; gap: var(--space-12); padding: var(--space-16) 0; border-bottom: 1px solid var(--rule-default); }
+
+.review-scale { display: flex; flex-wrap: wrap; align-items: center; gap: var(--space-8); margin-top: var(--space-8); }
+.review-step { display: inline-grid; place-items: center; width: var(--space-32); height: var(--space-32); border: 1px solid var(--rule-control); border-radius: var(--radius-pill); color: var(--text-muted); }
+.review-step.is-on { background: var(--surface-inverse); border-color: var(--surface-inverse); color: var(--text-on-inverse); font-weight: 700; }
+
+/* A box to tick, and the source's address. Both are only of use on paper. */
+.review-box, .review-address { display: none; }
+
+@media (max-width: 799.98px) { .review-row { grid-template-columns: minmax(0, 1fr); } }
+
+@media print {
+  .review { padding: 0; font-size: 11.5pt; line-height: 1.4; }
+  .review-top { padding-top: 0; }
+  .review section { margin-top: var(--space-24); }
+  .review h3 { margin-top: var(--space-16); }
+  .review-list li { padding: var(--space-2) 0; }
+  .review-row--rest { grid-template-columns: minmax(0, 1fr) minmax(0, 2fr); }
+  .review-row { gap: var(--space-8) var(--space-24); padding: var(--space-10) 0; }
+  .review-row:not(.review-row--rest) { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); }
+  .review-todo { padding: var(--space-10) 0; }
+  .review h4 .ct-badge { font-size: 11pt; }
+  .review-proof:first-child > p:first-child { margin-top: 0; }
+  .review-row, .review-todo, .review-proof, .review-banner { break-inside: avoid; }
+  .review h2, .review h3, .review h4, .review h2 + p, .review h3 + p { break-after: avoid; }
+  .review .ct-link { padding: 0; margin: 0; min-width: 0; }
+  .review-address { display: block; color: var(--text-muted); overflow-wrap: anywhere; }
+  .review-box { display: inline-block; flex: none; width: var(--space-16); height: var(--space-16); margin: var(--space-4) var(--space-8) 0 0; border: 1px solid var(--rule-strong); }
+  .review-step.is-on { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+}

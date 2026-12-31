@@ -17,7 +17,8 @@ else
     for (const [mark, what] of [
       [/data-sample-content/, 'the “Sample content” bar'],
       [/example-association|example-interview|Example Reviewer|Example State University|madeupfiel|madeupjob/, 'made-up samples'],
-      [/["'`]\/dev\/(components|lenses|states)/, 'a private /dev page'],
+      [/["'`]\/dev\/(components|lenses|review|states)/, 'a private /dev page'],
+      [/class="[^"]*\breview-|There’s no checker’s report yet/, 'the private review page'],
       [/Temporary: scoring check/, 'the temporary stand-in for Test result'],
     ] as [RegExp, string][])
       if (mark.test(text)) stops.push(`${name}: has ${what}`);

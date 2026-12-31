@@ -1,0 +1,41 @@
+{
+  "id": "geology",
+  "date": "2026-12-23",
+  "facts": [
+    {
+      "id": "f1",
+      "question": "q1",
+      "field": "whatItsLike.overview",
+      "fact": "Made-up fact about first classes",
+      "source": "example-association",
+      "passage": "Made-up passage.",
+      "exactText": true,
+      "covers": "Made-up scope: programs across the country"
+    },
+    {
+      "id": "f2",
+      "question": "q2",
+      "field": "careers.whatAiChanges",
+      "fact": "Made-up fact about software",
+      "source": "example-survey",
+      "passage": "Made-up passage.",
+      "exactText": false,
+      "covers": "Made-up scope: graduates in one survey"
+    }
+  ],
+  "gaps": [
+    {
+      "question": "q3",
+      "field": "getReady.tips",
+      "required": false,
+      "tried": [
+        "Made-up page one",
+        "Made-up page two"
+      ],
+      "needs": "Made-up need: a free program with its own page"
+    }
+  ],
+  "flags": [
+    "Made-up flag. One source isn’t on the official list."
+  ]
+}

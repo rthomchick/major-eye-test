@@ -6,6 +6,7 @@ What changed in Major Eye Test, newest first.
 
 ### Added
 
+- A private review page for each guide and job, opened with `npm run review`. It puts what needs the reviewer first, then shows each claim beside its source, saved passage and the checker's result, every slider and interest score with its reason, the photo, and suggested quotes and videos. It prints, with each source's address. The live build stops if the page is in it.
 - The check script's report on one guide says when a problem in another file made it skip checks, and names the file. Before, the list just got shorter. A guide file that can't be read no longer shows as “no guide yet”.
 - Checks for long names and long words. All 290 majors' names stay inside the banner's text column at eight widths, from 320 to 1280px. A word as long as “recommendations” in a day in the life, a pathway step, a first-job step or the AI table never sticks out on small tablets and small laptops, and never makes the page scroll sideways with text at 200%.
 - Character limits for guides, jobs, quotes and slider labels, in `data/character-limits.json`, plus the fewest and most of each thing that repeats. The build stops if text is too long, or if a finished guide has too few or too many. A test breaks each limit once.

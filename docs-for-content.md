@@ -24,6 +24,14 @@ A major's photo shows only once it has an `approved` date or its guide is publis
 - `bannerPhoto(id, content)` is for a guide's banner. It falls back to the field's photo.
 - `ownPhoto(id, content)` is for Browse majors and My results. It's undefined if there's no approved photo, and then the card is plain.
 
+**Reviewing a guide or job:** run `npm run review`. It opens a private page on this computer, with every guide and job in `data/`. Pick one. What needs the reviewer comes first, then each claim beside its source, the saved passage and the checker's result.
+
+- The page reads the files again on every visit, so reload it after a change.
+- Someone without the project can review a PDF: press "Print or save as a PDF". It has each source's address, and boxes to tick.
+- Review a guide's jobs first. The page never signs or saves anything.
+- One broken file doesn't stop the others from opening. Its own page names it.
+- In this mode, a major's real page shows as under construction, even with a finished guide. The review page has the top of it, with the photo.
+
 **After the sign-off:** a guide's `signOff` has a `photo` code as well as its `version`. The code covers the photo, its crop center and the picture itself. If any of them changes, the build stops until Richard signs off again. A typo fix can't renew it. Get the code with `node scripts/check.ts --photo-fingerprint geology`, and add it only when he signs off. Leave `photo` out if the major has no photo of its own.
 
 Get a picture's address from `virtual:photo-files`, by its Unsplash ID.

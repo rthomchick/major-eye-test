@@ -145,6 +145,12 @@ Every state in `docs/state-checks.md` needs a private address, so a person and t
 
 State pages keep made-up tests in memory only, and exist only on the sample site. To see them, run `npm run dev` and open `/dev/states`.
 
+## The review page
+
+`/dev/review` is in `src/dev/review.astro` and `src/dev/review/`: `read.ts` reads the files, `match.ts` puts each checker's result with its claim, `view.ts` works out what to show, and `ReviewPage.astro` draws it. A result that could belong to two claims isn't guessed. It's listed on its own.
+
+The sample site has the page, for the checks. The real content has it only while `npm run review` runs, and `scripts/check-live-build.ts` stops a live build that has it.
+
 ## Tests
 
 | What | Where | Run it alone |

@@ -1,0 +1,16 @@
+{
+  "id": "hydrology",
+  "date": "2026-12-23",
+  "facts": [],
+  "gaps": [
+    {
+      "question": "q1",
+      "field": "getReady.howYouGetIn",
+      "required": true,
+      "tried": [
+        "Made-up page"
+      ],
+      "needs": "Made-up need: a college page that says how students get in"
+    }
+  ]
+}

@@ -8,6 +8,7 @@ import { listOf, startCase } from '../words.ts';
 import { sorted, type College } from './colleges.ts';
 import { amount, bannerGrowth, compared, ease, lastYear, money, monthOf, percent, signed, yearRange } from './figures.ts';
 import { placeOnMap } from './place-on-map.ts';
+import { spotValue } from './spots.ts';
 import { say } from './words.ts';
 
 /** Text with its source markers: a string is text, and a number is a marker */
@@ -93,27 +94,12 @@ export function majorView(id: string, c: Content) {
       .filter((part) => part !== '');
   const years = (sourceId: string): string => source(sourceId).dataYears.at(-1);
 
-  const jobPay = (amounts: { amount: number; moreThan?: true }, per: 'year' | 'hour') => {
-    const pay = money(amounts.amount, per);
-    const over = say('payOver', { pay });
-    return amounts.moreThan ? over.charAt(0).toLowerCase() + over.slice(1) : pay;
-  };
   /** A marked spot in written text: {hydrologist: median pay}, or {median pay} in a job's own text */
   function figure(spot: string, own?: string): string {
     const [name, job] = spot.split(': ').reverse();
-    const f = c.jobFigures[job ?? own ?? ''];
-    const values: Record<string, () => string> = {
-      'median pay': () => jobPay(f.pay.median, f.pay.per),
-      'low pay': () => jobPay(f.pay.low, f.pay.per),
-      'high pay': () => jobPay(f.pay.high, f.pay.per),
-      growth: () => signed(f.growth),
-      'growth in words': () => compared(f.growth, c.comparisons.allJobs.growth),
-      openings: () => f.openings.toLocaleString('en-US'),
-      'jobs today': () => f.jobsToday.toLocaleString('en-US'),
-      'AI rating': () => f.aiRating,
-    };
-    if (!f || !values[name]) throw new Error(`${id} has a spot with no figure: {${spot}}`);
-    return values[name]();
+    const value = spotValue(name, c.jobFigures[job ?? own ?? ''], c.comparisons);
+    if (value === undefined) throw new Error(`${id} has a spot with no figure: {${spot}}`);
+    return value;
   }
 
   // ---------- Banner ----------

@@ -1,0 +1,192 @@
+{
+  "id": "geology",
+  "version": "352f5f122744",
+  "rounds": [
+    {
+      "round": 1,
+      "date": "2026-12-23",
+      "results": [
+        {
+          "where": "tagline",
+          "claim": "Made-up tagline about reading Earth’s story in its rocks",
+          "source": "example-association",
+          "result": "supported",
+          "why": "Made-up reason. The page says the same thing.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "whatItsLike.overview a",
+          "claim": "Made-up overview. Geology students learn how rocks, water and time shape the land. You collect samples outdoors, test them in a lab and draw maps of what lies underground. Later classes let you choose a focus, such as volcanoes, groundwater or fossils.",
+          "source": "example-association",
+          "result": "supported",
+          "why": "Made-up reason. The page says the same thing.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "whatItsLike.firstYearCourses",
+          "claim": "General chemistry, Intro to geology, Calculus, Earth history",
+          "source": "example-university",
+          "result": "source-problem",
+          "why": "Made-up reason. The first page was two years old.",
+          "sendTo": "researcher"
+        },
+        {
+          "where": "whatItsLike.inCollege",
+          "claim": "Field trips, Rock labs, Map drawing, Small classes, Group projects",
+          "source": "example-university",
+          "result": "supported",
+          "why": "Made-up reason. The page says the same thing.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "whatItsLike.atWork",
+          "claim": "Field sites, Labs and offices, Computer models, Written reports",
+          "source": "example-association",
+          "result": "supported",
+          "why": "Made-up reason. The page says the same thing.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "whatItsLike.atWork",
+          "claim": "Field sites, Labs and offices, Computer models, Written reports",
+          "source": "example-survey",
+          "result": "supported",
+          "why": "Made-up reason. The page says the same thing.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "careers.jobs geoscientist a",
+          "claim": "Made-up line about this job. It’s the closest match to the major.",
+          "source": "example-survey",
+          "result": "supported",
+          "why": "Made-up reason. The page says the same thing.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "careers.whatAiChanges a",
+          "claim": "Made-up lines about AI. Software can sort samples and draft maps. People still choose where to look, and they check the results.",
+          "source": "example-survey",
+          "result": "couldnt-check",
+          "why": "Made-up reason. The page asked for a password.",
+          "sendTo": "reviewer"
+        },
+        {
+          "where": "careers.beforeFirstJob 2 a",
+          "claim": "Made-up advice. Look for lab, survey or park work.",
+          "source": "example-association",
+          "result": "supported",
+          "why": "Made-up reason. The page says the same thing.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "getReady.howYouGetIn a",
+          "claim": "Made-up answer. You usually apply to the college first, and choose geology later.",
+          "source": "example-university",
+          "result": "supported",
+          "why": "Made-up reason. The page says the same thing.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "getReady.whatToDo.communityCollege a",
+          "claim": "Made-up advice. Meet a transfer counselor early, and ask which science credits move with you.",
+          "source": "example-university",
+          "result": "supported",
+          "why": "Made-up reason. The page says the same thing.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "getReady.collegesLookFor.everyone 1",
+          "claim": "Made-up detail. Chemistry, physics or Earth science.",
+          "source": "example-university",
+          "result": "supported",
+          "why": "Made-up reason. The page says the same thing.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "getReady.collegesLookFor.everyone 2",
+          "claim": "Made-up detail. Algebra through precalculus.",
+          "source": "example-university",
+          "result": "writing-problem",
+          "why": "Made-up reason. Source says “may ask for”, guide says it’s needed.",
+          "sendTo": "drafter"
+        },
+        {
+          "where": "getReady.collegesLookFor.transfer 1",
+          "claim": "Made-up detail. Science classes with a lab.",
+          "source": "example-university",
+          "result": "supported",
+          "why": "Made-up reason. The page says the same thing.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "getReady.collegesLookFor.transfer 2",
+          "claim": "Made-up detail. Finished before you transfer.",
+          "source": "example-university",
+          "result": "supported",
+          "why": "Made-up reason. The page says the same thing.",
+          "sendTo": "nobody"
+        }
+      ],
+      "quotes": [
+        {
+          "words": "Made-up words about reading the land like a book.",
+          "link": "https://example.org/recording",
+          "result": "supported",
+          "why": "Made-up reason. The words match the recording."
+        },
+        {
+          "words": "Made-up words about patience.",
+          "link": "https://example.org/interview",
+          "result": "source-problem",
+          "why": "Made-up reason. The interview has different words."
+        }
+      ]
+    },
+    {
+      "round": 2,
+      "date": "2026-12-23",
+      "results": [
+        {
+          "where": "whatItsLike.firstYearCourses",
+          "claim": "General chemistry, Intro to geology, Calculus, Earth history",
+          "source": "example-university",
+          "result": "supported",
+          "why": "Made-up reason. The new page is from this year.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "getReady.collegesLookFor.everyone 2",
+          "claim": "Made-up detail. Algebra through precalculus.",
+          "source": "example-university",
+          "result": "writing-problem",
+          "why": "Made-up reason. Source still says “may ask for”.",
+          "sendTo": "drafter"
+        },
+        {
+          "where": "careers.whatAiChanges a",
+          "claim": "Made-up lines about AI. Software can sort samples and draft maps. People still choose where to look, and they check the results.",
+          "source": "example-survey",
+          "result": "couldnt-check",
+          "why": "Made-up reason. The page still asks for a password.",
+          "sendTo": "reviewer"
+        },
+        {
+          "where": "whatItsLike.sliders indoors-to-outdoors",
+          "claim": "Made-up reason.",
+          "source": "example-association",
+          "result": "writing-problem",
+          "why": "Made-up reason. The reason doesn’t say why it’s 4 and not 3.",
+          "sendTo": "drafter"
+        },
+        {
+          "where": "the last part",
+          "claim": "Made-up claim that isn’t in the guide",
+          "source": "example-agency",
+          "result": "writing-problem",
+          "why": "Made-up reason. The checker didn’t say clearly where this is.",
+          "sendTo": "drafter"
+        }
+      ]
+    }
+  ]
+}

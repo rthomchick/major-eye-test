@@ -7,6 +7,16 @@
     "version": "352f5f122744",
     "photo": "6b1bddc9b748"
   },
+  "reviewerNotes": [
+    {
+      "about": "Not checked by Claude",
+      "note": "Made-up note. The page for “What AI changes” wouldn’t open: https://example.org/survey. Open it before you sign."
+    },
+    {
+      "about": "Hours in the field",
+      "note": "Made-up note. The guide says that programs set their own number. The source says the exact figure, and the guide can’t show it."
+    }
+  ],
   "tagline": {
     "text": "Made-up tagline about reading Earth’s story in its rocks",
     "proof": [

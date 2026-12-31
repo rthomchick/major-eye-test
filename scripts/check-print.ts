@@ -157,6 +157,52 @@ async function longest(ids: string[], entry: string): Promise<string[]> {
   return picked.map((p) => p.id);
 }
 
+/** The private review page, which a reviewer may read only on paper: everything prints, with each source's address, at 11 point or bigger */
+const checkReview = (ids: string[], entry: string) =>
+  withSite(async (site, browser) => {
+    await each(ids.flatMap((id) => (['Letter', 'A4'] as const).map((paper) => ({ id, paper }))), TABS, async ({ id, paper }) => {
+      const where = `/dev/review/${id} on ${paper}`;
+      const context = await browser.newContext({ viewport: { width: 1280, height: 800 }, reducedMotion: 'reduce', colorScheme: 'dark' });
+      try {
+        const tab = await context.newPage();
+        await tab.goto(`${site}/dev/review/${id}`, { waitUntil: 'networkidle' });
+        await tab.evaluate(() => document.fonts.ready.then(() => undefined));
+        // Read on screen, so anything that paper leaves out counts as missing
+        const parts = await tab.evaluate(() => [...document.querySelectorAll<HTMLElement>('.review-row > *, .review-todo, h2, h3')].map((e) => e.innerText).filter((t) => t.trim()));
+        await tab.emulateMedia({ media: 'print' });
+        const page = await tab.evaluate(() => {
+          const small: string[] = [];
+          const walk = document.createTreeWalker(document.querySelector('main')!, NodeFilter.SHOW_TEXT);
+          while (walk.nextNode()) {
+            const e = walk.currentNode.parentElement!;
+            const size = (parseFloat(getComputedStyle(e).fontSize) * 72) / 96;
+            // The banner is Carotte's, as the major's page prints it
+            if (walk.currentNode.textContent!.trim() && e.getClientRects().length && !e.closest('.ct-banner, script, style') && size < 10.99) small.push(`“${e.textContent!.trim().slice(0, 40)}” is ${size.toFixed(1)} point`);
+          }
+          const links = [...document.querySelectorAll<HTMLAnchorElement>('.review-proof a, #first .review-todo p a')];
+          return {
+            small,
+            silent: links.filter((a) => !a.parentElement!.innerText.includes(a.href.replace(/^https?:\/\/(www\.)?/, '').replace(/\/$/, ''))).map((a) => a.innerText),
+            links: links.length,
+          };
+        });
+        const pdf = await tab.pdf({ format: paper, margin: { top: '0.4in', right: '0.4in', bottom: '0.4in', left: '0.4in' } });
+        if (save) fs.writeFileSync(path.join(save, `review-${id}-${paper}.pdf`), pdf);
+        const sheets = readPdf(pdf);
+        const printed = sheets.map((s) => s.text).join('');
+        const lost = parts.filter((t) => t.split('\n').some((line) => !printed.includes(bare(line))));
+        if (!page.links) stops.push(`${where}: The page has no sources, so this proves nothing`);
+        lost.forEach((t) => stops.push(`${where}: Everything prints. This is missing, all or part: “${t.slice(0, 60)}”`));
+        page.small.forEach((t) => stops.push(`${where}: Printed text is 11 point or bigger. ${t}`));
+        page.silent.forEach((t) => stops.push(`${where}: Each source prints with its address. “${t}” doesn’t`));
+        seen.push(`${where}: ${parts.length} parts and ${page.links} addresses, on ${sheets.length} pages`);
+      } catch (e) {
+        stops.push(`${where}: ${(e as Error).message.split('\n')[0]}`);
+      }
+      await context.close();
+    });
+  }, [], entry);
+
 const J = (file: string) => JSON.parse(fs.readFileSync(file, 'utf8'));
 const guidesIn = (folder: string): string[] => {
   const guides = path.join(folder, 'guides');
@@ -190,6 +236,7 @@ const madeUp: Job[] = ([['one-page', 1], ['two-pages', 2], ['three-pages', 3]] a
 await checkAll([...samples, ...madeUp], 'apps/web/dist-samples/server/entry.mjs');
 // Samples under construction too: they have sources, and the map of related majors
 await checkWhole('fixtures', guidesIn('fixtures').map((f) => f.slice(0, -5)), COMPUTERS, 'apps/web/dist-samples/server/entry.mjs');
+await checkReview(['geology', 'hydrology', 'geological-technician'], 'apps/web/dist-samples/server/entry.mjs');
 const real = finished('data');
 if (real.length) {
   await checkAll(real, 'apps/web/dist/server/entry.mjs');

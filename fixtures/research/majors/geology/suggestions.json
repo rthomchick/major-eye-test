@@ -1,0 +1,43 @@
+{
+  "photo": {
+    "page": "https://unsplash.com/photos/made-up-U8Zq6oXjAr0",
+    "id": "U8Zq6oXjAr0",
+    "photographer": "Valentin Lacoste",
+    "profile": "https://unsplash.com/@made-up",
+    "cropCenter": {
+      "x": 50,
+      "y": 40
+    },
+    "why": "Made-up reason. The layers read well when cropped."
+  },
+  "quotes": [
+    {
+      "words": "Made-up words about reading the land like a book.",
+      "name": "Example Person",
+      "whoTheyAre": "geologist",
+      "said": "2004",
+      "setup": "in a talk for students in 2004",
+      "link": "https://example.org/recording",
+      "passage": "Made-up passage.",
+      "why": "Made-up reason. It says what the work feels like."
+    },
+    {
+      "words": "Made-up words about patience.",
+      "name": "Example Person",
+      "whoTheyAre": "geologist",
+      "said": "1985",
+      "setup": "in an interview in 1985",
+      "link": "https://example.org/interview",
+      "passage": "Made-up passage.",
+      "why": "Made-up reason. It’s short."
+    }
+  ],
+  "videos": [
+    {
+      "link": "https://example.org/video/geology",
+      "title": "Made-up video about a day in the field",
+      "madeBy": "Example Films",
+      "why": "Made-up reason. I couldn’t tell whether it has captions."
+    }
+  ]
+}
