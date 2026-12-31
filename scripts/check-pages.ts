@@ -21,7 +21,7 @@ const RULES = {
   opens: 'Every page opens without errors',
   sideways: 'No sideways scrolling from 320px to 1366px wide',
   text: 'No text under 14px, except the lens description at 13px',
-  tap: 'Tap targets of at least 44 by 44px, except links inside a sentence or in the Sources list. A source marker right beside another can be 30px wide',
+  tap: 'Tap targets of at least 44 by 44px, except links inside a sentence or in the Sources list. A source marker right beside another can be 30px wide, and one with another on the next line can be 24 by 24px',
 };
 type Rule = keyof typeof RULES;
 type Found = { rule: Rule; classes: string[]; what: string; size: string };
@@ -89,7 +89,7 @@ function measure() {
     return !!box && box.left <= 0 && box.top <= 0 && box.right >= clientWidth && box.bottom >= clientHeight;
   };
   // Source markers, such as [5]. A marker's own box has no height, so it's measured from its number. Two with no words between them, on the
-  // same line, share the space, so each can be as narrow as 30px.
+  // same line, share the space, so each can be as narrow as 30px. Two on neighboring lines share it too, so each can be as small as 24 by 24px.
   const markers = [...document.querySelectorAll('.ct-cite a')].filter((e) => shown(e.querySelector('span')!));
   const rightBeside = (a: Element, b?: Element) => {
     if (!b) return false;
@@ -98,6 +98,11 @@ function measure() {
     between.setStartAfter(a);
     between.setEndBefore(b);
     return !between.toString().trim() && Math.abs(one.top + one.height / 2 - two.top - two.height / 2) < 4 && two.left - one.right < 44;
+  };
+  const nextLine = (a: Element, b: Element) => {
+    const [one, two] = [a, b].map((e) => e.querySelector('span')!.getBoundingClientRect());
+    const [across, down] = [one.left + one.width / 2 - two.left - two.width / 2, one.top + one.height / 2 - two.top - two.height / 2].map(Math.abs);
+    return down >= 4 && down < 44 && across < 44;
   };
   const openSheet = [...document.querySelectorAll('[aria-modal=true]')].filter(covers).at(-1);
   for (const e of document.querySelectorAll<HTMLElement>(TARGETS)) {
@@ -132,7 +137,8 @@ function measure() {
       return total;
     };
     const at = markers.indexOf(e);
-    const wide = marker && ((at > 0 && rightBeside(markers[at - 1], e)) || rightBeside(e, markers[at + 1])) ? 30 : 44;
+    const stacked = marker && markers.some((other) => other !== e && nextLine(e, other));
+    const wide = stacked ? 24 : marker && ((at > 0 && rightBeside(markers[at - 1], e)) || rightBeside(e, markers[at + 1])) ? 30 : 44;
     const boxes = [...own.getClientRects(), own.getBoundingClientRect()];
     let best = [0, 0];
     for (const b of boxes) {
@@ -143,7 +149,7 @@ function measure() {
       if (Math.min(...size) > Math.min(...best)) best = size;
       if (Math.min(...best) >= 43.5) break;
     }
-    if (best[0] < wide - 0.5 || best[1] < 43.5) {
+    if (best[0] < wide - 0.5 || best[1] < (stacked ? 24 : 44) - 0.5) {
       const full = own.getBoundingClientRect();
       const [w, h] = [full.width, full.height].map((whole, i) => (best[i] >= 43.5 ? Math.max(best[i], whole) : best[i]));
       found.push({ rule: 'tap', classes: classes(e), what: `“${words(e.getAttribute('aria-label') || e.textContent) || e.tagName.toLowerCase()}”`, size: `${Math.round(w)} × ${Math.round(h)}px` });
