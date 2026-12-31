@@ -449,19 +449,48 @@ if (!stops.length) {
     if (src[q.proof.source] && src[q.proof.source].kind !== 'original')
       stop(`quotes.json ${q.id}`, 'its source isn’t marked as an original');
   });
-  // character limits: tightest decided one per field
-  const cap: any = {};
-  limits
-    .filter((l) => l.status === 'decided' && l.limit !== 'none')
-    .forEach((l) => {
-      cap[l.field] = Math.min(cap[l.field] ?? Infinity, l.limit);
-    });
-  const fits = (w: string, f: string, v: string) => {
-    const n = [...v.replace(/\[[a-z]\]/g, '')].length;
-    if (cap[f] && n > cap[f]) stop(w, `${f.split('.')[1]} is ${n} characters; the limit is ${cap[f]}`);
+  // character limits. A row names its field by its place in the file, such as guide.whoItFits.loveIt, and * stands for any name.
+  const rows = limits.filter((l) => l.status === 'decided');
+  const found = (o: any, steps: string[], at: string): [string, any][] => {
+    if (Array.isArray(o) && steps.length) return o.flatMap((x, i) => found(x, steps, `${at}.${i + 1}`));
+    if (o === undefined || o === null) return [];
+    if (!steps.length) return [[at, o]];
+    if (typeof o !== 'object') return [];
+    const [k, ...rest] = steps;
+    return (k === '*' ? Object.keys(o) : [k]).flatMap((x) => found(o[x], rest, at ? `${at}.${x}` : x));
   };
-  majors.forEach((m) => ['testDescription', 'longerDescription'].forEach((k) => fits(`majors.json ${m.id}`, 'major.' + k, m[k])));
-  quotes.forEach((q) => fits(`quotes.json ${q.id}`, 'quote.words', q.words));
+  // Source markers don't count, and neither does the "Made-up answer." that marks a sample. data/ can't have one.
+  const letters = (v: string) => [...v.replace(/\[[a-z]\]/g, '').replace(/^Made-up [a-z -]+\. /, '')].length;
+  // The schema stops these when there are too few or too many
+  const COUNTED = ['guide.whatItsLike.sliders', 'guide.careers.jobs', 'guide.careers.beforeFirstJob'];
+  // Text over a limit always stops the build. Too few of something is a gap, so a draft can go on.
+  const fits = (kind: string, w: string, o: any, few: (m: string) => void = (m) => stop(w, m)) => {
+    const over = new Map<string, [number, number]>();
+    for (const l of rows.filter((x) => x.field.startsWith(kind + '.')))
+      for (const [at, v] of found(o, l.field.split('.').slice(1), '')) {
+        if (l.limit !== 'none')
+          (Array.isArray(v) ? v.map((x, i) => [`${at}.${i + 1}`, x]) : [[at, typeof v === 'object' ? v.text : v]]).forEach(([x, t]: any) => {
+            // The tightest limit wins when a field shows in several places
+            if (typeof t === 'string' && letters(t) > l.limit) over.set(x, [letters(t), Math.min(l.limit, over.get(x)?.[1] ?? Infinity)]);
+          });
+        if (!Array.isArray(v) || COUNTED.includes(l.field)) continue;
+        // Each route shows its own tips
+        const lists: [string, any[]][] =
+          l.field === 'guide.getReady.tips'
+            ? ['high-school', 'community-college'].map((r) => [`${at} for ${r}`, v.filter((t: any) => t.for === r || t.for === 'both')])
+            : [[at, v]];
+        for (const [x, { length }] of lists) {
+          if (l.most && length > l.most) stop(w, `${x} has ${length}; the most is ${l.most}`);
+          // None at all is already a gap
+          if (l.fewest && length && length < l.fewest) few(`${x} has ${length}; the fewest is ${l.fewest}`);
+        }
+      }
+    over.forEach(([n, most], at) => stop(w, `${at} is ${n} characters; the limit is ${most}`));
+  };
+  majors.forEach((m) => fits('major', `majors.json ${m.id}`, m));
+  quotes.forEach((q) => fits('quote', `quotes.json ${q.id}`, q));
+  pairs.forEach((p) => fits('sliderPair', `slider-pairs.json ${p.id}`, p));
+  Object.entries<any>(jobs).forEach(([n, j]) => fits('job', `jobs/${n}.json`, j));
   // wording
   const allNames = [...majors.flatMap((m) => [m.name, m.nameInSentence]), ...fields.map((f) => f.name)].filter(Boolean);
   const always: [string, RegExp][] = [
@@ -558,6 +587,9 @@ if (!stops.length) {
     if (!need(w, 'a major called', mj[n], n)) continue;
     const m = mj[n],
       js = (g.careers?.jobs ?? []).map((x: any) => x.job);
+    // The samples show a guide with very little in it too, so only real guides need the fewest
+    const sample = JSON.stringify(g).includes('Made-up '); // check-copies.ts refuses this in data/
+    fits('guide', w, g, (x) => sample || gap.push(x));
     strings(g, (v) => wording(w, v, true));
     (g.relatedMajors ?? []).forEach((r: any) => wording(w, r.reason ?? '', true));
     strings(g, (v) =>

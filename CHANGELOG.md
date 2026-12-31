@@ -6,6 +6,7 @@ What changed in Major Eye Test, newest first.
 
 ### Added
 
+- Character limits for guides, jobs, quotes and slider labels, in `data/character-limits.json`, plus the fewest and most of each thing that repeats. The build stops if text is too long, or if a finished guide has too few or too many. A test breaks each limit once.
 - Checks for the faults found in stage 5: labels in a major's banner and the AI table stay inside their boxes, the test's buttons clear the feedback bar on three short phones, with room for phones that draw letters wider, the longest names fit the lenses on small tablets, interest code names don't touch at 320px, feedback errors start with the × icon, the arrows on Recent picks and Test history show from 601px, and screen readers get the right words for a toss-up and a guide card.
 - The behavior checks can run in another browser: `BROWSER=webkit node scripts/check-behavior.ts` uses the engine behind Safari.
 - Checks for the last four stage 5 faults in Carotte: every press of Tab in the feedback sheet is one step, in order; the AI table's three headings show at ten widths, and both markers go to their sources; the “5 in a row” badge never touches the ring on the smallest tablets; and with JavaScript off, How it works and a guide show no buttons that do nothing. The source markers are the one exception, until Carotte changes them.
