@@ -8,7 +8,7 @@ What changed in Major Eye Test, newest first.
 
 - Checks for the faults found in stage 5: labels in a major's banner and the AI table stay inside their boxes, the test's buttons clear the feedback bar on three short phones, with room for phones that draw letters wider, the longest names fit the lenses on small tablets, interest code names don't touch at 320px, feedback errors start with the × icon, the arrows on Recent picks and Test history show from 601px, and screen readers get the right words for a toss-up and a guide card.
 - The behavior checks can run in another browser: `BROWSER=webkit node scripts/check-behavior.ts` uses the engine behind Safari.
-- Checks for the last four stage 5 faults in Carotte: every press of Tab in the feedback sheet is one step, in order; the AI table's three headings show at four widths, and both markers go to their sources; the “5 in a row” badge never touches the ring on the smallest tablets; and with JavaScript off, How it works and a guide show no buttons that do nothing. The source markers are the one exception, until Carotte changes them.
+- Checks for the last four stage 5 faults in Carotte: every press of Tab in the feedback sheet is one step, in order; the AI table's three headings show at ten widths, and both markers go to their sources; the “5 in a row” badge never touches the ring on the smallest tablets; and with JavaScript off, How it works and a guide show no buttons that do nothing. The source markers are the one exception, until Carotte changes them.
 - One workspace for the website (`apps/web`) and the Carotte design system (`packages/carotte`), with every package locked to an exact version.
 - The website's shell: Astro 7 with its Node server, React 18, Carotte's styles, and fonts served from the site itself.
 - The device's theme: high contrast first, then dark, otherwise light. It's set before the page appears.
@@ -108,7 +108,7 @@ What changed in Major Eye Test, newest first.
 
 ### Fixed
 
-- In Safari, the Tab key no longer leaves the open feedback sheet. (Carotte)
+- In Safari, the Tab key no longer leaves the open feedback sheet. In every browser, Tab still skips what's locked while a note sends, keeps its place after an answer is cleared, selects the tester code and shows its outline. (Carotte)
 - On phones and small laptops, the AI table keeps its third heading, “How much AI can do”, on its own line with its source marker. (Carotte)
 - On the smallest tablets, the “5 in a row” badge clears the edge of the lens, also while it moves. (Carotte)
 - With JavaScript off, the FAQ questions and the Sources list have plain headings, not buttons that do nothing. (Carotte)
