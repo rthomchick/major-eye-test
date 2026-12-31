@@ -1,7 +1,7 @@
 // The Major page
 import type { Page } from 'playwright';
 import { testRules } from '../../apps/web/src/test-rules/index.ts';
-import { DESKTOP, J, PHONE, app, check, fitsLargeText, frames, history, loadsQuietly, must, text, wordsOf, wordsPast, worksByKeyboard } from './kit.ts';
+import { DESKTOP, J, PHONE, app, check, fitsLargeText, frames, history, loadsQuietly, must, readsWithScriptsOff, text, wordsOf, wordsPast, worksByKeyboard } from './kit.ts';
 
 const say = wordsOf('major');
 const majors = J('.samples/majors.json');
@@ -125,20 +125,45 @@ for (const page of ['/majors/geology', '/majors/italian'])
       must(!out.length, `At ${width}px wide, ${out[0]} is past the table’s edge`);
     }
   });
-check('AI table: the job growth heading has its own source marker at every size, and it goes to that source', '/majors/geology', async (tab) => {
-  const head = tab.locator('.ct-aitable__head > *').filter({ hasText: /growth/i });
-  // The first job's growth figure, under Common career paths, has the same source
-  const want = await tab.locator('.ct-paths__panel').first().evaluate((e, words) => [...e.querySelectorAll('*')].find((x) => x.children.length === 0 && x.textContent === words)!.parentElement!.querySelector('.ct-cite')!.textContent, say('growth'));
-  for (const width of [390, 700, 960, 1280]) {
+check('AI table: its three headings show at every size, and both source markers go to their own source', '/majors/geology', async (tab) => {
+  const heads = tab.locator('.ct-aitable__head > *');
+  // The first job's facts, under Common career paths, have the same two sources
+  const factSource = (words: string) => tab.locator('.ct-paths__panel').first().evaluate((e, words) => [...e.querySelectorAll('*')].find((x) => x.children.length === 0 && x.textContent === words)!.parentElement!.querySelector('.ct-cite')!.textContent!.match(/\d+/)![0], words);
+  const [growth, ai] = [await factSource(say('growth')), await factSource(app('ai.exposure'))];
+  must(growth !== ai, 'Both have the same source, so this proves nothing');
+  await tab.evaluate(() => document.fonts.ready.then(() => undefined));
+  for (const width of [390, 600, 601, 700, 860, 861, 960, 1040, 1041, 1280]) {
     await tab.setViewportSize({ width, height: 800 });
     await frames(tab);
-    const marks = await head.locator('.ct-cite').locator('visible=true').allInnerTexts();
-    must(marks.join() === want, `At ${width}px wide, the heading’s markers are “${marks.join()}”, not “${want}”`);
+    const shown = await heads.evaluateAll((all) => all.map((e) => {
+      const own = document.createRange();
+      own.selectNodeContents(e);
+      const table = e.closest('.ct-aitable')!.getBoundingClientRect();
+      const words = own.getBoundingClientRect(); // the words themselves, because a heading's box can be wider
+      return { says: (e as HTMLElement).innerText.replace(/\s*\[\d+\]\s*/, '').trim(), shows: words.width > 0 && words.height > 0 && e.checkVisibility({ visibilityProperty: true }), inside: words.left >= table.left && words.right <= table.right && words.top >= table.top && words.bottom <= table.bottom, box: [words.left, words.top, words.right, words.bottom] };
+    }));
+    const says = shown.filter((h) => h.shows).map((h) => h.says);
+    must(says.length === 3 && says[0] === app('ai.career') && /^Job growth by \d{4}$/.test(says[1]) && says[2] === app('ai.exposure'), `At ${width}px wide, the headings that show are “${says.join('”, “')}”`);
+    must(shown.every((h) => h.inside), `At ${width}px wide, “${shown.find((h) => !h.inside)?.says}” goes past the table’s edge`);
+    for (const [i, a] of shown.entries()) for (const b of shown.slice(i + 1)) must(a.box[2] <= b.box[0] || b.box[2] <= a.box[0] || a.box[3] <= b.box[1] + 1 || b.box[3] <= a.box[1] + 1, `At ${width}px wide, “${a.says}” and “${b.says}” overlap`);
+    // On phones and small laptops, “How much AI can do” has a line of its own under the other two. Anywhere else, all three share one. (docs/spec.md)
+    const [career, , exposure] = shown.map((h) => h.box);
+    const ownLine = width <= 600 || (width >= 861 && width <= 1040);
+    must(ownLine ? exposure[1] >= career[3] - 1 && Math.abs(exposure[0] - career[0]) < 1 : exposure[1] < career[3], `At ${width}px wide, “${says[2]}” ${ownLine ? 'isn’t on a line of its own' : 'isn’t beside the others'}`);
+    const firstJob = await tab.locator('.ct-aitable li').first().evaluate((e) => e.getBoundingClientRect().top);
+    must(shown.every((h) => h.box[3] <= firstJob), `At ${width}px wide, a heading runs into the first job`);
+    for (const [i, number] of [[1, growth], [2, ai]] as const) {
+      const marks = await heads.nth(i).locator('.ct-cite').locator('visible=true').allInnerTexts();
+      must(marks.join() === `[${number}]`, `At ${width}px wide, “${says[i]}” has the markers “${marks.join()}”, not “[${number}]”`);
+      await heads.nth(i).locator('.ct-cite button').focus(); // as in “Source markers” above
+      await tab.keyboard.press('Enter');
+      await tab.waitForFunction((n) => {
+        const box = document.getElementById(`source-${n}`)?.getBoundingClientRect();
+        return box && box.height > 0 && box.top > 100 && box.bottom < innerHeight - 64 && document.activeElement?.closest(`#source-${n}`);
+      }, number, { timeout: 4000 }).catch(() => must(false, `At ${width}px wide, the marker on “${says[i]}” doesn’t go to source ${number}`));
+    }
   }
-  await head.locator('.ct-cite button').focus(); // as in “Source markers” above
-  await tab.keyboard.press('Enter');
-  await tab.waitForFunction((id) => document.activeElement?.closest('li')?.id === id || document.getElementById(id)?.matches(':target, :focus, :focus-within'), `source-${want!.match(/\d+/)![0]}`, { timeout: 3000 }).catch(() => must(false, 'The marker doesn’t go to its source'));
-});
+}); // prettier-ignore
 
 // ---------- Where to apply ----------
 const names = (tab: Page) => tab.locator('.ct-schools__name').allInnerTexts();
@@ -306,3 +331,4 @@ check('JavaScript off: everything that can be read shows, and the rest hides', '
   const { link, title } = guide.whatItsLike.video;
   must((await tab.getByRole('link', { name: title }).getAttribute('href', { timeout: 2000 }).catch(() => '')) === link, 'The video’s title isn’t a link to it');
 }, { javaScriptEnabled: false }); // prettier-ignore
+readsWithScriptsOff('/majors/geology', J('fixtures/guides/geology.json').getReady.tips.map((t: any) => ({ question: t.question, answer: [t.answer] })), true);

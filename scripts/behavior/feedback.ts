@@ -53,15 +53,99 @@ check('Feedback, open: focus moves into the sheet, stays there, and comes back t
   must((await give(tab).getAttribute('aria-expanded')) === 'true', 'Give feedback doesn’t say it’s open');
   must(await sheet(tab).evaluate((s) => s.contains(document.activeElement)), 'Focus isn’t in the sheet');
   must(await sendIt(tab).isDisabled(), 'Send feedback is on with nothing answered');
-  for (const key of new Set([TAB, `Shift+${TAB}`, 'Tab', 'Shift+Tab'])) // in Safari, a plain Tab skips links and most buttons, and still has to stay in
+  // In Safari, a plain Tab skips links and most buttons, and used to go past the last one and out. Now every press is one step, in order, and the end joins the start.
+  const wrong: string[] = [];
+  for (const key of ['Tab', 'Shift+Tab', 'Alt+Tab', 'Shift+Alt+Tab']) {
+    const all = await sheet(tab).evaluate((s) => {
+      const stops = [...s.querySelectorAll<HTMLElement>('a[href], button, input, select, textarea, [tabindex]')].filter((e) => e.tabIndex >= 0 && !(e as HTMLButtonElement).disabled && e.getClientRects().length);
+      stops.forEach((e, i) => (e.dataset.stop = String(i)));
+      s.focus();
+      return stops.length;
+    });
+    must(all > 8, `The sheet has ${all} places to stop, so this proves nothing`);
+    const stops: (number | undefined)[] = [];
     for (let i = 0; i < 25; i++) {
       await tab.keyboard.press(key);
-      must(await sheet(tab).evaluate((s) => s.contains(document.activeElement)), `${key} left the sheet`);
+      stops.push(await sheet(tab).evaluate((s) => (s.contains(document.activeElement) ? Number((document.activeElement as HTMLElement).dataset.stop ?? NaN) : undefined)));
     }
+    const out = stops.filter((n) => n === undefined).length;
+    const back = key.includes('Shift');
+    const want = stops.map((_, i) => (back ? (all * 25 - 1 - i) % all : i % all));
+    if (out) wrong.push(`${key} left the sheet on press ${stops.indexOf(undefined) + 1}, and ${out} of 25 presses were outside it`);
+    else if (stops.join() !== want.join()) wrong.push(`${key} stops at ${stops.join(' ')}, not ${want.join(' ')}`);
+  }
+  must(!wrong.length, wrong.join('. '));
   await tab.keyboard.press('Escape');
   await gone(tab);
   must(await give(tab).evaluate((b) => b === document.activeElement), 'Focus didn’t come back');
 });
+// The sheet moves the focus itself, so it has to do what the browser's own Tab did
+/** Where the focus is: “question 3”, or the words on the button, link or box */
+const focusOn = (tab: Page) =>
+  tab.evaluate(() => {
+    const e = document.activeElement as HTMLElement;
+    const all = [...document.querySelectorAll('[role=dialog] [role=radiogroup]')];
+    const at = all.findIndex((g) => g.contains(e));
+    return at < 0 ? (e.getAttribute('aria-label') || e.innerText || e.tagName).trim().split('\n')[0].slice(0, 40) : `question ${at + 1}`;
+  });
+for (const key of ['Tab', 'Shift+Tab'])
+  check(`Feedback, sending: ${key} still goes round everything that isn’t locked`, '/', async (tab) => {
+    let go = () => {};
+    const held = new Promise<void>((r) => (go = r));
+    await tab.route('**/api/feedback', async (r) => {
+      await held;
+      await r.abort();
+    });
+    await give(tab).click();
+    await box(tab).fill('Hi');
+    await code(tab).press('Enter');
+    const around = [app('feedback.sending'), app('feedback.close'), app('feedback.questions'), app('feedback.dataLink'), app('feedback.cancel')];
+    must((await focusOn(tab)) === around[0], `It isn’t sending. Focus is on ${await focusOn(tab)}`);
+    const seen: string[] = [];
+    for (let i = 0; i < 10; i++) {
+      await tab.keyboard.press(key);
+      seen.push(await focusOn(tab));
+    }
+    go();
+    const want = seen.map((_, i) => around[key === 'Tab' ? (i + 1) % 5 : (9 - i) % 5]);
+    must(seen.join('|') === want.join('|'), `It goes to ${seen.join(', ')}`);
+  });
+for (const [key, want] of [['Tab', 'question 3'], ['Shift+Tab', 'question 2']] as const)
+  check(`Feedback, an answer cleared: ${key} carries on from there`, '/', async (tab) => {
+    await give(tab).click();
+    const last = group(tab, 'newMajor').getByRole('radio').last(); // the first one is a stop of its own, so it proves nothing
+    await last.click();
+    must((await picked(tab)) === 1, 'It didn’t pick');
+    await last.click();
+    must((await picked(tab)) === 0, 'It didn’t clear');
+    await tab.keyboard.press(key);
+    must((await focusOn(tab)) === want, `It goes to ${await focusOn(tab)}, not ${want}`);
+  });
+check('Feedback, a filled-in tester code: Tab selects it, so typing replaces it', '/?t=T07', async (tab) => {
+  await give(tab).click();
+  must((await code(tab).inputValue()) === 'T07', 'The code isn’t filled in');
+  await box(tab).click();
+  await tab.keyboard.press('Tab');
+  await tab.keyboard.type('X');
+  must((await code(tab).inputValue()) === 'X', `The box says ${await code(tab).inputValue()}`);
+});
+for (const key of ['Tab', 'Alt+Tab'])
+  check(`Feedback, opened with the mouse: every stop with ${key} has an outline`, '/', async (tab) => {
+    await give(tab).click();
+    const bare = new Set<string>();
+    const seen = new Set<string>();
+    for (let i = 0; i < 12; i++) {
+      await tab.keyboard.press(key);
+      seen.add(await focusOn(tab));
+      const ring = await tab.evaluate(() => {
+        const style = getComputedStyle(document.activeElement!);
+        return (style.outlineStyle !== 'none' && parseFloat(style.outlineWidth) > 0) || style.boxShadow !== 'none';
+      });
+      if (!ring) bare.add(await focusOn(tab));
+    }
+    must(seen.size === 12, `It stops at ${seen.size} places, not 12: ${[...seen].join(', ')}`);
+    must(!bare.size, `${bare.size} have none: ${[...bare].slice(0, 4).join(', ')}`);
+  });
 check('Feedback, open: it’s over the page and its header, and the questions are numbered 1 to 7', '/majors/geology', async (tab) => {
   await give(tab).click();
   await scrollTo(tab, 0); // the browser tool can scroll the page before it presses

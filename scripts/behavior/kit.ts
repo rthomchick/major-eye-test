@@ -157,3 +157,72 @@ export const fitsLargeText = (page: string) => {
       must(!cut, `“${cut}” runs off the side`);
     }, { viewport, deviceScaleFactor: 2 }); // prettier-ignore
 };
+
+/** With JavaScript off, a button can't do anything. This page shows none, all its questions and sources can be read, and its headings keep their levels. */
+export const readsWithScriptsOff = (page: string, questions: { question: string; answer: string[] }[], sources = false) => {
+  // Runs in the page. A heading's words are only the ones that show. The map of related majors needs JavaScript, so its headings don't count.
+  const headings = () => [...document.querySelectorAll<HTMLElement>('h1, h2, h3, h4, h5, h6')].filter((h) => !h.closest('.ct-mmap') && h.innerText.trim() && h.checkVisibility({ visibilityProperty: true })).map((h) => ({ level: Number(h.tagName[1]), words: h.innerText.trim().replace(/\s+/g, ' ') }));
+  for (const [screen, viewport] of [['desktop', DESKTOP], ['phone', PHONE]] as const)
+    check(`JavaScript off, ${screen}, ${page}: no button shows that does nothing, all ${questions.length} answers${sources ? ' and every source' : ''} can be read, and the headings keep their levels`, page, async (tab, { site }) => {
+      const dead = await tab.evaluate(() =>
+        [...document.querySelectorAll<HTMLElement>('button, [role=button], [role=tab], [role=radio], [role=switch], [aria-expanded], select, input, textarea')]
+          // Known, and not right: Carotte's source markers, such as [2], are still buttons. Take this line out once Carotte fixes them.
+          .filter((e) => !e.matches('.ct-cite button'))
+          .filter((e) => e.getClientRects().length && e.checkVisibility({ visibilityProperty: true }))
+          .map((e) => (e.getAttribute('aria-label') || e.innerText || e.tagName).trim().replace(/\s+/g, ' ')),
+      );
+      must(!dead.length, `${dead.length} show that do nothing: ${dead.slice(0, 3).join(' | ')}`);
+
+      // Every answer: there, with all its words, and nothing on top of it
+      const seen = await tab.evaluate(() =>
+        [...document.querySelectorAll('.ct-question, .major-tips li')].map((q) => {
+          const answer = q.querySelector<HTMLElement>('.ct-question__a, p')!;
+          answer.scrollIntoView({ block: 'center', behavior: 'instant' });
+          const box = (answer.querySelector('p') ?? answer).getBoundingClientRect();
+          const onTop = document.elementFromPoint(box.left + box.width / 2, box.top + box.height / 2);
+          return { question: q.querySelector<HTMLElement>('h2, h3, h4, h5, h6')?.innerText.trim(), answer: answer.innerText.trim().replace(/\s+/g, ' '), clear: box.height > 0 && answer.contains(onTop) };
+        }),
+      );
+      for (const { question, answer } of questions) {
+        const it = seen.find((s) => s.question === question);
+        must(it, `“${question}” isn’t a heading. The questions are ${seen.map((s) => `“${s.question}”`).join(', ')}`);
+        must(it!.clear && answer.length && answer.every((words) => it!.answer.includes(words)), `The answer to “${question}” can’t be read. It shows “${it!.answer}”`);
+      }
+      must(seen.length === questions.length, `It has ${seen.length} questions, not ${questions.length}`);
+
+      if (sources) {
+        const list = await tab.evaluate(() => {
+          const shows = (e: Element) => (e as HTMLElement).checkVisibility({ visibilityProperty: true }) && e.getBoundingClientRect().height > 0;
+          const items = [...document.querySelectorAll<HTMLElement>('.ct-sources__list li')];
+          const unread = items.filter((li) => {
+            li.scrollIntoView({ block: 'center', behavior: 'instant' });
+            const a = li.querySelector('a');
+            const box = a?.getClientRects()[0];
+            return !shows(li) || !a?.innerText.trim() || !a.href || !box || !li.contains(document.elementFromPoint(box.left + box.width / 2, box.top + box.height / 2));
+          });
+          const marks = [...document.querySelectorAll('.ct-cite')].filter(shows).map((c) => c.textContent!.match(/\d+/)![0]);
+          return { items: items.length, unread: unread.map((li) => li.textContent), lost: [...new Set(marks)].filter((n) => !document.getElementById(`source-${n}`)), says: [...document.querySelectorAll<HTMLElement>('.ct-sources h2')].filter(shows).map((h) => h.parentElement!.innerText.replace(/\s+/g, ' ')), numbered: document.querySelectorAll('[id^="source-"]').length };
+        });
+        must(list.numbered > 5 && !list.unread.length, `${list.unread.length} of ${list.items} sources can’t be read: ${list.unread[0]}`);
+        must(!list.lost.length, `Marker ${list.lost.join(', ')} has no source`);
+        must(list.says.join('|') === `${app('sources.title')} ${list.numbered}`, `The list’s heading says “${list.says.join('|')}”, not “${app('sources.title')} ${list.numbered}”`);
+      }
+
+      const off = await tab.evaluate(headings);
+      off.forEach((h, i) => must(h.level <= (off[i - 1]?.level ?? 0) + 1, `“${h.words}” is a level ${h.level} heading, right after a level ${off[i - 1]?.level ?? 0}`));
+      // The same page with JavaScript on
+      const context = await tab.context().browser()!.newContext({ viewport, reducedMotion: 'reduce' });
+      try {
+        const other = await context.newPage();
+        await other.goto(site + page, { waitUntil: 'networkidle' });
+        await ready(other);
+        const on = await other.evaluate(headings);
+        const both = on.filter((h) => off.some((o) => o.words === h.words));
+        must(both.length > questions.length, `Only ${both.length} headings are on both, so this proves nothing`);
+        for (const h of both) must(off.some((o) => o.words === h.words && o.level === h.level), `“${h.words}” is a level ${off.find((o) => o.words === h.words)!.level} heading, and level ${h.level} with JavaScript on`);
+        if (sources) must(both.some((h) => h.words === app('sources.title')), 'Sources isn’t a heading on both');
+      } finally {
+        await context.close();
+      }
+    }, { viewport, javaScriptEnabled: false }); // prettier-ignore
+};

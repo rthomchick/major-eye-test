@@ -369,7 +369,7 @@ All links open in the same tab. Header, breadcrumb and feedback links are on pag
 
 It leaves out the student’s interest code, so it’s safe to hand to anyone. It’s on US Letter paper, black on white, in the style of the printed Test result, with text no smaller than 11 point. If it runs over, show two “love it” and two “think twice” lines. If it still runs over, show all three of each and continue on a second page, with sections kept whole.
 
-**The browser’s own Print** prints the full page, without the pinned bars. Pages under construction have no Print button.
+**The browser’s own Print** prints the full page, without the pinned bars. It leaves out the college map until the country has loaded. Pages under construction have no Print button.
 
 ## 10. Gaps
 

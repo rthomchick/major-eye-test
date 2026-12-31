@@ -8,6 +8,7 @@ What changed in Major Eye Test, newest first.
 
 - Checks for the faults found in stage 5: labels in a major's banner and the AI table stay inside their boxes, the test's buttons clear the feedback bar on three short phones, with room for phones that draw letters wider, the longest names fit the lenses on small tablets, interest code names don't touch at 320px, feedback errors start with the × icon, the arrows on Recent picks and Test history show from 601px, and screen readers get the right words for a toss-up and a guide card.
 - The behavior checks can run in another browser: `BROWSER=webkit node scripts/check-behavior.ts` uses the engine behind Safari.
+- Checks for the last four stage 5 faults in Carotte: every press of Tab in the feedback sheet is one step, in order; the AI table's three headings show at ten widths, and both markers go to their sources; the “5 in a row” badge never touches the ring on the smallest tablets; and with JavaScript off, How it works and a guide show no buttons that do nothing. The source markers are the one exception, until Carotte changes them.
 - One workspace for the website (`apps/web`) and the Carotte design system (`packages/carotte`), with every package locked to an exact version.
 - The website's shell: Astro 7 with its Node server, React 18, Carotte's styles, and fonts served from the site itself.
 - The device's theme: high contrast first, then dark, otherwise light. It's set before the page appears.
@@ -71,10 +72,12 @@ What changed in Major Eye Test, newest first.
 
 ### Changed
 
+- Four more approved pictures of the Major page on a phone are new, because the AI table keeps its third heading. Richard approved them on Dec 30, 2026.
 - Twelve approved pictures are new. Eight on the Major page show job growth's own source, two of the feedback sheet show the × icon, and two of the Test page on a phone show the smaller question. Richard approved them on Dec 30, 2026.
 - The smallest screen is now 320px wide, not 360px. The page checks look for sideways scrolling from there. The private `/dev/components` page stays at 360px. Richard decided this on Dec 30, 2026.
 - How it works says that the test starts with the student's last setup, that the browser remembers which messages they've seen, that a tab remembers their last search, and to close the tab on a shared computer. The feedback sheet says that it sends the section and two random IDs. Richard approved the words on Dec 30, 2026.
 - The spec, content models and page models match what the app does: ages with each figure, Show fewer, the AI table's headings and light colors on paper.
+- The spec has the AI table's three headings on small screens. The page models say that a printed Major page leaves out the college map until the country has loaded, and that My results' details sit under its title on phones.
 - The arrows on Recent picks and Test history show on small tablets too, not only on wide screens. (Carotte)
 - Screen readers hear which letter of an interest code is a toss-up on a test card, and “Read the Geology guide” on a guide card. (Carotte)
 - Feedback errors start with an × icon, so they don't depend on color. (Carotte)
@@ -106,6 +109,10 @@ What changed in Major Eye Test, newest first.
 
 ### Fixed
 
+- In Safari, the Tab key no longer leaves the open feedback sheet. In every browser, Tab still skips what's locked while a note sends, keeps its place after an answer is cleared, selects the tester code and shows its outline. (Carotte)
+- On phones and small laptops, the AI table keeps its third heading, “How much AI can do”, on its own line with its source marker. (Carotte)
+- On the smallest tablets, the “5 in a row” badge clears the edge of the lens, also while it moves. (Carotte)
+- With JavaScript off, the FAQ questions and the Sources list have plain headings, not buttons that do nothing. (Carotte)
 - The AI table's job growth heading has its own source. It used to share the marker for the AI ratings. (Carotte and the app)
 - On short phones, the test's buttons no longer start under the feedback bar. On the narrowest ones, all three fit on one row. A note under the question can still push them down until the student scrolls.
 - On small tablets, the search box on Browse majors has the whole row.

@@ -961,7 +961,7 @@ button.ct-heat__c { width: 100%; padding: 0; font: inherit; cursor: pointer; scr
 .ct-meter4 i { height: 9px; border-radius: 2px; background: var(--meter4-off); box-shadow: inset 0 0 0 1px var(--meter4-edge); }
 .ct-meter4 i.is-on { background: var(--meter4-on); box-shadow: none; }
 /* From 861 to 1040px the table sits in half a page, so it takes its phone layout there too */
-@media (max-width: 600px), (min-width: 860.02px) and (max-width: 1040px) { .ct-aitable { padding: 16px; } .ct-aitable__head { grid-template-columns: minmax(0, 1fr) auto; } .ct-aitable__head span:nth-child(3) { display: none; } .ct-aitable li { grid-template-columns: minmax(0, 1fr) auto; } .ct-aitable__x { grid-column: 1 / -1; } }
+@media (max-width: 600px), (min-width: 860.02px) and (max-width: 1040px) { .ct-aitable { padding: 16px; } .ct-aitable__head { grid-template-columns: minmax(0, 1fr) auto; } .ct-aitable__head > span:nth-child(3) { grid-column: 1 / -1; } .ct-aitable li { grid-template-columns: minmax(0, 1fr) auto; } .ct-aitable__x { grid-column: 1 / -1; } }
 
 /* ---------- Pathway ---------- */
 .ct-path { list-style: none; margin: 0; padding: 0; position: relative; display: grid; grid-template-columns: repeat(var(--n, 3), minmax(0, 1fr)); font-family: var(--font-body); }
@@ -1206,6 +1206,7 @@ button.ct-heat__c { width: 100%; padding: 0; font: inherit; cursor: pointer; scr
 .ct-sources { border-top: 1px solid var(--sources-rule); border-bottom: 1px solid var(--sources-rule); font-family: var(--font-body); }
 .ct-sources__acc { display: flex; align-items: center; justify-content: space-between; gap: 16px; width: 100%; background: none; border: 0; padding: 20px 0; margin: 0; cursor: pointer; text-align: left; font: inherit; color: var(--text-primary); }
 .ct-sources__acc:focus-visible { outline: 3px solid var(--focus-ring); outline-offset: 2px; }
+.ct-sources__still { display: none; padding: 20px 0; color: var(--text-primary); }
 .ct-sources__t { display: flex; align-items: baseline; gap: 12px; }
 .ct-sources__t h2 { margin: 0; font-family: var(--font-display); font-weight: 700; font-size: 34px; line-height: 1.1; }
 .ct-sources__t span { font-size: 15px; color: var(--text-muted); }
@@ -1318,6 +1319,7 @@ h1.ct-eyechart { margin: 0; }
 .ct-question__q button:focus-visible { outline: 3px solid var(--focus-ring); outline-offset: 2px; }
 .ct-question__q .ct-icon { flex: none; color: var(--question-icon); transition: transform var(--duration-fast, 150ms) var(--ease-standard, cubic-bezier(.2, 0, 0, 1)); }
 .ct-question.is-open .ct-question__q .ct-icon { transform: rotate(180deg); }
+.ct-question__still { display: none; padding: 12px 18px; font-weight: 700; }
 .ct-question__a { padding: 0 18px 4px; }
 .ct-question__a > p { line-height: 1.6; margin: 0 0 14px; }
 .ct-prose { max-width: 68ch; }
@@ -1758,6 +1760,8 @@ a.ct-pickcard__name::after { content: ""; position: absolute; inset: 0; border-r
 /* Lenses under 275px: the message sits in the middle of the glass, its widest part, with less padding, and is
    narrower on the smallest. So the round edge never trims its corners (Dec 27). */
 @container (max-width: 246px) { .ct-lens__pop { --pop-rest: 50%; --pop-end: 50%; --pop-y: 50%; padding: 5px 8px; } .ct-lens__pop b { font-size: .95rem; } }
+/* The smallest lenses on a tablet: a little narrower, so it clears the ring even at its biggest */
+@container (min-width: 172px) and (max-width: 200px) { .ct-lens__pop { max-width: 64%; } }
 @container (max-width: 180px) { .ct-lens__pop { max-width: 66%; } }
 .ct-lens__content.is-behind { opacity: .3; filter: blur(2px); }
 .ct-lens__popspark { position: absolute; inset: 0; }
@@ -1856,7 +1860,9 @@ a.ct-pickcard__name::after { content: ""; position: absolute; inset: 0; border-r
   .ct-paths__panel + .ct-paths__panel { border-top: 1px solid var(--rule-quiet); }
   .ct-paths__name { display: block; grid-column: 1 / -1; margin: 0; font-family: var(--font-display); font-weight: 700; font-size: 21px; line-height: 1.2; }
   .ct-question__a[hidden], .ct-sources__list[hidden] { display: block; }
-  .ct-question__q .ct-icon, .ct-sources__acc .ct-icon { display: none; }
+  .ct-question__q button, .ct-sources__acc { display: none; }
+  .ct-question__still { display: block; }
+  .ct-sources__still { display: block; }
   .ct-fieldgroup--auto .ct-fieldgroup__wide { display: inline; }
   .ct-fieldgroup--auto .ct-fieldgroup__h button, .ct-fieldgroup--auto .ct-fieldgroup__more { display: none; }
   .ct-fieldgroup--auto:not(.is-open) .ct-fieldgroup__list { display: grid; }
