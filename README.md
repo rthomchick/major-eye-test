@@ -53,6 +53,7 @@ GitHub runs the same checks on every pull request and every push to `main`. Six 
 | `npm run majors` | Makes `data/majors.json` from `docs/major-descriptions.csv`. Run it after the sheet changes |
 | `npm run colleges` | Gets the government's college data, once a year. `docs-for-content.md` says how |
 | `npm run check-links` | Opens every link in `data/`, slowly, and lists the ones that don't work. Add `-- --guide <id>` for one guide's links. It only warns |
+| `npm run downloads` | Confirms that the yearly files from the Bureau of Labor Statistics, the New York Fed and College Scorecard are in `downloads/` and are the right ones, then records them. `docs-for-content.md` says how |
 | `npm run photos -- --from <folder>` | Crops the photos in `data/photos.json` from originals kept outside the project |
 | `npm run simulate` | Has 6,000 made-up students take tests with the app's own rules, and compares the scores with the baseline in `docs/spec.md` |
 | `npm run types` | Checks the code for mistakes |

@@ -17,6 +17,7 @@
     "check-links": "node scripts/check-links.ts",
     "majors": "node scripts/make-majors.ts",
     "colleges": "node scripts/get-colleges.ts",
+    "downloads": "node scripts/check-downloads.ts",
     "photos": "node scripts/crop-photos.ts",
     "build": "npm run validate && CONTENT= npm run build --workspace=web && node scripts/check-live-build.ts",
     "build:samples": "node scripts/make-samples.ts && node scripts/check.ts --data .samples --quiet && CONTENT=samples npm run build --workspace=web",

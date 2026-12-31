@@ -20,6 +20,9 @@ dist-samples/
 # Original photos. Only the cropped copies go in Git.
 photos-src/
 
+# The yearly files from the Bureau of Labor Statistics, the New York Fed and College Scorecard
+/downloads/
+
 # Screenshots the checks take. approved-screenshots/ is separate, and does go in Git.
 screenshots/
 

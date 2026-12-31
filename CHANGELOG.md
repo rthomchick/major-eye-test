@@ -6,6 +6,7 @@ What changed in Major Eye Test, newest first.
 
 ### Added
 
+- `npm run downloads`, which confirms that the seven yearly files from the Bureau of Labor Statistics, the New York Fed and College Scorecard are in `downloads/` and are the right ones. If they all are, it records each one's name, data year and download date in `data/figures/sources.json`. If any isn't, it says why and where to get it, and records nothing.
 - `npm run check-links`, which opens every link in `data/`, or only one guide's, and lists the ones that don't work. It goes slowly, tells a broken link from a site that turns scripts away, and only warns.
 - `npm run sign-off`, which saves a reviewer's approval of a guide or a job and marks the guide published. It tries everything on a copy first, and changes nothing if a check fails, the text changed after the checker's last report, or one of the guide's jobs isn't signed.
 - A private review page for each guide and job, opened with `npm run review`. It puts what needs the reviewer first, then shows each claim beside its source, saved passage and the checker's result, every slider and interest score with its reason, the photo, and suggested quotes and videos. It prints, with each source's address. The live build stops if the page is in it.

@@ -8,6 +8,24 @@ Jobs that come up now and then. To build a page, read `docs-for-builders.md`.
 - `scripts/college-data.ts` has the rules, the two school years and the six majors' figures. New years need new figures, checked by hand.
 - `showGrowth` in `data/majors.json` is Richard's decision. A major with under 100 graduates in the first year has to have it. `false` hides growth for any major, such as one with a federal code that was new in 2020.
 
+**Career and outcome files, once a year:** put the seven files in `downloads/`, then run `npm run downloads`. Git ignores that folder.
+
+| File | Page | Used for |
+|---|---|---|
+| `oesm25nat.zip` | [BLS pay tables](https://www.bls.gov/oes/tables.htm): May 2025, National, XLSX | Pay |
+| `occupation.xlsx` | [BLS outlook tables](https://www.bls.gov/emp/tables.htm): all occupational tables in a single file | Growth, openings, jobs today, degree to start |
+| `ai-exposure-categories.xlsx` | [BLS AI ratings](https://www.bls.gov/emp/publications/ai-exposure-categories.htm): data file for download | AI rating |
+| `matrix.xlsx` | [BLS occupational data](https://www.bls.gov/emp/data/occupational-data.htm): National Employment Matrix | Who hires |
+| `College-labor-data.xlsx` | [New York Fed](https://www.newyorkfed.org/research/college-labor-market): Download data | College-level jobs, graduate degrees, unemployment |
+| `Most-Recent-Cohorts-Field-of-Study_10152026.zip` | [College Scorecard](https://collegescorecard.ed.gov/data/): Most Recent Data by Field of Study | Pay after graduating |
+| `CollegeScorecardDataDictionary.xlsx` | [College Scorecard documents](https://collegescorecard.ed.gov/data/data-documentation/): Data Dictionary | Which graduates the pay covers |
+
+- The Bureau of Labor Statistics (BLS) turns scripts away, so a person saves its four files with a browser. Don't disguise a script to get in.
+- Keep each file's own name, and leave zip files zipped. Safari unzips them unless "Open safe files after downloading" is off.
+- The command records every file in `data/figures/sources.json`, but only if all seven are right. The download date is the day the file was last saved, so don't edit the files.
+- The New York Fed's file doesn't say its data year. Its page does, under Outcomes by major.
+- **For a new year,** change the names, years and words to look for in `scripts/download-list.ts`. Until then, the command says that the new files are missing or from another year.
+
 **Closed colleges:** the government's list can be a year or more behind. When a college closes, add it to `data/closed-colleges.json` with its federal ID, its name as the government has it, its closing date and a source. Use a year and month if no source gives the day. The site follows the list on the next build, without running `npm run colleges`. Add a college only in its last month or later, because its pages say "No longer open" right away.
 
 **College addresses that don't work:** add the college to `data/college-websites.json` with its federal ID, its name as the government has it, the right address and a source. If there's no right address, use `"none"`, and its name shows without a link. The site follows the list on the next build. `npm run colleges` never changes it. `npm run check` warns when the government's list has the same address, or when the college has closed or left the list. Then take it off this one.
