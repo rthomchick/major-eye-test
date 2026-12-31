@@ -739,20 +739,12 @@ function FeedbackSheet({
     return () => document.removeEventListener("keydown", onKey);
   }, [open, contained]);
   const trap = (e) => {
-    if (e.key !== "Tab" || !sheet.current) return;
-    const els = [...sheet.current.querySelectorAll(SHEET_FOCUSABLE)].filter((el) => el.getClientRects().length);
-    if (!els.length) {
-      e.preventDefault();
-      return;
-    }
-    const at = document.activeElement, a = els[0], z = els[els.length - 1];
-    if (e.shiftKey && (at === a || !els.includes(at))) {
-      e.preventDefault();
-      z.focus();
-    } else if (!e.shiftKey && at === z) {
-      e.preventDefault();
-      a.focus();
-    }
+    if (e.key !== "Tab" || e.ctrlKey || e.metaKey || !sheet.current) return;
+    e.preventDefault();
+    const els = [...sheet.current.querySelectorAll(SHEET_FOCUSABLE)].filter((el) => el.tabIndex >= 0 && el.getClientRects().length);
+    if (!els.length) return;
+    const at = els.indexOf(document.activeElement), z = els.length - 1;
+    els[e.shiftKey ? at <= 0 ? z : at - 1 : at === z ? 0 : at + 1].focus();
   };
   if (!open && !leaving) return null;
   return /* @__PURE__ */ React.createElement("div", { className: cx("ct-sheetwrap", contained && "ct-sheetwrap--contained", !open && "is-leaving", className), "aria-hidden": open ? void 0 : "true", onKeyDown: trap }, /* @__PURE__ */ React.createElement("div", { className: "ct-sheet__scrim", "aria-hidden": "true", onClick: onClose }), /* @__PURE__ */ React.createElement("section", { ref: sheet, tabIndex: -1, className: cx("ct-sheet", done && "is-sent"), role: "dialog", "aria-modal": "true", "aria-labelledby": "ct-sheet-title", style: height ? { height } : void 0 }, done ? /* @__PURE__ */ React.createElement("div", { className: "ct-sheet__done" }, /* @__PURE__ */ React.createElement("h2", { id: "ct-sheet-title", ref: doneHead, tabIndex: -1, "aria-describedby": "ct-sheet-done" }, doneTitle), /* @__PURE__ */ React.createElement("p", { id: "ct-sheet-done" }, doneText), /* @__PURE__ */ React.createElement("p", null, /* @__PURE__ */ React.createElement(Button, { onClick: onClose }, doneAction))) : /* @__PURE__ */ React.createElement("form", { className: "ct-sheet__form", onSubmit: (e) => {
@@ -1112,7 +1104,7 @@ function PageToc({ title = "On this page", sections = [], current, onSelect, cla
 }
 function Question({ question, open = false, onToggle, children, className }) {
   const id = useId();
-  return /* @__PURE__ */ React.createElement("div", { className: cx("ct-question", open && "is-open", className) }, /* @__PURE__ */ React.createElement("h3", { className: "ct-question__q" }, /* @__PURE__ */ React.createElement("button", { type: "button", "aria-expanded": open, "aria-controls": id, onClick: () => onToggle && onToggle(!open) }, /* @__PURE__ */ React.createElement("span", null, question), /* @__PURE__ */ React.createElement(Icon, { name: "chevron-down", size: 20 }))), /* @__PURE__ */ React.createElement("div", { className: "ct-question__a", id, hidden: !open }, children));
+  return /* @__PURE__ */ React.createElement("div", { className: cx("ct-question", open && "is-open", className) }, /* @__PURE__ */ React.createElement("h3", { className: "ct-question__q" }, /* @__PURE__ */ React.createElement("button", { type: "button", "aria-expanded": open, "aria-controls": id, onClick: () => onToggle && onToggle(!open) }, /* @__PURE__ */ React.createElement("span", null, question), /* @__PURE__ */ React.createElement(Icon, { name: "chevron-down", size: 20 })), /* @__PURE__ */ React.createElement("span", { className: "ct-question__still" }, question)), /* @__PURE__ */ React.createElement("div", { className: "ct-question__a", id, hidden: !open }, children));
 }
 function Prose({ as: Tag = "div", children, className, ...rest }) {
   return /* @__PURE__ */ React.createElement(Tag, { className: cx("ct-prose", className), ...rest }, children);
@@ -1692,7 +1684,7 @@ function SourceList({ sources = [], credits = [], open: openProp, onToggle, clas
   return /* @__PURE__ */ React.createElement("section", { className: cx("ct-sources", className) }, /* @__PURE__ */ React.createElement("button", { type: "button", className: cx("ct-sources__acc", open && "is-open"), "aria-expanded": open, "aria-controls": id, onClick: () => {
     setOwn(!open);
     onToggle && onToggle(!open);
-  } }, /* @__PURE__ */ React.createElement("span", { className: "ct-sources__t" }, /* @__PURE__ */ React.createElement("h2", null, say("sources.title")), sources.length ? /* @__PURE__ */ React.createElement("span", null, sources.length) : null), /* @__PURE__ */ React.createElement(Icon, { name: "chevron-down", size: 22 })), /* @__PURE__ */ React.createElement("ol", { className: "ct-sources__list", id, hidden: !open }, sources.map((s, i) => /* @__PURE__ */ React.createElement("li", { key: i, id: `source-${i + 1}` }, /* @__PURE__ */ React.createElement("a", { href: s.href }, s.title), s.org ? ` (${s.org})` : ""))), credits.length ? /* @__PURE__ */ React.createElement("ul", { className: "ct-sources__list ct-sources__credits", hidden: !open }, credits.map((c, i) => /* @__PURE__ */ React.createElement("li", { key: i }, /* @__PURE__ */ React.createElement(PhotoCredit, { ...c })))) : null);
+  } }, /* @__PURE__ */ React.createElement("span", { className: "ct-sources__t" }, /* @__PURE__ */ React.createElement("h2", null, say("sources.title")), sources.length ? /* @__PURE__ */ React.createElement("span", null, sources.length) : null), /* @__PURE__ */ React.createElement(Icon, { name: "chevron-down", size: 22 })), /* @__PURE__ */ React.createElement("div", { className: "ct-sources__still" }, /* @__PURE__ */ React.createElement("div", { className: "ct-sources__t" }, /* @__PURE__ */ React.createElement("h2", null, say("sources.title")), sources.length ? /* @__PURE__ */ React.createElement("span", null, sources.length) : null)), /* @__PURE__ */ React.createElement("ol", { className: "ct-sources__list", id, hidden: !open }, sources.map((s, i) => /* @__PURE__ */ React.createElement("li", { key: i, id: `source-${i + 1}` }, /* @__PURE__ */ React.createElement("a", { href: s.href }, s.title), s.org ? ` (${s.org})` : ""))), credits.length ? /* @__PURE__ */ React.createElement("ul", { className: "ct-sources__list ct-sources__credits", hidden: !open }, credits.map((c, i) => /* @__PURE__ */ React.createElement("li", { key: i }, /* @__PURE__ */ React.createElement(PhotoCredit, { ...c })))) : null);
 }
 export {
   AIExposureTable,

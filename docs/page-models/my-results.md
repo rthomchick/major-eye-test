@@ -92,7 +92,7 @@ The same groups as Test result, plus the test cards, the unlock panel and `lens.
 ## 6. Phones
 
 - Test history is a swipe, with the next card peeking in.
-- The combined card is one column.
+- The combined card is one column. The heading details sit under the title.
 - Your fields, test by test scrolls sideways, starting at the newest test.
 - Delete all my tests moves to the left.
 

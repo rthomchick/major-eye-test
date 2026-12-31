@@ -765,6 +765,8 @@ export function SourceList({ sources = [], credits = [], open: openProp, onToggl
       <button type="button" className={cx('ct-sources__acc', open && 'is-open')} aria-expanded={open} aria-controls={id} onClick={() => { setOwn(!open); onToggle && onToggle(!open); }}>
         <span className="ct-sources__t"><h2>{say('sources.title')}</h2>{sources.length ? <span>{sources.length}</span> : null}</span><Icon name="chevron-down" size={22} />
       </button>
+      {/* With JavaScript off, the list already shows and a button would do nothing, so the styles swap in this heading (Dec 30) */}
+      <div className="ct-sources__still"><div className="ct-sources__t"><h2>{say('sources.title')}</h2>{sources.length ? <span>{sources.length}</span> : null}</div></div>
       <ol className="ct-sources__list" id={id} hidden={!open}>{sources.map((s, i) => <li key={i} id={`source-${i + 1}`}><a href={s.href}>{s.title}</a>{s.org ? ` (${s.org})` : ''}</li>)}</ol>
       {credits.length ? <ul className="ct-sources__list ct-sources__credits" hidden={!open}>{credits.map((c, i) => <li key={i}><PhotoCredit {...c} /></li>)}</ul> : null}
     </section>

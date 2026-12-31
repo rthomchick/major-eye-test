@@ -26,6 +26,8 @@ export function Question({ question, open = false, onToggle, children, className
         <button type="button" aria-expanded={open} aria-controls={id} onClick={() => onToggle && onToggle(!open)}>
           <span>{question}</span><Icon name="chevron-down" size={20} />
         </button>
+        {/* With JavaScript off, the answer already shows and a button would do nothing, so the styles swap in plain words (Dec 30) */}
+        <span className="ct-question__still">{question}</span>
       </h3>
       <div className="ct-question__a" id={id} hidden={!open}>{children}</div>
     </div>
