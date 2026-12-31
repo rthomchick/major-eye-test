@@ -166,8 +166,6 @@ export const readsWithScriptsOff = (page: string, questions: { question: string;
     check(`JavaScript off, ${screen}, ${page}: no button shows that does nothing, all ${questions.length} answers${sources ? ' and every source' : ''} can be read, and the headings keep their levels`, page, async (tab, { site }) => {
       const dead = await tab.evaluate(() =>
         [...document.querySelectorAll<HTMLElement>('button, [role=button], [role=tab], [role=radio], [role=switch], [aria-expanded], select, input, textarea')]
-          // Known, and not right: Carotte's source markers, such as [2], are still buttons. Take this line out once Carotte fixes them.
-          .filter((e) => !e.matches('.ct-cite button'))
           .filter((e) => e.getClientRects().length && e.checkVisibility({ visibilityProperty: true }))
           .map((e) => (e.getAttribute('aria-label') || e.innerText || e.tagName).trim().replace(/\s+/g, ' ')),
       );
