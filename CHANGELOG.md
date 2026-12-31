@@ -6,6 +6,7 @@ What changed in Major Eye Test, newest first.
 
 ### Added
 
+- The check script's report on one guide says when a problem in another file made it skip checks, and names the file. Before, the list just got shorter. A guide file that can't be read no longer shows as “no guide yet”.
 - Checks for long names and long words. All 290 majors' names stay inside the banner's text column at eight widths, from 320 to 1280px. A word as long as “recommendations” in a day in the life, a pathway step, a first-job step or the AI table never sticks out on small tablets and small laptops, and never makes the page scroll sideways with text at 200%.
 - Character limits for guides, jobs, quotes and slider labels, in `data/character-limits.json`, plus the fewest and most of each thing that repeats. The build stops if text is too long, or if a finished guide has too few or too many. A test breaks each limit once.
 - Checks for the faults found in stage 5: labels in a major's banner and the AI table stay inside their boxes, the test's buttons clear the feedback bar on three short phones, with room for phones that draw letters wider, the longest names fit the lenses on small tablets, interest code names don't touch at 320px, feedback errors start with the × icon, the arrows on Recent picks and Test history show from 601px, and screen readers get the right words for a toss-up and a guide card.
