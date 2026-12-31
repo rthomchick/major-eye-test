@@ -6,6 +6,8 @@ What changed in Major Eye Test, newest first.
 
 ### Added
 
+- Outcome groups for all 290 majors, in `data/majors.json`, and how each of the 244 groups reads in a sentence, in `data/outcome-groups.json`. 272 majors have a College Scorecard group and 158 have a New York Fed group. The rest say “none”. Richard approved them on Dec 31, 2026; the reasons are in `research/majors/outcome-groups.md`.
+- A source on file for the sentence about AI and fewer young workers being hired. Pages don’t show it yet.
 - `npm run downloads`, which confirms that the seven yearly files from the Bureau of Labor Statistics, the New York Fed and College Scorecard are in `downloads/` and are the right ones. If they all are, it records each one's name, data year and download date in `data/figures/sources.json`. If any isn't, it says why and where to get it, and records nothing.
 - `npm run check-links`, which opens every link in `data/`, or only one guide's, and lists the ones that don't work. It goes slowly, tells a broken link from a site that turns scripts away, and only warns.
 - `npm run sign-off`, which saves a reviewer's approval of a guide or a job and marks the guide published. It tries everything on a copy first, and changes nothing if a check fails, the text changed after the checker's last report, or one of the guide's jobs isn't signed.
