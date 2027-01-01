@@ -1,0 +1,187 @@
+{
+  "major": "urban-and-regional-planning",
+  "date": "2026-12-31",
+  "jobs": [
+    {
+      "id": "urban-or-regional-planner",
+      "need": "must-have",
+      "why": "It’s the job the major is named for. BLS says planners typically need a bachelor’s or master’s from an accredited planning program, and lists a master’s as the typical start. The guide would mislead students without it."
+    },
+    {
+      "id": "cartographer",
+      "need": "nice-to-have",
+      "why": "Planning programs usually teach mapping software, and this job is built on it. It usually starts with a bachelor’s. Choosing it is my judgment."
+    },
+    {
+      "id": "project-management-specialist",
+      "need": "nice-to-have",
+      "why": "Planners keep projects on time and on budget with many groups involved, and this job usually starts with a bachelor’s and no experience. Choosing it is my judgment."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "field": "tagline",
+      "required": true,
+      "ask": "What do urban and regional planning students learn about shaping whole neighborhoods and regions that architecture and civil engineering students learn less of?"
+    },
+    {
+      "id": "q2",
+      "field": "whatItsLike.overview",
+      "required": true,
+      "ask": "What do bachelor’s programs in planning cover, what does the Planning Accreditation Board require, and do students choose a focus such as housing or transportation?"
+    },
+    {
+      "id": "q3",
+      "field": "whatItsLike.firstYearCourses.courses",
+      "required": true,
+      "ask": "Which planning, mapping and general courses do students usually take in the first year, at a four-year college and at a community college?"
+    },
+    {
+      "id": "q4",
+      "field": "whatItsLike.inCollege.tags",
+      "required": true,
+      "ask": "How much of the major is studio projects, mapping, writing and public presentations, and is an internship required?"
+    },
+    {
+      "id": "q5",
+      "field": "whatItsLike.atWork.tags",
+      "required": true,
+      "ask": "What do planners, cartographers and project management specialists do in a normal week, and how often do planners have evening public meetings?"
+    },
+    {
+      "id": "q6",
+      "field": "whatItsLike.sliders",
+      "required": true,
+      "ask": "Which math, statistics and economics courses do planning programs require?"
+    },
+    {
+      "id": "q7",
+      "field": "whatItsLike.sliders",
+      "required": true,
+      "ask": "How much time do planners spend outdoors at sites, compared with at a desk or in meetings?"
+    },
+    {
+      "id": "q8",
+      "field": "whatItsLike.sliders",
+      "required": true,
+      "ask": "How long do planning projects usually take, from first idea to finished street or building?"
+    },
+    {
+      "id": "q9",
+      "field": "whatItsLike.sliders",
+      "required": true,
+      "ask": "How many starting planning jobs accept a bachelor’s, and when is a master’s expected?"
+    },
+    {
+      "id": "q10",
+      "field": "whoItFits.interestScores",
+      "required": true,
+      "ask": "Which daily tasks and interest ratings does O*NET list for urban and regional planners, cartographers and project management specialists, and what do they show about each of the six interest types?"
+    },
+    {
+      "id": "q11",
+      "field": "whatItsLike.dayInTheLife",
+      "required": false,
+      "ask": "What does a day look like for a planning student with a studio project, a mapping class, a public meeting and a part-time job?"
+    },
+    {
+      "id": "q12",
+      "field": "getReady.howYouGetIn",
+      "required": true,
+      "ask": "Can students enter planning straight from high school, or do some programs have an application, a portfolio or required courses first?"
+    },
+    {
+      "id": "q13",
+      "field": "getReady.whereToCheck",
+      "required": true,
+      "ask": "Where can a student check whether a planning program is accredited, and how many accredited bachelor’s programs are there?"
+    },
+    {
+      "id": "q14",
+      "field": "getReady.collegesLookFor.everyone",
+      "required": true,
+      "ask": "What do colleges look for in first-year applicants to planning, and is a portfolio ever required?"
+    },
+    {
+      "id": "q15",
+      "field": "getReady.collegesLookFor.transfer",
+      "required": false,
+      "ask": "Which courses and grades do planning programs ask of transfer students, and does studio work have to be repeated?"
+    },
+    {
+      "id": "q16",
+      "field": "getReady.whatToDo.communityCollege",
+      "required": true,
+      "ask": "Since few community colleges may offer planning, which courses there count toward the major, such as geography, economics or mapping software?"
+    },
+    {
+      "id": "q17",
+      "field": "getReady.pathway.communityCollege",
+      "required": true,
+      "ask": "Which two-year degree works best for transfer to planning, and how many years does the major take after transfer if studios run in order?"
+    },
+    {
+      "id": "q18",
+      "field": "getReady.pathway.highSchool",
+      "required": true,
+      "ask": "Which high school classes and activities prepare students for planning, such as geography, statistics, government, art or going to city meetings?"
+    },
+    {
+      "id": "q19",
+      "field": "careers.beforeFirstJob",
+      "required": true,
+      "ask": "What do official or association sources suggest planning students do before a first job, such as an internship with a city or county?"
+    },
+    {
+      "id": "q20",
+      "field": "careers.jobs.line",
+      "required": false,
+      "ask": "What is certification for planners, which states license them, and when do employers ask for either?"
+    },
+    {
+      "id": "q21",
+      "field": "careers.jobs.line",
+      "required": false,
+      "ask": "If a college has no planning bachelor’s, which majors do planning master’s programs accept?"
+    },
+    {
+      "id": "q22",
+      "field": "careers.jobs.line",
+      "required": false,
+      "ask": "Do employers hire planning graduates for mapping jobs, and when is a surveyor’s license needed?"
+    },
+    {
+      "id": "q23",
+      "field": "careers.jobs.line",
+      "required": false,
+      "ask": "Do planning graduates start in project management roles, and what do employers ask for?"
+    },
+    {
+      "id": "q24",
+      "field": "careers.whatAiChanges",
+      "required": true,
+      "ask": "Which parts of planners’, cartographers’ and project management specialists’ work do BLS or other official sources say AI may change, and which parts still depend on a person?"
+    },
+    {
+      "id": "q25",
+      "field": "getReady.tips",
+      "required": true,
+      "ask": "What free ways can a high school student learn about planning or mapping if their school has no related class?"
+    },
+    {
+      "id": "q26",
+      "field": "getReady.tips",
+      "required": true,
+      "ask": "What can a student do if no college nearby offers a planning degree?"
+    }
+  ],
+  "flags": [
+    "BLS says planners need a bachelor’s or master’s, but lists a master’s as the typical start, and the page shows that figure. Question 9 checks what a bachelor’s alone allows, because it changes what students should be told.",
+    "If Richard turns down both other jobs, the guide has fewer than two jobs and the plan has to be revised.",
+    "The BLS field-of-degree data doesn’t name planning. Planner is one of the top ten jobs for architecture degrees, but the data doesn’t show planning alone, and the year I could see for that page was 2023.",
+    "I left out landscape architect, because it usually needs its own degree and license, and geographer, because BLS counts very few of these jobs.",
+    "BLS has no separate job for transportation planners or mapping software specialists that I could confirm. The guide should cover that work in words.",
+    "The official source list has no source for planner certification. BLS names the American Institute of Certified Planners, so the researcher should look there."
+  ]
+}

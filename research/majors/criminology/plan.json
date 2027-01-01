@@ -1,0 +1,193 @@
+{
+  "major": "criminology",
+  "date": "2026-12-31",
+  "jobs": [
+    {
+      "id": "probation-officer",
+      "need": "must-have",
+      "why": "BLS names criminal justice and social science as typical degrees for this job and lists a bachelor’s as the typical start. Without it, the guide would have no job that usually asks for this level of degree and works directly with people who broke the law."
+    },
+    {
+      "id": "police-officer",
+      "need": "nice-to-have",
+      "why": "BLS names social science as a common degree for police, and students will expect to see it. Choosing it is my judgment, because the job usually doesn’t need a degree."
+    },
+    {
+      "id": "social-science-research-assistant",
+      "need": "nice-to-have",
+      "why": "The major teaches how to collect and study crime data, and this job helps researchers do that. Choosing it is my judgment."
+    },
+    {
+      "id": "sociologist",
+      "need": "nice-to-have",
+      "why": "BLS counts criminologists in this job, so it’s the closest match to the major’s name. It usually needs a master’s."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "field": "tagline",
+      "required": true,
+      "ask": "What do criminology students study about the causes of crime that criminal justice students, who learn more about police, courts and prisons, study less?"
+    },
+    {
+      "id": "q2",
+      "field": "whatItsLike.overview",
+      "required": true,
+      "ask": "What does a criminology degree cover, and how do colleges separate it from criminal justice?"
+    },
+    {
+      "id": "q3",
+      "field": "whatItsLike.firstYearCourses.courses",
+      "required": true,
+      "ask": "Which courses do criminology students usually take in the first year, such as sociology, statistics and an introduction to criminal justice, at a four-year college and at a community college?"
+    },
+    {
+      "id": "q4",
+      "field": "whatItsLike.inCollege.tags",
+      "required": true,
+      "ask": "How much of the major is reading, data work, writing and discussion, and is an internship or research project required?"
+    },
+    {
+      "id": "q5",
+      "field": "whatItsLike.atWork.tags",
+      "required": true,
+      "ask": "What do probation officers, police officers, research assistants and criminologists do in a normal week, and which of them work nights, weekends or alone with clients?"
+    },
+    {
+      "id": "q6",
+      "field": "whatItsLike.sliders",
+      "required": true,
+      "ask": "Which statistics and research methods courses do criminology programs require?"
+    },
+    {
+      "id": "q7",
+      "field": "whatItsLike.sliders",
+      "required": true,
+      "ask": "How much of the work in these jobs is with people in hard situations, compared with data and reports?"
+    },
+    {
+      "id": "q8",
+      "field": "whatItsLike.sliders",
+      "required": true,
+      "ask": "How common are night and weekend shifts for police and probation officers?"
+    },
+    {
+      "id": "q9",
+      "field": "whatItsLike.sliders",
+      "required": true,
+      "ask": "Which criminology careers are open with a bachelor’s, and which need graduate school?"
+    },
+    {
+      "id": "q10",
+      "field": "whoItFits.interestScores",
+      "required": true,
+      "ask": "Which daily tasks and interest ratings does O*NET list for probation officers, police officers, social science research assistants and sociologists, and what do they show about each of the six interest types?"
+    },
+    {
+      "id": "q11",
+      "field": "whatItsLike.dayInTheLife",
+      "required": false,
+      "ask": "What does a day look like for a criminology student with classes, a data project and a part-time job?"
+    },
+    {
+      "id": "q12",
+      "field": "getReady.howYouGetIn",
+      "required": true,
+      "ask": "Can students usually declare criminology without a separate application, and do any programs require certain courses or a background check first?"
+    },
+    {
+      "id": "q13",
+      "field": "getReady.whereToCheck",
+      "required": true,
+      "ask": "Where can a student check whether a college offers criminology, criminal justice or both?"
+    },
+    {
+      "id": "q14",
+      "field": "getReady.collegesLookFor.everyone",
+      "required": true,
+      "ask": "What do colleges look for in first-year applicants in general, since criminology usually has no separate admission?"
+    },
+    {
+      "id": "q15",
+      "field": "getReady.collegesLookFor.transfer",
+      "required": false,
+      "ask": "Which courses and grades do colleges look for in transfer students who plan to major in criminology?"
+    },
+    {
+      "id": "q16",
+      "field": "getReady.whatToDo.communityCollege",
+      "required": true,
+      "ask": "Do community college criminal justice courses count toward a criminology degree after transfer?"
+    },
+    {
+      "id": "q17",
+      "field": "getReady.pathway.communityCollege",
+      "required": true,
+      "ask": "How does a criminal justice transfer degree differ from a job-focused police or corrections degree, and which one fits criminology?"
+    },
+    {
+      "id": "q18",
+      "field": "getReady.pathway.highSchool",
+      "required": true,
+      "ask": "Which high school classes and activities prepare students for criminology, such as statistics, psychology, sociology or government?"
+    },
+    {
+      "id": "q19",
+      "field": "careers.beforeFirstJob",
+      "required": true,
+      "ask": "What do official or association sources suggest criminology students do before a first job, such as an internship with a court, agency or research group?"
+    },
+    {
+      "id": "q20",
+      "field": "careers.jobs.line",
+      "required": false,
+      "ask": "What do probation agencies require, such as a degree, age, training, tests and a background check, and how does it vary by place?"
+    },
+    {
+      "id": "q21",
+      "field": "careers.jobs.line",
+      "required": false,
+      "ask": "Does a criminology degree help with police hiring, pay or promotion, and which departments ask for college credits?"
+    },
+    {
+      "id": "q22",
+      "field": "careers.jobs.line",
+      "required": false,
+      "ask": "How do people become detectives or crime analysts, and does a criminology degree help?"
+    },
+    {
+      "id": "q23",
+      "field": "careers.jobs.line",
+      "required": false,
+      "ask": "What degree do criminologists who do research or teach usually have?"
+    },
+    {
+      "id": "q24",
+      "field": "careers.whatAiChanges",
+      "required": true,
+      "ask": "Which parts of probation officers’, police officers’, research assistants’ and sociologists’ work do BLS or other official sources say AI may change, and which parts still depend on a person?"
+    },
+    {
+      "id": "q25",
+      "field": "getReady.tips",
+      "required": true,
+      "ask": "What free ways can a high school student learn about crime research or the courts if their school has no related class?"
+    },
+    {
+      "id": "q26",
+      "field": "getReady.tips",
+      "required": true,
+      "ask": "What can a community college student do if their college has criminal justice but no criminology or research methods course?"
+    }
+  ],
+  "flags": [
+    "Criminology and Criminal Justice are close, and both guides will probably share Probation officer and Police officer. Questions 1 and 2 look for what’s different, so the two guides don’t read the same.",
+    "BLS lists a high school diploma as the typical start for police officers. The guide should be open about it.",
+    "The BLS field-of-degree data has one group for criminal justice and another for social science. I couldn’t confirm which one counts criminology. Police and probation officers are both in the top ten for the criminal justice group.",
+    "I left out detective, because BLS says some related experience is typical first. Question 22 covers it in words.",
+    "BLS gives no self-employed share for probation officers or police officers, so those answers are no under Richard’s rule.",
+    "If Richard turns down all three other jobs, the guide has fewer than two jobs and the plan has to be revised.",
+    "A criminal record may limit some of these jobs. The guide should say where to check, without judging the reader."
+  ]
+}

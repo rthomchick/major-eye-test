@@ -1,0 +1,186 @@
+{
+  "major": "anthropology",
+  "date": "2026-12-31",
+  "jobs": [
+    {
+      "id": "anthropologist-or-archeologist",
+      "need": "must-have",
+      "why": "It’s the job the major is named for, and BLS says it typically needs at least a master’s. The guide would mislead students without it."
+    },
+    {
+      "id": "social-science-research-assistant",
+      "need": "nice-to-have",
+      "why": "BLS says people with a bachelor’s in anthropology and some field or internship experience can work as research assistants."
+    },
+    {
+      "id": "museum-technician-or-conservator",
+      "need": "nice-to-have",
+      "why": "BLS names archaeology as a related degree for museum technicians and lists a bachelor’s as the typical start. Choosing it is my judgment."
+    },
+    {
+      "id": "market-research-analyst-or-marketing-specialist",
+      "need": "nice-to-have",
+      "why": "BLS names social science as a typical degree for this job, and it uses interviews and watching how people behave. Choosing it is my judgment."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "field": "tagline",
+      "required": true,
+      "ask": "What do anthropology students do, such as living or working with a community to study it, that sociology and history students do less of?"
+    },
+    {
+      "id": "q2",
+      "field": "whatItsLike.overview",
+      "required": true,
+      "ask": "What are the main branches of anthropology, such as cultural, biological, archeology and language, and do students study all of them or choose one?"
+    },
+    {
+      "id": "q3",
+      "field": "whatItsLike.firstYearCourses.courses",
+      "required": true,
+      "ask": "Which anthropology courses and general courses do students usually take in the first year, at a four-year college and at a community college?"
+    },
+    {
+      "id": "q4",
+      "field": "whatItsLike.inCollege.tags",
+      "required": true,
+      "ask": "How much of the major is reading, writing, lab work and fieldwork, and is a field school, thesis or final project required?"
+    },
+    {
+      "id": "q5",
+      "field": "whatItsLike.atWork.tags",
+      "required": true,
+      "ask": "What do anthropologists, archeologists, research assistants and museum technicians do in a normal week, and how much of it is outdoors or away from home?"
+    },
+    {
+      "id": "q6",
+      "field": "whatItsLike.sliders",
+      "required": true,
+      "ask": "Do anthropology programs require statistics or any other math, and how much science does the biological branch add?"
+    },
+    {
+      "id": "q7",
+      "field": "whatItsLike.sliders",
+      "required": true,
+      "ask": "How often do anthropologists and archeologists travel or live away from home for work, and for how long?"
+    },
+    {
+      "id": "q8",
+      "field": "whatItsLike.sliders",
+      "required": true,
+      "ask": "How common is graduate school after an anthropology degree, and which jobs are open with a bachelor’s alone?"
+    },
+    {
+      "id": "q9",
+      "field": "whatItsLike.sliders",
+      "required": true,
+      "ask": "How much of the coursework is writing papers and discussing readings, compared with labs or digs?"
+    },
+    {
+      "id": "q10",
+      "field": "whoItFits.interestScores",
+      "required": true,
+      "ask": "Which daily tasks and interest ratings does O*NET list for anthropologists and archeologists, social science research assistants, museum technicians and market research analysts, and what do they show about each of the six interest types?"
+    },
+    {
+      "id": "q11",
+      "field": "whatItsLike.dayInTheLife",
+      "required": false,
+      "ask": "What does a day look like for an anthropology student, including classes, lab or museum work and a part-time job?"
+    },
+    {
+      "id": "q12",
+      "field": "getReady.howYouGetIn",
+      "required": true,
+      "ask": "Can students usually declare anthropology without a separate application, and when do they have to choose it?"
+    },
+    {
+      "id": "q13",
+      "field": "getReady.whereToCheck",
+      "required": true,
+      "ask": "Where can a student check whether a college offers anthropology, which branches it teaches and whether it runs a field school?"
+    },
+    {
+      "id": "q14",
+      "field": "getReady.collegesLookFor.everyone",
+      "required": true,
+      "ask": "What do colleges look for in first-year applicants in general, since anthropology usually has no separate admission?"
+    },
+    {
+      "id": "q15",
+      "field": "getReady.collegesLookFor.transfer",
+      "required": false,
+      "ask": "What courses and grades do colleges look for in transfer students who plan to major in anthropology?"
+    },
+    {
+      "id": "q16",
+      "field": "getReady.whatToDo.communityCollege",
+      "required": true,
+      "ask": "Which anthropology courses do community colleges usually offer, and do they count toward the major after transfer?"
+    },
+    {
+      "id": "q17",
+      "field": "getReady.pathway.communityCollege",
+      "required": true,
+      "ask": "Is there a two-year anthropology transfer degree, and what should a student ask about lab courses and field school credit?"
+    },
+    {
+      "id": "q18",
+      "field": "getReady.pathway.highSchool",
+      "required": true,
+      "ask": "Which high school classes and activities prepare students for anthropology, such as history, biology, a language or volunteering at a museum?"
+    },
+    {
+      "id": "q19",
+      "field": "careers.beforeFirstJob",
+      "required": true,
+      "ask": "What do official or association sources suggest anthropology students do before a first job, such as a field school, an internship or learning mapping software?"
+    },
+    {
+      "id": "q20",
+      "field": "careers.jobs.line",
+      "required": false,
+      "ask": "What can someone do in archeology with a bachelor’s degree and a field school, and when is a master’s needed?"
+    },
+    {
+      "id": "q21",
+      "field": "careers.jobs.line",
+      "required": false,
+      "ask": "Do museums hire anthropology graduates as technicians, and do they expect an internship or a museum studies degree first?"
+    },
+    {
+      "id": "q22",
+      "field": "careers.jobs.line",
+      "required": false,
+      "ask": "Do companies hire anthropology graduates to study customers, and what skills do they ask for?"
+    },
+    {
+      "id": "q23",
+      "field": "careers.whatAiChanges",
+      "required": true,
+      "ask": "Which parts of anthropologists’, research assistants’, museum technicians’ and market research analysts’ work do BLS or other official sources say AI may change, and which parts still depend on a person being there?"
+    },
+    {
+      "id": "q24",
+      "field": "getReady.tips",
+      "required": true,
+      "ask": "What free ways can a high school student explore anthropology if their school doesn’t teach it, such as museum programs or open courses?"
+    },
+    {
+      "id": "q25",
+      "field": "getReady.tips",
+      "required": true,
+      "ask": "What can a student do if they can’t afford a field school or can’t leave home for one?"
+    }
+  ],
+  "flags": [
+    "BLS lists a master’s as the typical start for anthropologists and archeologists, and counts few of these jobs. The guide should say so early.",
+    "If Richard turns down all three other jobs, the guide has fewer than two jobs and the plan has to be revised.",
+    "The BLS field-of-degree data covers all social science degrees together, not this major alone. None of these four jobs is in its top ten.",
+    "I left out anthropology professor because it usually needs a doctorate and BLS counts few of those jobs.",
+    "Work with human remains and with Native communities can be sensitive, and may have its own laws. The drafter should word it with care.",
+    "The official source list has no anthropology association. The researcher should look for one."
+  ]
+}

@@ -118,6 +118,21 @@
         "id": "entrepreneurship",
         "need": "nice-to-have",
         "why": "One of the ten most common jobs for people with a business degree in the BLS field-of-degree data (2024), and some people in it work for themselves."
+      },
+      {
+        "id": "economics",
+        "need": "nice-to-have",
+        "why": "One of the ten most common jobs for people with a social science degree in the BLS field-of-degree data (2024), which includes economics."
+      },
+      {
+        "id": "international-relations",
+        "need": "nice-to-have",
+        "why": "One of the ten most common jobs for people with a social science degree in the same BLS data. It shows a path into advising governments and companies."
+      },
+      {
+        "id": "political-science",
+        "need": "nice-to-have",
+        "why": "One of the ten most common jobs for people with a social science degree in the same BLS data. It shows a path into helping governments and companies run better."
       }
     ],
     "mostlySelfEmployed": false,
@@ -135,11 +150,16 @@
         "id": "philosophy",
         "need": "nice-to-have",
         "why": "It uses close reading and argument, and it lets a student try legal work before law school. Choosing it is my judgment, because it isn’t in the BLS top ten."
+      },
+      {
+        "id": "political-science",
+        "need": "nice-to-have",
+        "why": "BLS names social science as a common degree for paralegals. It lets a student try legal work before law school."
       }
     ],
     "mostlySelfEmployed": false,
     "artOrDesign": false,
-    "unsure": "The fit. BLS lists a two-year degree as the typical start, so a philosophy degree is more than the job usually needs."
+    "unsure": "The fit. BLS lists a two-year degree as the typical start, so a philosophy or political science degree is more than the job usually needs."
   },
   {
     "id": "health-services-manager",
@@ -311,11 +331,16 @@
         "id": "game-design-and-development",
         "need": "must-have",
         "why": "O*NET puts video game designers under this BLS job, and a game design guide without a game designer would mislead students. Its figures also cover people who design websites and apps."
+      },
+      {
+        "id": "cognitive-science",
+        "need": "nice-to-have",
+        "why": "O*NET lists user experience jobs under this BLS job, and that work uses what the major teaches about how people see, learn and decide. Choosing it is my judgment."
       }
     ],
     "mostlySelfEmployed": false,
     "artOrDesign": true,
-    "unsure": "The code, the name and the art-or-design answer. BLS has no job only for game designers. O*NET puts them under this one, whose figures also cover people who design websites and apps, and may mostly describe them. I said yes to art or design because the work is visual, but BLS lists it with computer jobs."
+    "unsure": "The code, the name and the art-or-design answer. BLS has no job only for game designers. O*NET puts them under this one, whose figures also cover people who design websites and apps, and may mostly describe them. I said yes to art or design because the work is visual, but BLS lists it with computer jobs. Cognitive Science would use it for user experience work, where “game” in the name may not fit."
   },
   {
     "id": "information-security-analyst",
@@ -628,6 +653,21 @@
         "id": "marketing",
         "need": "must-have",
         "why": "BLS counts both market researchers and marketing specialists in this job, names marketing courses as important for it, and lists no experience as typical first. The guide would mislead students without it."
+      },
+      {
+        "id": "anthropology",
+        "need": "nice-to-have",
+        "why": "BLS names social science as a typical degree for this job, and it uses interviews and watching how people behave. Choosing it is my judgment."
+      },
+      {
+        "id": "economics",
+        "need": "nice-to-have",
+        "why": "BLS names social science as a typical degree for this job and lists no experience as typical first. Choosing it is my judgment."
+      },
+      {
+        "id": "sociology",
+        "need": "nice-to-have",
+        "why": "BLS names social science as a typical degree for this job, and it uses surveys and statistics. Choosing it is my judgment."
       }
     ],
     "mostlySelfEmployed": false,
@@ -861,6 +901,196 @@
     "unsure": "The name. I shortened the BLS name, which also includes tax collectors."
   },
   {
+    "id": "sociologist",
+    "name": "Sociologist",
+    "blsCode": "19-3041",
+    "blsName": "Sociologists",
+    "codeSource": "downloads/occupation.xlsx, sheet “Table 1.2”, row 206; “Criminologist” is an example of this job at https://www.bls.gov/soc/2018/major_groups.htm",
+    "majors": [
+      {
+        "id": "criminology",
+        "need": "nice-to-have",
+        "why": "BLS counts criminologists in this job, so it’s the closest match to the major’s name. It usually needs a master’s."
+      },
+      {
+        "id": "sociology",
+        "need": "must-have",
+        "why": "It’s the job the major is named for, and BLS lists a master’s as the typical start. The guide would mislead students without it."
+      }
+    ],
+    "mostlySelfEmployed": false,
+    "artOrDesign": false,
+    "unsure": "The fit. BLS counts very few of these jobs and lists a master’s as the typical start, so most sociology and criminology graduates won’t work in it. BLS counts criminologists here, so the Criminology guide would show this name too."
+  },
+  {
+    "id": "political-scientist",
+    "name": "Political scientist",
+    "blsCode": "19-3094",
+    "blsName": "Political Scientists",
+    "codeSource": "downloads/occupation.xlsx, sheet “Table 1.2”, row 212; https://www.bls.gov/ooh/life-physical-and-social-science/political-scientists.htm",
+    "majors": [
+      {
+        "id": "international-relations",
+        "need": "must-have",
+        "why": "BLS says international relations is one of the main areas political scientists specialize in, so it’s the BLS job closest to the major. The guide would mislead students without it."
+      },
+      {
+        "id": "political-science",
+        "need": "nice-to-have",
+        "why": "It’s the job the major is named for, and students will expect to see it. BLS lists a master’s as the typical start and counts few of these jobs."
+      }
+    ],
+    "mostlySelfEmployed": false,
+    "artOrDesign": false,
+    "unsure": "The fit. BLS counts few of these jobs, expects the number to shrink, and lists a master’s as the typical start. I chose it for International Relations because BLS has no job named for that major."
+  },
+  {
+    "id": "clinical-or-counseling-psychologist",
+    "name": "Clinical or counseling psychologist",
+    "blsCode": "19-3033",
+    "blsName": "Clinical and Counseling Psychologists",
+    "codeSource": "downloads/occupation.xlsx, sheet “Table 1.2”, row 203; https://www.bls.gov/ooh/life-physical-and-social-science/psychologists.htm",
+    "majors": [
+      {
+        "id": "psychology",
+        "need": "must-have",
+        "why": "It’s the job students picture when they choose this major, and BLS says it typically needs a doctorate. Leaving it out would hide how much school it takes."
+      }
+    ],
+    "mostlySelfEmployed": false,
+    "artOrDesign": false,
+    "unsure": "The code. BLS splits psychologists into four jobs, and this one leaves out school psychologists, workplace psychologists and others. I chose it because it’s the largest and the one I think students picture. It usually needs a doctorate."
+  },
+  {
+    "id": "mental-health-or-substance-abuse-counselor",
+    "name": "Mental health or substance abuse counselor",
+    "blsCode": "21-1018",
+    "blsName": "Substance Abuse, Behavioral Disorder, and Mental Health Counselors",
+    "codeSource": "downloads/occupation.xlsx, sheet “Table 1.2”, row 239; https://www.bls.gov/ooh/community-and-social-service/substance-abuse-behavioral-disorder-and-mental-health-counselors.htm",
+    "majors": [
+      {
+        "id": "psychology",
+        "need": "must-have",
+        "why": "One of the ten most common jobs for people with a psychology degree in the BLS field-of-degree data (2024), and much bigger than psychologist. The guide would mislead students without it."
+      }
+    ],
+    "mostlySelfEmployed": false,
+    "artOrDesign": false,
+    "unsure": "The name and the code. I shortened the BLS name. BLS publishes figures only for the whole group, so the page would show no pay range and no employers. BLS lists a master’s as the typical start, but says some substance abuse counseling jobs take a bachelor’s or less."
+  },
+  {
+    "id": "school-or-career-counselor",
+    "name": "School or career counselor",
+    "blsCode": "21-1012",
+    "blsName": "Educational, Guidance, and Career Counselors and Advisors",
+    "codeSource": "downloads/occupation.xlsx, sheet “Table 1.2”, row 236; https://www.bls.gov/ooh/community-and-social-service/school-and-career-counselors.htm",
+    "majors": [
+      {
+        "id": "psychology",
+        "need": "nice-to-have",
+        "why": "One of the ten most common jobs for people with a psychology degree in the same BLS data. School counselors usually need a master’s."
+      }
+    ],
+    "mostlySelfEmployed": false,
+    "artOrDesign": false,
+    "unsure": "The name. I shortened the BLS name, which also covers college academic advisors. School counselors usually need a master’s, but some advisors may not."
+  },
+  {
+    "id": "child-family-or-school-social-worker",
+    "name": "Child, family or school social worker",
+    "blsCode": "21-1021",
+    "blsName": "Child, Family, and School Social Workers",
+    "codeSource": "downloads/occupation.xlsx, sheet “Table 1.2”, row 242; https://www.bls.gov/ooh/community-and-social-service/social-workers.htm",
+    "majors": [
+      {
+        "id": "psychology",
+        "need": "nice-to-have",
+        "why": "BLS says some employers hire people with a psychology degree for social work jobs that start with a bachelor’s. Choosing it is my judgment."
+      },
+      {
+        "id": "sociology",
+        "need": "nice-to-have",
+        "why": "BLS says some employers hire people with a sociology degree for social work jobs that start with a bachelor’s."
+      }
+    ],
+    "mostlySelfEmployed": false,
+    "artOrDesign": false,
+    "unsure": "The fit. BLS says a social work degree is the most common requirement for starting jobs, though some employers hire people with psychology or sociology degrees. Some states also license this work."
+  },
+  {
+    "id": "probation-officer",
+    "name": "Probation officer",
+    "blsCode": "21-1092",
+    "blsName": "Probation Officers and Correctional Treatment Specialists",
+    "codeSource": "downloads/occupation.xlsx, sheet “Table 1.2”, row 248; https://www.bls.gov/ooh/community-and-social-service/probation-officers-and-correctional-treatment-specialists.htm",
+    "majors": [
+      {
+        "id": "criminology",
+        "need": "must-have",
+        "why": "BLS names criminal justice and social science as typical degrees for this job and lists a bachelor’s as the typical start. Without it, the guide would have no job that usually asks for this level of degree and works directly with people who broke the law."
+      },
+      {
+        "id": "sociology",
+        "need": "nice-to-have",
+        "why": "BLS names social science as a common degree for this job and lists a bachelor’s as the typical start. Choosing it is my judgment."
+      }
+    ],
+    "mostlySelfEmployed": false,
+    "artOrDesign": false,
+    "unsure": "The name. I shortened the BLS name, which also covers correctional treatment specialists."
+  },
+  {
+    "id": "police-officer",
+    "name": "Police officer",
+    "blsCode": "33-3051",
+    "blsName": "Police and Sheriff's Patrol Officers",
+    "codeSource": "downloads/occupation.xlsx, sheet “Table 1.2”, row 545; https://www.bls.gov/ooh/protective-service/police-and-detectives.htm",
+    "majors": [
+      {
+        "id": "criminology",
+        "need": "nice-to-have",
+        "why": "BLS names social science as a common degree for police, and students will expect to see it. Choosing it is my judgment, because the job usually doesn’t need a degree."
+      }
+    ],
+    "mostlySelfEmployed": false,
+    "artOrDesign": false,
+    "unsure": "The name and the fit. I shortened the BLS name, which also covers sheriffs’ patrol officers. BLS lists a high school diploma as the typical start, so a criminology degree is more than the job usually needs."
+  },
+  {
+    "id": "cartographer",
+    "name": "Cartographer",
+    "blsCode": "17-1021",
+    "blsName": "Cartographers and Photogrammetrists",
+    "codeSource": "downloads/occupation.xlsx, sheet “Table 1.2”, row 127; https://www.bls.gov/ooh/architecture-and-engineering/cartographers-and-photogrammetrists.htm",
+    "majors": [
+      {
+        "id": "urban-and-regional-planning",
+        "need": "nice-to-have",
+        "why": "Planning programs usually teach mapping software, and this job is built on it. It usually starts with a bachelor’s. Choosing it is my judgment."
+      }
+    ],
+    "mostlySelfEmployed": false,
+    "artOrDesign": false,
+    "unsure": "The name and the fit. Students may know “Mapmaker” better, and I left out photogrammetrists, who make maps from photos. BLS names mapping, geography and surveying degrees for it, not planning, and some states require a surveyor’s license."
+  },
+  {
+    "id": "museum-technician-or-conservator",
+    "name": "Museum technician or conservator",
+    "blsCode": "25-4013",
+    "blsName": "Museum Technicians and Conservators",
+    "codeSource": "downloads/occupation.xlsx, sheet “Table 1.2”, row 346; https://www.bls.gov/ooh/education-training-and-library/curators-museum-technicians-and-conservators.htm",
+    "majors": [
+      {
+        "id": "anthropology",
+        "need": "nice-to-have",
+        "why": "BLS names archaeology as a related degree for museum technicians and lists a bachelor’s as the typical start. Choosing it is my judgment."
+      }
+    ],
+    "mostlySelfEmployed": false,
+    "artOrDesign": false,
+    "unsure": "The fit. BLS names archaeology as a related degree for museum technicians, not anthropology in general. Conservators usually need a master’s, and the figures cover both."
+  },
+  {
     "id": "registered-nurse",
     "name": "Registered nurse",
     "blsCode": "29-1141",
@@ -903,6 +1133,16 @@
         "id": "philosophy",
         "need": "must-have",
         "why": "The most common job for people with a philosophy or religion degree in the BLS field-of-degree data (2024), and it needs law school."
+      },
+      {
+        "id": "international-relations",
+        "need": "nice-to-have",
+        "why": "The most common job for people with a social science degree in the BLS field-of-degree data (2024). It needs law school."
+      },
+      {
+        "id": "political-science",
+        "need": "must-have",
+        "why": "The most common job for people with a social science degree in the BLS field-of-degree data (2024), which includes political science. Leaving it out would hide a common path and how much school it takes."
       }
     ],
     "mostlySelfEmployed": false,
@@ -1158,6 +1398,11 @@
         "id": "electrical-engineering",
         "need": "nice-to-have",
         "why": "The most common job for people with an engineering degree in the BLS field-of-degree data (2024), and electrical engineering is the largest part of that data. BLS names engineering as a related degree for it."
+      },
+      {
+        "id": "cognitive-science",
+        "need": "must-have",
+        "why": "It’s one of the ten most common jobs in the BLS field-of-degree group that includes cognitive science, and many of these programs teach coding. Making it the must-have is my judgment, because no single job defines this major."
       }
     ],
     "mostlySelfEmployed": false,
@@ -1257,6 +1502,11 @@
         "id": "statistics",
         "need": "nice-to-have",
         "why": "One of the most common jobs for people with a math or statistics degree in the BLS field-of-degree data (2024), and it usually starts with a bachelor’s."
+      },
+      {
+        "id": "cognitive-science",
+        "need": "nice-to-have",
+        "why": "It uses the statistics and computer modeling in the major, though BLS names math and computing degrees for it. Choosing it is my judgment."
       }
     ],
     "mostlySelfEmployed": false,
@@ -1737,6 +1987,11 @@
         "id": "finance",
         "need": "must-have",
         "why": "BLS names finance as the typical degree for this job and lists no experience as typical first. The guide would mislead students without it."
+      },
+      {
+        "id": "economics",
+        "need": "nice-to-have",
+        "why": "It uses the data and market analysis in the major and usually starts with a bachelor’s. Choosing it is my judgment, because BLS names finance and business as the typical degrees."
       }
     ],
     "mostlySelfEmployed": false,
@@ -1774,6 +2029,11 @@
         "id": "human-resource-management",
         "need": "must-have",
         "why": "BLS names human resources as a typical degree for this job, and it’s one of the ten most common jobs for people with a business degree in the BLS field-of-degree data (2024). The guide would mislead students without it."
+      },
+      {
+        "id": "psychology",
+        "need": "nice-to-have",
+        "why": "It usually starts with a bachelor’s, and BLS has named psychology as useful coursework for it. Choosing it is my judgment, because it isn’t in the BLS top ten."
       }
     ],
     "mostlySelfEmployed": false,
@@ -1790,6 +2050,11 @@
         "id": "business-administration",
         "need": "nice-to-have",
         "why": "BLS names business as a typical degree for this job and lists no experience as typical first. Choosing it is my judgment."
+      },
+      {
+        "id": "urban-and-regional-planning",
+        "need": "nice-to-have",
+        "why": "Planners keep projects on time and on budget with many groups involved, and this job usually starts with a bachelor’s and no experience. Choosing it is my judgment."
       }
     ],
     "mostlySelfEmployed": false,
@@ -1832,6 +2097,16 @@
         "id": "sport-management",
         "need": "nice-to-have",
         "why": "It covers the work of promoting a team and dealing with the press, and it usually starts with a bachelor’s. Choosing it is my judgment."
+      },
+      {
+        "id": "international-relations",
+        "need": "nice-to-have",
+        "why": "BLS names social science as a typical degree for this job and lists no experience as typical first. Choosing it is my judgment."
+      },
+      {
+        "id": "political-science",
+        "need": "nice-to-have",
+        "why": "BLS names social science as a typical degree for this job. The work includes speaking for an organization, which fits campaigns and public offices. Choosing it is my judgment."
       }
     ],
     "mostlySelfEmployed": false,
@@ -1848,6 +2123,101 @@
         "id": "sport-management",
         "need": "nice-to-have",
         "why": "One of the ten most common jobs for people with a recreation and fitness degree in the BLS field-of-degree data (2024). BLS names sports management among the fields coaches study."
+      }
+    ],
+    "mostlySelfEmployed": false,
+    "artOrDesign": false
+  },
+  {
+    "id": "anthropologist-or-archeologist",
+    "name": "Anthropologist or archeologist",
+    "blsCode": "19-3091",
+    "blsName": "Anthropologists and Archeologists",
+    "codeSource": "downloads/occupation.xlsx, sheet “Table 1.2”, row 209; https://www.bls.gov/ooh/life-physical-and-social-science/anthropologists-and-archeologists.htm",
+    "majors": [
+      {
+        "id": "anthropology",
+        "need": "must-have",
+        "why": "It’s the job the major is named for, and BLS says it typically needs at least a master’s. The guide would mislead students without it."
+      }
+    ],
+    "mostlySelfEmployed": false,
+    "artOrDesign": false
+  },
+  {
+    "id": "social-science-research-assistant",
+    "name": "Social science research assistant",
+    "blsCode": "19-4061",
+    "blsName": "Social Science Research Assistants",
+    "codeSource": "downloads/occupation.xlsx, sheet “Table 1.2”, row 225; job titles at https://www.onetonline.org/link/details/19-4061.00",
+    "majors": [
+      {
+        "id": "anthropology",
+        "need": "nice-to-have",
+        "why": "BLS says people with a bachelor’s in anthropology and some field or internship experience can work as research assistants."
+      },
+      {
+        "id": "cognitive-science",
+        "need": "nice-to-have",
+        "why": "O*NET says this job includes helping with lab and survey research, and it lets a student try research before graduate school. Choosing it is my judgment."
+      },
+      {
+        "id": "criminology",
+        "need": "nice-to-have",
+        "why": "The major teaches how to collect and study crime data, and this job helps researchers do that. Choosing it is my judgment."
+      },
+      {
+        "id": "sociology",
+        "need": "nice-to-have",
+        "why": "It uses the survey and interview skills in the major, and it usually starts with a bachelor’s. Choosing it is my judgment."
+      }
+    ],
+    "mostlySelfEmployed": false,
+    "artOrDesign": false
+  },
+  {
+    "id": "economist",
+    "name": "Economist",
+    "blsCode": "19-3011",
+    "blsName": "Economists",
+    "codeSource": "downloads/occupation.xlsx, sheet “Table 1.2”, row 199; https://www.bls.gov/ooh/life-physical-and-social-science/economists.htm",
+    "majors": [
+      {
+        "id": "economics",
+        "need": "must-have",
+        "why": "It’s the job the major is named for, and BLS says it typically needs at least a master’s. The guide would mislead students without it."
+      }
+    ],
+    "mostlySelfEmployed": false,
+    "artOrDesign": false
+  },
+  {
+    "id": "budget-analyst",
+    "name": "Budget analyst",
+    "blsCode": "13-2031",
+    "blsName": "Budget Analysts",
+    "codeSource": "downloads/occupation.xlsx, sheet “Table 1.2”, row 78; https://www.bls.gov/ooh/business-and-financial/budget-analysts.htm",
+    "majors": [
+      {
+        "id": "economics",
+        "need": "nice-to-have",
+        "why": "BLS names social science as a typical degree for this job and says economics and statistics courses help. It shows a path into government work."
+      }
+    ],
+    "mostlySelfEmployed": false,
+    "artOrDesign": false
+  },
+  {
+    "id": "urban-or-regional-planner",
+    "name": "Urban or regional planner",
+    "blsCode": "19-3051",
+    "blsName": "Urban and Regional Planners",
+    "codeSource": "downloads/occupation.xlsx, sheet “Table 1.2”, row 207; https://www.bls.gov/ooh/life-physical-and-social-science/urban-and-regional-planners.htm",
+    "majors": [
+      {
+        "id": "urban-and-regional-planning",
+        "need": "must-have",
+        "why": "It’s the job the major is named for. BLS says planners typically need a bachelor’s or master’s from an accredited planning program, and lists a master’s as the typical start. The guide would mislead students without it."
       }
     ],
     "mostlySelfEmployed": false,
