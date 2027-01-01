@@ -1,6 +1,6 @@
 {
   "id": "nursing",
-  "version": "fc8d8d4292d0",
+  "version": "c532c966bddb",
   "rounds": [
     {
       "round": 1,
@@ -774,6 +774,28 @@
           "source": "ohio-university-nursing-admission",
           "result": "supported",
           "why": "The words haven’t changed since round 2. The page’s own text still says admission to nursing “is more selective than general University admission”. “Can be” fits a fact from one college.",
+          "sendTo": "nobody"
+        }
+      ]
+    },
+    {
+      "round": 4,
+      "date": "2027-01-01",
+      "results": [
+        {
+          "where": "careers.jobs registered-nurse a",
+          "claim": "A bachelor’s (four-year) degree in nursing is one path to this job.",
+          "source": "bls-registered-nurses",
+          "result": "supported",
+          "why": "The page-reading tool gave the same words as the saved passage. bls.gov refuses a plain download, so a person should still compare them. A bachelor’s degree in nursing is the first of the three education paths it lists. “(four-year)” isn’t in the saved passage. It’s the style guide’s explanation of a bachelor’s degree, and the reviewer notes say so. If a student reads it as how long the degree takes, the same page still backs it: it says bachelor’s programs in nursing “typically take 4 years to complete”. The tool also gave “typically take 4 years” for associate degrees in nursing, so the line shouldn’t be read as saying that the other paths are shorter. It doesn’t say that.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "careers.jobs registered-nurse b",
+          "claim": "Employers, especially hospitals, may require one.",
+          "source": "bls-registered-nurses",
+          "result": "supported",
+          "why": "The words haven’t changed since round 3. The page-reading tool gave the same words as the saved passage: “However, employers—particularly those in hospitals—may require a bachelor’s degree.” bls.gov refuses a plain download, so a person should still compare them. “One” still means a bachelor’s degree in nursing, and the guide keeps “may”.",
           "sendTo": "nobody"
         }
       ]

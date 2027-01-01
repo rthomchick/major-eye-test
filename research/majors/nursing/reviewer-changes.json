@@ -1,28 +1,7 @@
 [
   {
-    "where": "whoItFits.thinkTwice 3",
-    "change": "Add hazardous drugs. The BLS passage (f37) says nurses frequently come into contact with them, and the guide leaves that out. Wording Richard approved: “You’d rather avoid infections and hazardous drugs. Nurses can come into contact with both.”",
-    "sendTo": "drafter",
-    "by": "Richard",
-    "date": "2027-01-01"
-  },
-  {
-    "where": "careers.whatAiChanges",
-    "change": "Rewrite it. “Could take over tasks like feeding” reads as alarming and odd, and the source says “assisting or taking over”. “Lifting patients is hands-on” is weak, because its source doesn’t mention AI. Wording Richard approved: “AI is being used more for nurses’ records and paperwork.[a] The American Nurses Association says it doesn’t replace nursing skills or judgment.[c]” The second sentence uses fact f105.",
-    "sendTo": "drafter",
-    "by": "Richard",
-    "date": "2027-01-01"
-  },
-  {
     "where": "careers.jobs registered-nurse",
-    "change": "Make it clear. “This major is one path here” is vague. Wording Richard approved: “A bachelor’s in nursing is one path to this job.[a] Employers, especially hospitals, may require one.[b]” It uses the same two sources.",
-    "sendTo": "drafter",
-    "by": "Richard",
-    "date": "2027-01-01"
-  },
-  {
-    "where": "getReady.howYouGetIn",
-    "change": "“You apply, sometimes during college” doesn’t quite say that there are two ways in. Wording Richard approved: “Apply in high school or in college.[a][b] It can be harder than getting into college.[c]”",
+    "change": "Explain “bachelor’s” in this line. Wording Richard approved: “A bachelor’s (four-year) degree in nursing is one path to this job.[a] Employers, especially hospitals, may require one.[b]” It uses the same two sources.",
     "sendTo": "drafter",
     "by": "Richard",
     "date": "2027-01-01"

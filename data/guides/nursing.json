@@ -40,7 +40,7 @@
     },
     {
       "about": "careers.jobs registered-nurse",
-      "note": "The line no longer explains “bachelor’s” as a four-year college degree. The style guide asks for an explanation the first time a term appears on a page."
+      "note": "“(four-year)” explains the term “bachelor’s”, following the style guide’s list of terms. It isn’t from the Bureau of Labor Statistics passage (f81), and it isn’t a claim about how long a nursing degree takes. The check script warns about it as a number word."
     },
     {
       "about": "careers.whatAiChanges",
@@ -346,7 +346,7 @@
       {
         "job": "registered-nurse",
         "line": {
-          "text": "A bachelor’s in nursing is one path to this job.[a] Employers, especially hospitals, may require one.[b]",
+          "text": "A bachelor’s (four-year) degree in nursing is one path to this job.[a] Employers, especially hospitals, may require one.[b]",
           "proof": {
             "a": {
               "source": "bls-registered-nurses",
