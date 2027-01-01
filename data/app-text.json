@@ -1075,6 +1075,48 @@
     "when": "Major page, career details"
   },
   {
+    "id": "degree.noFormalEducationalCredential",
+    "kind": "label",
+    "text": "No degree or diploma needed",
+    "when": "Major page, career details"
+  },
+  {
+    "id": "degree.highSchoolDiplomaOrEquivalent",
+    "kind": "label",
+    "text": "High school diploma or GED",
+    "when": "Major page, career details"
+  },
+  {
+    "id": "degree.someCollegeNoDegree",
+    "kind": "label",
+    "text": "Some college",
+    "when": "Major page, career details"
+  },
+  {
+    "id": "degree.postsecondaryNondegreeAward",
+    "kind": "label",
+    "text": "Career certificate",
+    "when": "Major page, career details"
+  },
+  {
+    "id": "degree.associatesDegree",
+    "kind": "label",
+    "text": "Associate degree",
+    "when": "Major page, career details"
+  },
+  {
+    "id": "degree.mastersDegree",
+    "kind": "label",
+    "text": "Master’s degree",
+    "when": "Major page, career details"
+  },
+  {
+    "id": "degree.doctoralOrProfessionalDegree",
+    "kind": "label",
+    "text": "Doctorate or professional degree",
+    "when": "Major page, career details"
+  },
+  {
     "id": "picks.times",
     "kind": "built-sentence",
     "text": "Picked {number} times",

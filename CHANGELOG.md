@@ -7,6 +7,7 @@ What changed in Major Eye Test, newest first.
 ### Added
 
 - `npm run figures`, which fills in the outcome figures, and job figures once jobs are approved, from the yearly files. A figure that isn’t published is left out and listed. It can show a job’s figures with the file and row each came from, without saving anything.
+- Plain names for the 62 kinds of employer and 7 degree levels that BLS uses.
 - Outcome figures: pay for 170 College Scorecard groups, and the shares and unemployment for 68 New York Fed groups, in `data/figures/outcome-groups.json`. Figures for all U.S. jobs and all recent graduates are in `data/figures/comparisons.json`.
 - Outcome groups for all 290 majors, in `data/majors.json`, and how each of the 244 groups reads in a sentence, in `data/outcome-groups.json`. 272 majors have a College Scorecard group and 158 have a New York Fed group. The rest say “none”. Richard approved them on Dec 31, 2026; the reasons are in `research/majors/outcome-groups.md`.
 - A source on file for the sentence about AI and fewer young workers being hired. Pages don’t show it yet.
