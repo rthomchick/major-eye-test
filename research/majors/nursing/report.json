@@ -1,0 +1,712 @@
+{
+  "id": "nursing",
+  "version": "32dd35546e5c",
+  "rounds": [
+    {
+      "round": 1,
+      "date": "2027-01-01",
+      "results": [
+        {
+          "where": "tagline",
+          "claim": "Care for patients, with a nurse supervising, before you finish your degree.",
+          "source": "bls-registered-nurses, ana-nursing-clinicals",
+          "result": "supported",
+          "why": "The page-reading tool gave the same words as the saved passage. bls.gov refuses a plain download, so a person should still compare them. BLS says all programs include supervised clinical experience. The American Nurses Association page, read in its own text, says a registered nurse instructor supervises and lists patient care tasks.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "whatItsLike.overview a",
+          "claim": "You usually take anatomy, physiology, microbiology and psychology.",
+          "source": "bls-registered-nurses",
+          "result": "supported",
+          "why": "The page-reading tool gave the same words as the saved passage. bls.gov refuses a plain download, so a person should still compare them. “Usually” is the source’s own word.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "whatItsLike.overview b",
+          "claim": "All programs also include supervised practice with patients, called clinicals.",
+          "source": "bls-registered-nurses",
+          "result": "supported",
+          "why": "The page-reading tool gave the same words as the saved passage. bls.gov refuses a plain download, so a person should still compare them. The source says “All programs”.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "whatItsLike.overview c",
+          "claim": "In clinicals, you use skills from class and the lab",
+          "source": "ana-nursing-clinicals",
+          "result": "supported",
+          "why": "Word for word on the page. Nothing around it limits it.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "whatItsLike.overview d",
+          "claim": "in places that give health care.",
+          "source": "ana-nursing-clinicals",
+          "result": "supported",
+          "why": "Word for word on the page, which goes on to list hospitals, long-term care, clinics and community settings.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "whatItsLike.overview e",
+          "claim": "They’re unpaid",
+          "source": "ana-nursing-clinicals",
+          "result": "supported",
+          "why": "Word for word on the page.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "whatItsLike.overview f",
+          "claim": "at some colleges they can fall on nights and weekends (first college)",
+          "source": "uic-nursing-clinical-experiences",
+          "result": "supported",
+          "why": "Word for word on the page. It says “may include” and “occasional night shifts”, and the guide says “can”.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "whatItsLike.overview g",
+          "claim": "at some colleges they can fall on nights and weekends (second college)",
+          "source": "university-of-arizona-nursing-faq",
+          "result": "supported",
+          "why": "Word for word on the page, misspelling included. It says “may be on nights and weekends”. Two colleges back “some colleges”.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "whatItsLike.firstYearCourses",
+          "claim": "Human anatomy, Chemistry, Psychology, Writing",
+          "source": "university-of-iowa-nursing-plans-of-study, ventura-college-nursing-degree",
+          "result": "supported",
+          "why": "All four are in the first year of both plans. Iowa’s writing course is called Rhetoric. Iowa’s page calls its plan typical and says schedules may vary. Both records match their pages.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "whatItsLike.inCollege",
+          "claim": "Science classes",
+          "source": "bls-registered-nurses",
+          "result": "supported",
+          "why": "The page-reading tool gave the same words as the saved passage. bls.gov refuses a plain download, so a person should still compare them.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "whatItsLike.inCollege",
+          "claim": "Lab practice",
+          "source": "ana-nursing-clinicals",
+          "result": "supported",
+          "why": "The page says students learn skills in classroom and laboratory settings.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "whatItsLike.inCollege",
+          "claim": "Supervised patient care",
+          "source": "ana-nursing-clinicals",
+          "result": "supported",
+          "why": "The page says a registered nurse instructor supervises, and lists patient care tasks.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "whatItsLike.inCollege",
+          "claim": "Unpaid clinicals",
+          "source": "ana-nursing-clinicals",
+          "result": "supported",
+          "why": "The page says clinical time is unpaid.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "whatItsLike.inCollege",
+          "claim": "Nights at some colleges",
+          "source": "uic-nursing-clinical-experiences, university-of-arizona-nursing-faq",
+          "result": "supported",
+          "why": "Both pages say that clinicals may be at night.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "whatItsLike.atWork",
+          "claim": "Working on a team",
+          "source": "onet-registered-nurses",
+          "result": "supported",
+          "why": "The task is word for word on O*NET’s list.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "whatItsLike.atWork",
+          "claim": "Walking and standing",
+          "source": "bls-registered-nurses",
+          "result": "supported",
+          "why": "The page-reading tool gave the same words as the saved passage. bls.gov refuses a plain download, so a person should still compare them.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "whatItsLike.atWork",
+          "claim": "Lifting patients",
+          "source": "bls-registered-nurses",
+          "result": "supported",
+          "why": "The page-reading tool gave the same words as the saved passage. bls.gov refuses a plain download, so a person should still compare them.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "whatItsLike.atWork",
+          "claim": "Detailed records",
+          "source": "onet-registered-nurses",
+          "result": "supported",
+          "why": "The task is word for word on O*NET’s list.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "whatItsLike.atWork",
+          "claim": "Nights in some jobs",
+          "source": "bls-registered-nurses",
+          "result": "supported",
+          "why": "The page-reading tool gave the same words as the saved passage. bls.gov refuses a plain download, so a person should still compare them. It says hospital and nursing care nurses “may work nights”.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "whatItsLike.atWork",
+          "claim": "Office hours in some jobs",
+          "source": "bls-registered-nurses",
+          "result": "supported",
+          "why": "The page-reading tool gave the same words as the saved passage. bls.gov refuses a plain download, so a person should still compare them. It says nurses in offices and schools are “more likely to work regular business hours”.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "whatItsLike.sliders 1",
+          "claim": "Programs usually include anatomy, physiology and microbiology.",
+          "source": "bls-registered-nurses",
+          "result": "supported",
+          "why": "The page-reading tool gave the same words as the saved passage. bls.gov refuses a plain download, so a person should still compare them. The facts in the reason support a 4.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "whatItsLike.sliders 2",
+          "claim": "Math varies by college. It can include statistics and working out doses.",
+          "source": "csulb-nursing-faq, umass-nursing-dosage-exam",
+          "result": "supported",
+          "why": "Long Beach accepts only statistics for that prerequisite, and UMass Amherst requires a dose test. Both passages are on their pages. The facts support a 3.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "whatItsLike.sliders 3",
+          "claim": "Nurses may walk, bend and stand a lot. They also keep detailed records.",
+          "source": "bls-registered-nurses, onet-registered-nurses",
+          "result": "supported",
+          "why": "The page-reading tool gave the same words as the saved passage. bls.gov refuses a plain download, so a person should still compare them. The guide keeps BLS’s “may”. The record-keeping task is on O*NET’s page.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "whatItsLike.sliders 4",
+          "claim": "Hospital nurses may work nights. Offices are more likely to have regular hours.",
+          "source": "bls-registered-nurses",
+          "result": "supported",
+          "why": "The page-reading tool gave the same words as the saved passage. bls.gov refuses a plain download, so a person should still compare them. The guide keeps “may” and “more likely”.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "whatItsLike.sliders 5",
+          "claim": "Nurses have to cope with suffering, emergencies and other stress.",
+          "source": "bls-registered-nurses",
+          "result": "supported",
+          "why": "The page-reading tool gave the same words as the saved passage. bls.gov refuses a plain download, so a person should still compare them. The source says nurses “need” to be able to cope. The survey shares in the reason (42% and 57%) match O*NET’s page.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "whatItsLike.dayInTheLife 7 am",
+          "claim": "Meet your group. Go over your patient assignments together.",
+          "source": "nyu-nursing-clinical-day",
+          "result": "supported",
+          "why": "The page’s 7:00 stop says the group meets and goes over patient assignments. It’s one student’s post, and it says every clinical experience varies.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "whatItsLike.dayInTheLife 8 am",
+          "claim": "Read patients’ charts. First, meet the nurse you’re paired with.",
+          "source": "nyu-nursing-clinical-day",
+          "result": "supported",
+          "why": "The page’s 8:00 stop says both, in that order. It’s one student’s post, and it says every clinical experience varies.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "whatItsLike.dayInTheLife 9 am",
+          "claim": "Meet a patient. Check them from head to toe.",
+          "source": "nyu-nursing-clinical-day",
+          "result": "supported",
+          "why": "The page’s 9:00 stop describes a head-to-toe assessment. It’s one student’s post, and it says every clinical experience varies.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "whatItsLike.dayInTheLife 10 am",
+          "claim": "Help with basic care. You may also give medicine, with supervision.",
+          "source": "nyu-nursing-clinical-day",
+          "result": "supported",
+          "why": "The page says students may give medicine under supervision, “depending on your clinical sequence”. “May” covers that. It’s one student’s post, and it says every clinical experience varies.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "whatItsLike.dayInTheLife 1 pm",
+          "claim": "Check patients again. Write up the care you gave, then talk it over as a group.",
+          "source": "nyu-nursing-clinical-day",
+          "result": "supported",
+          "why": "The page’s 1:00 to 3:00 stop covers the first two. The group talk is at 3:00 there, as the reviewer note says. It’s one student’s post, and it says every clinical experience varies.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "whoItFits.interestScores R",
+          "claim": "Nurses prepare patients for exams and treatments, and set up rooms and tools.",
+          "source": "onet-registered-nurses",
+          "result": "supported",
+          "why": "Both tasks are on O*NET’s list. Its Realistic rating is 41 of 100, fourth, as the reason says.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "whoItFits.interestScores I",
+          "claim": "Nurses watch for changes in patients and make sense of test results.",
+          "source": "onet-registered-nurses",
+          "result": "supported",
+          "why": "Both tasks are on O*NET’s list. Its Investigative rating is 62, one point below Conventional, as the reason says.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "whoItFits.interestScores A",
+          "claim": "Making art or performing is a very small part of this work.",
+          "source": "onet-registered-nurses",
+          "result": "supported",
+          "why": "O*NET’s Artistic rating is 6 of 100, the lowest of the six.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "whoItFits.interestScores S",
+          "claim": "Nurses teach people and families about health and preventing disease.",
+          "source": "onet-registered-nurses",
+          "result": "supported",
+          "why": "The task is on O*NET’s list. Its Social rating is 76, the highest.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "whoItFits.interestScores E",
+          "claim": "Some nurses direct other health care staff.",
+          "source": "onet-registered-nurses",
+          "result": "supported",
+          "why": "The task is on O*NET’s list. Its Enterprising rating is 23, fifth of six.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "whoItFits.interestScores C",
+          "claim": "Nurses keep accurate, detailed records.",
+          "source": "onet-registered-nurses",
+          "result": "supported",
+          "why": "The task is word for word on O*NET’s list. Its Conventional rating is 63, second. The reason explains the tie with Investigative.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "whoItFits.loveIt 1",
+          "claim": "You like learning how the body works, then using it to care for someone.",
+          "source": "bls-registered-nurses, ana-nursing-clinicals",
+          "result": "supported",
+          "why": "The course list and the sentence about using class skills in clinicals back it.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "whoItFits.loveIt 2",
+          "claim": "You like teaching people how to stay healthy.",
+          "source": "onet-registered-nurses",
+          "result": "supported",
+          "why": "Teaching about health and preventing disease is on O*NET’s task list.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "whoItFits.loveIt 3",
+          "claim": "You like noticing changes in people and keeping careful notes.",
+          "source": "onet-registered-nurses",
+          "result": "supported",
+          "why": "Both tasks are on O*NET’s list.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "whoItFits.loveIt 4",
+          "claim": "You like working with a team to plan someone’s care.",
+          "source": "onet-registered-nurses",
+          "result": "supported",
+          "why": "The task about planning care with the health care team is on O*NET’s list.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "whoItFits.thinkTwice 1",
+          "claim": "Hospital shifts may include nights, weekends or holidays.",
+          "source": "bls-registered-nurses",
+          "result": "supported",
+          "why": "The page-reading tool gave the same words as the saved passage. bls.gov refuses a plain download, so a person should still compare them. The guide keeps “may”.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "whoItFits.thinkTwice 2",
+          "claim": "Nurses often lift or move people, and it can injure their backs.",
+          "source": "bls-registered-nurses",
+          "result": "supported",
+          "why": "The page-reading tool gave the same words as the saved passage. bls.gov refuses a plain download, so a person should still compare them. “Often” is the source’s own word.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "whoItFits.thinkTwice 3",
+          "claim": "Nurses may be in close contact with infectious diseases.",
+          "source": "bls-registered-nurses",
+          "result": "supported",
+          "why": "The page-reading tool gave the same words as the saved passage. bls.gov refuses a plain download, so a person should still compare them. The guide keeps “may”.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "whoItFits.thinkTwice 4",
+          "claim": "Nurses have to cope with suffering and emergencies.",
+          "source": "bls-registered-nurses",
+          "result": "supported",
+          "why": "The page-reading tool gave the same words as the saved passage. bls.gov refuses a plain download, so a person should still compare them.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "whoItFits.thinkTwice 5",
+          "claim": "Clinicals take time, and they’re unpaid.",
+          "source": "university-of-arizona-nursing-faq, ana-nursing-clinicals",
+          "result": "supported",
+          "why": "Arizona’s page says clinical days can be long and recommends limited work hours. The American Nurses Association page says clinicals are unpaid.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "careers.jobs registered-nurse a",
+          "claim": "This major is one path here.",
+          "source": "bls-registered-nurses",
+          "result": "supported",
+          "why": "The page-reading tool gave the same words as the saved passage. bls.gov refuses a plain download, so a person should still compare them. A bachelor’s in nursing is one of its three paths.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "careers.jobs registered-nurse b",
+          "claim": "Employers, especially hospitals, may require a bachelor’s degree.",
+          "source": "bls-registered-nurses",
+          "result": "supported",
+          "why": "The page-reading tool gave the same words as the saved passage. bls.gov refuses a plain download, so a person should still compare them. The guide keeps “may”.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "careers.jobs nurse-practitioner a",
+          "claim": "Nurses get their registered nurse license first",
+          "source": "bls-advanced-practice-nurses",
+          "result": "supported",
+          "why": "The page-reading tool gave the same words as the saved passage. bls.gov refuses a plain download, so a person should still compare them.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "careers.jobs nurse-practitioner b",
+          "claim": "then earn at least a master’s degree.",
+          "source": "bls-advanced-practice-nurses",
+          "result": "supported",
+          "why": "The page-reading tool gave the same words as the saved passage. bls.gov refuses a plain download, so a person should still compare them. The page says the same thing in two other places.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "careers.jobs health-services-manager a",
+          "claim": "Nurses can move up to director of nursing and similar jobs.",
+          "source": "bls-registered-nurses",
+          "result": "supported",
+          "why": "The page-reading tool gave the same words as the saved passage. bls.gov refuses a plain download, so a person should still compare them.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "careers.jobs health-services-manager b",
+          "claim": "Increasingly, these jobs require a graduate degree.",
+          "source": "bls-registered-nurses",
+          "result": "supported",
+          "why": "The page-reading tool gave the same words as the saved passage. bls.gov refuses a plain download, so a person should still compare them. “Increasingly” is the source’s own word.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "careers.whatAiChanges a",
+          "claim": "AI mainly helps nurses with records and office tasks.",
+          "source": "aha-how-nurses-use-ai",
+          "result": "writing-problem",
+          "why": "Source says AI is “increasingly being used to support nursing workflows, particularly documentation and other administrative tasks”. “Particularly” doesn’t prove “mainly”. The same page says nurses use AI in “a variety of clinical and administrative workflows”. “AI is helping more nurses, especially with records and office tasks” would match.",
+          "sendTo": "drafter"
+        },
+        {
+          "where": "careers.whatAiChanges b",
+          "claim": "Lifting patients is hands-on.",
+          "source": "bls-registered-nurses",
+          "result": "supported",
+          "why": "The page-reading tool gave the same words as the saved passage. bls.gov refuses a plain download, so a person should still compare them. The sentence makes no claim about AI, and BLS doesn’t link lifting to AI either.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "careers.whatAiChanges c",
+          "claim": "The American Nurses Association says AI could take over tasks like feeding.",
+          "source": "ana-artificial-intelligence-position",
+          "result": "supported",
+          "why": "Word for word on the page, which also says AI “might replace a nurse’s need to feed”. The guide names the association. The statement took effect in 2022, and its record says so.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "careers.beforeFirstJob 2 a",
+          "claim": "Some states require a criminal background check for a license.",
+          "source": "bls-registered-nurses",
+          "result": "supported",
+          "why": "The page-reading tool gave the same words as the saved passage. bls.gov refuses a plain download, so a person should still compare them. It says this requirement varies by state.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "careers.beforeFirstJob 2 b",
+          "claim": "Places where you do clinicals may too.",
+          "source": "csulb-nursing-faq",
+          "result": "supported",
+          "why": "Word for word on the page. It says most of its health care agencies require a check, so “may” is fair for other colleges.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "careers.beforeFirstJob 3 a",
+          "claim": "You need to finish an approved program and pass an exam to get a license.",
+          "source": "bls-registered-nurses",
+          "result": "supported",
+          "why": "The page-reading tool gave the same words as the saved passage. bls.gov refuses a plain download, so a person should still compare them. The source says “must”.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "careers.beforeFirstJob 3 b",
+          "claim": "Check your state’s rules before you sign up.",
+          "source": "ncsbn-nclex-exams",
+          "result": "supported",
+          "why": "Word for word on the page.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "getReady.howYouGetIn a",
+          "claim": "By application",
+          "source": "uc-irvine-nursing-admissions",
+          "result": "supported",
+          "why": "Word for word on the page. First-year students apply to the nursing major through the university’s application.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "getReady.howYouGetIn b",
+          "claim": "sometimes after you start college.",
+          "source": "indiana-university-nursing-direct-admission",
+          "result": "supported",
+          "why": "All three parts are on the page. Students not picked for direct admission start in pre-nursing and apply later.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "getReady.howYouGetIn c",
+          "claim": "Getting in isn’t guaranteed.",
+          "source": "csulb-nursing-faq",
+          "result": "supported",
+          "why": "Word for word on the page.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "getReady.howYouGetIn",
+          "claim": "Left out: nursing can be harder to get into than the college itself.",
+          "source": "ohio-university-nursing-admission",
+          "result": "writing-problem",
+          "why": "The evidence has this hard fact (f64), but it isn’t in the guide or its reviewer notes. Ohio University says nursing admission “is more selective than general University admission”. “Isn’t guaranteed” is softer. Two more pages the guide already uses agree: UC Irvine says “competitive and highly selective”, and Indiana says direct admission is “highly competitive”. Say it plainly and name the college, or say “can be”.",
+          "sendTo": "drafter"
+        },
+        {
+          "where": "getReady.whereToCheck",
+          "claim": "Ask your state board of nursing if it’s approved.",
+          "source": "ncsbn-approval-of-nursing-programs",
+          "result": "supported",
+          "why": "The page says graduates must show they finished an approved program before they can take the national exam.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "getReady.whatToDo.communityCollege a",
+          "claim": "become a nurse with an associate degree",
+          "source": "bls-registered-nurses",
+          "result": "supported",
+          "why": "The page-reading tool gave the same words as the saved passage. bls.gov refuses a plain download, so a person should still compare them. An associate degree is one of its three paths.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "getReady.whatToDo.communityCollege b",
+          "claim": "and finish a bachelor’s later",
+          "source": "bls-registered-nurses",
+          "result": "supported",
+          "why": "The page-reading tool gave the same words as the saved passage. bls.gov refuses a plain download, so a person should still compare them. It says these nurses “may go back to school” through an RN-to-BSN program.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "getReady.collegesLookFor.everyone 1",
+          "claim": "In a survey, colleges said grades and challenging classes matter most.",
+          "source": "nacac-admission-factors",
+          "result": "supported",
+          "why": "Word for word on the page. It covers first-time freshmen at member four-year colleges, fall 2023, and the college, not nursing. A search found no newer edition.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "getReady.collegesLookFor.everyone 2",
+          "claim": "Some nursing programs ask for both in high school.",
+          "source": "uc-irvine-nursing-admissions, ohio-university-nursing-admission",
+          "result": "supported",
+          "why": "Both passages are on their pages. UC Irvine asks every first-year nursing applicant. Ohio University asks only for direct admission. Two programs back “some”.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "getReady.collegesLookFor.everyone 3",
+          "claim": "Ohio University asks for math if you want to start in nursing.",
+          "source": "ohio-university-nursing-admission",
+          "result": "supported",
+          "why": "The math units are a minimum for direct admission, and direct entry has to meet the same minimums. The guide gives that limit as “if you want to start in nursing”.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "getReady.collegesLookFor.everyone 4",
+          "claim": "Indiana University also looks at health care work and volunteering.",
+          "source": "indiana-university-nursing-direct-admission",
+          "result": "writing-problem",
+          "why": "The page says this only about direct admission from high school. It also says “the majority of nursing students will still be admitted traditionally”, and doesn’t say experience counts there. The guide drops that limit, though the line above it keeps Ohio’s. Add “for direct admission” or similar.",
+          "sendTo": "drafter"
+        },
+        {
+          "where": "getReady.collegesLookFor.transfer 1",
+          "claim": "Some programs require chemistry, anatomy and physiology first.",
+          "source": "ucla-nursing-transfer-preparation, csulb-nursing-faq",
+          "result": "supported",
+          "why": "All three are required at both, and the passages are on their pages. Long Beach wants them finished before its application period.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "getReady.collegesLookFor.transfer 2",
+          "claim": "Some programs limit how old your science classes can be.",
+          "source": "csulb-nursing-faq, indiana-university-nursing-time-limits-2026",
+          "result": "supported",
+          "why": "Both passages are on their pages. Indiana also lets students prove older knowledge by test or portfolio. Its page sits at the 2026–27 address and was updated in May 2026, but its header still says 2024–2025.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "getReady.collegesLookFor.transfer 3",
+          "claim": "Programs can set a minimum GPA and minimum grades.",
+          "source": "ucla-nursing-transfer-preparation",
+          "result": "supported",
+          "why": "Both passages are on the page. “Can” fits one college.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "getReady.tips 1",
+          "claim": "Khan Academy has a free high school chemistry course online.",
+          "source": "khan-academy-about, khan-academy-high-school-chemistry",
+          "result": "supported",
+          "why": "Read in a browser. The course page shows 11 units, and the About page says Khan Academy is free for anyone.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "getReady.tips 2",
+          "claim": "Job shadowing: Indiana University suggests it.",
+          "source": "indiana-university-nursing-direct-admission",
+          "result": "supported",
+          "why": "The page lists shadowing among its recommended experiences for direct admission applicants.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "getReady.tips 3 (Khan Academy)",
+          "claim": "Try Khan Academy’s free lessons on the body.",
+          "source": "khan-academy-about, khan-academy-health-and-medicine",
+          "result": "supported",
+          "why": "Read in a browser. The course has units on body systems and on circulatory anatomy.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "getReady.tips 3 (OpenStax)",
+          "claim": "OpenStax also has a free college textbook on anatomy and physiology.",
+          "source": "openstax-anatomy-and-physiology",
+          "result": "supported",
+          "why": "Word for word on the page. It’s written for a two-semester college course.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "getReady.tips 4",
+          "claim": "California State University, Long Beach accepts ones that match its own.",
+          "source": "csulb-nursing-faq",
+          "result": "source-problem",
+          "why": "The saved passage (f120) is exact, but it leaves out a limit in the next answer on the page: “If you are coming from a community college outside of California or a non-CSU university, we cannot guarantee your course will be accepted”. Readers in other states would take “accepts” as a yes. Save that limit, so the tip can include it or use another example.",
+          "sendTo": "researcher"
+        },
+        {
+          "where": "getReady.tips 5 (waiting list)",
+          "claim": "A college may keep a waiting list",
+          "source": "ventura-college-nursing-degree",
+          "result": "supported",
+          "why": "Word for word on the page.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "getReady.tips 5 (apply again)",
+          "claim": "or have you apply again if you’re not picked.",
+          "source": "citrus-college-nursing-faq",
+          "result": "supported",
+          "why": "Word for word on the page.",
+          "sendTo": "nobody"
+        }
+      ],
+      "quotes": [
+        {
+          "words": "Apprehension, uncertainty, waiting, expectation, fear of surprise, do a patient more harm than any exertion.",
+          "link": "https://www.gutenberg.org/files/17366/17366-h/17366-h.htm",
+          "result": "source-problem",
+          "why": "The words are exact, are Nightingale’s, and mean the same in context. The year isn’t proved. The linked book is the London edition, which shows no printed date, and the evidence file takes 1860 from a different edition, published in New York. A web search suggests the London edition came out in 1859, but the library catalog record wouldn’t open. Link a dated edition that matches the year."
+        },
+        {
+          "words": "Every nurse ought to be careful to wash her hands very frequently during the day.",
+          "link": "https://www.gutenberg.org/files/17366/17366-h/17366-h.htm",
+          "result": "writing-problem",
+          "why": "The words are exact and are Nightingale’s, but the setup line is wrong. It says “on keeping patients’ rooms clean”, and the sentence is in the chapter “Personal Cleanliness”, about washing patients. The chapter on rooms is the one before. The year has the same problem as the first quote."
+        }
+      ]
+    },
+    {
+      "round": 2,
+      "date": "2027-01-01",
+      "results": [
+        {
+          "where": "careers.whatAiChanges a",
+          "claim": "AI is helping nurses more, especially with records.",
+          "source": "aha-how-nurses-use-ai",
+          "result": "supported",
+          "why": "Fixed since round 1. The page’s own text says AI is “increasingly being used to support nursing workflows, particularly documentation and other administrative tasks”. “More” matches “increasingly”, and “especially” matches “particularly”. It still fits the “probablyNot” answer.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "getReady.howYouGetIn a",
+          "claim": "You apply,",
+          "source": "uc-irvine-nursing-admissions",
+          "result": "supported",
+          "why": "Reworded since round 1. UC Irvine’s page says first-year applicants to nursing “will apply by completing the online UC Application”.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "getReady.howYouGetIn b",
+          "claim": "sometimes during college.",
+          "source": "indiana-university-nursing-direct-admission",
+          "result": "supported",
+          "why": "Reworded since round 1. Indiana’s page says students who aren’t picked for direct admission “will apply to the BSN program after completing all pre-nursing coursework”, and that most are admitted that way. “Sometimes” is right, because direct admission happens before college.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "getReady.howYouGetIn c",
+          "claim": "It can be harder than getting into college.",
+          "source": "ohio-university-nursing-admission",
+          "result": "supported",
+          "why": "Added since round 1, so the hard fact is no longer left out. Ohio University’s page says admission to its nursing program “is more selective than general University admission”. “Can be” fits a fact from one college, and the reviewer notes say so.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "getReady.collegesLookFor.everyone 4",
+          "claim": "Indiana University looks at this if you want to start in nursing.",
+          "source": "indiana-university-nursing-direct-admission",
+          "result": "supported",
+          "why": "Fixed since round 1. The line now keeps the limit to direct admission. The page bases its invitation on grades and “experiential engagement”, and lists “Hands-on healthcare experiences” among the experiences it encourages. The volunteering claim is gone from the line.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "getReady.tips 4",
+          "claim": "A class that counts at one may not count at another.",
+          "source": "csulb-nursing-faq",
+          "result": "supported",
+          "why": "Fixed since round 1. The line that Long Beach accepts matching classes is gone. The page says “do not assume a course is equivalent even if it is accepted by another nursing program”. It’s one college’s rule, and “may not” doesn’t claim more than that. The corrected evidence (f120) is also exact and now has the limit on courses from outside California, but the guide no longer uses it.",
+          "sendTo": "nobody"
+        }
+      ]
+    }
+  ]
+}

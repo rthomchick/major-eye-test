@@ -1245,11 +1245,11 @@
       "id": "f120",
       "question": "q23",
       "field": "getReady.tips",
-      "fact": "One university lets students take its nursing prerequisites at any college, if the courses match.",
+      "fact": "One university lets students take its nursing prerequisites at any college, if the courses match its own. It can’t guarantee that it will accept courses from community colleges outside California, or from universities outside the California State University system.",
       "source": "csulb-nursing-faq",
-      "passage": "Students may take the prerequisites at any college or university if the courses taken are equivalent in units and content",
+      "passage": "Students may take the prerequisites at any college or university if the courses taken are equivalent in units and content / If you are coming from a community college outside of California or a non-CSU university, we cannot guarantee your course will be accepted at CSULB.",
       "exactText": true,
-      "covers": "California State University, Long Beach"
+      "covers": "California State University, Long Beach. The limit covers community colleges outside California and universities that aren’t part of California State University (CSU)."
     },
     {
       "id": "f121",
@@ -1284,9 +1284,7 @@
   ],
   "gaps": [],
   "changed": [
-    "f87",
-    "f98",
-    "f124"
+    "f120"
   ],
   "flags": [
     "AI answer: “probablyNot”. The guide’s text on what AI changes has to match it: “Probably not. AI will change some of the work, but these jobs are expected to hold steady or grow.”",
@@ -1310,6 +1308,7 @@
     "Quotes: the words were found in the full text of the London edition on Project Gutenberg, which has no printed date. The National Library of Medicine dates the New York edition 1860. Two quotes are suggested and not three. The second says “her hands”, because of its age.",
     "Videos: all three have English captions listed on YouTube that aren’t only automatic ones. Nobody has watched them for accuracy. The CareerOneStop video is from 2017 and the UMass Lowell one is from 2015.",
     "Fix, round 1: the line in careers.beforeFirstJob can say that nurses need a state license, but not that it has to come from the state where they work. Use f124, and don’t use f98’s passage to prove where the license comes from. f124’s words are in the results part of the page’s license tool, so they show only after someone picks a compact state.",
-    "Fix, round 1: f87 now uses a new record for the 2026–27 bulletin, indiana-university-nursing-time-limits-2026. In the guide, change the source ID in getReady.collegesLookFor.transfer. The passage and the guide’s words stay the same. After that, nothing uses the old record, indiana-university-nursing-time-limits, and someone can delete it. The researcher can’t change or delete saved records."
+    "Fix, round 1: f87 now uses a new record for the 2026–27 bulletin, indiana-university-nursing-time-limits-2026. In the guide, change the source ID in getReady.collegesLookFor.transfer. The passage and the guide’s words stay the same. After that, nothing uses the old record, indiana-university-nursing-time-limits, and someone can delete it. The researcher can’t change or delete saved records.",
+    "Fix after the redraft: f120 now includes the limit on courses from outside California. In getReady.tips 4, either say that Long Beach doesn’t guarantee it will accept courses from community colleges in other states, or leave the college out and keep the advice to ask. If the tip keeps the college, copy f120’s new passage into its proof. The same page says that Long Beach won’t check whether courses match for applicants, and that out-of-state students are very unlikely to get a place, so don’t word the tip as a yes."
   ]
 }
