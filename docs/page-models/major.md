@@ -144,6 +144,7 @@ Growth is a whole percent everywhere on the page.
 | **notRated** | Not rated | No rating |  |
 | **payOver** | More than {pay} | Above the government’s cap |  |
 | **employeesOnly** | Pay covers employees only, not people who work for themselves. | Mostly self-employed job | New |
+| **groupNote** | Pay, growth and the AI rating are for a wider group of jobs that includes this one. No pay range or employers are published for this job alone. | Job has figures only as part of a wider group | New |
 | **otherJobs** | A degree in {major} can lead to other jobs too. | Always | Changed |
 | **payNote** | Pay is from {year} and covers everyone in each job, at all ages and experience levels. Growth and openings are for {years}. | Always | Changed |
 | **photoCredits** | Photos on Unsplash: {names} | Job photos exist (after testers) |  |
@@ -287,6 +288,7 @@ Growth is a whole percent everywhere on the page.
 | **Every outcome figure is missing** | No outcome groups | Career outlook keeps its heading and goes straight to Common career paths. Will I get hired? is hidden, and the card beside it takes the full width. | No |
 | **Job: no pay range** | Not published | App text: `salary.noRange` | In Carotte |
 | **Job: no employers listed** | Not published | Who hires is hidden | No |
+| **Job: only in a wider group** | BLS has no figures for this job alone | The group’s typical pay, growth and AI rating, with `salary.noRange`, no Who hires, and `groupNote` | No |
 | **Some jobs not rated** | No AI rating | “Not rated”. The answer uses the rated jobs. | No |
 | **No jobs rated** | No AI ratings | Will AI take my job? is hidden | No |
 | **AI text out of date** | New data changed the set answer | Guide: what AI changes is hidden until it’s rewritten | No |
@@ -394,6 +396,6 @@ Fixed in Carotte, Dec 24, 2026.
 - The three outcome labels with a long group name
 - TESOL in the main headings on a phone
 
-**Needs a source on file:** `earlySignal` and `artNote`. `fitIntro` shows a source number for the [O\*NET report on vocational interests](https://www.onetcenter.org/dl_files/Voc_Interests.pdf).
+**Sources on file (Dec 31):** `earlySignal` and `artNote`. `fitIntro` shows a source number for the [O\*NET report on vocational interests](https://www.onetcenter.org/dl_files/Voc_Interests.pdf).
 
 **Settled Dec 24:** the scoring rules are in the [product spec](../spec.md), under Test rules.

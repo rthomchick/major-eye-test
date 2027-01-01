@@ -77,10 +77,9 @@ Every other file in `data/` has to be there from the start. Page 11 explains wha
 
 None of these blocks the schema. Each has a place waiting for it.
 
-1. The lists that match jobs to BLS codes and majors to outcome groups.
-2. A final check of each major’s federal codes.
-3. “Usually offered within” for the 13 majors with no reported graduates.
-4. Whether College Scorecard’s national pay figure, `EARN_MDN_4YR_NAT`, separates bachelor’s degrees.
+1. The list that matches jobs to BLS codes.
+
+Settled: the final federal codes and “usually offered within” (Dec 26), the majors’ outcome groups (Dec 31), and College Scorecard’s national pay, which the figures script takes only from bachelor’s degree rows (Dec 31).
 
 # 2. Shared rules
 
@@ -399,7 +398,8 @@ Each job has two records with the same ID: text that people write and approve, a
 | `degreeToStart` | BLS’s own wording. The plain version is in App text. | Yes |
 | `growth`, `openings`, `jobsToday` | From the same BLS file | Yes |
 | `aiRating` | Low, Moderate, High or Very high | If published |
-| `whoHires` | Up to three employers with shares, largest first | If published |
+| `whoHires` | Up to three kinds of employer with shares, largest first. Shares are of everyone in the job, the self-employed included. | If published |
+| `wideGroup` | `true` when BLS has the job only as part of a wider group. Then there’s no `pay.low`, `pay.high` or `whoHires`. | If so |
 | `sources` | One source ID for each part | Yes |
 
 ```json

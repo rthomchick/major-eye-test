@@ -239,7 +239,7 @@ export function majorView(id: string, c: Content) {
         description,
         line,
         salary,
-        payNote: j.written.mostlySelfEmployed ? say('employeesOnly') : undefined,
+        payNote: [j.written.mostlySelfEmployed && say('employeesOnly'), f.wideGroup && say('groupNote')].filter(Boolean).join(' ') || undefined,
         facts,
         hires: f.whoHires?.map((h: any) => ({ name: c.employerNames[h.employer].name, pct: h.share })) as { name: string; pct: number }[] | undefined,
         hiresCite: f.whoHires && cite(f.sources.whoHires),

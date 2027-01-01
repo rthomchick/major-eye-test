@@ -105,6 +105,16 @@ is('with no ratings, the AI part goes', !careers((c) => jobsOf(c).forEach((j) =>
 less = careers((c) => jobsOf(c).forEach((j) => (j.growth = -9)));
 is('new data that changes the answer hides the text written for the old one', less.ai.answer !== geology.guide.careers.ai.answer && geology.guide.careers.ai.changes && !less.ai.changes, less.ai);
 is('a job with no pay range, or no employers, still shows', (() => { const x = careers((c) => { const f = jobsOf(c)[0]; delete f.pay.low; delete f.pay.high; delete f.whoHires; }).paths[0]; return x.salary.low === undefined && x.salary.median > 0 && !x.hires && !x.hiresCite; })()); // prettier-ignore
+{
+  const NOTE = 'Pay, growth and the AI rating are for a wider group of jobs that includes this one. No pay range or employers are published for this job alone.';
+  const first = (change = () => {}) => careers((c) => { c.guides.geology.careers.jobs[0] = { job: 'tour-guide' }; change(c); }).paths[0]; // prettier-ignore
+  const wide = first();
+  is('a job that’s only in a wider group shows typical pay, growth and the AI rating', wide.salary.median > 0 && /^\+\d+%/.test(words(wide.facts[2][1])) && /compared with other jobs/.test(words(wide.facts.at(-1)[1])), wide);
+  is('and no pay range and no employers', wide.salary.low === undefined && wide.salary.high === undefined && !wide.hires && !wide.hiresCite, wide);
+  same('and its note says so', wide.payNote, NOTE);
+  same('with mostly self-employed workers too, both notes show', first((c) => (c.jobs['tour-guide'].mostlySelfEmployed = true)).payNote, `Pay covers employees only, not people who work for themselves. ${NOTE}`);
+  same('no other sample job has the note', ['geology', 'italian'].flatMap((m) => page(m).guide.careers.paths).filter((p) => p.payNote?.includes(NOTE)).length, 0);
+}
 is('a job above the government’s cap says so in a sentence', /earn more than \$/.test(words(page('geology', (c) => { jobsOf(c)[0].pay.median.moreThan = true; }).guide.careers.paths[0].line)), geology.guide.careers.paths[0].line); // prettier-ignore
 
 // The banner

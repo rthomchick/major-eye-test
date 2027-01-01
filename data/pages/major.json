@@ -373,6 +373,12 @@
       "when": "Mostly self-employed job"
     },
     {
+      "id": "groupNote",
+      "kind": "message",
+      "text": "Pay, growth and the AI rating are for a wider group of jobs that includes this one. No pay range or employers are published for this job alone.",
+      "when": "Job has figures only as part of a wider group"
+    },
+    {
       "id": "otherJobs",
       "kind": "built-sentence",
       "text": "A degree in {major} can lead to other jobs too.",

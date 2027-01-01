@@ -159,7 +159,9 @@ The table lists the data the app needs and the rules already decided. Fields, li
 - Each career maps to one BLS occupation code. Entries that aren’t separate BLS jobs (“RN in government”, “Animator at a software publisher”) move to the nearest real job, with the variation described in words and no separate pay.
 - Richard approves the list matching careers to BLS codes once, before any guide uses it. Later additions get the same check.
 - Every record stores the file name, data year and download date.
-- When BLS publishes a job’s pay range or employers only for a wider group, the page shows the median alone and says so.
+- When BLS publishes a job only as part of a wider group, the page shows the group’s typical pay, growth and AI rating, with no pay range and no employers, and says so (Richard, Dec 31).
+- Who hires sorts every employer into the same 62 kinds and shows the three largest. An employer is left out if BLS hides a share that could be larger than it. If all three are left out, Who hires is hidden.
+- The shares in Who hires are of everyone in the job, the self-employed included, so the three can add up to well under 100%. Self-employed workers aren’t listed as an employer.
 - Where self-employment is common (art, music, photography, writing), the page says the pay covers employees only.
 - Beside the AI table, the page says the ratings compare jobs and don’t predict job loss. For art and design careers, it adds that the ratings mostly don’t reflect image and video tools.
 - The page says “AI”. The source list uses BLS’s current name, “Super Intelligence (SI) exposure categories” (checked on bls.gov Dec 20).
@@ -167,7 +169,7 @@ The table lists the data the app needs and the rules already decided. Fields, li
 
 **Outcome figures in Careers (Richard, Dec 20):** pay after graduating (College Scorecard), and the share in jobs that need a college degree, the share with a graduate degree and unemployment (New York Fed). They can cover a broader group than the major, and the label always names that group. The number of years after graduating comes from the College Scorecard file and is never typed. Unemployment is compared only with all recent graduates, from the same New York Fed table (Richard, Dec 22; see [College and Outcome group](content-models.md)).
 
-- A group is used only if it includes the major, not if it’s just similar. If none does, the figure is hidden. Music Education, which borrows secondary education on the canvas, has to be rechecked.
+- A group is used only if it includes the major, not if it’s just similar. If none does, the figure is hidden. Richard approved the groups for all 290 majors on Dec 31, 2026. The reasons are in `research/majors/outcome-groups.md`. Music Education was rechecked: its College Scorecard group is teacher education for specific subjects, and it has no New York Fed group.
 - Each figure stores the group, who was counted and the data year.
 - Wording, headlines included: “jobs that need a college degree”, never “jobs that use their degree”; “Nearly half of adults with an earth sciences degree also have a graduate degree”, never “go on to earn”.
 - The pay figure says it covers working graduates who received federal student aid.

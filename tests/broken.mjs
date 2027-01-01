@@ -442,6 +442,22 @@ run(
 );
 run(
   'Job',
+  'wider group with a pay range',
+  one('figures/jobs.json', 'tour-guide', (f) => {
+    Object.assign(f.pay, { low: { amount: 30000 }, high: { amount: 50000 } });
+  }),
+  /part of a wider group, so it can’t have a pay range or employers/,
+);
+run(
+  'Job',
+  'wider group with employers',
+  one('figures/jobs.json', 'tour-guide', (f) => {
+    f.whoHires = [{ employer: 'Made-up oil and gas companies', share: 20 }];
+  }),
+  /part of a wider group, so it can’t have a pay range or employers/,
+);
+run(
+  'Job',
   'rating word BLS doesn’t use',
   one('figures/jobs.json', 'hydrologist', (f) => {
     f.aiRating = 'Medium';

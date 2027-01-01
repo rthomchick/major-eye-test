@@ -1,0 +1,24 @@
+{
+  "blsCode": "39-7010",
+  "name": "Tour guide",
+  "description": {
+    "text": "Made-up line about the work. They show visitors around and explain what they see.[a]",
+    "proof": {
+      "a": {
+        "source": "example-association",
+        "passage": "Made-up passage."
+      }
+    }
+  },
+  "license": {
+    "text": "Made-up license line. Some cities ask for one.[a]",
+    "proof": {
+      "a": {
+        "source": "example-agency",
+        "passage": "Made-up passage."
+      }
+    }
+  },
+  "mostlySelfEmployed": false,
+  "artOrDesign": false
+}
