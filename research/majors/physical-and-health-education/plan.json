@@ -1,0 +1,209 @@
+{
+  "major": "physical-and-health-education",
+  "date": "2026-12-31",
+  "jobs": [
+    {
+      "id": "high-school-teacher",
+      "need": "must-have",
+      "why": "BLS names physical education as a subject some high school teachers specialize in, and it’s one of the ten most common jobs for people with a recreation and fitness degree in the BLS field-of-degree data (2024)."
+    },
+    {
+      "id": "elementary-school-teacher",
+      "need": "must-have",
+      "why": "BLS says some elementary teachers specialize in physical education, and this is the most common job for people with an education degree in the same data. Without it, students could think the major leads only to high schools."
+    },
+    {
+      "id": "middle-school-teacher",
+      "need": "nice-to-have",
+      "why": "Gym and health are also taught in middle school, and BLS counts those teachers separately. Choosing it is my judgment."
+    },
+    {
+      "id": "coach-or-scout",
+      "need": "nice-to-have",
+      "why": "BLS names physical education as a field coaches study, and says high schools often hire teachers to coach."
+    },
+    {
+      "id": "health-education-specialist",
+      "need": "nice-to-have",
+      "why": "It uses the health side of the major outside a school, and it usually starts with a bachelor’s. Choosing it is my judgment."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "field": "tagline",
+      "required": true,
+      "ask": "What do physical and health education students learn that kinesiology and sport management students learn less about, such as teaching a class?"
+    },
+    {
+      "id": "q2",
+      "field": "whatItsLike.overview",
+      "required": true,
+      "ask": "What do accredited physical and health education programs cover, and do most prepare students to teach both subjects or only one?"
+    },
+    {
+      "id": "q3",
+      "field": "whatItsLike.firstYearCourses.courses",
+      "required": true,
+      "ask": "Which courses do physical and health education students usually take in the first year, including science and activity courses?"
+    },
+    {
+      "id": "q4",
+      "field": "whatItsLike.inCollege.tags",
+      "required": true,
+      "ask": "How much of the major is playing and teaching sports, compared with science classes and time in schools, and do programs require a fitness or skills test?"
+    },
+    {
+      "id": "q5",
+      "field": "whatItsLike.atWork.tags",
+      "required": true,
+      "ask": "What do gym and health teachers do in a normal week, including coaching, and how much of it is outdoors or after school?"
+    },
+    {
+      "id": "q6",
+      "field": "whatItsLike.sliders",
+      "required": true,
+      "ask": "Which math and science courses do programs require, such as anatomy, the study of movement or statistics?"
+    },
+    {
+      "id": "q7",
+      "field": "whatItsLike.sliders",
+      "required": true,
+      "ask": "How much of the degree and the job is moving and hands-on, compared with desk work?"
+    },
+    {
+      "id": "q8",
+      "field": "whatItsLike.sliders",
+      "required": true,
+      "ask": "How often do gym teachers who coach work evenings and weekends?"
+    },
+    {
+      "id": "q9",
+      "field": "whatItsLike.sliders",
+      "required": true,
+      "ask": "How much of the job is in front of a group, and how big are the classes?"
+    },
+    {
+      "id": "q10",
+      "field": "whoItFits.interestScores",
+      "required": true,
+      "ask": "Which daily tasks and interest ratings does O*NET list for elementary, middle and high school teachers, coaches and health education specialists, and what do they show about each of the six interest types?"
+    },
+    {
+      "id": "q11",
+      "field": "whatItsLike.dayInTheLife",
+      "required": false,
+      "ask": "What does a day look like for a physical and health education student with an activity class, a science class, time in a school and a coaching job?"
+    },
+    {
+      "id": "q12",
+      "field": "getReady.howYouGetIn",
+      "required": true,
+      "ask": "Do students have to apply to the teaching program after they start college, and what grades, tests, fitness checks and background checks does it ask for?"
+    },
+    {
+      "id": "q13",
+      "field": "getReady.whereToCheck",
+      "required": true,
+      "ask": "Where can a student check whether a program leads to a license in physical education, health or both in their state, and for which grades?"
+    },
+    {
+      "id": "q14",
+      "field": "getReady.collegesLookFor.everyone",
+      "required": true,
+      "ask": "What do colleges and teaching programs look for in applicants, and do students need to have played a sport?"
+    },
+    {
+      "id": "q15",
+      "field": "getReady.collegesLookFor.transfer",
+      "required": false,
+      "ask": "Which courses, grades and tests do programs ask of transfer students, and do science credits expire?"
+    },
+    {
+      "id": "q16",
+      "field": "getReady.whatToDo.highSchool",
+      "required": true,
+      "ask": "What can a high school student do to try out this work, such as helping coach younger children, lifeguarding or refereeing?"
+    },
+    {
+      "id": "q17",
+      "field": "getReady.whatToDo.communityCollege",
+      "required": true,
+      "ask": "Which science, health and activity courses can a student finish at a community college, and which ones often don’t count?"
+    },
+    {
+      "id": "q18",
+      "field": "getReady.pathway.communityCollege",
+      "required": true,
+      "ask": "What should a community college student finish before transfer, including anatomy, tests and hours in a school?"
+    },
+    {
+      "id": "q19",
+      "field": "getReady.pathway.highSchool",
+      "required": true,
+      "ask": "Which high school classes help, such as biology, anatomy, health and physical education?"
+    },
+    {
+      "id": "q20",
+      "field": "careers.beforeFirstJob",
+      "required": true,
+      "ask": "What does a graduate have to do before teaching, including student teaching, tests, a background check, CPR training and a state license?"
+    },
+    {
+      "id": "q21",
+      "field": "careers.jobs.line",
+      "required": false,
+      "ask": "Does a physical education license usually cover all grades, and is health a separate license?"
+    },
+    {
+      "id": "q22",
+      "field": "careers.jobs.line",
+      "required": false,
+      "ask": "How common is it for gym teachers to coach too, and is coaching paid separately?"
+    },
+    {
+      "id": "q23",
+      "field": "careers.jobs.line",
+      "required": false,
+      "ask": "Do coaches need a teaching license or a certificate to coach at a public high school?"
+    },
+    {
+      "id": "q24",
+      "field": "careers.jobs.line",
+      "required": false,
+      "ask": "Can someone with this degree work as a health education specialist, and do employers ask for a certificate?"
+    },
+    {
+      "id": "q25",
+      "field": "careers.whatAiChanges",
+      "required": true,
+      "ask": "Which parts of teachers’, coaches’ and health education specialists’ work do BLS or other official sources say AI may change, and which parts stay physical and hands-on?"
+    },
+    {
+      "id": "q26",
+      "field": "getReady.tips",
+      "required": true,
+      "ask": "What can a high school student do if their school has few sports or has cut physical education?"
+    },
+    {
+      "id": "q27",
+      "field": "getReady.tips",
+      "required": true,
+      "ask": "What can a student with a disability or injury do in this major, and what support do programs have to offer?"
+    },
+    {
+      "id": "q28",
+      "field": "getReady.tips",
+      "required": true,
+      "ask": "What can a community college student do if their college has no physical education or teaching transfer path?"
+    }
+  ],
+  "flags": [
+    "BLS has no separate job for gym or health teachers. The teacher figures cover teachers of every subject at that level, so each job’s line in this guide should say so.",
+    "The BLS pages for elementary and high school teachers name physical education, but none of the teacher pages I read mentions health teachers. The middle school page mentions neither subject.",
+    "The BLS field-of-degree pages don’t name physical education. It may be counted under education or under recreation and fitness, so I used both.",
+    "I left out Fitness trainer, because it usually doesn’t need a degree and Kinesiology & Exercise Science already has it.",
+    "The major’s College Scorecard group covers teaching degrees in many subjects, not this one alone. The New York Fed has no group for it.",
+    "Body size, fitness and disability can be sensitive topics. The drafter should never suggest that a reader has to look a certain way or be an athlete."
+  ]
+}

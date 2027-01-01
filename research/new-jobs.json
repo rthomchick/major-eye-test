@@ -37,11 +37,26 @@
         "id": "liberal-arts",
         "need": "must-have",
         "why": "The most common job for people with a liberal arts degree in the BLS field-of-degree data (2024). It needs a teaching license. The guide would mislead students without it."
+      },
+      {
+        "id": "early-childhood-education",
+        "need": "nice-to-have",
+        "why": "The same license usually reaches third grade, and this is the most common job for people with an education degree in the same BLS data."
+      },
+      {
+        "id": "elementary-education",
+        "need": "must-have",
+        "why": "The job the major is named for, and the most common job for people with an education degree in the BLS field-of-degree data (2024)."
+      },
+      {
+        "id": "physical-and-health-education",
+        "need": "must-have",
+        "why": "BLS says some elementary teachers specialize in physical education, and this is the most common job for people with an education degree in the same data. Without it, students could think the major leads only to high schools."
       }
     ],
     "mostlySelfEmployed": false,
     "artOrDesign": false,
-    "unsure": "The fit for Music Education. The code is right for elementary music teachers, but its figures cover teachers of every subject. Liberal Arts uses this job too, and its graduates still need a teaching license."
+    "unsure": "The fit for Music Education. The code is right for elementary music teachers, but its figures cover teachers of every subject. Liberal Arts uses this job too, and its graduates still need a teaching license. The same goes for gym teachers in Physical & Health Education. The fit is clear for Elementary Education and Early Childhood Education."
   },
   {
     "id": "high-school-teacher",
@@ -99,11 +114,21 @@
         "id": "studio-art",
         "need": "nice-to-have",
         "why": "One of the ten most common jobs for people with an arts degree in the same BLS data. Teaching art in a public school also needs a license."
+      },
+      {
+        "id": "physical-and-health-education",
+        "need": "must-have",
+        "why": "BLS names physical education as a subject some high school teachers specialize in, and it’s one of the ten most common jobs for people with a recreation and fitness degree in the BLS field-of-degree data (2024)."
+      },
+      {
+        "id": "secondary-education",
+        "need": "must-have",
+        "why": "The job the major is named for, and the second most common job for people with an education degree in the BLS field-of-degree data (2024)."
       }
     ],
     "mostlySelfEmployed": false,
     "artOrDesign": false,
-    "unsure": "The fit for Music Education. BLS says some high school teachers specialize in music, but the figures cover teachers of every subject. The same goes for Biology, Chemistry, Physics, Mathematics, English Literature, History, Japanese, Spanish and Studio Art."
+    "unsure": "The fit for Music Education. BLS says some high school teachers specialize in music, but the figures cover teachers of every subject. The same goes for Biology, Chemistry, Physics, Mathematics, English Literature, History, Japanese, Spanish and Studio Art. For Physical & Health Education, BLS names physical education on its page for this job but not health. The fit is clear for Secondary Education."
   },
   {
     "id": "middle-school-teacher",
@@ -116,11 +141,26 @@
         "id": "music-education",
         "need": "nice-to-have",
         "why": "Music is also taught between elementary and high school, and BLS counts those teachers separately. Choosing it is my judgment."
+      },
+      {
+        "id": "elementary-education",
+        "need": "nice-to-have",
+        "why": "BLS says some states ask middle school teachers to have a major in elementary education."
+      },
+      {
+        "id": "physical-and-health-education",
+        "need": "nice-to-have",
+        "why": "Gym and health are also taught in middle school, and BLS counts those teachers separately. Choosing it is my judgment."
+      },
+      {
+        "id": "secondary-education",
+        "need": "nice-to-have",
+        "why": "BLS says many states ask middle school teachers to major in the subject they teach, which is how this major works. Many licenses may cover both levels. Choosing it is my judgment."
       }
     ],
     "mostlySelfEmployed": false,
     "artOrDesign": false,
-    "unsure": "Nearly the same as High school teacher and Elementary school teacher, though BLS gives each its own code. BLS doesn’t mention music for this one."
+    "unsure": "Nearly the same as High school teacher and Elementary school teacher, though BLS gives each its own code. BLS doesn’t mention music for this one. The same goes for gym and health in Physical & Health Education."
   },
   {
     "id": "management-analyst",
@@ -195,11 +235,16 @@
         "id": "political-science",
         "need": "nice-to-have",
         "why": "BLS names social science as a common degree for paralegals. It lets a student try legal work before law school."
+      },
+      {
+        "id": "criminal-justice",
+        "need": "nice-to-have",
+        "why": "One of the ten most common jobs in the same BLS data, and it shows the court side of the major."
       }
     ],
     "mostlySelfEmployed": false,
     "artOrDesign": false,
-    "unsure": "The fit. BLS lists a two-year degree as the typical start, so a philosophy or political science degree is more than the job usually needs."
+    "unsure": "The fit. BLS lists a two-year degree as the typical start, so a philosophy, political science or criminal justice degree is more than the job usually needs."
   },
   {
     "id": "health-services-manager",
@@ -613,11 +658,16 @@
         "id": "spanish",
         "need": "nice-to-have",
         "why": "BLS says speaking another language helps in this job, and that some of these workers serve Spanish-speaking communities. Choosing it is my judgment."
+      },
+      {
+        "id": "human-services",
+        "need": "nice-to-have",
+        "why": "It’s the same kind of work, connecting people with help, in a health setting. Choosing it is my judgment."
       }
     ],
     "mostlySelfEmployed": false,
     "artOrDesign": false,
-    "unsure": "The fit. BLS lists a high school diploma as the typical start, so a public health or Spanish degree is more than the job usually needs."
+    "unsure": "The fit. BLS lists a high school diploma as the typical start, so a public health, Spanish or human services degree is more than the job usually needs."
   },
   {
     "id": "general-or-operations-manager",
@@ -1047,11 +1097,16 @@
         "id": "psychology",
         "need": "must-have",
         "why": "One of the ten most common jobs for people with a psychology degree in the BLS field-of-degree data (2024), and much bigger than psychologist. The guide would mislead students without it."
+      },
+      {
+        "id": "human-services",
+        "need": "nice-to-have",
+        "why": "One of the ten most common jobs in the same BLS data. It often needs a master’s, though BLS says some substance abuse counseling jobs take less."
       }
     ],
     "mostlySelfEmployed": false,
     "artOrDesign": false,
-    "unsure": "The name and the code. I shortened the BLS name. BLS publishes figures only for the whole group, so the page would show no pay range and no employers. BLS lists a master’s as the typical start, but says some substance abuse counseling jobs take a bachelor’s or less."
+    "unsure": "The name and the code. I shortened the BLS name. BLS publishes figures only for the whole group, so the page would show no pay range and no employers. BLS lists a master’s as the typical start, but says some substance abuse counseling jobs take a bachelor’s or less. That makes the fit for Human Services unsure too."
   },
   {
     "id": "school-or-career-counselor",
@@ -1064,6 +1119,11 @@
         "id": "psychology",
         "need": "nice-to-have",
         "why": "One of the ten most common jobs for people with a psychology degree in the same BLS data. School counselors usually need a master’s."
+      },
+      {
+        "id": "secondary-education",
+        "need": "nice-to-have",
+        "why": "One of the ten most common jobs in the same BLS data. School counselors usually need a master’s."
       }
     ],
     "mostlySelfEmployed": false,
@@ -1086,11 +1146,16 @@
         "id": "sociology",
         "need": "nice-to-have",
         "why": "BLS says some employers hire people with a sociology degree for social work jobs that start with a bachelor’s."
+      },
+      {
+        "id": "social-work",
+        "need": "must-have",
+        "why": "The biggest group of social workers BLS counts separately, and it can start with a bachelor’s in social work. The guide would mislead students without it."
       }
     ],
     "mostlySelfEmployed": false,
     "artOrDesign": false,
-    "unsure": "The fit. BLS says a social work degree is the most common requirement for starting jobs, though some employers hire people with psychology or sociology degrees. Some states also license this work."
+    "unsure": "The fit. BLS says a social work degree is the most common requirement for starting jobs, though some employers hire people with psychology or sociology degrees. Some states also license this work. The fit is clear for Social Work."
   },
   {
     "id": "probation-officer",
@@ -1108,6 +1173,11 @@
         "id": "sociology",
         "need": "nice-to-have",
         "why": "BLS names social science as a common degree for this job and lists a bachelor’s as the typical start. Choosing it is my judgment."
+      },
+      {
+        "id": "criminal-justice",
+        "need": "must-have",
+        "why": "One of the ten most common jobs in the same BLS data, and BLS lists a bachelor’s as the typical start. Without it, students could think the major leads only to policing."
       }
     ],
     "mostlySelfEmployed": false,
@@ -1125,11 +1195,16 @@
         "id": "criminology",
         "need": "nice-to-have",
         "why": "BLS names social science as a common degree for police, and students will expect to see it. Choosing it is my judgment, because the job usually doesn’t need a degree."
+      },
+      {
+        "id": "criminal-justice",
+        "need": "must-have",
+        "why": "The most common job for people with a criminal justice degree in the BLS field-of-degree data (2024). The guide would mislead students without it, and it has to say that the job usually doesn’t need a degree."
       }
     ],
     "mostlySelfEmployed": false,
     "artOrDesign": false,
-    "unsure": "The name and the fit. I shortened the BLS name, which also covers sheriffs’ patrol officers. BLS lists a high school diploma as the typical start, so a criminology degree is more than the job usually needs."
+    "unsure": "The name and the fit. I shortened the BLS name, which also covers sheriffs’ patrol officers. BLS lists a high school diploma as the typical start, so a criminology or criminal justice degree is more than the job usually needs."
   },
   {
     "id": "cartographer",
@@ -1213,11 +1288,16 @@
         "id": "american-sign-language-and-deaf-studies",
         "need": "nice-to-have",
         "why": "BLS counts teachers of students who are deaf or have hearing impairments in this kind of job. It needs a teaching license. Choosing it is my judgment."
+      },
+      {
+        "id": "special-education",
+        "need": "must-have",
+        "why": "The biggest group of special education teachers in the BLS files, and one of the ten most common jobs for people with an education degree in the BLS field-of-degree data (2024)."
       }
     ],
     "mostlySelfEmployed": false,
     "artOrDesign": false,
-    "unsure": "The code and the fit. The BLS list of job definitions splits this job into 25-2055 for kindergarten and 25-2056 for elementary school, but BLS publishes figures only for the two together, as 25-2052. It covers all special education, not only teachers of deaf students. It would show no pay range and no employers."
+    "unsure": "The code and the fit. The BLS list of job definitions splits this job into 25-2055 for kindergarten and 25-2056 for elementary school, but BLS publishes figures only for the two together, as 25-2052. It covers all special education, not only teachers of deaf students, so the fit is unsure for American Sign Language & Deaf Studies but clear for Special Education. It would show no pay range and no employers."
   },
   {
     "id": "social-and-human-service-assistant",
@@ -1230,11 +1310,16 @@
         "id": "american-sign-language-and-deaf-studies",
         "need": "nice-to-have",
         "why": "It’s a way to work with people day to day, including people with disabilities, without a graduate degree. Choosing it is my judgment."
+      },
+      {
+        "id": "human-services",
+        "need": "must-have",
+        "why": "BLS names human services as a degree some employers want for this job, and it’s one of the ten most common jobs for people with a public policy or social services degree in the BLS field-of-degree data (2024). The guide would mislead students without it."
       }
     ],
     "mostlySelfEmployed": false,
     "artOrDesign": false,
-    "unsure": "The fit. BLS lists a high school diploma as the typical start, so a degree is more than the job usually needs, and it doesn’t mention sign language."
+    "unsure": "The fit. BLS lists a high school diploma as the typical start, so a degree is more than the job usually needs, and BLS doesn’t mention sign language. BLS does say some employers want a degree in human services, and it’s must-have for that guide."
   },
   {
     "id": "foreign-language-professor",
@@ -1488,6 +1573,191 @@
     "unsure": "The fit. It’s in the BLS top ten for architecture degrees, but some states limit the work or the title to licensed designers, who need an interior design degree."
   },
   {
+    "id": "kindergarten-teacher",
+    "name": "Kindergarten teacher",
+    "blsCode": "25-2012",
+    "blsName": "Kindergarten Teachers, Except Special Education",
+    "codeSource": "downloads/occupation.xlsx, sheet “Table 1.2”, row 322; https://www.bls.gov/ooh/education-training-and-library/kindergarten-and-elementary-school-teachers.htm",
+    "majors": [
+      {
+        "id": "early-childhood-education",
+        "need": "nice-to-have",
+        "why": "BLS says an early childhood teaching license covers preschool through third grade, and this job usually starts with a bachelor’s. Choosing it is my judgment."
+      },
+      {
+        "id": "elementary-education",
+        "need": "nice-to-have",
+        "why": "BLS describes kindergarten and elementary teachers together and names elementary education as the typical degree for both."
+      }
+    ],
+    "mostlySelfEmployed": false,
+    "artOrDesign": false,
+    "unsure": "Nearly the same as Elementary school teacher, though BLS gives each its own code. BLS describes the two together on one page."
+  },
+  {
+    "id": "childcare-center-director",
+    "name": "Childcare center director",
+    "blsCode": "11-9031",
+    "blsName": "Education and Childcare Administrators, Preschool and Daycare",
+    "codeSource": "downloads/occupation.xlsx, sheet “Table 1.2”, row 32; https://www.bls.gov/ooh/management/preschool-and-childcare-center-directors.htm",
+    "majors": [
+      {
+        "id": "early-childhood-education",
+        "need": "nice-to-have",
+        "why": "BLS says employers may prefer early childhood education coursework. It usually takes several years of experience first. Choosing it is my judgment."
+      }
+    ],
+    "mostlySelfEmployed": false,
+    "artOrDesign": false,
+    "unsure": "The name and the fit. I shortened the BLS name, which also covers preschool directors. BLS says most of these jobs need several years of experience first."
+  },
+  {
+    "id": "school-principal",
+    "name": "School principal",
+    "blsCode": "11-9032",
+    "blsName": "Education Administrators, Kindergarten through Secondary",
+    "codeSource": "downloads/occupation.xlsx, sheet “Table 1.2”, row 33; https://www.bls.gov/ooh/management/elementary-middle-and-high-school-principals.htm",
+    "majors": [
+      {
+        "id": "elementary-education",
+        "need": "nice-to-have",
+        "why": "School leaders are the third most common job in the same BLS data. It shows where teaching can lead, though it usually takes a master’s and experience."
+      },
+      {
+        "id": "secondary-education",
+        "need": "nice-to-have",
+        "why": "School leaders are the third most common job in the same BLS data. It shows where teaching can lead, though it usually takes a master’s and experience."
+      }
+    ],
+    "mostlySelfEmployed": false,
+    "artOrDesign": false,
+    "unsure": "The name and the fit. The BLS name also covers other school leaders, such as assistant principals. BLS lists a master’s as the typical start, so graduates would move into it years later."
+  },
+  {
+    "id": "detective",
+    "name": "Detective or criminal investigator",
+    "blsCode": "33-3021",
+    "blsName": "Detectives and Criminal Investigators",
+    "codeSource": "downloads/occupation.xlsx, sheet “Table 1.2”, row 541; https://www.bls.gov/ooh/protective-service/police-and-detectives.htm",
+    "majors": [
+      {
+        "id": "criminal-justice",
+        "need": "nice-to-have",
+        "why": "One of the ten most common jobs in the same BLS data, and students will expect to see it. BLS says detectives typically begin as police officers."
+      }
+    ],
+    "mostlySelfEmployed": false,
+    "artOrDesign": false,
+    "unsure": "The fit. BLS says detectives typically begin as police officers, so graduates would move into it later. The Criminology guide left it out for that reason. BLS lists a high school diploma as the typical start."
+  },
+  {
+    "id": "social-or-community-service-manager",
+    "name": "Social or community service manager",
+    "blsCode": "11-9151",
+    "blsName": "Social and Community Service Managers",
+    "codeSource": "downloads/occupation.xlsx, sheet “Table 1.2”, row 46; https://www.bls.gov/ooh/management/social-and-community-service-managers.htm",
+    "majors": [
+      {
+        "id": "human-services",
+        "need": "nice-to-have",
+        "why": "One of the ten most common jobs in the same BLS data, and it usually needs a bachelor’s. BLS says experience comes first."
+      },
+      {
+        "id": "social-work",
+        "need": "nice-to-have",
+        "why": "BLS names social work as a degree for this job, and it’s one of the ten most common jobs for people with a public policy or social services degree in the BLS field-of-degree data (2024). Experience comes first."
+      }
+    ],
+    "mostlySelfEmployed": false,
+    "artOrDesign": false,
+    "unsure": "The fit. BLS says experience usually comes first, so Human Services and Social Work graduates would move into it later."
+  },
+  {
+    "id": "healthcare-social-worker",
+    "name": "Healthcare social worker",
+    "blsCode": "21-1022",
+    "blsName": "Healthcare Social Workers",
+    "codeSource": "downloads/occupation.xlsx, sheet “Table 1.2”, row 243; https://www.bls.gov/ooh/community-and-social-service/social-workers.htm",
+    "majors": [
+      {
+        "id": "social-work",
+        "need": "nice-to-have",
+        "why": "It shows the hospital side of the major, where BLS lists a master’s as the typical start. Choosing it is my judgment."
+      }
+    ],
+    "mostlySelfEmployed": false,
+    "artOrDesign": false,
+    "unsure": "The fit. BLS lists a master’s as the typical start, so a bachelor’s in social work usually isn’t enough. It’s also close to the other two social worker jobs, though BLS gives each its own code."
+  },
+  {
+    "id": "mental-health-or-substance-abuse-social-worker",
+    "name": "Mental health or substance abuse social worker",
+    "blsCode": "21-1023",
+    "blsName": "Mental Health and Substance Abuse Social Workers",
+    "codeSource": "downloads/occupation.xlsx, sheet “Table 1.2”, row 244; https://www.bls.gov/ooh/community-and-social-service/social-workers.htm",
+    "majors": [
+      {
+        "id": "social-work",
+        "need": "nice-to-have",
+        "why": "It shows the counseling side of the major, and how much more school and licensing that takes. Choosing it is my judgment."
+      }
+    ],
+    "mostlySelfEmployed": false,
+    "artOrDesign": false,
+    "unsure": "Nearly the same name as Mental health or substance abuse counselor (21-1018), and students could mix them up. BLS gives each its own code. BLS lists a master’s as the typical start."
+  },
+  {
+    "id": "high-school-special-education-teacher",
+    "name": "High school special education teacher",
+    "blsCode": "25-2058",
+    "blsName": "Special Education Teachers, Secondary School",
+    "codeSource": "downloads/occupation.xlsx, sheet “Table 1.2”, row 334; https://www.bls.gov/ooh/education-training-and-library/special-education-teachers.htm",
+    "majors": [
+      {
+        "id": "special-education",
+        "need": "must-have",
+        "why": "The second biggest group. Without it, students could think the major leads only to teaching young children, and it’s the best safeguard that the guide has two jobs."
+      }
+    ],
+    "mostlySelfEmployed": false,
+    "artOrDesign": false,
+    "unsure": "Nearly the same as the other special education teacher jobs, though BLS gives each school level its own code."
+  },
+  {
+    "id": "middle-school-special-education-teacher",
+    "name": "Middle school special education teacher",
+    "blsCode": "25-2057",
+    "blsName": "Special Education Teachers, Middle School",
+    "codeSource": "downloads/occupation.xlsx, sheet “Table 1.2”, row 333; https://www.bls.gov/ooh/education-training-and-library/special-education-teachers.htm",
+    "majors": [
+      {
+        "id": "special-education",
+        "need": "nice-to-have",
+        "why": "BLS counts these teachers separately, and the same license may cover them. Choosing it is my judgment."
+      }
+    ],
+    "mostlySelfEmployed": false,
+    "artOrDesign": false,
+    "unsure": "Nearly the same as the other special education teacher jobs, though BLS gives each school level its own code. The guide would still make sense without it."
+  },
+  {
+    "id": "preschool-special-education-teacher",
+    "name": "Preschool special education teacher",
+    "blsCode": "25-2051",
+    "blsName": "Special Education Teachers, Preschool",
+    "codeSource": "downloads/occupation.xlsx, sheet “Table 1.2”, row 331; https://www.bls.gov/ooh/education-training-and-library/special-education-teachers.htm",
+    "majors": [
+      {
+        "id": "special-education",
+        "need": "nice-to-have",
+        "why": "It shows early help for children before kindergarten, a different kind of day from a school classroom. Choosing it is my judgment."
+      }
+    ],
+    "mostlySelfEmployed": false,
+    "artOrDesign": false,
+    "unsure": "Nearly the same as the other special education teacher jobs, though BLS gives each school level its own code. BLS counts few of these jobs."
+  },
+  {
     "id": "registered-nurse",
     "name": "Registered nurse",
     "blsCode": "29-1141",
@@ -1555,6 +1825,11 @@
         "id": "liberal-arts",
         "need": "nice-to-have",
         "why": "One of the ten most common jobs for people with a liberal arts degree in the same BLS data. It needs law school."
+      },
+      {
+        "id": "criminal-justice",
+        "need": "nice-to-have",
+        "why": "The third most common job in the same BLS data. It needs law school."
       }
     ],
     "mostlySelfEmployed": false,
@@ -2328,6 +2603,11 @@
         "id": "public-health",
         "need": "nice-to-have",
         "why": "BLS lists a bachelor’s degree as the typical start, so it shows a path without graduate school. Choosing it is my judgment."
+      },
+      {
+        "id": "physical-and-health-education",
+        "need": "nice-to-have",
+        "why": "It uses the health side of the major outside a school, and it usually starts with a bachelor’s. Choosing it is my judgment."
       }
     ],
     "mostlySelfEmployed": false,
@@ -2595,6 +2875,11 @@
         "id": "sport-management",
         "need": "nice-to-have",
         "why": "One of the ten most common jobs for people with a recreation and fitness degree in the BLS field-of-degree data (2024). BLS names sports management among the fields coaches study."
+      },
+      {
+        "id": "physical-and-health-education",
+        "need": "nice-to-have",
+        "why": "BLS names physical education as a field coaches study, and says high schools often hire teachers to coach."
       }
     ],
     "mostlySelfEmployed": false,
@@ -2835,6 +3120,22 @@
       }
     ],
     "mostlySelfEmployed": true,
+    "artOrDesign": false
+  },
+  {
+    "id": "preschool-teacher",
+    "name": "Preschool teacher",
+    "blsCode": "25-2011",
+    "blsName": "Preschool Teachers, Except Special Education",
+    "codeSource": "downloads/occupation.xlsx, sheet “Table 1.2”, row 321; https://www.bls.gov/ooh/education-training-and-library/preschool-teachers.htm",
+    "majors": [
+      {
+        "id": "early-childhood-education",
+        "need": "must-have",
+        "why": "The job the major is named for. BLS names early childhood education as the degree for it, and it’s one of the ten most common jobs for people with an education degree in the BLS field-of-degree data (2024)."
+      }
+    ],
+    "mostlySelfEmployed": false,
     "artOrDesign": false
   }
 ]

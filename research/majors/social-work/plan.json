@@ -1,0 +1,206 @@
+{
+  "major": "social-work",
+  "date": "2026-12-31",
+  "jobs": [
+    {
+      "id": "child-family-or-school-social-worker",
+      "need": "must-have",
+      "why": "The biggest group of social workers BLS counts separately, and it can start with a bachelor’s in social work. The guide would mislead students without it."
+    },
+    {
+      "id": "mental-health-or-substance-abuse-social-worker",
+      "need": "nice-to-have",
+      "why": "It shows the counseling side of the major, and how much more school and licensing that takes. Choosing it is my judgment."
+    },
+    {
+      "id": "healthcare-social-worker",
+      "need": "nice-to-have",
+      "why": "It shows the hospital side of the major, where BLS lists a master’s as the typical start. Choosing it is my judgment."
+    },
+    {
+      "id": "social-or-community-service-manager",
+      "need": "nice-to-have",
+      "why": "BLS names social work as a degree for this job, and it’s one of the ten most common jobs for people with a public policy or social services degree in the BLS field-of-degree data (2024). Experience comes first."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "field": "tagline",
+      "required": true,
+      "ask": "What does a social work degree prepare students to do that psychology, sociology and human services degrees usually don’t, such as getting a license?"
+    },
+    {
+      "id": "q2",
+      "field": "whatItsLike.overview",
+      "required": true,
+      "ask": "What do accredited bachelor’s programs in social work cover, and how is time split between classes, practice skills and fieldwork?"
+    },
+    {
+      "id": "q3",
+      "field": "whatItsLike.firstYearCourses.courses",
+      "required": true,
+      "ask": "Which courses do social work students usually take in the first year, at a four-year college and at a community college?"
+    },
+    {
+      "id": "q4",
+      "field": "whatItsLike.inCollege.tags",
+      "required": true,
+      "ask": "How many fieldwork hours do accredited programs require, when do they happen, and are they paid?"
+    },
+    {
+      "id": "q5",
+      "field": "whatItsLike.atWork.tags",
+      "required": true,
+      "ask": "What do child and family, healthcare and mental health social workers do in a normal week, including home visits, court, records and being on call?"
+    },
+    {
+      "id": "q6",
+      "field": "whatItsLike.sliders",
+      "required": true,
+      "ask": "Which statistics, research or other math courses do social work programs require?"
+    },
+    {
+      "id": "q7",
+      "field": "whatItsLike.sliders",
+      "required": true,
+      "ask": "What do official sources say about the emotional strain, safety, caseloads and hours of social work?"
+    },
+    {
+      "id": "q8",
+      "field": "whatItsLike.sliders",
+      "required": true,
+      "ask": "Which social work jobs are open with a bachelor’s, and which need a master’s?"
+    },
+    {
+      "id": "q9",
+      "field": "whatItsLike.sliders",
+      "required": true,
+      "ask": "How much of the job is with clients, compared with records, reports and meetings?"
+    },
+    {
+      "id": "q10",
+      "field": "whoItFits.interestScores",
+      "required": true,
+      "ask": "Which daily tasks and interest ratings does O*NET list for each kind of social worker and for community service managers, and what do they show about each of the six interest types?"
+    },
+    {
+      "id": "q11",
+      "field": "whatItsLike.dayInTheLife",
+      "required": false,
+      "ask": "What does a day look like for a social work student with fieldwork, classes and a job or family to care for?"
+    },
+    {
+      "id": "q12",
+      "field": "getReady.howYouGetIn",
+      "required": true,
+      "ask": "Do students have to apply to the social work program after they start college, and what grades, essay, interview and background check does it ask for?"
+    },
+    {
+      "id": "q13",
+      "field": "getReady.whereToCheck",
+      "required": true,
+      "ask": "Where can a student check that a program is accredited, and why does that matter for a license and a shorter master’s?"
+    },
+    {
+      "id": "q14",
+      "field": "getReady.collegesLookFor.everyone",
+      "required": true,
+      "ask": "What do colleges and social work programs look for in applicants, such as grades, volunteering or a personal statement?"
+    },
+    {
+      "id": "q15",
+      "field": "getReady.collegesLookFor.transfer",
+      "required": false,
+      "ask": "Which courses, grades and experience do social work programs ask of transfer students?"
+    },
+    {
+      "id": "q16",
+      "field": "getReady.whatToDo.highSchool",
+      "required": true,
+      "ask": "What can a high school student do to try out this work, such as volunteering, peer support or a youth program, and what are the age limits?"
+    },
+    {
+      "id": "q17",
+      "field": "getReady.whatToDo.communityCollege",
+      "required": true,
+      "ask": "Which social work and general courses can a student finish at a community college, and do any count toward the major itself?"
+    },
+    {
+      "id": "q18",
+      "field": "getReady.pathway.communityCollege",
+      "required": true,
+      "ask": "When should a community college student apply to the social work program so that fieldwork doesn’t add a year?"
+    },
+    {
+      "id": "q19",
+      "field": "getReady.pathway.highSchool",
+      "required": true,
+      "ask": "Which high school classes prepare students for social work, such as psychology, sociology, biology, writing or another language?"
+    },
+    {
+      "id": "q20",
+      "field": "careers.beforeFirstJob",
+      "required": true,
+      "ask": "What does a graduate have to do before a first social work job, including a license where the state asks for one, an exam and a background check?"
+    },
+    {
+      "id": "q21",
+      "field": "careers.jobs.line",
+      "required": false,
+      "ask": "Which states license social workers who have a bachelor’s, and what does the license let them do?"
+    },
+    {
+      "id": "q22",
+      "field": "careers.jobs.line",
+      "required": false,
+      "ask": "What do school social workers need, and do most states ask for a master’s?"
+    },
+    {
+      "id": "q23",
+      "field": "careers.jobs.line",
+      "required": false,
+      "ask": "What does it take to do therapy as a social worker, including the master’s, supervised hours and license?"
+    },
+    {
+      "id": "q24",
+      "field": "careers.jobs.line",
+      "required": false,
+      "ask": "How does a bachelor’s in social work shorten a master’s in social work, and how long does each path take?"
+    },
+    {
+      "id": "q25",
+      "field": "careers.jobs.line",
+      "required": false,
+      "ask": "How do social workers move into running a program or agency?"
+    },
+    {
+      "id": "q26",
+      "field": "careers.whatAiChanges",
+      "required": true,
+      "ask": "Which parts of social workers’ and community service managers’ work do BLS or other official sources say AI may change, and which parts still depend on a person?"
+    },
+    {
+      "id": "q27",
+      "field": "getReady.tips",
+      "required": true,
+      "ask": "What free ways can a high school student learn about social work if their school has no psychology or sociology class?"
+    },
+    {
+      "id": "q28",
+      "field": "getReady.tips",
+      "required": true,
+      "ask": "What can a community college student do if no college near them has an accredited social work program, such as an online one?"
+    }
+  ],
+  "flags": [
+    "A bachelor’s and a master’s in social work lead to different jobs. The guide should say early that therapy needs a master’s and a license.",
+    "“Social workers, all other” is the most common job for this degree group in the BLS field-of-degree data. I left it out because it’s a catch-all, and students couldn’t tell what the person does.",
+    "Mental health or substance abuse social worker sounds like Mental health or substance abuse counselor, which the Psychology and Human Services guides use. BLS gives each its own code.",
+    "The BLS group covers social work, human services, public administration and public policy together. Most of those degrees are in social work.",
+    "The major’s New York Fed group, Social Services, is the same one Human Services uses.",
+    "BLS gives no self-employed share for child, family and school social workers, so that answer is no under Richard’s rule.",
+    "If Richard turns down all three other jobs, the guide has fewer than two jobs and the plan has to be revised.",
+    "Child abuse, addiction and mental illness can be hard topics for readers. The drafter should keep the wording neutral and describe clients with respect."
+  ]
+}
