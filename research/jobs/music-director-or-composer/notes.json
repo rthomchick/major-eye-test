@@ -1,11 +1,11 @@
 [
   {
-    "about": "pay: still open",
-    "note": "The checker found this, and the drafter can’t fix it in the job file. BLS pay for this job leaves out people who work for themselves, about a quarter of the people in it. With mostlySelfEmployed set to no, the page no longer says so. The note on every guide also says pay “covers everyone in each job” (payNote in data/pages/major.json), which isn’t true here. Richard needs to choose a fix outside this file: reword that shared note to say that pay covers employees only, or show the employees-only line for jobs where self-employment is common, not only where it’s “mostly”. His answer on mostlySelfEmployed can stay no either way."
+    "about": "pay",
+    "note": "Settled by Richard on January 1, 2027. BLS pay for this job leaves out people who work for themselves, about a quarter of the people in it. The note under the jobs on every guide (payNote in data/pages/major.json) used to say that pay “covers everyone in each job”. It now says that pay “covers employees in each job”, which is true here. Nothing in the job’s text changed."
   },
   {
     "about": "mostlySelfEmployed",
-    "note": "Richard changed this from yes to no on January 1, 2027, because BLS shows that about 25% of people in this job work for themselves (24.7% in 2025, in downloads/matrix.xlsx and downloads/occupation.xlsx). The approved entry in research/new-jobs.json now says no too. So the page no longer adds “Pay covers employees only, not people who work for themselves.” for this job. docs/spec.md asks for that line where self-employment is common, and names music as an example. This setting is the only thing that shows it."
+    "note": "Richard changed this from yes to no on January 1, 2027, because BLS shows that about 25% of people in this job work for themselves (24.7% in 2025, in downloads/matrix.xlsx and downloads/occupation.xlsx). The approved entry in research/new-jobs.json says no too. So this job doesn’t get its own line, “Pay covers employees only, not people who work for themselves.” docs/spec.md asks the page to say that pay covers employees only where self-employment is common, and names music. The shared note on every guide now says that pay covers employees. Worth knowing: the plans for some other majors mention a rule of Richard’s that answers yes at 20% or more. Under it, Graphic designer, at just over 20%, is a yes. This job is above that line, so its no is an exception."
   },
   {
     "about": "passages to compare",

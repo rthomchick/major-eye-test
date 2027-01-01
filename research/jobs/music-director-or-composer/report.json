@@ -139,6 +139,28 @@
           "sendTo": "drafter"
         }
       ]
+    },
+    {
+      "round": 4,
+      "date": "2027-01-01",
+      "results": [
+        {
+          "where": "pay note on the page",
+          "claim": "Pay covers employees in each job.",
+          "source": "bls-music-directors-and-composers",
+          "result": "supported",
+          "why": "The reworded shared note is true for this job. The page-reading tool quoted the BLS page as saying that its pay data “does not include pay for self-employed workers”. Two BLS pages about the pay survey agree: it counts full-time and part-time workers who are paid a wage or salary, and leaves out the self-employed. The new words are in data/pages/major.json, which the page reads.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "mostlySelfEmployed",
+          "claim": "With this set to no, the page doesn’t say that this job’s pay leaves out people who work for themselves.",
+          "source": "bls-music-directors-and-composers",
+          "result": "supported",
+          "why": "The round 3 problem is fixed the way Richard chose. The page no longer says that pay covers everyone. It says “employees”, but it doesn’t say outright that people who work for themselves are left out, as the line for mostly self-employed jobs does. The setting still matches BLS: 25% on the page, and 24.7% for 2025 in occupation.xlsx. The job’s text hasn’t changed since round 2.",
+          "sendTo": "nobody"
+        }
+      ]
     }
   ]
 }

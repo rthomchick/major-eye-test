@@ -387,7 +387,7 @@
     {
       "id": "payNote",
       "kind": "built-sentence",
-      "text": "Pay is from {year} and covers everyone in each job, at all ages and experience levels. Growth and openings are for {years}.",
+      "text": "Pay is from {year} and covers employees in each job, at all ages and experience levels. Growth and openings are for {years}.",
       "when": "Always"
     },
     {
