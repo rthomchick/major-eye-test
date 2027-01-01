@@ -1,0 +1,179 @@
+{
+  "major": "cybersecurity",
+  "date": "2026-12-31",
+  "jobs": [
+    {
+      "id": "information-security-analyst",
+      "need": "must-have",
+      "why": "It’s the job the degree is named for, and one of the ten most common jobs for people with a computing degree in the BLS field-of-degree data (2024). The guide would mislead students without it."
+    },
+    {
+      "id": "network-administrator",
+      "need": "nice-to-have",
+      "why": "BLS says many security analysts first worked in an IT department, often in this job. Choosing it is my judgment, because it isn’t in the BLS top ten for computing degrees."
+    },
+    {
+      "id": "computer-support-specialist",
+      "need": "nice-to-have",
+      "why": "One of the ten most common jobs for people with a computing degree in the BLS field-of-degree data (2024), and a place to start, because BLS says security analysts usually need some related experience."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "field": "tagline",
+      "required": true,
+      "ask": "What do cybersecurity students do that computer science and information technology students do less of, such as practicing attacks and defenses?"
+    },
+    {
+      "id": "q2",
+      "field": "whatItsLike.overview",
+      "required": true,
+      "ask": "What do accredited bachelor’s programs in cybersecurity have to cover, according to ABET, and how is time split between networks, coding, law and policy?"
+    },
+    {
+      "id": "q3",
+      "field": "whatItsLike.firstYearCourses.courses",
+      "required": true,
+      "ask": "Which computing, networking and math courses do cybersecurity students usually take in the first year, at a four-year college and at a community college?"
+    },
+    {
+      "id": "q4",
+      "field": "whatItsLike.inCollege.tags",
+      "required": true,
+      "ask": "How much of the work is hands-on labs, practice attacks, competitions and written reports?"
+    },
+    {
+      "id": "q5",
+      "field": "whatItsLike.atWork.tags",
+      "required": true,
+      "ask": "What do cybersecurity graduates do in a normal week as security analysts, network administrators and support specialists?"
+    },
+    {
+      "id": "q6",
+      "field": "whatItsLike.sliders",
+      "required": true,
+      "ask": "How much math do cybersecurity programs require, and which courses, such as statistics or discrete math?"
+    },
+    {
+      "id": "q7",
+      "field": "whatItsLike.sliders",
+      "required": true,
+      "ask": "How much coding do cybersecurity programs require, compared with computer science?"
+    },
+    {
+      "id": "q8",
+      "field": "whatItsLike.sliders",
+      "required": true,
+      "ask": "Do security jobs usually mean being on call, or working nights and weekends after an attack?"
+    },
+    {
+      "id": "q9",
+      "field": "whatItsLike.sliders",
+      "required": true,
+      "ask": "How often do the tools and threats change, and how do people in security jobs keep up?"
+    },
+    {
+      "id": "q10",
+      "field": "whoItFits.interestScores",
+      "required": true,
+      "ask": "Which daily tasks and interest ratings does O*NET list for security analysts, network administrators and support specialists, and what do they show about each of the six interest types?"
+    },
+    {
+      "id": "q11",
+      "field": "whatItsLike.dayInTheLife",
+      "required": false,
+      "ask": "What does a day look like for a cybersecurity student, including a networking class, a security lab and a job or commute?"
+    },
+    {
+      "id": "q12",
+      "field": "getReady.howYouGetIn",
+      "required": true,
+      "ask": "Is cybersecurity usually open to any admitted student, or do some colleges ask for a separate application or certain grades first?"
+    },
+    {
+      "id": "q13",
+      "field": "getReady.whereToCheck",
+      "required": true,
+      "ask": "Where can a student check whether a program is accredited by ABET or named a National Center of Academic Excellence in Cybersecurity?"
+    },
+    {
+      "id": "q14",
+      "field": "getReady.collegesLookFor.everyone",
+      "required": true,
+      "ask": "Which high school classes, grades or other factors do colleges say they use to admit first-year students to cybersecurity or computing majors?"
+    },
+    {
+      "id": "q15",
+      "field": "getReady.collegesLookFor.transfer",
+      "required": false,
+      "ask": "Which networking, programming and math courses, and what grades, do colleges ask of students transferring into cybersecurity?"
+    },
+    {
+      "id": "q16",
+      "field": "getReady.whatToDo.communityCollege",
+      "required": true,
+      "ask": "Which networking and security courses can a student finish at a community college, and which two-year security degrees lead to a bachelor’s?"
+    },
+    {
+      "id": "q17",
+      "field": "getReady.pathway.communityCollege",
+      "required": true,
+      "ask": "How do job-focused two-year security degrees and transfer degrees differ, and do colleges give credit for certifications such as Security+?"
+    },
+    {
+      "id": "q18",
+      "field": "getReady.pathway.highSchool",
+      "required": true,
+      "ask": "Which high school classes and activities, such as CyberPatriot, do colleges or official sources recommend?"
+    },
+    {
+      "id": "q19",
+      "field": "careers.beforeFirstJob",
+      "required": true,
+      "ask": "What do official sources suggest students do before a first security job, such as internships, certifications, competitions or the CyberCorps scholarship?"
+    },
+    {
+      "id": "q20",
+      "field": "careers.jobs.line",
+      "required": false,
+      "ask": "Which jobs do cybersecurity graduates usually hold before they become security analysts, and can any start there right away?"
+    },
+    {
+      "id": "q21",
+      "field": "careers.jobs.line",
+      "required": false,
+      "ask": "Which certifications do employers ask for in security and network jobs, and which can a student earn before graduating?"
+    },
+    {
+      "id": "q22",
+      "field": "careers.jobs.line",
+      "required": false,
+      "ask": "Which government security jobs need a background check or clearance, and what could stop a student from getting one?"
+    },
+    {
+      "id": "q23",
+      "field": "careers.whatAiChanges",
+      "required": true,
+      "ask": "Which parts of security analysts’, network administrators’ and support specialists’ work do BLS or other official sources say AI may change, and which parts still depend on a person?"
+    },
+    {
+      "id": "q24",
+      "field": "getReady.tips",
+      "required": true,
+      "ask": "What free and legal ways can a high school student practice security skills if their school has no computing class or team?"
+    },
+    {
+      "id": "q25",
+      "field": "getReady.tips",
+      "required": true,
+      "ask": "What can a community college student do if their college has no security courses or lab?"
+    }
+  ],
+  "flags": [
+    "BLS says security analysts usually need some related experience first, so the guide should be open about starting in another IT job.",
+    "BLS expects the number of network administrator and computer support jobs to shrink, so both other jobs in this guide have falling growth.",
+    "If Richard turns down both other jobs, the guide has fewer than two jobs and the plan has to be revised.",
+    "The BLS field-of-degree data covers all computing degrees together. It counts security with computer administration and management, not by itself."
+  ]
+}

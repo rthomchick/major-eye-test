@@ -1,0 +1,178 @@
+{
+  "major": "software-engineering",
+  "date": "2026-12-31",
+  "jobs": [
+    {
+      "id": "software-developer",
+      "need": "must-have",
+      "why": "BLS gives “software engineer” as an example of this job, and it’s the job the degree prepares students for. The guide would mislead students without it."
+    },
+    {
+      "id": "software-tester",
+      "need": "nice-to-have",
+      "why": "Testing is a core part of the degree, and BLS covers this job on the same page as software developers. Choosing it is my judgment."
+    },
+    {
+      "id": "computer-systems-analyst",
+      "need": "nice-to-have",
+      "why": "One of the ten most common jobs for people with a computing degree in the BLS field-of-degree data (2024), and it uses the planning part of the degree. Choosing it for this major is my judgment."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "field": "tagline",
+      "required": true,
+      "ask": "What do software engineering students do that computer science students do less of, such as planning, testing and working in teams?"
+    },
+    {
+      "id": "q2",
+      "field": "whatItsLike.overview",
+      "required": true,
+      "ask": "What do accredited bachelor’s programs in software engineering have to cover, according to ABET, and how do they differ from computer science programs?"
+    },
+    {
+      "id": "q3",
+      "field": "whatItsLike.firstYearCourses.courses",
+      "required": true,
+      "ask": "Which coding, math and science courses do software engineering students usually take in the first year, at a four-year college and at a community college?"
+    },
+    {
+      "id": "q4",
+      "field": "whatItsLike.inCollege.tags",
+      "required": true,
+      "ask": "How much of the work is team projects, coding and written plans, and is a long final project for a real client usually required?"
+    },
+    {
+      "id": "q5",
+      "field": "whatItsLike.atWork.tags",
+      "required": true,
+      "ask": "What do software engineering graduates do in a normal week as software developers, testers and systems analysts?"
+    },
+    {
+      "id": "q6",
+      "field": "whatItsLike.sliders",
+      "required": true,
+      "ask": "Which math and science courses do software engineering programs require, and is it more than computer science asks for?"
+    },
+    {
+      "id": "q7",
+      "field": "whatItsLike.sliders",
+      "required": true,
+      "ask": "How much of the degree is team work, compared with coding alone?"
+    },
+    {
+      "id": "q8",
+      "field": "whatItsLike.sliders",
+      "required": true,
+      "ask": "How much of the degree is writing code, compared with planning, testing and writing documents?"
+    },
+    {
+      "id": "q9",
+      "field": "whatItsLike.sliders",
+      "required": true,
+      "ask": "Do most software engineering graduates start work after the bachelor’s, and are paid work terms, called co-ops, common or required?"
+    },
+    {
+      "id": "q10",
+      "field": "whoItFits.interestScores",
+      "required": true,
+      "ask": "Which daily tasks and interest ratings does O*NET list for software developers, software testers and systems analysts, and what do they show about each of the six interest types?"
+    },
+    {
+      "id": "q11",
+      "field": "whatItsLike.dayInTheLife",
+      "required": false,
+      "ask": "What does a day look like for a software engineering student, including a coding class, a team meeting and testing work?"
+    },
+    {
+      "id": "q12",
+      "field": "getReady.howYouGetIn",
+      "required": true,
+      "ask": "Is software engineering inside the engineering college, and do students have to apply to it or reach certain grades first?"
+    },
+    {
+      "id": "q13",
+      "field": "getReady.whereToCheck",
+      "required": true,
+      "ask": "Where can a student check whether a software engineering program is accredited by ABET, and whether first-year students are admitted straight into it?"
+    },
+    {
+      "id": "q14",
+      "field": "getReady.collegesLookFor.everyone",
+      "required": true,
+      "ask": "Which high school math and science classes, grades or other factors do colleges say they use to admit first-year students to software engineering?"
+    },
+    {
+      "id": "q15",
+      "field": "getReady.collegesLookFor.transfer",
+      "required": false,
+      "ask": "Which calculus, physics and programming courses, and what grades, do colleges ask of students transferring into software engineering?"
+    },
+    {
+      "id": "q16",
+      "field": "getReady.whatToDo.communityCollege",
+      "required": true,
+      "ask": "Which coding, math and science courses for the major can a student finish at a community college, and does an engineering or a computer science transfer degree fit better?"
+    },
+    {
+      "id": "q17",
+      "field": "getReady.pathway.communityCollege",
+      "required": true,
+      "ask": "Many colleges don’t offer software engineering, so how can a community college student find one that does and plan courses that also work for computer science?"
+    },
+    {
+      "id": "q18",
+      "field": "getReady.pathway.highSchool",
+      "required": true,
+      "ask": "Which high school math, science and computing classes and activities do colleges or official sources recommend, and what if a student has never coded?"
+    },
+    {
+      "id": "q19",
+      "field": "careers.beforeFirstJob",
+      "required": true,
+      "ask": "What do official or association sources suggest software engineering students do before a first job, such as internships, co-ops or shared code projects?"
+    },
+    {
+      "id": "q20",
+      "field": "careers.jobs.line",
+      "required": false,
+      "ask": "Do employers treat a software engineering degree differently from a computer science degree when they hire developers?"
+    },
+    {
+      "id": "q21",
+      "field": "careers.jobs.line",
+      "required": false,
+      "ask": "What do new software testers do, how much coding does it take, and do people often move between testing and developing?"
+    },
+    {
+      "id": "q22",
+      "field": "careers.jobs.line",
+      "required": false,
+      "ask": "Does any state license software engineers, and do employers ask for it?"
+    },
+    {
+      "id": "q23",
+      "field": "careers.whatAiChanges",
+      "required": true,
+      "ask": "Which parts of software developers’, testers’ and systems analysts’ work do BLS or other official sources say AI may change, and which parts still depend on a person?"
+    },
+    {
+      "id": "q24",
+      "field": "getReady.tips",
+      "required": true,
+      "ask": "What free ways can a high school student learn to code and build something with others if their school has no computer science class?"
+    },
+    {
+      "id": "q25",
+      "field": "getReady.tips",
+      "required": true,
+      "ask": "What can a community college student do if their college doesn’t offer calculus-based physics or the coding courses their transfer college wants?"
+    }
+  ],
+  "flags": [
+    "The BLS field-of-degree pages I opened don’t name software engineering. Software developer is the most common job for both computing and engineering degrees in them.",
+    "If Richard turns down both other jobs, the guide has fewer than two jobs and the plan has to be revised.",
+    "Software Engineering and Computer Science share their main job, so this guide’s own lines about jobs need to show what’s different."
+  ]
+}

@@ -59,11 +59,16 @@
         "id": "physics",
         "need": "nice-to-have",
         "why": "One of the ten most common jobs in the same BLS data, and BLS says people with a physics bachelor’s may become high school science teachers."
+      },
+      {
+        "id": "mathematics",
+        "need": "nice-to-have",
+        "why": "One of the most common jobs for people with a math degree in the BLS field-of-degree data (2024), though its figures cover teachers of every subject."
       }
     ],
     "mostlySelfEmployed": false,
     "artOrDesign": false,
-    "unsure": "The fit for Music Education. BLS says some high school teachers specialize in music, but the figures cover teachers of every subject. The same goes for Biology, Chemistry and Physics."
+    "unsure": "The fit for Music Education. BLS says some high school teachers specialize in music, but the figures cover teachers of every subject. The same goes for Biology, Chemistry, Physics and Mathematics."
   },
   {
     "id": "middle-school-teacher",
@@ -93,11 +98,16 @@
         "id": "philosophy",
         "need": "nice-to-have",
         "why": "One of the most common jobs in the same BLS data that starts with a bachelor’s degree and doesn’t need a teaching license."
+      },
+      {
+        "id": "information-systems",
+        "need": "nice-to-have",
+        "why": "One of the ten most common jobs for people with a computing degree in the BLS field-of-degree data (2024), and it uses the business half of the major."
       }
     ],
     "mostlySelfEmployed": false,
     "artOrDesign": false,
-    "unsure": "The fit. BLS says some related experience is typical first, so philosophy graduates may not start here. The name may also need to be plainer, such as Management consultant."
+    "unsure": "The fit. BLS says some related experience is typical first, so philosophy and information systems graduates may not start here. The name may also need to be plainer, such as Management consultant."
   },
   {
     "id": "paralegal",
@@ -249,6 +259,111 @@
     "mostlySelfEmployed": false,
     "artOrDesign": false,
     "unsure": "The fit. BLS lists a two-year degree as the typical start, so a chemistry degree is more than the job usually needs."
+  },
+  {
+    "id": "web-or-game-designer",
+    "name": "Web, app or game designer",
+    "blsCode": "15-1255",
+    "blsName": "Web and Digital Interface Designers",
+    "codeSource": "downloads/occupation.xlsx, sheet “Table 1.2”, row 112; O*NET lists “Video Game Designers” as 15-1255.01 at https://www.onetonline.org/link/summary/15-1255.01",
+    "majors": [
+      {
+        "id": "game-design-and-development",
+        "need": "must-have",
+        "why": "O*NET puts video game designers under this BLS job, and a game design guide without a game designer would mislead students. Its figures also cover people who design websites and apps."
+      }
+    ],
+    "mostlySelfEmployed": false,
+    "artOrDesign": true,
+    "unsure": "The code, the name and the art-or-design answer. BLS has no job only for game designers. O*NET puts them under this one, whose figures also cover people who design websites and apps, and may mostly describe them. I said yes to art or design because the work is visual, but BLS lists it with computer jobs."
+  },
+  {
+    "id": "information-security-analyst",
+    "name": "Information security analyst",
+    "blsCode": "15-1212",
+    "blsName": "Information Security Analysts",
+    "codeSource": "downloads/occupation.xlsx, sheet “Table 1.2”, row 97",
+    "majors": [
+      {
+        "id": "computer-science",
+        "need": "nice-to-have",
+        "why": "One of the ten most common jobs for people with a computing degree in the BLS field-of-degree data (2024). BLS says some related experience is typical first."
+      },
+      {
+        "id": "cybersecurity",
+        "need": "must-have",
+        "why": "It’s the job the degree is named for, and one of the ten most common jobs for people with a computing degree in the BLS field-of-degree data (2024). The guide would mislead students without it."
+      },
+      {
+        "id": "information-technology",
+        "need": "nice-to-have",
+        "why": "One of the ten most common jobs for people with a computing degree in the BLS field-of-degree data (2024), and BLS says many people in it first worked in an IT department."
+      }
+    ],
+    "mostlySelfEmployed": false,
+    "artOrDesign": false,
+    "unsure": "The fit as a first job. BLS says some related experience is typical first, so graduates may start in another IT job. It’s still must-have for Cybersecurity."
+  },
+  {
+    "id": "computer-support-specialist",
+    "name": "Computer support specialist",
+    "blsCode": "15-1232",
+    "blsName": "Computer User Support Specialists",
+    "codeSource": "downloads/occupation.xlsx, sheet “Table 1.2”, row 101; group and examples at https://www.bls.gov/soc/2018/major_groups.htm",
+    "majors": [
+      {
+        "id": "cybersecurity",
+        "need": "nice-to-have",
+        "why": "One of the ten most common jobs for people with a computing degree in the BLS field-of-degree data (2024), and a place to start, because BLS says security analysts usually need some related experience."
+      },
+      {
+        "id": "information-technology",
+        "need": "must-have",
+        "why": "One of the ten most common jobs for people with a computing degree in the BLS field-of-degree data (2024). The guide would mislead students if it hid that many start here, and that the job often doesn’t ask for a bachelor’s."
+      }
+    ],
+    "mostlySelfEmployed": false,
+    "artOrDesign": false,
+    "unsure": "The code and the fit. BLS splits computer support into helping users (this code) and network support (15-1231), and this name could mean either. BLS lists some college, without a degree, as the typical start, so a bachelor’s is more than the job usually needs."
+  },
+  {
+    "id": "it-manager",
+    "name": "IT manager",
+    "blsCode": "11-3021",
+    "blsName": "Computer and Information Systems Managers",
+    "codeSource": "downloads/occupation.xlsx, sheet “Table 1.2”, row 20; definition at https://www.bls.gov/soc/2018/major_groups.htm",
+    "majors": [
+      {
+        "id": "information-systems",
+        "need": "nice-to-have",
+        "why": "One of the most common jobs for people with a computing degree in the BLS field-of-degree data (2024). BLS lists five or more years of experience first, so it’s a later step."
+      }
+    ],
+    "mostlySelfEmployed": false,
+    "artOrDesign": false,
+    "unsure": "The fit. BLS lists five or more years of related experience first, so graduates would move into it later."
+  },
+  {
+    "id": "operations-research-analyst",
+    "name": "Operations research analyst",
+    "blsCode": "15-2031",
+    "blsName": "Operations Research Analysts",
+    "codeSource": "downloads/occupation.xlsx, sheet “Table 1.2”, row 117",
+    "majors": [
+      {
+        "id": "data-science",
+        "need": "nice-to-have",
+        "why": "It uses the same mix of data, math and code to help organizations decide what to do, and it usually starts with a bachelor’s. Choosing it is my judgment."
+      },
+      {
+        "id": "statistics",
+        "need": "nice-to-have",
+        "why": "It uses statistics to help organizations decide what to do, and it usually starts with a bachelor’s. Choosing it is my judgment."
+      }
+    ],
+    "mostlySelfEmployed": false,
+    "artOrDesign": false,
+    "unsure": "The name. Students may not know what operations research is, but I didn’t find a plainer name that BLS uses."
   },
   {
     "id": "registered-nurse",
@@ -493,9 +608,191 @@
         "id": "physics",
         "need": "nice-to-have",
         "why": "One of the most common jobs for people with a physical science degree in the BLS field-of-degree data (2024), and it usually starts with a bachelor’s."
+      },
+      {
+        "id": "computer-science",
+        "need": "must-have",
+        "why": "The most common job for people with a computing degree in the BLS field-of-degree data (2024), by a wide margin. Leaving it out would hide where most of the field goes."
+      },
+      {
+        "id": "data-science",
+        "need": "nice-to-have",
+        "why": "Data science students learn to code, and this is the most common job for both computing and math degrees in the BLS field-of-degree data (2024). Choosing it for data science is my judgment."
+      },
+      {
+        "id": "game-design-and-development",
+        "need": "nice-to-have",
+        "why": "Games are software, and programs that teach game development teach coding. Choosing it is my judgment, because the BLS field-of-degree pages I opened don’t name game design."
+      },
+      {
+        "id": "information-systems",
+        "need": "nice-to-have",
+        "why": "The most common job for people with a computing degree in the BLS field-of-degree data (2024), which includes information systems."
+      },
+      {
+        "id": "mathematics",
+        "need": "must-have",
+        "why": "The most common job for people with a math degree in the BLS field-of-degree data (2024). Leaving it out would hide where many math graduates go."
+      },
+      {
+        "id": "software-engineering",
+        "need": "must-have",
+        "why": "BLS gives “software engineer” as an example of this job, and it’s the job the degree prepares students for. The guide would mislead students without it."
       }
     ],
     "mostlySelfEmployed": false,
     "artOrDesign": false
+  },
+  {
+    "id": "computer-systems-analyst",
+    "name": "Computer systems analyst",
+    "blsCode": "15-1211",
+    "blsName": "Computer Systems Analysts",
+    "codeSource": "downloads/occupation.xlsx, sheet “Table 1.2”, row 96",
+    "majors": [
+      {
+        "id": "computer-science",
+        "need": "nice-to-have",
+        "why": "One of the ten most common jobs for people with a computing degree in the BLS field-of-degree data (2024), and it usually starts with a bachelor’s."
+      },
+      {
+        "id": "information-systems",
+        "need": "must-have",
+        "why": "BLS names information systems as a common degree for this job, and it’s one of the ten most common jobs for people with a computing degree in the BLS field-of-degree data (2024). It’s the closest match to what the major teaches."
+      },
+      {
+        "id": "software-engineering",
+        "need": "nice-to-have",
+        "why": "One of the ten most common jobs for people with a computing degree in the BLS field-of-degree data (2024), and it uses the planning part of the degree. Choosing it for this major is my judgment."
+      }
+    ],
+    "mostlySelfEmployed": false,
+    "artOrDesign": false
+  },
+  {
+    "id": "network-administrator",
+    "name": "Network administrator",
+    "blsCode": "15-1244",
+    "blsName": "Network and Computer Systems Administrators",
+    "codeSource": "downloads/occupation.xlsx, sheet “Table 1.2”, row 106",
+    "majors": [
+      {
+        "id": "cybersecurity",
+        "need": "nice-to-have",
+        "why": "BLS says many security analysts first worked in an IT department, often in this job. Choosing it is my judgment, because it isn’t in the BLS top ten for computing degrees."
+      },
+      {
+        "id": "information-technology",
+        "need": "must-have",
+        "why": "It’s the closest BLS job to setting up and running networks, which is what the major teaches, and BLS lists a bachelor’s as the typical start. Choosing it is my judgment, because it isn’t in the BLS top ten."
+      }
+    ],
+    "mostlySelfEmployed": false,
+    "artOrDesign": false
+  },
+  {
+    "id": "software-tester",
+    "name": "Software tester",
+    "blsCode": "15-1253",
+    "blsName": "Software Quality Assurance Analysts and Testers",
+    "codeSource": "downloads/occupation.xlsx, sheet “Table 1.2”, row 110",
+    "majors": [
+      {
+        "id": "game-design-and-development",
+        "need": "nice-to-have",
+        "why": "Games have to be tested before they’re released. Choosing it is my judgment, and its figures cover testers of all software."
+      },
+      {
+        "id": "software-engineering",
+        "need": "nice-to-have",
+        "why": "Testing is a core part of the degree, and BLS covers this job on the same page as software developers. Choosing it is my judgment."
+      }
+    ],
+    "mostlySelfEmployed": false,
+    "artOrDesign": false
+  },
+  {
+    "id": "data-scientist",
+    "name": "Data scientist",
+    "blsCode": "15-2051",
+    "blsName": "Data Scientists",
+    "codeSource": "downloads/occupation.xlsx, sheet “Table 1.2”, row 119",
+    "majors": [
+      {
+        "id": "computer-science",
+        "need": "nice-to-have",
+        "why": "BLS names computer science as a common degree for this job. Choosing it is my judgment, because it isn’t in the BLS top ten for computing degrees."
+      },
+      {
+        "id": "data-science",
+        "need": "must-have",
+        "why": "It’s the job the degree is named for, and the guide would mislead students without it. Choosing it is my judgment, because the BLS field-of-degree data doesn’t name data science."
+      },
+      {
+        "id": "mathematics",
+        "need": "nice-to-have",
+        "why": "One of the most common jobs for people with a math degree in the BLS field-of-degree data (2024), and BLS names math as a common degree for it."
+      },
+      {
+        "id": "statistics",
+        "need": "nice-to-have",
+        "why": "One of the most common jobs for people with a math or statistics degree in the BLS field-of-degree data (2024), and it usually starts with a bachelor’s."
+      }
+    ],
+    "mostlySelfEmployed": false,
+    "artOrDesign": false
+  },
+  {
+    "id": "statistician",
+    "name": "Statistician",
+    "blsCode": "15-2041",
+    "blsName": "Statisticians",
+    "codeSource": "downloads/occupation.xlsx, sheet “Table 1.2”, row 118",
+    "majors": [
+      {
+        "id": "statistics",
+        "need": "must-have",
+        "why": "It’s the job the degree is named for, and the guide would mislead students if it didn’t say that it usually takes a master’s. Choosing it is my judgment, because it isn’t in the BLS top ten."
+      }
+    ],
+    "mostlySelfEmployed": false,
+    "artOrDesign": false
+  },
+  {
+    "id": "actuary",
+    "name": "Actuary",
+    "blsCode": "15-2011",
+    "blsName": "Actuaries",
+    "codeSource": "downloads/occupation.xlsx, sheet “Table 1.2”, row 115",
+    "majors": [
+      {
+        "id": "mathematics",
+        "need": "nice-to-have",
+        "why": "One of the ten most common jobs for people with a math degree in the BLS field-of-degree data (2024), and BLS names math first among the degrees that lead to it."
+      },
+      {
+        "id": "statistics",
+        "need": "nice-to-have",
+        "why": "One of the ten most common jobs for people with a math or statistics degree in the BLS field-of-degree data (2024), and its exams and coursework include statistics."
+      }
+    ],
+    "mostlySelfEmployed": false,
+    "artOrDesign": false
+  },
+  {
+    "id": "special-effects-artist-or-animator",
+    "name": "Special effects artist or animator",
+    "blsCode": "27-1014",
+    "blsName": "Special Effects Artists and Animators",
+    "codeSource": "downloads/occupation.xlsx, sheet “Table 1.2”, row 362; definition at https://www.bls.gov/soc/2018/major_groups.htm",
+    "majors": [
+      {
+        "id": "game-design-and-development",
+        "need": "nice-to-have",
+        "why": "The BLS definition includes work for computer games, and BLS mentions game design degrees for this job. Choosing it is my judgment."
+      }
+    ],
+    "mostlySelfEmployed": true,
+    "artOrDesign": true
   }
 ]

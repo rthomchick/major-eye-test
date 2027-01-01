@@ -1,0 +1,184 @@
+{
+  "major": "mathematics",
+  "date": "2026-12-31",
+  "jobs": [
+    {
+      "id": "software-developer",
+      "need": "must-have",
+      "why": "The most common job for people with a math degree in the BLS field-of-degree data (2024). Leaving it out would hide where many math graduates go."
+    },
+    {
+      "id": "data-scientist",
+      "need": "nice-to-have",
+      "why": "One of the most common jobs for people with a math degree in the BLS field-of-degree data (2024), and BLS names math as a common degree for it."
+    },
+    {
+      "id": "high-school-teacher",
+      "need": "nice-to-have",
+      "why": "One of the most common jobs for people with a math degree in the BLS field-of-degree data (2024), though its figures cover teachers of every subject."
+    },
+    {
+      "id": "actuary",
+      "need": "nice-to-have",
+      "why": "One of the ten most common jobs for people with a math degree in the BLS field-of-degree data (2024), and BLS names math first among the degrees that lead to it."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "field": "tagline",
+      "required": true,
+      "ask": "What do math students do that statistics, physics and computer science students do less of, such as writing proofs?"
+    },
+    {
+      "id": "q2",
+      "field": "whatItsLike.overview",
+      "required": true,
+      "ask": "What do bachelor’s programs in math cover, according to the Mathematical Association of America, and how do pure, applied and teaching paths differ?"
+    },
+    {
+      "id": "q3",
+      "field": "whatItsLike.firstYearCourses.courses",
+      "required": true,
+      "ask": "Which calculus and other courses do math students usually take in the first year, at a four-year college and at a community college?"
+    },
+    {
+      "id": "q4",
+      "field": "whatItsLike.inCollege.tags",
+      "required": true,
+      "ask": "How much time do problem sets and proofs take, and how common are group work, research and a final project?"
+    },
+    {
+      "id": "q5",
+      "field": "whatItsLike.atWork.tags",
+      "required": true,
+      "ask": "What do math graduates do in a normal week as software developers, data scientists, teachers and actuaries?"
+    },
+    {
+      "id": "q6",
+      "field": "whatItsLike.sliders",
+      "required": true,
+      "ask": "When does the major change from calculating to proving, and how do students describe the change?"
+    },
+    {
+      "id": "q7",
+      "field": "whatItsLike.sliders",
+      "required": true,
+      "ask": "How much coding do math programs require?"
+    },
+    {
+      "id": "q8",
+      "field": "whatItsLike.sliders",
+      "required": true,
+      "ask": "How much of the degree is theory, compared with using math on real problems?"
+    },
+    {
+      "id": "q9",
+      "field": "whatItsLike.sliders",
+      "required": true,
+      "ask": "What share of math graduates go to graduate school, and which math jobs need it?"
+    },
+    {
+      "id": "q10",
+      "field": "whoItFits.interestScores",
+      "required": true,
+      "ask": "Which daily tasks and interest ratings does O*NET list for software developers, data scientists, math teachers, actuaries and mathematicians, and what do they show about each of the six interest types?"
+    },
+    {
+      "id": "q11",
+      "field": "whatItsLike.dayInTheLife",
+      "required": false,
+      "ask": "What does a day look like for a math student, including lectures, problem sets with others and a tutoring job or commute?"
+    },
+    {
+      "id": "q12",
+      "field": "getReady.howYouGetIn",
+      "required": true,
+      "ask": "Is math usually open to any admitted student, and do students have to be ready for calculus in the first term?"
+    },
+    {
+      "id": "q13",
+      "field": "getReady.whereToCheck",
+      "required": true,
+      "ask": "Where can a student check a college’s math placement rules and which math paths it offers, such as applied math or teaching?"
+    },
+    {
+      "id": "q14",
+      "field": "getReady.collegesLookFor.everyone",
+      "required": true,
+      "ask": "Which high school math classes, grades or other factors do colleges say they use to admit first-year students to math?"
+    },
+    {
+      "id": "q15",
+      "field": "getReady.collegesLookFor.transfer",
+      "required": false,
+      "ask": "Which calculus, linear algebra and differential equations courses, and what grades, do colleges ask of students transferring into math?"
+    },
+    {
+      "id": "q16",
+      "field": "getReady.whatToDo.communityCollege",
+      "required": true,
+      "ask": "Which math courses for the major can a student finish at a community college, and is there a two-year math transfer degree?"
+    },
+    {
+      "id": "q17",
+      "field": "getReady.pathway.communityCollege",
+      "required": true,
+      "ask": "Should a community college student finish the full calculus sequence before transfer, and where can they first try a proof course?"
+    },
+    {
+      "id": "q18",
+      "field": "getReady.pathway.highSchool",
+      "required": true,
+      "ask": "Which high school math classes and activities do colleges or official sources recommend, and what if a student hasn’t reached calculus?"
+    },
+    {
+      "id": "q19",
+      "field": "careers.beforeFirstJob",
+      "required": true,
+      "ask": "What do the Mathematical Association of America or other official sources suggest math students do before a first job, such as internships, coding or a first actuary exam?"
+    },
+    {
+      "id": "q20",
+      "field": "careers.jobs.line",
+      "required": false,
+      "ask": "Which computing courses does a math graduate need to work as a software developer?"
+    },
+    {
+      "id": "q21",
+      "field": "careers.jobs.line",
+      "required": false,
+      "ask": "What does a math graduate need to teach high school in a public school, and can they add a teaching license after the degree?"
+    },
+    {
+      "id": "q22",
+      "field": "careers.jobs.line",
+      "required": false,
+      "ask": "How many actuary exams do employers expect before graduation, what do they cost, and do employers pay for later ones?"
+    },
+    {
+      "id": "q23",
+      "field": "careers.whatAiChanges",
+      "required": true,
+      "ask": "Which parts of software developers’, data scientists’, teachers’ and actuaries’ work do BLS or other official sources say AI may change, and which parts still depend on a person?"
+    },
+    {
+      "id": "q24",
+      "field": "getReady.tips",
+      "required": true,
+      "ask": "What free options can a high school student use if their school has no calculus class?"
+    },
+    {
+      "id": "q25",
+      "field": "getReady.tips",
+      "required": true,
+      "ask": "What can a community college student do if their college doesn’t offer linear algebra or differential equations?"
+    }
+  ],
+  "flags": [
+    "I left out mathematician. BLS counts very few of these jobs and lists a master’s as the typical start, so most math graduates won’t work in it. Richard may still want it, because students will look for it.",
+    "The BLS field-of-degree data covers math, applied math and statistics degrees together. Most of them are math degrees.",
+    "If Richard turns down all three other jobs, the guide has fewer than two jobs and the plan has to be revised.",
+    "I left out college health teacher, elementary school teacher and the broad manager jobs in that BLS list, because they usually need other training or don’t show what the person does."
+  ]
+}
