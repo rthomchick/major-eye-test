@@ -359,11 +359,72 @@
         "id": "statistics",
         "need": "nice-to-have",
         "why": "It uses statistics to help organizations decide what to do, and it usually starts with a bachelor’s. Choosing it is my judgment."
+      },
+      {
+        "id": "industrial-and-systems-engineering",
+        "need": "nice-to-have",
+        "why": "BLS names engineering among the related degrees for this job, and it uses the math and data side of the major. Choosing it is my judgment."
       }
     ],
     "mostlySelfEmployed": false,
     "artOrDesign": false,
     "unsure": "The name. Students may not know what operations research is, but I didn’t find a plainer name that BLS uses."
+  },
+  {
+    "id": "engineering-manager",
+    "name": "Engineering manager",
+    "blsCode": "11-9041",
+    "blsName": "Architectural and Engineering Managers",
+    "codeSource": "downloads/occupation.xlsx, sheet “Table 1.2”, row 36; definition at https://www.bls.gov/soc/2018/major_groups.htm",
+    "majors": [
+      {
+        "id": "civil-engineering",
+        "need": "nice-to-have",
+        "why": "One of the ten most common jobs for people with an engineering degree in the BLS field-of-degree data (2024). BLS lists five or more years of experience first, so it’s a later step."
+      },
+      {
+        "id": "mechanical-engineering",
+        "need": "nice-to-have",
+        "why": "One of the ten most common jobs for people with an engineering degree in the BLS field-of-degree data (2024). BLS lists five or more years of experience first, so it’s a later step."
+      }
+    ],
+    "mostlySelfEmployed": false,
+    "artOrDesign": false,
+    "unsure": "The name and the fit. BLS puts managers of architects in the same job, and this name leaves them out. BLS lists five or more years of related experience first, so graduates would move into it later."
+  },
+  {
+    "id": "industrial-production-manager",
+    "name": "Industrial production manager",
+    "blsCode": "11-3051",
+    "blsName": "Industrial Production Managers",
+    "codeSource": "downloads/occupation.xlsx, sheet “Table 1.2”, row 22; definition at https://www.bls.gov/soc/2018/major_groups.htm",
+    "majors": [
+      {
+        "id": "industrial-and-systems-engineering",
+        "need": "nice-to-have",
+        "why": "BLS names engineering as a common degree for this job. It lists five or more years of experience first, so it’s a later step."
+      }
+    ],
+    "mostlySelfEmployed": false,
+    "artOrDesign": false,
+    "unsure": "The name and the fit. Students may not know this name, and “Factory manager” may be plainer. BLS lists five or more years of related experience first, so graduates would move into it later."
+  },
+  {
+    "id": "logistician",
+    "name": "Logistician",
+    "blsCode": "13-1081",
+    "blsName": "Logisticians",
+    "codeSource": "downloads/occupation.xlsx, sheet “Table 1.2”, row 66; definition at https://www.bls.gov/soc/2018/major_groups.htm",
+    "majors": [
+      {
+        "id": "industrial-and-systems-engineering",
+        "need": "nice-to-have",
+        "why": "BLS lists industrial engineer as similar to this job, and both work on moving goods with less waste. Choosing it is my judgment, because BLS doesn’t name engineering among the degrees for it."
+      }
+    ],
+    "mostlySelfEmployed": false,
+    "artOrDesign": false,
+    "unsure": "The name and the fit. Students may not know this name. BLS names logistics, supply chain and business degrees for it, not engineering."
   },
   {
     "id": "registered-nurse",
@@ -560,6 +621,11 @@
         "id": "marine-biology",
         "need": "nice-to-have",
         "why": "BLS says it starts with a degree in environmental science or a related field, such as biology, and it’s a much bigger job than marine biologist. Choosing it is my judgment."
+      },
+      {
+        "id": "environmental-engineering",
+        "need": "nice-to-have",
+        "why": "It works on the same pollution problems with less design work, and it usually starts with a bachelor’s. Choosing it is my judgment, because BLS doesn’t name engineering among the degrees for it."
       }
     ],
     "mostlySelfEmployed": false,
@@ -638,6 +704,21 @@
         "id": "software-engineering",
         "need": "must-have",
         "why": "BLS gives “software engineer” as an example of this job, and it’s the job the degree prepares students for. The guide would mislead students without it."
+      },
+      {
+        "id": "aerospace-engineering",
+        "need": "nice-to-have",
+        "why": "The most common job for people with an engineering degree in the BLS field-of-degree data (2024), and BLS names engineering as a related degree for it. Choosing it for this major is my judgment."
+      },
+      {
+        "id": "computer-engineering",
+        "need": "must-have",
+        "why": "The most common job for people with an engineering degree in the BLS field-of-degree data (2024), which includes computer engineering, and a much bigger job than computer hardware engineer. Leaving it out would hide where many graduates may go."
+      },
+      {
+        "id": "electrical-engineering",
+        "need": "nice-to-have",
+        "why": "The most common job for people with an engineering degree in the BLS field-of-degree data (2024), and electrical engineering is the largest part of that data. BLS names engineering as a related degree for it."
       }
     ],
     "mostlySelfEmployed": false,
@@ -794,5 +875,220 @@
     ],
     "mostlySelfEmployed": true,
     "artOrDesign": true
+  },
+  {
+    "id": "aerospace-engineer",
+    "name": "Aerospace engineer",
+    "blsCode": "17-2011",
+    "blsName": "Aerospace Engineers",
+    "codeSource": "downloads/occupation.xlsx, sheet “Table 1.2”, row 130; definition at https://www.bls.gov/soc/2018/major_groups.htm",
+    "majors": [
+      {
+        "id": "aerospace-engineering",
+        "need": "must-have",
+        "why": "BLS says this job typically starts with a bachelor’s in aerospace engineering or a related field, and it’s one of the ten most common jobs for people with an engineering degree in the BLS field-of-degree data (2024). The guide would mislead students without it."
+      },
+      {
+        "id": "mechanical-engineering",
+        "need": "nice-to-have",
+        "why": "One of the ten most common jobs for people with an engineering degree in the BLS field-of-degree data (2024). BLS lists mechanical engineer as similar to it. Choosing it for this major is my judgment."
+      }
+    ],
+    "mostlySelfEmployed": false,
+    "artOrDesign": false
+  },
+  {
+    "id": "bioengineer-or-biomedical-engineer",
+    "name": "Bioengineer or biomedical engineer",
+    "blsCode": "17-2031",
+    "blsName": "Bioengineers and Biomedical Engineers",
+    "codeSource": "downloads/occupation.xlsx, sheet “Table 1.2”, row 132; definition at https://www.bls.gov/soc/2018/major_groups.htm",
+    "majors": [
+      {
+        "id": "biomedical-engineering",
+        "need": "must-have",
+        "why": "BLS says this job typically starts with a bachelor’s in bioengineering, biomedical engineering or a related engineering field. The guide would mislead students without it."
+      }
+    ],
+    "mostlySelfEmployed": false,
+    "artOrDesign": false
+  },
+  {
+    "id": "chemical-engineer",
+    "name": "Chemical engineer",
+    "blsCode": "17-2041",
+    "blsName": "Chemical Engineers",
+    "codeSource": "downloads/occupation.xlsx, sheet “Table 1.2”, row 133; definition at https://www.bls.gov/soc/2018/major_groups.htm",
+    "majors": [
+      {
+        "id": "chemical-engineering",
+        "need": "must-have",
+        "why": "BLS says this job typically starts with a bachelor’s in chemical engineering or a related field. The guide would mislead students without it."
+      }
+    ],
+    "mostlySelfEmployed": false,
+    "artOrDesign": false
+  },
+  {
+    "id": "civil-engineer",
+    "name": "Civil engineer",
+    "blsCode": "17-2051",
+    "blsName": "Civil Engineers",
+    "codeSource": "downloads/occupation.xlsx, sheet “Table 1.2”, row 134; definition at https://www.bls.gov/soc/2018/major_groups.htm",
+    "majors": [
+      {
+        "id": "civil-engineering",
+        "need": "must-have",
+        "why": "BLS says this job typically starts with a bachelor’s in civil engineering or a related field, and it’s the third most common job for people with an engineering degree in the BLS field-of-degree data (2024). The guide would mislead students without it."
+      },
+      {
+        "id": "environmental-engineering",
+        "need": "nice-to-have",
+        "why": "The third most common job for people with an engineering degree in the BLS field-of-degree data (2024). BLS lists it as similar to environmental engineer, and it includes water systems. Choosing it for this major is my judgment."
+      }
+    ],
+    "mostlySelfEmployed": false,
+    "artOrDesign": false
+  },
+  {
+    "id": "construction-manager",
+    "name": "Construction manager",
+    "blsCode": "11-9021",
+    "blsName": "Construction Managers",
+    "codeSource": "downloads/occupation.xlsx, sheet “Table 1.2”, row 30",
+    "majors": [
+      {
+        "id": "civil-engineering",
+        "need": "nice-to-have",
+        "why": "BLS names engineering as a typical degree for this job, and lists civil engineer as similar. Choosing it is my judgment."
+      }
+    ],
+    "mostlySelfEmployed": true,
+    "artOrDesign": false
+  },
+  {
+    "id": "computer-hardware-engineer",
+    "name": "Computer hardware engineer",
+    "blsCode": "17-2061",
+    "blsName": "Computer Hardware Engineers",
+    "codeSource": "downloads/occupation.xlsx, sheet “Table 1.2”, row 135; definition at https://www.bls.gov/soc/2018/major_groups.htm",
+    "majors": [
+      {
+        "id": "computer-engineering",
+        "need": "must-have",
+        "why": "BLS says this job typically starts with a bachelor’s in computer engineering or a related field. It’s the closest match to the major, and the guide would mislead students without it."
+      },
+      {
+        "id": "electrical-engineering",
+        "need": "nice-to-have",
+        "why": "BLS names electrical engineering as a related degree for this job. Choosing it is my judgment."
+      }
+    ],
+    "mostlySelfEmployed": false,
+    "artOrDesign": false
+  },
+  {
+    "id": "electrical-engineer",
+    "name": "Electrical engineer",
+    "blsCode": "17-2071",
+    "blsName": "Electrical Engineers",
+    "codeSource": "downloads/occupation.xlsx, sheet “Table 1.2”, row 137; definition at https://www.bls.gov/soc/2018/major_groups.htm",
+    "majors": [
+      {
+        "id": "computer-engineering",
+        "need": "nice-to-have",
+        "why": "One of the ten most common jobs for people with an engineering degree in the BLS field-of-degree data (2024), and it uses the circuits half of the major. Choosing it is my judgment."
+      },
+      {
+        "id": "electrical-engineering",
+        "need": "must-have",
+        "why": "BLS says this job typically starts with a bachelor’s in electrical engineering or a related field, and it’s one of the ten most common jobs for people with an engineering degree in the BLS field-of-degree data (2024). The guide would mislead students without it."
+      }
+    ],
+    "mostlySelfEmployed": false,
+    "artOrDesign": false
+  },
+  {
+    "id": "environmental-engineer",
+    "name": "Environmental engineer",
+    "blsCode": "17-2081",
+    "blsName": "Environmental Engineers",
+    "codeSource": "downloads/occupation.xlsx, sheet “Table 1.2”, row 139; definition at https://www.bls.gov/soc/2018/major_groups.htm",
+    "majors": [
+      {
+        "id": "chemical-engineering",
+        "need": "nice-to-have",
+        "why": "BLS names chemical engineering as a related degree for this job. Choosing it is my judgment."
+      },
+      {
+        "id": "civil-engineering",
+        "need": "nice-to-have",
+        "why": "BLS names civil engineering as a related degree for this job. Choosing it is my judgment."
+      },
+      {
+        "id": "environmental-engineering",
+        "need": "must-have",
+        "why": "BLS says this job typically starts with a bachelor’s in environmental engineering or a related field. The guide would mislead students without it."
+      }
+    ],
+    "mostlySelfEmployed": false,
+    "artOrDesign": false
+  },
+  {
+    "id": "industrial-engineer",
+    "name": "Industrial engineer",
+    "blsCode": "17-2112",
+    "blsName": "Industrial Engineers",
+    "codeSource": "downloads/occupation.xlsx, sheet “Table 1.2”, row 142; definition at https://www.bls.gov/soc/2018/major_groups.htm",
+    "majors": [
+      {
+        "id": "biomedical-engineering",
+        "need": "nice-to-have",
+        "why": "O*NET gives “quality engineer” as a title for this job, and BLS says other engineering degrees can lead to it. Choosing it for quality work at medical device companies is my judgment."
+      },
+      {
+        "id": "chemical-engineering",
+        "need": "nice-to-have",
+        "why": "O*NET gives “process engineer” as a title for this job, and BLS says other engineering degrees can lead to it. Choosing it for this major is my judgment."
+      },
+      {
+        "id": "industrial-and-systems-engineering",
+        "need": "must-have",
+        "why": "BLS says this job typically starts with a bachelor’s in industrial engineering or a related field, and it’s one of the ten most common jobs for people with an engineering degree in the BLS field-of-degree data (2024). The guide would mislead students without it."
+      },
+      {
+        "id": "mechanical-engineering",
+        "need": "nice-to-have",
+        "why": "BLS names mechanical engineering as a related degree for this job, and it’s one of the ten most common jobs for people with an engineering degree in the BLS field-of-degree data (2024)."
+      }
+    ],
+    "mostlySelfEmployed": false,
+    "artOrDesign": false
+  },
+  {
+    "id": "mechanical-engineer",
+    "name": "Mechanical engineer",
+    "blsCode": "17-2141",
+    "blsName": "Mechanical Engineers",
+    "codeSource": "downloads/occupation.xlsx, sheet “Table 1.2”, row 145; definition at https://www.bls.gov/soc/2018/major_groups.htm",
+    "majors": [
+      {
+        "id": "aerospace-engineering",
+        "need": "nice-to-have",
+        "why": "One of the ten most common jobs for people with an engineering degree in the BLS field-of-degree data (2024). BLS lists it as similar to aerospace engineer. Choosing it for this major is my judgment."
+      },
+      {
+        "id": "biomedical-engineering",
+        "need": "nice-to-have",
+        "why": "One of the ten most common jobs for people with an engineering degree in the BLS field-of-degree data (2024). BLS lists it as similar to biomedical engineer. Choosing it for this major is my judgment."
+      },
+      {
+        "id": "mechanical-engineering",
+        "need": "must-have",
+        "why": "BLS says this job typically starts with a bachelor’s in mechanical engineering or mechanical engineering technology, and it’s one of the ten most common jobs for people with an engineering degree in the BLS field-of-degree data (2024). The guide would mislead students without it."
+      }
+    ],
+    "mostlySelfEmployed": false,
+    "artOrDesign": false
   }
 ]

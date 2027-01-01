@@ -1,0 +1,183 @@
+{
+  "major": "mechanical-engineering",
+  "date": "2026-12-31",
+  "jobs": [
+    {
+      "id": "mechanical-engineer",
+      "need": "must-have",
+      "why": "BLS says this job typically starts with a bachelor’s in mechanical engineering or mechanical engineering technology, and it’s one of the ten most common jobs for people with an engineering degree in the BLS field-of-degree data (2024). The guide would mislead students without it."
+    },
+    {
+      "id": "industrial-engineer",
+      "need": "nice-to-have",
+      "why": "BLS names mechanical engineering as a related degree for this job, and it’s one of the ten most common jobs for people with an engineering degree in the BLS field-of-degree data (2024)."
+    },
+    {
+      "id": "aerospace-engineer",
+      "need": "nice-to-have",
+      "why": "One of the ten most common jobs for people with an engineering degree in the BLS field-of-degree data (2024). BLS lists mechanical engineer as similar to it. Choosing it for this major is my judgment."
+    },
+    {
+      "id": "engineering-manager",
+      "need": "nice-to-have",
+      "why": "One of the ten most common jobs for people with an engineering degree in the BLS field-of-degree data (2024). BLS lists five or more years of experience first, so it’s a later step."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "field": "tagline",
+      "required": true,
+      "ask": "What makes mechanical engineering different from other engineering majors, such as how many kinds of machines and industries it covers?"
+    },
+    {
+      "id": "q2",
+      "field": "whatItsLike.overview",
+      "required": true,
+      "ask": "What do accredited bachelor’s programs in mechanical engineering have to cover, according to ABET, and how is time split between motion, heat, materials and design?"
+    },
+    {
+      "id": "q3",
+      "field": "whatItsLike.firstYearCourses.courses",
+      "required": true,
+      "ask": "Which math, physics, chemistry and engineering courses do mechanical engineering students usually take in the first year, at a four-year college and at a community college?"
+    },
+    {
+      "id": "q4",
+      "field": "whatItsLike.inCollege.tags",
+      "required": true,
+      "ask": "How much of the work is problem sets, labs, computer-aided design, machine shop time and team projects, and is a senior design project required?"
+    },
+    {
+      "id": "q5",
+      "field": "whatItsLike.atWork.tags",
+      "required": true,
+      "ask": "What do mechanical engineers do in a normal week, and how much time do they spend at a computer, in a lab and on a factory floor?"
+    },
+    {
+      "id": "q6",
+      "field": "whatItsLike.sliders",
+      "required": true,
+      "ask": "Which math courses do mechanical engineering programs require beyond calculus, such as differential equations?"
+    },
+    {
+      "id": "q7",
+      "field": "whatItsLike.sliders",
+      "required": true,
+      "ask": "How much of the degree is theory, compared with designing, building and testing parts?"
+    },
+    {
+      "id": "q8",
+      "field": "whatItsLike.sliders",
+      "required": true,
+      "ask": "How much coding and computer modeling do mechanical engineering programs require?"
+    },
+    {
+      "id": "q9",
+      "field": "whatItsLike.sliders",
+      "required": true,
+      "ask": "Do most graduates start work after the bachelor’s, and which mechanical engineering jobs ask for a graduate degree?"
+    },
+    {
+      "id": "q10",
+      "field": "whoItFits.interestScores",
+      "required": true,
+      "ask": "Which daily tasks and interest ratings does O*NET list for mechanical engineers, industrial engineers, aerospace engineers and engineering managers, and what do they show about each of the six interest types?"
+    },
+    {
+      "id": "q11",
+      "field": "whatItsLike.dayInTheLife",
+      "required": false,
+      "ask": "What does a day look like for a mechanical engineering student, including lectures, a design or shop lab and a team project?"
+    },
+    {
+      "id": "q12",
+      "field": "getReady.howYouGetIn",
+      "required": true,
+      "ask": "Do colleges admit students straight into mechanical engineering, or into engineering first with a choice of major later, and is the major often limited by grades or space?"
+    },
+    {
+      "id": "q13",
+      "field": "getReady.whereToCheck",
+      "required": true,
+      "ask": "Where can a student check that a mechanical engineering program is accredited by ABET, and how hard it is to switch into it later?"
+    },
+    {
+      "id": "q14",
+      "field": "getReady.collegesLookFor.everyone",
+      "required": true,
+      "ask": "Which high school math and physics classes, grades or other factors do colleges say they use to admit first-year students to engineering or mechanical engineering?"
+    },
+    {
+      "id": "q15",
+      "field": "getReady.collegesLookFor.transfer",
+      "required": false,
+      "ask": "Which calculus, physics, chemistry and engineering courses, and what grades, do colleges ask of students transferring into mechanical engineering?"
+    },
+    {
+      "id": "q16",
+      "field": "getReady.whatToDo.communityCollege",
+      "required": true,
+      "ask": "Which math, physics and early engineering courses, such as statics and dynamics, can a student finish at a community college, and is there a two-year engineering transfer degree?"
+    },
+    {
+      "id": "q17",
+      "field": "getReady.pathway.communityCollege",
+      "required": true,
+      "ask": "How do mechanical engineering and mechanical engineering technology degrees differ for a community college student, and how do they affect transfer, jobs and a license?"
+    },
+    {
+      "id": "q18",
+      "field": "getReady.pathway.highSchool",
+      "required": true,
+      "ask": "Which high school math, physics, shop and design classes, and which activities such as robotics, do colleges or official sources recommend?"
+    },
+    {
+      "id": "q19",
+      "field": "careers.beforeFirstJob",
+      "required": true,
+      "ask": "What do official or association sources suggest mechanical engineering students do before a first job, such as internships, co-ops, design teams or the Fundamentals of Engineering exam?"
+    },
+    {
+      "id": "q20",
+      "field": "careers.jobs.line",
+      "required": false,
+      "ask": "Which mechanical engineering jobs, such as heating and cooling design for buildings, usually need a Professional Engineer license?"
+    },
+    {
+      "id": "q21",
+      "field": "careers.jobs.line",
+      "required": false,
+      "ask": "What do employers look for when they hire mechanical engineering graduates as industrial or aerospace engineers?"
+    },
+    {
+      "id": "q22",
+      "field": "careers.jobs.line",
+      "required": false,
+      "ask": "How much experience or extra schooling do people usually need before they manage a team of engineers?"
+    },
+    {
+      "id": "q23",
+      "field": "careers.whatAiChanges",
+      "required": true,
+      "ask": "Which parts of mechanical engineers’, industrial engineers’, aerospace engineers’ and engineering managers’ work do BLS or other official sources say AI may change, and which parts still depend on a person?"
+    },
+    {
+      "id": "q24",
+      "field": "getReady.tips",
+      "required": true,
+      "ask": "What free ways can a high school student learn computer-aided design or build things if their school has no shop, physics or engineering class?"
+    },
+    {
+      "id": "q25",
+      "field": "getReady.tips",
+      "required": true,
+      "ask": "What can a community college student do if their college doesn’t offer statics, dynamics or computer-aided design?"
+    }
+  ],
+  "flags": [
+    "The BLS field-of-degree data covers all engineering degrees together, not this major alone.",
+    "Engineering manager needs years of experience first, so the guide shouldn’t present it as a first job.",
+    "If Richard turns down all three other jobs, the guide has fewer than two jobs and the plan has to be revised."
+  ]
+}

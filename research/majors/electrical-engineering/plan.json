@@ -1,0 +1,172 @@
+{
+  "major": "electrical-engineering",
+  "date": "2026-12-31",
+  "jobs": [
+    {
+      "id": "electrical-engineer",
+      "need": "must-have",
+      "why": "BLS says this job typically starts with a bachelor’s in electrical engineering or a related field, and it’s one of the ten most common jobs for people with an engineering degree in the BLS field-of-degree data (2024). The guide would mislead students without it."
+    },
+    {
+      "id": "computer-hardware-engineer",
+      "need": "nice-to-have",
+      "why": "BLS names electrical engineering as a related degree for this job. Choosing it is my judgment."
+    },
+    {
+      "id": "software-developer",
+      "need": "nice-to-have",
+      "why": "The most common job for people with an engineering degree in the BLS field-of-degree data (2024), and electrical engineering is the largest part of that data. BLS names engineering as a related degree for it."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "field": "tagline",
+      "required": true,
+      "ask": "What do electrical engineering students study that computer engineering and mechanical engineering students study less of, such as power, signals and electronics?"
+    },
+    {
+      "id": "q2",
+      "field": "whatItsLike.overview",
+      "required": true,
+      "ask": "What do accredited bachelor’s programs in electrical engineering have to cover, according to ABET, and which areas can students choose, such as power, chips, signals and control systems?"
+    },
+    {
+      "id": "q3",
+      "field": "whatItsLike.firstYearCourses.courses",
+      "required": true,
+      "ask": "Which math, physics, programming and engineering courses do electrical engineering students usually take in the first year, at a four-year college and at a community college?"
+    },
+    {
+      "id": "q4",
+      "field": "whatItsLike.inCollege.tags",
+      "required": true,
+      "ask": "How much of the work is problem sets, circuit labs, coding and team projects, and is a senior design project required?"
+    },
+    {
+      "id": "q5",
+      "field": "whatItsLike.atWork.tags",
+      "required": true,
+      "ask": "What do electrical engineers do in a normal week, and how much time do they spend in an office, a lab and at job sites?"
+    },
+    {
+      "id": "q6",
+      "field": "whatItsLike.sliders",
+      "required": true,
+      "ask": "Which math courses do electrical engineering programs require beyond calculus, such as differential equations and linear algebra?"
+    },
+    {
+      "id": "q7",
+      "field": "whatItsLike.sliders",
+      "required": true,
+      "ask": "How much coding do electrical engineering programs require?"
+    },
+    {
+      "id": "q8",
+      "field": "whatItsLike.sliders",
+      "required": true,
+      "ask": "How much of the degree is theory that students can’t see, such as fields and signals, compared with building circuits?"
+    },
+    {
+      "id": "q9",
+      "field": "whatItsLike.sliders",
+      "required": true,
+      "ask": "Do most graduates start work after the bachelor’s, and which areas, such as chip design, often ask for a master’s?"
+    },
+    {
+      "id": "q10",
+      "field": "whoItFits.interestScores",
+      "required": true,
+      "ask": "Which daily tasks and interest ratings does O*NET list for electrical engineers, computer hardware engineers and software developers, and what do they show about each of the six interest types?"
+    },
+    {
+      "id": "q11",
+      "field": "whatItsLike.dayInTheLife",
+      "required": false,
+      "ask": "What does a day look like for an electrical engineering student, including lectures, a circuits lab and problem sets with others?"
+    },
+    {
+      "id": "q12",
+      "field": "getReady.howYouGetIn",
+      "required": true,
+      "ask": "Do colleges admit students straight into electrical engineering, or into engineering first with a choice of major later, and are there grade limits?"
+    },
+    {
+      "id": "q13",
+      "field": "getReady.whereToCheck",
+      "required": true,
+      "ask": "Where can a student check that an electrical engineering program is accredited by ABET, and whether a college combines it with computer engineering?"
+    },
+    {
+      "id": "q14",
+      "field": "getReady.collegesLookFor.everyone",
+      "required": true,
+      "ask": "Which high school math and physics classes, grades or other factors do colleges say they use to admit first-year students to engineering or electrical engineering?"
+    },
+    {
+      "id": "q15",
+      "field": "getReady.collegesLookFor.transfer",
+      "required": false,
+      "ask": "Which calculus, physics, circuits and programming courses, and what grades, do colleges ask of students transferring into electrical engineering?"
+    },
+    {
+      "id": "q16",
+      "field": "getReady.whatToDo.communityCollege",
+      "required": true,
+      "ask": "Which math, physics and circuits courses for the major can a student finish at a community college, and is there a two-year engineering transfer degree?"
+    },
+    {
+      "id": "q17",
+      "field": "getReady.pathway.communityCollege",
+      "required": true,
+      "ask": "How do a community college’s engineering transfer degree and its electronics technology degree differ, and what should a student ask about credits?"
+    },
+    {
+      "id": "q18",
+      "field": "getReady.pathway.highSchool",
+      "required": true,
+      "ask": "Which high school math, physics and computing classes, and which activities, do colleges or official sources recommend?"
+    },
+    {
+      "id": "q19",
+      "field": "careers.beforeFirstJob",
+      "required": true,
+      "ask": "What do official or association sources suggest electrical engineering students do before a first job, such as internships, co-ops or the Fundamentals of Engineering exam?"
+    },
+    {
+      "id": "q20",
+      "field": "careers.jobs.line",
+      "required": false,
+      "ask": "Which electrical engineering jobs, such as work on buildings and power systems, usually need a Professional Engineer license?"
+    },
+    {
+      "id": "q21",
+      "field": "careers.jobs.line",
+      "required": false,
+      "ask": "Which courses prepare an electrical engineering graduate for computer hardware or chip jobs, and for software jobs?"
+    },
+    {
+      "id": "q22",
+      "field": "careers.whatAiChanges",
+      "required": true,
+      "ask": "Which parts of electrical engineers’, computer hardware engineers’ and software developers’ work do BLS or other official sources say AI may change, and which parts still depend on a person?"
+    },
+    {
+      "id": "q23",
+      "field": "getReady.tips",
+      "required": true,
+      "ask": "What free or low-cost ways can a high school student learn about circuits if their school has no physics or electronics class?"
+    },
+    {
+      "id": "q24",
+      "field": "getReady.tips",
+      "required": true,
+      "ask": "What can a community college student do if their college doesn’t offer a circuits course that transfers?"
+    }
+  ],
+  "flags": [
+    "The BLS field-of-degree data covers all engineering degrees together, not this major alone.",
+    "BLS has a separate job, Electronics engineers, except computer (17-2072). I left it out because it’s nearly the same as electrical engineer, and students would find them hard to tell apart.",
+    "If Richard turns down both other jobs, the guide has fewer than two jobs and the plan has to be revised."
+  ]
+}

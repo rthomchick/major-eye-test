@@ -1,0 +1,173 @@
+{
+  "major": "biomedical-engineering",
+  "date": "2026-12-31",
+  "jobs": [
+    {
+      "id": "bioengineer-or-biomedical-engineer",
+      "need": "must-have",
+      "why": "BLS says this job typically starts with a bachelor’s in bioengineering, biomedical engineering or a related engineering field. The guide would mislead students without it."
+    },
+    {
+      "id": "industrial-engineer",
+      "need": "nice-to-have",
+      "why": "O*NET gives “quality engineer” as a title for this job, and BLS says other engineering degrees can lead to it. Choosing it for quality work at medical device companies is my judgment."
+    },
+    {
+      "id": "mechanical-engineer",
+      "need": "nice-to-have",
+      "why": "One of the ten most common jobs for people with an engineering degree in the BLS field-of-degree data (2024). BLS lists it as similar to biomedical engineer. Choosing it for this major is my judgment."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "field": "tagline",
+      "required": true,
+      "ask": "What do biomedical engineering students do that biology students and mechanical engineering students do less of?"
+    },
+    {
+      "id": "q2",
+      "field": "whatItsLike.overview",
+      "required": true,
+      "ask": "What do accredited bachelor’s programs in biomedical engineering have to cover, according to ABET, and how is time split between biology, engineering and design?"
+    },
+    {
+      "id": "q3",
+      "field": "whatItsLike.firstYearCourses.courses",
+      "required": true,
+      "ask": "Which math, biology, chemistry, physics and engineering courses do biomedical engineering students usually take in the first year, at a four-year college and at a community college?"
+    },
+    {
+      "id": "q4",
+      "field": "whatItsLike.inCollege.tags",
+      "required": true,
+      "ask": "How much of the work is biology and engineering labs, problem sets and team design projects, and do students design a device before they graduate?"
+    },
+    {
+      "id": "q5",
+      "field": "whatItsLike.atWork.tags",
+      "required": true,
+      "ask": "What do biomedical engineers do in a normal week, and do they work in labs, offices, factories or hospitals?"
+    },
+    {
+      "id": "q6",
+      "field": "whatItsLike.sliders",
+      "required": true,
+      "ask": "Which math courses do biomedical engineering programs require beyond calculus?"
+    },
+    {
+      "id": "q7",
+      "field": "whatItsLike.sliders",
+      "required": true,
+      "ask": "How many biology, chemistry and physics courses with labs do biomedical engineering programs require?"
+    },
+    {
+      "id": "q8",
+      "field": "whatItsLike.sliders",
+      "required": true,
+      "ask": "Which biomedical engineering jobs ask for a graduate degree, and what share of graduates go on to graduate, medical or other professional school?"
+    },
+    {
+      "id": "q9",
+      "field": "whatItsLike.sliders",
+      "required": true,
+      "ask": "How much of the work is testing and following safety rules, compared with designing something new?"
+    },
+    {
+      "id": "q10",
+      "field": "whoItFits.interestScores",
+      "required": true,
+      "ask": "Which daily tasks and interest ratings does O*NET list for biomedical engineers, industrial engineers and mechanical engineers, and what do they show about each of the six interest types?"
+    },
+    {
+      "id": "q11",
+      "field": "whatItsLike.dayInTheLife",
+      "required": false,
+      "ask": "What does a day look like for a biomedical engineering student, including a science lab, an engineering class and a team design meeting?"
+    },
+    {
+      "id": "q12",
+      "field": "getReady.howYouGetIn",
+      "required": true,
+      "ask": "Do colleges admit students straight into biomedical engineering, or into engineering first, and is the major often limited by grades or space?"
+    },
+    {
+      "id": "q13",
+      "field": "getReady.whereToCheck",
+      "required": true,
+      "ask": "Where can a student check that a biomedical engineering program is accredited by ABET, and how hard it is to switch into it later?"
+    },
+    {
+      "id": "q14",
+      "field": "getReady.collegesLookFor.everyone",
+      "required": true,
+      "ask": "Which high school math and science classes, grades or other factors do colleges say they use to admit first-year students to engineering or biomedical engineering?"
+    },
+    {
+      "id": "q15",
+      "field": "getReady.collegesLookFor.transfer",
+      "required": false,
+      "ask": "Which calculus, physics, chemistry and biology courses, and what grades, do colleges ask of students transferring into biomedical engineering?"
+    },
+    {
+      "id": "q16",
+      "field": "getReady.whatToDo.communityCollege",
+      "required": true,
+      "ask": "Which math, science and early engineering courses for the major can a student finish at a community college, and does an engineering transfer degree include the biology and chemistry they need?"
+    },
+    {
+      "id": "q17",
+      "field": "getReady.pathway.communityCollege",
+      "required": true,
+      "ask": "How can a community college student fit biology, chemistry, physics and calculus sequences in before transfer, and what should they ask about credits?"
+    },
+    {
+      "id": "q18",
+      "field": "getReady.pathway.highSchool",
+      "required": true,
+      "ask": "Which high school math, biology, chemistry and physics classes, and which activities, do colleges or official sources recommend?"
+    },
+    {
+      "id": "q19",
+      "field": "careers.beforeFirstJob",
+      "required": true,
+      "ask": "What do official or association sources suggest biomedical engineering students do before a first job, such as research, internships or co-ops at device companies?"
+    },
+    {
+      "id": "q20",
+      "field": "careers.jobs.line",
+      "required": false,
+      "ask": "Can a biomedical engineering student meet medical school course requirements, and which extra courses do they usually need?"
+    },
+    {
+      "id": "q21",
+      "field": "careers.jobs.line",
+      "required": false,
+      "ask": "What do employers look for when they hire biomedical engineering graduates for quality, manufacturing or mechanical design jobs?"
+    },
+    {
+      "id": "q22",
+      "field": "careers.whatAiChanges",
+      "required": true,
+      "ask": "Which parts of biomedical engineers’, industrial engineers’ and mechanical engineers’ work do BLS or other official sources say AI may change, and which parts still depend on a person?"
+    },
+    {
+      "id": "q23",
+      "field": "getReady.tips",
+      "required": true,
+      "ask": "What free ways can a high school student explore medical devices or engineering design if their school has no engineering or advanced science class?"
+    },
+    {
+      "id": "q24",
+      "field": "getReady.tips",
+      "required": true,
+      "ask": "What can a community college student do if their college doesn’t offer early engineering courses or the full biology and chemistry sequence?"
+    }
+  ],
+  "flags": [
+    "The BLS field-of-degree data covers all engineering degrees together, not this major alone.",
+    "BLS says some people with this degree go on to medical or dental school. I left Physician out because the code on our list covers only some physicians. A question covers the medical school path.",
+    "Biomedical engineer is a small job in the BLS numbers, so the guide should be honest that many graduates may work under other titles.",
+    "If Richard turns down both other jobs, the guide has fewer than two jobs and the plan has to be revised."
+  ]
+}
