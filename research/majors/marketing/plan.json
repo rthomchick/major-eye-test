@@ -1,0 +1,192 @@
+{
+  "major": "marketing",
+  "date": "2026-12-31",
+  "jobs": [
+    {
+      "id": "market-research-analyst-or-marketing-specialist",
+      "need": "must-have",
+      "why": "BLS counts both market researchers and marketing specialists in this job, names marketing courses as important for it, and lists no experience as typical first. The guide would mislead students without it."
+    },
+    {
+      "id": "public-relations-specialist",
+      "need": "nice-to-have",
+      "why": "BLS names business as one typical degree for this job and includes social media work in it. Choosing it is my judgment."
+    },
+    {
+      "id": "sales-manager",
+      "need": "nice-to-have",
+      "why": "BLS says people usually study business, including marketing courses, for this job. It shows the sales side of the major. Choosing it is my judgment."
+    },
+    {
+      "id": "marketing-manager",
+      "need": "nice-to-have",
+      "why": "BLS names marketing as a typical degree for this job, and students often have it in mind. BLS lists five or more years of experience first, so it’s a later step."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "field": "tagline",
+      "required": true,
+      "ask": "What do marketing students learn about why people buy that business administration and communication studies students learn less?"
+    },
+    {
+      "id": "q2",
+      "field": "whatItsLike.overview",
+      "required": true,
+      "ask": "What do bachelor’s programs in marketing cover, such as market research, advertising, sales and digital marketing, and what do accredited business programs have to include?"
+    },
+    {
+      "id": "q3",
+      "field": "whatItsLike.firstYearCourses.courses",
+      "required": true,
+      "ask": "Which courses do marketing students usually take in the first year, at a four-year college and at a community college?"
+    },
+    {
+      "id": "q4",
+      "field": "whatItsLike.inCollege.tags",
+      "required": true,
+      "ask": "How much of the work is group projects, presentations, surveys and campaigns for real clients, and do programs require an internship?"
+    },
+    {
+      "id": "q5",
+      "field": "whatItsLike.atWork.tags",
+      "required": true,
+      "ask": "What do marketing specialists and market research analysts do in a normal week, and how tight are their deadlines?"
+    },
+    {
+      "id": "q6",
+      "field": "whatItsLike.sliders",
+      "required": true,
+      "ask": "Which math and statistics courses do marketing programs require, and how much data work is in the marketing courses?"
+    },
+    {
+      "id": "q7",
+      "field": "whatItsLike.sliders",
+      "required": true,
+      "ask": "How much of the work is creative, such as writing and planning ads, compared with studying data about customers?"
+    },
+    {
+      "id": "q8",
+      "field": "whatItsLike.sliders",
+      "required": true,
+      "ask": "How quickly do the tools and websites that marketers use change?"
+    },
+    {
+      "id": "q9",
+      "field": "whatItsLike.sliders",
+      "required": true,
+      "ask": "How much of the job is team work and presenting, compared with working alone?"
+    },
+    {
+      "id": "q10",
+      "field": "whoItFits.interestScores",
+      "required": true,
+      "ask": "Which daily tasks and interest ratings does O*NET list for market research analysts and marketing specialists, public relations specialists, sales managers and marketing managers, and what do they show about each of the six interest types?"
+    },
+    {
+      "id": "q11",
+      "field": "whatItsLike.dayInTheLife",
+      "required": false,
+      "ask": "What does a day look like for a marketing student with classes, a client project, a club and a part-time job or commute?"
+    },
+    {
+      "id": "q12",
+      "field": "getReady.howYouGetIn",
+      "required": true,
+      "ask": "Do students enter marketing straight from high school, or apply to the business school or the major after certain courses and grades?"
+    },
+    {
+      "id": "q13",
+      "field": "getReady.whereToCheck",
+      "required": true,
+      "ask": "Where can a student check whether a business school is accredited, and whether marketing has its own entry rules?"
+    },
+    {
+      "id": "q14",
+      "field": "getReady.collegesLookFor.everyone",
+      "required": true,
+      "ask": "Which high school classes, grades or other factors do colleges say they use to admit first-year students to marketing or business?"
+    },
+    {
+      "id": "q15",
+      "field": "getReady.collegesLookFor.transfer",
+      "required": false,
+      "ask": "Which accounting, economics, math and statistics courses, and what grades, do colleges ask of students transferring into marketing?"
+    },
+    {
+      "id": "q16",
+      "field": "getReady.whatToDo.communityCollege",
+      "required": true,
+      "ask": "Which courses for a marketing degree can a student finish at a community college, and is there a two-year business degree made for transfer?"
+    },
+    {
+      "id": "q17",
+      "field": "getReady.pathway.communityCollege",
+      "required": true,
+      "ask": "How does a business transfer degree differ from a marketing or social media certificate, and do those credits transfer?"
+    },
+    {
+      "id": "q18",
+      "field": "getReady.pathway.highSchool",
+      "required": true,
+      "ask": "Which high school classes and activities, such as statistics, writing, a business club or running a club’s posts, do colleges or official sources recommend?"
+    },
+    {
+      "id": "q19",
+      "field": "careers.beforeFirstJob",
+      "required": true,
+      "ask": "What do employers ask new marketing graduates to show, such as internships, sample campaigns or certificates, and which of those are free?"
+    },
+    {
+      "id": "q20",
+      "field": "careers.jobs.line",
+      "required": false,
+      "ask": "How do market research analyst and marketing specialist jobs differ for a new graduate, and when does a job ask for a master’s?"
+    },
+    {
+      "id": "q21",
+      "field": "careers.jobs.line",
+      "required": false,
+      "ask": "How does a marketing degree compare with a communications or public relations degree when employers hire public relations specialists?"
+    },
+    {
+      "id": "q22",
+      "field": "careers.jobs.line",
+      "required": false,
+      "ask": "How do people move from a first sales job to sales manager, and how is pay tied to sales?"
+    },
+    {
+      "id": "q23",
+      "field": "careers.jobs.line",
+      "required": false,
+      "ask": "Which jobs do people usually hold before they become marketing managers, and how long does it take?"
+    },
+    {
+      "id": "q24",
+      "field": "careers.whatAiChanges",
+      "required": true,
+      "ask": "Which parts of marketing specialists’, public relations specialists’, sales managers’ and marketing managers’ work do BLS or other official sources say AI may change, and which parts still depend on a person?"
+    },
+    {
+      "id": "q25",
+      "field": "getReady.tips",
+      "required": true,
+      "ask": "What free ways can a high school student learn about marketing, design tools or surveys if their school has no business class?"
+    },
+    {
+      "id": "q26",
+      "field": "getReady.tips",
+      "required": true,
+      "ask": "What can a community college student do if their college has no marketing courses that transfer?"
+    }
+  ],
+  "flags": [
+    "If Richard turns down all three other jobs, the guide has fewer than two jobs and the plan has to be revised.",
+    "The BLS field-of-degree data covers all business degrees together, not this major alone. Marketing and marketing research is 12% of them.",
+    "Marketing manager usually needs five or more years of experience first, and sales manager usually needs some too, so the guide shouldn’t present either as a first job.",
+    "I left out advertising sales agent. BLS lists a high school diploma as the typical start and expects the number of jobs to shrink.",
+    "BLS has no job only for social media work. It mentions it under public relations specialists, and search marketing under marketing specialists.",
+    "The official source list has no marketing association. The researcher should look for one."
+  ]
+}

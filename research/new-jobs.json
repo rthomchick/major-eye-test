@@ -108,11 +108,21 @@
         "id": "health-care-administration",
         "need": "nice-to-have",
         "why": "It shows a path into advising hospitals and other organizations on how to run better. Choosing it is my judgment."
+      },
+      {
+        "id": "business-administration",
+        "need": "nice-to-have",
+        "why": "One of the ten most common jobs for people with a business degree in the same BLS data, and it shows a path into advising other companies."
+      },
+      {
+        "id": "entrepreneurship",
+        "need": "nice-to-have",
+        "why": "One of the ten most common jobs for people with a business degree in the BLS field-of-degree data (2024), and some people in it work for themselves."
       }
     ],
     "mostlySelfEmployed": false,
     "artOrDesign": false,
-    "unsure": "The fit. BLS says some related experience is typical first, so philosophy and information systems graduates may not start here. The name may also need to be plainer, such as Management consultant."
+    "unsure": "The fit. BLS says some related experience is typical first, so graduates of these majors may not start here. The name may also need to be plainer, such as Management consultant."
   },
   {
     "id": "paralegal",
@@ -450,11 +460,16 @@
         "id": "industrial-and-systems-engineering",
         "need": "nice-to-have",
         "why": "BLS lists industrial engineer as similar to this job, and both work on moving goods with less waste. Choosing it is my judgment, because BLS doesn’t name engineering among the degrees for it."
+      },
+      {
+        "id": "supply-chain-management",
+        "need": "must-have",
+        "why": "BLS names logistics and supply chain management as typical degrees for this job and lists no experience as typical first. The guide would mislead students without it."
       }
     ],
     "mostlySelfEmployed": false,
     "artOrDesign": false,
-    "unsure": "The name and the fit. Students may not know this name. BLS names logistics, supply chain and business degrees for it, not engineering."
+    "unsure": "The name, and the fit for Industrial & Systems Engineering. Students may not know this name. BLS names logistics, supply chain and business degrees for it, not engineering."
   },
   {
     "id": "medical-records-specialist",
@@ -523,6 +538,327 @@
     "mostlySelfEmployed": false,
     "artOrDesign": false,
     "unsure": "The fit. BLS lists a high school diploma as the typical start, so a public health degree is more than the job usually needs."
+  },
+  {
+    "id": "general-or-operations-manager",
+    "name": "General or operations manager",
+    "blsCode": "11-1021",
+    "blsName": "General and Operations Managers",
+    "codeSource": "downloads/occupation.xlsx, sheet “Table 1.2”, row 7; definition at https://www.bls.gov/soc/2018/major_groups.htm",
+    "majors": [
+      {
+        "id": "business-administration",
+        "need": "must-have",
+        "why": "It’s the BLS job closest to what the major teaches, which is how the parts of a company run together, and it’s one of the ten most common jobs for people with a business degree in the BLS field-of-degree data (2024)."
+      },
+      {
+        "id": "entrepreneurship",
+        "need": "must-have",
+        "why": "BLS has no job only for business owners. This is the closest one to running a whole business from day to day. Choosing it is my judgment."
+      }
+    ],
+    "mostlySelfEmployed": false,
+    "artOrDesign": false,
+    "unsure": "The fit. BLS lists five or more years of related experience first, so graduates would move into it later. For Entrepreneurship, BLS has no job only for business owners, and very few people in this one work for themselves."
+  },
+  {
+    "id": "entertainment-or-recreation-manager",
+    "name": "Entertainment or recreation manager",
+    "blsCode": "11-9072",
+    "blsName": "Entertainment and Recreation Managers, Except Gambling",
+    "codeSource": "downloads/occupation.xlsx, sheet “Table 1.2”, row 40; definition at https://www.bls.gov/soc/2018/major_groups.htm",
+    "majors": [
+      {
+        "id": "sport-management",
+        "need": "must-have",
+        "why": "It’s the closest BLS job to running a sports or fitness center, and BLS says fitness and recreational sports centers are among its largest employers. Choosing it is my judgment."
+      }
+    ],
+    "mostlySelfEmployed": false,
+    "artOrDesign": false,
+    "unsure": "The code and the fit. No BLS job is only for people who run teams or stadiums. This one also covers parks, cruise ships and amusement parks, and BLS puts stadium managers under Facilities managers (11-3013)."
+  },
+  {
+    "id": "hotel-or-lodging-manager",
+    "name": "Hotel or lodging manager",
+    "blsCode": "11-9081",
+    "blsName": "Lodging Managers",
+    "codeSource": "downloads/occupation.xlsx, sheet “Table 1.2”, row 41; definition at https://www.bls.gov/soc/2018/major_groups.htm",
+    "majors": [
+      {
+        "id": "hospitality-and-tourism-management",
+        "need": "must-have",
+        "why": "BLS names hospitality and hotel management as typical degrees for this job. The guide would mislead students without it."
+      }
+    ],
+    "mostlySelfEmployed": true,
+    "artOrDesign": false,
+    "unsure": "The name and the fit. BLS says “Lodging managers”, and I added “Hotel” because students know it better. BLS lists a high school diploma as the typical start, so a degree is more than the job usually needs."
+  },
+  {
+    "id": "restaurant-or-food-service-manager",
+    "name": "Restaurant or food service manager",
+    "blsCode": "11-9051",
+    "blsName": "Food Service Managers",
+    "codeSource": "downloads/occupation.xlsx, sheet “Table 1.2”, row 37; definition at https://www.bls.gov/soc/2018/major_groups.htm",
+    "majors": [
+      {
+        "id": "hospitality-and-tourism-management",
+        "need": "must-have",
+        "why": "BLS names restaurant and hospitality management as a typical degree for this job, and it has far more jobs than hotel management does."
+      }
+    ],
+    "mostlySelfEmployed": true,
+    "artOrDesign": false,
+    "unsure": "The name and the fit. BLS says “Food service managers”, and I added “Restaurant” because students know it better. BLS lists a high school diploma as the typical start, so a degree is more than the job usually needs."
+  },
+  {
+    "id": "market-research-analyst-or-marketing-specialist",
+    "name": "Market research analyst or marketing specialist",
+    "blsCode": "13-1161",
+    "blsName": "Market Research Analysts and Marketing Specialists",
+    "codeSource": "downloads/occupation.xlsx, sheet “Table 1.2”, row 73; definition at https://www.bls.gov/soc/2018/major_groups.htm",
+    "majors": [
+      {
+        "id": "entrepreneurship",
+        "need": "nice-to-have",
+        "why": "It uses what the major teaches about testing an idea with customers, and BLS lists no experience as typical first. Choosing it is my judgment."
+      },
+      {
+        "id": "marketing",
+        "need": "must-have",
+        "why": "BLS counts both market researchers and marketing specialists in this job, names marketing courses as important for it, and lists no experience as typical first. The guide would mislead students without it."
+      }
+    ],
+    "mostlySelfEmployed": false,
+    "artOrDesign": false,
+    "unsure": "The name. It’s long, but either half alone would leave out many of the people BLS counts. “Marketing specialist” would be shorter."
+  },
+  {
+    "id": "chief-executive",
+    "name": "Chief executive",
+    "blsCode": "11-1011",
+    "blsName": "Chief Executives",
+    "codeSource": "downloads/occupation.xlsx, sheet “Table 1.2”, row 6; definition at https://www.bls.gov/soc/2018/major_groups.htm",
+    "majors": [
+      {
+        "id": "entrepreneurship",
+        "need": "nice-to-have",
+        "why": "The fourth most common job for people with a business degree in the same BLS data, and more than one in five people in it work for themselves. It’s a later step."
+      }
+    ],
+    "mostlySelfEmployed": true,
+    "artOrDesign": false,
+    "unsure": "The fit. I chose it because many people in it work for themselves, but BLS describes people who run organizations, including governors and school superintendents, not new business owners. Its high pay could mislead students. BLS lists five or more years of related experience first, so graduates would move into it later."
+  },
+  {
+    "id": "financial-manager",
+    "name": "Financial manager",
+    "blsCode": "11-3031",
+    "blsName": "Financial Managers",
+    "codeSource": "downloads/occupation.xlsx, sheet “Table 1.2”, row 21",
+    "majors": [
+      {
+        "id": "accounting",
+        "need": "nice-to-have",
+        "why": "The third most common job for people with a business degree in the same BLS data. BLS names accountant as a common step before it, so it’s a later move."
+      },
+      {
+        "id": "finance",
+        "need": "nice-to-have",
+        "why": "The third most common job for people with a business degree in the BLS field-of-degree data (2024). BLS lists five or more years of experience first, so it’s a later step."
+      }
+    ],
+    "mostlySelfEmployed": false,
+    "artOrDesign": false,
+    "unsure": "The fit. BLS lists five or more years of related experience first, so graduates would move into it later."
+  },
+  {
+    "id": "marketing-manager",
+    "name": "Marketing manager",
+    "blsCode": "11-2021",
+    "blsName": "Marketing Managers",
+    "codeSource": "downloads/occupation.xlsx, sheet “Table 1.2”, row 11",
+    "majors": [
+      {
+        "id": "marketing",
+        "need": "nice-to-have",
+        "why": "BLS names marketing as a typical degree for this job, and students often have it in mind. BLS lists five or more years of experience first, so it’s a later step."
+      }
+    ],
+    "mostlySelfEmployed": false,
+    "artOrDesign": false,
+    "unsure": "The fit. BLS lists five or more years of related experience first, so graduates would move into it later."
+  },
+  {
+    "id": "sales-manager",
+    "name": "Sales manager",
+    "blsCode": "11-2022",
+    "blsName": "Sales Managers",
+    "codeSource": "downloads/occupation.xlsx, sheet “Table 1.2”, row 12",
+    "majors": [
+      {
+        "id": "marketing",
+        "need": "nice-to-have",
+        "why": "BLS says people usually study business, including marketing courses, for this job. It shows the sales side of the major. Choosing it is my judgment."
+      }
+    ],
+    "mostlySelfEmployed": false,
+    "artOrDesign": false,
+    "unsure": "The fit. BLS says some related experience is typical first, so graduates would usually start in another sales job."
+  },
+  {
+    "id": "human-resources-manager",
+    "name": "Human resources manager",
+    "blsCode": "11-3121",
+    "blsName": "Human Resources Managers",
+    "codeSource": "downloads/occupation.xlsx, sheet “Table 1.2”, row 26",
+    "majors": [
+      {
+        "id": "human-resource-management",
+        "need": "nice-to-have",
+        "why": "BLS names human resources as a typical degree for this job and says managers often start as specialists. It’s a later step."
+      }
+    ],
+    "mostlySelfEmployed": false,
+    "artOrDesign": false,
+    "unsure": "The fit. BLS lists five or more years of related experience first, so graduates would move into it later."
+  },
+  {
+    "id": "transportation-or-warehouse-manager",
+    "name": "Transportation or warehouse manager",
+    "blsCode": "11-3071",
+    "blsName": "Transportation, Storage, and Distribution Managers",
+    "codeSource": "downloads/occupation.xlsx, sheet “Table 1.2”, row 24; definition at https://www.bls.gov/soc/2018/major_groups.htm",
+    "majors": [
+      {
+        "id": "supply-chain-management",
+        "need": "nice-to-have",
+        "why": "BLS says some people prepare for this job in supply chain management and logistics programs. It lists five or more years of experience first, so it’s a later step."
+      }
+    ],
+    "mostlySelfEmployed": false,
+    "artOrDesign": false,
+    "unsure": "The name and the fit. I shortened the BLS name, and “Warehouse manager” is one of its examples. BLS lists a high school diploma as the typical start, along with five or more years of related experience."
+  },
+  {
+    "id": "buyer-or-purchasing-agent",
+    "name": "Buyer or purchasing agent",
+    "blsCode": "13-1020",
+    "blsName": "Buyers and Purchasing Agents",
+    "codeSource": "downloads/occupation.xlsx, sheet “Table 1.2”, row 55; definition at https://www.bls.gov/soc/2018/major_groups.htm",
+    "majors": [
+      {
+        "id": "supply-chain-management",
+        "need": "nice-to-have",
+        "why": "BLS names supply management and business among the typical degrees for this job, and it shows the buying side of the major. Choosing it is my judgment."
+      }
+    ],
+    "mostlySelfEmployed": false,
+    "artOrDesign": false,
+    "unsure": "The code. BLS splits this into buyers for farms, for stores and for everyone else, but publishes figures only for the whole group. The page would show no pay range and no employers."
+  },
+  {
+    "id": "retail-supervisor",
+    "name": "Retail supervisor",
+    "blsCode": "41-1011",
+    "blsName": "First-Line Supervisors of Retail Sales Workers",
+    "codeSource": "downloads/occupation.xlsx, sheet “Table 1.2”, row 647",
+    "majors": [
+      {
+        "id": "business-administration",
+        "need": "nice-to-have",
+        "why": "One of the ten most common jobs for people with a business degree in the same BLS data. It shows that many graduates start in stores, not only in offices."
+      }
+    ],
+    "mostlySelfEmployed": true,
+    "artOrDesign": false,
+    "unsure": "The name and the fit. I shortened the BLS name. BLS lists a high school diploma as the typical start, so a business degree is more than the job usually needs, and it expects the number of jobs to shrink."
+  },
+  {
+    "id": "loan-officer",
+    "name": "Loan officer",
+    "blsCode": "13-2072",
+    "blsName": "Loan Officers",
+    "codeSource": "downloads/occupation.xlsx, sheet “Table 1.2”, row 88",
+    "majors": [
+      {
+        "id": "finance",
+        "need": "nice-to-have",
+        "why": "BLS names finance as a typical degree for this job, and it shows a path into local banks and credit unions. Choosing it is my judgment."
+      }
+    ],
+    "mostlySelfEmployed": false,
+    "artOrDesign": false,
+    "unsure": "The fit as a first job. BLS says some related experience is typical first, such as working in a bank."
+  },
+  {
+    "id": "training-and-development-specialist",
+    "name": "Training and development specialist",
+    "blsCode": "13-1151",
+    "blsName": "Training and Development Specialists",
+    "codeSource": "downloads/occupation.xlsx, sheet “Table 1.2”, row 72",
+    "majors": [
+      {
+        "id": "human-resource-management",
+        "need": "nice-to-have",
+        "why": "BLS names human resources among the typical fields of study, and it shows the teaching side of the major. Choosing it is my judgment."
+      }
+    ],
+    "mostlySelfEmployed": false,
+    "artOrDesign": false,
+    "unsure": "The fit as a first job. BLS says some related experience is typical first, so graduates may start in another human resources job."
+  },
+  {
+    "id": "pay-or-benefits-specialist",
+    "name": "Pay or benefits specialist",
+    "blsCode": "13-1141",
+    "blsName": "Compensation, Benefits, and Job Analysis Specialists",
+    "codeSource": "downloads/occupation.xlsx, sheet “Table 1.2”, row 71",
+    "majors": [
+      {
+        "id": "human-resource-management",
+        "need": "nice-to-have",
+        "why": "BLS says employers want human resources experience for this job, and it shows the side of the major that works with numbers. Choosing it is my judgment."
+      }
+    ],
+    "mostlySelfEmployed": false,
+    "artOrDesign": false,
+    "unsure": "The name and the fit. I used “Pay” because students may not know “Compensation”, and left out job analysis. BLS says some related experience is typical first."
+  },
+  {
+    "id": "agent-for-athletes-or-artists",
+    "name": "Agent for athletes or artists",
+    "blsCode": "13-1011",
+    "blsName": "Agents and Business Managers of Artists, Performers, and Athletes",
+    "codeSource": "downloads/occupation.xlsx, sheet “Table 1.2”, row 54; definition at https://www.bls.gov/soc/2018/major_groups.htm",
+    "majors": [
+      {
+        "id": "sport-management",
+        "need": "nice-to-have",
+        "why": "Students often connect this job with the major. BLS counts few of these jobs and says some experience is typical first. Choosing it is my judgment."
+      }
+    ],
+    "mostlySelfEmployed": true,
+    "artOrDesign": false,
+    "unsure": "The name and the fit. I shortened the BLS name. Its figures also cover agents for actors, musicians and writers, BLS counts few of these jobs, and some related experience is typical first."
+  },
+  {
+    "id": "tax-examiner-or-revenue-agent",
+    "name": "Tax examiner or revenue agent",
+    "blsCode": "13-2081",
+    "blsName": "Tax Examiners and Collectors, and Revenue Agents",
+    "codeSource": "downloads/occupation.xlsx, sheet “Table 1.2”, row 90; definition at https://www.bls.gov/soc/2018/major_groups.htm",
+    "majors": [
+      {
+        "id": "accounting",
+        "need": "nice-to-have",
+        "why": "BLS names accounting as a typical degree for this job, and it shows a path into government work. Choosing it is my judgment."
+      }
+    ],
+    "mostlySelfEmployed": false,
+    "artOrDesign": false,
+    "unsure": "The name. I shortened the BLS name, which also includes tax collectors."
   },
   {
     "id": "registered-nurse",
@@ -1369,6 +1705,149 @@
         "id": "public-health",
         "need": "must-have",
         "why": "Tracking outbreaks is the work students most often connect with public health, and BLS says it typically takes a master’s degree. The guide would mislead students without it."
+      }
+    ],
+    "mostlySelfEmployed": false,
+    "artOrDesign": false
+  },
+  {
+    "id": "accountant-or-auditor",
+    "name": "Accountant or auditor",
+    "blsCode": "13-2011",
+    "blsName": "Accountants and Auditors",
+    "codeSource": "downloads/occupation.xlsx, sheet “Table 1.2”, row 76",
+    "majors": [
+      {
+        "id": "accounting",
+        "need": "must-have",
+        "why": "The most common job for people with a business degree in the BLS field-of-degree data (2024), and the job the major is named for. The guide would mislead students without it."
+      }
+    ],
+    "mostlySelfEmployed": false,
+    "artOrDesign": false
+  },
+  {
+    "id": "financial-analyst",
+    "name": "Financial analyst",
+    "blsCode": "13-2051",
+    "blsName": "Financial and Investment Analysts",
+    "codeSource": "downloads/occupation.xlsx, sheet “Table 1.2”, row 81; definition at https://www.bls.gov/soc/2018/major_groups.htm",
+    "majors": [
+      {
+        "id": "finance",
+        "need": "must-have",
+        "why": "BLS names finance as the typical degree for this job and lists no experience as typical first. The guide would mislead students without it."
+      }
+    ],
+    "mostlySelfEmployed": false,
+    "artOrDesign": false
+  },
+  {
+    "id": "personal-financial-advisor",
+    "name": "Personal financial advisor",
+    "blsCode": "13-2052",
+    "blsName": "Personal Financial Advisors",
+    "codeSource": "downloads/occupation.xlsx, sheet “Table 1.2”, row 82",
+    "majors": [
+      {
+        "id": "finance",
+        "need": "nice-to-have",
+        "why": "Students often connect this job with the major, and it shows a path that’s mostly working with people. Choosing it is my judgment."
+      }
+    ],
+    "mostlySelfEmployed": false,
+    "artOrDesign": false
+  },
+  {
+    "id": "human-resources-specialist",
+    "name": "Human resources specialist",
+    "blsCode": "13-1071",
+    "blsName": "Human Resources Specialists",
+    "codeSource": "downloads/occupation.xlsx, sheet “Table 1.2”, row 62",
+    "majors": [
+      {
+        "id": "business-administration",
+        "need": "nice-to-have",
+        "why": "One of the ten most common jobs for people with a business degree in the same BLS data. BLS lists no experience as typical first, so it can be a first job."
+      },
+      {
+        "id": "human-resource-management",
+        "need": "must-have",
+        "why": "BLS names human resources as a typical degree for this job, and it’s one of the ten most common jobs for people with a business degree in the BLS field-of-degree data (2024). The guide would mislead students without it."
+      }
+    ],
+    "mostlySelfEmployed": false,
+    "artOrDesign": false
+  },
+  {
+    "id": "project-management-specialist",
+    "name": "Project management specialist",
+    "blsCode": "13-1082",
+    "blsName": "Project Management Specialists",
+    "codeSource": "downloads/occupation.xlsx, sheet “Table 1.2”, row 67; definition at https://www.bls.gov/soc/2018/major_groups.htm",
+    "majors": [
+      {
+        "id": "business-administration",
+        "need": "nice-to-have",
+        "why": "BLS names business as a typical degree for this job and lists no experience as typical first. Choosing it is my judgment."
+      }
+    ],
+    "mostlySelfEmployed": false,
+    "artOrDesign": false
+  },
+  {
+    "id": "event-planner",
+    "name": "Event planner",
+    "blsCode": "13-1121",
+    "blsName": "Meeting, Convention, and Event Planners",
+    "codeSource": "downloads/occupation.xlsx, sheet “Table 1.2”, row 69",
+    "majors": [
+      {
+        "id": "hospitality-and-tourism-management",
+        "need": "nice-to-have",
+        "why": "BLS says some event planners come from hospitality management, and it usually starts with a bachelor’s. Choosing it is my judgment."
+      },
+      {
+        "id": "sport-management",
+        "need": "nice-to-have",
+        "why": "Game days are large events, and BLS lists no experience as typical first. Choosing it is my judgment."
+      }
+    ],
+    "mostlySelfEmployed": false,
+    "artOrDesign": false
+  },
+  {
+    "id": "public-relations-specialist",
+    "name": "Public relations specialist",
+    "blsCode": "27-3031",
+    "blsName": "Public Relations Specialists",
+    "codeSource": "downloads/occupation.xlsx, sheet “Table 1.2”, row 393; definition at https://www.bls.gov/soc/2018/major_groups.htm",
+    "majors": [
+      {
+        "id": "marketing",
+        "need": "nice-to-have",
+        "why": "BLS names business as one typical degree for this job and includes social media work in it. Choosing it is my judgment."
+      },
+      {
+        "id": "sport-management",
+        "need": "nice-to-have",
+        "why": "It covers the work of promoting a team and dealing with the press, and it usually starts with a bachelor’s. Choosing it is my judgment."
+      }
+    ],
+    "mostlySelfEmployed": false,
+    "artOrDesign": false
+  },
+  {
+    "id": "coach-or-scout",
+    "name": "Coach or scout",
+    "blsCode": "27-2022",
+    "blsName": "Coaches and Scouts",
+    "codeSource": "downloads/occupation.xlsx, sheet “Table 1.2”, row 379; definition at https://www.bls.gov/soc/2018/major_groups.htm",
+    "majors": [
+      {
+        "id": "sport-management",
+        "need": "nice-to-have",
+        "why": "One of the ten most common jobs for people with a recreation and fitness degree in the BLS field-of-degree data (2024). BLS names sports management among the fields coaches study."
       }
     ],
     "mostlySelfEmployed": false,

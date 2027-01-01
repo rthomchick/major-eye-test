@@ -1,0 +1,202 @@
+{
+  "major": "business-administration",
+  "date": "2026-12-31",
+  "jobs": [
+    {
+      "id": "general-or-operations-manager",
+      "need": "must-have",
+      "why": "It’s the BLS job closest to what the major teaches, which is how the parts of a company run together, and it’s one of the ten most common jobs for people with a business degree in the BLS field-of-degree data (2024)."
+    },
+    {
+      "id": "human-resources-specialist",
+      "need": "nice-to-have",
+      "why": "One of the ten most common jobs for people with a business degree in the same BLS data. BLS lists no experience as typical first, so it can be a first job."
+    },
+    {
+      "id": "project-management-specialist",
+      "need": "nice-to-have",
+      "why": "BLS names business as a typical degree for this job and lists no experience as typical first. Choosing it is my judgment."
+    },
+    {
+      "id": "management-analyst",
+      "need": "nice-to-have",
+      "why": "One of the ten most common jobs for people with a business degree in the same BLS data, and it shows a path into advising other companies."
+    },
+    {
+      "id": "retail-supervisor",
+      "need": "nice-to-have",
+      "why": "One of the ten most common jobs for people with a business degree in the same BLS data. It shows that many graduates start in stores, not only in offices."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "field": "tagline",
+      "required": true,
+      "ask": "What do business administration students learn across a whole company that accounting, finance and marketing students learn less of?"
+    },
+    {
+      "id": "q2",
+      "field": "whatItsLike.overview",
+      "required": true,
+      "ask": "What do bachelor’s programs in business administration cover, what do accredited programs have to include, and do students have to choose a focus such as management or finance?"
+    },
+    {
+      "id": "q3",
+      "field": "whatItsLike.firstYearCourses.courses",
+      "required": true,
+      "ask": "Which courses do business administration students usually take in the first year, at a four-year college and at a community college?"
+    },
+    {
+      "id": "q4",
+      "field": "whatItsLike.inCollege.tags",
+      "required": true,
+      "ask": "How much of the work is group projects, presentations, case studies and exams, and do programs require an internship?"
+    },
+    {
+      "id": "q5",
+      "field": "whatItsLike.atWork.tags",
+      "required": true,
+      "ask": "What do general managers, human resources specialists, project management specialists and store supervisors do in a normal week, and which of them work evenings or weekends?"
+    },
+    {
+      "id": "q6",
+      "field": "whatItsLike.sliders",
+      "required": true,
+      "ask": "Which math courses do business administration programs require, such as business calculus and statistics?"
+    },
+    {
+      "id": "q7",
+      "field": "whatItsLike.sliders",
+      "required": true,
+      "ask": "How many different subjects does the degree cover, and how deep does a student go in any one of them?"
+    },
+    {
+      "id": "q8",
+      "field": "whatItsLike.sliders",
+      "required": true,
+      "ask": "How much of a manager’s day is spent with other people, compared with working alone on budgets, schedules and reports?"
+    },
+    {
+      "id": "q9",
+      "field": "whatItsLike.sliders",
+      "required": true,
+      "ask": "Do most graduates start work after the bachelor’s, and when do people usually go back for an MBA?"
+    },
+    {
+      "id": "q10",
+      "field": "whoItFits.interestScores",
+      "required": true,
+      "ask": "Which daily tasks and interest ratings does O*NET list for general and operations managers, human resources specialists, project management specialists, management analysts and retail supervisors, and what do they show about each of the six interest types?"
+    },
+    {
+      "id": "q11",
+      "field": "whatItsLike.dayInTheLife",
+      "required": false,
+      "ask": "What does a day look like for a business administration student with classes, a team project and a part-time job, including students in evening or online programs?"
+    },
+    {
+      "id": "q12",
+      "field": "getReady.howYouGetIn",
+      "required": true,
+      "ask": "Can students enter business administration straight from high school, or do they apply to the business school after the first year or two?"
+    },
+    {
+      "id": "q13",
+      "field": "getReady.whereToCheck",
+      "required": true,
+      "ask": "Where can a student check whether a business school is accredited, and whether it has its own application?"
+    },
+    {
+      "id": "q14",
+      "field": "getReady.collegesLookFor.everyone",
+      "required": true,
+      "ask": "Which high school classes, grades or other factors do colleges say they use to admit first-year students to business, and does the math level matter?"
+    },
+    {
+      "id": "q15",
+      "field": "getReady.collegesLookFor.transfer",
+      "required": false,
+      "ask": "Which accounting, economics, math and statistics courses, and what grades, do business schools ask of transfer students?"
+    },
+    {
+      "id": "q16",
+      "field": "getReady.whatToDo.communityCollege",
+      "required": true,
+      "ask": "Is there a two-year business degree made for transfer, and which business courses can a student finish at a community college?"
+    },
+    {
+      "id": "q17",
+      "field": "getReady.pathway.communityCollege",
+      "required": true,
+      "ask": "How does a business transfer degree differ from a job-focused business or office degree, and which upper-level business courses usually don’t transfer?"
+    },
+    {
+      "id": "q18",
+      "field": "getReady.pathway.highSchool",
+      "required": true,
+      "ask": "Which high school classes and activities, such as math, economics, a business club or a part-time job, do colleges or official sources recommend?"
+    },
+    {
+      "id": "q19",
+      "field": "careers.beforeFirstJob",
+      "required": true,
+      "ask": "Which first jobs do business administration graduates usually get, and what do official or association sources suggest doing before then, such as internships or choosing a focus?"
+    },
+    {
+      "id": "q20",
+      "field": "careers.jobs.line",
+      "required": false,
+      "ask": "Which jobs do people usually hold before they become general or operations managers, and how long does it take?"
+    },
+    {
+      "id": "q21",
+      "field": "careers.jobs.line",
+      "required": false,
+      "ask": "How does a business administration degree compare with a human resources degree when employers hire human resources specialists?"
+    },
+    {
+      "id": "q22",
+      "field": "careers.jobs.line",
+      "required": false,
+      "ask": "What do employers look for when they hire new project management specialists, and when does a certification help?"
+    },
+    {
+      "id": "q23",
+      "field": "careers.jobs.line",
+      "required": false,
+      "ask": "Do consulting firms hire business graduates as management analysts right after college, and when is an MBA expected?"
+    },
+    {
+      "id": "q24",
+      "field": "careers.jobs.line",
+      "required": false,
+      "ask": "Which companies run training programs that move graduates from store supervisor into higher management?"
+    },
+    {
+      "id": "q25",
+      "field": "careers.whatAiChanges",
+      "required": true,
+      "ask": "Which parts of general managers’, human resources specialists’, project management specialists’, management analysts’ and retail supervisors’ work do BLS or other official sources say AI may change, and which parts still depend on a person?"
+    },
+    {
+      "id": "q26",
+      "field": "getReady.tips",
+      "required": true,
+      "ask": "What free ways can a high school student learn about business or money if their school has no business or economics class?"
+    },
+    {
+      "id": "q27",
+      "field": "getReady.tips",
+      "required": true,
+      "ask": "What can a community college student do if their college doesn’t offer a math, statistics or accounting course that the business school requires?"
+    }
+  ],
+  "flags": [
+    "General or operations manager usually needs five or more years of experience first, so the guide shouldn’t present it as a first job. If Richard turns it down, the other four jobs still make a full guide, but the plan has to be revised to choose a new main job.",
+    "The BLS field-of-degree data covers all business degrees together, not this major alone. Business management and general business are close to half of them.",
+    "I left out accountant and financial manager, which are in the same BLS top ten, because the Accounting and Finance guides cover them.",
+    "I left out customer service representative and retail salesperson, also in that list, because neither usually needs a degree. I kept retail supervisor so the guide is honest about where many graduates work.",
+    "BLS expects the number of retail supervisor jobs to shrink, and lists a high school diploma as the typical start."
+  ]
+}

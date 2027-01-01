@@ -1,0 +1,191 @@
+{
+  "major": "human-resource-management",
+  "date": "2026-12-31",
+  "jobs": [
+    {
+      "id": "human-resources-specialist",
+      "need": "must-have",
+      "why": "BLS names human resources as a typical degree for this job, and it’s one of the ten most common jobs for people with a business degree in the BLS field-of-degree data (2024). The guide would mislead students without it."
+    },
+    {
+      "id": "training-and-development-specialist",
+      "need": "nice-to-have",
+      "why": "BLS names human resources among the typical fields of study, and it shows the teaching side of the major. Choosing it is my judgment."
+    },
+    {
+      "id": "pay-or-benefits-specialist",
+      "need": "nice-to-have",
+      "why": "BLS says employers want human resources experience for this job, and it shows the side of the major that works with numbers. Choosing it is my judgment."
+    },
+    {
+      "id": "human-resources-manager",
+      "need": "nice-to-have",
+      "why": "BLS names human resources as a typical degree for this job and says managers often start as specialists. It’s a later step."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "field": "tagline",
+      "required": true,
+      "ask": "What do human resource management students learn about hiring, pay and work law that business administration and psychology students learn less?"
+    },
+    {
+      "id": "q2",
+      "field": "whatItsLike.overview",
+      "required": true,
+      "ask": "What do bachelor’s programs in human resource management cover, such as hiring, training, pay and employment law, and how much of the degree is general business?"
+    },
+    {
+      "id": "q3",
+      "field": "whatItsLike.firstYearCourses.courses",
+      "required": true,
+      "ask": "Which courses do human resource management students usually take in the first year, at a four-year college and at a community college?"
+    },
+    {
+      "id": "q4",
+      "field": "whatItsLike.inCollege.tags",
+      "required": true,
+      "ask": "How much of the work is role-play interviews, case studies, group projects and writing, and do programs require an internship?"
+    },
+    {
+      "id": "q5",
+      "field": "whatItsLike.atWork.tags",
+      "required": true,
+      "ask": "What do human resources specialists do in a normal week, where do they work, and how much do they travel, such as to job fairs?"
+    },
+    {
+      "id": "q6",
+      "field": "whatItsLike.sliders",
+      "required": true,
+      "ask": "Which math and statistics courses do human resource management programs require?"
+    },
+    {
+      "id": "q7",
+      "field": "whatItsLike.sliders",
+      "required": true,
+      "ask": "How much of the day is spent talking with people, compared with records, forms and software?"
+    },
+    {
+      "id": "q8",
+      "field": "whatItsLike.sliders",
+      "required": true,
+      "ask": "What do official sources say about the stress of the job, such as firing people, settling disputes and keeping things private?"
+    },
+    {
+      "id": "q9",
+      "field": "whatItsLike.sliders",
+      "required": true,
+      "ask": "How much of the work follows laws and company rules, and how much room is there for judgment?"
+    },
+    {
+      "id": "q10",
+      "field": "whoItFits.interestScores",
+      "required": true,
+      "ask": "Which daily tasks and interest ratings does O*NET list for human resources specialists, training specialists, compensation and benefits specialists and human resources managers, and what do they show about each of the six interest types?"
+    },
+    {
+      "id": "q11",
+      "field": "whatItsLike.dayInTheLife",
+      "required": false,
+      "ask": "What does a day look like for a human resource management student with classes, a practice interview and a part-time job or internship?"
+    },
+    {
+      "id": "q12",
+      "field": "getReady.howYouGetIn",
+      "required": true,
+      "ask": "Is human resource management usually inside the business school, and do students have to apply to that school or reach certain grades first?"
+    },
+    {
+      "id": "q13",
+      "field": "getReady.whereToCheck",
+      "required": true,
+      "ask": "Where can a student check whether a program matches what a human resources association says students should learn, and whether the business school is accredited?"
+    },
+    {
+      "id": "q14",
+      "field": "getReady.collegesLookFor.everyone",
+      "required": true,
+      "ask": "Which high school classes, grades or other factors do colleges say they use to admit first-year students to human resource management or business?"
+    },
+    {
+      "id": "q15",
+      "field": "getReady.collegesLookFor.transfer",
+      "required": false,
+      "ask": "Which accounting, economics, statistics and psychology courses, and what grades, do colleges ask of students transferring into human resource management?"
+    },
+    {
+      "id": "q16",
+      "field": "getReady.whatToDo.communityCollege",
+      "required": true,
+      "ask": "Which courses for this major can a student finish at a community college, and is there a two-year business degree made for transfer?"
+    },
+    {
+      "id": "q17",
+      "field": "getReady.pathway.communityCollege",
+      "required": true,
+      "ask": "How does a business transfer degree differ from a human resources certificate, and do the certificate’s credits transfer?"
+    },
+    {
+      "id": "q18",
+      "field": "getReady.pathway.highSchool",
+      "required": true,
+      "ask": "Which high school classes and activities, such as psychology, business, writing or leading a team, do colleges or official sources recommend?"
+    },
+    {
+      "id": "q19",
+      "field": "careers.beforeFirstJob",
+      "required": true,
+      "ask": "Which first jobs, such as human resources assistant or recruiter, do graduates usually get, and what do association sources suggest doing before then?"
+    },
+    {
+      "id": "q20",
+      "field": "careers.jobs.line",
+      "required": false,
+      "ask": "Which certifications can a new graduate take, and which ones need work experience first?"
+    },
+    {
+      "id": "q21",
+      "field": "careers.jobs.line",
+      "required": false,
+      "ask": "How do people become training and development specialists, and how much experience do employers ask for?"
+    },
+    {
+      "id": "q22",
+      "field": "careers.jobs.line",
+      "required": false,
+      "ask": "How much math and data work do compensation and benefits specialists do, and what experience do employers want first?"
+    },
+    {
+      "id": "q23",
+      "field": "careers.jobs.line",
+      "required": false,
+      "ask": "Which jobs do people usually hold before they become human resources managers, and when is a master’s expected?"
+    },
+    {
+      "id": "q24",
+      "field": "careers.whatAiChanges",
+      "required": true,
+      "ask": "Which parts of human resources specialists’, training specialists’, compensation and benefits specialists’ and human resources managers’ work do BLS or other official sources say AI may change, such as sorting job applications, and which parts still depend on a person?"
+    },
+    {
+      "id": "q25",
+      "field": "getReady.tips",
+      "required": true,
+      "ask": "What free ways can a high school student practice interviewing, leading or settling disagreements if their school has no business class?"
+    },
+    {
+      "id": "q26",
+      "field": "getReady.tips",
+      "required": true,
+      "ask": "What can a community college student do if their college has no human resources courses?"
+    }
+  ],
+  "flags": [
+    "If Richard turns down all three other jobs, the guide has fewer than two jobs and the plan has to be revised.",
+    "The BLS field-of-degree data covers all business degrees together, not this major alone. It doesn’t name human resources separately.",
+    "Human resources manager usually needs five or more years of experience first, so the guide shouldn’t present it as a first job.",
+    "BLS gives no self-employed share for compensation and benefits specialists, so that answer is no under Richard’s rule.",
+    "The official source list has no human resources association. The researcher should look for one."
+  ]
+}
