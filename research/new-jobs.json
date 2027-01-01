@@ -54,7 +54,7 @@
         "why": "BLS names performing arts as a typical degree for this job, and says many people in it start as musicians or singers. Choosing it is my judgment."
       }
     ],
-    "mostlySelfEmployed": true,
+    "mostlySelfEmployed": false,
     "artOrDesign": false,
     "unsure": "The fit. BLS puts composers in the same job, and few music education or music performance graduates may do that work full-time.",
     "decision": {

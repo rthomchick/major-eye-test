@@ -1,6 +1,6 @@
 {
   "id": "music-director-or-composer",
-  "version": "5c056dec79f8",
+  "version": "c59087427b04",
   "rounds": [
     {
       "round": 1,
@@ -115,6 +115,28 @@
           "result": "supported",
           "why": "The round 1 problem is fixed. The line now says that some workers may not need a degree. The sentence about a master’s was dropped for space, as round 1 allowed, and the notes tell the reviewer.",
           "sendTo": "nobody"
+        }
+      ]
+    },
+    {
+      "round": 3,
+      "date": "2027-01-01",
+      "results": [
+        {
+          "where": "mostlySelfEmployed",
+          "claim": "This job isn’t mostly self-employed.",
+          "source": "bls-music-directors-and-composers",
+          "result": "supported",
+          "why": "Richard’s change is right on the facts. The BLS page lists 25% as self-employed workers, and both downloaded BLS tables (occupation.xlsx and matrix.xlsx) give 24.7% for 2025. The job file and research/new-jobs.json both say no. Nothing else in the job file changed since round 2.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "mostlySelfEmployed",
+          "claim": "With this set to no, the page doesn’t say that this job’s pay leaves out people who work for themselves.",
+          "source": "bls-music-directors-and-composers",
+          "result": "writing-problem",
+          "why": "The page would now be wrong about who the pay covers. BLS says its pay data “does not include pay for self-employed workers”, about a quarter of this job. The line that said so is gone, and the note on every guide says pay “covers everyone in each job” (payNote in data/pages/major.json). docs/spec.md also asks for the employees-only line where self-employment is common, and names music. The drafter can’t fix this in the job file without undoing Richard’s answer, so add it to the reviewer notes. Richard could reword the shared note to say pay covers employees only, or show the employees-only line by a rule other than “mostly”.",
+          "sendTo": "drafter"
         }
       ]
     }

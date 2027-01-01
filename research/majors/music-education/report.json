@@ -1,6 +1,6 @@
 {
   "id": "music-education",
-  "version": "0b3546dc7500",
+  "version": "2d65a7162700",
   "rounds": [
     {
       "round": 1,
@@ -1259,6 +1259,100 @@
           "link": "https://leonardbernstein.com/lectures/television-scripts/young-peoples-concerts/tribute-to-teachers",
           "result": "writing-problem",
           "why": "Not fixed since round 1, and not checked again. The words are exact, are Bernstein’s, and mean the same in context. The page gives the broadcast date as 29 November 1963. But the setup line says he was honoring “his own music teachers”, and the page says “some of my own teachers”. He also honors a philosophy teacher and an English teacher. “Honoring some of his own teachers” would match."
+        }
+      ]
+    },
+    {
+      "round": 3,
+      "date": "2027-01-01",
+      "results": [
+        {
+          "where": "careers.jobs 3 a",
+          "claim": "Figures cover teachers of many subjects.",
+          "source": "bls-middle-school-teachers",
+          "result": "supported",
+          "why": "The page-reading tool gave the same words as the saved passage, so a person should still compare them. The page says some teachers specialize in a subject such as science or math, and others teach every subject. It never mentions music, and the line doesn’t say it does.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "careers.jobs 3 b",
+          "claim": "Figures cover teachers of many subjects.",
+          "source": "bls-occupation-definitions-2018",
+          "result": "supported",
+          "why": "The page-reading tool gave the same words as the saved passage, so a person should still compare them. Job group 25-2022, the one behind the figures, is for people who “teach one or more subjects”.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "careers.jobs 3 c",
+          "claim": "In Iowa, music has two grade ranges, and both include middle school.",
+          "source": "iowa-teacher-endorsement-rule",
+          "result": "supported",
+          "why": "Fixed. “Added to” is gone. The rule says “Music. K-8 and 5-12”, word for word, and it was last changed effective February 26, 2025. The saved passage doesn’t say which grades are middle school. BLS’s page says it’s typically 6th to 8th, and both ranges cover those.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "whatItsLike.dayInTheLife 1",
+          "claim": "8 am: Percussion class. Try beginner techniques, and teach a classmate to play.",
+          "source": "luther-music-education-day",
+          "result": "supported",
+          "why": "The page’s heading is “8 a.m. Toast and Instrumental Methods”, and Percussion Methods is the first class. The detail matches its playing and teaching tests.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "whatItsLike.dayInTheLife 2",
+          "claim": "9:15 am: Music history class. Identify pieces by listening, and write about their form.",
+          "source": "luther-music-education-day",
+          "result": "supported",
+          "why": "The heading is “9:15 a.m. Music Coursework”, and the class is Music History III. The detail matches.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "whatItsLike.dayInTheLife 3",
+          "claim": "11 am: Elementary classroom. Try out your lesson plan with the students.",
+          "source": "luther-music-education-day",
+          "result": "supported",
+          "why": "The heading is “11 a.m. Teaching in Theory and Practice”. The visits to a real classroom are for half of the semester. The rest of the time it’s a class on campus.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "whatItsLike.dayInTheLife 4",
+          "claim": "12:15 pm: Rehearse with the band, then have your private lesson.",
+          "source": "luther-music-education-day",
+          "result": "supported",
+          "why": "The heading is “12:15 p.m. Playing Music”, and the page puts the lesson after band rehearsal.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "whatItsLike.dayInTheLife 5",
+          "claim": "6 pm: Go to a required recital, or read and write lesson plans.",
+          "source": "luther-music-education-day",
+          "result": "supported",
+          "why": "“6 p.m. Going to Events and Recitals” proves the recital and its time. The page puts homework at 2:45 pm, and at 8 pm if any is left, so the homework half fits only if the stop means the whole evening. The reviewer note says so. Richard chose the 6 pm time.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "whatItsLike.sliders 5",
+          "claim": "You can teach after graduating.",
+          "source": "nasm-music-teacher-degree-titles",
+          "result": "writing-problem",
+          "why": "The passage is exact, but it says the degrees are “oriented toward qualifying for certification” on graduation, not that graduates can teach. BLS says public school teachers must have a state license. The old note said “qualify to teach”, and this one drops the license. The reviewer note says there’s no room for it, but “You can get a license after college. Some states later require a master’s.” is only a few characters longer. Richard approved the current words, so the change is his choice.",
+          "sendTo": "drafter"
+        },
+        {
+          "where": "whatItsLike.sliders 5",
+          "claim": "Some states later require a master’s.",
+          "source": "bls-high-school-teachers",
+          "result": "supported",
+          "why": "The page-reading tool gave the same words as the saved passage, so a person should still compare them. Some states require it after a teacher is certified and has a job, so “later” is right. BLS’s middle school and elementary school pages say the same. It supports a 2.",
+          "sendTo": "nobody"
+        }
+      ],
+      "quotes": [
+        {
+          "words": "a great teacher is one who can light a spark in you",
+          "link": "https://leonardbernstein.com/lectures/television-scripts/young-peoples-concerts/tribute-to-teachers",
+          "result": "writing-problem",
+          "why": "Copied from round 2, because the setup line hasn’t changed. I didn’t open the page again. The setup says he was honoring “his own music teachers”, but the page says “some of my own teachers”, and they include a philosophy teacher and an English teacher. “Honoring some of his own teachers” would match."
         }
       ]
     }

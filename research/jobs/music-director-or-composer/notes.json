@@ -1,7 +1,11 @@
 [
   {
+    "about": "pay: still open",
+    "note": "The checker found this, and the drafter can’t fix it in the job file. BLS pay for this job leaves out people who work for themselves, about a quarter of the people in it. With mostlySelfEmployed set to no, the page no longer says so. The note on every guide also says pay “covers everyone in each job” (payNote in data/pages/major.json), which isn’t true here. Richard needs to choose a fix outside this file: reword that shared note to say that pay covers employees only, or show the employees-only line for jobs where self-employment is common, not only where it’s “mostly”. His answer on mostlySelfEmployed can stay no either way."
+  },
+  {
     "about": "mostlySelfEmployed",
-    "note": "Richard approved this job as mostly self-employed, and the drafter copied that. BLS doesn’t show it: 24.7% of people in this job were self-employed in 2025 (downloads/matrix.xlsx and downloads/occupation.xlsx), and the BLS page lists 25%. The setting only adds “Pay covers employees only, not people who work for themselves.” That line is true, and docs/spec.md asks for it in music, where self-employment is common. Please confirm the setting before signing."
+    "note": "Richard changed this from yes to no on January 1, 2027, because BLS shows that about 25% of people in this job work for themselves (24.7% in 2025, in downloads/matrix.xlsx and downloads/occupation.xlsx). The approved entry in research/new-jobs.json now says no too. So the page no longer adds “Pay covers employees only, not people who work for themselves.” for this job. docs/spec.md asks for that line where self-employment is common, and names music as an example. This setting is the only thing that shows it."
   },
   {
     "about": "passages to compare",
@@ -34,9 +38,5 @@
   {
     "about": "description",
     "note": "BLS says that performances are often on weekends too (fact f13). There was no room for weekends. Other hard parts left out for space: long days before a performance (fact f15), music groups that have trouble getting money (fact f16), and school music programs that may be cut (fact f17). Fact f17 fits Music Education’s own line about this job."
-  },
-  {
-    "about": "figures",
-    "note": "This job has no record in data/figures/jobs.json yet. Its pay, starting degree, growth and AI rating have to be added before a guide that lists it can be drafted. “How to start” is written to follow a starting degree of bachelor’s, so check that it still reads well once the data is in."
   }
 ]

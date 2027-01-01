@@ -1607,6 +1607,16 @@
       "passage": "All students applying for the Music Education degree in the College of Music must audition and be accepted on their major performing instrument (or voice). Auditions are held early in the spring semester for the following year’s admittance.",
       "exactText": true,
       "covers": "University of North Texas only, band path, 2024-25 transfer guide, revised July 19, 2024. Other colleges may differ"
+    },
+    {
+      "id": "f157",
+      "question": "q18",
+      "field": "whatItsLike.sliders",
+      "fact": "Some states make teachers finish a master’s degree after they’re licensed and have a job.",
+      "source": "bls-high-school-teachers",
+      "passage": "Some states require teachers to complete a master's degree after receiving their certification and obtaining a job.",
+      "exactText": false,
+      "covers": "High school teachers of all subjects, United States. Some states only, and the page doesn’t name them. It comes after starting the job, so it isn’t needed to start. BLS’s middle school and elementary school pages have the same sentence. Page last changed August 27, 2026"
     }
   ],
   "gaps": [
@@ -1675,22 +1685,10 @@
     "For the drafter: the day in the life can use the page’s real times (f147) or keep made-up ones, but the reviewer note that says the evidence has none is now wrong. The real times would make it one student’s real schedule, and the page’s set line says it isn’t.",
     "For the drafter: a job line can’t say that the middle school figures include music teachers. No source found says so (f150, f152). Elementary is sourced (f151).",
     "For the drafter: “Contact the music program a term or more ahead” is too late at West Florida, where the audition itself is due a term ahead (f155).",
-    "For the drafter: f124 and f125 each prove one state only. Write “In Texas” and “In Iowa”, not “In some states, such as”."
+    "For the drafter: f124 and f125 each prove one state only. Write “In Texas” and “In Iowa”, not “In some states, such as”.",
+    "For the drafter: f157 is the evidence for the second sentence of the new graduate school slider note, and f1 is the evidence for the first. The slider’s reason can now point to f157 instead of the high school teacher job record. The plan has no question about graduate school, so f157 is filed under q18, on what a graduate has to do to teach."
   ],
   "changed": [
-    "f107",
-    "f108",
-    "f124",
-    "f125",
-    "f147",
-    "f148",
-    "f149",
-    "f150",
-    "f151",
-    "f152",
-    "f153",
-    "f154",
-    "f155",
-    "f156"
+    "f157"
   ]
 }

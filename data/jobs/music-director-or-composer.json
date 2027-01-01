@@ -52,6 +52,6 @@
       }
     }
   },
-  "mostlySelfEmployed": true,
+  "mostlySelfEmployed": false,
   "artOrDesign": false
 }

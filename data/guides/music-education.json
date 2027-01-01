@@ -3,16 +3,20 @@
   "lastChecked": "2027-01-01",
   "reviewerNotes": [
     {
+      "about": "whatItsLike.sliders",
+      "note": "Needs a decision before signing. The graduate school note says “You can teach after graduating. Some states later require a master’s.” Richard approved it on January 1, 2027. The checker then found that the first sentence says more than its source. The source says these degrees are aimed at qualifying for a public school license upon graduation (f1), not that graduates can teach. Public school teachers need a state license (f120). The checker’s suggested wording is “You can get a license after college. Some states later require a master’s.” It’s 74 characters, and the limit is 80. The note wasn’t changed, because Richard approved it and the one round of fixes is over. The guide does say that public schools require a license, under “What to do before your first job”. The second sentence is supported (f157). Its source is about high school teachers of all subjects."
+    },
+    {
       "about": "careers.jobs",
-      "note": "Needs a decision before signing. The middle school line says “In Iowa, music is added to a teaching license by grade range.” The checker found that its source doesn’t say “added to”. It only shows two grade ranges, kindergarten through 8th grade and 5th through 12th grade (f125). The checker says another Iowa rule has new teachers recommended for a license and its endorsements together, so “added” could make a student think they need another license first. The checker’s suggested wording is “In Iowa, music teachers qualify by grade range.” The line wasn’t changed, because the one round of fixes is over."
+      "note": "Richard approved the wording of the middle school line on January 1, 2027: “In Iowa, music has two grade ranges, and both include middle school.” The ranges are kindergarten through 8th grade and 5th through 12th grade (f125). It replaces “music is added to a teaching license by grade range”, which the checker found its source didn’t prove. The check script warns about “two”, because guides don’t type number words. It’s the count in Iowa’s rule, and it stays because Richard approved the line."
     },
     {
       "about": "whatItsLike.dayInTheLife",
-      "note": "Facts behind each stop: percussion class f66 and f38; music history f67 and f39; classroom visit f68; rehearsal and lesson f69; evening f70 and f71. The clock times are made up on purpose. The student’s page gives real ones (f147): first class 8 am, music history 9:15, teaching class 11, band and lesson from 12:15 pm, recitals 6, homework 8. Using them would make this one student’s real schedule, and the page’s set line says it isn’t."
+      "note": "Facts behind each stop: percussion class f66 and f38; music history f67 and f39; classroom visit f68; rehearsal and lesson f69; evening f70 and f71. The times are the student’s real ones (f147), as Richard asked on January 1, 2027. The page’s 6 pm heading covers events and recitals, and homework has its own heading at 8 pm. The last stop puts both under 6 pm. Lunch at 10:15 am and studying at 2:45 pm are left out."
     },
     {
       "about": "whatItsLike.dayInTheLife",
-      "note": "Every stop comes from one student’s account at Luther College. The page’s set line says “An example day, not one student’s real schedule.” Decide whether that line is fair here. The student isn’t named."
+      "note": "Every stop and time comes from one student’s account at Luther College. The student isn’t named. Richard changed the page’s set line for every guide to “An example day. Real days vary.”, so it no longer says that the day isn’t one student’s real schedule."
     },
     {
       "about": "careers.jobs",
@@ -84,7 +88,7 @@
     },
     {
       "about": "sources",
-      "note": "The bls.gov passages came from a page-reading tool, so compare them with the page before signing: f43, f44, f119, f120, f126, f127, f130, f131, f148, f150, f151 and f152."
+      "note": "The bls.gov passages came from a page-reading tool, so compare them with the page before signing: f43, f44, f119, f120, f126, f127, f130, f131, f148, f150, f151, f152 and f157."
     },
     {
       "about": "sources",
@@ -257,35 +261,35 @@
       {
         "pair": "job-after-a-bachelors-to-graduate-school",
         "step": 2,
-        "note": "The degree is planned so you can qualify to teach when you graduate.",
-        "reason": "The degree is aimed at a public school license upon graduation (f1). It isn’t a 1, because the high school teacher job record says some states later require a master’s degree."
+        "note": "You can teach after graduating. Some states later require a master’s.",
+        "reason": "The degree is aimed at a public school license upon graduation (f1). It isn’t a 1, because some states require a master’s degree after a teacher is licensed and has a job (f157). That source doesn’t name the states."
       }
     ],
     "dayInTheLife": {
       "title": "A day of classes, rehearsal and a private lesson",
       "stops": [
         {
-          "time": "9 am",
+          "time": "8 am",
           "activity": "Percussion class",
           "detail": "Try beginner techniques, and teach a classmate to play."
         },
         {
-          "time": "10:30 am",
+          "time": "9:15 am",
           "activity": "Music history class",
           "detail": "Identify pieces by listening, and write about their form."
         },
         {
-          "time": "12:30 pm",
+          "time": "11 am",
           "activity": "Elementary classroom",
           "detail": "Try out your lesson plan with the students."
         },
         {
-          "time": "3 pm",
+          "time": "12:15 pm",
           "activity": "Rehearsal, then a lesson",
           "detail": "Rehearse with the band, then have your private lesson."
         },
         {
-          "time": "7 pm",
+          "time": "6 pm",
           "activity": "Recital or homework",
           "detail": "Go to a required recital, or read and write lesson plans."
         }
@@ -376,7 +380,7 @@
       {
         "job": "middle-school-teacher",
         "line": {
-          "text": "Figures cover teachers of many subjects.[a][b] In Iowa, music is added to a teaching license by grade range.[c]",
+          "text": "Figures cover teachers of many subjects.[a][b] In Iowa, music has two grade ranges, and both include middle school.[c]",
           "proof": {
             "a": {
               "source": "bls-middle-school-teachers",
