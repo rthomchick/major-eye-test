@@ -1,0 +1,34 @@
+[
+  {
+    "about": "passages to compare",
+    "note": "The researcher couldn’t see the BLS passages in the page’s own text, because bls.gov blocked a direct download. Compare each with https://www.bls.gov/ooh/education-training-and-library/high-school-teachers.htm before signing: description a, b, d and e, howToStart a and b, and license a, b and c. Take extra care with howToStart a and b. Each was read as two halves of one sentence and joined."
+  },
+  {
+    "about": "howToStart",
+    "note": "“No education courses?” is about people who already have a bachelor’s degree but not the education courses a license requires (fact f16). The 90-character limit left no room to say “bachelor’s”, but the page shows the starting degree right before this line, once its figures are added. “States” means every state."
+  },
+  {
+    "about": "howToStart",
+    "note": "Left out for space: the other routes differ. Some let people start teaching right away with supervision (fact f28), and others require education classes first (fact f29). A guide for a major outside education should say so."
+  },
+  {
+    "about": "howToStart",
+    "note": "Left out for space: many states require high school teachers to have majored in a subject, such as math or science (fact f30), and private schools typically look for the same (fact f15). This matters to a student choosing a major, so the guides that use this job should say it. BLS doesn’t name the states, or say whether subjects such as music count."
+  },
+  {
+    "about": "howToStart",
+    "note": "“Some” means some states, and “later” means after getting the license and a job (fact f17). BLS doesn’t name the states."
+  },
+  {
+    "about": "license",
+    "note": "“Usually not” follows BLS (fact f27), but some states do require it. North Dakota requires licensed or approved teachers in approved private schools (fact f26). The checker found a news report that a federal lawsuit filed on June 9, 2026 challenges that law, and didn’t check the court’s record. The text no longer cites North Dakota, so the sentence doesn’t depend on that case."
+  },
+  {
+    "about": "license",
+    "note": "Left out for space: getting a license generally includes student teaching, a teaching test and a background check (facts f22, f23 and f24). The guides that use this job are a good place for them."
+  },
+  {
+    "about": "description",
+    "note": "Left out for space: talking with parents (fact f4), large classes and missing technology or textbooks in some schools (fact f10), and coaching or advising clubs before or after school (fact f11). BLS also says the work can be rewarding, in the same part of the page that says it may be stressful."
+  }
+]

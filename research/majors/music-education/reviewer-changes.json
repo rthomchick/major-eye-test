@@ -1,0 +1,30 @@
+[
+  {
+    "where": "careers.jobs middle-school-teacher",
+    "change": "Use this wording, which Richard approved: “Figures cover teachers of many subjects.[a][b] In Iowa, music has two grade ranges, and both include middle school.[c]” Same sources. Update the reviewer notes about this line.",
+    "sendTo": "drafter",
+    "by": "Richard",
+    "date": "2027-01-01"
+  },
+  {
+    "where": "whatItsLike.dayInTheLife",
+    "change": "Use the student’s real times from f147: 8 am, 9:15 am, 11 am, 12:15 pm and 6 pm, in that order. Richard also changed the page’s set line for every guide, from “An example day, not one student’s real schedule.” to “An example day. Real days vary.” Update the reviewer notes that say the times are made up or ask whether the old line is fair.",
+    "sendTo": "drafter",
+    "by": "Richard",
+    "date": "2027-01-01"
+  },
+  {
+    "where": "whatItsLike.sliders job-after-a-bachelors-to-graduate-school",
+    "change": "The evidence for this guide has no fact about a later master’s degree. Save one, so the new slider note has evidence.",
+    "sendTo": "researcher",
+    "by": "Richard",
+    "date": "2027-01-01"
+  },
+  {
+    "where": "whatItsLike.sliders job-after-a-bachelors-to-graduate-school",
+    "change": "Use this note, which Richard approved: “You can teach after graduating. Some states later require a master’s.”",
+    "sendTo": "drafter",
+    "by": "Richard",
+    "date": "2027-01-01"
+  }
+]

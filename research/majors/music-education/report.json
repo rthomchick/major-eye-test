@@ -1,0 +1,1360 @@
+{
+  "id": "music-education",
+  "version": "2d65a7162700",
+  "rounds": [
+    {
+      "round": 1,
+      "date": "2027-01-01",
+      "results": [
+        {
+          "where": "tagline",
+          "claim": "Train as a musician while learning to conduct and teach music",
+          "source": "nasm-handbook-2025-26",
+          "result": "supported",
+          "why": "Both passages are word for word in the handbook. The conducting standard applies to all programs that prepare music teachers.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "tagline",
+          "claim": "in public schools.",
+          "source": "nasm-music-teacher-degree-titles",
+          "result": "supported",
+          "why": "Word for word on the page, and nothing around it changes the meaning. It covers degrees with “Music Education” in the title.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "whatItsLike.overview a",
+          "claim": "Music is normally the biggest part, then general classes, then classes on teaching.",
+          "source": "nasm-handbook-2025-26",
+          "result": "supported",
+          "why": "Word for word, in the music education section. “Normally” is the source’s own word, and the order matches its shares.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "whatItsLike.overview b",
+          "claim": "You learn to conduct groups and lead music in a classroom.",
+          "source": "nasm-handbook-2025-26",
+          "result": "supported",
+          "why": "Word for word. Programs with less focus on conducting still have to teach enough conducting for the student’s area.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "whatItsLike.overview c",
+          "claim": "Programs also have to give you chances to watch teachers and to teach.",
+          "source": "nasm-handbook-2025-26",
+          "result": "supported",
+          "why": "Word for word. The source says “must be provided”.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "whatItsLike.overview d",
+          "claim": "A student at Luther College in Iowa describes packed course schedules.",
+          "source": "luther-music-education-day",
+          "result": "supported",
+          "why": "Word for word. The guide says it’s one student at one college.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "whatItsLike.firstYearCourses",
+          "claim": "Music Theory I, Ear Training I, Class Piano I, lessons, band or choir",
+          "source": "memphis-choral-music-education-plan",
+          "result": "supported",
+          "why": "All are in the first fall of the plan. It’s the choral plan, and it says “Ensemble”.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "whatItsLike.firstYearCourses",
+          "claim": "Music Theory I, Ear Training I, Class Piano I, lessons, band or choir",
+          "source": "ashland-music-education-guide",
+          "result": "supported",
+          "why": "All are in year 1. Ashland calls ear training “Aural Skills”, and offers theory first only in odd years.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "whatItsLike.firstYearCourses",
+          "claim": "Music Theory I, Ear Training I, Class Piano I, lessons, band or choir",
+          "source": "case-western-music-education-plan",
+          "result": "supported",
+          "why": "Theory, lessons and an ensemble are in the first fall. Class piano is “if needed”, and the musicianship class isn’t described.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "whatItsLike.inCollege 1 and 2",
+          "claim": "Weekly lessons; Hours of weekly practice",
+          "source": "western-connecticut-applied-lessons",
+          "result": "writing-problem",
+          "why": "The passage is exact, but the tags state one college’s rule as if it were general, and no college is named. The evidence already has a national source for lessons: the handbook says performance study “normally” continues through the whole degree (f19, confirmed on the page). Add it as proof for the first tag. The practice tag still rests on one college, so keep the reviewer note on it.",
+          "sendTo": "drafter"
+        },
+        {
+          "where": "whatItsLike.inCollege 3",
+          "claim": "A music group every term",
+          "source": "west-florida-music-education",
+          "result": "writing-problem",
+          "why": "The passage is exact, but it’s one college’s rule stated as if it were general. The next sentence on the page also makes an exception for the student teaching term. The handbook says ensembles “normally” continue through the whole degree (f19, confirmed on the page). Use that as proof, and make the tag fit it, such as “Playing or singing in groups”.",
+          "sendTo": "drafter"
+        },
+        {
+          "where": "whatItsLike.inCollege 4",
+          "claim": "Piano and singing skills",
+          "source": "nasm-handbook-2025-26",
+          "result": "supported",
+          "why": "Word for word. The source calls these “essential” for all programs that prepare music teachers.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "whatItsLike.inCollege 5",
+          "claim": "Conducting groups",
+          "source": "nasm-handbook-2025-26",
+          "result": "supported",
+          "why": "Word for word on the page, and nothing around it changes the meaning.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "whatItsLike.inCollege 6",
+          "claim": "Packed schedules",
+          "source": "luther-music-education-day",
+          "result": "supported",
+          "why": "Word for word, but it’s one student’s account. The reviewer note says so, and the overview names the college.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "whatItsLike.atWork 1",
+          "claim": "Leading rehearsals",
+          "source": "onet-music-directors-and-composers",
+          "result": "supported",
+          "why": "Both tasks are on the page. It covers music directors, not only teachers.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "whatItsLike.atWork 2",
+          "claim": "Teaching instruments",
+          "source": "cobb-county-high-school-band-teacher",
+          "result": "supported",
+          "why": "Word for word on the page, and nothing around it changes the meaning. One Georgia district, high school band.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "whatItsLike.atWork 3",
+          "claim": "Planning concerts",
+          "source": "cobb-county-high-school-band-teacher",
+          "result": "supported",
+          "why": "Word for word on the page, and nothing around it changes the meaning. One Georgia district, high school band.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "whatItsLike.atWork 4 (grading and planning)",
+          "claim": "Evenings and weekends",
+          "source": "bls-high-school-teachers",
+          "result": "supported",
+          "why": "The page-reading tool gave the same words as the saved passage. bls.gov refuses a plain download, so a person should still compare them.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "whatItsLike.atWork 4 (performances)",
+          "claim": "Evenings and weekends",
+          "source": "bls-music-directors-and-composers",
+          "result": "supported",
+          "why": "The page-reading tool gave the same words as the saved passage. bls.gov refuses a plain download, so a person should still compare them.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "whatItsLike.atWork 5",
+          "claim": "Paperwork",
+          "source": "cobb-county-high-school-band-teacher",
+          "result": "supported",
+          "why": "Word for word on the page, and nothing around it changes the meaning. One Georgia district, high school band.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "whatItsLike.atWork 6",
+          "claim": "Talking with parents",
+          "source": "cobb-county-high-school-band-teacher",
+          "result": "supported",
+          "why": "Word for word on the page, and nothing around it changes the meaning. One Georgia district, high school band.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "whatItsLike.sliders 1",
+          "claim": "Colleges may ask for general math",
+          "source": "memphis-choral-music-education-plan",
+          "result": "supported",
+          "why": "The plan has one math course. The facts support a 1, and the reason says why a 2 is arguable.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "whatItsLike.sliders 1",
+          "claim": "Colleges may ask for general math",
+          "source": "west-florida-music-education",
+          "result": "supported",
+          "why": "The catalog advises Mathematical Thinking or Mathematics in Context.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "whatItsLike.sliders 1",
+          "claim": "Colleges may ask for general math",
+          "source": "north-texas-music-education-transfer-guide",
+          "result": "supported",
+          "why": "The guide lists one core math course in the first spring. It also requires a physics course, which the reason doesn’t mention.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "whatItsLike.sliders 1",
+          "claim": "or a first course in statistics.",
+          "source": "case-western-music-education-plan",
+          "result": "supported",
+          "why": "The plan has this course in the first fall. It also has two “STEM or SSM” electives, so the reason’s “single math or statistics course” is only the named one.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "whatItsLike.sliders 2",
+          "claim": "You play, conduct and teach",
+          "source": "nasm-handbook-2025-26",
+          "result": "supported",
+          "why": "The conducting passage and the one on performing through the whole degree are both in the handbook. They support a 4.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "whatItsLike.sliders 2",
+          "claim": "but music history takes reading and writing.",
+          "source": "luther-music-education-day",
+          "result": "supported",
+          "why": "Word for word: the history classes need “a lot of studying and reading”, and students write about the pieces.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "whatItsLike.sliders 3",
+          "claim": "Performances are often on evenings and weekends",
+          "source": "bls-music-directors-and-composers",
+          "result": "supported",
+          "why": "The page-reading tool gave the same words as the saved passage. bls.gov refuses a plain download, so a person should still compare them. It supports a 4.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "whatItsLike.sliders 3",
+          "claim": "and so is grading.",
+          "source": "bls-high-school-teachers",
+          "result": "supported",
+          "why": "The page-reading tool gave the same words as the saved passage. bls.gov refuses a plain download, so a person should still compare them.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "whatItsLike.sliders 4",
+          "claim": "You perform in college",
+          "source": "west-florida-music-education",
+          "result": "supported",
+          "why": "The catalog requires each student to perform at least once a semester. One college, which the reason names.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "whatItsLike.sliders 4",
+          "claim": "then teach and lead groups at work.",
+          "source": "onet-secondary-school-teachers",
+          "result": "supported",
+          "why": "The public speaking share in the evidence (72% every day) matches the page. It supports a 5, and the reason says why a 4 is arguable.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "whatItsLike.sliders 4",
+          "claim": "then teach and lead groups at work.",
+          "source": "onet-elementary-school-teachers",
+          "result": "supported",
+          "why": "The public speaking share in the evidence (85% every day) matches the page.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "whatItsLike.sliders 5",
+          "claim": "The degree is planned so you can qualify to teach when you graduate.",
+          "source": "nasm-music-teacher-degree-titles",
+          "result": "supported",
+          "why": "Word for word. It supports a 2. BLS also says some states later require a master’s degree, as the reason says.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "whatItsLike.dayInTheLife 1",
+          "claim": "Percussion class: try beginner techniques, and teach a classmate to play.",
+          "source": "luther-music-education-day",
+          "result": "supported",
+          "why": "The page describes playing tests and teaching tests in these classes.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "whatItsLike.dayInTheLife 2",
+          "claim": "Music history class: identify pieces by listening, and write about their form.",
+          "source": "luther-music-education-day",
+          "result": "supported",
+          "why": "Word for word on the page, and nothing around it changes the meaning.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "whatItsLike.dayInTheLife 3",
+          "claim": "Elementary classroom: try out your lesson plan with the students.",
+          "source": "luther-music-education-day",
+          "result": "supported",
+          "why": "Supported. The page says this happens for half of the semester.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "whatItsLike.dayInTheLife 4",
+          "claim": "Rehearse with the band, then have your private lesson.",
+          "source": "luther-music-education-day",
+          "result": "supported",
+          "why": "Same order as the page.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "whatItsLike.dayInTheLife 5",
+          "claim": "Go to a required recital, or read and write lesson plans.",
+          "source": "luther-music-education-day",
+          "result": "supported",
+          "why": "The page requires 12 recitals a semester, and says homework is mostly lesson plans and reading.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "whatItsLike.dayInTheLife times",
+          "claim": "9 am, 10:30 am, 12:30 pm, 3 pm, 7 pm",
+          "source": "luther-music-education-day",
+          "result": "source-problem",
+          "why": "The reviewer note says the times are made up because the evidence has none. The page does give times: 8 a.m. percussion, 9:15 history, 11 teaching, 12:15 band and lesson, 2:45 studying, 6 p.m. recitals, 8 p.m. homework. Save them as a fact, so the drafter can use or reject them knowingly and correct the note.",
+          "sendTo": "researcher"
+        },
+        {
+          "where": "whoItFits.interestScores.I",
+          "claim": "You study how pieces are put together in theory and history classes.",
+          "source": "onet-high-school-interests",
+          "result": "supported",
+          "why": "The rating in the evidence matches the page: 37 of 100 for high school teachers. The reason describes its rank correctly, and the three ratings together support the score.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "whoItFits.interestScores.I",
+          "claim": "You study how pieces are put together in theory and history classes.",
+          "source": "onet-elementary-school-interests",
+          "result": "supported",
+          "why": "The rating in the evidence matches the page: 39 of 100 for elementary school teachers. The reason describes its rank correctly, and the three ratings together support the score.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "whoItFits.interestScores.I",
+          "claim": "You study how pieces are put together in theory and history classes.",
+          "source": "onet-music-director-interests",
+          "result": "supported",
+          "why": "The rating in the evidence matches the page: 21 of 100 for music directors and composers. The reason describes its rank correctly, and the three ratings together support the score.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "whoItFits.interestScores.A",
+          "claim": "You perform, choose music for concerts and shape how a group sounds.",
+          "source": "onet-high-school-interests",
+          "result": "supported",
+          "why": "The rating in the evidence matches the page: 46 of 100 for high school teachers. The reason describes its rank correctly, and the three ratings together support the score.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "whoItFits.interestScores.A",
+          "claim": "You perform, choose music for concerts and shape how a group sounds.",
+          "source": "onet-elementary-school-interests",
+          "result": "supported",
+          "why": "The rating in the evidence matches the page: 48 of 100 for elementary school teachers. The reason describes its rank correctly, and the three ratings together support the score.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "whoItFits.interestScores.A",
+          "claim": "You perform, choose music for concerts and shape how a group sounds.",
+          "source": "onet-music-director-interests",
+          "result": "supported",
+          "why": "The rating in the evidence matches the page: 100 of 100 for music directors and composers. The reason describes its rank correctly, and the three ratings together support the score.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "whoItFits.interestScores.S",
+          "claim": "You teach students one at a time and in groups, and help them improve.",
+          "source": "onet-high-school-interests",
+          "result": "supported",
+          "why": "The rating in the evidence matches the page: 100 of 100 for high school teachers. The reason describes its rank correctly, and the three ratings together support the score.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "whoItFits.interestScores.S",
+          "claim": "You teach students one at a time and in groups, and help them improve.",
+          "source": "onet-elementary-school-interests",
+          "result": "supported",
+          "why": "The rating in the evidence matches the page: 100 of 100 for elementary school teachers. The reason describes its rank correctly, and the three ratings together support the score.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "whoItFits.interestScores.S",
+          "claim": "You teach students one at a time and in groups, and help them improve.",
+          "source": "onet-music-director-interests",
+          "result": "supported",
+          "why": "The rating in the evidence matches the page: 34 of 100 for music directors and composers. The reason describes its rank correctly, and the three ratings together support the score.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "whoItFits.interestScores.E",
+          "claim": "You direct groups, and band teachers may have to recruit new students.",
+          "source": "onet-high-school-interests",
+          "result": "supported",
+          "why": "The rating in the evidence matches the page: 32 of 100 for high school teachers. The reason describes its rank correctly, and the three ratings together support the score.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "whoItFits.interestScores.E",
+          "claim": "You direct groups, and band teachers may have to recruit new students.",
+          "source": "onet-elementary-school-interests",
+          "result": "supported",
+          "why": "The rating in the evidence matches the page: 26 of 100 for elementary school teachers. The reason describes its rank correctly, and the three ratings together support the score.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "whoItFits.interestScores.E",
+          "claim": "You direct groups, and band teachers may have to recruit new students.",
+          "source": "onet-music-director-interests",
+          "result": "supported",
+          "why": "The rating in the evidence matches the page: 64 of 100 for music directors and composers. The reason describes its rank correctly, and the three ratings together support the score.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "whoItFits.interestScores.C",
+          "claim": "You plan lessons and keep records, such as who has which instrument.",
+          "source": "onet-high-school-interests",
+          "result": "supported",
+          "why": "The rating in the evidence matches the page: 44 of 100 for high school teachers. The reason describes its rank correctly, and the three ratings together support the score.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "whoItFits.interestScores.C",
+          "claim": "You plan lessons and keep records, such as who has which instrument.",
+          "source": "onet-elementary-school-interests",
+          "result": "supported",
+          "why": "The rating in the evidence matches the page: 46 of 100 for elementary school teachers. The reason describes its rank correctly, and the three ratings together support the score.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "whoItFits.interestScores.C",
+          "claim": "You plan lessons and keep records, such as who has which instrument.",
+          "source": "onet-music-director-interests",
+          "result": "supported",
+          "why": "The rating in the evidence matches the page: 27 of 100 for music directors and composers. The reason describes its rank correctly, and the three ratings together support the score.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "whoItFits.interestScores.R",
+          "claim": "You play instruments, but there’s little building, repair or outdoor work.",
+          "source": "cobb-county-high-school-band-teacher",
+          "result": "writing-problem",
+          "why": "The three O*NET ratings match their pages (29, 27 and 18) and support a 2. But they cover teachers of all subjects, and the evidence on band teachers points the other way on outdoor work. Cobb County’s job description has them on the field at every football game (f27), and rehearsing marching band shows. Cut “outdoor”, or say that marching band is outside.",
+          "sendTo": "drafter"
+        },
+        {
+          "where": "whoItFits.loveIt 1",
+          "claim": "You like helping each person get better at their own instrument.",
+          "source": "cobb-county-high-school-band-teacher",
+          "result": "supported",
+          "why": "Matches the duty to teach each student at their level.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "whoItFits.loveIt 2",
+          "claim": "You like getting a group to sound good together.",
+          "source": "onet-music-directors-and-composers",
+          "result": "supported",
+          "why": "Matches the task of directing groups for balance, rhythm and tempo.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "whoItFits.loveIt 3",
+          "claim": "You want to keep taking lessons and making music with a group through college.",
+          "source": "nasm-handbook-2025-26",
+          "result": "supported",
+          "why": "The handbook says both normally continue through the degree.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "whoItFits.loveIt 4",
+          "claim": "You’d enjoy learning piano and singing along with your main instrument.",
+          "source": "nasm-handbook-2025-26",
+          "result": "supported",
+          "why": "The handbook calls keyboard and voice skills essential.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "whoItFits.loveIt 5",
+          "claim": "You like planning a lesson, then trying it with students.",
+          "source": "luther-music-education-day",
+          "result": "supported",
+          "why": "The page says students make lesson plans and try them with elementary students.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "whoItFits.thinkTwice 1",
+          "claim": "You don’t want to work evenings or weekends",
+          "source": "bls-music-directors-and-composers",
+          "result": "supported",
+          "why": "The page-reading tool gave the same words as the saved passage. bls.gov refuses a plain download, so a person should still compare them.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "whoItFits.thinkTwice 1",
+          "claim": "or travel with a band to games.",
+          "source": "cobb-county-high-school-band-teacher",
+          "result": "supported",
+          "why": "The duty covers all of the school’s football games, and band trips. One Georgia district, as the reviewer note says.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "whoItFits.thinkTwice 2",
+          "claim": "You want to focus on performing. A performance degree is built around that.",
+          "source": "nasm-handbook-2025-26",
+          "result": "supported",
+          "why": "Both performance degree passages are in the handbook.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "whoItFits.thinkTwice 3",
+          "claim": "Lessons, practice and rehearsals add to your classes.",
+          "source": "western-connecticut-applied-lessons",
+          "result": "supported",
+          "why": "The page counts practice hours on top of the lesson. West Florida’s catalog adds the ensemble.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "whoItFits.thinkTwice 4",
+          "claim": "Music programs may be cut.",
+          "source": "bls-music-directors-and-composers",
+          "result": "supported",
+          "why": "The page-reading tool gave the same words as the saved passage. bls.gov refuses a plain download, so a person should still compare them.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "careers.jobs 1, 2 and 3 (first sentence)",
+          "claim": "Figures cover teachers of many subjects.",
+          "source": "none",
+          "result": "source-problem",
+          "why": "This checkable claim has no source, and the reviewer note says so. BLS’s own pages can prove it. The high school page says some teachers specialize in math, science or history and others in “art, music, or physical education”. The elementary page says some “specialize in subjects such as art, music, or physical education”. The middle school page says teachers specialize in subjects such as science or math, but doesn’t mention music. Save a passage for each, so the lines can carry a source.",
+          "sendTo": "researcher"
+        },
+        {
+          "where": "careers.jobs 1 a",
+          "claim": "If public budgets fall short, schools may lay off teachers.",
+          "source": "bls-high-school-teachers",
+          "result": "supported",
+          "why": "The page-reading tool gave the same words as the saved passage. bls.gov refuses a plain download, so a person should still compare them. The guide keeps “may”.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "careers.jobs 2 a",
+          "claim": "In some states, such as Texas, one music license covers all grades.",
+          "source": "nafme-state-music-certification-2023",
+          "result": "source-problem",
+          "why": "The table row is exact, and the claim looks right. But it’s an association’s table from June 2023, and the state has its own current page, which ranks higher. The Texas Education Agency’s “Approved Educator Standards” page lists “Music (Grades EC-12)”: https://tea.texas.gov/educators/preparation-and-continuing-education/approved-educator-standards",
+          "sendTo": "researcher"
+        },
+        {
+          "where": "careers.jobs 3 a",
+          "claim": "In some states, such as Iowa, music licenses depend on the grade.",
+          "source": "nafme-state-music-certification-2023",
+          "result": "source-problem",
+          "why": "The claim looks right, but the saved passage doesn’t prove it. It stops in the middle of the row at “Music K-8 Music”, and the page goes on to “5-12”. The state’s rule is a higher, newer source. Iowa Administrative Code 282-13.10 says “Music. K-8 and 5-12”, and the copy I opened was last amended in January 2025: https://www.law.cornell.edu/regulations/iowa/Iowa-Admin-Code-r-282-13-10",
+          "sendTo": "researcher"
+        },
+        {
+          "where": "careers.jobs 4 a",
+          "claim": "Some lead church choirs or youth orchestras",
+          "source": "bls-music-directors-and-composers",
+          "result": "supported",
+          "why": "The page-reading tool gave the same words as the saved passage. bls.gov refuses a plain download, so a person should still compare them.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "careers.jobs 4 b",
+          "claim": "and others teach in schools.",
+          "source": "bls-music-directors-and-composers",
+          "result": "supported",
+          "why": "The page-reading tool gave the same words as the saved passage. bls.gov refuses a plain download, so a person should still compare them.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "careers.jobs 4 c",
+          "claim": "School music programs may be cut.",
+          "source": "bls-music-directors-and-composers",
+          "result": "supported",
+          "why": "The page-reading tool gave the same words as the saved passage. bls.gov refuses a plain download, so a person should still compare them. The guide keeps “may”.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "careers.whatAiChanges a",
+          "claim": "The National Association for Music Education says AI can check pitch",
+          "source": "nafme-ai-guiding-principles",
+          "result": "supported",
+          "why": "Word for word in the PDF. It’s about assessing students.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "careers.whatAiChanges b",
+          "claim": "and help plan lessons.",
+          "source": "nafme-ai-guiding-principles",
+          "result": "supported",
+          "why": "The heading and bullet are both in the PDF.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "careers.whatAiChanges c",
+          "claim": "It can’t judge expression",
+          "source": "nafme-ai-guiding-principles",
+          "result": "supported",
+          "why": "Word for word on the page, and nothing around it changes the meaning.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "careers.whatAiChanges d",
+          "claim": "or mentor the way a teacher can.",
+          "source": "nafme-ai-guiding-principles",
+          "result": "supported",
+          "why": "Word for word, under “Teacher Roles”. The text fits “Probably not”: the four jobs’ growth figures run from -0.4% to 1.2%, all inside “hold steady or grow”.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "careers.beforeFirstJob 1",
+          "claim": "Ask a music teacher if you can watch a class or help teach, with the teacher guiding you.",
+          "source": "nasm-students-and-parents",
+          "result": "supported",
+          "why": "Word for word. The source says “under appropriate supervision”.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "careers.beforeFirstJob 2",
+          "claim": "At the University of Nevada, Las Vegas, you work with an experienced teacher full-time for a term.",
+          "source": "unlv-music-student-teaching",
+          "result": "supported",
+          "why": "Word for word on the page, and nothing around it changes the meaning. The college is named.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "careers.beforeFirstJob 3 a",
+          "claim": "Public schools require one.",
+          "source": "bls-high-school-teachers",
+          "result": "supported",
+          "why": "The page-reading tool gave the same words as the saved passage. bls.gov refuses a plain download, so a person should still compare them.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "careers.beforeFirstJob 3 b",
+          "claim": "It usually takes tests, student teaching and a background check. Rules vary by state.",
+          "source": "bls-high-school-teachers",
+          "result": "supported",
+          "why": "The page-reading tool gave the same words as the saved passage. bls.gov refuses a plain download, so a person should still compare them. “Usually” matches “generally”. The list also has a bachelor’s degree with a minimum grade point average.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "getReady.howYouGetIn a",
+          "claim": "Usually by audition, either to get into the program or to place you in it.",
+          "source": "nasm-students-and-parents",
+          "result": "supported",
+          "why": "Word for word. “Usually” doesn’t say more than “Most music programs”.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "getReady.howYouGetIn",
+          "claim": "Left out: getting into the program may not be the last step. You may have to apply again for the teaching part, with a minimum GPA.",
+          "source": "central-florida-music-education",
+          "result": "writing-problem",
+          "why": "The evidence has this hard fact (f76, f77), and Memphis’s plan also has a second application (f78). The guide only says “Ask when to apply to the teaching program”, and puts the GPA rule in a reviewer note. A page the evidence already uses agrees: North Texas’s transfer guide has students apply after 60 credit hours with a minimum GPA. Say it plainly without the figure, and name a college, such as “At the University of Central Florida, you apply again during college and need a minimum GPA.”",
+          "sendTo": "drafter"
+        },
+        {
+          "where": "getReady.whatToDo.highSchool a",
+          "claim": "Join a music group",
+          "source": "nasm-students-and-parents",
+          "result": "supported",
+          "why": "Word for word on the page, and nothing around it changes the meaning.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "getReady.whatToDo.highSchool b",
+          "claim": "and take lessons if you can.",
+          "source": "ohio-state-music-audition-tips",
+          "result": "supported",
+          "why": "Word for word on the page, and nothing around it changes the meaning.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "getReady.whatToDo.highSchool c",
+          "claim": "Learn some piano and singing, whatever you play.",
+          "source": "ohio-state-music-audition-tips",
+          "result": "supported",
+          "why": "Word for word. The source says “consider”, and the guide gives it as advice.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "getReady.whatToDo.communityCollege a",
+          "claim": "Ask colleges early which music credits count toward the major.",
+          "source": "nasm-students-and-parents",
+          "result": "supported",
+          "why": "Word for word. The source says to ask at the beginning of the first year.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "getReady.whatToDo.communityCollege b",
+          "claim": "Ask colleges early which music credits count toward the major.",
+          "source": "bowling-green-music-placement",
+          "result": "writing-problem",
+          "why": "The passage is exact, but the guide softens what it says. At Bowling Green, theory and ear training credits “typically” don’t meet the degree’s requirement, unless the student took the full sequence at an Ohio school covered by the state’s transfer rules, or tests out. Nowhere does the guide say that music credits may not count, though the community college route tells students to take those classes. Say so plainly, such as “Some colleges don’t count music theory from other colleges, so ask early.” Name the college if you state its rule.",
+          "sendTo": "drafter"
+        },
+        {
+          "where": "getReady.whatToDo.communityCollege c",
+          "claim": "Start getting ready to audition.",
+          "source": "mt-san-antonio-college-music-majors",
+          "result": "source-problem",
+          "why": "The words are exact and the claim is right, but the file was made in August 2015, and I found no newer version. Newer pages that the evidence already uses say it too. Central Washington tells transfer students it’s “critical you begin the process” as soon as possible. West Florida’s 2026-27 catalog says to audition at least one semester before enrolling.",
+          "sendTo": "researcher"
+        },
+        {
+          "where": "getReady.collegesLookFor.everyone 1",
+          "claim": "Millersville University asks you to perform pieces that contrast.",
+          "source": "millersville-music-education-audition",
+          "result": "supported",
+          "why": "Word for word on the page, and nothing around it changes the meaning.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "getReady.collegesLookFor.everyone 2",
+          "claim": "Northwestern University asks about your interest in teaching music.",
+          "source": "northwestern-music-education-audition",
+          "result": "supported",
+          "why": "Word for word on the page, and nothing around it changes the meaning.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "getReady.collegesLookFor.everyone 3",
+          "claim": "For first-year students, colleges weigh grades and hard classes most.",
+          "source": "nacac-admission-factors",
+          "result": "writing-problem",
+          "why": "The passage is exact, but it covers getting into the college, not the music program, as the evidence says (f90). The style guide says to state which one a getting-in claim is about. In a list where the audition comes first, “most” reads as if grades outweigh it. Add that this is for getting into the college itself. It also comes from a survey of member colleges for fall 2023, so “In a survey, colleges said” would fit better.",
+          "sendTo": "drafter"
+        },
+        {
+          "where": "getReady.collegesLookFor.transfer 1",
+          "claim": "Central Washington University requires it, even from music majors.",
+          "source": "central-washington-music-transfer",
+          "result": "supported",
+          "why": "Word for word. It means people who were music majors at their last college.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "getReady.collegesLookFor.transfer 2",
+          "claim": "The University of Central Florida requires one, plus an audition.",
+          "source": "central-florida-music-education",
+          "result": "supported",
+          "why": "Word for word on the page, and nothing around it changes the meaning.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "getReady.collegesLookFor.transfer",
+          "claim": "Left out: college grades. The transfer list has two items, and the high school list has three.",
+          "source": "west-florida-music-education",
+          "result": "source-problem",
+          "why": "The catalog page already in use says students need “a cumulative GPA of 2.50 in all previously attempted college work” to get into the program. It also says transfer students “must have passed the FLDOE General Knowledge Exam prior to admittance”. Neither is in the evidence. Save them, so the community college route isn’t thinner.",
+          "sendTo": "researcher"
+        },
+        {
+          "where": "getReady.pathway.highSchool.grades9And10 1",
+          "claim": "Join a band, choir or other music group",
+          "source": "nasm-students-and-parents",
+          "result": "supported",
+          "why": "Word for word on the page, and nothing around it changes the meaning. The source doesn’t name a grade, and the reviewer note says so.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "getReady.pathway.highSchool.grades9And10 2 and 3",
+          "claim": "Take lessons if you can. Go to concerts and listen to recordings",
+          "source": "ohio-state-music-audition-tips",
+          "result": "supported",
+          "why": "Word for word, under “start years in advance”.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "getReady.pathway.highSchool.grade11 1",
+          "claim": "Learn some piano and singing",
+          "source": "ohio-state-music-audition-tips",
+          "result": "supported",
+          "why": "Word for word on the page, and nothing around it changes the meaning.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "getReady.pathway.highSchool.grade11 2",
+          "claim": "Ask a music teacher to help you learn theory",
+          "source": "nasm-students-and-parents",
+          "result": "supported",
+          "why": "Word for word. The source also suggests AP Music, if the school has it.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "getReady.pathway.highSchool.grade11 3",
+          "claim": "Ask to watch or help teach a music class",
+          "source": "nasm-students-and-parents",
+          "result": "supported",
+          "why": "Word for word on the page, and nothing around it changes the meaning.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "getReady.pathway.highSchool.grade12 1",
+          "claim": "Contact music programs in the fall",
+          "source": "west-florida-music-education",
+          "result": "supported",
+          "why": "Word for word: “in the fall semester of their senior year”. One college, given as advice.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "getReady.pathway.highSchool.grade12 2",
+          "claim": "Ask if the music program has its own application",
+          "source": "ohio-state-music-audition-tips",
+          "result": "supported",
+          "why": "Word for word. The source says “often”.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "getReady.pathway.highSchool.grade12 3",
+          "claim": "Apply and audition at several colleges",
+          "source": "ohio-state-music-audition-tips",
+          "result": "supported",
+          "why": "The source says “more than two schools”.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "getReady.pathway.highSchool.firstYearOfCollege 1",
+          "claim": "Practice for your lessons every week",
+          "source": "western-connecticut-applied-lessons",
+          "result": "supported",
+          "why": "Word for word on the page, and nothing around it changes the meaning.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "getReady.pathway.highSchool.firstYearOfCollege 2",
+          "claim": "Ask when to apply to the teaching program",
+          "source": "central-florida-music-education",
+          "result": "supported",
+          "why": "The page has a separate application during college. The result on getReady.howYouGetIn covers what this leaves out.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "getReady.pathway.highSchool.firstYearOfCollege 2",
+          "claim": "Ask when to apply to the teaching program",
+          "source": "memphis-choral-music-education-plan",
+          "result": "supported",
+          "why": "The plan has the application in the second spring.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "getReady.pathway.communityCollege.atCommunityCollege 1",
+          "claim": "Ask which colleges agree to take your credits",
+          "source": "nasm-students-and-parents",
+          "result": "supported",
+          "why": "Word for word on the page, and nothing around it changes the meaning.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "getReady.pathway.communityCollege.atCommunityCollege 2",
+          "claim": "Take theory, ear training and piano classes",
+          "source": "central-washington-music-transfer",
+          "result": "supported",
+          "why": "The page accepts up to two years of theory and ear training, and wants basic piano skills.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "getReady.pathway.communityCollege.atCommunityCollege 2",
+          "claim": "Take theory, ear training and piano classes",
+          "source": "florida-music-education-prerequisites",
+          "result": "supported",
+          "why": "Read in a browser. All the listed courses are on the page.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "getReady.pathway.communityCollege.atCommunityCollege 3",
+          "claim": "Take lessons and join a music group",
+          "source": "nasm-handbook-2025-26",
+          "result": "supported",
+          "why": "Both passages are in the handbook’s section on two-year programs.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "getReady.pathway.communityCollege.beforeTransfer 1",
+          "claim": "Ask which credits count toward the major",
+          "source": "central-washington-music-transfer",
+          "result": "supported",
+          "why": "The page ties credits to a theory test, a piano test and the audition.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "getReady.pathway.communityCollege.beforeTransfer 2",
+          "claim": "Work on your audition early with a teacher",
+          "source": "mt-san-antonio-college-music-majors",
+          "result": "source-problem",
+          "why": "Same old source as getReady.whatToDo.communityCollege c, and the same newer pages could replace it.",
+          "sendTo": "researcher"
+        },
+        {
+          "where": "getReady.pathway.communityCollege.beforeTransfer 3",
+          "claim": "Contact the music program a term or more ahead",
+          "source": "west-florida-music-education",
+          "result": "source-problem",
+          "why": "The passage is exact, but the same page has a stricter rule that the evidence misses: students “must audition for the faculty at least one semester prior to enrollment”. A student who first makes contact one term ahead could miss the audition. North Texas’s guide also puts auditions early in the spring for the next year. Save the audition rule, so this step can say to ask about audition dates earlier.",
+          "sendTo": "researcher"
+        },
+        {
+          "where": "getReady.pathway.communityCollege.afterTransfer 1",
+          "claim": "Ask how long the degree will take from here",
+          "source": "central-washington-music-transfer",
+          "result": "supported",
+          "why": "The page says a transfer student with no music courses needs at least four years.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "getReady.pathway.communityCollege.afterTransfer 1",
+          "claim": "Ask how long the degree will take from here",
+          "source": "southern-mississippi-music-transfer",
+          "result": "supported",
+          "why": "Word for word: transfer students “can lose quite a bit of time”.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "getReady.pathway.communityCollege.afterTransfer 2",
+          "claim": "Ask when to apply to the teaching program",
+          "source": "central-florida-music-education",
+          "result": "supported",
+          "why": "The page says transfers “may be admitted on an individual basis”.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "getReady.pathway.communityCollege.afterTransfer 3",
+          "claim": "Ask if you have to pass a piano test to graduate",
+          "source": "north-texas-music-education-transfer-guide",
+          "result": "supported",
+          "why": "Word for word on the page, and nothing around it changes the meaning. The guide is for 2024-25.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "getReady.tips 1",
+          "claim": "Everything on musictheory.net is free.",
+          "source": "musictheory-net-faq",
+          "result": "supported",
+          "why": "Word for word. The site also sells apps, which are separate.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "getReady.tips 1",
+          "claim": "Open Music Theory is a free online textbook written for college classes.",
+          "source": "open-music-theory-introduction",
+          "result": "supported",
+          "why": "All the passages are word for word on the page.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "getReady.tips 2",
+          "claim": "Search the free Association of Concert Bands directory.",
+          "source": "concert-bands-find-a-band",
+          "result": "writing-problem",
+          "why": "The passage is exact, but neither it nor the page says “free”. Drop the word. The page also says that if it asks you to log in, you should select “cancel”, which would help students.",
+          "sendTo": "drafter"
+        },
+        {
+          "where": "getReady.tips 3",
+          "claim": "Record yourself playing straight through.",
+          "source": "ohio-state-music-audition-tips",
+          "result": "supported",
+          "why": "Word for word on the page, and nothing around it changes the meaning.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "getReady.tips 3",
+          "claim": "Pepperdine University offers some for free.",
+          "source": "pepperdine-music-audition-tips",
+          "result": "supported",
+          "why": "Word for word. The page says “case-by-case”, and the guide says “some”.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "getReady.tips 4",
+          "claim": "You may have to start the degree from the beginning. Central Washington University does this.",
+          "source": "central-washington-music-transfer",
+          "result": "supported",
+          "why": "Word for word. The college is named, and the first sentence says “may”.",
+          "sendTo": "nobody"
+        }
+      ],
+      "quotes": [
+        {
+          "words": "a great teacher is one who can light a spark in you",
+          "link": "https://leonardbernstein.com/lectures/television-scripts/young-peoples-concerts/tribute-to-teachers",
+          "result": "writing-problem",
+          "why": "The words are exact, are Bernstein’s, and mean the same in context. The page gives the broadcast date as 29 November 1963. But the setup line says he was honoring “his own music teachers”, and the page says “some of my own teachers”. He also honors a philosophy teacher and an English teacher. “Honoring some of his own teachers” would match."
+        }
+      ]
+    },
+    {
+      "round": 2,
+      "date": "2027-01-01",
+      "results": [
+        {
+          "where": "whatItsLike.inCollege 1",
+          "claim": "Lessons every year",
+          "source": "nasm-handbook-2025-26",
+          "result": "supported",
+          "why": "Fixed. The handbook is now the proof. It says performance study “normally” continues through the whole degree, for all professional bachelor’s degrees in music.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "whatItsLike.inCollege 2",
+          "claim": "Hours of weekly practice",
+          "source": "western-connecticut-applied-lessons",
+          "result": "supported",
+          "why": "Word for word: at least six hours a week for the lesson. It’s still one college’s rule, and the reviewer note says so, as round 1 asked.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "whatItsLike.inCollege 3",
+          "claim": "Band, choir or orchestra",
+          "source": "nasm-handbook-2025-26",
+          "result": "supported",
+          "why": "Fixed. The tag no longer says “every term”. The handbook says ensemble experience “normally” continues through the whole degree.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "whatItsLike.inCollege 3",
+          "claim": "Band, choir or orchestra",
+          "source": "west-florida-music-education",
+          "result": "supported",
+          "why": "Word for word. The page lists two bands, a choir (UWF Singers) and a string group (Runge Strings).",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "whatItsLike.dayInTheLife times",
+          "claim": "9 am, 10:30 am, 12:30 pm, 3 pm, 7 pm",
+          "source": "luther-music-education-day",
+          "result": "supported",
+          "why": "Fixed. The page’s real times are saved (f147) and match it. The note now says the guide’s times are made up on purpose, and the page labels the day as an example. The reviewer still has to decide whether that label is fair.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "whoItFits.interestScores.R",
+          "claim": "You play instruments, but there’s little building or repair work.",
+          "source": "onet-high-school-interests",
+          "result": "supported",
+          "why": "Fixed: “outdoor” is gone. The rating is 29 of 100, the lowest of the six, as the reason says.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "whoItFits.interestScores.R",
+          "claim": "You play instruments, but there’s little building or repair work.",
+          "source": "onet-elementary-school-interests",
+          "result": "supported",
+          "why": "The rating is 27 of 100, second lowest, as the reason says.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "whoItFits.interestScores.R",
+          "claim": "You play instruments, but there’s little building or repair work.",
+          "source": "onet-music-director-interests",
+          "result": "supported",
+          "why": "The rating is 18 of 100, the lowest, as the reason says. The three ratings together support a 2.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "whoItFits.interestScores.R",
+          "claim": "Reason: band teachers work on the field at football games.",
+          "source": "cobb-county-high-school-band-teacher",
+          "result": "supported",
+          "why": "Word for word: “on the field and in the stands at all the school’s football games”. One Georgia district.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "careers.jobs 1 a",
+          "claim": "Figures cover teachers of many subjects.",
+          "source": "bls-high-school-teachers",
+          "result": "supported",
+          "why": "Fixed. The page-reading tool gave the same words as the saved passage. bls.gov refuses a plain download, so a person should still compare them. The page names math, science, history, art, music and physical education.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "careers.jobs 2 a",
+          "claim": "Figures cover teachers of many subjects, music included.",
+          "source": "bls-occupation-definitions-2018",
+          "result": "supported",
+          "why": "Fixed. The page-reading tool gave the same words as the saved passage. bls.gov refuses a plain download, so a person should still compare them. The definition’s code, 25-2021, is the one behind this job’s figures, and its examples are a math teacher and a music teacher.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "careers.jobs 2 b",
+          "claim": "In Texas, one music license covers every grade.",
+          "source": "texas-education-agency-educator-standards",
+          "result": "supported",
+          "why": "Fixed. Word for word on the state’s own page, under all-level certificates: “Music (Grades EC-12)”. Texas says “certificate”, as the reviewer note explains.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "careers.jobs 3 a",
+          "claim": "Figures cover teachers of many subjects.",
+          "source": "bls-middle-school-teachers",
+          "result": "supported",
+          "why": "Fixed. The page-reading tool gave the same words as the saved passage. bls.gov refuses a plain download, so a person should still compare them. The page doesn’t mention music, and the line doesn’t say it does.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "careers.jobs 3 b",
+          "claim": "Figures cover teachers of many subjects.",
+          "source": "bls-occupation-definitions-2018",
+          "result": "supported",
+          "why": "The page-reading tool gave the same words as the saved passage. bls.gov refuses a plain download, so a person should still compare them. The definition’s code, 25-2022, is the one behind this job’s figures. It says “one or more subjects”.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "careers.jobs 3 c",
+          "claim": "In Iowa, music is added to a teaching license by grade range.",
+          "source": "iowa-teacher-endorsement-rule",
+          "result": "writing-problem",
+          "why": "The passage is exact and current, and it proves the two grade ranges, K-8 and 5-12. It doesn’t say that music is “added to” a teaching license. Iowa’s rule 13.1, in the same chapter, has new teachers recommended for a license and its endorsements together, so “added” could make a student think they need another license first. Say only what the rule shows, such as “In Iowa, music teachers qualify by grade range.” The reviewer note on careers.jobs says “adds” too.",
+          "sendTo": "drafter"
+        },
+        {
+          "where": "getReady.howYouGetIn a",
+          "claim": "Usually by audition, to get in or be placed.",
+          "source": "nasm-students-and-parents",
+          "result": "supported",
+          "why": "The wording changed, but still matches: “Most music programs require auditions for entrance or placement.”",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "getReady.howYouGetIn b",
+          "claim": "You may have to apply again later.",
+          "source": "central-florida-music-education",
+          "result": "supported",
+          "why": "Fixed. Word for word. Students apply to the Professional Program after 45 hours of classes.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "getReady.howYouGetIn c",
+          "claim": "You may have to apply again later.",
+          "source": "memphis-choral-music-education-plan",
+          "result": "supported",
+          "why": "Word for word, in the second spring. The plan also says students must be admitted to TEP before two later courses.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "getReady.whatToDo.communityCollege a",
+          "claim": "Music theory credits may not count toward the major",
+          "source": "bowling-green-music-placement",
+          "result": "supported",
+          "why": "Fixed. Word for word. The page has an exception for the full sequence from some Ohio schools, and students can test out. “May not” allows for both, and the reviewer note gives them.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "getReady.whatToDo.communityCollege b",
+          "claim": "so ask early.",
+          "source": "nasm-students-and-parents",
+          "result": "supported",
+          "why": "Word for word. The source says to ask at the beginning of the first year.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "getReady.whatToDo.communityCollege c",
+          "claim": "Begin the audition process early too.",
+          "source": "central-washington-music-transfer",
+          "result": "supported",
+          "why": "Fixed. The 2015 source is gone. This page tells transfer students it’s “critical” to begin “ASAP”.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "getReady.collegesLookFor.everyone 3",
+          "claim": "Grades, for the college: In a survey, colleges put high school grades and hard classes first.",
+          "source": "nacac-admission-factors",
+          "result": "supported",
+          "why": "Fixed. The title says it’s about the college, and the text says it’s a survey. The page calls these “the most important factors”. It covers member colleges and first-year applicants for fall 2023, as the reviewer note says.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "getReady.collegesLookFor.everyone 4",
+          "claim": "The University of Central Florida has one later, with a minimum GPA.",
+          "source": "central-florida-music-education",
+          "result": "supported",
+          "why": "New item. Both passages are word for word on the page, and the college is named.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "getReady.collegesLookFor.transfer 3",
+          "claim": "The University of West Florida sets a minimum GPA for past classes.",
+          "source": "west-florida-music-education",
+          "result": "supported",
+          "why": "New item, and it fixes the gap. Word for word: the GPA covers “all previously attempted college work”. The college is named.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "getReady.collegesLookFor.transfer 4",
+          "claim": "The University of West Florida requires transfer students to pass one.",
+          "source": "west-florida-music-education",
+          "result": "supported",
+          "why": "New item. Word for word: transfer students must pass Florida’s General Knowledge Exam before they’re admitted. The college is named.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "getReady.pathway.highSchool.firstYearOfCollege 2",
+          "claim": "Ask about the teaching program’s GPA and deadline",
+          "source": "central-florida-music-education",
+          "result": "supported",
+          "why": "Changed text. The page has both a minimum GPA and application deadlines.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "getReady.pathway.highSchool.firstYearOfCollege 2",
+          "claim": "Ask about the teaching program’s GPA and deadline",
+          "source": "memphis-choral-music-education-plan",
+          "result": "supported",
+          "why": "Changed text. The plan shows the deadline. It doesn’t show a GPA, which Central Florida’s page covers.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "getReady.pathway.communityCollege.beforeTransfer 2",
+          "claim": "Start the audition process as early as you can",
+          "source": "central-washington-music-transfer",
+          "result": "supported",
+          "why": "Fixed. Matches “it’s critical you begin the process” as soon as possible. “With a teacher” is gone, because only the 2015 guide said it.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "getReady.pathway.communityCollege.beforeTransfer 3",
+          "claim": "Ask about audition dates well before you transfer",
+          "source": "west-florida-music-education",
+          "result": "supported",
+          "why": "Fixed. Word for word: the audition is due at least one semester before enrollment. Asking earlier is the guide’s advice, and the reviewer note says so.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "getReady.pathway.communityCollege.beforeTransfer 3",
+          "claim": "Ask about audition dates well before you transfer",
+          "source": "north-texas-music-education-transfer-guide",
+          "result": "supported",
+          "why": "Word for word: auditions are early in the spring for the next year. The guide is for 2024-25.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "getReady.pathway.communityCollege.afterTransfer 2",
+          "claim": "Ask about the teaching program’s GPA and deadline",
+          "source": "central-florida-music-education",
+          "result": "supported",
+          "why": "Changed text. The page has both, and says transfers “may be admitted on an individual basis”.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "getReady.tips 2",
+          "claim": "Search the Association of Concert Bands directory.",
+          "source": "concert-bands-find-a-band",
+          "result": "supported",
+          "why": "Fixed: “free” is gone. Word for word. The page still says to select “cancel” if it asks you to log in, which the tip leaves out.",
+          "sendTo": "nobody"
+        }
+      ],
+      "quotes": [
+        {
+          "words": "a great teacher is one who can light a spark in you",
+          "link": "https://leonardbernstein.com/lectures/television-scripts/young-peoples-concerts/tribute-to-teachers",
+          "result": "writing-problem",
+          "why": "Not fixed since round 1, and not checked again. The words are exact, are Bernstein’s, and mean the same in context. The page gives the broadcast date as 29 November 1963. But the setup line says he was honoring “his own music teachers”, and the page says “some of my own teachers”. He also honors a philosophy teacher and an English teacher. “Honoring some of his own teachers” would match."
+        }
+      ]
+    },
+    {
+      "round": 3,
+      "date": "2027-01-01",
+      "results": [
+        {
+          "where": "careers.jobs 3 a",
+          "claim": "Figures cover teachers of many subjects.",
+          "source": "bls-middle-school-teachers",
+          "result": "supported",
+          "why": "The page-reading tool gave the same words as the saved passage, so a person should still compare them. The page says some teachers specialize in a subject such as science or math, and others teach every subject. It never mentions music, and the line doesn’t say it does.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "careers.jobs 3 b",
+          "claim": "Figures cover teachers of many subjects.",
+          "source": "bls-occupation-definitions-2018",
+          "result": "supported",
+          "why": "The page-reading tool gave the same words as the saved passage, so a person should still compare them. Job group 25-2022, the one behind the figures, is for people who “teach one or more subjects”.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "careers.jobs 3 c",
+          "claim": "In Iowa, music has two grade ranges, and both include middle school.",
+          "source": "iowa-teacher-endorsement-rule",
+          "result": "supported",
+          "why": "Fixed. “Added to” is gone. The rule says “Music. K-8 and 5-12”, word for word, and it was last changed effective February 26, 2025. The saved passage doesn’t say which grades are middle school. BLS’s page says it’s typically 6th to 8th, and both ranges cover those.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "whatItsLike.dayInTheLife 1",
+          "claim": "8 am: Percussion class. Try beginner techniques, and teach a classmate to play.",
+          "source": "luther-music-education-day",
+          "result": "supported",
+          "why": "The page’s heading is “8 a.m. Toast and Instrumental Methods”, and Percussion Methods is the first class. The detail matches its playing and teaching tests.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "whatItsLike.dayInTheLife 2",
+          "claim": "9:15 am: Music history class. Identify pieces by listening, and write about their form.",
+          "source": "luther-music-education-day",
+          "result": "supported",
+          "why": "The heading is “9:15 a.m. Music Coursework”, and the class is Music History III. The detail matches.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "whatItsLike.dayInTheLife 3",
+          "claim": "11 am: Elementary classroom. Try out your lesson plan with the students.",
+          "source": "luther-music-education-day",
+          "result": "supported",
+          "why": "The heading is “11 a.m. Teaching in Theory and Practice”. The visits to a real classroom are for half of the semester. The rest of the time it’s a class on campus.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "whatItsLike.dayInTheLife 4",
+          "claim": "12:15 pm: Rehearse with the band, then have your private lesson.",
+          "source": "luther-music-education-day",
+          "result": "supported",
+          "why": "The heading is “12:15 p.m. Playing Music”, and the page puts the lesson after band rehearsal.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "whatItsLike.dayInTheLife 5",
+          "claim": "6 pm: Go to a required recital, or read and write lesson plans.",
+          "source": "luther-music-education-day",
+          "result": "supported",
+          "why": "“6 p.m. Going to Events and Recitals” proves the recital and its time. The page puts homework at 2:45 pm, and at 8 pm if any is left, so the homework half fits only if the stop means the whole evening. The reviewer note says so. Richard chose the 6 pm time.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "whatItsLike.sliders 5",
+          "claim": "You can teach after graduating.",
+          "source": "nasm-music-teacher-degree-titles",
+          "result": "writing-problem",
+          "why": "The passage is exact, but it says the degrees are “oriented toward qualifying for certification” on graduation, not that graduates can teach. BLS says public school teachers must have a state license. The old note said “qualify to teach”, and this one drops the license. The reviewer note says there’s no room for it, but “You can get a license after college. Some states later require a master’s.” is only a few characters longer. Richard approved the current words, so the change is his choice.",
+          "sendTo": "drafter"
+        },
+        {
+          "where": "whatItsLike.sliders 5",
+          "claim": "Some states later require a master’s.",
+          "source": "bls-high-school-teachers",
+          "result": "supported",
+          "why": "The page-reading tool gave the same words as the saved passage, so a person should still compare them. Some states require it after a teacher is certified and has a job, so “later” is right. BLS’s middle school and elementary school pages say the same. It supports a 2.",
+          "sendTo": "nobody"
+        }
+      ],
+      "quotes": [
+        {
+          "words": "a great teacher is one who can light a spark in you",
+          "link": "https://leonardbernstein.com/lectures/television-scripts/young-peoples-concerts/tribute-to-teachers",
+          "result": "writing-problem",
+          "why": "Copied from round 2, because the setup line hasn’t changed. I didn’t open the page again. The setup says he was honoring “his own music teachers”, but the page says “some of my own teachers”, and they include a philosophy teacher and an English teacher. “Honoring some of his own teachers” would match."
+        }
+      ]
+    }
+  ]
+}

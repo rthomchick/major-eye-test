@@ -1,0 +1,394 @@
+{
+  "id": "middle-school-teacher",
+  "date": "2027-01-01",
+  "facts": [
+    {
+      "id": "f1",
+      "question": "description",
+      "field": "description",
+      "fact": "They plan lessons to teach a subject.",
+      "source": "bls-middle-school-teachers",
+      "passage": "Create lesson plans to teach students a subject",
+      "exactText": false,
+      "covers": "Middle school teachers, whole U.S. Page last changed August 27, 2026."
+    },
+    {
+      "id": "f2",
+      "question": "description",
+      "field": "description",
+      "fact": "They teach a whole class or smaller groups.",
+      "source": "bls-middle-school-teachers",
+      "passage": "Teach lessons they have planned to an entire class or to smaller groups",
+      "exactText": false,
+      "covers": "Middle school teachers, whole U.S. Page last changed August 27, 2026."
+    },
+    {
+      "id": "f3",
+      "question": "description",
+      "field": "description",
+      "fact": "They work out what each student is good at and where each one struggles.",
+      "source": "bls-middle-school-teachers",
+      "passage": "Assess students to evaluate their abilities, strengths, and weaknesses",
+      "exactText": false,
+      "covers": "Middle school teachers, whole U.S. Page last changed August 27, 2026."
+    },
+    {
+      "id": "f4",
+      "question": "description",
+      "field": "description",
+      "fact": "They grade homework and tests.",
+      "source": "bls-middle-school-teachers",
+      "passage": "Grade students’ assignments and exams",
+      "exactText": false,
+      "covers": "Middle school teachers, whole U.S. Page last changed August 27, 2026."
+    },
+    {
+      "id": "f5",
+      "question": "description",
+      "field": "description",
+      "fact": "They talk with parents or guardians about how their child is doing.",
+      "source": "bls-middle-school-teachers",
+      "passage": "Communicate with parents or guardians about their child’s progress",
+      "exactText": false,
+      "covers": "Middle school teachers, whole U.S. Page last changed August 27, 2026."
+    },
+    {
+      "id": "f6",
+      "question": "description",
+      "field": "description",
+      "fact": "They help students one on one when something is hard to learn.",
+      "source": "bls-middle-school-teachers",
+      "passage": "Work with students individually to help them overcome specific learning challenges",
+      "exactText": false,
+      "covers": "Middle school teachers, whole U.S. Page last changed August 27, 2026."
+    },
+    {
+      "id": "f7",
+      "question": "description",
+      "field": "description",
+      "fact": "They get students ready for the state’s standardized tests.",
+      "source": "bls-middle-school-teachers",
+      "passage": "Prepare students for standardized tests required by the state",
+      "exactText": false,
+      "covers": "Middle school teachers, whole U.S. Page last changed August 27, 2026."
+    },
+    {
+      "id": "f8",
+      "question": "description",
+      "field": "description",
+      "fact": "They make classroom rules and enforce them.",
+      "source": "bls-middle-school-teachers",
+      "passage": "Develop and enforce classroom rules",
+      "exactText": false,
+      "covers": "Middle school teachers, whole U.S. Page last changed August 27, 2026."
+    },
+    {
+      "id": "f9",
+      "question": "description",
+      "field": "description",
+      "fact": "They watch over students outside class, such as at lunch or in detention.",
+      "source": "bls-middle-school-teachers",
+      "passage": "Supervise students outside of the classroom—for example, during lunchtime or detention",
+      "exactText": false,
+      "covers": "Middle school teachers, whole U.S. Page last changed August 27, 2026."
+    },
+    {
+      "id": "f10",
+      "question": "description",
+      "field": "description",
+      "fact": "In many schools, each teacher covers certain subjects.",
+      "source": "bls-middle-school-teachers",
+      "passage": "In many schools, middle school teachers are responsible for certain subjects.",
+      "exactText": false,
+      "covers": "Middle school teachers, whole U.S. Page last changed August 27, 2026. Many schools, not all: see f11."
+    },
+    {
+      "id": "f11",
+      "question": "description",
+      "field": "description",
+      "fact": "Other middle school teachers teach every subject to one class.",
+      "source": "bls-middle-school-teachers",
+      "passage": "However, other middle school teachers instruct on every subject to a single class.",
+      "exactText": false,
+      "covers": "Middle school teachers, whole U.S. Page last changed August 27, 2026. Some teachers only. The page doesn’t say how many."
+    },
+    {
+      "id": "f12",
+      "question": "description",
+      "field": "description",
+      "fact": "Middle school usually means sixth to eighth grade.",
+      "source": "bls-middle-school-teachers",
+      "passage": "Middle school typically goes from sixth to eighth grades.",
+      "exactText": false,
+      "covers": "Middle school teachers, whole U.S. Page last changed August 27, 2026. It says “typically”. The page adds that in some districts it may begin in fourth grade or go through ninth."
+    },
+    {
+      "id": "f13",
+      "question": "description",
+      "field": "description",
+      "fact": "They teach by explaining, leading discussions and showing how things are done, in one subject or more.",
+      "source": "onet-middle-school-teachers",
+      "passage": "Instruct through lectures, discussions, and demonstrations in one or more subjects, such as English, mathematics, or social studies.",
+      "exactText": true,
+      "covers": "Middle school teachers, whole U.S., all subjects. O*NET record updated 2026."
+    },
+    {
+      "id": "f14",
+      "question": "description",
+      "field": "description",
+      "fact": "They set rules for behavior and keep order in class.",
+      "source": "onet-middle-school-teachers",
+      "passage": "Establish and enforce rules for behavior and procedures for maintaining order among students.",
+      "exactText": true,
+      "covers": "Middle school teachers, whole U.S., all subjects. O*NET record updated 2026."
+    },
+    {
+      "id": "f15",
+      "question": "description",
+      "field": "description",
+      "fact": "They write, give and grade tests and assignments to see how students are doing.",
+      "source": "onet-middle-school-teachers",
+      "passage": "Prepare, administer, and grade tests and assignments to evaluate students' progress.",
+      "exactText": true,
+      "covers": "Middle school teachers, whole U.S., all subjects. O*NET record updated 2026."
+    },
+    {
+      "id": "f16",
+      "question": "description",
+      "field": "description",
+      "fact": "They work with parents, other teachers, counselors and school leaders to sort out behavior and school problems.",
+      "source": "onet-middle-school-teachers",
+      "passage": "Confer with parents or guardians, other teachers, counselors, and administrators to resolve students' behavioral and academic problems.",
+      "exactText": true,
+      "covers": "Middle school teachers, whole U.S., all subjects. O*NET record updated 2026."
+    },
+    {
+      "id": "f17",
+      "question": "description",
+      "field": "description",
+      "fact": "They often grade papers and prepare lessons in the evenings and on weekends.",
+      "source": "bls-middle-school-teachers",
+      "passage": "They often spend time in the evenings and on weekends grading papers and preparing lessons.",
+      "exactText": false,
+      "covers": "Middle school teachers, whole U.S. Page last changed August 27, 2026. It says “often”."
+    },
+    {
+      "id": "f18",
+      "question": "description",
+      "field": "description",
+      "fact": "The job can be stressful.",
+      "source": "bls-middle-school-teachers",
+      "passage": "However, teaching may be stressful.",
+      "exactText": false,
+      "covers": "Middle school teachers, whole U.S. Page last changed August 27, 2026. It says “may”. The same part of the page says that watching students learn can be rewarding."
+    },
+    {
+      "id": "f19",
+      "question": "description",
+      "field": "description",
+      "fact": "Some schools have large classes, or lack current technology and textbooks.",
+      "source": "bls-middle-school-teachers",
+      "passage": "Schools may have large classes and lack important teaching tools, such as current technology and textbooks.",
+      "exactText": false,
+      "covers": "Middle school teachers, whole U.S. Page last changed August 27, 2026. It says “may”, so not every school."
+    },
+    {
+      "id": "f20",
+      "question": "description",
+      "field": "description",
+      "fact": "Most people asked said they work more than 40 hours a week.",
+      "source": "onet-middle-school-teachers",
+      "passage": "Duration of Typical Work Week — 78% responded “More than 40 hours.”",
+      "exactText": true,
+      "covers": "Middle school teachers, whole U.S., all subjects. O*NET record updated 2026. People who answered O*NET’s survey about this job. The page doesn’t say here who answered.",
+      "figureLeftOut": "78% said more than 40 hours"
+    },
+    {
+      "id": "f21",
+      "question": "howToStart",
+      "field": "howToStart",
+      "fact": "In every state, public middle school teachers need at least a bachelor’s degree.",
+      "source": "bls-middle-school-teachers",
+      "passage": "All states require public middle school teachers to have at least a bachelor’s degree.",
+      "exactText": false,
+      "covers": "Public middle schools only, every state. Page last changed August 27, 2026."
+    },
+    {
+      "id": "f22",
+      "question": "howToStart",
+      "field": "howToStart",
+      "fact": "Many states want a major in a subject, such as math or history.",
+      "source": "bls-middle-school-teachers",
+      "passage": "Many states require middle school teachers to major in a content area, such as mathematics or history.",
+      "exactText": false,
+      "covers": "Many states, not all: see f23. The page doesn’t name them. Page last changed August 27, 2026."
+    },
+    {
+      "id": "f23",
+      "question": "howToStart",
+      "field": "howToStart",
+      "fact": "Other states want a major in elementary education.",
+      "source": "bls-middle-school-teachers",
+      "passage": "Other states require middle school teachers to major in elementary education.",
+      "exactText": false,
+      "covers": "Other states than those in f22. The page doesn’t name them. Page last changed August 27, 2026."
+    },
+    {
+      "id": "f24",
+      "question": "howToStart",
+      "field": "howToStart",
+      "fact": "Private schools usually look for a bachelor’s degree with a major in elementary education or a subject.",
+      "source": "bls-middle-school-teachers",
+      "passage": "However, private schools typically seek middle school teachers who have a bachelor’s degree and a major in elementary education or a content area.",
+      "exactText": false,
+      "covers": "Private middle schools only, whole U.S. It says “typically”. Page last changed August 27, 2026."
+    },
+    {
+      "id": "f25",
+      "question": "howToStart",
+      "field": "howToStart",
+      "fact": "People who already have a bachelor’s degree but didn’t take the education courses can use another route to a license. Every state has one.",
+      "source": "bls-middle-school-teachers",
+      "passage": "All states offer an alternative route to certification or licensure for people who already have a bachelor’s degree but lack the education courses required for certification.",
+      "exactText": false,
+      "covers": "People who already have a bachelor’s degree, every state. The routes themselves differ. Page last changed August 27, 2026."
+    },
+    {
+      "id": "f26",
+      "question": "howToStart",
+      "field": "howToStart",
+      "fact": "Some states make middle school teachers earn a master’s degree after they’re licensed and hired.",
+      "source": "bls-middle-school-teachers",
+      "passage": "Some states require middle school teachers to earn a master’s degree after receiving their teaching certification and obtaining a job.",
+      "exactText": false,
+      "covers": "Some states only. The page doesn’t name them. It comes after starting the job, so it isn’t needed to start. Page last changed August 27, 2026."
+    },
+    {
+      "id": "f27",
+      "question": "howToStart",
+      "field": "howToStart",
+      "fact": "Most people asked said a new hire needs a bachelor’s degree. Some said a certificate beyond it.",
+      "source": "onet-middle-school-teachers",
+      "passage": "How much education does a new hire need to perform a job in this occupation? Respondents said: 67% responded: Bachelor’s degree required / 21% responded: Post-baccalaureate certificate required / 10% responded: Less than high school diploma required",
+      "exactText": true,
+      "covers": "Middle school teachers, whole U.S., all subjects. O*NET record updated 2026. People who answered O*NET’s survey about this job. The slashes separate items in the page’s list. The page doesn’t say here who answered. See the flag about the last item.",
+      "figureLeftOut": "67% said a bachelor’s degree, 21% a post-baccalaureate certificate, 10% less than a high school diploma"
+    },
+    {
+      "id": "f28",
+      "question": "license",
+      "field": "license",
+      "fact": "Every state requires public school teachers to be licensed for the grade level they teach.",
+      "source": "bls-middle-school-teachers",
+      "passage": "All states require teachers in public schools to be licensed or certified in the specific grade level that they will teach.",
+      "exactText": false,
+      "covers": "Public school teachers only, every state. Page last changed August 27, 2026."
+    },
+    {
+      "id": "f29",
+      "question": "license",
+      "field": "license",
+      "fact": "Private school teachers usually don’t need a license.",
+      "source": "bls-middle-school-teachers",
+      "passage": "Those who teach in private schools typically do not need a license.",
+      "exactText": false,
+      "covers": "Private school teachers only, whole U.S. It says “typically”, so it isn’t true everywhere: see f35 and f36. Page last changed August 27, 2026."
+    },
+    {
+      "id": "f30",
+      "question": "license",
+      "field": "license",
+      "fact": "The rules for getting a license vary by state.",
+      "source": "bls-middle-school-teachers",
+      "passage": "Requirements for certification or licensure vary by state but generally involve the following:",
+      "exactText": false,
+      "covers": "Public school teachers, whole U.S. This line introduces the list that f31 to f34 come from. Page last changed August 27, 2026."
+    },
+    {
+      "id": "f31",
+      "question": "license",
+      "field": "license",
+      "fact": "Getting a license generally takes a bachelor’s degree with a minimum grade average.",
+      "source": "bls-middle-school-teachers",
+      "passage": "A bachelor’s degree with a minimum grade point average",
+      "exactText": false,
+      "covers": "Public school teachers. An item in a list of what state rules “generally involve”, so it may not be every state. Page last changed August 27, 2026. The page gives no figure for the average."
+    },
+    {
+      "id": "f32",
+      "question": "license",
+      "field": "license",
+      "fact": "Getting a license generally includes student teaching.",
+      "source": "bls-middle-school-teachers",
+      "passage": "Completion of a student-teaching program",
+      "exactText": false,
+      "covers": "Public school teachers. An item in a list of what state rules “generally involve”, so it may not be every state. Page last changed August 27, 2026."
+    },
+    {
+      "id": "f33",
+      "question": "license",
+      "field": "license",
+      "fact": "Getting a license generally includes a background check.",
+      "source": "bls-middle-school-teachers",
+      "passage": "Passing a background check",
+      "exactText": false,
+      "covers": "Public school teachers. An item in a list of what state rules “generally involve”, so it may not be every state. Page last changed August 27, 2026."
+    },
+    {
+      "id": "f34",
+      "question": "license",
+      "field": "license",
+      "fact": "Getting a license generally includes a teaching test and a test on the subject.",
+      "source": "bls-middle-school-teachers",
+      "passage": "Passing a general teaching certification test, as well as a test that demonstrates their knowledge of the subject they will teach.",
+      "exactText": false,
+      "covers": "Public school teachers. An item in a list of what state rules “generally involve”, so it may not be every state. Page last changed August 27, 2026."
+    },
+    {
+      "id": "f35",
+      "question": "license",
+      "field": "license",
+      "fact": "In Pennsylvania, teachers in private academic schools licensed by the state must be certified. Teachers in registered religious schools don’t have to be.",
+      "source": "pennsylvania-private-academic-certification",
+      "passage": "Teachers who teach in a private academic school licensed by the Department of Education are required to be Pennsylvania certified. / Teachers who teach in a nonpublic school (religious school) registered by the Department of Education are not required to be Pennsylvania certified; however, the school can choose to request certification of their teachers.",
+      "exactText": true,
+      "covers": "Private schools in Pennsylvania only. The slash separates two paragraphs that follow each other. The page’s certificates include elementary for grades K-8 and some subjects for K-12, so middle grades are covered. The page has no date."
+    },
+    {
+      "id": "f36",
+      "question": "license",
+      "field": "license",
+      "fact": "In North Dakota, a private school has to show that each classroom teacher is licensed or approved by the state board before the state approves the school.",
+      "source": "north-dakota-school-approval-law",
+      "passage": "In order to obtain certification that a nonpublic school is approved, the administrator of a nonpublic school shall submit to the superintendent of public instruction a compliance report verifying that: a. Each classroom teacher is licensed to teach by the education standards and practices board or approved to teach by the education standards and practices board;",
+      "exactText": true,
+      "covers": "Private (“nonpublic”) schools in North Dakota only. Section 15.1-06-06.1, subsection 1a. The document prints no date. See the flag about a lawsuit."
+    },
+    {
+      "id": "f37",
+      "question": "license",
+      "field": "license",
+      "fact": "Teachers often have to take more classes to keep their license.",
+      "source": "bls-middle-school-teachers",
+      "passage": "Teachers are often required to complete professional development classes to keep their license or certification.",
+      "exactText": false,
+      "covers": "Middle school teachers, whole U.S. Page last changed August 27, 2026. It says “often”."
+    }
+  ],
+  "gaps": [],
+  "flags": [
+    "This job has no plan, so “question” holds the field’s name.",
+    "The license differs for public and private schools. Public school teachers need one in every state (f28). Private school teachers usually don’t (f29), but Pennsylvania and North Dakota require it in some or all approved private schools (f35, f36). Keep “usually”, or say that private school rules vary.",
+    "The same BLS page also says, without “typically”, that “Teachers in private schools do not need to meet state requirements.” f35 and f36 show that this isn’t true in every state, so it isn’t saved as a fact.",
+    "Search results say that a Fargo private school sued in federal court in June 2026 over North Dakota’s rule (f36). No ruling turned up. This is from search results only, because the page about the case refused to open (error 403). Use f35 rather than f36 if the text needs a state example, or recheck the law before sign-off.",
+    "bls.gov refused a plain download (error 403). Its page opened in the page-reading tool, which gives only short quotes. None of the BLS words were seen in the page’s own text, so all are “exactText”: false. A person should compare them with the page.",
+    "Every BLS passage was asked for at least twice and matched, apart from straight or curly apostrophes. f24, f25, f26 and f34 were given in pieces at least once and joined here.",
+    "In O*NET’s survey (f27), 10% said that less than a high school diploma is needed. That conflicts with f21 for public schools, so don’t use it as a way into the job.",
+    "The major a state wants differs (f22, f23). That matters to a student choosing a major, and it’s the main thing the degree line alone would miss.",
+    "Not every middle school teacher teaches one subject (f10, f11), so “teaches one subject” isn’t true of everyone.",
+    "The BLS page names no music, art, gym or health teachers when asked. O*NET lists Music Teacher, Art Teacher and PE Teacher among its sample job titles. A detail about one major belongs in that guide’s own line.",
+    "f17 to f20 are the hard parts of the job. They are there so that the description isn’t only good news, if they fit.",
+    "The Pennsylvania Department of Education and the North Dakota Legislative Branch aren’t on the official source list. Each is the state’s own page or law, so they rank with government data. Both source records were already here and weren’t changed. Both pages were opened again today.",
+    "BLS also says that the number of students in public middle schools is expected to fall. No job text field holds that, because scripts fill in growth, so it isn’t saved as a fact."
+  ]
+}

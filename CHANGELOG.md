@@ -6,6 +6,7 @@ What changed in Major Eye Test, newest first.
 
 ### Added
 
+- The Music Education guide, ready for review, with its photo, and the text and figures for four jobs: High school teacher, Elementary school teacher, Middle school teacher, and Music director or composer. Nobody has signed them yet, so students still see “under construction”.
 - The Nursing guide, ready for review, with its photo, and the text and figures for three jobs: Registered nurse, Nurse practitioner and Health services manager. Nobody has signed them yet, so students still see “under construction”. `research/review-times.md` records how long each review takes.
 - Plans for 89 guides, in `research/majors/`: the jobs each guide shows and the questions to research. `research/guide-majors.json` lists the majors. `research/new-jobs.json` has 154 proposed jobs with Richard’s answers from Dec 31, 2026: 151 approved and 3 turned down. Job figures aren’t saved yet, because the check needs each job’s text first.
 - `npm run figures`, which fills in the outcome figures, and job figures once jobs are approved, from the yearly files. A figure that isn’t published is left out and listed. It can show a job’s figures with the file and row each came from, without saving anything.
@@ -88,6 +89,8 @@ What changed in Major Eye Test, newest first.
 
 ### Changed
 
+- The note on “A day in the life” in every guide now says “An example day. Real days vary.” Richard approved it on January 1, 2027. `docs/page-models/major.md` still has the old words.
+- Music director or composer is no longer marked as mostly self-employed, because the Bureau of Labor Statistics shows about a quarter are.
 - The approved picture of the Major page with JavaScript off, on a phone, is new, because a day in the life has more room for its times. Richard approved it on Dec 31, 2026.
 - On small tablets, up to 860px wide, a day in the life and the pathway run down the page, as they do on phones. Up to 1040px, so do the AI table and the steps before your first job. The notes in `character-limits.json` say so, and no limit changed. (Carotte)
 - The spec, content models and content schema say that every character limit is decided, and that the AI table's third heading has its own line up to 1040px.

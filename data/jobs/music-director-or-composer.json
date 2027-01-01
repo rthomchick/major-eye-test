@@ -1,0 +1,57 @@
+{
+  "blsCode": "27-2041",
+  "name": "Music director or composer",
+  "description": {
+    "text": "Directors rehearse and lead choirs and orchestras.[a][b] Composers write music.[c] Evening shows and part-time work are common.[d][e]",
+    "proof": {
+      "a": {
+        "source": "bls-music-directors-and-composers",
+        "passage": "Direct rehearsals to prepare for performances and recordings"
+      },
+      "b": {
+        "source": "bls-music-directors-and-composers",
+        "passage": "Music directors lead orchestras, choirs, and other musical groups."
+      },
+      "c": {
+        "source": "bls-music-directors-and-composers",
+        "passage": "Composers write and arrange music in a variety of musical styles."
+      },
+      "d": {
+        "source": "bls-music-directors-and-composers",
+        "passage": "Rehearsals and recording sessions may be held during standard business hours, but performances often take place in the evenings and on weekends."
+      },
+      "e": {
+        "source": "bls-music-directors-and-composers",
+        "passage": "Part-time work is common for music directors and composers, and work schedules may vary."
+      }
+    }
+  },
+  "howToStart": {
+    "text": "Some workers may not need a degree.[a] Most of these jobs require related work experience.[b]",
+    "proof": {
+      "a": {
+        "source": "bls-music-directors-and-composers",
+        "passage": "Some workers may not need formal education, while others may benefit from having a graduate degree."
+      },
+      "b": {
+        "source": "bls-music-directors-and-composers",
+        "passage": "Most positions require related work experience."
+      }
+    }
+  },
+  "license": {
+    "text": "Music directors in public schools may need a teaching license.[a] Its rules vary by state.[b]",
+    "proof": {
+      "a": {
+        "source": "bls-music-directors-and-composers",
+        "passage": "Music directors who work in public schools may need a teaching license or certification."
+      },
+      "b": {
+        "source": "bls-high-school-teachers",
+        "passage": "Requirements for certification or licensure vary by state but generally involve the following:"
+      }
+    }
+  },
+  "mostlySelfEmployed": false,
+  "artOrDesign": false
+}

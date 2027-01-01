@@ -116,7 +116,7 @@
     {
       "id": "dayNote",
       "kind": "message",
-      "text": "An example day, not one student’s real schedule.",
+      "text": "An example day. Real days vary.",
       "when": "Always"
     },
     {

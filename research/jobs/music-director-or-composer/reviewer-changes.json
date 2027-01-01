@@ -1,0 +1,9 @@
+[
+  {
+    "where": "mostlySelfEmployed",
+    "change": "Change it to false. Richard changed his answer on January 1, 2027, because BLS shows about 25% are self-employed. research/new-jobs.json has the new answer. Update the reviewer notes that ask him to confirm it. No other text changes.",
+    "sendTo": "drafter",
+    "by": "Richard",
+    "date": "2027-01-01"
+  }
+]
