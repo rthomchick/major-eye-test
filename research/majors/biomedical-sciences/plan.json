@@ -3,9 +3,9 @@
   "date": "2026-12-31",
   "jobs": [
     {
-      "id": "physician",
+      "id": "family-doctor",
       "need": "must-have",
-      "why": "The most common job for people with a biology degree in the BLS field-of-degree data (2024). Many students pick this major to prepare for medical school, so leaving it out would mislead them."
+      "why": "Many students pick this major to prepare for medical school, so leaving out doctors would mislead them. BLS lists other physicians, not family doctors, as the most common job for people with a biology degree (2024), so choosing this one is my judgment."
     },
     {
       "id": "physician-assistant",
@@ -82,7 +82,7 @@
       "id": "q10",
       "field": "whoItFits.interestScores",
       "required": true,
-      "ask": "Which daily tasks and interest ratings does O*NET list for physicians, physician assistants, medical scientists and biological technicians, and what do they show about each of the six interest types?"
+      "ask": "Which daily tasks and interest ratings does O*NET list for family doctors, physician assistants, medical scientists and biological technicians, and what do they show about each of the six interest types?"
     },
     {
       "id": "q11",
@@ -142,7 +142,7 @@
       "id": "q20",
       "field": "careers.jobs.line",
       "required": false,
-      "ask": "What does a student need to get into medical school, including courses, the entrance exam and experience, and how long does the training take?"
+      "ask": "What does a student need to get into medical school, including courses, the entrance exam and experience, and how long does the training take, including a residency in family medicine?"
     },
     {
       "id": "q21",
@@ -166,7 +166,7 @@
       "id": "q24",
       "field": "careers.whatAiChanges",
       "required": true,
-      "ask": "Which parts of physicians’, physician assistants’, medical scientists’ and lab technicians’ work do BLS or other official sources say AI may change, and which parts stay hands-on?"
+      "ask": "Which parts of family doctors’, physician assistants’, medical scientists’ and lab technicians’ work do BLS or other official sources say AI may change, and which parts stay hands-on?"
     },
     {
       "id": "q25",
@@ -182,6 +182,8 @@
     }
   ],
   "flags": [
+    "Family doctor is a must-have, so this guide waits until Richard approves the job and it has figures.",
+    "Richard turned down Physician and accepted Family doctor in its place. BLS lists “Physicians, all other” as the most common job for people with a biology degree, and family doctors aren’t in that group. The guide shouldn’t say family doctor is the most common job.",
     "The BLS field-of-degree data covers all biology degrees together, not this major alone. It doesn’t name biomedical sciences separately.",
     "Three of the four jobs need school after college. If Richard turns down Biological technician, the guide would suggest that every path does, so the plan has to be revised.",
     "This guide and Biology share two jobs. Questions 1 and 2 look for what’s different, so the two guides don’t read the same.",

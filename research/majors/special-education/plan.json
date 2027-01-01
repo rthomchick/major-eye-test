@@ -13,11 +13,6 @@
       "why": "The second biggest group. Without it, students could think the major leads only to teaching young children, and it’s the best safeguard that the guide has two jobs."
     },
     {
-      "id": "middle-school-special-education-teacher",
-      "need": "nice-to-have",
-      "why": "BLS counts these teachers separately, and the same license may cover them. Choosing it is my judgment."
-    },
-    {
       "id": "preschool-special-education-teacher",
       "need": "nice-to-have",
       "why": "It shows early help for children before kindergarten, a different kind of day from a school classroom. Choosing it is my judgment."
@@ -200,11 +195,11 @@
     }
   ],
   "flags": [
-    "All four jobs are nearly the same work at different school levels. BLS gives each its own code, but the guide has to show the difference.",
-    "BLS publishes the elementary job only together with kindergarten, so it would show no pay range and no employers. The other three have both.",
+    "All three jobs are nearly the same work at different school levels. BLS gives each its own code, but the guide has to show the difference.",
+    "BLS publishes the elementary job only together with kindergarten, so it would show no pay range and no employers. The other two have both.",
     "BLS expects little or no change in the number of special education teachers by 2035. Question 25 checks whether official sources also report shortages.",
     "I left out Special education teachers, all other, because it’s a catch-all. I left out Teaching assistant because it usually doesn’t need a bachelor’s.",
-    "If Richard turns down High school special education teacher, the guide needs one of the two nice-to-have jobs, and the plan has to be revised.",
+    "Richard turned down Middle school special education teacher as a job, but graduates may still teach that age. The guide shouldn’t suggest the major skips middle school. Question 21 covers which ages a license includes.",
     "The drafter should follow the style guide on how to write about disability, and never describe students as problems or as inspiring just for having one."
   ]
 }

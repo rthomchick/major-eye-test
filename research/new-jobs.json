@@ -1,5 +1,42 @@
 [
   {
+    "id": "family-doctor",
+    "name": "Family doctor",
+    "blsCode": "29-1215",
+    "blsName": "Family Medicine Physicians",
+    "codeSource": "downloads/occupation.xlsx, sheet “Table 1.2”, row 447; definition at https://www.onetonline.org/link/summary/29-1215.00",
+    "majors": [
+      {
+        "id": "biochemistry",
+        "need": "nice-to-have",
+        "why": "It shows the medical school path. BLS lists other physicians, not family doctors, as the most common job for people with a biology degree, biochemistry included (2024), so choosing this one is my judgment."
+      },
+      {
+        "id": "biology",
+        "need": "must-have",
+        "why": "Many biology graduates become doctors, and leaving that path out would hide how much school it takes. BLS lists other physicians, not family doctors, as the most common job for people with a biology degree (2024), so choosing this one is my judgment."
+      },
+      {
+        "id": "neuroscience",
+        "need": "nice-to-have",
+        "why": "It shows the medical school path, next to two research jobs. BLS lists other physicians, not family doctors, as the most common job for people with a biology degree (2024), so choosing this one is my judgment."
+      },
+      {
+        "id": "biomedical-sciences",
+        "need": "must-have",
+        "why": "Many students pick this major to prepare for medical school, so leaving out doctors would mislead them. BLS lists other physicians, not family doctors, as the most common job for people with a biology degree (2024), so choosing this one is my judgment."
+      }
+    ],
+    "mostlySelfEmployed": false,
+    "artOrDesign": false,
+    "unsure": "The fit. BLS lists “Physicians, all other” as the most common job for people with a biology degree, and family doctors aren’t in that group. I couldn’t find how many biology graduates become family doctors. For Neuroscience, students may expect neurologist instead.",
+    "decision": {
+      "answer": "yes",
+      "by": "Richard",
+      "date": "2026-12-31"
+    }
+  },
+  {
     "id": "music-director-or-composer",
     "name": "Music director or composer",
     "blsCode": "27-2041",

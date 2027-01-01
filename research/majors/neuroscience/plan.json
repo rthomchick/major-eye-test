@@ -13,9 +13,9 @@
       "why": "BLS says it usually starts with a bachelor’s degree in biology or a related field, so it shows a path without graduate school. Choosing it for neuroscience is my judgment."
     },
     {
-      "id": "physician",
+      "id": "family-doctor",
       "need": "nice-to-have",
-      "why": "The most common job for people with a biology degree in the same BLS data. Neurologists are counted separately, but this covers more graduates."
+      "why": "It shows the medical school path, next to two research jobs. BLS lists other physicians, not family doctors, as the most common job for people with a biology degree (2024), so choosing this one is my judgment."
     }
   ],
   "questions": [
@@ -47,7 +47,7 @@
       "id": "q5",
       "field": "whatItsLike.atWork.tags",
       "required": true,
-      "ask": "What do people who do brain research do in a normal week, and how do lab technicians’ and physicians’ weeks differ from theirs?"
+      "ask": "What do people who do brain research do in a normal week, and how do lab technicians’ and family doctors’ weeks differ from theirs?"
     },
     {
       "id": "q6",
@@ -77,7 +77,7 @@
       "id": "q10",
       "field": "whoItFits.interestScores",
       "required": true,
-      "ask": "Which daily tasks and interest ratings does O*NET list for medical scientists, biological technicians and physicians, and what do they show about each of the six interest types?"
+      "ask": "Which daily tasks and interest ratings does O*NET list for medical scientists, biological technicians and family doctors, and what do they show about each of the six interest types?"
     },
     {
       "id": "q11",
@@ -143,13 +143,13 @@
       "id": "q21",
       "field": "careers.jobs.line",
       "required": false,
-      "ask": "What does a neuroscience student need for medical school, and how much longer does it take to become a neurologist or psychiatrist?"
+      "ask": "What does a neuroscience student need for medical school, and how does the training for a neurologist or psychiatrist differ from a family doctor’s?"
     },
     {
       "id": "q22",
       "field": "careers.whatAiChanges",
       "required": true,
-      "ask": "Which parts of medical scientists’, lab technicians’ and physicians’ work do BLS or other official sources say AI may change, and which parts stay hands-on?"
+      "ask": "Which parts of medical scientists’, lab technicians’ and family doctors’ work do BLS or other official sources say AI may change, and which parts stay hands-on?"
     },
     {
       "id": "q23",
@@ -165,9 +165,10 @@
     }
   ],
   "flags": [
-    "Medical scientist and physician both need years of school after college. If Richard turns down Biological technician, the guide would suggest that every path does, so the plan has to be revised.",
+    "Medical scientist and family doctor both need years of school after college. Biological technician is the only job here that doesn’t, so the guide shouldn’t lose it.",
     "The BLS field-of-degree data covers all biology degrees together, not this major alone. It doesn’t name neuroscience separately.",
-    "I left out neurologist, though students may expect it, because one physician job can serve several guides. Question 21 covers it in words.",
-    "The official source list has no neuroscience association. The researcher should look for one."
+    "I left out neurologist, though students may expect it more than family doctor, because one doctor job can serve several guides. Question 21 covers it in words.",
+    "The official source list has no neuroscience association. The researcher should look for one.",
+    "Richard turned down Physician and accepted Family doctor in its place. BLS lists “Physicians, all other” as the most common job for people with a biology degree, and family doctors aren’t in that group. The guide shouldn’t say family doctor is the most common job."
   ]
 }

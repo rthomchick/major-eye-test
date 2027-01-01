@@ -18,9 +18,9 @@
       "why": "BLS says it starts with a bachelor’s degree in chemistry or a related field. Choosing it for biochemistry is my judgment."
     },
     {
-      "id": "physician",
+      "id": "family-doctor",
       "need": "nice-to-have",
-      "why": "The most common job for people with a biology degree, biochemistry included, in the BLS field-of-degree data (2024). It needs medical school."
+      "why": "It shows the medical school path. BLS lists other physicians, not family doctors, as the most common job for people with a biology degree, biochemistry included (2024), so choosing this one is my judgment."
     }
   ],
   "questions": [
@@ -167,6 +167,7 @@
     "BLS lists a doctorate as the typical start for biochemists, but says some entry-level jobs are open with a bachelor’s or master’s degree. Question 19 checks this.",
     "Only Biochemist or biophysicist is a must-have. The guide also needs at least one of the other three.",
     "The BLS field-of-degree data covers all biology degrees together, not this major alone. BLS says 60% of people with a biology degree also have an advanced degree, so the guide should be open about graduate school.",
-    "The official source list has no biochemistry association. The researcher should look for one."
+    "The official source list has no biochemistry association. The researcher should look for one.",
+    "Richard turned down Physician and accepted Family doctor in its place. BLS lists “Physicians, all other” as the most common job for people with a biology degree, and family doctors aren’t in that group. The guide shouldn’t say family doctor is the most common job."
   ]
 }

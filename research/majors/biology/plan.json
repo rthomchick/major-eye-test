@@ -3,9 +3,9 @@
   "date": "2026-12-31",
   "jobs": [
     {
-      "id": "physician",
+      "id": "family-doctor",
       "need": "must-have",
-      "why": "The most common job for people with a biology degree in the BLS field-of-degree data (2024). Leaving it out would hide where many biology graduates go and how much school it takes."
+      "why": "Many biology graduates become doctors, and leaving that path out would hide how much school it takes. BLS lists other physicians, not family doctors, as the most common job for people with a biology degree (2024), so choosing this one is my judgment."
     },
     {
       "id": "biological-technician",
@@ -82,7 +82,7 @@
       "id": "q10",
       "field": "whoItFits.interestScores",
       "required": true,
-      "ask": "Which daily tasks and interest ratings does O*NET list for physicians, biological technicians, biology teachers and wildlife biologists, and what do they show about each of the six interest types?"
+      "ask": "Which daily tasks and interest ratings does O*NET list for family doctors, biological technicians, biology teachers and wildlife biologists, and what do they show about each of the six interest types?"
     },
     {
       "id": "q11",
@@ -142,7 +142,7 @@
       "id": "q20",
       "field": "careers.jobs.line",
       "required": false,
-      "ask": "What does a biology student need to get into medical school, including courses, the entrance exam and experience, and how long does the training take?"
+      "ask": "What does a biology student need to get into medical school, including courses, the entrance exam and experience, and how long does the training take, including a residency in family medicine?"
     },
     {
       "id": "q21",
@@ -160,7 +160,7 @@
       "id": "q23",
       "field": "careers.whatAiChanges",
       "required": true,
-      "ask": "Which parts of a physician’s, lab technician’s, teacher’s and wildlife biologist’s work do BLS or other official sources say AI may change, and which parts stay hands-on?"
+      "ask": "Which parts of a family doctor’s, lab technician’s, teacher’s and wildlife biologist’s work do BLS or other official sources say AI may change, and which parts stay hands-on?"
     },
     {
       "id": "q24",
@@ -176,7 +176,8 @@
     }
   ],
   "flags": [
-    "Physician needs medical school and a residency. If Richard turns down all three other jobs, the guide has fewer than two jobs and the plan has to be revised.",
+    "Family doctor needs medical school and a residency. It’s a must-have, so this guide waits until Richard approves the job and it has figures.",
+    "Richard turned down Physician and accepted Family doctor in its place. BLS lists “Physicians, all other” as the most common job for people with a biology degree, and family doctors aren’t in that group. The guide shouldn’t say family doctor is the most common job.",
     "The BLS field-of-degree data covers all biology degrees together, not this major alone. It includes biochemistry, microbiology and physiology degrees.",
     "Registered nurse is also in that BLS list. I left it out because it usually needs a separate nursing degree, and Nursing has its own guide.",
     "I left out the two broad BLS jobs in that list, “Managers, all other” and “Biological scientists, all other”, because students couldn’t tell what the person does."
