@@ -1,6 +1,6 @@
-# Plain employer names: for Richard to approve
+# Plain employer names: approved by Richard
 
-**Status: waiting for approval.** Nothing here is in `data/` yet. “Who hires” will show these names instead of BLS’s.
+**Status: approved by Richard on December 31, 2026.** The employer names are in `data/employer-names.json`, and the degree names are in `data/app-text.json`. “Who hires” shows these names instead of BLS’s.
 
 `npm run figures` sorts every job’s employers into these 62 kinds, so this list covers every BLS job. “Jobs” counts the single jobs that usually need at least a bachelor’s degree and would show the name, out of 285. Descriptions of what a kind covers come from the industry codes, not from BLS’s file.
 
@@ -19,7 +19,7 @@
 | Legal services | Law firms |
 | Photographic services | Photography studios |
 
-# 2. Names I’m less sure of
+# 2. Names that needed a closer look
 
 | BLS name | Suggested name | What it covers |
 |---|---|---|
@@ -108,7 +108,7 @@
 
 # 4. Degree names
 
-App text has a plain name only for “Bachelor’s degree”. These are BLS’s other seven. A job that needs one waits until its name is approved.
+App text already had a plain name for “Bachelor’s degree”. These are BLS’s other seven.
 
 | BLS name | Suggested name |
 |---|---|
