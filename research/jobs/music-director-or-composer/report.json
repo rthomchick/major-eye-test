@@ -1,0 +1,122 @@
+{
+  "id": "music-director-or-composer",
+  "version": "5c056dec79f8",
+  "rounds": [
+    {
+      "round": 1,
+      "date": "2027-01-01",
+      "results": [
+        {
+          "where": "description a",
+          "claim": "Directors rehearse choirs and orchestras.",
+          "source": "bls-music-directors-and-composers",
+          "result": "supported",
+          "why": "The page-reading tool quoted the BLS duty as saved: 'Direct rehearsals to prepare for performances and recordings'. It's in the list for music directors. Description b names the groups.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "description b",
+          "claim": "Directors lead choirs and orchestras.",
+          "source": "bls-music-directors-and-composers",
+          "result": "supported",
+          "why": "The page-reading tool quoted the BLS sentence as saved: 'Music directors lead orchestras, choirs, and other musical groups.'",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "description c",
+          "claim": "Composers write music.",
+          "source": "bls-music-directors-and-composers",
+          "result": "supported",
+          "why": "The page-reading tool quoted the BLS sentence as saved. A photo caption on the page has nearly the same sentence with 'original music', so a person comparing the words should use the one in the main text.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "description d",
+          "claim": "Evening shows are common.",
+          "source": "bls-music-directors-and-composers",
+          "result": "supported",
+          "why": "The page-reading tool quoted both halves of the BLS sentence as saved. 'Common' fits 'often'. BLS says evenings and weekends, and the text names only evenings. That's true but not the full schedule, and the drafter's note tells the reviewer.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "description e",
+          "claim": "Part-time work is common.",
+          "source": "bls-music-directors-and-composers",
+          "result": "supported",
+          "why": "The page-reading tool quoted the BLS sentence as saved. It covers both music directors and composers.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "howToStart a",
+          "claim": "Most of these jobs require related work experience.",
+          "source": "bls-music-directors-and-composers",
+          "result": "supported",
+          "why": "The page-reading tool quoted the BLS sentence as saved: 'Most positions require related work experience.' It covers both directors and composers.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "howToStart b",
+          "claim": "Some employers may prefer a master’s.",
+          "source": "bls-music-directors-and-composers",
+          "result": "supported",
+          "why": "The page-reading tool quoted both halves of the BLS sentence as saved. BLS says 'for some positions, employers may prefer', and the text keeps both 'some' and 'may'.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "howToStart",
+          "claim": "The whole line, shown after a typical starting degree of bachelor’s.",
+          "source": "bls-music-directors-and-composers",
+          "result": "writing-problem",
+          "why": "The line leaves out that some people may not need a degree. BLS says 'Some workers may not need formal education', right before the sentence used for howToStart a, and that writing popular music has no specific education requirement. Both are in the evidence (f20, f24). This field is for what the typical degree misses, and the style guide says to include other options a source gives. As written, a student sees only a bachelor's, experience and maybe a master's, which looks stricter than BLS is. Add f20, and drop the master's sentence if there isn't room for all three. Keep BLS's 'some' and 'may'.",
+          "sendTo": "drafter"
+        },
+        {
+          "where": "license a",
+          "claim": "Music directors in public schools may need a teaching license.",
+          "source": "bls-music-directors-and-composers",
+          "result": "supported",
+          "why": "The page-reading tool quoted the BLS sentence as saved. The text keeps 'may' and the limit to public schools.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "license b",
+          "claim": "Its rules vary by state.",
+          "source": "bls-high-school-teachers",
+          "result": "supported",
+          "why": "The page-reading tool quoted the BLS sentence as saved. 'Its' points to the teaching license, which is what the source covers. The page is about high school teachers, so it proves this for high schools and not for every grade.",
+          "sendTo": "nobody"
+        }
+      ]
+    },
+    {
+      "round": 2,
+      "date": "2027-01-01",
+      "results": [
+        {
+          "where": "howToStart a",
+          "claim": "Some workers may not need a degree.",
+          "source": "bls-music-directors-and-composers",
+          "result": "supported",
+          "why": "New line. The page-reading tool quoted the BLS sentence as saved: 'Some workers may not need formal education, while others may benefit from having a graduate degree.' The text keeps 'some' and 'may'. BLS says 'formal education' and the text says 'a degree', which is narrower and still true. The sentence before it says that at least a bachelor’s is typical, which the page shows as the starting degree.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "howToStart b",
+          "claim": "Most of these jobs require related work experience.",
+          "source": "bls-music-directors-and-composers",
+          "result": "supported",
+          "why": "Same sentence as round 1, now marked b. The page-reading tool quoted the BLS sentence as saved: 'Most positions require related work experience.'",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "howToStart",
+          "claim": "The whole line, shown after a typical starting degree of bachelor’s.",
+          "source": "bls-music-directors-and-composers",
+          "result": "supported",
+          "why": "The round 1 problem is fixed. The line now says that some workers may not need a degree. The sentence about a master’s was dropped for space, as round 1 allowed, and the notes tell the reviewer.",
+          "sendTo": "nobody"
+        }
+      ]
+    }
+  ]
+}

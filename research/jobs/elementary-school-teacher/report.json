@@ -1,0 +1,114 @@
+{
+  "id": "elementary-school-teacher",
+  "version": "795f6b0c21b6",
+  "rounds": [
+    {
+      "round": 1,
+      "date": "2027-01-01",
+      "results": [
+        {
+          "where": "description a",
+          "claim": "Teaches children",
+          "source": "onet-elementary-school-teachers",
+          "result": "supported",
+          "why": "Read in the page's own text, and the passage matches word for word. It's the first task on O*NET's list for elementary school teachers.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "description b",
+          "claim": "sets rules",
+          "source": "onet-elementary-school-teachers",
+          "result": "supported",
+          "why": "Read in the page's own text, and the passage matches word for word. Teachers 'establish and enforce rules for behavior'. BLS lists the same duty.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "description c",
+          "claim": "talks to parents.",
+          "source": "bls-kindergarten-and-elementary-school-teachers",
+          "result": "supported",
+          "why": "The page-reading tool quoted the BLS duty as saved: 'Communicate with parents or guardian about their child's progress'. O*NET also lists meeting with parents and guardians.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "description d",
+          "claim": "Often plans and grades on evenings and weekends.",
+          "source": "bls-kindergarten-and-elementary-school-teachers",
+          "result": "supported",
+          "why": "The page-reading tool quoted the BLS sentence as saved. It says 'often', and covers both grading papers and preparing lessons. The sentences around it add no limit.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "description e",
+          "claim": "It can be stressful.",
+          "source": "bls-kindergarten-and-elementary-school-teachers",
+          "result": "supported",
+          "why": "The page-reading tool quoted the BLS sentence as saved: 'However, teaching may be stressful.' The sentence before it says the work can also be rewarding, which doesn't change this claim. The next one gives large classes and missing tools in some schools.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "howToStart a",
+          "claim": "Majors outside education need teacher training.",
+          "source": "bls-kindergarten-and-elementary-school-teachers",
+          "result": "writing-problem",
+          "why": "The passage is quoted correctly, but the line drops its condition and changes who it covers. BLS says people with a bachelor's degree in 'another subject', meaning other than elementary education, must complete a teacher education program 'to obtain certification to teach'. The line says they need it outright, though the License line says private schools usually don't require a license. 'Outside education' also suggests that any education major is enough, which BLS doesn't say. Say that people with a degree in another subject must complete a teacher education program to get certified.",
+          "sendTo": "drafter"
+        },
+        {
+          "where": "howToStart b",
+          "claim": "Some states later require a master's.",
+          "source": "bls-kindergarten-and-elementary-school-teachers",
+          "result": "supported",
+          "why": "The page-reading tool quoted the BLS sentence as saved. It says 'some states', and 'later' matches 'after receiving their teaching certification and obtaining a job'.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "license a",
+          "claim": "Required in public schools",
+          "source": "bls-kindergarten-and-elementary-school-teachers",
+          "result": "supported",
+          "why": "The page-reading tool quoted the BLS sentence as saved. It says 'All states require teachers in public schools to be licensed or certified'.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "license b",
+          "claim": "but usually not in private ones.",
+          "source": "bls-kindergarten-and-elementary-school-teachers",
+          "result": "supported",
+          "why": "The page-reading tool quoted the BLS sentence as saved. 'Usually not' matches 'typically do not need a license'. The two state exceptions in the evidence, Pennsylvania and North Dakota, were opened and are real, and 'usually' leaves room for them.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "license c",
+          "claim": "Rules vary by state.",
+          "source": "bls-kindergarten-and-elementary-school-teachers",
+          "result": "supported",
+          "why": "The page-reading tool quoted the BLS sentence as saved: 'Requirements for certification or licensure vary by state'.",
+          "sendTo": "nobody"
+        }
+      ]
+    },
+    {
+      "round": 2,
+      "date": "2027-01-01",
+      "results": [
+        {
+          "where": "howToStart a",
+          "claim": "If your degree isn’t in elementary education, you need teacher training to get licensed.",
+          "source": "bls-kindergarten-and-elementary-school-teachers",
+          "result": "supported",
+          "why": "This fixes the problem from round 1. The line now names the right group, people whose degree isn't in elementary education, and keeps the condition 'to obtain certification to teach'. The page-reading tool gave both BLS sentences as saved and confirmed that they sit side by side. It didn't show the page's own text, so a person should still compare them. BLS also describes alternative routes, where some programs let people start teaching under supervision first. Those programs 'cover teaching methods and child development', and full certification comes after them, so the line holds there too.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "howToStart (left out)",
+          "claim": "Some states later require a master’s.",
+          "source": "bls-kindergarten-and-elementary-school-teachers",
+          "result": "writing-problem",
+          "why": "Round 1 found this sentence supported, and the fix removed it to make room. It's a hard fact in the evidence (f25), and it costs students time and money. BLS says it twice: 'Some states require teachers to earn a master's degree after receiving their teaching certification and obtaining a job.' The content models give a master's degree as an example of what this field is for, and the high school teacher job still says it. The notes already explain the cut: it isn't needed to start, and the guides should say it. Put it back in a shorter line, or let the reviewer decide whether the guides are enough.",
+          "sendTo": "drafter"
+        }
+      ]
+    }
+  ]
+}

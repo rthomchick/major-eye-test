@@ -1,0 +1,314 @@
+{
+  "id": "music-director-or-composer",
+  "date": "2027-01-01",
+  "facts": [
+    {
+      "id": "f1",
+      "question": "description",
+      "field": "description",
+      "fact": "Music directors, also called conductors, lead orchestras and other groups when they perform and record.",
+      "source": "bls-music-directors-and-composers",
+      "passage": "Music directors, also called conductors, lead orchestras and other musical groups during performances and recording sessions.",
+      "exactText": false,
+      "covers": "Music directors, whole U.S. Page last changed August 27, 2026."
+    },
+    {
+      "id": "f2",
+      "question": "description",
+      "field": "description",
+      "fact": "Composers write and arrange music in many styles.",
+      "source": "bls-music-directors-and-composers",
+      "passage": "Composers write and arrange music in a variety of musical styles.",
+      "exactText": false,
+      "covers": "Composers, whole U.S. Page last changed August 27, 2026."
+    },
+    {
+      "id": "f3",
+      "question": "description",
+      "field": "description",
+      "fact": "Music directors lead orchestras, choirs and other groups.",
+      "source": "bls-music-directors-and-composers",
+      "passage": "Music directors lead orchestras, choirs, and other musical groups.",
+      "exactText": false,
+      "covers": "Music directors, whole U.S. Page last changed August 27, 2026."
+    },
+    {
+      "id": "f4",
+      "question": "description",
+      "field": "description",
+      "fact": "The groups can include church choirs, youth orchestras, and high school or college bands, choirs and orchestras.",
+      "source": "bls-music-directors-and-composers",
+      "passage": "Music directors may work with a variety of musical groups, including church choirs, youth orchestras, and high school or college bands, choirs, or orchestras.",
+      "exactText": false,
+      "covers": "Music directors, whole U.S. Page last changed August 27, 2026."
+    },
+    {
+      "id": "f5",
+      "question": "description",
+      "field": "description",
+      "fact": "Music directors choose the music a group performs.",
+      "source": "bls-music-directors-and-composers",
+      "passage": "Select musical arrangements and compositions to be performed for live audiences or recordings",
+      "exactText": false,
+      "covers": "Music directors, whole U.S. An item in the list of what they typically do. Page last changed August 27, 2026."
+    },
+    {
+      "id": "f6",
+      "question": "description",
+      "field": "description",
+      "fact": "Music directors run rehearsals.",
+      "source": "bls-music-directors-and-composers",
+      "passage": "Direct rehearsals to prepare for performances and recordings",
+      "exactText": false,
+      "covers": "Music directors, whole U.S. An item in the list of what they typically do. Page last changed August 27, 2026."
+    },
+    {
+      "id": "f7",
+      "question": "description",
+      "field": "description",
+      "fact": "Composers write original music for orchestras, bands and other groups.",
+      "source": "bls-music-directors-and-composers",
+      "passage": "Write original music that orchestras, bands, and other musical groups perform",
+      "exactText": false,
+      "covers": "Composers, whole U.S. An item in the list of what they typically do. Page last changed August 27, 2026."
+    },
+    {
+      "id": "f8",
+      "question": "description",
+      "field": "description",
+      "fact": "They lead groups in rehearsals and performances to get the sound they want.",
+      "source": "onet-music-directors-and-composers",
+      "passage": "Direct groups at rehearsals and live or recorded performances to achieve desired effects such as tonal and harmonic balance dynamics, rhythm, and tempo.",
+      "exactText": true,
+      "covers": "Music directors and composers, whole U.S. O*NET lists tasks for the whole job, so not everyone does each one."
+    },
+    {
+      "id": "f9",
+      "question": "description",
+      "field": "description",
+      "fact": "They study written music closely to learn it and decide how it should sound.",
+      "source": "onet-music-directors-and-composers",
+      "passage": "Study scores to learn the music in detail, and to develop interpretations.",
+      "exactText": true,
+      "covers": "Music directors and composers, whole U.S. O*NET lists tasks for the whole job, so not everyone does each one."
+    },
+    {
+      "id": "f10",
+      "question": "description",
+      "field": "description",
+      "fact": "They hold auditions and choose performers.",
+      "source": "onet-music-directors-and-composers",
+      "passage": "Audition and select performers for musical presentations.",
+      "exactText": true,
+      "covers": "Music directors and composers, whole U.S. O*NET lists tasks for the whole job, so not everyone does each one."
+    },
+    {
+      "id": "f11",
+      "question": "description",
+      "field": "description",
+      "fact": "They write music for orchestras, bands, choirs, or single players or singers.",
+      "source": "onet-music-directors-and-composers",
+      "passage": "Write musical scores for orchestras, bands, choral groups, or individual instrumentalists or vocalists, using knowledge of music theory and of instrumental and vocal capabilities.",
+      "exactText": true,
+      "covers": "Music directors and composers, whole U.S. O*NET lists tasks for the whole job, so not everyone does each one."
+    },
+    {
+      "id": "f12",
+      "question": "description",
+      "field": "description",
+      "fact": "They also do office work, such as applying for grants, planning budgets and making programs.",
+      "source": "onet-music-directors-and-composers",
+      "passage": "Perform administrative tasks such as applying for grants, developing budgets, negotiating contracts, and designing and printing programs and other promotional materials.",
+      "exactText": true,
+      "covers": "Music directors and composers, whole U.S. O*NET lists tasks for the whole job, so not everyone does each one."
+    },
+    {
+      "id": "f13",
+      "question": "description",
+      "field": "description",
+      "fact": "Performances are often in the evenings and on weekends.",
+      "source": "bls-music-directors-and-composers",
+      "passage": "Rehearsals and recording sessions may be held during standard business hours, but performances often take place in the evenings and on weekends.",
+      "exactText": false,
+      "covers": "Music directors and composers, whole U.S. Page last changed August 27, 2026."
+    },
+    {
+      "id": "f14",
+      "question": "description",
+      "field": "description",
+      "fact": "Part-time work is common, and schedules may vary.",
+      "source": "bls-music-directors-and-composers",
+      "passage": "Part-time work is common for music directors and composers, and work schedules may vary.",
+      "exactText": false,
+      "covers": "Music directors and composers, whole U.S. Page last changed August 27, 2026."
+    },
+    {
+      "id": "f15",
+      "question": "description",
+      "field": "description",
+      "fact": "Some workdays are long, such as before a performance.",
+      "source": "bls-music-directors-and-composers",
+      "passage": "Long workdays are sometimes required, such as when preparing for performances.",
+      "exactText": false,
+      "covers": "Music directors and composers, whole U.S. Sometimes, not always. Page last changed August 27, 2026."
+    },
+    {
+      "id": "f16",
+      "question": "description",
+      "field": "description",
+      "fact": "Orchestras, opera companies and other music groups can have trouble getting money.",
+      "source": "bls-music-directors-and-composers",
+      "passage": "However, orchestras, opera companies, and other musical groups can have difficulty getting funds.",
+      "exactText": false,
+      "covers": "Music groups that hire for this job, whole U.S. From the job outlook section. Page last changed August 27, 2026."
+    },
+    {
+      "id": "f17",
+      "question": "description",
+      "field": "description",
+      "fact": "School money problems may limit growth for music directors in schools, and music programs may be cut.",
+      "source": "bls-music-directors-and-composers",
+      "passage": "In addition, growth may be limited for music directors in schools due to struggles with school funding, and music programs may be cut.",
+      "exactText": false,
+      "covers": "Music directors in schools, whole U.S. From the job outlook section. “May”, not “will”. Page last changed August 27, 2026."
+    },
+    {
+      "id": "f18",
+      "question": "description",
+      "field": "description",
+      "fact": "Some people in this job also teach music in schools.",
+      "source": "bls-music-directors-and-composers",
+      "passage": "Others teach music in elementary, middle, or high schools.",
+      "exactText": false,
+      "covers": "Some music directors and composers, whole U.S. “Others” follows a sentence about those who give private lessons. Page last changed August 27, 2026."
+    },
+    {
+      "id": "f19",
+      "question": "howToStart",
+      "field": "howToStart",
+      "fact": "They typically need at least a bachelor’s degree, but it varies.",
+      "source": "bls-music-directors-and-composers",
+      "passage": "Music directors and composers typically need at least a bachelor’s degree, although education requirements vary.",
+      "exactText": false,
+      "covers": "Music directors and composers, whole U.S. Page last changed August 27, 2026."
+    },
+    {
+      "id": "f20",
+      "question": "howToStart",
+      "field": "howToStart",
+      "fact": "Some people may not need a degree, and others may be helped by a graduate degree.",
+      "source": "bls-music-directors-and-composers",
+      "passage": "Some workers may not need formal education, while others may benefit from having a graduate degree.",
+      "exactText": false,
+      "covers": "Music directors and composers, whole U.S. Page last changed August 27, 2026."
+    },
+    {
+      "id": "f21",
+      "question": "howToStart",
+      "field": "howToStart",
+      "fact": "Most of these jobs ask for related work experience.",
+      "source": "bls-music-directors-and-composers",
+      "passage": "Most positions require related work experience.",
+      "exactText": false,
+      "covers": "Music directors and composers, whole U.S. The page’s quick facts box gives the amount. Page last changed August 27, 2026.",
+      "figureLeftOut": "Less than 5 years"
+    },
+    {
+      "id": "f22",
+      "question": "howToStart",
+      "field": "howToStart",
+      "fact": "They may play or sing in a group, choir or orchestra before they lead one.",
+      "source": "bls-music-directors-and-composers",
+      "passage": "Music directors and composers may work as musicians and singers in a group, a choir, or an orchestra before they take on a leadership role.",
+      "exactText": false,
+      "covers": "Music directors and composers, whole U.S. Page last changed August 27, 2026."
+    },
+    {
+      "id": "f23",
+      "question": "howToStart",
+      "field": "howToStart",
+      "fact": "For some jobs, employers may prefer a master’s degree in a field such as music theory, composition or conducting.",
+      "source": "bls-music-directors-and-composers",
+      "passage": "For some positions, employers may prefer to hire candidates who have a master’s degree in a field such as music theory, music composition, or conducting.",
+      "exactText": false,
+      "covers": "Music directors and composers, whole U.S. Some positions only. Page last changed August 27, 2026."
+    },
+    {
+      "id": "f24",
+      "question": "howToStart",
+      "field": "howToStart",
+      "fact": "Writing popular music has no set education requirement.",
+      "source": "bls-music-directors-and-composers",
+      "passage": "There are no specific educational requirements for those interested in writing popular music, but completing a degree program may help prospective workers to hone their skills.",
+      "exactText": false,
+      "covers": "People who write popular music only, whole U.S. Page last changed August 27, 2026."
+    },
+    {
+      "id": "f25",
+      "question": "howToStart",
+      "field": "howToStart",
+      "fact": "When O*NET asked what a new hire needs, a master’s degree was the most common answer, followed by a bachelor’s and then a doctorate.",
+      "source": "onet-music-directors-and-composers",
+      "passage": "How much education does a new hire need to perform a job in this occupation? Respondents said: 28% responded: Master’s degree required / 24% responded: Bachelor’s degree required / 21% responded: Doctoral degree required",
+      "exactText": true,
+      "covers": "New hires in this job, whole U.S., from O*NET’s survey. The page shows only the top three answers. The slashes separate items in its list.",
+      "figureLeftOut": "28% master’s, 24% bachelor’s, 21% doctoral"
+    },
+    {
+      "id": "f26",
+      "question": "license",
+      "field": "license",
+      "fact": "Music directors who work in public schools may need a teaching license or certificate.",
+      "source": "bls-music-directors-and-composers",
+      "passage": "Music directors who work in public schools may need a teaching license or certification.",
+      "exactText": false,
+      "covers": "Music directors in public schools only, whole U.S. The page mentions no other license. Page last changed August 27, 2026."
+    },
+    {
+      "id": "f27",
+      "question": "license",
+      "field": "license",
+      "fact": "Every state requires public school teachers to be licensed for the grade level they teach.",
+      "source": "bls-high-school-teachers",
+      "passage": "All states require teachers in public schools to be licensed or certified in the specific grade level they will teach.",
+      "exactText": false,
+      "covers": "Public school teachers, every state. It covers a music director only if the job is a teaching job. Page last changed August 27, 2026."
+    },
+    {
+      "id": "f28",
+      "question": "license",
+      "field": "license",
+      "fact": "The rules for getting a teaching license vary by state.",
+      "source": "bls-high-school-teachers",
+      "passage": "Requirements for certification or licensure vary by state but generally involve the following:",
+      "exactText": false,
+      "covers": "Teaching licenses for public schools, whole U.S. Not about any other license for music directors or composers. Page last changed August 27, 2026."
+    }
+  ],
+  "gaps": [
+    {
+      "question": "license",
+      "field": "license",
+      "required": false,
+      "tried": [
+        "BLS page for this job",
+        "O*NET page for this job",
+        "careeronestop.org license finder (error 403)",
+        "BLS Occupational Requirements Survey page for arts and media jobs"
+      ],
+      "needs": "A source that says outright that music directors outside public schools, and composers, don’t need a license. The license field itself is covered by f26 to f28."
+    }
+  ],
+  "flags": [
+    "For Richard: this job was approved as mostly self-employed, but BLS doesn’t show that. In downloads/matrix.xlsx and downloads/occupation.xlsx, 24.7% of people in this job were self-employed in 2025, and the BLS page lists 25%. The largest group of employers, with 58%, is religious, grantmaking, civic, professional and similar organizations. The setting adds “Pay covers employees only”, which is true, and docs/spec.md asks for it where self-employment is common, naming music. So the note may still be right, but “mostly” isn’t. Please confirm the setting.",
+    "This job has no plan, so “question” holds the field’s name.",
+    "No source says that a license usually isn’t needed. BLS only names teaching licenses for public schools, and says “may”. Don’t write “not required” or “usually not needed” as a sourced fact. Safe meaning: music directors in public schools may need a teaching license, and the rules for that license vary by state (f26, f28).",
+    "The job joins two kinds of work. Leading groups is for music directors (f1, f3 to f6), and writing music is for composers (f2, f7). The text shouldn’t suggest that everyone does both.",
+    "BLS and O*NET differ on education. BLS says at least a bachelor’s is typical (f19). In O*NET’s survey, a master’s was the most common answer (f25). BLS describes what’s typical, and O*NET asked what a new hire needs. Neither says that a master’s is always required.",
+    "f13 to f17 are the hard parts of the job. They’re there so that the description isn’t only good news, if they fit.",
+    "f18 and f26 matter for Music Education, but the job’s text has to be true for Music Performance too. Anything true for one major only belongs in that guide’s own line.",
+    "bls.gov refused a plain download (error 403). Its page opened in the page-reading tool, which gives only short quotes. Every BLS passage came back the same in at least two readings, apart from straight or curly apostrophes and the joins below. None was seen in the page’s own text, so all are “exactText”: false. A person should compare them with the page.",
+    "f4, f13, f22, f23 and f24 came back as two halves of one sentence both times, and were joined here. In f23, the comma after “music theory” was in one reading and missing in the other.",
+    "The high school teacher researcher already saved the source record for f27 and f28. It wasn’t changed."
+  ]
+}

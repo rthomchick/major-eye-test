@@ -1,0 +1,383 @@
+{
+  "id": "elementary-school-teacher",
+  "date": "2027-01-01",
+  "facts": [
+    {
+      "id": "f1",
+      "question": "description",
+      "field": "description",
+      "fact": "They plan lessons in subjects such as reading, science and math.",
+      "source": "bls-kindergarten-and-elementary-school-teachers",
+      "passage": "Create lesson plans to teach students subjects, such as reading, science, and math",
+      "exactText": false,
+      "covers": "Kindergarten and elementary school teachers together, whole U.S. Page last changed August 27, 2026."
+    },
+    {
+      "id": "f2",
+      "question": "description",
+      "field": "description",
+      "fact": "They teach a whole class or smaller groups.",
+      "source": "bls-kindergarten-and-elementary-school-teachers",
+      "passage": "Instruct an entire class or smaller groups of students",
+      "exactText": false,
+      "covers": "Kindergarten and elementary school teachers together, whole U.S. Page last changed August 27, 2026."
+    },
+    {
+      "id": "f3",
+      "question": "description",
+      "field": "description",
+      "fact": "They usually teach several subjects through the day.",
+      "source": "bls-kindergarten-and-elementary-school-teachers",
+      "passage": "Kindergarten and elementary school teachers typically instruct students in several subjects throughout the day.",
+      "exactText": false,
+      "covers": "Kindergarten and elementary school teachers together, whole U.S. Page last changed August 27, 2026. It says “typically”. See f4 for teachers who specialize."
+    },
+    {
+      "id": "f4",
+      "question": "description",
+      "field": "description",
+      "fact": "Some teach one special subject, such as art, music or physical education.",
+      "source": "bls-kindergarten-and-elementary-school-teachers",
+      "passage": "There are kindergarten and elementary school teachers who specialize in subjects such as art, music, or physical education.",
+      "exactText": false,
+      "covers": "Kindergarten and elementary school teachers together, whole U.S. Page last changed August 27, 2026. Only some teachers. The page doesn’t say how many."
+    },
+    {
+      "id": "f5",
+      "question": "description",
+      "field": "description",
+      "fact": "They watch students to see what each one does well and where each one struggles.",
+      "source": "bls-kindergarten-and-elementary-school-teachers",
+      "passage": "Observe students to evaluate their abilities, strengths, and weaknesses",
+      "exactText": false,
+      "covers": "Kindergarten and elementary school teachers together, whole U.S. Page last changed August 27, 2026."
+    },
+    {
+      "id": "f6",
+      "question": "description",
+      "field": "description",
+      "fact": "They set classroom rules and teach children how to behave.",
+      "source": "bls-kindergarten-and-elementary-school-teachers",
+      "passage": "Develop and enforce classroom rules to teach children proper behavior",
+      "exactText": false,
+      "covers": "Kindergarten and elementary school teachers together, whole U.S. Page last changed August 27, 2026."
+    },
+    {
+      "id": "f7",
+      "question": "description",
+      "field": "description",
+      "fact": "They grade students’ work.",
+      "source": "bls-kindergarten-and-elementary-school-teachers",
+      "passage": "Grade students’ assignments",
+      "exactText": false,
+      "covers": "Kindergarten and elementary school teachers together, whole U.S. Page last changed August 27, 2026."
+    },
+    {
+      "id": "f8",
+      "question": "description",
+      "field": "description",
+      "fact": "They talk with parents or guardians about how each child is doing.",
+      "source": "bls-kindergarten-and-elementary-school-teachers",
+      "passage": "Communicate with parents or guardian about their child’s progress",
+      "exactText": false,
+      "covers": "Kindergarten and elementary school teachers together, whole U.S. Page last changed August 27, 2026."
+    },
+    {
+      "id": "f9",
+      "question": "description",
+      "field": "description",
+      "fact": "They watch over children outside class too, such as at lunch or recess.",
+      "source": "bls-kindergarten-and-elementary-school-teachers",
+      "passage": "Supervise children outside of the classroom—for example, during lunchtime or recess",
+      "exactText": false,
+      "covers": "Kindergarten and elementary school teachers together, whole U.S. Page last changed August 27, 2026."
+    },
+    {
+      "id": "f10",
+      "question": "description",
+      "field": "description",
+      "fact": "They teach students one at a time and in groups, by explaining, discussing and showing.",
+      "source": "onet-elementary-school-teachers",
+      "passage": "Instruct students individually and in groups, using teaching methods such as lectures, discussions, and demonstrations.",
+      "exactText": true,
+      "covers": "Elementary school teachers, except special education, whole U.S., all subjects. O*NET record updated 2026. First in O*NET’s task list."
+    },
+    {
+      "id": "f11",
+      "question": "description",
+      "field": "description",
+      "fact": "They set rules for behavior and keep order.",
+      "source": "onet-elementary-school-teachers",
+      "passage": "Establish and enforce rules for behavior and procedures for maintaining order among the students.",
+      "exactText": true,
+      "covers": "Elementary school teachers, except special education, whole U.S., all subjects. O*NET record updated 2026. Second in O*NET’s task list."
+    },
+    {
+      "id": "f12",
+      "question": "description",
+      "field": "description",
+      "fact": "They read books aloud to the class or to small groups.",
+      "source": "onet-elementary-school-teachers",
+      "passage": "Read books to entire classes or small groups.",
+      "exactText": true,
+      "covers": "Elementary school teachers, except special education, whole U.S., all subjects. O*NET record updated 2026."
+    },
+    {
+      "id": "f13",
+      "question": "description",
+      "field": "description",
+      "fact": "They meet with parents and guardians about children’s progress.",
+      "source": "onet-elementary-school-teachers",
+      "passage": "Meet with parents and guardians to discuss their children's progress and to determine priorities for their children and their resource needs.",
+      "exactText": true,
+      "covers": "Elementary school teachers, except special education, whole U.S., all subjects. O*NET record updated 2026."
+    },
+    {
+      "id": "f14",
+      "question": "description",
+      "field": "description",
+      "fact": "They often grade papers and prepare lessons in the evenings and on weekends.",
+      "source": "bls-kindergarten-and-elementary-school-teachers",
+      "passage": "They often spend time in the evenings and on weekends grading papers and preparing lessons.",
+      "exactText": false,
+      "covers": "Kindergarten and elementary school teachers together, whole U.S. Page last changed August 27, 2026. It says “often”."
+    },
+    {
+      "id": "f15",
+      "question": "description",
+      "field": "description",
+      "fact": "The job can be stressful.",
+      "source": "bls-kindergarten-and-elementary-school-teachers",
+      "passage": "However, teaching may be stressful.",
+      "exactText": false,
+      "covers": "Kindergarten and elementary school teachers together, whole U.S. Page last changed August 27, 2026. It says “may”. The same part of the page says that watching students learn can be rewarding."
+    },
+    {
+      "id": "f16",
+      "question": "description",
+      "field": "description",
+      "fact": "Some schools have large classes, and lack computers and up-to-date textbooks.",
+      "source": "bls-kindergarten-and-elementary-school-teachers",
+      "passage": "Some schools have large classes and lack important teaching tools, such as computers and up-to-date textbooks.",
+      "exactText": false,
+      "covers": "Kindergarten and elementary school teachers together, whole U.S. Page last changed August 27, 2026. Some schools only."
+    },
+    {
+      "id": "f17",
+      "question": "description",
+      "field": "description",
+      "fact": "Nearly everyone asked said that they work more than 40 hours in a typical week.",
+      "source": "onet-elementary-school-teachers",
+      "passage": "Duration of Typical Work Week — 97% responded “More than 40 hours.”",
+      "exactText": true,
+      "covers": "Elementary school teachers, except special education, whole U.S., all subjects. O*NET record updated 2026. People who answered O*NET’s survey about this job. The page doesn’t say here who answered.",
+      "figureLeftOut": "97% said more than 40 hours a week"
+    },
+    {
+      "id": "f18",
+      "question": "description",
+      "field": "description",
+      "fact": "About half of those asked said that they stand all or almost all of the time.",
+      "source": "onet-elementary-school-teachers",
+      "passage": "Spend Time Standing — 54% responded “Continually or almost continually.”",
+      "exactText": true,
+      "covers": "Elementary school teachers, except special education, whole U.S., all subjects. O*NET record updated 2026. People who answered O*NET’s survey about this job. The page doesn’t say here who answered.",
+      "figureLeftOut": "54% said continually or almost continually"
+    },
+    {
+      "id": "f19",
+      "question": "description",
+      "field": "description",
+      "fact": "Elementary school usually runs from first grade through fifth or sixth grade.",
+      "source": "bls-kindergarten-and-elementary-school-teachers",
+      "passage": "Elementary school typically goes from first through fifth or sixth grades.",
+      "exactText": false,
+      "covers": "Kindergarten and elementary school teachers together, whole U.S. Page last changed August 27, 2026. It says “typically”. The next sentence says that some elementary schools go through eighth grade."
+    },
+    {
+      "id": "f20",
+      "question": "howToStart",
+      "field": "howToStart",
+      "fact": "Public school teachers usually need a bachelor’s degree in elementary education.",
+      "source": "bls-kindergarten-and-elementary-school-teachers",
+      "passage": "Public kindergarten and elementary school teachers typically need a bachelor’s degree in elementary education.",
+      "exactText": false,
+      "covers": "Kindergarten and elementary school teachers together, whole U.S. Page last changed August 27, 2026. Public schools only. It says “typically”. See f22 for people with another major."
+    },
+    {
+      "id": "f21",
+      "question": "howToStart",
+      "field": "howToStart",
+      "fact": "Private schools usually want the same degree.",
+      "source": "bls-kindergarten-and-elementary-school-teachers",
+      "passage": "Private schools typically have the same requirement.",
+      "exactText": false,
+      "covers": "Kindergarten and elementary school teachers together, whole U.S. Page last changed August 27, 2026. Private schools only. It says “typically”. It refers to the bachelor’s degree in elementary education in f20."
+    },
+    {
+      "id": "f22",
+      "question": "howToStart",
+      "field": "howToStart",
+      "fact": "People with a bachelor’s degree in another subject can still become elementary teachers, if they complete a teacher education program.",
+      "source": "bls-kindergarten-and-elementary-school-teachers",
+      "passage": "Those with a bachelor’s degree in another subject can still become elementary education teachers. They must complete a teacher education program to obtain certification to teach.",
+      "exactText": false,
+      "covers": "Kindergarten and elementary school teachers together, whole U.S. Page last changed August 27, 2026. People whose bachelor’s degree is in another subject. Certification is for public schools, and the page says that requirements vary by state."
+    },
+    {
+      "id": "f23",
+      "question": "howToStart",
+      "field": "howToStart",
+      "fact": "People who already have a bachelor’s degree but didn’t take the education courses can use another route to a license. Every state has one.",
+      "source": "bls-kindergarten-and-elementary-school-teachers",
+      "passage": "All states offer an alternative route to certification or licensure for people who already have a bachelor’s degree but lack the education courses required for certification.",
+      "exactText": false,
+      "covers": "Kindergarten and elementary school teachers together, whole U.S. Page last changed August 27, 2026. People who already have a bachelor’s degree, every state. The routes themselves differ."
+    },
+    {
+      "id": "f24",
+      "question": "howToStart",
+      "field": "howToStart",
+      "fact": "In some states, public schools also make these teachers major in a subject such as math.",
+      "source": "bls-kindergarten-and-elementary-school-teachers",
+      "passage": "In some states, public schools also require these teachers to major in a content area, such as mathematics.",
+      "exactText": false,
+      "covers": "Kindergarten and elementary school teachers together, whole U.S. Page last changed August 27, 2026. Public schools in some states only. The page doesn’t name them."
+    },
+    {
+      "id": "f25",
+      "question": "howToStart",
+      "field": "howToStart",
+      "fact": "Some states make teachers earn a master’s degree after they’re licensed and hired.",
+      "source": "bls-kindergarten-and-elementary-school-teachers",
+      "passage": "Some states require teachers to earn a master’s degree after receiving their teaching certification and obtaining a job.",
+      "exactText": false,
+      "covers": "Kindergarten and elementary school teachers together, whole U.S. Page last changed August 27, 2026. Some states only. The page doesn’t name them. It comes after starting the job, so it isn’t needed to start."
+    },
+    {
+      "id": "f26",
+      "question": "howToStart",
+      "field": "howToStart",
+      "fact": "Most of those asked said that a new hire needs a bachelor’s degree. The rest said a master’s degree.",
+      "source": "onet-elementary-school-teachers",
+      "passage": "How much education does a new hire need to perform a job in this occupation? Respondents said: 78% responded: Bachelor’s degree required / 22% responded: Master’s degree required",
+      "exactText": true,
+      "covers": "Elementary school teachers, except special education, whole U.S., all subjects. O*NET record updated 2026. People who answered O*NET’s survey about this job. The slash separates items in the page’s list. The page doesn’t say here who answered.",
+      "figureLeftOut": "78% said a bachelor’s degree, 22% a master’s degree"
+    },
+    {
+      "id": "f27",
+      "question": "license",
+      "field": "license",
+      "fact": "Every state requires public school teachers to be licensed or certified for the grade level they teach.",
+      "source": "bls-kindergarten-and-elementary-school-teachers",
+      "passage": "All states require teachers in public schools to be licensed or certified in the specific grade level that they will teach.",
+      "exactText": false,
+      "covers": "Kindergarten and elementary school teachers together, whole U.S. Page last changed August 27, 2026. Public school teachers only, every state."
+    },
+    {
+      "id": "f28",
+      "question": "license",
+      "field": "license",
+      "fact": "Private school teachers usually don’t need a license.",
+      "source": "bls-kindergarten-and-elementary-school-teachers",
+      "passage": "Those who teach in private schools typically do not need a license.",
+      "exactText": false,
+      "covers": "Kindergarten and elementary school teachers together, whole U.S. Page last changed August 27, 2026. Private school teachers only. It says “typically”, so it isn’t true everywhere: see f34 and f35."
+    },
+    {
+      "id": "f29",
+      "question": "license",
+      "field": "license",
+      "fact": "The rules for getting a license vary by state.",
+      "source": "bls-kindergarten-and-elementary-school-teachers",
+      "passage": "Requirements for certification or licensure vary by state but generally involve the following:",
+      "exactText": false,
+      "covers": "Kindergarten and elementary school teachers together, whole U.S. Page last changed August 27, 2026. Public school teachers. This line introduces the list that f30 to f33 come from."
+    },
+    {
+      "id": "f30",
+      "question": "license",
+      "field": "license",
+      "fact": "Getting a license generally takes a bachelor’s degree with a minimum grade average.",
+      "source": "bls-kindergarten-and-elementary-school-teachers",
+      "passage": "A bachelor’s degree with a minimum grade point average",
+      "exactText": false,
+      "covers": "Kindergarten and elementary school teachers together, whole U.S. Page last changed August 27, 2026. Public school teachers. An item in a list of what state rules “generally involve”, so it may not be every state. The page gives no figure for the average."
+    },
+    {
+      "id": "f31",
+      "question": "license",
+      "field": "license",
+      "fact": "Getting a license generally includes student teaching.",
+      "source": "bls-kindergarten-and-elementary-school-teachers",
+      "passage": "Completion of a student teaching program",
+      "exactText": false,
+      "covers": "Kindergarten and elementary school teachers together, whole U.S. Page last changed August 27, 2026. Public school teachers. An item in a list of what state rules “generally involve”, so it may not be every state."
+    },
+    {
+      "id": "f32",
+      "question": "license",
+      "field": "license",
+      "fact": "Getting a license generally includes a background check.",
+      "source": "bls-kindergarten-and-elementary-school-teachers",
+      "passage": "Passing a background check",
+      "exactText": false,
+      "covers": "Kindergarten and elementary school teachers together, whole U.S. Page last changed August 27, 2026. Public school teachers. An item in a list of what state rules “generally involve”, so it may not be every state."
+    },
+    {
+      "id": "f33",
+      "question": "license",
+      "field": "license",
+      "fact": "Getting a license generally includes passing a teaching test and a test on the subject.",
+      "source": "bls-kindergarten-and-elementary-school-teachers",
+      "passage": "Passing a general teaching certification test, as well as a test that demonstrates their knowledge of the subject they will teach.",
+      "exactText": false,
+      "covers": "Kindergarten and elementary school teachers together, whole U.S. Page last changed August 27, 2026. Public school teachers. An item in a list of what state rules “generally involve”, so it may not be every state."
+    },
+    {
+      "id": "f34",
+      "question": "license",
+      "field": "license",
+      "fact": "In Pennsylvania, teachers in a private academic school licensed by the state have to be certified. Teachers in a registered religious school don’t.",
+      "source": "pennsylvania-private-academic-certification",
+      "passage": "Teachers who teach in a private academic school licensed by the Department of Education are required to be Pennsylvania certified. / Teachers who teach in a nonpublic school (religious school) registered by the Department of Education are not required to be Pennsylvania certified; however, the school can choose to request certification of their teachers.",
+      "exactText": true,
+      "covers": "Private schools in Pennsylvania only. The slash separates two paragraphs that follow each other. Further down, the page lists more than one way for private elementary teachers to qualify. The page has no date."
+    },
+    {
+      "id": "f35",
+      "question": "license",
+      "field": "license",
+      "fact": "In North Dakota, a private school has to show that each classroom teacher is licensed or approved by the state board before the state approves the school.",
+      "source": "north-dakota-school-approval-law",
+      "passage": "In order to obtain certification that a nonpublic school is approved, the administrator of a nonpublic school shall submit to the superintendent of public instruction a compliance report verifying that: a. Each classroom teacher is licensed to teach by the education standards and practices board or approved to teach by the education standards and practices board;",
+      "exactText": true,
+      "covers": "Private (“nonpublic”) schools in North Dakota only. Section 15.1-06-06.1, subsection 1a. The document prints no date. The file was made June 30, 2026."
+    },
+    {
+      "id": "f36",
+      "question": "license",
+      "field": "license",
+      "fact": "Teachers often have to keep taking classes to keep their license.",
+      "source": "bls-kindergarten-and-elementary-school-teachers",
+      "passage": "Teachers are frequently required to complete professional development classes to keep their license or certification.",
+      "exactText": false,
+      "covers": "Kindergarten and elementary school teachers together, whole U.S. Page last changed August 27, 2026. It says “frequently”."
+    }
+  ],
+  "gaps": [],
+  "flags": [
+    "This job has no plan, so “question” holds the field’s name.",
+    "The BLS page covers kindergarten and elementary school teachers together. The O*NET page covers elementary school teachers only.",
+    "The job covers teachers of every subject, and five majors may use it. f4 shows that some teach only music, art or physical education, so “teaches several subjects” isn’t true of everyone. A detail about one major belongs in that guide’s own line.",
+    "The license differs for public and private schools. Public school teachers need one in every state (f27). Private school teachers usually don’t (f28), but Pennsylvania and North Dakota require it in some or all approved private schools (f34, f35). Keep “usually” or say that private school rules vary.",
+    "Search results say that a Fargo private school sued in June 2026 over North Dakota’s rule (f35). The case page refused to open (error 403), so its status is unconfirmed. Use f34 rather than f35 if the text needs a state example, or recheck the law before sign-off.",
+    "bls.gov refused a plain download (error 403). Its page opened in the page-reading tool, which gives only short quotes. None of the BLS words were seen in the page’s own text, so all are “exactText”: false. A person should compare them with the page.",
+    "Every BLS passage was asked for at least twice and matched, apart from straight or curly apostrophes. f22, f23 and f33 were given in pieces and joined here. In f33, the comma before “as well as” is uncertain.",
+    "The Pennsylvania Department of Education and the North Dakota Legislative Branch aren’t on the official source list. Each is the state’s own page or law, so they rank with government data.",
+    "f14 to f18 are the hard parts of the job. They are there so that the description isn’t only good news, if they fit.",
+    "O*NET’s survey answers (f17, f18, f26) hold figures that the job text can’t show.",
+    "BLS also says that enrollment in public elementary schools is expected to fall, and that budget shortfalls can lead to layoffs. No job text field holds that, because scripts fill in growth, so it isn’t saved as a fact."
+  ]
+}

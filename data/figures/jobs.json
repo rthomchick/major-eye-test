@@ -1,5 +1,47 @@
 [
   {
+    "id": "elementary-school-teacher",
+    "blsCode": "25-2021",
+    "blsName": "Elementary School Teachers, Except Special Education",
+    "pay": {
+      "per": "year",
+      "median": {
+        "amount": 63970
+      },
+      "low": {
+        "amount": 47960
+      },
+      "high": {
+        "amount": 104340
+      }
+    },
+    "degreeToStart": "Bachelor's degree",
+    "growth": -0.4,
+    "openings": 87500,
+    "jobsToday": 1419300,
+    "aiRating": "High",
+    "whoHires": [
+      {
+        "employer": "Elementary and secondary schools; local",
+        "share": 84
+      },
+      {
+        "employer": "Elementary and secondary schools; private",
+        "share": 14
+      },
+      {
+        "employer": "Religious, grantmaking, civic, professional, and similar organizations",
+        "share": 1
+      }
+    ],
+    "sources": {
+      "pay": "bls-pay",
+      "outlook": "bls-outlook",
+      "aiRating": "bls-ai",
+      "whoHires": "bls-employers"
+    }
+  },
+  {
     "id": "health-services-manager",
     "blsCode": "11-9111",
     "blsName": "Medical and Health Services Managers",
@@ -32,6 +74,132 @@
       {
         "employer": "Nursing and residential care facilities",
         "share": 9
+      }
+    ],
+    "sources": {
+      "pay": "bls-pay",
+      "outlook": "bls-outlook",
+      "aiRating": "bls-ai",
+      "whoHires": "bls-employers"
+    }
+  },
+  {
+    "id": "high-school-teacher",
+    "blsCode": "25-2031",
+    "blsName": "Secondary School Teachers, Except Special and Career/Technical Education",
+    "pay": {
+      "per": "year",
+      "median": {
+        "amount": 72040
+      },
+      "low": {
+        "amount": 48780
+      },
+      "high": {
+        "amount": 107600
+      }
+    },
+    "degreeToStart": "Bachelor's degree",
+    "growth": -0.2,
+    "openings": 63500,
+    "jobsToday": 1087500,
+    "aiRating": "High",
+    "whoHires": [
+      {
+        "employer": "Elementary and secondary schools; local",
+        "share": 81
+      },
+      {
+        "employer": "Elementary and secondary schools; private",
+        "share": 17
+      },
+      {
+        "employer": "Elementary and secondary schools; state",
+        "share": 1
+      }
+    ],
+    "sources": {
+      "pay": "bls-pay",
+      "outlook": "bls-outlook",
+      "aiRating": "bls-ai",
+      "whoHires": "bls-employers"
+    }
+  },
+  {
+    "id": "middle-school-teacher",
+    "blsCode": "25-2022",
+    "blsName": "Middle School Teachers, Except Special and Career/Technical Education",
+    "pay": {
+      "per": "year",
+      "median": {
+        "amount": 64370
+      },
+      "low": {
+        "amount": 48080
+      },
+      "high": {
+        "amount": 102540
+      }
+    },
+    "degreeToStart": "Bachelor's degree",
+    "growth": -0.4,
+    "openings": 38800,
+    "jobsToday": 630100,
+    "aiRating": "High",
+    "whoHires": [
+      {
+        "employer": "Elementary and secondary schools; local",
+        "share": 85
+      },
+      {
+        "employer": "Elementary and secondary schools; private",
+        "share": 14
+      },
+      {
+        "employer": "Religious, grantmaking, civic, professional, and similar organizations",
+        "share": 1
+      }
+    ],
+    "sources": {
+      "pay": "bls-pay",
+      "outlook": "bls-outlook",
+      "aiRating": "bls-ai",
+      "whoHires": "bls-employers"
+    }
+  },
+  {
+    "id": "music-director-or-composer",
+    "blsCode": "27-2041",
+    "blsName": "Music Directors and Composers",
+    "pay": {
+      "per": "year",
+      "median": {
+        "amount": 73710
+      },
+      "low": {
+        "amount": 39880
+      },
+      "high": {
+        "amount": 165760
+      }
+    },
+    "degreeToStart": "Bachelor's degree",
+    "growth": 1.2,
+    "openings": 4200,
+    "jobsToday": 51100,
+    "aiRating": "High",
+    "whoHires": [
+      {
+        "employer": "Religious, grantmaking, civic, professional, and similar organizations",
+        "share": 58
+      },
+      {
+        "employer": "Performing arts, spectator sports, and related industries",
+        "share": 10
+      },
+      {
+        "employer": "Motion picture and sound recording industries",
+        "share": 1
       }
     ],
     "sources": {

@@ -1,0 +1,46 @@
+[
+  {
+    "about": "passages to compare",
+    "note": "The researcher couldn’t see the BLS passages in the page’s own text, because bls.gov blocked a direct download. Compare each with https://www.bls.gov/ooh/education-training-and-library/middle-school-teachers.htm before signing: description d and e, howToStart a and b, and license a, b and c."
+  },
+  {
+    "about": "description",
+    "note": "It doesn’t say how many subjects they teach, because that differs. BLS says that in many schools each teacher covers certain subjects (fact f10), and that others teach every subject to one class (fact f11). Each guide’s own line about this job should say which applies to that major."
+  },
+  {
+    "about": "description",
+    "note": "“Parents” stands for parents and guardians (fact f16). The 120-character limit left no room for both."
+  },
+  {
+    "about": "description",
+    "note": "Left out for space: watching students at lunch or in detention (fact f9), getting students ready for state tests (fact f7), and large classes and missing technology or textbooks in some schools (fact f19). BLS also says the work can be rewarding, in the same part of the page that says it may be stressful."
+  },
+  {
+    "about": "description",
+    "note": "Left out because the job text can’t show a figure: in O*NET’s survey, 78% said more than 40 hours in a typical week (fact f20). Check it at https://www.onetonline.org/link/summary/25-2022.00."
+  },
+  {
+    "about": "howToStart",
+    "note": "“Others” means other states, not every other state. BLS doesn’t name the states in either group, or say how many there are (facts f22 and f23)."
+  },
+  {
+    "about": "howToStart",
+    "note": "“In public schools” was added after the check. The two BLS sentences don’t say it themselves. It comes from what BLS says next about private schools: they typically look for a bachelor’s degree with a major in elementary education or a subject (fact f24). The 90-character limit left no room for that."
+  },
+  {
+    "about": "howToStart",
+    "note": "“A major like math” stands for what BLS calls a content area, such as math or history (fact f22). BLS doesn’t say whether music, art, gym or health counts. Guides for those majors shouldn’t claim that it does without a source."
+  },
+  {
+    "about": "howToStart",
+    "note": "Left out for space: every state has another route to a license for people who have a bachelor’s degree but not the education courses (fact f25). Some states also require a master’s degree after a teacher is licensed and hired (fact f26). The guides that use this job are a good place for both."
+  },
+  {
+    "about": "license",
+    "note": "“Usually not” follows BLS (fact f29), but some states do require it. Pennsylvania requires certified teachers in private academic schools that the state licenses, though not in registered religious schools (fact f35). North Dakota requires licensed or approved teachers in approved private schools (fact f36). Search results said North Dakota’s rule is being challenged in court, which isn’t confirmed. The text doesn’t cite either state."
+  },
+  {
+    "about": "license",
+    "note": "Left out for space: a public school license is for the grade level someone teaches (fact f28). Getting one generally takes student teaching, a background check, and a teaching test and a subject test (facts f32, f33 and f34). Teachers also often have to keep taking classes to keep it (fact f37). The guides that use this job are a good place for these."
+  }
+]

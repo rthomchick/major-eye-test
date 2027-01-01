@@ -1,0 +1,61 @@
+{
+  "blsCode": "25-2022",
+  "name": "Middle school teacher",
+  "description": {
+    "text": "Teaches lessons, sets rules and talks to parents.[a][b][c] Often grades and plans on evenings and weekends.[d] It can be stressful.[e]",
+    "proof": {
+      "a": {
+        "source": "onet-middle-school-teachers",
+        "passage": "Instruct through lectures, discussions, and demonstrations in one or more subjects, such as English, mathematics, or social studies."
+      },
+      "b": {
+        "source": "onet-middle-school-teachers",
+        "passage": "Establish and enforce rules for behavior and procedures for maintaining order among students."
+      },
+      "c": {
+        "source": "onet-middle-school-teachers",
+        "passage": "Confer with parents or guardians, other teachers, counselors, and administrators to resolve students' behavioral and academic problems."
+      },
+      "d": {
+        "source": "bls-middle-school-teachers",
+        "passage": "They often spend time in the evenings and on weekends grading papers and preparing lessons."
+      },
+      "e": {
+        "source": "bls-middle-school-teachers",
+        "passage": "However, teaching may be stressful."
+      }
+    }
+  },
+  "howToStart": {
+    "text": "In public schools, many states require a major like math, and others elementary education.[a][b]",
+    "proof": {
+      "a": {
+        "source": "bls-middle-school-teachers",
+        "passage": "Many states require middle school teachers to major in a content area, such as mathematics or history."
+      },
+      "b": {
+        "source": "bls-middle-school-teachers",
+        "passage": "Other states require middle school teachers to major in elementary education."
+      }
+    }
+  },
+  "license": {
+    "text": "Required in public schools, but usually not in private ones.[a][b] Rules vary by state.[c]",
+    "proof": {
+      "a": {
+        "source": "bls-middle-school-teachers",
+        "passage": "All states require teachers in public schools to be licensed or certified in the specific grade level that they will teach."
+      },
+      "b": {
+        "source": "bls-middle-school-teachers",
+        "passage": "Those who teach in private schools typically do not need a license."
+      },
+      "c": {
+        "source": "bls-middle-school-teachers",
+        "passage": "Requirements for certification or licensure vary by state but generally involve the following:"
+      }
+    }
+  },
+  "mostlySelfEmployed": false,
+  "artOrDesign": false
+}

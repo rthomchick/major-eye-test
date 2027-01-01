@@ -1,0 +1,42 @@
+[
+  {
+    "about": "mostlySelfEmployed",
+    "note": "Richard approved this job as mostly self-employed, and the drafter copied that. BLS doesn’t show it: 24.7% of people in this job were self-employed in 2025 (downloads/matrix.xlsx and downloads/occupation.xlsx), and the BLS page lists 25%. The setting only adds “Pay covers employees only, not people who work for themselves.” That line is true, and docs/spec.md asks for it in music, where self-employment is common. Please confirm the setting before signing."
+  },
+  {
+    "about": "passages to compare",
+    "note": "The researcher couldn’t see the BLS passages in the page’s own text, because bls.gov blocked a direct download. Before signing, compare description a to e, howToStart a and b, and license a with https://www.bls.gov/ooh/entertainment-and-sports/music-directors-and-composers.htm. Compare license b with https://www.bls.gov/ooh/education-training-and-library/high-school-teachers.htm. Take extra care with description d. It was read as two halves of one sentence and joined."
+  },
+  {
+    "about": "license",
+    "note": "No source says that composers, or music directors outside public schools, don’t need a license. So the text doesn’t say “not required” or “usually not needed”. It gives only what BLS says, which is about public schools, and keeps its “may” (fact f26)."
+  },
+  {
+    "about": "license",
+    "note": "“Its rules” means the rules for a public school teaching license. The source is the BLS page for high school teachers (fact f28), because the page for this job doesn’t mention states."
+  },
+  {
+    "about": "howToStart",
+    "note": "The amount of experience is left out, because figures can’t be typed. The BLS page’s quick facts give “Less than 5 years” (fact f21)."
+  },
+  {
+    "about": "howToStart",
+    "note": "BLS and O*NET differ on education. BLS says at least a bachelor’s degree is typical, although it varies (fact f19), and that some workers may not need formal education (fact f20). In O*NET’s survey about what a new hire needs, a master’s was the most common answer: 28% said master’s, 24% bachelor’s and 21% doctoral (fact f25). The text follows BLS."
+  },
+  {
+    "about": "howToStart",
+    "note": "The checker asked for the line that some workers may not need a degree (fact f20), so it replaced the one about a master’s. BLS says “formal education”, and the text says “a degree” because the line follows the starting degree. Left out for space: employers may prefer a master’s for some of these jobs (fact f23), some people may benefit from a graduate degree (the rest of fact f20), writing popular music has no set education requirement (fact f24), and directors may play or sing in a group before they lead one (fact f22)."
+  },
+  {
+    "about": "description",
+    "note": "“Directors” is short for music directors, to fit the 120-character limit. The job’s name shows above it. The text keeps directors and composers apart, because BLS describes them as different work and not everyone does both."
+  },
+  {
+    "about": "description",
+    "note": "BLS says that performances are often on weekends too (fact f13). There was no room for weekends. Other hard parts left out for space: long days before a performance (fact f15), music groups that have trouble getting money (fact f16), and school music programs that may be cut (fact f17). Fact f17 fits Music Education’s own line about this job."
+  },
+  {
+    "about": "figures",
+    "note": "This job has no record in data/figures/jobs.json yet. Its pay, starting degree, growth and AI rating have to be added before a guide that lists it can be drafted. “How to start” is written to follow a starting degree of bachelor’s, so check that it still reads well once the data is in."
+  }
+]
