@@ -19,7 +19,12 @@
     ],
     "mostlySelfEmployed": true,
     "artOrDesign": false,
-    "unsure": "The fit. BLS puts composers in the same job, and few music education or music performance graduates may do that work full-time."
+    "unsure": "The fit. BLS puts composers in the same job, and few music education or music performance graduates may do that work full-time.",
+    "decision": {
+      "answer": "yes",
+      "by": "Richard",
+      "date": "2026-12-31"
+    }
   },
   {
     "id": "elementary-school-teacher",
@@ -56,7 +61,12 @@
     ],
     "mostlySelfEmployed": false,
     "artOrDesign": false,
-    "unsure": "The fit for Music Education. The code is right for elementary music teachers, but its figures cover teachers of every subject. Liberal Arts uses this job too, and its graduates still need a teaching license. The same goes for gym teachers in Physical & Health Education. The fit is clear for Elementary Education and Early Childhood Education."
+    "unsure": "The fit for Music Education. The code is right for elementary music teachers, but its figures cover teachers of every subject. Liberal Arts uses this job too, and its graduates still need a teaching license. The same goes for gym teachers in Physical & Health Education. The fit is clear for Elementary Education and Early Childhood Education.",
+    "decision": {
+      "answer": "yes",
+      "by": "Richard",
+      "date": "2026-12-31"
+    }
   },
   {
     "id": "high-school-teacher",
@@ -128,7 +138,12 @@
     ],
     "mostlySelfEmployed": false,
     "artOrDesign": false,
-    "unsure": "The fit for Music Education. BLS says some high school teachers specialize in music, but the figures cover teachers of every subject. The same goes for Biology, Chemistry, Physics, Mathematics, English Literature, History, Japanese, Spanish and Studio Art. For Physical & Health Education, BLS names physical education on its page for this job but not health. The fit is clear for Secondary Education."
+    "unsure": "The fit for Music Education. BLS says some high school teachers specialize in music, but the figures cover teachers of every subject. The same goes for Biology, Chemistry, Physics, Mathematics, English Literature, History, Japanese, Spanish and Studio Art. For Physical & Health Education, BLS names physical education on its page for this job but not health. The fit is clear for Secondary Education.",
+    "decision": {
+      "answer": "yes",
+      "by": "Richard",
+      "date": "2026-12-31"
+    }
   },
   {
     "id": "middle-school-teacher",
@@ -160,7 +175,12 @@
     ],
     "mostlySelfEmployed": false,
     "artOrDesign": false,
-    "unsure": "Nearly the same as High school teacher and Elementary school teacher, though BLS gives each its own code. BLS doesn’t mention music for this one. The same goes for gym and health in Physical & Health Education."
+    "unsure": "Nearly the same as High school teacher and Elementary school teacher, though BLS gives each its own code. BLS doesn’t mention music for this one. The same goes for gym and health in Physical & Health Education.",
+    "decision": {
+      "answer": "yes",
+      "by": "Richard",
+      "date": "2026-12-31"
+    }
   },
   {
     "id": "management-analyst",
@@ -217,7 +237,12 @@
     ],
     "mostlySelfEmployed": false,
     "artOrDesign": false,
-    "unsure": "The fit. BLS says some related experience is typical first, so graduates of these majors may not start here. The name may also need to be plainer, such as Management consultant."
+    "unsure": "The fit. BLS says some related experience is typical first, so graduates of these majors may not start here. The name may also need to be plainer, such as Management consultant.",
+    "decision": {
+      "answer": "yes",
+      "by": "Richard",
+      "date": "2026-12-31"
+    }
   },
   {
     "id": "paralegal",
@@ -244,7 +269,12 @@
     ],
     "mostlySelfEmployed": false,
     "artOrDesign": false,
-    "unsure": "The fit. BLS lists a two-year degree as the typical start, so a philosophy, political science or criminal justice degree is more than the job usually needs."
+    "unsure": "The fit. BLS lists a two-year degree as the typical start, so a philosophy, political science or criminal justice degree is more than the job usually needs.",
+    "decision": {
+      "answer": "yes",
+      "by": "Richard",
+      "date": "2026-12-31"
+    }
   },
   {
     "id": "health-services-manager",
@@ -276,7 +306,12 @@
     ],
     "mostlySelfEmployed": false,
     "artOrDesign": false,
-    "unsure": "The fit. BLS says some related experience is typical first, so graduates of Nursing, Health Sciences and Public Health would move into it later. Health Care Administration graduates may start in another job too, but it’s still must-have for that guide."
+    "unsure": "The fit. BLS says some related experience is typical first, so graduates of Nursing, Health Sciences and Public Health would move into it later. Health Care Administration graduates may start in another job too, but it’s still must-have for that guide.",
+    "decision": {
+      "answer": "yes",
+      "by": "Richard",
+      "date": "2026-12-31"
+    }
   },
   {
     "id": "philosophy-or-religion-professor",
@@ -293,7 +328,12 @@
     ],
     "mostlySelfEmployed": false,
     "artOrDesign": false,
-    "unsure": "The fit. It usually needs a doctorate, and BLS expects few openings a year."
+    "unsure": "The fit. It usually needs a doctorate, and BLS expects few openings a year.",
+    "decision": {
+      "answer": "yes",
+      "by": "Richard",
+      "date": "2026-12-31"
+    }
   },
   {
     "id": "physician",
@@ -325,7 +365,12 @@
     ],
     "mostlySelfEmployed": false,
     "artOrDesign": false,
-    "unsure": "The code and the name. BLS splits physicians into many jobs, and this one leaves out family doctors, pediatricians, surgeons and others. I chose it because it’s the one BLS lists as most common for biology degrees. The name may need to say so, such as Physician in another specialty."
+    "unsure": "The code and the name. BLS splits physicians into many jobs, and this one leaves out family doctors, pediatricians, surgeons and others. I chose it because it’s the one BLS lists as most common for biology degrees. The name may need to say so, such as Physician in another specialty.",
+    "decision": {
+      "answer": "no",
+      "by": "Richard",
+      "date": "2026-12-31"
+    }
   },
   {
     "id": "medical-laboratory-technologist",
@@ -342,7 +387,12 @@
     ],
     "mostlySelfEmployed": false,
     "artOrDesign": false,
-    "unsure": "The code and the fit. BLS has a separate code for technologists (29-2011) but publishes figures only for this group, which includes technicians. A microbiology degree alone may not be enough, because certification usually needs an accredited program."
+    "unsure": "The code and the fit. BLS has a separate code for technologists (29-2011) but publishes figures only for this group, which includes technicians. A microbiology degree alone may not be enough, because certification usually needs an accredited program.",
+    "decision": {
+      "answer": "yes",
+      "by": "Richard",
+      "date": "2026-12-31"
+    }
   },
   {
     "id": "medical-scientist",
@@ -364,7 +414,12 @@
     ],
     "mostlySelfEmployed": false,
     "artOrDesign": false,
-    "unsure": "The fit for Neuroscience. BLS defines this job as research on human disease and health, so it may leave out people who study how healthy brains work. It usually needs a doctorate."
+    "unsure": "The fit for Neuroscience. BLS defines this job as research on human disease and health, so it may leave out people who study how healthy brains work. It usually needs a doctorate.",
+    "decision": {
+      "answer": "yes",
+      "by": "Richard",
+      "date": "2026-12-31"
+    }
   },
   {
     "id": "zoologist-or-wildlife-biologist",
@@ -396,7 +451,12 @@
     ],
     "mostlySelfEmployed": false,
     "artOrDesign": false,
-    "unsure": "The name. BLS counts marine biologists here, but Marine Biology students may not recognize the job from this name, and the figures cover people who study land animals too. The fit is clear for Fisheries & Wildlife and Conservation Biology."
+    "unsure": "The name. BLS counts marine biologists here, but Marine Biology students may not recognize the job from this name, and the figures cover people who study land animals too. The fit is clear for Fisheries & Wildlife and Conservation Biology.",
+    "decision": {
+      "answer": "yes",
+      "by": "Richard",
+      "date": "2026-12-31"
+    }
   },
   {
     "id": "chemical-technician",
@@ -413,7 +473,12 @@
     ],
     "mostlySelfEmployed": false,
     "artOrDesign": false,
-    "unsure": "The fit. BLS lists a two-year degree as the typical start, so a chemistry degree is more than the job usually needs."
+    "unsure": "The fit. BLS lists a two-year degree as the typical start, so a chemistry degree is more than the job usually needs.",
+    "decision": {
+      "answer": "yes",
+      "by": "Richard",
+      "date": "2026-12-31"
+    }
   },
   {
     "id": "web-or-game-designer",
@@ -445,7 +510,12 @@
     ],
     "mostlySelfEmployed": false,
     "artOrDesign": true,
-    "unsure": "The code, the name and the art-or-design answer. BLS has no job only for game designers. O*NET puts them under this one, whose figures also cover people who design websites and apps, and may mostly describe them. I said yes to art or design because the work is visual, but BLS lists it with computer jobs. Cognitive Science would use it for user experience work, where “game” in the name may not fit. Animation would use it for games, and Graphic Design for websites and apps."
+    "unsure": "The code, the name and the art-or-design answer. BLS has no job only for game designers. O*NET puts them under this one, whose figures also cover people who design websites and apps, and may mostly describe them. I said yes to art or design because the work is visual, but BLS lists it with computer jobs. Cognitive Science would use it for user experience work, where “game” in the name may not fit. Animation would use it for games, and Graphic Design for websites and apps.",
+    "decision": {
+      "answer": "yes",
+      "by": "Richard",
+      "date": "2026-12-31"
+    }
   },
   {
     "id": "information-security-analyst",
@@ -472,7 +542,12 @@
     ],
     "mostlySelfEmployed": false,
     "artOrDesign": false,
-    "unsure": "The fit as a first job. BLS says some related experience is typical first, so graduates may start in another IT job. It’s still must-have for Cybersecurity."
+    "unsure": "The fit as a first job. BLS says some related experience is typical first, so graduates may start in another IT job. It’s still must-have for Cybersecurity.",
+    "decision": {
+      "answer": "yes",
+      "by": "Richard",
+      "date": "2026-12-31"
+    }
   },
   {
     "id": "computer-support-specialist",
@@ -494,7 +569,12 @@
     ],
     "mostlySelfEmployed": false,
     "artOrDesign": false,
-    "unsure": "The code and the fit. BLS splits computer support into helping users (this code) and network support (15-1231), and this name could mean either. BLS lists some college, without a degree, as the typical start, so a bachelor’s is more than the job usually needs."
+    "unsure": "The code and the fit. BLS splits computer support into helping users (this code) and network support (15-1231), and this name could mean either. BLS lists some college, without a degree, as the typical start, so a bachelor’s is more than the job usually needs.",
+    "decision": {
+      "answer": "yes",
+      "by": "Richard",
+      "date": "2026-12-31"
+    }
   },
   {
     "id": "it-manager",
@@ -511,7 +591,12 @@
     ],
     "mostlySelfEmployed": false,
     "artOrDesign": false,
-    "unsure": "The fit. BLS lists five or more years of related experience first, so graduates would move into it later."
+    "unsure": "The fit. BLS lists five or more years of related experience first, so graduates would move into it later.",
+    "decision": {
+      "answer": "yes",
+      "by": "Richard",
+      "date": "2026-12-31"
+    }
   },
   {
     "id": "operations-research-analyst",
@@ -538,7 +623,12 @@
     ],
     "mostlySelfEmployed": false,
     "artOrDesign": false,
-    "unsure": "The name. Students may not know what operations research is, but I didn’t find a plainer name that BLS uses."
+    "unsure": "The name. Students may not know what operations research is, but I didn’t find a plainer name that BLS uses.",
+    "decision": {
+      "answer": "yes",
+      "by": "Richard",
+      "date": "2026-12-31"
+    }
   },
   {
     "id": "engineering-manager",
@@ -560,7 +650,12 @@
     ],
     "mostlySelfEmployed": false,
     "artOrDesign": false,
-    "unsure": "The name and the fit. BLS puts managers of architects in the same job, and this name leaves them out. BLS lists five or more years of related experience first, so graduates would move into it later."
+    "unsure": "The name and the fit. BLS puts managers of architects in the same job, and this name leaves them out. BLS lists five or more years of related experience first, so graduates would move into it later.",
+    "decision": {
+      "answer": "yes",
+      "by": "Richard",
+      "date": "2026-12-31"
+    }
   },
   {
     "id": "industrial-production-manager",
@@ -577,7 +672,12 @@
     ],
     "mostlySelfEmployed": false,
     "artOrDesign": false,
-    "unsure": "The name and the fit. Students may not know this name, and “Factory manager” may be plainer. BLS lists five or more years of related experience first, so graduates would move into it later."
+    "unsure": "The name and the fit. Students may not know this name, and “Factory manager” may be plainer. BLS lists five or more years of related experience first, so graduates would move into it later.",
+    "decision": {
+      "answer": "yes",
+      "by": "Richard",
+      "date": "2026-12-31"
+    }
   },
   {
     "id": "logistician",
@@ -599,7 +699,12 @@
     ],
     "mostlySelfEmployed": false,
     "artOrDesign": false,
-    "unsure": "The name, and the fit for Industrial & Systems Engineering. Students may not know this name. BLS names logistics, supply chain and business degrees for it, not engineering."
+    "unsure": "The name, and the fit for Industrial & Systems Engineering. Students may not know this name. BLS names logistics, supply chain and business degrees for it, not engineering.",
+    "decision": {
+      "answer": "yes",
+      "by": "Richard",
+      "date": "2026-12-31"
+    }
   },
   {
     "id": "medical-records-specialist",
@@ -616,7 +721,12 @@
     ],
     "mostlySelfEmployed": false,
     "artOrDesign": false,
-    "unsure": "The fit. BLS lists a certificate after high school as the typical start, so a health care administration degree is more than the job usually needs."
+    "unsure": "The fit. BLS lists a certificate after high school as the typical start, so a health care administration degree is more than the job usually needs.",
+    "decision": {
+      "answer": "yes",
+      "by": "Richard",
+      "date": "2026-12-31"
+    }
   },
   {
     "id": "fitness-trainer",
@@ -633,7 +743,12 @@
     ],
     "mostlySelfEmployed": false,
     "artOrDesign": false,
-    "unsure": "The fit. BLS lists a high school diploma as the typical start, so a kinesiology degree is more than the job usually needs, though BLS says employers may prefer one."
+    "unsure": "The fit. BLS lists a high school diploma as the typical start, so a kinesiology degree is more than the job usually needs, though BLS says employers may prefer one.",
+    "decision": {
+      "answer": "yes",
+      "by": "Richard",
+      "date": "2026-12-31"
+    }
   },
   {
     "id": "food-scientist",
@@ -655,7 +770,12 @@
     ],
     "mostlySelfEmployed": false,
     "artOrDesign": false,
-    "unsure": "The fit for Nutrition & Dietetics. BLS says people prepare with food chemistry, food microbiology and food engineering classes, which a nutrition degree may not cover in full. The fit is clear for Food Science."
+    "unsure": "The fit for Nutrition & Dietetics. BLS says people prepare with food chemistry, food microbiology and food engineering classes, which a nutrition degree may not cover in full. The fit is clear for Food Science.",
+    "decision": {
+      "answer": "yes",
+      "by": "Richard",
+      "date": "2026-12-31"
+    }
   },
   {
     "id": "community-health-worker",
@@ -682,7 +802,12 @@
     ],
     "mostlySelfEmployed": false,
     "artOrDesign": false,
-    "unsure": "The fit. BLS lists a high school diploma as the typical start, so a public health, Spanish or human services degree is more than the job usually needs."
+    "unsure": "The fit. BLS lists a high school diploma as the typical start, so a public health, Spanish or human services degree is more than the job usually needs.",
+    "decision": {
+      "answer": "yes",
+      "by": "Richard",
+      "date": "2026-12-31"
+    }
   },
   {
     "id": "general-or-operations-manager",
@@ -704,7 +829,12 @@
     ],
     "mostlySelfEmployed": false,
     "artOrDesign": false,
-    "unsure": "The fit. BLS lists five or more years of related experience first, so graduates would move into it later. For Entrepreneurship, BLS has no job only for business owners, and very few people in this one work for themselves."
+    "unsure": "The fit. BLS lists five or more years of related experience first, so graduates would move into it later. For Entrepreneurship, BLS has no job only for business owners, and very few people in this one work for themselves.",
+    "decision": {
+      "answer": "yes",
+      "by": "Richard",
+      "date": "2026-12-31"
+    }
   },
   {
     "id": "entertainment-or-recreation-manager",
@@ -721,7 +851,12 @@
     ],
     "mostlySelfEmployed": false,
     "artOrDesign": false,
-    "unsure": "The code and the fit. No BLS job is only for people who run teams or stadiums. This one also covers parks, cruise ships and amusement parks, and BLS puts stadium managers under Facilities managers (11-3013)."
+    "unsure": "The code and the fit. No BLS job is only for people who run teams or stadiums. This one also covers parks, cruise ships and amusement parks, and BLS puts stadium managers under Facilities managers (11-3013).",
+    "decision": {
+      "answer": "yes",
+      "by": "Richard",
+      "date": "2026-12-31"
+    }
   },
   {
     "id": "hotel-or-lodging-manager",
@@ -738,7 +873,12 @@
     ],
     "mostlySelfEmployed": true,
     "artOrDesign": false,
-    "unsure": "The name and the fit. BLS says “Lodging managers”, and I added “Hotel” because students know it better. BLS lists a high school diploma as the typical start, so a degree is more than the job usually needs."
+    "unsure": "The name and the fit. BLS says “Lodging managers”, and I added “Hotel” because students know it better. BLS lists a high school diploma as the typical start, so a degree is more than the job usually needs.",
+    "decision": {
+      "answer": "yes",
+      "by": "Richard",
+      "date": "2026-12-31"
+    }
   },
   {
     "id": "restaurant-or-food-service-manager",
@@ -755,7 +895,12 @@
     ],
     "mostlySelfEmployed": true,
     "artOrDesign": false,
-    "unsure": "The name and the fit. BLS says “Food service managers”, and I added “Restaurant” because students know it better. BLS lists a high school diploma as the typical start, so a degree is more than the job usually needs."
+    "unsure": "The name and the fit. BLS says “Food service managers”, and I added “Restaurant” because students know it better. BLS lists a high school diploma as the typical start, so a degree is more than the job usually needs.",
+    "decision": {
+      "answer": "yes",
+      "by": "Richard",
+      "date": "2026-12-31"
+    }
   },
   {
     "id": "market-research-analyst-or-marketing-specialist",
@@ -797,7 +942,12 @@
     ],
     "mostlySelfEmployed": false,
     "artOrDesign": false,
-    "unsure": "The name. It’s long, but either half alone would leave out many of the people BLS counts. “Marketing specialist” would be shorter."
+    "unsure": "The name. It’s long, but either half alone would leave out many of the people BLS counts. “Marketing specialist” would be shorter.",
+    "decision": {
+      "answer": "yes",
+      "by": "Richard",
+      "date": "2026-12-31"
+    }
   },
   {
     "id": "chief-executive",
@@ -814,7 +964,12 @@
     ],
     "mostlySelfEmployed": true,
     "artOrDesign": false,
-    "unsure": "The fit. I chose it because many people in it work for themselves, but BLS describes people who run organizations, including governors and school superintendents, not new business owners. Its high pay could mislead students. BLS lists five or more years of related experience first, so graduates would move into it later."
+    "unsure": "The fit. I chose it because many people in it work for themselves, but BLS describes people who run organizations, including governors and school superintendents, not new business owners. Its high pay could mislead students. BLS lists five or more years of related experience first, so graduates would move into it later.",
+    "decision": {
+      "answer": "no",
+      "by": "Richard",
+      "date": "2026-12-31"
+    }
   },
   {
     "id": "financial-manager",
@@ -836,7 +991,12 @@
     ],
     "mostlySelfEmployed": false,
     "artOrDesign": false,
-    "unsure": "The fit. BLS lists five or more years of related experience first, so graduates would move into it later."
+    "unsure": "The fit. BLS lists five or more years of related experience first, so graduates would move into it later.",
+    "decision": {
+      "answer": "yes",
+      "by": "Richard",
+      "date": "2026-12-31"
+    }
   },
   {
     "id": "marketing-manager",
@@ -858,7 +1018,12 @@
     ],
     "mostlySelfEmployed": false,
     "artOrDesign": false,
-    "unsure": "The fit. BLS lists five or more years of related experience first, so graduates would move into it later."
+    "unsure": "The fit. BLS lists five or more years of related experience first, so graduates would move into it later.",
+    "decision": {
+      "answer": "yes",
+      "by": "Richard",
+      "date": "2026-12-31"
+    }
   },
   {
     "id": "sales-manager",
@@ -875,7 +1040,12 @@
     ],
     "mostlySelfEmployed": false,
     "artOrDesign": false,
-    "unsure": "The fit. BLS says some related experience is typical first, so graduates would usually start in another sales job."
+    "unsure": "The fit. BLS says some related experience is typical first, so graduates would usually start in another sales job.",
+    "decision": {
+      "answer": "yes",
+      "by": "Richard",
+      "date": "2026-12-31"
+    }
   },
   {
     "id": "human-resources-manager",
@@ -892,7 +1062,12 @@
     ],
     "mostlySelfEmployed": false,
     "artOrDesign": false,
-    "unsure": "The fit. BLS lists five or more years of related experience first, so graduates would move into it later."
+    "unsure": "The fit. BLS lists five or more years of related experience first, so graduates would move into it later.",
+    "decision": {
+      "answer": "yes",
+      "by": "Richard",
+      "date": "2026-12-31"
+    }
   },
   {
     "id": "transportation-or-warehouse-manager",
@@ -909,7 +1084,12 @@
     ],
     "mostlySelfEmployed": false,
     "artOrDesign": false,
-    "unsure": "The name and the fit. I shortened the BLS name, and “Warehouse manager” is one of its examples. BLS lists a high school diploma as the typical start, along with five or more years of related experience."
+    "unsure": "The name and the fit. I shortened the BLS name, and “Warehouse manager” is one of its examples. BLS lists a high school diploma as the typical start, along with five or more years of related experience.",
+    "decision": {
+      "answer": "yes",
+      "by": "Richard",
+      "date": "2026-12-31"
+    }
   },
   {
     "id": "buyer-or-purchasing-agent",
@@ -936,7 +1116,12 @@
     ],
     "mostlySelfEmployed": false,
     "artOrDesign": false,
-    "unsure": "The code. BLS splits this into buyers for farms, for stores and for everyone else, but publishes figures only for the whole group. The page would show no pay range and no employers. The fit for Fashion Design is also unsure, because the figures cover every kind of buyer, not only fashion. For Agricultural Economics & Agribusiness, BLS says a background in agriculture helps buyers of farm products, but the figures cover every kind of buyer."
+    "unsure": "The code. BLS splits this into buyers for farms, for stores and for everyone else, but publishes figures only for the whole group. The page would show no pay range and no employers. The fit for Fashion Design is also unsure, because the figures cover every kind of buyer, not only fashion. For Agricultural Economics & Agribusiness, BLS says a background in agriculture helps buyers of farm products, but the figures cover every kind of buyer.",
+    "decision": {
+      "answer": "yes",
+      "by": "Richard",
+      "date": "2026-12-31"
+    }
   },
   {
     "id": "retail-supervisor",
@@ -958,7 +1143,12 @@
     ],
     "mostlySelfEmployed": true,
     "artOrDesign": false,
-    "unsure": "The name and the fit. I shortened the BLS name. BLS lists a high school diploma as the typical start, so a business degree is more than the job usually needs, and it expects the number of jobs to shrink."
+    "unsure": "The name and the fit. I shortened the BLS name. BLS lists a high school diploma as the typical start, so a business degree is more than the job usually needs, and it expects the number of jobs to shrink.",
+    "decision": {
+      "answer": "yes",
+      "by": "Richard",
+      "date": "2026-12-31"
+    }
   },
   {
     "id": "loan-officer",
@@ -980,7 +1170,12 @@
     ],
     "mostlySelfEmployed": false,
     "artOrDesign": false,
-    "unsure": "The fit as a first job. BLS says some related experience is typical first, such as working in a bank. For Agricultural Economics & Agribusiness, BLS names business and finance degrees, not agriculture."
+    "unsure": "The fit as a first job. BLS says some related experience is typical first, such as working in a bank. For Agricultural Economics & Agribusiness, BLS names business and finance degrees, not agriculture.",
+    "decision": {
+      "answer": "yes",
+      "by": "Richard",
+      "date": "2026-12-31"
+    }
   },
   {
     "id": "training-and-development-specialist",
@@ -997,7 +1192,12 @@
     ],
     "mostlySelfEmployed": false,
     "artOrDesign": false,
-    "unsure": "The fit as a first job. BLS says some related experience is typical first, so graduates may start in another human resources job."
+    "unsure": "The fit as a first job. BLS says some related experience is typical first, so graduates may start in another human resources job.",
+    "decision": {
+      "answer": "yes",
+      "by": "Richard",
+      "date": "2026-12-31"
+    }
   },
   {
     "id": "pay-or-benefits-specialist",
@@ -1014,7 +1214,12 @@
     ],
     "mostlySelfEmployed": false,
     "artOrDesign": false,
-    "unsure": "The name and the fit. I used “Pay” because students may not know “Compensation”, and left out job analysis. BLS says some related experience is typical first."
+    "unsure": "The name and the fit. I used “Pay” because students may not know “Compensation”, and left out job analysis. BLS says some related experience is typical first.",
+    "decision": {
+      "answer": "yes",
+      "by": "Richard",
+      "date": "2026-12-31"
+    }
   },
   {
     "id": "agent-for-athletes-or-artists",
@@ -1031,7 +1236,12 @@
     ],
     "mostlySelfEmployed": true,
     "artOrDesign": false,
-    "unsure": "The name and the fit. I shortened the BLS name. Its figures also cover agents for actors, musicians and writers, BLS counts few of these jobs, and some related experience is typical first."
+    "unsure": "The name and the fit. I shortened the BLS name. Its figures also cover agents for actors, musicians and writers, BLS counts few of these jobs, and some related experience is typical first.",
+    "decision": {
+      "answer": "yes",
+      "by": "Richard",
+      "date": "2026-12-31"
+    }
   },
   {
     "id": "tax-examiner-or-revenue-agent",
@@ -1048,7 +1258,12 @@
     ],
     "mostlySelfEmployed": false,
     "artOrDesign": false,
-    "unsure": "The name. I shortened the BLS name, which also includes tax collectors."
+    "unsure": "The name. I shortened the BLS name, which also includes tax collectors.",
+    "decision": {
+      "answer": "yes",
+      "by": "Richard",
+      "date": "2026-12-31"
+    }
   },
   {
     "id": "sociologist",
@@ -1070,7 +1285,12 @@
     ],
     "mostlySelfEmployed": false,
     "artOrDesign": false,
-    "unsure": "The fit. BLS counts very few of these jobs and lists a master’s as the typical start, so most sociology and criminology graduates won’t work in it. BLS counts criminologists here, so the Criminology guide would show this name too."
+    "unsure": "The fit. BLS counts very few of these jobs and lists a master’s as the typical start, so most sociology and criminology graduates won’t work in it. BLS counts criminologists here, so the Criminology guide would show this name too.",
+    "decision": {
+      "answer": "yes",
+      "by": "Richard",
+      "date": "2026-12-31"
+    }
   },
   {
     "id": "political-scientist",
@@ -1092,7 +1312,12 @@
     ],
     "mostlySelfEmployed": false,
     "artOrDesign": false,
-    "unsure": "The fit. BLS counts few of these jobs, expects the number to shrink, and lists a master’s as the typical start. I chose it for International Relations because BLS has no job named for that major."
+    "unsure": "The fit. BLS counts few of these jobs, expects the number to shrink, and lists a master’s as the typical start. I chose it for International Relations because BLS has no job named for that major.",
+    "decision": {
+      "answer": "yes",
+      "by": "Richard",
+      "date": "2026-12-31"
+    }
   },
   {
     "id": "clinical-or-counseling-psychologist",
@@ -1109,7 +1334,12 @@
     ],
     "mostlySelfEmployed": false,
     "artOrDesign": false,
-    "unsure": "The code. BLS splits psychologists into four jobs, and this one leaves out school psychologists, workplace psychologists and others. I chose it because it’s the largest and the one I think students picture. It usually needs a doctorate."
+    "unsure": "The code. BLS splits psychologists into four jobs, and this one leaves out school psychologists, workplace psychologists and others. I chose it because it’s the largest and the one I think students picture. It usually needs a doctorate.",
+    "decision": {
+      "answer": "yes",
+      "by": "Richard",
+      "date": "2026-12-31"
+    }
   },
   {
     "id": "mental-health-or-substance-abuse-counselor",
@@ -1131,7 +1361,12 @@
     ],
     "mostlySelfEmployed": false,
     "artOrDesign": false,
-    "unsure": "The name and the code. I shortened the BLS name. BLS publishes figures only for the whole group, so the page would show no pay range and no employers. BLS lists a master’s as the typical start, but says some substance abuse counseling jobs take a bachelor’s or less. That makes the fit for Human Services unsure too."
+    "unsure": "The name and the code. I shortened the BLS name. BLS publishes figures only for the whole group, so the page would show no pay range and no employers. BLS lists a master’s as the typical start, but says some substance abuse counseling jobs take a bachelor’s or less. That makes the fit for Human Services unsure too.",
+    "decision": {
+      "answer": "yes",
+      "by": "Richard",
+      "date": "2026-12-31"
+    }
   },
   {
     "id": "school-or-career-counselor",
@@ -1153,7 +1388,12 @@
     ],
     "mostlySelfEmployed": false,
     "artOrDesign": false,
-    "unsure": "The name. I shortened the BLS name, which also covers college academic advisors. School counselors usually need a master’s, but some advisors may not."
+    "unsure": "The name. I shortened the BLS name, which also covers college academic advisors. School counselors usually need a master’s, but some advisors may not.",
+    "decision": {
+      "answer": "yes",
+      "by": "Richard",
+      "date": "2026-12-31"
+    }
   },
   {
     "id": "child-family-or-school-social-worker",
@@ -1180,7 +1420,12 @@
     ],
     "mostlySelfEmployed": false,
     "artOrDesign": false,
-    "unsure": "The fit. BLS says a social work degree is the most common requirement for starting jobs, though some employers hire people with psychology or sociology degrees. Some states also license this work. The fit is clear for Social Work."
+    "unsure": "The fit. BLS says a social work degree is the most common requirement for starting jobs, though some employers hire people with psychology or sociology degrees. Some states also license this work. The fit is clear for Social Work.",
+    "decision": {
+      "answer": "yes",
+      "by": "Richard",
+      "date": "2026-12-31"
+    }
   },
   {
     "id": "probation-officer",
@@ -1207,7 +1452,12 @@
     ],
     "mostlySelfEmployed": false,
     "artOrDesign": false,
-    "unsure": "The name. I shortened the BLS name, which also covers correctional treatment specialists."
+    "unsure": "The name. I shortened the BLS name, which also covers correctional treatment specialists.",
+    "decision": {
+      "answer": "yes",
+      "by": "Richard",
+      "date": "2026-12-31"
+    }
   },
   {
     "id": "police-officer",
@@ -1229,7 +1479,12 @@
     ],
     "mostlySelfEmployed": false,
     "artOrDesign": false,
-    "unsure": "The name and the fit. I shortened the BLS name, which also covers sheriffs’ patrol officers. BLS lists a high school diploma as the typical start, so a criminology or criminal justice degree is more than the job usually needs."
+    "unsure": "The name and the fit. I shortened the BLS name, which also covers sheriffs’ patrol officers. BLS lists a high school diploma as the typical start, so a criminology or criminal justice degree is more than the job usually needs.",
+    "decision": {
+      "answer": "yes",
+      "by": "Richard",
+      "date": "2026-12-31"
+    }
   },
   {
     "id": "cartographer",
@@ -1246,7 +1501,12 @@
     ],
     "mostlySelfEmployed": false,
     "artOrDesign": false,
-    "unsure": "The name and the fit. Students may know “Mapmaker” better, and I left out photogrammetrists, who make maps from photos. BLS names mapping, geography and surveying degrees for it, not planning, and some states require a surveyor’s license."
+    "unsure": "The name and the fit. Students may know “Mapmaker” better, and I left out photogrammetrists, who make maps from photos. BLS names mapping, geography and surveying degrees for it, not planning, and some states require a surveyor’s license.",
+    "decision": {
+      "answer": "yes",
+      "by": "Richard",
+      "date": "2026-12-31"
+    }
   },
   {
     "id": "museum-technician-or-conservator",
@@ -1268,7 +1528,12 @@
     ],
     "mostlySelfEmployed": false,
     "artOrDesign": false,
-    "unsure": "The fit for Anthropology. BLS names archaeology as a related degree for museum technicians, not anthropology in general. It names history too, so the fit for History is clearer. Conservators usually need a master’s, and the figures cover both."
+    "unsure": "The fit for Anthropology. BLS names archaeology as a related degree for museum technicians, not anthropology in general. It names history too, so the fit for History is clearer. Conservators usually need a master’s, and the figures cover both.",
+    "decision": {
+      "answer": "yes",
+      "by": "Richard",
+      "date": "2026-12-31"
+    }
   },
   {
     "id": "interpreter-or-translator",
@@ -1300,7 +1565,12 @@
     ],
     "mostlySelfEmployed": true,
     "artOrDesign": false,
-    "unsure": "The fit for American Sign Language & Deaf Studies and for Linguistics. BLS counts sign language interpreters with translators of every language, so the figures and the “Very high” AI rating may not fit live signing. Linguistics graduates also need strong skill in a second language."
+    "unsure": "The fit for American Sign Language & Deaf Studies and for Linguistics. BLS counts sign language interpreters with translators of every language, so the figures and the “Very high” AI rating may not fit live signing. Linguistics graduates also need strong skill in a second language.",
+    "decision": {
+      "answer": "yes",
+      "by": "Richard",
+      "date": "2026-12-31"
+    }
   },
   {
     "id": "elementary-special-education-teacher",
@@ -1322,7 +1592,12 @@
     ],
     "mostlySelfEmployed": false,
     "artOrDesign": false,
-    "unsure": "The code and the fit. The BLS list of job definitions splits this job into 25-2055 for kindergarten and 25-2056 for elementary school, but BLS publishes figures only for the two together, as 25-2052. It covers all special education, not only teachers of deaf students, so the fit is unsure for American Sign Language & Deaf Studies but clear for Special Education. It would show no pay range and no employers."
+    "unsure": "The code and the fit. The BLS list of job definitions splits this job into 25-2055 for kindergarten and 25-2056 for elementary school, but BLS publishes figures only for the two together, as 25-2052. It covers all special education, not only teachers of deaf students, so the fit is unsure for American Sign Language & Deaf Studies but clear for Special Education. It would show no pay range and no employers.",
+    "decision": {
+      "answer": "yes",
+      "by": "Richard",
+      "date": "2026-12-31"
+    }
   },
   {
     "id": "social-and-human-service-assistant",
@@ -1344,11 +1619,16 @@
     ],
     "mostlySelfEmployed": false,
     "artOrDesign": false,
-    "unsure": "The fit. BLS lists a high school diploma as the typical start, so a degree is more than the job usually needs, and BLS doesn’t mention sign language. BLS does say some employers want a degree in human services, and it’s must-have for that guide."
+    "unsure": "The fit. BLS lists a high school diploma as the typical start, so a degree is more than the job usually needs, and BLS doesn’t mention sign language. BLS does say some employers want a degree in human services, and it’s must-have for that guide.",
+    "decision": {
+      "answer": "yes",
+      "by": "Richard",
+      "date": "2026-12-31"
+    }
   },
   {
     "id": "foreign-language-professor",
-    "name": "Foreign language professor",
+    "name": "Language professor",
     "blsCode": "25-1124",
     "blsName": "Foreign Language and Literature Teachers, Postsecondary",
     "codeSource": "downloads/occupation.xlsx, sheet “Table 1.2”, row 311; definition at https://www.bls.gov/soc/2018/major_groups.htm",
@@ -1371,7 +1651,12 @@
     ],
     "mostlySelfEmployed": false,
     "artOrDesign": false,
-    "unsure": "The fit and the name. It usually needs a doctorate, and BLS expects few openings a year. BLS includes teachers of American Sign Language, which isn’t a foreign language in the U.S., so Richard may prefer “Language professor”."
+    "unsure": "The fit and the name. It usually needs a doctorate, and BLS expects few openings a year. BLS includes teachers of American Sign Language, which isn’t a foreign language in the U.S., so Richard may prefer “Language professor”.",
+    "decision": {
+      "answer": "yes",
+      "by": "Richard",
+      "date": "2026-12-31"
+    }
   },
   {
     "id": "librarian",
@@ -1388,7 +1673,12 @@
     ],
     "mostlySelfEmployed": false,
     "artOrDesign": false,
-    "unsure": "The name. BLS also counts people who manage media collections here. The BLS page about librarians wouldn’t open, so I checked the job on O*NET."
+    "unsure": "The name. BLS also counts people who manage media collections here. The BLS page about librarians wouldn’t open, so I checked the job on O*NET.",
+    "decision": {
+      "answer": "yes",
+      "by": "Richard",
+      "date": "2026-12-31"
+    }
   },
   {
     "id": "archivist",
@@ -1405,7 +1695,12 @@
     ],
     "mostlySelfEmployed": false,
     "artOrDesign": false,
-    "unsure": "The fit. BLS lists a master’s as the typical start and expects few openings a year. It’s close to Museum technician or conservator and to Historian, though BLS gives each its own code."
+    "unsure": "The fit. BLS lists a master’s as the typical start and expects few openings a year. It’s close to Museum technician or conservator and to Historian, though BLS gives each its own code.",
+    "decision": {
+      "answer": "yes",
+      "by": "Richard",
+      "date": "2026-12-31"
+    }
   },
   {
     "id": "historian",
@@ -1422,7 +1717,12 @@
     ],
     "mostlySelfEmployed": false,
     "artOrDesign": false,
-    "unsure": "The fit. BLS counts only about 3,800 of these jobs, expects about 300 openings a year and lists a master’s as the typical start. I chose it because the major is named for it."
+    "unsure": "The fit. BLS counts only about 3,800 of these jobs, expects about 300 openings a year and lists a master’s as the typical start. I chose it because the major is named for it.",
+    "decision": {
+      "answer": "yes",
+      "by": "Richard",
+      "date": "2026-12-31"
+    }
   },
   {
     "id": "english-or-linguistics-professor",
@@ -1439,7 +1739,12 @@
     ],
     "mostlySelfEmployed": false,
     "artOrDesign": false,
-    "unsure": "The name and the fit. BLS includes linguistics in this job, but its name mentions only English, and most of the people in it may teach English. It usually needs a doctorate."
+    "unsure": "The name and the fit. BLS includes linguistics in this job, but its name mentions only English, and most of the people in it may teach English. It usually needs a doctorate.",
+    "decision": {
+      "answer": "yes",
+      "by": "Richard",
+      "date": "2026-12-31"
+    }
   },
   {
     "id": "art-director",
@@ -1466,7 +1771,12 @@
     ],
     "mostlySelfEmployed": true,
     "artOrDesign": true,
-    "unsure": "The fit. BLS lists five or more years of related experience first, so graduates of Animation, Graphic Design and Studio Art would move into it later."
+    "unsure": "The fit. BLS lists five or more years of related experience first, so graduates of Animation, Graphic Design and Studio Art would move into it later.",
+    "decision": {
+      "answer": "yes",
+      "by": "Richard",
+      "date": "2026-12-31"
+    }
   },
   {
     "id": "art-drama-or-music-professor",
@@ -1488,7 +1798,12 @@
     ],
     "mostlySelfEmployed": false,
     "artOrDesign": false,
-    "unsure": "The fit. It usually needs a master’s, and its figures cover art, drama and music together. I said no to art or design because the job is teaching."
+    "unsure": "The fit. It usually needs a master’s, and its figures cover art, drama and music together. I said no to art or design because the job is teaching.",
+    "decision": {
+      "answer": "yes",
+      "by": "Richard",
+      "date": "2026-12-31"
+    }
   },
   {
     "id": "fine-artist",
@@ -1505,7 +1820,12 @@
     ],
     "mostlySelfEmployed": true,
     "artOrDesign": true,
-    "unsure": "The name. BLS counts painters, sculptors and illustrators together. “Fine artist” alone would be shorter but would hide illustrators."
+    "unsure": "The name. BLS counts painters, sculptors and illustrators together. “Fine artist” alone would be shorter but would hide illustrators.",
+    "decision": {
+      "answer": "yes",
+      "by": "Richard",
+      "date": "2026-12-31"
+    }
   },
   {
     "id": "film-or-video-editor",
@@ -1522,7 +1842,12 @@
     ],
     "mostlySelfEmployed": true,
     "artOrDesign": true,
-    "unsure": "The art-or-design answer. BLS lists this with media equipment jobs, not art and design. I said yes because the note is about image and video tools, which this job uses."
+    "unsure": "The art-or-design answer. BLS lists this with media equipment jobs, not art and design. I said yes because the note is about image and video tools, which this job uses.",
+    "decision": {
+      "answer": "yes",
+      "by": "Richard",
+      "date": "2026-12-31"
+    }
   },
   {
     "id": "camera-operator",
@@ -1539,7 +1864,12 @@
     ],
     "mostlySelfEmployed": true,
     "artOrDesign": true,
-    "unsure": "The art-or-design answer, for the same reason as Film or video editor. The two jobs are also close, and BLS describes them on one page, but each has its own code and figures."
+    "unsure": "The art-or-design answer, for the same reason as Film or video editor. The two jobs are also close, and BLS describes them on one page, but each has its own code and figures.",
+    "decision": {
+      "answer": "yes",
+      "by": "Richard",
+      "date": "2026-12-31"
+    }
   },
   {
     "id": "producer-or-director",
@@ -1561,7 +1891,12 @@
     ],
     "mostlySelfEmployed": true,
     "artOrDesign": false,
-    "unsure": "The fit and the art-or-design answer. BLS says it usually takes some related experience first, and its figures cover film, TV, radio and theater together. I said no to art or design because the work is mostly leading people, but video tools may affect it."
+    "unsure": "The fit and the art-or-design answer. BLS says it usually takes some related experience first, and its figures cover film, TV, radio and theater together. I said no to art or design because the work is mostly leading people, but video tools may affect it.",
+    "decision": {
+      "answer": "yes",
+      "by": "Richard",
+      "date": "2026-12-31"
+    }
   },
   {
     "id": "architect",
@@ -1578,7 +1913,12 @@
     ],
     "mostlySelfEmployed": false,
     "artOrDesign": false,
-    "unsure": "The art-or-design answer. Architects design buildings and use image tools, but BLS lists them with engineering jobs, so I said no."
+    "unsure": "The art-or-design answer. Architects design buildings and use image tools, but BLS lists them with engineering jobs, so I said no.",
+    "decision": {
+      "answer": "yes",
+      "by": "Richard",
+      "date": "2026-12-31"
+    }
   },
   {
     "id": "interior-designer",
@@ -1595,7 +1935,12 @@
     ],
     "mostlySelfEmployed": true,
     "artOrDesign": true,
-    "unsure": "The fit. It’s in the BLS top ten for architecture degrees, but some states limit the work or the title to licensed designers, who need an interior design degree."
+    "unsure": "The fit. It’s in the BLS top ten for architecture degrees, but some states limit the work or the title to licensed designers, who need an interior design degree.",
+    "decision": {
+      "answer": "yes",
+      "by": "Richard",
+      "date": "2026-12-31"
+    }
   },
   {
     "id": "kindergarten-teacher",
@@ -1617,7 +1962,12 @@
     ],
     "mostlySelfEmployed": false,
     "artOrDesign": false,
-    "unsure": "Nearly the same as Elementary school teacher, though BLS gives each its own code. BLS describes the two together on one page."
+    "unsure": "Nearly the same as Elementary school teacher, though BLS gives each its own code. BLS describes the two together on one page.",
+    "decision": {
+      "answer": "yes",
+      "by": "Richard",
+      "date": "2026-12-31"
+    }
   },
   {
     "id": "childcare-center-director",
@@ -1634,7 +1984,12 @@
     ],
     "mostlySelfEmployed": false,
     "artOrDesign": false,
-    "unsure": "The name and the fit. I shortened the BLS name, which also covers preschool directors. BLS says most of these jobs need several years of experience first."
+    "unsure": "The name and the fit. I shortened the BLS name, which also covers preschool directors. BLS says most of these jobs need several years of experience first.",
+    "decision": {
+      "answer": "yes",
+      "by": "Richard",
+      "date": "2026-12-31"
+    }
   },
   {
     "id": "school-principal",
@@ -1656,7 +2011,12 @@
     ],
     "mostlySelfEmployed": false,
     "artOrDesign": false,
-    "unsure": "The name and the fit. The BLS name also covers other school leaders, such as assistant principals. BLS lists a master’s as the typical start, so graduates would move into it years later."
+    "unsure": "The name and the fit. The BLS name also covers other school leaders, such as assistant principals. BLS lists a master’s as the typical start, so graduates would move into it years later.",
+    "decision": {
+      "answer": "yes",
+      "by": "Richard",
+      "date": "2026-12-31"
+    }
   },
   {
     "id": "detective",
@@ -1673,7 +2033,12 @@
     ],
     "mostlySelfEmployed": false,
     "artOrDesign": false,
-    "unsure": "The fit. BLS says detectives typically begin as police officers, so graduates would move into it later. The Criminology guide left it out for that reason. BLS lists a high school diploma as the typical start."
+    "unsure": "The fit. BLS says detectives typically begin as police officers, so graduates would move into it later. The Criminology guide left it out for that reason. BLS lists a high school diploma as the typical start.",
+    "decision": {
+      "answer": "yes",
+      "by": "Richard",
+      "date": "2026-12-31"
+    }
   },
   {
     "id": "social-or-community-service-manager",
@@ -1695,7 +2060,12 @@
     ],
     "mostlySelfEmployed": false,
     "artOrDesign": false,
-    "unsure": "The fit. BLS says experience usually comes first, so Human Services and Social Work graduates would move into it later."
+    "unsure": "The fit. BLS says experience usually comes first, so Human Services and Social Work graduates would move into it later.",
+    "decision": {
+      "answer": "yes",
+      "by": "Richard",
+      "date": "2026-12-31"
+    }
   },
   {
     "id": "healthcare-social-worker",
@@ -1712,7 +2082,12 @@
     ],
     "mostlySelfEmployed": false,
     "artOrDesign": false,
-    "unsure": "The fit. BLS lists a master’s as the typical start, so a bachelor’s in social work usually isn’t enough. It’s also close to the other two social worker jobs, though BLS gives each its own code."
+    "unsure": "The fit. BLS lists a master’s as the typical start, so a bachelor’s in social work usually isn’t enough. It’s also close to the other two social worker jobs, though BLS gives each its own code.",
+    "decision": {
+      "answer": "yes",
+      "by": "Richard",
+      "date": "2026-12-31"
+    }
   },
   {
     "id": "mental-health-or-substance-abuse-social-worker",
@@ -1729,7 +2104,12 @@
     ],
     "mostlySelfEmployed": false,
     "artOrDesign": false,
-    "unsure": "Nearly the same name as Mental health or substance abuse counselor (21-1018), and students could mix them up. BLS gives each its own code. BLS lists a master’s as the typical start."
+    "unsure": "Nearly the same name as Mental health or substance abuse counselor (21-1018), and students could mix them up. BLS gives each its own code. BLS lists a master’s as the typical start.",
+    "decision": {
+      "answer": "yes",
+      "by": "Richard",
+      "date": "2026-12-31"
+    }
   },
   {
     "id": "high-school-special-education-teacher",
@@ -1746,7 +2126,12 @@
     ],
     "mostlySelfEmployed": false,
     "artOrDesign": false,
-    "unsure": "Nearly the same as the other special education teacher jobs, though BLS gives each school level its own code."
+    "unsure": "Nearly the same as the other special education teacher jobs, though BLS gives each school level its own code.",
+    "decision": {
+      "answer": "yes",
+      "by": "Richard",
+      "date": "2026-12-31"
+    }
   },
   {
     "id": "middle-school-special-education-teacher",
@@ -1763,7 +2148,12 @@
     ],
     "mostlySelfEmployed": false,
     "artOrDesign": false,
-    "unsure": "Nearly the same as the other special education teacher jobs, though BLS gives each school level its own code. The guide would still make sense without it."
+    "unsure": "Nearly the same as the other special education teacher jobs, though BLS gives each school level its own code. The guide would still make sense without it.",
+    "decision": {
+      "answer": "no",
+      "by": "Richard",
+      "date": "2026-12-31"
+    }
   },
   {
     "id": "preschool-special-education-teacher",
@@ -1780,7 +2170,12 @@
     ],
     "mostlySelfEmployed": false,
     "artOrDesign": false,
-    "unsure": "Nearly the same as the other special education teacher jobs, though BLS gives each school level its own code. BLS counts few of these jobs."
+    "unsure": "Nearly the same as the other special education teacher jobs, though BLS gives each school level its own code. BLS counts few of these jobs.",
+    "decision": {
+      "answer": "yes",
+      "by": "Richard",
+      "date": "2026-12-31"
+    }
   },
   {
     "id": "farmer-rancher-or-farm-manager",
@@ -1807,7 +2202,12 @@
     ],
     "mostlySelfEmployed": true,
     "artOrDesign": false,
-    "unsure": "The name and the fit. I shortened the BLS name, which also covers people who run greenhouses, nurseries and fish farms, so Horticulture students may not see themselves in it. BLS lists a high school diploma as the typical start, along with five or more years of related experience."
+    "unsure": "The name and the fit. I shortened the BLS name, which also covers people who run greenhouses, nurseries and fish farms, so Horticulture students may not see themselves in it. BLS lists a high school diploma as the typical start, along with five or more years of related experience.",
+    "decision": {
+      "answer": "yes",
+      "by": "Richard",
+      "date": "2026-12-31"
+    }
   },
   {
     "id": "wholesale-sales-representative",
@@ -1824,7 +2224,12 @@
     ],
     "mostlySelfEmployed": false,
     "artOrDesign": false,
-    "unsure": "The code, the name and the fit. I shortened the BLS name. BLS has a separate code for selling technical and scientific products (41-4011), and its page names agriculture as a useful degree for that one. I chose this one because it’s in the BLS top ten for agriculture degrees. BLS lists a high school diploma as the typical start."
+    "unsure": "The code, the name and the fit. I shortened the BLS name. BLS has a separate code for selling technical and scientific products (41-4011), and its page names agriculture as a useful degree for that one. I chose this one because it’s in the BLS top ten for agriculture degrees. BLS lists a high school diploma as the typical start.",
+    "decision": {
+      "answer": "yes",
+      "by": "Richard",
+      "date": "2026-12-31"
+    }
   },
   {
     "id": "animal-scientist",
@@ -1841,7 +2246,12 @@
     ],
     "mostlySelfEmployed": false,
     "artOrDesign": false,
-    "unsure": "The fit. BLS counts only about 3,400 of these jobs and expects about 200 openings a year, so few animal science graduates will work in it. I chose it because the major is named for it."
+    "unsure": "The fit. BLS counts only about 3,400 of these jobs and expects about 200 openings a year, so few animal science graduates will work in it. I chose it because the major is named for it.",
+    "decision": {
+      "answer": "yes",
+      "by": "Richard",
+      "date": "2026-12-31"
+    }
   },
   {
     "id": "agricultural-or-food-inspector",
@@ -1863,7 +2273,12 @@
     ],
     "mostlySelfEmployed": false,
     "artOrDesign": false,
-    "unsure": "The name and the fit. I added “food” because O*NET lists food inspectors here, but the BLS name doesn’t say it. BLS lists a bachelor’s as the typical start, while O*NET says a high school diploma is usually enough."
+    "unsure": "The name and the fit. I added “food” because O*NET lists food inspectors here, but the BLS name doesn’t say it. BLS lists a bachelor’s as the typical start, while O*NET says a high school diploma is usually enough.",
+    "decision": {
+      "answer": "yes",
+      "by": "Richard",
+      "date": "2026-12-31"
+    }
   },
   {
     "id": "conservation-scientist",
@@ -1900,7 +2315,12 @@
     ],
     "mostlySelfEmployed": false,
     "artOrDesign": false,
-    "unsure": "The fit for Conservation Biology and Environmental Studies. The name sounds like work with endangered animals, but BLS mostly describes caring for soil, forests and ranch land. BLS names forestry, natural resources, agriculture and biology degrees, not environmental studies. The fit is clear for Forestry."
+    "unsure": "The fit for Conservation Biology and Environmental Studies. The name sounds like work with endangered animals, but BLS mostly describes caring for soil, forests and ranch land. BLS names forestry, natural resources, agriculture and biology degrees, not environmental studies. The fit is clear for Forestry.",
+    "decision": {
+      "answer": "yes",
+      "by": "Richard",
+      "date": "2026-12-31"
+    }
   },
   {
     "id": "environmental-technician",
@@ -1917,7 +2337,12 @@
     ],
     "mostlySelfEmployed": false,
     "artOrDesign": false,
-    "unsure": "The name and the fit. I shortened the BLS name. BLS lists a two-year degree as the typical start, so a bachelor’s is more than the job usually needs. It’s also close to Environmental scientist, though BLS gives each its own code."
+    "unsure": "The name and the fit. I shortened the BLS name. BLS lists a two-year degree as the typical start, so a bachelor’s is more than the job usually needs. It’s also close to Environmental scientist, though BLS gives each its own code.",
+    "decision": {
+      "answer": "yes",
+      "by": "Richard",
+      "date": "2026-12-31"
+    }
   },
   {
     "id": "fish-or-game-warden",
@@ -1934,7 +2359,12 @@
     ],
     "mostlySelfEmployed": false,
     "artOrDesign": false,
-    "unsure": "The fit. It’s law enforcement work, BLS counts only about 6,200 of these jobs, and it expects the number to shrink. BLS lists a bachelor’s as the typical start but says some state and federal wardens don’t need one."
+    "unsure": "The fit. It’s law enforcement work, BLS counts only about 6,200 of these jobs, and it expects the number to shrink. BLS lists a bachelor’s as the typical start but says some state and federal wardens don’t need one.",
+    "decision": {
+      "answer": "yes",
+      "by": "Richard",
+      "date": "2026-12-31"
+    }
   },
   {
     "id": "food-science-technician",
@@ -1951,7 +2381,12 @@
     ],
     "mostlySelfEmployed": false,
     "artOrDesign": false,
-    "unsure": "The fit. BLS lists a two-year degree as the typical start, so a food science degree is more than the job usually needs. The name is also close to Food scientist, though BLS gives each its own code."
+    "unsure": "The fit. BLS lists a two-year degree as the typical start, so a food science degree is more than the job usually needs. The name is also close to Food scientist, though BLS gives each its own code.",
+    "decision": {
+      "answer": "yes",
+      "by": "Richard",
+      "date": "2026-12-31"
+    }
   },
   {
     "id": "forest-or-conservation-technician",
@@ -1968,7 +2403,12 @@
     ],
     "mostlySelfEmployed": false,
     "artOrDesign": false,
-    "unsure": "The fit. BLS lists a two-year degree as the typical start, so a forestry degree is more than the job usually needs, and BLS expects the number of jobs to shrink. The BLS page about this job wouldn’t open, so I checked the definition on another BLS page."
+    "unsure": "The fit. BLS lists a two-year degree as the typical start, so a forestry degree is more than the job usually needs, and BLS expects the number of jobs to shrink. The BLS page about this job wouldn’t open, so I checked the definition on another BLS page.",
+    "decision": {
+      "answer": "yes",
+      "by": "Richard",
+      "date": "2026-12-31"
+    }
   },
   {
     "id": "soil-or-plant-scientist",
@@ -1985,7 +2425,12 @@
     ],
     "mostlySelfEmployed": false,
     "artOrDesign": false,
-    "unsure": "The name. BLS counts horticulturists here, but Horticulture students may not recognize the job from this name, and the figures cover people who study soil and farm crops too."
+    "unsure": "The name. BLS counts horticulturists here, but Horticulture students may not recognize the job from this name, and the figures cover people who study soil and farm crops too.",
+    "decision": {
+      "answer": "yes",
+      "by": "Richard",
+      "date": "2026-12-31"
+    }
   },
   {
     "id": "landscaping-supervisor",
@@ -2002,7 +2447,12 @@
     ],
     "mostlySelfEmployed": true,
     "artOrDesign": false,
-    "unsure": "The name and the fit. I shortened the BLS name, which also covers lawn care and groundskeeping. BLS lists a high school diploma and some related experience as the typical start, so a horticulture degree is more than the job usually needs."
+    "unsure": "The name and the fit. I shortened the BLS name, which also covers lawn care and groundskeeping. BLS lists a high school diploma and some related experience as the typical start, so a horticulture degree is more than the job usually needs.",
+    "decision": {
+      "answer": "yes",
+      "by": "Richard",
+      "date": "2026-12-31"
+    }
   },
   {
     "id": "environmental-scientist",
@@ -2044,7 +2494,12 @@
     ],
     "mostlySelfEmployed": false,
     "artOrDesign": false,
-    "unsure": "The fit for Environmental Studies. BLS names environmental science, natural resources, biology and physical science degrees, not environmental studies, so those graduates may need more science courses. The fit is clear for Environmental Science."
+    "unsure": "The fit for Environmental Studies. BLS names environmental science, natural resources, biology and physical science degrees, not environmental studies, so those graduates may need more science courses. The fit is clear for Environmental Science.",
+    "decision": {
+      "answer": "yes",
+      "by": "Richard",
+      "date": "2026-12-31"
+    }
   },
   {
     "id": "project-management-specialist",
@@ -2076,7 +2531,12 @@
     ],
     "mostlySelfEmployed": false,
     "artOrDesign": false,
-    "unsure": "The fit for Environmental Studies. It’s in the BLS top ten for natural resources degrees, but BLS names business and project management degrees for it."
+    "unsure": "The fit for Environmental Studies. It’s in the BLS top ten for natural resources degrees, but BLS names business and project management degrees for it.",
+    "decision": {
+      "answer": "yes",
+      "by": "Richard",
+      "date": "2026-12-31"
+    }
   },
   {
     "id": "urban-or-regional-planner",
@@ -2098,7 +2558,12 @@
     ],
     "mostlySelfEmployed": false,
     "artOrDesign": false,
-    "unsure": "The fit for Environmental Studies. BLS lists a master’s as the typical start and doesn’t name environmental studies as a degree for it. The fit is clear for Urban & Regional Planning."
+    "unsure": "The fit for Environmental Studies. BLS lists a master’s as the typical start and doesn’t name environmental studies as a degree for it. The fit is clear for Urban & Regional Planning.",
+    "decision": {
+      "answer": "yes",
+      "by": "Richard",
+      "date": "2026-12-31"
+    }
   },
   {
     "id": "registered-nurse",
@@ -2114,7 +2579,12 @@
       }
     ],
     "mostlySelfEmployed": false,
-    "artOrDesign": false
+    "artOrDesign": false,
+    "decision": {
+      "answer": "yes",
+      "by": "Richard",
+      "date": "2026-12-31"
+    }
   },
   {
     "id": "nurse-practitioner",
@@ -2130,7 +2600,12 @@
       }
     ],
     "mostlySelfEmployed": false,
-    "artOrDesign": false
+    "artOrDesign": false,
+    "decision": {
+      "answer": "yes",
+      "by": "Richard",
+      "date": "2026-12-31"
+    }
   },
   {
     "id": "lawyer",
@@ -2176,7 +2651,12 @@
       }
     ],
     "mostlySelfEmployed": false,
-    "artOrDesign": false
+    "artOrDesign": false,
+    "decision": {
+      "answer": "yes",
+      "by": "Richard",
+      "date": "2026-12-31"
+    }
   },
   {
     "id": "microbiologist",
@@ -2192,7 +2672,12 @@
       }
     ],
     "mostlySelfEmployed": false,
-    "artOrDesign": false
+    "artOrDesign": false,
+    "decision": {
+      "answer": "yes",
+      "by": "Richard",
+      "date": "2026-12-31"
+    }
   },
   {
     "id": "biochemist-or-biophysicist",
@@ -2208,7 +2693,12 @@
       }
     ],
     "mostlySelfEmployed": false,
-    "artOrDesign": false
+    "artOrDesign": false,
+    "decision": {
+      "answer": "yes",
+      "by": "Richard",
+      "date": "2026-12-31"
+    }
   },
   {
     "id": "biological-technician",
@@ -2264,7 +2754,12 @@
       }
     ],
     "mostlySelfEmployed": false,
-    "artOrDesign": false
+    "artOrDesign": false,
+    "decision": {
+      "answer": "yes",
+      "by": "Richard",
+      "date": "2026-12-31"
+    }
   },
   {
     "id": "chemist",
@@ -2290,7 +2785,12 @@
       }
     ],
     "mostlySelfEmployed": false,
-    "artOrDesign": false
+    "artOrDesign": false,
+    "decision": {
+      "answer": "yes",
+      "by": "Richard",
+      "date": "2026-12-31"
+    }
   },
   {
     "id": "forensic-science-technician",
@@ -2306,7 +2806,12 @@
       }
     ],
     "mostlySelfEmployed": false,
-    "artOrDesign": false
+    "artOrDesign": false,
+    "decision": {
+      "answer": "yes",
+      "by": "Richard",
+      "date": "2026-12-31"
+    }
   },
   {
     "id": "geoscientist",
@@ -2322,7 +2827,12 @@
       }
     ],
     "mostlySelfEmployed": false,
-    "artOrDesign": false
+    "artOrDesign": false,
+    "decision": {
+      "answer": "yes",
+      "by": "Richard",
+      "date": "2026-12-31"
+    }
   },
   {
     "id": "hydrologist",
@@ -2343,7 +2853,12 @@
       }
     ],
     "mostlySelfEmployed": false,
-    "artOrDesign": false
+    "artOrDesign": false,
+    "decision": {
+      "answer": "yes",
+      "by": "Richard",
+      "date": "2026-12-31"
+    }
   },
   {
     "id": "physicist",
@@ -2359,7 +2874,12 @@
       }
     ],
     "mostlySelfEmployed": false,
-    "artOrDesign": false
+    "artOrDesign": false,
+    "decision": {
+      "answer": "yes",
+      "by": "Richard",
+      "date": "2026-12-31"
+    }
   },
   {
     "id": "software-developer",
@@ -2425,7 +2945,12 @@
       }
     ],
     "mostlySelfEmployed": false,
-    "artOrDesign": false
+    "artOrDesign": false,
+    "decision": {
+      "answer": "yes",
+      "by": "Richard",
+      "date": "2026-12-31"
+    }
   },
   {
     "id": "computer-systems-analyst",
@@ -2451,7 +2976,12 @@
       }
     ],
     "mostlySelfEmployed": false,
-    "artOrDesign": false
+    "artOrDesign": false,
+    "decision": {
+      "answer": "yes",
+      "by": "Richard",
+      "date": "2026-12-31"
+    }
   },
   {
     "id": "network-administrator",
@@ -2472,7 +3002,12 @@
       }
     ],
     "mostlySelfEmployed": false,
-    "artOrDesign": false
+    "artOrDesign": false,
+    "decision": {
+      "answer": "yes",
+      "by": "Richard",
+      "date": "2026-12-31"
+    }
   },
   {
     "id": "software-tester",
@@ -2493,7 +3028,12 @@
       }
     ],
     "mostlySelfEmployed": false,
-    "artOrDesign": false
+    "artOrDesign": false,
+    "decision": {
+      "answer": "yes",
+      "by": "Richard",
+      "date": "2026-12-31"
+    }
   },
   {
     "id": "data-scientist",
@@ -2529,7 +3069,12 @@
       }
     ],
     "mostlySelfEmployed": false,
-    "artOrDesign": false
+    "artOrDesign": false,
+    "decision": {
+      "answer": "yes",
+      "by": "Richard",
+      "date": "2026-12-31"
+    }
   },
   {
     "id": "statistician",
@@ -2545,7 +3090,12 @@
       }
     ],
     "mostlySelfEmployed": false,
-    "artOrDesign": false
+    "artOrDesign": false,
+    "decision": {
+      "answer": "yes",
+      "by": "Richard",
+      "date": "2026-12-31"
+    }
   },
   {
     "id": "actuary",
@@ -2566,7 +3116,12 @@
       }
     ],
     "mostlySelfEmployed": false,
-    "artOrDesign": false
+    "artOrDesign": false,
+    "decision": {
+      "answer": "yes",
+      "by": "Richard",
+      "date": "2026-12-31"
+    }
   },
   {
     "id": "special-effects-artist-or-animator",
@@ -2597,7 +3152,12 @@
       }
     ],
     "mostlySelfEmployed": true,
-    "artOrDesign": true
+    "artOrDesign": true,
+    "decision": {
+      "answer": "yes",
+      "by": "Richard",
+      "date": "2026-12-31"
+    }
   },
   {
     "id": "aerospace-engineer",
@@ -2618,7 +3178,12 @@
       }
     ],
     "mostlySelfEmployed": false,
-    "artOrDesign": false
+    "artOrDesign": false,
+    "decision": {
+      "answer": "yes",
+      "by": "Richard",
+      "date": "2026-12-31"
+    }
   },
   {
     "id": "bioengineer-or-biomedical-engineer",
@@ -2634,7 +3199,12 @@
       }
     ],
     "mostlySelfEmployed": false,
-    "artOrDesign": false
+    "artOrDesign": false,
+    "decision": {
+      "answer": "yes",
+      "by": "Richard",
+      "date": "2026-12-31"
+    }
   },
   {
     "id": "chemical-engineer",
@@ -2650,7 +3220,12 @@
       }
     ],
     "mostlySelfEmployed": false,
-    "artOrDesign": false
+    "artOrDesign": false,
+    "decision": {
+      "answer": "yes",
+      "by": "Richard",
+      "date": "2026-12-31"
+    }
   },
   {
     "id": "civil-engineer",
@@ -2671,7 +3246,12 @@
       }
     ],
     "mostlySelfEmployed": false,
-    "artOrDesign": false
+    "artOrDesign": false,
+    "decision": {
+      "answer": "yes",
+      "by": "Richard",
+      "date": "2026-12-31"
+    }
   },
   {
     "id": "construction-manager",
@@ -2692,7 +3272,12 @@
       }
     ],
     "mostlySelfEmployed": true,
-    "artOrDesign": false
+    "artOrDesign": false,
+    "decision": {
+      "answer": "yes",
+      "by": "Richard",
+      "date": "2026-12-31"
+    }
   },
   {
     "id": "computer-hardware-engineer",
@@ -2713,7 +3298,12 @@
       }
     ],
     "mostlySelfEmployed": false,
-    "artOrDesign": false
+    "artOrDesign": false,
+    "decision": {
+      "answer": "yes",
+      "by": "Richard",
+      "date": "2026-12-31"
+    }
   },
   {
     "id": "electrical-engineer",
@@ -2734,7 +3324,12 @@
       }
     ],
     "mostlySelfEmployed": false,
-    "artOrDesign": false
+    "artOrDesign": false,
+    "decision": {
+      "answer": "yes",
+      "by": "Richard",
+      "date": "2026-12-31"
+    }
   },
   {
     "id": "environmental-engineer",
@@ -2760,7 +3355,12 @@
       }
     ],
     "mostlySelfEmployed": false,
-    "artOrDesign": false
+    "artOrDesign": false,
+    "decision": {
+      "answer": "yes",
+      "by": "Richard",
+      "date": "2026-12-31"
+    }
   },
   {
     "id": "industrial-engineer",
@@ -2791,7 +3391,12 @@
       }
     ],
     "mostlySelfEmployed": false,
-    "artOrDesign": false
+    "artOrDesign": false,
+    "decision": {
+      "answer": "yes",
+      "by": "Richard",
+      "date": "2026-12-31"
+    }
   },
   {
     "id": "mechanical-engineer",
@@ -2817,7 +3422,12 @@
       }
     ],
     "mostlySelfEmployed": false,
-    "artOrDesign": false
+    "artOrDesign": false,
+    "decision": {
+      "answer": "yes",
+      "by": "Richard",
+      "date": "2026-12-31"
+    }
   },
   {
     "id": "physician-assistant",
@@ -2838,7 +3448,12 @@
       }
     ],
     "mostlySelfEmployed": false,
-    "artOrDesign": false
+    "artOrDesign": false,
+    "decision": {
+      "answer": "yes",
+      "by": "Richard",
+      "date": "2026-12-31"
+    }
   },
   {
     "id": "speech-language-pathologist",
@@ -2859,7 +3474,12 @@
       }
     ],
     "mostlySelfEmployed": false,
-    "artOrDesign": false
+    "artOrDesign": false,
+    "decision": {
+      "answer": "yes",
+      "by": "Richard",
+      "date": "2026-12-31"
+    }
   },
   {
     "id": "audiologist",
@@ -2875,7 +3495,12 @@
       }
     ],
     "mostlySelfEmployed": false,
-    "artOrDesign": false
+    "artOrDesign": false,
+    "decision": {
+      "answer": "yes",
+      "by": "Richard",
+      "date": "2026-12-31"
+    }
   },
   {
     "id": "physical-therapist",
@@ -2896,7 +3521,12 @@
       }
     ],
     "mostlySelfEmployed": false,
-    "artOrDesign": false
+    "artOrDesign": false,
+    "decision": {
+      "answer": "yes",
+      "by": "Richard",
+      "date": "2026-12-31"
+    }
   },
   {
     "id": "occupational-therapist",
@@ -2912,7 +3542,12 @@
       }
     ],
     "mostlySelfEmployed": false,
-    "artOrDesign": false
+    "artOrDesign": false,
+    "decision": {
+      "answer": "yes",
+      "by": "Richard",
+      "date": "2026-12-31"
+    }
   },
   {
     "id": "health-education-specialist",
@@ -2943,7 +3578,12 @@
       }
     ],
     "mostlySelfEmployed": false,
-    "artOrDesign": false
+    "artOrDesign": false,
+    "decision": {
+      "answer": "yes",
+      "by": "Richard",
+      "date": "2026-12-31"
+    }
   },
   {
     "id": "exercise-physiologist",
@@ -2959,7 +3599,12 @@
       }
     ],
     "mostlySelfEmployed": true,
-    "artOrDesign": false
+    "artOrDesign": false,
+    "decision": {
+      "answer": "yes",
+      "by": "Richard",
+      "date": "2026-12-31"
+    }
   },
   {
     "id": "athletic-trainer",
@@ -2975,7 +3620,12 @@
       }
     ],
     "mostlySelfEmployed": false,
-    "artOrDesign": false
+    "artOrDesign": false,
+    "decision": {
+      "answer": "yes",
+      "by": "Richard",
+      "date": "2026-12-31"
+    }
   },
   {
     "id": "dietitian-or-nutritionist",
@@ -2991,7 +3641,12 @@
       }
     ],
     "mostlySelfEmployed": false,
-    "artOrDesign": false
+    "artOrDesign": false,
+    "decision": {
+      "answer": "yes",
+      "by": "Richard",
+      "date": "2026-12-31"
+    }
   },
   {
     "id": "epidemiologist",
@@ -3007,7 +3662,12 @@
       }
     ],
     "mostlySelfEmployed": false,
-    "artOrDesign": false
+    "artOrDesign": false,
+    "decision": {
+      "answer": "yes",
+      "by": "Richard",
+      "date": "2026-12-31"
+    }
   },
   {
     "id": "accountant-or-auditor",
@@ -3023,7 +3683,12 @@
       }
     ],
     "mostlySelfEmployed": false,
-    "artOrDesign": false
+    "artOrDesign": false,
+    "decision": {
+      "answer": "yes",
+      "by": "Richard",
+      "date": "2026-12-31"
+    }
   },
   {
     "id": "financial-analyst",
@@ -3044,7 +3709,12 @@
       }
     ],
     "mostlySelfEmployed": false,
-    "artOrDesign": false
+    "artOrDesign": false,
+    "decision": {
+      "answer": "yes",
+      "by": "Richard",
+      "date": "2026-12-31"
+    }
   },
   {
     "id": "personal-financial-advisor",
@@ -3060,7 +3730,12 @@
       }
     ],
     "mostlySelfEmployed": false,
-    "artOrDesign": false
+    "artOrDesign": false,
+    "decision": {
+      "answer": "yes",
+      "by": "Richard",
+      "date": "2026-12-31"
+    }
   },
   {
     "id": "human-resources-specialist",
@@ -3096,7 +3771,12 @@
       }
     ],
     "mostlySelfEmployed": false,
-    "artOrDesign": false
+    "artOrDesign": false,
+    "decision": {
+      "answer": "yes",
+      "by": "Richard",
+      "date": "2026-12-31"
+    }
   },
   {
     "id": "event-planner",
@@ -3117,7 +3797,12 @@
       }
     ],
     "mostlySelfEmployed": false,
-    "artOrDesign": false
+    "artOrDesign": false,
+    "decision": {
+      "answer": "yes",
+      "by": "Richard",
+      "date": "2026-12-31"
+    }
   },
   {
     "id": "public-relations-specialist",
@@ -3168,7 +3853,12 @@
       }
     ],
     "mostlySelfEmployed": false,
-    "artOrDesign": false
+    "artOrDesign": false,
+    "decision": {
+      "answer": "yes",
+      "by": "Richard",
+      "date": "2026-12-31"
+    }
   },
   {
     "id": "coach-or-scout",
@@ -3189,7 +3879,12 @@
       }
     ],
     "mostlySelfEmployed": false,
-    "artOrDesign": false
+    "artOrDesign": false,
+    "decision": {
+      "answer": "yes",
+      "by": "Richard",
+      "date": "2026-12-31"
+    }
   },
   {
     "id": "anthropologist-or-archeologist",
@@ -3205,7 +3900,12 @@
       }
     ],
     "mostlySelfEmployed": false,
-    "artOrDesign": false
+    "artOrDesign": false,
+    "decision": {
+      "answer": "yes",
+      "by": "Richard",
+      "date": "2026-12-31"
+    }
   },
   {
     "id": "social-science-research-assistant",
@@ -3236,7 +3936,12 @@
       }
     ],
     "mostlySelfEmployed": false,
-    "artOrDesign": false
+    "artOrDesign": false,
+    "decision": {
+      "answer": "yes",
+      "by": "Richard",
+      "date": "2026-12-31"
+    }
   },
   {
     "id": "economist",
@@ -3252,7 +3957,12 @@
       }
     ],
     "mostlySelfEmployed": false,
-    "artOrDesign": false
+    "artOrDesign": false,
+    "decision": {
+      "answer": "yes",
+      "by": "Richard",
+      "date": "2026-12-31"
+    }
   },
   {
     "id": "budget-analyst",
@@ -3268,7 +3978,12 @@
       }
     ],
     "mostlySelfEmployed": false,
-    "artOrDesign": false
+    "artOrDesign": false,
+    "decision": {
+      "answer": "yes",
+      "by": "Richard",
+      "date": "2026-12-31"
+    }
   },
   {
     "id": "writer-or-author",
@@ -3289,7 +4004,12 @@
       }
     ],
     "mostlySelfEmployed": true,
-    "artOrDesign": false
+    "artOrDesign": false,
+    "decision": {
+      "answer": "yes",
+      "by": "Richard",
+      "date": "2026-12-31"
+    }
   },
   {
     "id": "editor",
@@ -3315,7 +4035,12 @@
       }
     ],
     "mostlySelfEmployed": false,
-    "artOrDesign": false
+    "artOrDesign": false,
+    "decision": {
+      "answer": "yes",
+      "by": "Richard",
+      "date": "2026-12-31"
+    }
   },
   {
     "id": "technical-writer",
@@ -3336,7 +4061,12 @@
       }
     ],
     "mostlySelfEmployed": false,
-    "artOrDesign": false
+    "artOrDesign": false,
+    "decision": {
+      "answer": "yes",
+      "by": "Richard",
+      "date": "2026-12-31"
+    }
   },
   {
     "id": "graphic-designer",
@@ -3362,7 +4092,12 @@
       }
     ],
     "mostlySelfEmployed": true,
-    "artOrDesign": true
+    "artOrDesign": true,
+    "decision": {
+      "answer": "yes",
+      "by": "Richard",
+      "date": "2026-12-31"
+    }
   },
   {
     "id": "fashion-designer",
@@ -3378,7 +4113,12 @@
       }
     ],
     "mostlySelfEmployed": true,
-    "artOrDesign": true
+    "artOrDesign": true,
+    "decision": {
+      "answer": "yes",
+      "by": "Richard",
+      "date": "2026-12-31"
+    }
   },
   {
     "id": "journalist",
@@ -3394,7 +4134,12 @@
       }
     ],
     "mostlySelfEmployed": false,
-    "artOrDesign": false
+    "artOrDesign": false,
+    "decision": {
+      "answer": "yes",
+      "by": "Richard",
+      "date": "2026-12-31"
+    }
   },
   {
     "id": "musician-or-singer",
@@ -3410,7 +4155,12 @@
       }
     ],
     "mostlySelfEmployed": true,
-    "artOrDesign": false
+    "artOrDesign": false,
+    "decision": {
+      "answer": "yes",
+      "by": "Richard",
+      "date": "2026-12-31"
+    }
   },
   {
     "id": "preschool-teacher",
@@ -3426,7 +4176,12 @@
       }
     ],
     "mostlySelfEmployed": false,
-    "artOrDesign": false
+    "artOrDesign": false,
+    "decision": {
+      "answer": "yes",
+      "by": "Richard",
+      "date": "2026-12-31"
+    }
   },
   {
     "id": "veterinarian",
@@ -3442,7 +4197,12 @@
       }
     ],
     "mostlySelfEmployed": false,
-    "artOrDesign": false
+    "artOrDesign": false,
+    "decision": {
+      "answer": "yes",
+      "by": "Richard",
+      "date": "2026-12-31"
+    }
   },
   {
     "id": "forester",
@@ -3458,6 +4218,11 @@
       }
     ],
     "mostlySelfEmployed": false,
-    "artOrDesign": false
+    "artOrDesign": false,
+    "decision": {
+      "answer": "yes",
+      "by": "Richard",
+      "date": "2026-12-31"
+    }
   }
 ]
