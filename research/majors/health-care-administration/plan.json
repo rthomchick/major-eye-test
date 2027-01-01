@@ -1,0 +1,185 @@
+{
+  "major": "health-care-administration",
+  "date": "2026-12-31",
+  "jobs": [
+    {
+      "id": "health-services-manager",
+      "need": "must-have",
+      "why": "BLS names health administration as a typical degree for this job, and it’s one of the ten most common jobs for people with a healthcare degree in the BLS field-of-degree data (2024). The guide would mislead students without it."
+    },
+    {
+      "id": "medical-records-specialist",
+      "need": "nice-to-have",
+      "why": "BLS says some health services managers start out in medical records, so it shows an early step. Choosing it is my judgment."
+    },
+    {
+      "id": "management-analyst",
+      "need": "nice-to-have",
+      "why": "It shows a path into advising hospitals and other organizations on how to run better. Choosing it is my judgment."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "field": "tagline",
+      "required": true,
+      "ask": "What do health care administration students learn that business administration and public health students learn less, such as insurance, health law and how hospitals run?"
+    },
+    {
+      "id": "q2",
+      "field": "whatItsLike.overview",
+      "required": true,
+      "ask": "What do bachelor’s programs in health care administration cover, and how is the degree split between business courses and courses about the health system?"
+    },
+    {
+      "id": "q3",
+      "field": "whatItsLike.firstYearCourses.courses",
+      "required": true,
+      "ask": "Which courses do health care administration students usually take in the first year, at a four-year college and at a community college?"
+    },
+    {
+      "id": "q4",
+      "field": "whatItsLike.inCollege.tags",
+      "required": true,
+      "ask": "Do programs require an internship in a hospital, clinic or nursing home, and how much of the work is group projects, presentations and case studies?"
+    },
+    {
+      "id": "q5",
+      "field": "whatItsLike.atWork.tags",
+      "required": true,
+      "ask": "What do health services managers do in a normal week, where do they work, and how often are they on call or working evenings and weekends?"
+    },
+    {
+      "id": "q6",
+      "field": "whatItsLike.sliders",
+      "required": true,
+      "ask": "Which accounting, finance, statistics and math courses do health care administration programs require?"
+    },
+    {
+      "id": "q7",
+      "field": "whatItsLike.sliders",
+      "required": true,
+      "ask": "How much science does the degree require, and do students have any contact with patients?"
+    },
+    {
+      "id": "q8",
+      "field": "whatItsLike.sliders",
+      "required": true,
+      "ask": "How much of a health services manager’s day is spent with staff and in meetings, compared with budgets, records and rules?"
+    },
+    {
+      "id": "q9",
+      "field": "whatItsLike.sliders",
+      "required": true,
+      "ask": "How common is a master’s degree in this field, and which jobs ask for one?"
+    },
+    {
+      "id": "q10",
+      "field": "whoItFits.interestScores",
+      "required": true,
+      "ask": "Which daily tasks and interest ratings does O*NET list for health services managers, medical records specialists and management analysts, and what do they show about each of the six interest types?"
+    },
+    {
+      "id": "q11",
+      "field": "whatItsLike.dayInTheLife",
+      "required": false,
+      "ask": "What does a day look like for a health care administration student with classes, a group project and a job or internship, including students in online programs?"
+    },
+    {
+      "id": "q12",
+      "field": "getReady.howYouGetIn",
+      "required": true,
+      "ask": "Is health care administration usually open to any admitted student, or do some colleges make students apply to a business or health school first?"
+    },
+    {
+      "id": "q13",
+      "field": "getReady.whereToCheck",
+      "required": true,
+      "ask": "Where can a student check whether a health care administration program is certified or accredited, and does it matter for a bachelor’s degree?"
+    },
+    {
+      "id": "q14",
+      "field": "getReady.collegesLookFor.everyone",
+      "required": true,
+      "ask": "Which high school classes, grades or other factors do colleges say they use to admit first-year students to health care administration, or to the business or health school that holds it?"
+    },
+    {
+      "id": "q15",
+      "field": "getReady.collegesLookFor.transfer",
+      "required": false,
+      "ask": "Which courses and grades do colleges ask of students transferring into health care administration, and do they accept credits from two-year health career degrees?"
+    },
+    {
+      "id": "q16",
+      "field": "getReady.whatToDo.communityCollege",
+      "required": true,
+      "ask": "Which courses, such as accounting, statistics and medical terms, can a student finish at a community college, and is there a two-year degree that transfers?"
+    },
+    {
+      "id": "q17",
+      "field": "getReady.pathway.communityCollege",
+      "required": true,
+      "ask": "How do a transfer degree and a job-focused degree, such as health information or medical office work, differ when a student wants a bachelor’s later?"
+    },
+    {
+      "id": "q18",
+      "field": "getReady.pathway.highSchool",
+      "required": true,
+      "ask": "Which high school classes and activities, such as math, business, volunteering or an office job in a clinic, do colleges or official sources recommend?"
+    },
+    {
+      "id": "q19",
+      "field": "careers.beforeFirstJob",
+      "required": true,
+      "ask": "Which first jobs do health care administration graduates usually get, and what experience do employers look for before someone manages a department?"
+    },
+    {
+      "id": "q20",
+      "field": "careers.jobs.line",
+      "required": false,
+      "ask": "How long do people usually work in health care before they become a health services manager, and when is a master’s expected?"
+    },
+    {
+      "id": "q21",
+      "field": "careers.jobs.line",
+      "required": false,
+      "ask": "What degree, training hours, exam and state license does a nursing home administrator need?"
+    },
+    {
+      "id": "q22",
+      "field": "careers.jobs.line",
+      "required": false,
+      "ask": "Which certifications do medical records employers ask for, and does a health care administration degree prepare students for them?"
+    },
+    {
+      "id": "q23",
+      "field": "careers.jobs.line",
+      "required": false,
+      "ask": "How do people move into advising hospitals and health companies, and how much experience do they need first?"
+    },
+    {
+      "id": "q24",
+      "field": "careers.whatAiChanges",
+      "required": true,
+      "ask": "Which parts of health services managers’, medical records specialists’ and management analysts’ work do BLS or other official sources say AI may change, and which parts still depend on a person?"
+    },
+    {
+      "id": "q25",
+      "field": "getReady.tips",
+      "required": true,
+      "ask": "What free ways can a high school student learn about business or the health system if their school has no class in either?"
+    },
+    {
+      "id": "q26",
+      "field": "getReady.tips",
+      "required": true,
+      "ask": "What can a community college student do if their college has no health care administration courses?"
+    }
+  ],
+  "flags": [
+    "If Richard turns down both other jobs, the guide has fewer than two jobs and the plan has to be revised.",
+    "Health services manager usually takes some experience first, so the guide shouldn’t present it as a sure first job. Question 19 looks for real first jobs.",
+    "Nursing home administrator is a licensed job, but BLS counts it under Health services manager. Question 21 covers it in words.",
+    "The BLS field-of-degree data covers all healthcare degrees together, not this major alone. More than half of them are in nursing."
+  ]
+}

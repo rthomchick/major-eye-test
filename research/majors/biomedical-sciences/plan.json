@@ -1,0 +1,191 @@
+{
+  "major": "biomedical-sciences",
+  "date": "2026-12-31",
+  "jobs": [
+    {
+      "id": "physician",
+      "need": "must-have",
+      "why": "The most common job for people with a biology degree in the BLS field-of-degree data (2024). Many students pick this major to prepare for medical school, so leaving it out would mislead them."
+    },
+    {
+      "id": "physician-assistant",
+      "need": "nice-to-have",
+      "why": "BLS says people who enter these programs often have a bachelor’s in healthcare or a related field, such as biology. It shows a shorter path to treating patients. Choosing it is my judgment."
+    },
+    {
+      "id": "medical-scientist",
+      "need": "nice-to-have",
+      "why": "One of the ten most common jobs for people with a biology degree in the BLS field-of-degree data (2024), and it’s about research on human disease."
+    },
+    {
+      "id": "biological-technician",
+      "need": "nice-to-have",
+      "why": "BLS says it usually starts with a bachelor’s degree in biology or a related field, so it shows a path without graduate school. Choosing it is my judgment."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "field": "tagline",
+      "required": true,
+      "ask": "What do biomedical sciences students study about the human body and disease that biology students study less?"
+    },
+    {
+      "id": "q2",
+      "field": "whatItsLike.overview",
+      "required": true,
+      "ask": "What do bachelor’s programs in biomedical sciences cover, such as anatomy, physiology, genetics, immunology and disease, and how do they differ from biology or biochemistry programs?"
+    },
+    {
+      "id": "q3",
+      "field": "whatItsLike.firstYearCourses.courses",
+      "required": true,
+      "ask": "Which courses do biomedical sciences students usually take in the first year, at a four-year college and at a community college?"
+    },
+    {
+      "id": "q4",
+      "field": "whatItsLike.inCollege.tags",
+      "required": true,
+      "ask": "How much lab work do biomedical sciences programs require, and do they include research, a health care placement or work with human tissue?"
+    },
+    {
+      "id": "q5",
+      "field": "whatItsLike.atWork.tags",
+      "required": true,
+      "ask": "What settings do biomedical sciences graduates work in, such as hospitals, clinics and research labs, and how different are the daily routines?"
+    },
+    {
+      "id": "q6",
+      "field": "whatItsLike.sliders",
+      "required": true,
+      "ask": "Which math and statistics courses do biomedical sciences programs require, and is calculus always one of them?"
+    },
+    {
+      "id": "q7",
+      "field": "whatItsLike.sliders",
+      "required": true,
+      "ask": "How many biology, chemistry and physics courses with labs does the degree require?"
+    },
+    {
+      "id": "q8",
+      "field": "whatItsLike.sliders",
+      "required": true,
+      "ask": "How much of the degree is learning terms and systems, compared with solving problems and running experiments?"
+    },
+    {
+      "id": "q9",
+      "field": "whatItsLike.sliders",
+      "required": true,
+      "ask": "How common is medical, graduate or other health school after this degree, and which jobs are open with the bachelor’s alone?"
+    },
+    {
+      "id": "q10",
+      "field": "whoItFits.interestScores",
+      "required": true,
+      "ask": "Which daily tasks and interest ratings does O*NET list for physicians, physician assistants, medical scientists and biological technicians, and what do they show about each of the six interest types?"
+    },
+    {
+      "id": "q11",
+      "field": "whatItsLike.dayInTheLife",
+      "required": false,
+      "ask": "What does a day look like for a biomedical sciences student with lectures, a lab and a job, a commute or time in a clinic?"
+    },
+    {
+      "id": "q12",
+      "field": "getReady.howYouGetIn",
+      "required": true,
+      "ask": "Is biomedical sciences usually open to any admitted student, or do some colleges limit it or require certain grades in first-year science courses?"
+    },
+    {
+      "id": "q13",
+      "field": "getReady.whereToCheck",
+      "required": true,
+      "ask": "Where can a student check whether a college limits entry to biomedical sciences, and whether the degree includes the courses medical and physician assistant programs ask for?"
+    },
+    {
+      "id": "q14",
+      "field": "getReady.collegesLookFor.everyone",
+      "required": true,
+      "ask": "Which high school science and math classes, grades or other factors do colleges say they use to admit first-year students to biomedical sciences?"
+    },
+    {
+      "id": "q15",
+      "field": "getReady.collegesLookFor.transfer",
+      "required": false,
+      "ask": "Which biology, chemistry, physics and math courses, and what grades, do colleges ask of students transferring into biomedical sciences?"
+    },
+    {
+      "id": "q16",
+      "field": "getReady.whatToDo.communityCollege",
+      "required": true,
+      "ask": "Which biology, chemistry and math courses for the major can a student finish at a community college, and do medical schools accept science courses taken there?"
+    },
+    {
+      "id": "q17",
+      "field": "getReady.pathway.communityCollege",
+      "required": true,
+      "ask": "Which two-year transfer degree fits biomedical sciences, should students finish whole biology and chemistry sequences before transfer, and do science credits expire?"
+    },
+    {
+      "id": "q18",
+      "field": "getReady.pathway.highSchool",
+      "required": true,
+      "ask": "Which high school classes and health experiences, such as anatomy or volunteering at a hospital, do colleges or official sources recommend, and are there age limits?"
+    },
+    {
+      "id": "q19",
+      "field": "careers.beforeFirstJob",
+      "required": true,
+      "ask": "What do official or association sources suggest biomedical sciences students do before a first job or health school, such as lab research, shadowing or paid work with patients?"
+    },
+    {
+      "id": "q20",
+      "field": "careers.jobs.line",
+      "required": false,
+      "ask": "What does a student need to get into medical school, including courses, the entrance exam and experience, and how long does the training take?"
+    },
+    {
+      "id": "q21",
+      "field": "careers.jobs.line",
+      "required": false,
+      "ask": "Which courses and how many hours of work with patients do physician assistant programs ask for, and how long is the program?"
+    },
+    {
+      "id": "q22",
+      "field": "careers.jobs.line",
+      "required": false,
+      "ask": "Does a medical scientist usually need a PhD, a medical degree or both, and what research experience helps a student get in?"
+    },
+    {
+      "id": "q23",
+      "field": "careers.jobs.line",
+      "required": false,
+      "ask": "Can a biomedical sciences graduate work in a hospital lab, or does that take an accredited medical laboratory program and a certification?"
+    },
+    {
+      "id": "q24",
+      "field": "careers.whatAiChanges",
+      "required": true,
+      "ask": "Which parts of physicians’, physician assistants’, medical scientists’ and lab technicians’ work do BLS or other official sources say AI may change, and which parts stay hands-on?"
+    },
+    {
+      "id": "q25",
+      "field": "getReady.tips",
+      "required": true,
+      "ask": "What free options can a high school student use if their school has no anatomy or advanced biology class?"
+    },
+    {
+      "id": "q26",
+      "field": "getReady.tips",
+      "required": true,
+      "ask": "What can a community college student do if their college has no research, anatomy or organic chemistry courses?"
+    }
+  ],
+  "flags": [
+    "The BLS field-of-degree data covers all biology degrees together, not this major alone. It doesn’t name biomedical sciences separately.",
+    "Three of the four jobs need school after college. If Richard turns down Biological technician, the guide would suggest that every path does, so the plan has to be revised.",
+    "This guide and Biology share two jobs. Questions 1 and 2 look for what’s different, so the two guides don’t read the same.",
+    "Medical laboratory technologist is already on the list for Microbiology. I left it out here because it may need its own accredited program. Question 23 checks that.",
+    "The official source list has no group for physician assistant programs. The researcher should find it through the Council for Higher Education Accreditation."
+  ]
+}

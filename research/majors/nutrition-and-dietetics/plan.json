@@ -1,0 +1,185 @@
+{
+  "major": "nutrition-and-dietetics",
+  "date": "2026-12-31",
+  "jobs": [
+    {
+      "id": "dietitian-or-nutritionist",
+      "need": "must-have",
+      "why": "BLS names dietetics and nutrition as typical degrees for this job, and it’s the job the major is named for. The guide would mislead students without it."
+    },
+    {
+      "id": "health-education-specialist",
+      "need": "nice-to-have",
+      "why": "BLS says employers may accept healthcare and related majors, and it starts with a bachelor’s degree. Choosing it is my judgment."
+    },
+    {
+      "id": "food-scientist",
+      "need": "nice-to-have",
+      "why": "It shows the food industry side of the major, and it usually starts with a bachelor’s degree. Choosing it is my judgment."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "field": "tagline",
+      "required": true,
+      "ask": "What do nutrition and dietetics students learn about food and the body that food science, health sciences and kinesiology students learn less?"
+    },
+    {
+      "id": "q2",
+      "field": "whatItsLike.overview",
+      "required": true,
+      "ask": "What do bachelor’s programs in nutrition and dietetics cover, and how do a nutrition degree and an accredited dietetics degree differ?"
+    },
+    {
+      "id": "q3",
+      "field": "whatItsLike.firstYearCourses.courses",
+      "required": true,
+      "ask": "Which courses do nutrition and dietetics students usually take in the first year, at a four-year college and at a community college?"
+    },
+    {
+      "id": "q4",
+      "field": "whatItsLike.inCollege.tags",
+      "required": true,
+      "ask": "How much time do students spend in science labs, food labs or kitchens, and with patients or community groups?"
+    },
+    {
+      "id": "q5",
+      "field": "whatItsLike.atWork.tags",
+      "required": true,
+      "ask": "Where do dietitians work, such as hospitals, schools, clinics and sports teams, and what do they do in a normal week?"
+    },
+    {
+      "id": "q6",
+      "field": "whatItsLike.sliders",
+      "required": true,
+      "ask": "Which math and statistics courses do nutrition and dietetics programs require?"
+    },
+    {
+      "id": "q7",
+      "field": "whatItsLike.sliders",
+      "required": true,
+      "ask": "How many chemistry, biochemistry, biology and physiology courses does the degree require?"
+    },
+    {
+      "id": "q8",
+      "field": "whatItsLike.sliders",
+      "required": true,
+      "ask": "How common is graduate school after this degree, and what can graduates do with a bachelor’s alone?"
+    },
+    {
+      "id": "q9",
+      "field": "whatItsLike.sliders",
+      "required": true,
+      "ask": "How much of a dietitian’s day is spent talking with people, compared with planning, writing notes and checking data?"
+    },
+    {
+      "id": "q10",
+      "field": "whoItFits.interestScores",
+      "required": true,
+      "ask": "Which daily tasks and interest ratings does O*NET list for dietitians, health education specialists and food scientists, and what do they show about each of the six interest types?"
+    },
+    {
+      "id": "q11",
+      "field": "whatItsLike.dayInTheLife",
+      "required": false,
+      "ask": "What does a day look like for a nutrition student with a chemistry or food lab, other classes and a job or a commute?"
+    },
+    {
+      "id": "q12",
+      "field": "getReady.howYouGetIn",
+      "required": true,
+      "ask": "Is nutrition and dietetics usually open to any admitted student, or do students apply to the dietetics program after the first year or two?"
+    },
+    {
+      "id": "q13",
+      "field": "getReady.whereToCheck",
+      "required": true,
+      "ask": "Where can a student check that a dietetics program is accredited, and why does that matter for becoming a registered dietitian?"
+    },
+    {
+      "id": "q14",
+      "field": "getReady.collegesLookFor.everyone",
+      "required": true,
+      "ask": "Which high school classes, grades or other factors do colleges say they use to admit first-year students to nutrition and dietetics?"
+    },
+    {
+      "id": "q15",
+      "field": "getReady.collegesLookFor.transfer",
+      "required": false,
+      "ask": "Which chemistry, biology and nutrition courses, and what grades, do colleges ask of students transferring into nutrition and dietetics?"
+    },
+    {
+      "id": "q16",
+      "field": "getReady.whatToDo.communityCollege",
+      "required": true,
+      "ask": "Which courses for the major can a student finish at a community college, and how does a two-year dietetic technician program compare with the transfer path?"
+    },
+    {
+      "id": "q17",
+      "field": "getReady.pathway.communityCollege",
+      "required": true,
+      "ask": "Should a student finish the chemistry and anatomy sequences before transfer, do science credits expire, and do accredited dietetics programs accept an introductory nutrition course from a community college?"
+    },
+    {
+      "id": "q18",
+      "field": "getReady.pathway.highSchool",
+      "required": true,
+      "ask": "Which high school classes and activities, such as chemistry, cooking, food service jobs or food bank volunteering, do colleges or official sources recommend?"
+    },
+    {
+      "id": "q19",
+      "field": "careers.beforeFirstJob",
+      "required": true,
+      "ask": "What does someone need before working as a registered dietitian today, including the graduate degree, supervised practice hours, national exam and state license?"
+    },
+    {
+      "id": "q20",
+      "field": "careers.jobs.line",
+      "required": false,
+      "ask": "When did a graduate degree become required for the registered dietitian exam, which routes combine it with supervised practice, and how long do they take?"
+    },
+    {
+      "id": "q21",
+      "field": "careers.jobs.line",
+      "required": false,
+      "ask": "Which states license dietitians or nutritionists, and who can call themselves a nutritionist without a license?"
+    },
+    {
+      "id": "q22",
+      "field": "careers.jobs.line",
+      "required": false,
+      "ask": "Can a nutrition graduate work as a health education specialist, and which certification do employers ask for?"
+    },
+    {
+      "id": "q23",
+      "field": "careers.jobs.line",
+      "required": false,
+      "ask": "Which extra courses, such as food chemistry or food microbiology, does a nutrition graduate need to work in food science?"
+    },
+    {
+      "id": "q24",
+      "field": "careers.whatAiChanges",
+      "required": true,
+      "ask": "Which parts of dietitians’, health education specialists’ and food scientists’ work do BLS or other official sources say AI may change, and which parts still depend on a person?"
+    },
+    {
+      "id": "q25",
+      "field": "getReady.tips",
+      "required": true,
+      "ask": "What free, trustworthy ways can a high school student learn about nutrition if their school has no nutrition or advanced chemistry class?"
+    },
+    {
+      "id": "q26",
+      "field": "getReady.tips",
+      "required": true,
+      "ask": "What can a community college student do if their college has no nutrition courses or dietetics program?"
+    }
+  ],
+  "flags": [
+    "BLS lists a bachelor’s degree as the typical start for dietitians, and the page shows that figure. The official source list says becoming a dietitian includes a graduate degree. Questions 19 and 20 check this, and the job’s “How to start” line needs to explain it, or students would be misled.",
+    "If Richard turns down both other jobs, the guide has fewer than two jobs and the plan has to be revised.",
+    "BLS puts nutrition degrees under interdisciplinary studies in its field-of-degree data (2024), with many unrelated majors. Dietitian is one of the most common jobs in that group, but the data doesn’t show nutrition alone.",
+    "Food and body topics can be sensitive for students with eating disorders. The drafter should keep the wording neutral and leave out weight loss."
+  ]
+}

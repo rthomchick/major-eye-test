@@ -103,6 +103,11 @@
         "id": "information-systems",
         "need": "nice-to-have",
         "why": "One of the ten most common jobs for people with a computing degree in the BLS field-of-degree data (2024), and it uses the business half of the major."
+      },
+      {
+        "id": "health-care-administration",
+        "need": "nice-to-have",
+        "why": "It shows a path into advising hospitals and other organizations on how to run better. Choosing it is my judgment."
       }
     ],
     "mostlySelfEmployed": false,
@@ -137,11 +142,26 @@
         "id": "nursing",
         "need": "nice-to-have",
         "why": "One of the most common jobs for people with a healthcare degree in the same BLS data, and it shows a path away from direct patient care."
+      },
+      {
+        "id": "health-care-administration",
+        "need": "must-have",
+        "why": "BLS names health administration as a typical degree for this job, and it’s one of the ten most common jobs for people with a healthcare degree in the BLS field-of-degree data (2024). The guide would mislead students without it."
+      },
+      {
+        "id": "health-sciences",
+        "need": "nice-to-have",
+        "why": "One of the ten most common jobs in the same BLS data, and it shows a path away from direct patient care."
+      },
+      {
+        "id": "public-health",
+        "need": "nice-to-have",
+        "why": "BLS names public health administration as a related degree, and it’s one of the ten most common jobs for people with a healthcare degree in the BLS field-of-degree data (2024)."
       }
     ],
     "mostlySelfEmployed": false,
     "artOrDesign": false,
-    "unsure": "The fit. BLS says some related experience is typical first, so nurses would move into it later."
+    "unsure": "The fit. BLS says some related experience is typical first, so graduates of Nursing, Health Sciences and Public Health would move into it later. Health Care Administration graduates may start in another job too, but it’s still must-have for that guide."
   },
   {
     "id": "philosophy-or-religion-professor",
@@ -181,6 +201,11 @@
         "id": "neuroscience",
         "need": "nice-to-have",
         "why": "The most common job for people with a biology degree in the same BLS data. Neurologists are counted separately, but this covers more graduates."
+      },
+      {
+        "id": "biomedical-sciences",
+        "need": "must-have",
+        "why": "The most common job for people with a biology degree in the BLS field-of-degree data (2024). Many students pick this major to prepare for medical school, so leaving it out would mislead them."
       }
     ],
     "mostlySelfEmployed": false,
@@ -215,6 +240,11 @@
         "id": "neuroscience",
         "need": "must-have",
         "why": "It’s the closest BLS job to brain research, and one of the most common jobs for people with a biology degree in the BLS field-of-degree data (2024)."
+      },
+      {
+        "id": "biomedical-sciences",
+        "need": "nice-to-have",
+        "why": "One of the ten most common jobs for people with a biology degree in the BLS field-of-degree data (2024), and it’s about research on human disease."
       }
     ],
     "mostlySelfEmployed": false,
@@ -427,6 +457,74 @@
     "unsure": "The name and the fit. Students may not know this name. BLS names logistics, supply chain and business degrees for it, not engineering."
   },
   {
+    "id": "medical-records-specialist",
+    "name": "Medical records specialist",
+    "blsCode": "29-2072",
+    "blsName": "Medical Records Specialists",
+    "codeSource": "downloads/occupation.xlsx, sheet “Table 1.2”, row 485",
+    "majors": [
+      {
+        "id": "health-care-administration",
+        "need": "nice-to-have",
+        "why": "BLS says some health services managers start out in medical records, so it shows an early step. Choosing it is my judgment."
+      }
+    ],
+    "mostlySelfEmployed": false,
+    "artOrDesign": false,
+    "unsure": "The fit. BLS lists a certificate after high school as the typical start, so a health care administration degree is more than the job usually needs."
+  },
+  {
+    "id": "fitness-trainer",
+    "name": "Fitness trainer or instructor",
+    "blsCode": "39-9031",
+    "blsName": "Exercise Trainers and Group Fitness Instructors",
+    "codeSource": "downloads/occupation.xlsx, sheet “Table 1.2”, row 641",
+    "majors": [
+      {
+        "id": "kinesiology-and-exercise-science",
+        "need": "nice-to-have",
+        "why": "One of the ten most common jobs in the same BLS data. BLS says employers may prefer a degree in exercise science or kinesiology."
+      }
+    ],
+    "mostlySelfEmployed": false,
+    "artOrDesign": false,
+    "unsure": "The fit. BLS lists a high school diploma as the typical start, so a kinesiology degree is more than the job usually needs, though BLS says employers may prefer one."
+  },
+  {
+    "id": "food-scientist",
+    "name": "Food scientist",
+    "blsCode": "19-1012",
+    "blsName": "Food Scientists and Technologists",
+    "codeSource": "downloads/occupation.xlsx, sheet “Table 1.2”, row 171",
+    "majors": [
+      {
+        "id": "nutrition-and-dietetics",
+        "need": "nice-to-have",
+        "why": "It shows the food industry side of the major, and it usually starts with a bachelor’s degree. Choosing it is my judgment."
+      }
+    ],
+    "mostlySelfEmployed": false,
+    "artOrDesign": false,
+    "unsure": "The fit for Nutrition & Dietetics. BLS says people prepare with food chemistry, food microbiology and food engineering classes, which a nutrition degree may not cover in full."
+  },
+  {
+    "id": "community-health-worker",
+    "name": "Community health worker",
+    "blsCode": "21-1094",
+    "blsName": "Community Health Workers",
+    "codeSource": "downloads/occupation.xlsx, sheet “Table 1.2”, row 250",
+    "majors": [
+      {
+        "id": "public-health",
+        "need": "nice-to-have",
+        "why": "It shows the face-to-face side of public health, and BLS says it can lead to health education work. Choosing it is my judgment."
+      }
+    ],
+    "mostlySelfEmployed": false,
+    "artOrDesign": false,
+    "unsure": "The fit. BLS lists a high school diploma as the typical start, so a public health degree is more than the job usually needs."
+  },
+  {
     "id": "registered-nurse",
     "name": "Registered nurse",
     "blsCode": "29-1141",
@@ -542,6 +640,11 @@
         "id": "neuroscience",
         "need": "nice-to-have",
         "why": "BLS says it usually starts with a bachelor’s degree in biology or a related field, so it shows a path without graduate school. Choosing it for neuroscience is my judgment."
+      },
+      {
+        "id": "biomedical-sciences",
+        "need": "nice-to-have",
+        "why": "BLS says it usually starts with a bachelor’s degree in biology or a related field, so it shows a path without graduate school. Choosing it is my judgment."
       }
     ],
     "mostlySelfEmployed": false,
@@ -1086,6 +1189,186 @@
         "id": "mechanical-engineering",
         "need": "must-have",
         "why": "BLS says this job typically starts with a bachelor’s in mechanical engineering or mechanical engineering technology, and it’s one of the ten most common jobs for people with an engineering degree in the BLS field-of-degree data (2024). The guide would mislead students without it."
+      }
+    ],
+    "mostlySelfEmployed": false,
+    "artOrDesign": false
+  },
+  {
+    "id": "physician-assistant",
+    "name": "Physician assistant",
+    "blsCode": "29-1071",
+    "blsName": "Physician Assistants",
+    "codeSource": "downloads/occupation.xlsx, sheet “Table 1.2”, row 425",
+    "majors": [
+      {
+        "id": "biomedical-sciences",
+        "need": "nice-to-have",
+        "why": "BLS says people who enter these programs often have a bachelor’s in healthcare or a related field, such as biology. It shows a shorter path to treating patients. Choosing it is my judgment."
+      },
+      {
+        "id": "health-sciences",
+        "need": "nice-to-have",
+        "why": "BLS says people who enter these programs often have a bachelor’s in healthcare or a related field. Choosing it is my judgment."
+      }
+    ],
+    "mostlySelfEmployed": false,
+    "artOrDesign": false
+  },
+  {
+    "id": "speech-language-pathologist",
+    "name": "Speech-language pathologist",
+    "blsCode": "29-1127",
+    "blsName": "Speech-Language Pathologists",
+    "codeSource": "downloads/occupation.xlsx, sheet “Table 1.2”, row 433",
+    "majors": [
+      {
+        "id": "communication-sciences-and-disorders",
+        "need": "must-have",
+        "why": "One of the ten most common jobs for people with a healthcare degree in the BLS field-of-degree data (2024), and the job most closely tied to this major. The guide would mislead students without it."
+      }
+    ],
+    "mostlySelfEmployed": false,
+    "artOrDesign": false
+  },
+  {
+    "id": "audiologist",
+    "name": "Audiologist",
+    "blsCode": "29-1181",
+    "blsName": "Audiologists",
+    "codeSource": "downloads/occupation.xlsx, sheet “Table 1.2”, row 441",
+    "majors": [
+      {
+        "id": "communication-sciences-and-disorders",
+        "need": "must-have",
+        "why": "It’s the hearing side of the major, and without it the guide would have fewer than two jobs. Choosing it is my judgment, because it isn’t in the BLS top ten."
+      }
+    ],
+    "mostlySelfEmployed": false,
+    "artOrDesign": false
+  },
+  {
+    "id": "physical-therapist",
+    "name": "Physical therapist",
+    "blsCode": "29-1123",
+    "blsName": "Physical Therapists",
+    "codeSource": "downloads/occupation.xlsx, sheet “Table 1.2”, row 429",
+    "majors": [
+      {
+        "id": "health-sciences",
+        "need": "must-have",
+        "why": "One of the ten most common jobs for people with a healthcare degree in the BLS field-of-degree data (2024). Many jobs students expect from this major need graduate school, and the guide would hide that without an example."
+      },
+      {
+        "id": "kinesiology-and-exercise-science",
+        "need": "must-have",
+        "why": "The most common job for people with a recreation and fitness degree in the BLS field-of-degree data (2024). Leaving it out would hide where many graduates go and how much school it takes."
+      }
+    ],
+    "mostlySelfEmployed": false,
+    "artOrDesign": false
+  },
+  {
+    "id": "occupational-therapist",
+    "name": "Occupational therapist",
+    "blsCode": "29-1122",
+    "blsName": "Occupational Therapists",
+    "codeSource": "downloads/occupation.xlsx, sheet “Table 1.2”, row 428",
+    "majors": [
+      {
+        "id": "health-sciences",
+        "need": "nice-to-have",
+        "why": "Also one of the ten most common jobs in the same BLS data. BLS says the graduate programs may accept any bachelor’s, as long as students have the science courses."
+      }
+    ],
+    "mostlySelfEmployed": false,
+    "artOrDesign": false
+  },
+  {
+    "id": "health-education-specialist",
+    "name": "Health education specialist",
+    "blsCode": "21-1091",
+    "blsName": "Health Education Specialists",
+    "codeSource": "downloads/occupation.xlsx, sheet “Table 1.2”, row 247",
+    "majors": [
+      {
+        "id": "health-sciences",
+        "need": "nice-to-have",
+        "why": "BLS lists a bachelor’s degree as the typical start, so it shows a path without graduate school. Choosing it is my judgment."
+      },
+      {
+        "id": "nutrition-and-dietetics",
+        "need": "nice-to-have",
+        "why": "BLS says employers may accept healthcare and related majors, and it starts with a bachelor’s degree. Choosing it is my judgment."
+      },
+      {
+        "id": "public-health",
+        "need": "nice-to-have",
+        "why": "BLS lists a bachelor’s degree as the typical start, so it shows a path without graduate school. Choosing it is my judgment."
+      }
+    ],
+    "mostlySelfEmployed": false,
+    "artOrDesign": false
+  },
+  {
+    "id": "exercise-physiologist",
+    "name": "Exercise physiologist",
+    "blsCode": "29-1128",
+    "blsName": "Exercise Physiologists",
+    "codeSource": "downloads/occupation.xlsx, sheet “Table 1.2”, row 434",
+    "majors": [
+      {
+        "id": "kinesiology-and-exercise-science",
+        "need": "must-have",
+        "why": "BLS names exercise science and kinesiology as typical degrees for this job, and it usually starts with a bachelor’s. The guide would mislead students without it."
+      }
+    ],
+    "mostlySelfEmployed": true,
+    "artOrDesign": false
+  },
+  {
+    "id": "athletic-trainer",
+    "name": "Athletic trainer",
+    "blsCode": "29-9091",
+    "blsName": "Athletic Trainers",
+    "codeSource": "downloads/occupation.xlsx, sheet “Table 1.2”, row 494",
+    "majors": [
+      {
+        "id": "kinesiology-and-exercise-science",
+        "need": "nice-to-have",
+        "why": "Students often connect this job with the major, and BLS says it now typically takes a master’s degree. Choosing it is my judgment."
+      }
+    ],
+    "mostlySelfEmployed": false,
+    "artOrDesign": false
+  },
+  {
+    "id": "dietitian-or-nutritionist",
+    "name": "Dietitian or nutritionist",
+    "blsCode": "29-1031",
+    "blsName": "Dietitians and Nutritionists",
+    "codeSource": "downloads/occupation.xlsx, sheet “Table 1.2”, row 422",
+    "majors": [
+      {
+        "id": "nutrition-and-dietetics",
+        "need": "must-have",
+        "why": "BLS names dietetics and nutrition as typical degrees for this job, and it’s the job the major is named for. The guide would mislead students without it."
+      }
+    ],
+    "mostlySelfEmployed": false,
+    "artOrDesign": false
+  },
+  {
+    "id": "epidemiologist",
+    "name": "Epidemiologist",
+    "blsCode": "19-1041",
+    "blsName": "Epidemiologists",
+    "codeSource": "downloads/occupation.xlsx, sheet “Table 1.2”, row 182",
+    "majors": [
+      {
+        "id": "public-health",
+        "need": "must-have",
+        "why": "Tracking outbreaks is the work students most often connect with public health, and BLS says it typically takes a master’s degree. The guide would mislead students without it."
       }
     ],
     "mostlySelfEmployed": false,
