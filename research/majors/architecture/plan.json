@@ -1,0 +1,191 @@
+{
+  "major": "architecture",
+  "date": "2026-12-31",
+  "jobs": [
+    {
+      "id": "architect",
+      "need": "must-have",
+      "why": "It’s by far the most common job for people with an architecture degree in the BLS field-of-degree data for architecture (2024). The guide would mislead students without it."
+    },
+    {
+      "id": "construction-manager",
+      "need": "nice-to-have",
+      "why": "One of the ten most common jobs for people with an architecture degree in the same BLS data. It shows the building side of the work."
+    },
+    {
+      "id": "project-management-specialist",
+      "need": "nice-to-have",
+      "why": "One of the ten most common jobs for people with an architecture degree in the same BLS data. BLS lists no experience as typical first."
+    },
+    {
+      "id": "interior-designer",
+      "need": "nice-to-have",
+      "why": "One of the ten most common jobs for people with an architecture degree in the same BLS data. Some states limit the work to licensed designers."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "field": "tagline",
+      "required": true,
+      "ask": "What do architecture students do that interior design, civil engineering and construction students do less of?"
+    },
+    {
+      "id": "q2",
+      "field": "whatItsLike.overview",
+      "required": true,
+      "ask": "What do accredited architecture programs cover, and how is time split between design studio, history, structures and building technology?"
+    },
+    {
+      "id": "q3",
+      "field": "whatItsLike.firstYearCourses.courses",
+      "required": true,
+      "ask": "Which studio, drawing, math, physics and general courses do architecture students usually take in the first year, at a four-year college and at a community college?"
+    },
+    {
+      "id": "q4",
+      "field": "whatItsLike.inCollege.tags",
+      "required": true,
+      "ask": "How many hours a week does design studio take, and how often do students present their work for review?"
+    },
+    {
+      "id": "q5",
+      "field": "whatItsLike.atWork.tags",
+      "required": true,
+      "ask": "What do architects, construction managers, project management specialists and interior designers do in a normal week, and how much of it is in an office or on a building site?"
+    },
+    {
+      "id": "q6",
+      "field": "whatItsLike.sliders",
+      "required": true,
+      "ask": "Which math and physics courses do architecture programs require, and how far do they go?"
+    },
+    {
+      "id": "q7",
+      "field": "whatItsLike.sliders",
+      "required": true,
+      "ask": "How much of the degree is creative design, compared with technical subjects such as structures and building systems?"
+    },
+    {
+      "id": "q8",
+      "field": "whatItsLike.sliders",
+      "required": true,
+      "ask": "How long do studio projects and real building projects take from first sketch to finish?"
+    },
+    {
+      "id": "q9",
+      "field": "whatItsLike.sliders",
+      "required": true,
+      "ask": "When does a student need a master’s degree to become an architect, and when is a bachelor’s enough?"
+    },
+    {
+      "id": "q10",
+      "field": "whoItFits.interestScores",
+      "required": true,
+      "ask": "Which daily tasks and interest ratings does O*NET list for architects, construction managers, project management specialists and interior designers, and what do they show about each of the six interest types?"
+    },
+    {
+      "id": "q11",
+      "field": "whatItsLike.dayInTheLife",
+      "required": false,
+      "ask": "What does a day look like for an architecture student with a long studio class, a lecture, model making and a part-time job?"
+    },
+    {
+      "id": "q12",
+      "field": "getReady.howYouGetIn",
+      "required": true,
+      "ask": "Do architecture programs admit students directly, ask for a portfolio, or have a second application after the first year or two?"
+    },
+    {
+      "id": "q13",
+      "field": "getReady.whereToCheck",
+      "required": true,
+      "ask": "Where can a student check whether a degree is accredited by the National Architectural Accrediting Board, and whether it’s a professional degree or a four-year degree that leads to a master’s?"
+    },
+    {
+      "id": "q14",
+      "field": "getReady.collegesLookFor.everyone",
+      "required": true,
+      "ask": "What do colleges look for in architecture applicants, such as a portfolio, math and physics classes, and essays?"
+    },
+    {
+      "id": "q15",
+      "field": "getReady.collegesLookFor.transfer",
+      "required": false,
+      "ask": "Do transfer students have to send a portfolio, and how is their place in the studio sequence decided?"
+    },
+    {
+      "id": "q16",
+      "field": "getReady.whatToDo.highSchool",
+      "required": true,
+      "ask": "Which math, physics, art and drafting classes help a high school student get ready for architecture?"
+    },
+    {
+      "id": "q17",
+      "field": "getReady.whatToDo.communityCollege",
+      "required": true,
+      "ask": "Which math, physics, drawing and general courses can a student finish at a community college, and do studio courses transfer?"
+    },
+    {
+      "id": "q18",
+      "field": "getReady.pathway.communityCollege",
+      "required": true,
+      "ask": "What should a community college student finish before transfer, and how many years of studio are usually left after it?"
+    },
+    {
+      "id": "q19",
+      "field": "getReady.pathway.highSchool",
+      "required": true,
+      "ask": "What should a high school student do by grade to get ready for architecture, such as sketching, model making or a summer program?"
+    },
+    {
+      "id": "q20",
+      "field": "careers.beforeFirstJob",
+      "required": true,
+      "ask": "What does a graduate have to do to become a licensed architect, including the degree, paid experience, the exam and the state license?"
+    },
+    {
+      "id": "q21",
+      "field": "careers.jobs.line",
+      "required": false,
+      "ask": "What can an architecture graduate do, and what can they call themselves, before they have a license?"
+    },
+    {
+      "id": "q22",
+      "field": "careers.jobs.line",
+      "required": false,
+      "ask": "How do architecture graduates move into construction management or project management, and do employers ask for site experience?"
+    },
+    {
+      "id": "q23",
+      "field": "careers.jobs.line",
+      "required": false,
+      "ask": "Which states limit interior design work or titles to licensed designers, and does an architecture degree count?"
+    },
+    {
+      "id": "q24",
+      "field": "careers.whatAiChanges",
+      "required": true,
+      "ask": "Which parts of architects’, construction managers’, project management specialists’ and interior designers’ work do BLS or other official sources say AI may change, and which parts still need a person on site or a license?"
+    },
+    {
+      "id": "q25",
+      "field": "getReady.tips",
+      "required": true,
+      "ask": "Which free drawing, 3D modeling or design programs can a student use if their school has no drafting or architecture class?"
+    },
+    {
+      "id": "q26",
+      "field": "getReady.tips",
+      "required": true,
+      "ask": "What can a community college student do if their college has no architecture courses or studio?"
+    }
+  ],
+  "flags": [
+    "The path is long. BLS says all states require a license, most architects with a bachelor’s earn a five-year degree, and training generally takes three years. The guide should say so early.",
+    "The major has two federal codes, so it may include degrees that don’t lead straight to a license. Question 13 covers how a student can check.",
+    "Set and exhibit designer is the second most common job in the BLS data. I left it out because nothing I read explains how an architecture degree leads there.",
+    "I left out landscape architect, which needs its own license and usually its own degree, and urban or regional planner, which BLS says usually starts with a master’s. Urban & Regional Planning has its own guide.",
+    "I left out drafter, which BLS says usually starts with an associate degree. It may matter to community college students, so the researcher could mention it in words."
+  ]
+}

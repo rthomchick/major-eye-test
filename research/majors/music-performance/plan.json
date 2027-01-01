@@ -1,0 +1,206 @@
+{
+  "major": "music-performance",
+  "date": "2026-12-31",
+  "jobs": [
+    {
+      "id": "musician-or-singer",
+      "need": "must-have",
+      "why": "It’s the job the major is named for. BLS says classical and opera performers may earn a degree in performance. The guide would mislead students without it."
+    },
+    {
+      "id": "music-director-or-composer",
+      "need": "nice-to-have",
+      "why": "BLS names performing arts as a typical degree for this job, and says many people in it start as musicians or singers. Choosing it is my judgment."
+    },
+    {
+      "id": "art-drama-or-music-professor",
+      "need": "nice-to-have",
+      "why": "Many performers also teach, and the BLS definition includes piano professors. BLS lists a master’s as the typical start. Choosing it is my judgment."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "field": "tagline",
+      "required": true,
+      "ask": "What do music performance students do that music education and general music students do less of?"
+    },
+    {
+      "id": "q2",
+      "field": "whatItsLike.overview",
+      "required": true,
+      "ask": "What do accredited music performance programs cover, and how is time split between lessons, practice, ensembles, theory and general courses?"
+    },
+    {
+      "id": "q3",
+      "field": "whatItsLike.firstYearCourses.courses",
+      "required": true,
+      "ask": "Which courses do music performance students usually take in the first year, such as lessons, music theory, ear training, piano and an ensemble?"
+    },
+    {
+      "id": "q4",
+      "field": "whatItsLike.inCollege.tags",
+      "required": true,
+      "ask": "How many hours a day do students usually practice, and how many recitals and concerts are required?"
+    },
+    {
+      "id": "q5",
+      "field": "whatItsLike.atWork.tags",
+      "required": true,
+      "ask": "What do musicians and singers, music directors and composers, and college music teachers do in a normal week?"
+    },
+    {
+      "id": "q6",
+      "field": "whatItsLike.sliders",
+      "required": true,
+      "ask": "How much of the degree is practicing alone, compared with rehearsing and performing with others?"
+    },
+    {
+      "id": "q7",
+      "field": "whatItsLike.sliders",
+      "required": true,
+      "ask": "How often do musicians work evenings and weekends, and how much do they travel?"
+    },
+    {
+      "id": "q8",
+      "field": "whatItsLike.sliders",
+      "required": true,
+      "ask": "How common is it for musicians to combine performing, teaching and other work, compared with one steady job?"
+    },
+    {
+      "id": "q9",
+      "field": "whatItsLike.sliders",
+      "required": true,
+      "ask": "Which math courses, if any, do music performance programs require?"
+    },
+    {
+      "id": "q10",
+      "field": "whatItsLike.sliders",
+      "required": true,
+      "ask": "When does a performer need a graduate degree, such as for an orchestra, opera or college teaching?"
+    },
+    {
+      "id": "q11",
+      "field": "whoItFits.interestScores",
+      "required": true,
+      "ask": "Which daily tasks and interest ratings does O*NET list for musicians and singers, music directors and composers, and college music teachers, and what do they show about each of the six interest types?"
+    },
+    {
+      "id": "q12",
+      "field": "whatItsLike.dayInTheLife",
+      "required": false,
+      "ask": "What does a day look like for a music performance student with a lesson, practice, a rehearsal, a theory class and a part-time job?"
+    },
+    {
+      "id": "q13",
+      "field": "getReady.howYouGetIn",
+      "required": true,
+      "ask": "Do music performance programs require an audition, is there a recording first, and is it separate from applying to the college?"
+    },
+    {
+      "id": "q14",
+      "field": "getReady.whereToCheck",
+      "required": true,
+      "ask": "Where can a student find a program’s audition music, dates and recording rules for their instrument or voice?"
+    },
+    {
+      "id": "q15",
+      "field": "getReady.collegesLookFor.everyone",
+      "required": true,
+      "ask": "What do colleges look for in a music performance audition, and do they also test theory, ear training or piano?"
+    },
+    {
+      "id": "q16",
+      "field": "getReady.collegesLookFor.transfer",
+      "required": false,
+      "ask": "Do transfer students have to audition and take placement tests, and how does that affect how long the degree takes?"
+    },
+    {
+      "id": "q17",
+      "field": "getReady.whatToDo.highSchool",
+      "required": true,
+      "ask": "Which lessons, ensembles and theory classes should a high school student have before an audition?"
+    },
+    {
+      "id": "q18",
+      "field": "getReady.whatToDo.communityCollege",
+      "required": true,
+      "ask": "Which lessons, ensembles, theory and general courses can a student finish at a community college, and which do four-year programs often not accept?"
+    },
+    {
+      "id": "q19",
+      "field": "getReady.pathway.communityCollege",
+      "required": true,
+      "ask": "What should a community college student finish before transfer, including an audition, theory level and recordings?"
+    },
+    {
+      "id": "q20",
+      "field": "getReady.pathway.highSchool",
+      "required": true,
+      "ask": "What should a high school student do by grade to get ready for auditions, such as solos, youth groups or summer programs?"
+    },
+    {
+      "id": "q21",
+      "field": "careers.beforeFirstJob",
+      "required": true,
+      "ask": "What do official or association sources suggest music students do before a first paid job, such as auditions, recordings, freelance work or teaching lessons?"
+    },
+    {
+      "id": "q22",
+      "field": "careers.jobs.line",
+      "required": false,
+      "ask": "How do performers usually earn a living, and how common is a full-time job with an orchestra, choir or band?"
+    },
+    {
+      "id": "q23",
+      "field": "careers.jobs.line",
+      "required": false,
+      "ask": "How do performance graduates become conductors, church music leaders or composers, and is a master’s usually expected?"
+    },
+    {
+      "id": "q24",
+      "field": "careers.jobs.line",
+      "required": false,
+      "ask": "How many years of study does college music teaching take, and how common is part-time teaching?"
+    },
+    {
+      "id": "q25",
+      "field": "careers.jobs.line",
+      "required": false,
+      "ask": "What does a performance graduate need to teach private lessons, and what would they need to teach in a public school?"
+    },
+    {
+      "id": "q26",
+      "field": "careers.whatAiChanges",
+      "required": true,
+      "ask": "Which parts of performing, composing and teaching music do BLS or other official sources say AI may change, and which parts stay live and hands-on?"
+    },
+    {
+      "id": "q27",
+      "field": "getReady.tips",
+      "required": true,
+      "ask": "What free ways are there to learn music theory and prepare an audition without private lessons?"
+    },
+    {
+      "id": "q28",
+      "field": "getReady.tips",
+      "required": true,
+      "ask": "How can a student borrow or rent an instrument, or find a place to practice, if their school can’t help?"
+    },
+    {
+      "id": "q29",
+      "field": "getReady.tips",
+      "required": true,
+      "ask": "What can a community college student do if their college has no ensemble or lessons for their instrument?"
+    }
+  ],
+  "flags": [
+    "BLS says almost half of musicians and singers work for themselves, and that many find only part-time or occasional work. The guide should say so early.",
+    "BLS lists no degree as needed for musicians and singers. The guide should explain what a degree adds, and not suggest it’s required.",
+    "BLS publishes only hourly pay for musicians and singers, so the page will show pay by the hour.",
+    "I left out private music teacher, as in the Music Education plan. The closest BLS job mixes in people who teach hobbies, so its figures would mislead students. Question 25 covers it in words.",
+    "I left out school music teacher, because it needs a license and Music Education has its own guide.",
+    "If Richard turns down both other jobs, the guide has fewer than two jobs and the plan has to be revised.",
+    "The BLS field-of-degree data covers all arts degrees together. Music is 17% of them, and no music job is in the top ten."
+  ]
+}

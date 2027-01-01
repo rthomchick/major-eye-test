@@ -10,11 +10,16 @@
         "id": "music-education",
         "need": "nice-to-have",
         "why": "BLS says this job includes leading bands and choirs, and that some people in it also teach music in schools. Choosing it is my judgment."
+      },
+      {
+        "id": "music-performance",
+        "need": "nice-to-have",
+        "why": "BLS names performing arts as a typical degree for this job, and says many people in it start as musicians or singers. Choosing it is my judgment."
       }
     ],
     "mostlySelfEmployed": true,
     "artOrDesign": false,
-    "unsure": "The fit. BLS puts composers in the same job, and few music education graduates may do that work full-time."
+    "unsure": "The fit. BLS puts composers in the same job, and few music education or music performance graduates may do that work full-time."
   },
   {
     "id": "elementary-school-teacher",
@@ -89,11 +94,16 @@
         "id": "spanish",
         "need": "must-have",
         "why": "One of the ten most common jobs for people with a foreign language degree in the BLS field-of-degree data (2024), and O*NET lists “Spanish Teacher” as a job title. The guide would mislead students without it."
+      },
+      {
+        "id": "studio-art",
+        "need": "nice-to-have",
+        "why": "One of the ten most common jobs for people with an arts degree in the same BLS data. Teaching art in a public school also needs a license."
       }
     ],
     "mostlySelfEmployed": false,
     "artOrDesign": false,
-    "unsure": "The fit for Music Education. BLS says some high school teachers specialize in music, but the figures cover teachers of every subject. The same goes for Biology, Chemistry, Physics, Mathematics, English Literature, History, Japanese and Spanish."
+    "unsure": "The fit for Music Education. BLS says some high school teachers specialize in music, but the figures cover teachers of every subject. The same goes for Biology, Chemistry, Physics, Mathematics, English Literature, History, Japanese, Spanish and Studio Art."
   },
   {
     "id": "middle-school-teacher",
@@ -366,11 +376,21 @@
         "id": "cognitive-science",
         "need": "nice-to-have",
         "why": "O*NET lists user experience jobs under this BLS job, and that work uses what the major teaches about how people see, learn and decide. Choosing it is my judgment."
+      },
+      {
+        "id": "animation",
+        "need": "nice-to-have",
+        "why": "O*NET puts video game designers under this BLS job, and games use animated characters and screens. Choosing it is my judgment."
+      },
+      {
+        "id": "graphic-design",
+        "need": "nice-to-have",
+        "why": "BLS counts website and app designers here, and many design programs teach screens as well as print. Choosing it is my judgment."
       }
     ],
     "mostlySelfEmployed": false,
     "artOrDesign": true,
-    "unsure": "The code, the name and the art-or-design answer. BLS has no job only for game designers. O*NET puts them under this one, whose figures also cover people who design websites and apps, and may mostly describe them. I said yes to art or design because the work is visual, but BLS lists it with computer jobs. Cognitive Science would use it for user experience work, where “game” in the name may not fit."
+    "unsure": "The code, the name and the art-or-design answer. BLS has no job only for game designers. O*NET puts them under this one, whose figures also cover people who design websites and apps, and may mostly describe them. I said yes to art or design because the work is visual, but BLS lists it with computer jobs. Cognitive Science would use it for user experience work, where “game” in the name may not fit. Animation would use it for games, and Graphic Design for websites and apps."
   },
   {
     "id": "information-security-analyst",
@@ -703,6 +723,11 @@
         "id": "sociology",
         "need": "nice-to-have",
         "why": "BLS names social science as a typical degree for this job, and it uses surveys and statistics. Choosing it is my judgment."
+      },
+      {
+        "id": "communication-studies",
+        "need": "nice-to-have",
+        "why": "One of the ten most common jobs for people with a communications degree in the same BLS data. BLS lists no experience as typical first."
       }
     ],
     "mostlySelfEmployed": false,
@@ -759,6 +784,11 @@
         "id": "marketing",
         "need": "nice-to-have",
         "why": "BLS names marketing as a typical degree for this job, and students often have it in mind. BLS lists five or more years of experience first, so it’s a later step."
+      },
+      {
+        "id": "communication-studies",
+        "need": "nice-to-have",
+        "why": "The second most common job for people with a communications degree in the same BLS data. BLS lists five or more years of experience first, so it’s a later step."
       }
     ],
     "mostlySelfEmployed": false,
@@ -827,11 +857,16 @@
         "id": "supply-chain-management",
         "need": "nice-to-have",
         "why": "BLS names supply management and business among the typical degrees for this job, and it shows the buying side of the major. Choosing it is my judgment."
+      },
+      {
+        "id": "fashion-design",
+        "need": "nice-to-have",
+        "why": "This BLS group includes people who choose what stores sell, which uses what students learn about clothes, fabric and customers. Choosing it is my judgment."
       }
     ],
     "mostlySelfEmployed": false,
     "artOrDesign": false,
-    "unsure": "The code. BLS splits this into buyers for farms, for stores and for everyone else, but publishes figures only for the whole group. The page would show no pay range and no employers."
+    "unsure": "The code. BLS splits this into buyers for farms, for stores and for everyone else, but publishes figures only for the whole group. The page would show no pay range and no employers. The fit for Fashion Design is also unsure, because the figures cover every kind of buyer, not only fashion."
   },
   {
     "id": "retail-supervisor",
@@ -844,6 +879,11 @@
         "id": "business-administration",
         "need": "nice-to-have",
         "why": "One of the ten most common jobs for people with a business degree in the same BLS data. It shows that many graduates start in stores, not only in offices."
+      },
+      {
+        "id": "fashion-design",
+        "need": "nice-to-have",
+        "why": "One of the ten most common jobs for people with an arts degree in the BLS field-of-degree data for fine and performing arts (2024). That data doesn’t show fashion alone, so choosing it is my judgment."
       }
     ],
     "mostlySelfEmployed": true,
@@ -1290,6 +1330,162 @@
     "mostlySelfEmployed": false,
     "artOrDesign": false,
     "unsure": "The name and the fit. BLS includes linguistics in this job, but its name mentions only English, and most of the people in it may teach English. It usually needs a doctorate."
+  },
+  {
+    "id": "art-director",
+    "name": "Art director",
+    "blsCode": "27-1011",
+    "blsName": "Art Directors",
+    "codeSource": "downloads/occupation.xlsx, sheet “Table 1.2”, row 359; definition at https://www.bls.gov/soc/2018/major_groups.htm",
+    "majors": [
+      {
+        "id": "animation",
+        "need": "nice-to-have",
+        "why": "One of the ten most common jobs for people with an arts degree in the same BLS data. BLS lists five or more years of experience first, so it’s a later step."
+      },
+      {
+        "id": "graphic-design",
+        "need": "nice-to-have",
+        "why": "One of the ten most common jobs for people with an arts degree in the same BLS data. BLS lists five or more years of experience first, so it’s a later step."
+      },
+      {
+        "id": "studio-art",
+        "need": "nice-to-have",
+        "why": "One of the ten most common jobs for people with an arts degree in the same BLS data, and BLS names fine arts as a typical degree for it. BLS lists five or more years of experience first, so it’s a later step."
+      }
+    ],
+    "mostlySelfEmployed": true,
+    "artOrDesign": true,
+    "unsure": "The fit. BLS lists five or more years of related experience first, so graduates of Animation, Graphic Design and Studio Art would move into it later."
+  },
+  {
+    "id": "art-drama-or-music-professor",
+    "name": "Art, drama or music professor",
+    "blsCode": "25-1121",
+    "blsName": "Art, Drama, and Music Teachers, Postsecondary",
+    "codeSource": "downloads/occupation.xlsx, sheet “Table 1.2”, row 308; definition at https://www.bls.gov/soc/2018/major_groups.htm",
+    "majors": [
+      {
+        "id": "music-performance",
+        "need": "nice-to-have",
+        "why": "Many performers also teach, and the BLS definition includes piano professors. BLS lists a master’s as the typical start. Choosing it is my judgment."
+      },
+      {
+        "id": "studio-art",
+        "need": "nice-to-have",
+        "why": "The BLS definition includes teaching fine art, design and crafts at a college. BLS lists a master’s as the typical start. Choosing it is my judgment."
+      }
+    ],
+    "mostlySelfEmployed": false,
+    "artOrDesign": false,
+    "unsure": "The fit. It usually needs a master’s, and its figures cover art, drama and music together. I said no to art or design because the job is teaching."
+  },
+  {
+    "id": "fine-artist",
+    "name": "Fine artist or illustrator",
+    "blsCode": "27-1013",
+    "blsName": "Fine Artists, Including Painters, Sculptors, and Illustrators",
+    "codeSource": "downloads/occupation.xlsx, sheet “Table 1.2”, row 361; definition at https://www.bls.gov/soc/2018/major_groups.htm",
+    "majors": [
+      {
+        "id": "studio-art",
+        "need": "must-have",
+        "why": "It’s the job students picture when they choose this major, and BLS names studio art as a common degree for it. The guide would mislead students without it."
+      }
+    ],
+    "mostlySelfEmployed": true,
+    "artOrDesign": true,
+    "unsure": "The name. BLS counts painters, sculptors and illustrators together. “Fine artist” alone would be shorter but would hide illustrators."
+  },
+  {
+    "id": "film-or-video-editor",
+    "name": "Film or video editor",
+    "blsCode": "27-4032",
+    "blsName": "Film and Video Editors",
+    "codeSource": "downloads/occupation.xlsx, sheet “Table 1.2”, row 411; definition at https://www.bls.gov/soc/2018/major_groups.htm",
+    "majors": [
+      {
+        "id": "film-and-video-production",
+        "need": "must-have",
+        "why": "BLS names film as a typical degree for this job and lists no experience as typical first. The guide would mislead students without it."
+      }
+    ],
+    "mostlySelfEmployed": true,
+    "artOrDesign": true,
+    "unsure": "The art-or-design answer. BLS lists this with media equipment jobs, not art and design. I said yes because the note is about image and video tools, which this job uses."
+  },
+  {
+    "id": "camera-operator",
+    "name": "Camera operator",
+    "blsCode": "27-4031",
+    "blsName": "Camera Operators, Television, Video, and Film",
+    "codeSource": "downloads/occupation.xlsx, sheet “Table 1.2”, row 410; definition at https://www.bls.gov/soc/2018/major_groups.htm",
+    "majors": [
+      {
+        "id": "film-and-video-production",
+        "need": "nice-to-have",
+        "why": "BLS names film as a typical degree for this job and lists no experience as typical first. Choosing it is my judgment."
+      }
+    ],
+    "mostlySelfEmployed": true,
+    "artOrDesign": true,
+    "unsure": "The art-or-design answer, for the same reason as Film or video editor. The two jobs are also close, and BLS describes them on one page, but each has its own code and figures."
+  },
+  {
+    "id": "producer-or-director",
+    "name": "Producer or director",
+    "blsCode": "27-2012",
+    "blsName": "Producers and Directors",
+    "codeSource": "downloads/occupation.xlsx, sheet “Table 1.2”, row 376; definition at https://www.bls.gov/soc/2018/major_groups.htm",
+    "majors": [
+      {
+        "id": "film-and-video-production",
+        "need": "must-have",
+        "why": "It’s the job students picture when they choose this major, and BLS names film as a typical degree for it. The guide would mislead students without it. BLS says it usually takes some experience first."
+      },
+      {
+        "id": "journalism",
+        "need": "nice-to-have",
+        "why": "One of the ten most common jobs for people with a communications degree in the BLS field-of-degree data for communications (2024), which includes journalism. It covers TV and video work. BLS says it usually takes some experience first."
+      }
+    ],
+    "mostlySelfEmployed": true,
+    "artOrDesign": false,
+    "unsure": "The fit and the art-or-design answer. BLS says it usually takes some related experience first, and its figures cover film, TV, radio and theater together. I said no to art or design because the work is mostly leading people, but video tools may affect it."
+  },
+  {
+    "id": "architect",
+    "name": "Architect",
+    "blsCode": "17-1011",
+    "blsName": "Architects, Except Landscape and Naval",
+    "codeSource": "downloads/occupation.xlsx, sheet “Table 1.2”, row 124; https://www.bls.gov/ooh/architecture-and-engineering/architects.htm",
+    "majors": [
+      {
+        "id": "architecture",
+        "need": "must-have",
+        "why": "It’s by far the most common job for people with an architecture degree in the BLS field-of-degree data for architecture (2024). The guide would mislead students without it."
+      }
+    ],
+    "mostlySelfEmployed": false,
+    "artOrDesign": false,
+    "unsure": "The art-or-design answer. Architects design buildings and use image tools, but BLS lists them with engineering jobs, so I said no."
+  },
+  {
+    "id": "interior-designer",
+    "name": "Interior designer",
+    "blsCode": "27-1025",
+    "blsName": "Interior Designers",
+    "codeSource": "downloads/occupation.xlsx, sheet “Table 1.2”, row 369; https://www.bls.gov/ooh/arts-and-design/interior-designers.htm",
+    "majors": [
+      {
+        "id": "architecture",
+        "need": "nice-to-have",
+        "why": "One of the ten most common jobs for people with an architecture degree in the same BLS data. Some states limit the work to licensed designers."
+      }
+    ],
+    "mostlySelfEmployed": true,
+    "artOrDesign": true,
+    "unsure": "The fit. It’s in the BLS top ten for architecture degrees, but some states limit the work or the title to licensed designers, who need an interior design degree."
   },
   {
     "id": "registered-nurse",
@@ -1776,6 +1972,21 @@
         "id": "game-design-and-development",
         "need": "nice-to-have",
         "why": "The BLS definition includes work for computer games, and BLS mentions game design degrees for this job. Choosing it is my judgment."
+      },
+      {
+        "id": "animation",
+        "need": "must-have",
+        "why": "It’s the job the major is named for, and BLS names animation as a typical degree for it. The guide would mislead students without it."
+      },
+      {
+        "id": "film-and-video-production",
+        "need": "nice-to-have",
+        "why": "The BLS definition includes work on movies and music videos. Choosing it is my judgment."
+      },
+      {
+        "id": "graphic-design",
+        "need": "nice-to-have",
+        "why": "It covers moving images for ads and video, and BLS names computer graphics as a typical degree for it. Choosing it is my judgment."
       }
     ],
     "mostlySelfEmployed": true,
@@ -1866,6 +2077,11 @@
         "id": "civil-engineering",
         "need": "nice-to-have",
         "why": "BLS names engineering as a typical degree for this job, and lists civil engineer as similar. Choosing it is my judgment."
+      },
+      {
+        "id": "architecture",
+        "need": "nice-to-have",
+        "why": "One of the ten most common jobs for people with an architecture degree in the same BLS data. It shows the building side of the work."
       }
     ],
     "mostlySelfEmployed": true,
@@ -2260,6 +2476,11 @@
         "id": "liberal-arts",
         "need": "nice-to-have",
         "why": "It usually starts with a bachelor’s and uses writing and working with people. Choosing it is my judgment, because it isn’t in the BLS top ten."
+      },
+      {
+        "id": "communication-studies",
+        "need": "nice-to-have",
+        "why": "One of the ten most common jobs for people with a communications degree in the BLS field-of-degree data for communications (2024). BLS lists no experience as typical first."
       }
     ],
     "mostlySelfEmployed": false,
@@ -2281,6 +2502,11 @@
         "id": "urban-and-regional-planning",
         "need": "nice-to-have",
         "why": "Planners keep projects on time and on budget with many groups involved, and this job usually starts with a bachelor’s and no experience. Choosing it is my judgment."
+      },
+      {
+        "id": "architecture",
+        "need": "nice-to-have",
+        "why": "One of the ten most common jobs for people with an architecture degree in the same BLS data. BLS lists no experience as typical first."
       }
     ],
     "mostlySelfEmployed": false,
@@ -2343,6 +2569,16 @@
         "id": "liberal-arts",
         "need": "nice-to-have",
         "why": "It uses writing and knowing a little about many subjects, and it usually starts with a bachelor’s. Choosing it is my judgment, because it isn’t in the BLS top ten."
+      },
+      {
+        "id": "communication-studies",
+        "need": "must-have",
+        "why": "BLS names communications as a typical degree for this job and lists no experience as typical first. The other jobs here are open to many majors, so the guide would mislead students without one that asks for this degree."
+      },
+      {
+        "id": "journalism",
+        "need": "nice-to-have",
+        "why": "BLS names communications as a typical degree for this job, and it uses the same interviewing and writing skills. There are far more of these jobs than news jobs. Choosing it is my judgment."
       }
     ],
     "mostlySelfEmployed": false,
@@ -2496,6 +2732,11 @@
         "id": "english-literature",
         "need": "nice-to-have",
         "why": "BLS names English as a typical degree for editors, and the job uses close reading every day. Choosing it is my judgment, because it isn’t in the BLS top ten."
+      },
+      {
+        "id": "journalism",
+        "need": "nice-to-have",
+        "why": "Editors check and improve news stories, and BLS lists some related experience first. Choosing it is my judgment, because it isn’t in the BLS top ten for communications degrees."
       }
     ],
     "mostlySelfEmployed": false,
@@ -2520,6 +2761,80 @@
       }
     ],
     "mostlySelfEmployed": false,
+    "artOrDesign": false
+  },
+  {
+    "id": "graphic-designer",
+    "name": "Graphic designer",
+    "blsCode": "27-1024",
+    "blsName": "Graphic Designers",
+    "codeSource": "downloads/occupation.xlsx, sheet “Table 1.2”, row 368; definition at https://www.bls.gov/soc/2018/major_groups.htm",
+    "majors": [
+      {
+        "id": "animation",
+        "need": "nice-to-have",
+        "why": "Listed second, after elementary school teacher, among the most common jobs for people with an arts degree in the BLS field-of-degree data for fine and performing arts (2024). That data doesn’t show animation alone, so choosing it is my judgment."
+      },
+      {
+        "id": "graphic-design",
+        "need": "must-have",
+        "why": "It’s the job the major is named for, and it’s listed second, after elementary school teacher, among the most common jobs for people with an arts degree in the BLS field-of-degree data for fine and performing arts (2024). The guide would mislead students without it."
+      },
+      {
+        "id": "studio-art",
+        "need": "nice-to-have",
+        "why": "Listed second, after elementary school teacher, among the most common jobs for people with an arts degree in the BLS field-of-degree data for fine and performing arts (2024), and BLS names fine arts as a related degree for it."
+      }
+    ],
+    "mostlySelfEmployed": true,
+    "artOrDesign": true
+  },
+  {
+    "id": "fashion-designer",
+    "name": "Fashion designer",
+    "blsCode": "27-1022",
+    "blsName": "Fashion Designers",
+    "codeSource": "downloads/occupation.xlsx, sheet “Table 1.2”, row 366; definition at https://www.bls.gov/soc/2018/major_groups.htm",
+    "majors": [
+      {
+        "id": "fashion-design",
+        "need": "must-have",
+        "why": "It’s the job the major is named for, and BLS names fashion design as a typical degree for it. The guide would mislead students without it."
+      }
+    ],
+    "mostlySelfEmployed": true,
+    "artOrDesign": true
+  },
+  {
+    "id": "journalist",
+    "name": "Journalist",
+    "blsCode": "27-3023",
+    "blsName": "News Analysts, Reporters, and Journalists",
+    "codeSource": "downloads/occupation.xlsx, sheet “Table 1.2”, row 392; definition at https://www.bls.gov/soc/2018/major_groups.htm",
+    "majors": [
+      {
+        "id": "journalism",
+        "need": "must-have",
+        "why": "It’s the job the major is named for, and BLS names journalism as a typical degree for it. The guide would mislead students without it."
+      }
+    ],
+    "mostlySelfEmployed": false,
+    "artOrDesign": false
+  },
+  {
+    "id": "musician-or-singer",
+    "name": "Musician or singer",
+    "blsCode": "27-2042",
+    "blsName": "Musicians and Singers",
+    "codeSource": "downloads/occupation.xlsx, sheet “Table 1.2”, row 386; definition at https://www.bls.gov/soc/2018/major_groups.htm",
+    "majors": [
+      {
+        "id": "music-performance",
+        "need": "must-have",
+        "why": "It’s the job the major is named for. BLS says classical and opera performers may earn a degree in performance. The guide would mislead students without it."
+      }
+    ],
+    "mostlySelfEmployed": true,
     "artOrDesign": false
   }
 ]
