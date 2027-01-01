@@ -1,7 +1,7 @@
 [
   {
     "where": "mostlySelfEmployed",
-    "change": "Change it to false. Richard changed his answer on January 1, 2027, because BLS shows about 25% are self-employed. research/new-jobs.json has the new answer. Update the reviewer notes that ask him to confirm it. No other text changes.",
+    "change": "Change it back to true. Richard’s rule is that 20% or more counts as yes, and BLS shows about 25%. research/new-jobs.json has the answer. The general pay note keeps its new wording, “covers employees in each job”. Update the reviewer notes about pay and self-employment: this job is no longer an exception, and docs/spec.md line 165 needs no change. No other text changes.",
     "sendTo": "drafter",
     "by": "Richard",
     "date": "2027-01-01"
