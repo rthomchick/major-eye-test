@@ -166,7 +166,7 @@
   ],
   "flags": [
     "The BLS field-of-degree data covers all engineering degrees together, not this major alone.",
-    "BLS says some people with this degree go on to medical or dental school. I left Physician out because the code on our list covers only some physicians. A question covers the medical school path.",
+    "BLS says some people with this degree go on to medical or dental school. Richard turned down Physician because its code covers only some physicians, and no doctor job is in this plan. A question covers the medical school path.",
     "Biomedical engineer is a small job in the BLS numbers, so the guide should be honest that many graduates may work under other titles.",
     "If Richard turns down both other jobs, the guide has fewer than two jobs and the plan has to be revised."
   ]
