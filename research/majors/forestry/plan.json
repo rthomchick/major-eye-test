@@ -1,0 +1,187 @@
+{
+  "major": "forestry",
+  "date": "2026-12-31",
+  "jobs": [
+    {
+      "id": "forester",
+      "need": "must-have",
+      "why": "BLS says this job typically starts with a bachelor’s in forestry or a related field. The guide would mislead students without it."
+    },
+    {
+      "id": "conservation-scientist",
+      "need": "nice-to-have",
+      "why": "Tied for the second most common job for people with a natural resources degree in the BLS field-of-degree data (2024), and BLS names forestry as a typical degree for it."
+    },
+    {
+      "id": "forest-or-conservation-technician",
+      "need": "nice-to-have",
+      "why": "It measures trees, leads crews and helps prevent and fight wildfires, and BLS counts more of these jobs than foresters. It usually needs only a two-year degree. Choosing it is my judgment."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "field": "tagline",
+      "required": true,
+      "ask": "What do forestry students study and do that environmental science or biology students usually don’t?"
+    },
+    {
+      "id": "q2",
+      "field": "whatItsLike.overview",
+      "required": true,
+      "ask": "What do bachelor’s programs in forestry cover, and how is time split between tree biology, measuring, mapping, business and fire?"
+    },
+    {
+      "id": "q3",
+      "field": "whatItsLike.firstYearCourses.courses",
+      "required": true,
+      "ask": "Which biology, chemistry, math and forestry courses do students usually take in the first year, at a four-year college and at a community college?"
+    },
+    {
+      "id": "q4",
+      "field": "whatItsLike.inCollege.tags",
+      "required": true,
+      "ask": "How much time do forestry students spend in the woods, and is a summer field camp required, with its own cost?"
+    },
+    {
+      "id": "q5",
+      "field": "whatItsLike.atWork.tags",
+      "required": true,
+      "ask": "How do foresters, conservation scientists and forest technicians split their time between the woods, the truck, the computer and meetings with landowners?"
+    },
+    {
+      "id": "q6",
+      "field": "whatItsLike.sliders",
+      "required": true,
+      "ask": "Which statistics, calculus and economics courses do forestry programs require?"
+    },
+    {
+      "id": "q7",
+      "field": "whatItsLike.sliders",
+      "required": true,
+      "ask": "How much of the major and the work is outdoors, how physical is it, and what weather and hazards come with it?"
+    },
+    {
+      "id": "q8",
+      "field": "whatItsLike.sliders",
+      "required": true,
+      "ask": "Which forestry jobs are open with a bachelor’s alone, and when does a master’s help?"
+    },
+    {
+      "id": "q9",
+      "field": "whatItsLike.sliders",
+      "required": true,
+      "ask": "How much do foresters work alone in the woods, compared with leading crews and meeting landowners?"
+    },
+    {
+      "id": "q10",
+      "field": "whatItsLike.sliders",
+      "required": true,
+      "ask": "How often do forestry jobs mean moving to a rural area, traveling or working long fire-season hours?"
+    },
+    {
+      "id": "q11",
+      "field": "whoItFits.interestScores",
+      "required": true,
+      "ask": "Which daily tasks and interest ratings does O*NET list for foresters, conservation scientists and forest technicians, and what do they show about each of the six interest types?"
+    },
+    {
+      "id": "q12",
+      "field": "whatItsLike.dayInTheLife",
+      "required": false,
+      "ask": "What does a day look like for a forestry student with a tree-measuring lab, a mapping class and a job or a commute?"
+    },
+    {
+      "id": "q13",
+      "field": "getReady.howYouGetIn",
+      "required": true,
+      "ask": "Do colleges admit students straight into forestry, and do any require field camp or certain grades before students can continue?"
+    },
+    {
+      "id": "q14",
+      "field": "getReady.whereToCheck",
+      "required": true,
+      "ask": "Where can a student check whether a forestry program is accredited by the Society of American Foresters, and why does it matter?"
+    },
+    {
+      "id": "q15",
+      "field": "getReady.collegesLookFor.everyone",
+      "required": true,
+      "ask": "Which high school classes, grades or other factors do colleges say they use to admit first-year students to forestry or natural resources programs?"
+    },
+    {
+      "id": "q16",
+      "field": "getReady.collegesLookFor.transfer",
+      "required": false,
+      "ask": "Which biology, chemistry, statistics and math courses, and what grades, do colleges ask of students transferring into forestry?"
+    },
+    {
+      "id": "q17",
+      "field": "getReady.whatToDo.communityCollege",
+      "required": true,
+      "ask": "Which biology, chemistry, math and forestry courses for the major can a student finish at a community college?"
+    },
+    {
+      "id": "q18",
+      "field": "getReady.pathway.communityCollege",
+      "required": true,
+      "ask": "Which two-year forestry degrees transfer to a bachelor’s and which prepare students for technician jobs, and how does transfer timing affect field camp?"
+    },
+    {
+      "id": "q19",
+      "field": "getReady.pathway.highSchool",
+      "required": true,
+      "ask": "Which high school classes and activities, such as biology, statistics, outdoor clubs or youth conservation crews, do colleges or official sources recommend, and are there age limits?"
+    },
+    {
+      "id": "q20",
+      "field": "careers.beforeFirstJob",
+      "required": true,
+      "ask": "What does the Society of American Foresters or the U.S. Forest Service suggest students do before a first job, such as summer crews or fire training?"
+    },
+    {
+      "id": "q21",
+      "field": "careers.jobs.line",
+      "required": false,
+      "ask": "Which states license or register foresters, and what do they require?"
+    },
+    {
+      "id": "q22",
+      "field": "careers.jobs.line",
+      "required": false,
+      "ask": "Which college courses does the federal government require for forester jobs, and do accredited forestry degrees cover them?"
+    },
+    {
+      "id": "q23",
+      "field": "careers.jobs.line",
+      "required": false,
+      "ask": "What training and fitness tests do wildland firefighting and forest technician jobs require, and are the jobs seasonal?"
+    },
+    {
+      "id": "q24",
+      "field": "careers.whatAiChanges",
+      "required": true,
+      "ask": "Which parts of foresters’, conservation scientists’ and technicians’ work do BLS or other official sources say AI may change, such as counting trees from drones, and which parts stay in the woods?"
+    },
+    {
+      "id": "q25",
+      "field": "getReady.tips",
+      "required": true,
+      "ask": "What free options can a high school student use if they live in a city or their school has no forestry or environmental class?"
+    },
+    {
+      "id": "q26",
+      "field": "getReady.tips",
+      "required": true,
+      "ask": "What can a community college student do if their college has no forestry courses?"
+    }
+  ],
+  "flags": [
+    "Forester and Conservation scientist are close. BLS describes them on one page, but each has its own code and figures.",
+    "Only Forester is a must-have. If Richard turns down both other jobs, the guide has fewer than two jobs and the plan has to be revised.",
+    "BLS expects the number of forest and conservation technicians to shrink slightly, and about two in three work for the federal government. The guide should be open about both.",
+    "Forestry includes cutting trees for wood as well as protecting them. Some students won’t expect that, so the drafter should be clear and neutral.",
+    "The BLS field-of-degree data covers all natural resources degrees together. Forestry is 11% of them, and forester isn’t in the top ten.",
+    "I left out logging and forest fire inspector jobs. That’s my judgment. Question 23 covers wildfire work."
+  ]
+}

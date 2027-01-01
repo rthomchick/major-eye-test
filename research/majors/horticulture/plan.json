@@ -1,0 +1,183 @@
+{
+  "major": "horticulture",
+  "date": "2026-12-31",
+  "jobs": [
+    {
+      "id": "soil-or-plant-scientist",
+      "need": "must-have",
+      "why": "BLS gives horticulturist as an example of this job, and it’s in the top ten for agriculture degrees in the BLS field-of-degree data (2024). The guide would mislead students without it."
+    },
+    {
+      "id": "farmer-rancher-or-farm-manager",
+      "need": "nice-to-have",
+      "why": "The most common job for people with an agriculture degree in the same BLS data. BLS includes people who run greenhouses, nurseries and orchards."
+    },
+    {
+      "id": "landscaping-supervisor",
+      "need": "nice-to-have",
+      "why": "It leads the crews that plant and care for gardens, parks and golf courses, and many people in it run their own business. Choosing it is my judgment."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "field": "tagline",
+      "required": true,
+      "ask": "What do horticulture students study and do that plant biology or agriculture students usually don’t?"
+    },
+    {
+      "id": "q2",
+      "field": "whatItsLike.overview",
+      "required": true,
+      "ask": "What do bachelor’s programs in horticulture cover, and how common are tracks such as food crops, flowers, landscapes, turf or plant breeding?"
+    },
+    {
+      "id": "q3",
+      "field": "whatItsLike.firstYearCourses.courses",
+      "required": true,
+      "ask": "Which plant science, biology, chemistry and math courses do horticulture students usually take in the first year, at a four-year college and at a community college?"
+    },
+    {
+      "id": "q4",
+      "field": "whatItsLike.inCollege.tags",
+      "required": true,
+      "ask": "How much time do students spend in greenhouses, gardens and labs, and do they grow and sell plants as part of the degree?"
+    },
+    {
+      "id": "q5",
+      "field": "whatItsLike.atWork.tags",
+      "required": true,
+      "ask": "How do horticulturists, greenhouse managers and landscaping supervisors split their time between growing areas, job sites and the office?"
+    },
+    {
+      "id": "q6",
+      "field": "whatItsLike.sliders",
+      "required": true,
+      "ask": "Which math, statistics and chemistry courses do horticulture programs require, and can students finish without calculus?"
+    },
+    {
+      "id": "q7",
+      "field": "whatItsLike.sliders",
+      "required": true,
+      "ask": "How much of the major and the work is outdoors or in a greenhouse, and how physical is it?"
+    },
+    {
+      "id": "q8",
+      "field": "whatItsLike.sliders",
+      "required": true,
+      "ask": "Which horticulture jobs are open with a bachelor’s or less, and when do plant scientists need a master’s?"
+    },
+    {
+      "id": "q9",
+      "field": "whatItsLike.sliders",
+      "required": true,
+      "ask": "How much of horticulture is science, compared with design and running a business?"
+    },
+    {
+      "id": "q10",
+      "field": "whatItsLike.sliders",
+      "required": true,
+      "ask": "How much do seasons change the hours and the amount of work?"
+    },
+    {
+      "id": "q11",
+      "field": "whoItFits.interestScores",
+      "required": true,
+      "ask": "Which daily tasks and interest ratings does O*NET list for soil and plant scientists, farm and greenhouse managers and landscaping supervisors, and what do they show about each of the six interest types?"
+    },
+    {
+      "id": "q12",
+      "field": "whatItsLike.dayInTheLife",
+      "required": false,
+      "ask": "What does a day look like for a horticulture student with greenhouse chores, a plant identification class and a job or a commute?"
+    },
+    {
+      "id": "q13",
+      "field": "getReady.howYouGetIn",
+      "required": true,
+      "ask": "Do colleges admit students straight into horticulture, or is it often a track inside plant science that students choose later?"
+    },
+    {
+      "id": "q14",
+      "field": "getReady.whereToCheck",
+      "required": true,
+      "ask": "Where can a student check whether a college has a horticulture major or only a track inside plant science, and which tracks it offers?"
+    },
+    {
+      "id": "q15",
+      "field": "getReady.collegesLookFor.everyone",
+      "required": true,
+      "ask": "Which high school classes, grades or other factors do colleges say they use to admit first-year students to horticulture or agriculture programs?"
+    },
+    {
+      "id": "q16",
+      "field": "getReady.collegesLookFor.transfer",
+      "required": false,
+      "ask": "Which biology, chemistry, math and plant science courses, and what grades, do colleges ask of students transferring into horticulture?"
+    },
+    {
+      "id": "q17",
+      "field": "getReady.whatToDo.communityCollege",
+      "required": true,
+      "ask": "Which biology, chemistry, math and plant courses for the major can a student finish at a community college?"
+    },
+    {
+      "id": "q18",
+      "field": "getReady.pathway.communityCollege",
+      "required": true,
+      "ask": "Which two-year horticulture degrees and certificates transfer to a bachelor’s, which ones lead straight to work, and what should students ask about credits?"
+    },
+    {
+      "id": "q19",
+      "field": "getReady.pathway.highSchool",
+      "required": true,
+      "ask": "Which high school classes and activities, such as biology, chemistry, a school garden, FFA or 4-H, do colleges or official sources recommend?"
+    },
+    {
+      "id": "q20",
+      "field": "careers.beforeFirstJob",
+      "required": true,
+      "ask": "What do official or association sources suggest horticulture students do before a first job, such as internships at nurseries, public gardens or farms?"
+    },
+    {
+      "id": "q21",
+      "field": "careers.jobs.line",
+      "required": false,
+      "ask": "Who needs a license to apply pesticides or to run a landscaping business, and how much does it vary by state?"
+    },
+    {
+      "id": "q22",
+      "field": "careers.jobs.line",
+      "required": false,
+      "ask": "What do horticulturists at public gardens, seed companies and universities do, and what degree do those employers ask for?"
+    },
+    {
+      "id": "q23",
+      "field": "careers.whatAiChanges",
+      "required": true,
+      "ask": "Which parts of plant scientists’, greenhouse managers’ and landscaping supervisors’ work do BLS or other official sources say AI may change, such as watering and pest checks, and which parts stay hands-on?"
+    },
+    {
+      "id": "q24",
+      "field": "getReady.tips",
+      "required": true,
+      "ask": "What free options can a high school student use to grow plants or learn about them if their school has no garden or agriculture class?"
+    },
+    {
+      "id": "q25",
+      "field": "getReady.tips",
+      "required": true,
+      "ask": "What can a community college student do if their college has no horticulture courses?"
+    }
+  ],
+  "flags": [
+    "Students may not see “Soil or plant scientist” and think of horticulture. The guide’s line for that job should say that BLS counts horticulturists there.",
+    "Landscaping supervisor and Farmer, rancher or farm manager both have a high school diploma as the typical start, and both usually need experience first. The guide should be open about what the degree adds.",
+    "Only Soil or plant scientist is a must-have. If Richard turns down both other jobs, the guide has fewer than two jobs and the plan has to be revised.",
+    "I left out landscape architect, because every state requires a license and it usually needs its own degree.",
+    "I left out floral designer. The test description mentions flowers, but BLS lists a high school diploma as the typical start and expects the number of jobs to shrink.",
+    "The BLS field-of-degree data covers all agriculture degrees together. Plant science and agronomy are 16% of them, and it doesn’t name horticulture.",
+    "The major’s College Scorecard group is for plant science, so its figures may include students in other plant majors.",
+    "The official source list has no horticulture association. The researcher should look for one."
+  ]
+}

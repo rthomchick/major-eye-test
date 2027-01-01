@@ -382,11 +382,21 @@
         "id": "marine-biology",
         "need": "must-have",
         "why": "BLS gives marine biologist as an example of this job, so it’s the job students will be looking for."
+      },
+      {
+        "id": "conservation-biology",
+        "need": "must-have",
+        "why": "This job studies animals and how to protect their habitats, which is what the major is about, and BLS names natural resources and biology degrees for it. The guide would mislead students without it."
+      },
+      {
+        "id": "fisheries-and-wildlife",
+        "need": "must-have",
+        "why": "BLS says this job typically starts with a bachelor’s in wildlife biology, zoology or a related field. The guide would mislead students without it."
       }
     ],
     "mostlySelfEmployed": false,
     "artOrDesign": false,
-    "unsure": "The name. BLS counts marine biologists here, but Marine Biology students may not recognize the job from this name, and the figures cover people who study land animals too."
+    "unsure": "The name. BLS counts marine biologists here, but Marine Biology students may not recognize the job from this name, and the figures cover people who study land animals too. The fit is clear for Fisheries & Wildlife and Conservation Biology."
   },
   {
     "id": "chemical-technician",
@@ -636,11 +646,16 @@
         "id": "nutrition-and-dietetics",
         "need": "nice-to-have",
         "why": "It shows the food industry side of the major, and it usually starts with a bachelor’s degree. Choosing it is my judgment."
+      },
+      {
+        "id": "food-science",
+        "need": "must-have",
+        "why": "BLS names food science as a typical degree for this job, and it’s the job the major is named for. The guide would mislead students without it."
       }
     ],
     "mostlySelfEmployed": false,
     "artOrDesign": false,
-    "unsure": "The fit for Nutrition & Dietetics. BLS says people prepare with food chemistry, food microbiology and food engineering classes, which a nutrition degree may not cover in full."
+    "unsure": "The fit for Nutrition & Dietetics. BLS says people prepare with food chemistry, food microbiology and food engineering classes, which a nutrition degree may not cover in full. The fit is clear for Food Science."
   },
   {
     "id": "community-health-worker",
@@ -912,11 +927,16 @@
         "id": "fashion-design",
         "need": "nice-to-have",
         "why": "This BLS group includes people who choose what stores sell, which uses what students learn about clothes, fabric and customers. Choosing it is my judgment."
+      },
+      {
+        "id": "agricultural-economics-and-agribusiness",
+        "need": "nice-to-have",
+        "why": "BLS says people who want to buy farm products may benefit from a background in agriculture, and it shows the trading side of the major. Choosing it is my judgment."
       }
     ],
     "mostlySelfEmployed": false,
     "artOrDesign": false,
-    "unsure": "The code. BLS splits this into buyers for farms, for stores and for everyone else, but publishes figures only for the whole group. The page would show no pay range and no employers. The fit for Fashion Design is also unsure, because the figures cover every kind of buyer, not only fashion."
+    "unsure": "The code. BLS splits this into buyers for farms, for stores and for everyone else, but publishes figures only for the whole group. The page would show no pay range and no employers. The fit for Fashion Design is also unsure, because the figures cover every kind of buyer, not only fashion. For Agricultural Economics & Agribusiness, BLS says a background in agriculture helps buyers of farm products, but the figures cover every kind of buyer."
   },
   {
     "id": "retail-supervisor",
@@ -951,11 +971,16 @@
         "id": "finance",
         "need": "nice-to-have",
         "why": "BLS names finance as a typical degree for this job, and it shows a path into local banks and credit unions. Choosing it is my judgment."
+      },
+      {
+        "id": "agricultural-economics-and-agribusiness",
+        "need": "nice-to-have",
+        "why": "Farms borrow money, and this job decides who gets loans. Choosing it is my judgment, because BLS names business and finance degrees for it, not agriculture."
       }
     ],
     "mostlySelfEmployed": false,
     "artOrDesign": false,
-    "unsure": "The fit as a first job. BLS says some related experience is typical first, such as working in a bank."
+    "unsure": "The fit as a first job. BLS says some related experience is typical first, such as working in a bank. For Agricultural Economics & Agribusiness, BLS names business and finance degrees, not agriculture."
   },
   {
     "id": "training-and-development-specialist",
@@ -1758,6 +1783,324 @@
     "unsure": "Nearly the same as the other special education teacher jobs, though BLS gives each school level its own code. BLS counts few of these jobs."
   },
   {
+    "id": "farmer-rancher-or-farm-manager",
+    "name": "Farmer, rancher or farm manager",
+    "blsCode": "11-9013",
+    "blsName": "Farmers, Ranchers, and Other Agricultural Managers",
+    "codeSource": "downloads/occupation.xlsx, sheet “Table 1.2”, row 29; definition at https://www.bls.gov/soc/2018/major_groups.htm",
+    "majors": [
+      {
+        "id": "agricultural-economics-and-agribusiness",
+        "need": "must-have",
+        "why": "The most common job for people with an agriculture degree in the BLS field-of-degree data (2024), and the business the whole major is built around. The guide would mislead students without it."
+      },
+      {
+        "id": "animal-science",
+        "need": "nice-to-have",
+        "why": "The most common job for people with an agriculture degree in the same BLS data. It includes people who raise cattle, pigs, poultry and dairy cows."
+      },
+      {
+        "id": "horticulture",
+        "need": "nice-to-have",
+        "why": "The most common job for people with an agriculture degree in the same BLS data. BLS includes people who run greenhouses, nurseries and orchards."
+      }
+    ],
+    "mostlySelfEmployed": true,
+    "artOrDesign": false,
+    "unsure": "The name and the fit. I shortened the BLS name, which also covers people who run greenhouses, nurseries and fish farms, so Horticulture students may not see themselves in it. BLS lists a high school diploma as the typical start, along with five or more years of related experience."
+  },
+  {
+    "id": "wholesale-sales-representative",
+    "name": "Wholesale sales representative",
+    "blsCode": "41-4012",
+    "blsName": "Sales Representatives, Wholesale and Manufacturing, Except Technical and Scientific Products",
+    "codeSource": "downloads/occupation.xlsx, sheet “Table 1.2”, row 665; described at https://www.bls.gov/ooh/sales/wholesale-and-manufacturing-sales-representatives.htm",
+    "majors": [
+      {
+        "id": "agricultural-economics-and-agribusiness",
+        "need": "nice-to-have",
+        "why": "One of the ten most common jobs for people with an agriculture degree in the same BLS data. It fits selling seed, feed and food to farms and stores."
+      }
+    ],
+    "mostlySelfEmployed": false,
+    "artOrDesign": false,
+    "unsure": "The code, the name and the fit. I shortened the BLS name. BLS has a separate code for selling technical and scientific products (41-4011), and its page names agriculture as a useful degree for that one. I chose this one because it’s in the BLS top ten for agriculture degrees. BLS lists a high school diploma as the typical start."
+  },
+  {
+    "id": "animal-scientist",
+    "name": "Animal scientist",
+    "blsCode": "19-1011",
+    "blsName": "Animal Scientists",
+    "codeSource": "downloads/occupation.xlsx, sheet “Table 1.2”, row 170; described at https://www.bls.gov/ooh/life-physical-and-social-science/agricultural-and-food-scientists.htm",
+    "majors": [
+      {
+        "id": "animal-science",
+        "need": "nice-to-have",
+        "why": "BLS names animal science as a typical degree for this job, and it’s the job the major is named for. It’s a small job, so most graduates won’t work in it."
+      }
+    ],
+    "mostlySelfEmployed": false,
+    "artOrDesign": false,
+    "unsure": "The fit. BLS counts only about 3,400 of these jobs and expects about 200 openings a year, so few animal science graduates will work in it. I chose it because the major is named for it."
+  },
+  {
+    "id": "agricultural-or-food-inspector",
+    "name": "Agricultural or food inspector",
+    "blsCode": "45-2011",
+    "blsName": "Agricultural Inspectors",
+    "codeSource": "downloads/occupation.xlsx, sheet “Table 1.2”, row 747; “Food Inspector” is a sample title at https://www.onetonline.org/link/summary/45-2011.00",
+    "majors": [
+      {
+        "id": "animal-science",
+        "need": "nice-to-have",
+        "why": "It includes checking animals and meat for health and safety, and BLS lists a bachelor’s as the typical start. Choosing it is my judgment."
+      },
+      {
+        "id": "food-science",
+        "need": "nice-to-have",
+        "why": "It checks that food and the places that make it are safe, and BLS lists a bachelor’s as the typical start. Choosing it is my judgment."
+      }
+    ],
+    "mostlySelfEmployed": false,
+    "artOrDesign": false,
+    "unsure": "The name and the fit. I added “food” because O*NET lists food inspectors here, but the BLS name doesn’t say it. BLS lists a bachelor’s as the typical start, while O*NET says a high school diploma is usually enough."
+  },
+  {
+    "id": "conservation-scientist",
+    "name": "Conservation scientist",
+    "blsCode": "19-1031",
+    "blsName": "Conservation Scientists",
+    "codeSource": "downloads/occupation.xlsx, sheet “Table 1.2”, row 179; definition at https://www.bls.gov/soc/2018/major_groups.htm",
+    "majors": [
+      {
+        "id": "conservation-biology",
+        "need": "nice-to-have",
+        "why": "BLS says biology can be a related degree for this job, and it protects land that plants and animals need. Choosing it is my judgment, because much of it is about soil, farms and ranches."
+      },
+      {
+        "id": "environmental-science",
+        "need": "nice-to-have",
+        "why": "Tied for the second most common job for people with a natural resources degree in the same BLS data. Environmental science is the largest part of those degrees."
+      },
+      {
+        "id": "environmental-studies",
+        "need": "nice-to-have",
+        "why": "Tied with environmental scientist as the second most common job for people with a natural resources degree in the same BLS data. It includes working with landowners and governments."
+      },
+      {
+        "id": "fisheries-and-wildlife",
+        "need": "nice-to-have",
+        "why": "BLS names natural resources as a typical degree for this job, and it improves land that wildlife needs. Choosing it is my judgment."
+      },
+      {
+        "id": "forestry",
+        "need": "nice-to-have",
+        "why": "Tied for the second most common job for people with a natural resources degree in the BLS field-of-degree data (2024), and BLS names forestry as a typical degree for it."
+      }
+    ],
+    "mostlySelfEmployed": false,
+    "artOrDesign": false,
+    "unsure": "The fit for Conservation Biology and Environmental Studies. The name sounds like work with endangered animals, but BLS mostly describes caring for soil, forests and ranch land. BLS names forestry, natural resources, agriculture and biology degrees, not environmental studies. The fit is clear for Forestry."
+  },
+  {
+    "id": "environmental-technician",
+    "name": "Environmental technician",
+    "blsCode": "19-4042",
+    "blsName": "Environmental Science and Protection Technicians, Including Health",
+    "codeSource": "downloads/occupation.xlsx, sheet “Table 1.2”, row 221; described at https://www.bls.gov/ooh/life-physical-and-social-science/environmental-science-and-protection-technicians.htm",
+    "majors": [
+      {
+        "id": "environmental-science",
+        "need": "nice-to-have",
+        "why": "BLS names environmental science as a typical degree for this job, and it includes collecting samples and testing for pollution. It usually needs only a two-year degree."
+      }
+    ],
+    "mostlySelfEmployed": false,
+    "artOrDesign": false,
+    "unsure": "The name and the fit. I shortened the BLS name. BLS lists a two-year degree as the typical start, so a bachelor’s is more than the job usually needs. It’s also close to Environmental scientist, though BLS gives each its own code."
+  },
+  {
+    "id": "fish-or-game-warden",
+    "name": "Fish or game warden",
+    "blsCode": "33-3031",
+    "blsName": "Fish and Game Wardens",
+    "codeSource": "downloads/occupation.xlsx, sheet “Table 1.2”, row 542; described at https://www.bls.gov/ooh/protective-service/police-and-detectives.htm",
+    "majors": [
+      {
+        "id": "fisheries-and-wildlife",
+        "need": "nice-to-have",
+        "why": "BLS names wildlife science as a useful degree for this job, and it enforces the hunting and fishing rules students learn about. It’s a small job."
+      }
+    ],
+    "mostlySelfEmployed": false,
+    "artOrDesign": false,
+    "unsure": "The fit. It’s law enforcement work, BLS counts only about 6,200 of these jobs, and it expects the number to shrink. BLS lists a bachelor’s as the typical start but says some state and federal wardens don’t need one."
+  },
+  {
+    "id": "food-science-technician",
+    "name": "Food science technician",
+    "blsCode": "19-4013",
+    "blsName": "Food Science Technicians",
+    "codeSource": "downloads/occupation.xlsx, sheet “Table 1.2”, row 217; described at https://www.bls.gov/ooh/life-physical-and-social-science/agricultural-and-food-science-technicians.htm",
+    "majors": [
+      {
+        "id": "food-science",
+        "need": "nice-to-have",
+        "why": "It tests food for quality and safety in the same labs, and BLS counts more of these jobs than food scientists. It usually needs only a two-year degree. Choosing it is my judgment."
+      }
+    ],
+    "mostlySelfEmployed": false,
+    "artOrDesign": false,
+    "unsure": "The fit. BLS lists a two-year degree as the typical start, so a food science degree is more than the job usually needs. The name is also close to Food scientist, though BLS gives each its own code."
+  },
+  {
+    "id": "forest-or-conservation-technician",
+    "name": "Forest or conservation technician",
+    "blsCode": "19-4071",
+    "blsName": "Forest and Conservation Technicians",
+    "codeSource": "downloads/occupation.xlsx, sheet “Table 1.2”, row 226; definition at https://www.bls.gov/soc/2018/major_groups.htm",
+    "majors": [
+      {
+        "id": "forestry",
+        "need": "nice-to-have",
+        "why": "It measures trees, leads crews and helps prevent and fight wildfires, and BLS counts more of these jobs than foresters. It usually needs only a two-year degree. Choosing it is my judgment."
+      }
+    ],
+    "mostlySelfEmployed": false,
+    "artOrDesign": false,
+    "unsure": "The fit. BLS lists a two-year degree as the typical start, so a forestry degree is more than the job usually needs, and BLS expects the number of jobs to shrink. The BLS page about this job wouldn’t open, so I checked the definition on another BLS page."
+  },
+  {
+    "id": "soil-or-plant-scientist",
+    "name": "Soil or plant scientist",
+    "blsCode": "19-1013",
+    "blsName": "Soil and Plant Scientists",
+    "codeSource": "downloads/occupation.xlsx, sheet “Table 1.2”, row 172; “Horticulturist” is an example at https://www.bls.gov/soc/2018/major_groups.htm",
+    "majors": [
+      {
+        "id": "horticulture",
+        "need": "must-have",
+        "why": "BLS gives horticulturist as an example of this job, and it’s in the top ten for agriculture degrees in the BLS field-of-degree data (2024). The guide would mislead students without it."
+      }
+    ],
+    "mostlySelfEmployed": false,
+    "artOrDesign": false,
+    "unsure": "The name. BLS counts horticulturists here, but Horticulture students may not recognize the job from this name, and the figures cover people who study soil and farm crops too."
+  },
+  {
+    "id": "landscaping-supervisor",
+    "name": "Landscaping supervisor",
+    "blsCode": "37-1012",
+    "blsName": "First-Line Supervisors of Landscaping, Lawn Service, and Groundskeeping Workers",
+    "codeSource": "downloads/occupation.xlsx, sheet “Table 1.2”, row 585; described at https://www.onetonline.org/link/summary/37-1012.00",
+    "majors": [
+      {
+        "id": "horticulture",
+        "need": "nice-to-have",
+        "why": "It leads the crews that plant and care for gardens, parks and golf courses, and many people in it run their own business. Choosing it is my judgment."
+      }
+    ],
+    "mostlySelfEmployed": true,
+    "artOrDesign": false,
+    "unsure": "The name and the fit. I shortened the BLS name, which also covers lawn care and groundskeeping. BLS lists a high school diploma and some related experience as the typical start, so a horticulture degree is more than the job usually needs."
+  },
+  {
+    "id": "environmental-scientist",
+    "name": "Environmental scientist",
+    "blsCode": "19-2041",
+    "blsName": "Environmental Scientists and Specialists, Including Health",
+    "codeSource": "downloads/occupation.xlsx, sheet “Table 1.2”, row 194",
+    "majors": [
+      {
+        "id": "geology",
+        "need": "nice-to-have",
+        "why": "BLS says it starts with a degree in environmental science or a related field, such as physical science. Choosing it for geology is my judgment."
+      },
+      {
+        "id": "marine-biology",
+        "need": "nice-to-have",
+        "why": "BLS says it starts with a degree in environmental science or a related field, such as biology, and it’s a much bigger job than marine biologist. Choosing it is my judgment."
+      },
+      {
+        "id": "environmental-engineering",
+        "need": "nice-to-have",
+        "why": "It works on the same pollution problems with less design work, and it usually starts with a bachelor’s. Choosing it is my judgment, because BLS doesn’t name engineering among the degrees for it."
+      },
+      {
+        "id": "conservation-biology",
+        "need": "nice-to-have",
+        "why": "BLS names biology and natural resources among the degrees for this job, and it’s a much bigger job than wildlife biologist. Choosing it is my judgment."
+      },
+      {
+        "id": "environmental-science",
+        "need": "must-have",
+        "why": "BLS says this job starts with a bachelor’s in environmental science or a related field, and it’s in the top ten for natural resources degrees in the BLS field-of-degree data (2024). The guide would mislead students without it."
+      },
+      {
+        "id": "environmental-studies",
+        "need": "must-have",
+        "why": "It’s the job many students will expect, and it’s in the top ten for natural resources degrees in the BLS field-of-degree data (2024). The guide would mislead students if it didn’t say that this job may need more science than the major requires."
+      }
+    ],
+    "mostlySelfEmployed": false,
+    "artOrDesign": false,
+    "unsure": "The fit for Environmental Studies. BLS names environmental science, natural resources, biology and physical science degrees, not environmental studies, so those graduates may need more science courses. The fit is clear for Environmental Science."
+  },
+  {
+    "id": "project-management-specialist",
+    "name": "Project management specialist",
+    "blsCode": "13-1082",
+    "blsName": "Project Management Specialists",
+    "codeSource": "downloads/occupation.xlsx, sheet “Table 1.2”, row 67; definition at https://www.bls.gov/soc/2018/major_groups.htm",
+    "majors": [
+      {
+        "id": "business-administration",
+        "need": "nice-to-have",
+        "why": "BLS names business as a typical degree for this job and lists no experience as typical first. Choosing it is my judgment."
+      },
+      {
+        "id": "urban-and-regional-planning",
+        "need": "nice-to-have",
+        "why": "Planners keep projects on time and on budget with many groups involved, and this job usually starts with a bachelor’s and no experience. Choosing it is my judgment."
+      },
+      {
+        "id": "architecture",
+        "need": "nice-to-have",
+        "why": "One of the ten most common jobs for people with an architecture degree in the same BLS data. BLS lists no experience as typical first."
+      },
+      {
+        "id": "environmental-studies",
+        "need": "nice-to-have",
+        "why": "One of the ten most common jobs for people with a natural resources degree in the same BLS data. BLS lists no experience as typical first."
+      }
+    ],
+    "mostlySelfEmployed": false,
+    "artOrDesign": false,
+    "unsure": "The fit for Environmental Studies. It’s in the BLS top ten for natural resources degrees, but BLS names business and project management degrees for it."
+  },
+  {
+    "id": "urban-or-regional-planner",
+    "name": "Urban or regional planner",
+    "blsCode": "19-3051",
+    "blsName": "Urban and Regional Planners",
+    "codeSource": "downloads/occupation.xlsx, sheet “Table 1.2”, row 207; https://www.bls.gov/ooh/life-physical-and-social-science/urban-and-regional-planners.htm",
+    "majors": [
+      {
+        "id": "urban-and-regional-planning",
+        "need": "must-have",
+        "why": "It’s the job the major is named for. BLS says planners typically need a bachelor’s or master’s from an accredited planning program, and lists a master’s as the typical start. The guide would mislead students without it."
+      },
+      {
+        "id": "environmental-studies",
+        "need": "nice-to-have",
+        "why": "It deals with how people use land, which is close to the heart of this major. Choosing it is my judgment, because it usually needs a master’s and BLS doesn’t name environmental studies for it."
+      }
+    ],
+    "mostlySelfEmployed": false,
+    "artOrDesign": false,
+    "unsure": "The fit for Environmental Studies. BLS lists a master’s as the typical start and doesn’t name environmental studies as a degree for it. The fit is clear for Urban & Regional Planning."
+  },
+  {
     "id": "registered-nurse",
     "name": "Registered nurse",
     "blsCode": "29-1141",
@@ -1908,6 +2251,16 @@
         "id": "biomedical-sciences",
         "need": "nice-to-have",
         "why": "BLS says it usually starts with a bachelor’s degree in biology or a related field, so it shows a path without graduate school. Choosing it is my judgment."
+      },
+      {
+        "id": "conservation-biology",
+        "need": "nice-to-have",
+        "why": "BLS gives wildlife technician as an example of this job, and it usually starts with a bachelor’s in biology or natural resources. Choosing it is my judgment."
+      },
+      {
+        "id": "fisheries-and-wildlife",
+        "need": "nice-to-have",
+        "why": "BLS gives wildlife technician and marine fisheries technician as examples of this job, and it’s a common kind of first job in the field. Choosing it is my judgment."
       }
     ],
     "mostlySelfEmployed": false,
@@ -1972,32 +2325,6 @@
     "artOrDesign": false
   },
   {
-    "id": "environmental-scientist",
-    "name": "Environmental scientist",
-    "blsCode": "19-2041",
-    "blsName": "Environmental Scientists and Specialists, Including Health",
-    "codeSource": "downloads/occupation.xlsx, sheet “Table 1.2”, row 194",
-    "majors": [
-      {
-        "id": "geology",
-        "need": "nice-to-have",
-        "why": "BLS says it starts with a degree in environmental science or a related field, such as physical science. Choosing it for geology is my judgment."
-      },
-      {
-        "id": "marine-biology",
-        "need": "nice-to-have",
-        "why": "BLS says it starts with a degree in environmental science or a related field, such as biology, and it’s a much bigger job than marine biologist. Choosing it is my judgment."
-      },
-      {
-        "id": "environmental-engineering",
-        "need": "nice-to-have",
-        "why": "It works on the same pollution problems with less design work, and it usually starts with a bachelor’s. Choosing it is my judgment, because BLS doesn’t name engineering among the degrees for it."
-      }
-    ],
-    "mostlySelfEmployed": false,
-    "artOrDesign": false
-  },
-  {
     "id": "hydrologist",
     "name": "Hydrologist",
     "blsCode": "19-2043",
@@ -2008,6 +2335,11 @@
         "id": "geology",
         "need": "nice-to-have",
         "why": "BLS names geology first among the degrees for this job. Choosing it is my judgment, because it’s a small job and isn’t in the BLS top ten."
+      },
+      {
+        "id": "environmental-science",
+        "need": "nice-to-have",
+        "why": "It studies water, including pollution. BLS mentions environmental science programs on its page for this job. Choosing it is my judgment, because geology and hydrology degrees are named first."
       }
     ],
     "mostlySelfEmployed": false,
@@ -2767,32 +3099,6 @@
     "artOrDesign": false
   },
   {
-    "id": "project-management-specialist",
-    "name": "Project management specialist",
-    "blsCode": "13-1082",
-    "blsName": "Project Management Specialists",
-    "codeSource": "downloads/occupation.xlsx, sheet “Table 1.2”, row 67; definition at https://www.bls.gov/soc/2018/major_groups.htm",
-    "majors": [
-      {
-        "id": "business-administration",
-        "need": "nice-to-have",
-        "why": "BLS names business as a typical degree for this job and lists no experience as typical first. Choosing it is my judgment."
-      },
-      {
-        "id": "urban-and-regional-planning",
-        "need": "nice-to-have",
-        "why": "Planners keep projects on time and on budget with many groups involved, and this job usually starts with a bachelor’s and no experience. Choosing it is my judgment."
-      },
-      {
-        "id": "architecture",
-        "need": "nice-to-have",
-        "why": "One of the ten most common jobs for people with an architecture degree in the same BLS data. BLS lists no experience as typical first."
-      }
-    ],
-    "mostlySelfEmployed": false,
-    "artOrDesign": false
-  },
-  {
     "id": "event-planner",
     "name": "Event planner",
     "blsCode": "13-1121",
@@ -2965,22 +3271,6 @@
     "artOrDesign": false
   },
   {
-    "id": "urban-or-regional-planner",
-    "name": "Urban or regional planner",
-    "blsCode": "19-3051",
-    "blsName": "Urban and Regional Planners",
-    "codeSource": "downloads/occupation.xlsx, sheet “Table 1.2”, row 207; https://www.bls.gov/ooh/life-physical-and-social-science/urban-and-regional-planners.htm",
-    "majors": [
-      {
-        "id": "urban-and-regional-planning",
-        "need": "must-have",
-        "why": "It’s the job the major is named for. BLS says planners typically need a bachelor’s or master’s from an accredited planning program, and lists a master’s as the typical start. The guide would mislead students without it."
-      }
-    ],
-    "mostlySelfEmployed": false,
-    "artOrDesign": false
-  },
-  {
     "id": "writer-or-author",
     "name": "Writer or author",
     "blsCode": "27-3043",
@@ -3133,6 +3423,38 @@
         "id": "early-childhood-education",
         "need": "must-have",
         "why": "The job the major is named for. BLS names early childhood education as the degree for it, and it’s one of the ten most common jobs for people with an education degree in the BLS field-of-degree data (2024)."
+      }
+    ],
+    "mostlySelfEmployed": false,
+    "artOrDesign": false
+  },
+  {
+    "id": "veterinarian",
+    "name": "Veterinarian",
+    "blsCode": "29-1131",
+    "blsName": "Veterinarians",
+    "codeSource": "downloads/occupation.xlsx, sheet “Table 1.2”, row 436; described at https://www.bls.gov/ooh/healthcare/veterinarians.htm",
+    "majors": [
+      {
+        "id": "animal-science",
+        "need": "must-have",
+        "why": "The third most common job for people with an agriculture degree in the BLS field-of-degree data (2024), and the goal of many animal science students. Leaving it out would hide how much school it takes."
+      }
+    ],
+    "mostlySelfEmployed": false,
+    "artOrDesign": false
+  },
+  {
+    "id": "forester",
+    "name": "Forester",
+    "blsCode": "19-1032",
+    "blsName": "Foresters",
+    "codeSource": "downloads/occupation.xlsx, sheet “Table 1.2”, row 180; described at https://www.bls.gov/ooh/life-physical-and-social-science/conservation-scientists.htm",
+    "majors": [
+      {
+        "id": "forestry",
+        "need": "must-have",
+        "why": "BLS says this job typically starts with a bachelor’s in forestry or a related field. The guide would mislead students without it."
       }
     ],
     "mostlySelfEmployed": false,
