@@ -1,0 +1,49 @@
+{
+  "blsCode": "29-1171",
+  "name": "Nurse practitioner",
+  "description": {
+    "text": "Finds out why patients are sick, treats them and may prescribe medicine.[a] The work can be hard on the body and emotions.[b]",
+    "proof": {
+      "a": {
+        "source": "onet-nurse-practitioners",
+        "passage": "Diagnose and treat acute, episodic, or chronic illness, independently or as part of a healthcare team. May focus on health promotion and disease prevention. May order, perform, or interpret diagnostic tests such as lab work and x rays. May prescribe medication."
+      },
+      "b": {
+        "source": "bls-advanced-practice-nurses",
+        "passage": "APRN work can be both physically and emotionally demanding."
+      }
+    }
+  },
+  "howToStart": {
+    "text": "Most programs prefer a bachelor’s in nursing.[a] Some take nurses with an associate degree.[b]",
+    "proof": {
+      "a": {
+        "source": "bls-advanced-practice-nurses",
+        "passage": "Most APRN programs prefer candidates who have a bachelor’s degree in nursing."
+      },
+      "b": {
+        "source": "bls-advanced-practice-nurses",
+        "passage": "However, some schools offer bridge programs for registered nurses with an associate’s degree or diploma in nursing."
+      }
+    }
+  },
+  "license": {
+    "text": "Required. Registered nurses get it after graduate school and an exam.[a][b] Rules vary by state.[c]",
+    "proof": {
+      "a": {
+        "source": "bls-advanced-practice-nurses",
+        "passage": "An APRN must have a registered nursing (RN) license before pursuing education in one of the advanced practice roles, and a strong background in science is helpful."
+      },
+      "b": {
+        "source": "bls-advanced-practice-nurses",
+        "passage": "In general, APRNs must have a registered nursing license, complete an accredited graduate-level program, pass a national certification exam, and have an APRN license."
+      },
+      "c": {
+        "source": "bls-advanced-practice-nurses",
+        "passage": "States’ requirements for APRNs vary."
+      }
+    }
+  },
+  "mostlySelfEmployed": false,
+  "artOrDesign": false
+}

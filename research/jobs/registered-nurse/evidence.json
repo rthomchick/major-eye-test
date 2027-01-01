@@ -1,0 +1,200 @@
+{
+  "id": "registered-nurse",
+  "date": "2026-12-31",
+  "facts": [
+    {
+      "id": "f1",
+      "question": "description",
+      "field": "description",
+      "fact": "Registered nurses check how patients are doing, watch them and write down what they see.",
+      "source": "bls-registered-nurses",
+      "passage": "Registered nurses typically do the following: Assess patients’ conditions; Record patients’ medical histories and symptoms; Observe patients and record the observations",
+      "exactText": false,
+      "covers": "Registered nurses, whole U.S.. Page last changed October 29, 2026."
+    },
+    {
+      "id": "f2",
+      "question": "description",
+      "field": "description",
+      "fact": "Registered nurses give patients their medicines and treatments.",
+      "source": "bls-registered-nurses",
+      "passage": "Administer patients’ medicines and treatments",
+      "exactText": false,
+      "covers": "Registered nurses, whole U.S.. Page last changed October 29, 2026."
+    },
+    {
+      "id": "f3",
+      "question": "description",
+      "field": "description",
+      "fact": "Registered nurses work with doctors and other healthcare workers.",
+      "source": "bls-registered-nurses",
+      "passage": "Consult and collaborate with doctors and other healthcare professionals",
+      "exactText": false,
+      "covers": "Registered nurses, whole U.S.. Page last changed October 29, 2026."
+    },
+    {
+      "id": "f4",
+      "question": "description",
+      "field": "description",
+      "fact": "Registered nurses teach patients and families how to manage an illness or injury.",
+      "source": "bls-registered-nurses",
+      "passage": "Teach patients and their families how to manage illnesses or injuries",
+      "exactText": false,
+      "covers": "Registered nurses, whole U.S.. Page last changed October 29, 2026."
+    },
+    {
+      "id": "f5",
+      "question": "description",
+      "field": "description",
+      "fact": "O*NET’s first five listed tasks include recording vital signs, giving medicine and watching for reactions, keeping records, and reporting changes in patients.",
+      "source": "onet-registered-nurses",
+      "passage": "Record patients' medical information and vital signs. / Administer medications to patients and monitor patients for reactions or side effects. / Maintain accurate, detailed reports and records. / Monitor, record, and report symptoms or changes in patients' conditions.",
+      "exactText": true,
+      "covers": "Registered nurses, whole U.S.. O*NET record updated 2026. The slashes separate items in the page’s task list."
+    },
+    {
+      "id": "f6",
+      "question": "description",
+      "field": "description",
+      "fact": "Nurses in hospitals and nursing care facilities usually work in shifts, and may work nights, weekends and holidays.",
+      "source": "bls-registered-nurses",
+      "passage": "Nurses who work in hospitals and nursing care facilities usually work in shifts to provide round-the-clock coverage. They may work nights, weekends, and holidays.",
+      "exactText": false,
+      "covers": "Registered nurses in hospitals and nursing care facilities, whole U.S. Not all nurses."
+    },
+    {
+      "id": "f7",
+      "question": "description",
+      "field": "description",
+      "fact": "The job can hurt nurses’ backs, because they often have to lift and move patients.",
+      "source": "bls-registered-nurses",
+      "passage": "They are vulnerable to back injuries because they often must lift and move patients.",
+      "exactText": false,
+      "covers": "Registered nurses, whole U.S.. Page last changed October 29, 2026."
+    },
+    {
+      "id": "f8",
+      "question": "howToStart",
+      "field": "howToStart",
+      "fact": "There are three usual ways in: a bachelor’s degree in nursing, an associate’s degree in nursing, or a diploma from an approved nursing program.",
+      "source": "bls-registered-nurses",
+      "passage": "Registered nurses usually take one of three education paths: a bachelor’s degree in nursing, an associate’s degree in nursing, or a diploma from an approved nursing program.",
+      "exactText": false,
+      "covers": "Registered nurses, whole U.S.. Page last changed October 29, 2026."
+    },
+    {
+      "id": "f9",
+      "question": "howToStart",
+      "field": "howToStart",
+      "fact": "Some employers, hospitals in particular, may require a bachelor’s degree.",
+      "source": "bls-registered-nurses",
+      "passage": "However, employers—particularly those in hospitals—may require a bachelor’s degree.",
+      "exactText": false,
+      "covers": "Employers of registered nurses, whole U.S. It says “may”, so it isn’t every hospital."
+    },
+    {
+      "id": "f10",
+      "question": "howToStart",
+      "field": "howToStart",
+      "fact": "Some registered nurse jobs require a bachelor’s degree, and others require a two-year degree or a certificate.",
+      "source": "onet-registered-nurses",
+      "passage": "How much education does a new hire need to perform a job in this occupation? Respondents said: Bachelor’s degree required for some jobs / Post-secondary certificate required for some jobs / Associate’s degree or other 2-year degree required for some jobs",
+      "exactText": true,
+      "covers": "New hires in registered nurse jobs, whole U.S., from O*NET’s survey. The slashes separate items in the page’s list."
+    },
+    {
+      "id": "f11",
+      "question": "license",
+      "field": "license",
+      "fact": "Every registered nurse needs a license from the state they work in.",
+      "source": "bls-registered-nurses",
+      "passage": "Registered nurses must have a nursing license issued by the state in which they work.",
+      "exactText": false,
+      "covers": "Registered nurses, whole U.S.. See f16 for the multistate license."
+    },
+    {
+      "id": "f12",
+      "question": "license",
+      "field": "license",
+      "fact": "To get the license, a person has to finish an approved nursing program and pass an exam.",
+      "source": "bls-registered-nurses",
+      "passage": "To become licensed, nurses must graduate from an approved nursing program and pass a qualifying exam.",
+      "exactText": false,
+      "covers": "Registered nurses, whole U.S.. The exam is the NCLEX: see f14."
+    },
+    {
+      "id": "f13",
+      "question": "license",
+      "field": "license",
+      "fact": "State rules differ. One example is a criminal background check.",
+      "source": "bls-registered-nurses",
+      "passage": "Other requirements for licensing, such as passing a criminal background check, vary by state.",
+      "exactText": false,
+      "covers": "Registered nurses, whole U.S.. Page last changed October 29, 2026."
+    },
+    {
+      "id": "f14",
+      "question": "license",
+      "field": "license",
+      "fact": "Graduates have to show that they finished an approved nursing program before they can take the licensing exam, the NCLEX.",
+      "source": "ncsbn-approval-of-nursing-programs",
+      "passage": "In order for nursing graduates to be eligible to take the NCLEX, the U.S. nursing regulatory model dictates that the new nurse must show evidence of graduating from a nursing regulatory body that is an approved nursing program.",
+      "exactText": true,
+      "covers": "Nursing graduates in the U.S. The page has no date. The sentence is garbled on the page itself and is copied as it appears."
+    },
+    {
+      "id": "f15",
+      "question": "license",
+      "field": "license",
+      "fact": "A board of nursing has to authorize a person to practice, and license rules can vary by state.",
+      "source": "ncsbn-nurse-licensure-guidance",
+      "passage": "In the U.S. you need to be authorized to practice by a board of nursing. Practice is where the patient is, and it includes the direct care of patients, telehealth, care via telephone, and distance education of nursing students. Licensure requirements can vary by state.",
+      "exactText": true,
+      "covers": "Registered nurses and licensed practical nurses in the U.S. The page has no date."
+    },
+    {
+      "id": "f16",
+      "question": "license",
+      "field": "license",
+      "fact": "Nurses who live in a state that belongs to the Nurse Licensure Compact may be able to get one license that works in every compact state. Other states need their own license.",
+      "source": "ncsbn-nurse-licensure-guidance",
+      "passage": "As a resident of a compact state you may be eligible for a multistate license. A multistate license issued by your home state is valid in all compact states. To practice in noncompact states, you must apply for a single-state license with the appropriate board of nursing.",
+      "exactText": true,
+      "covers": "Nurses who live in a compact state only. The page has no date."
+    },
+    {
+      "id": "f17",
+      "question": "license",
+      "field": "license",
+      "fact": "Passing the exam isn’t enough by itself. The state board decides who can be licensed.",
+      "source": "ncsbn-new-nurse-booklet",
+      "passage": "You do not become a registered nurse because you pass the NCLEX®. Yes, you need to pass it, but that’s because a recognized authority, the state board, has been empowered to determine the qualifications for you to sit for licensure as a registered nurse.",
+      "exactText": true,
+      "covers": "New registered nurses in the U.S. Published 2018. NCSBN is quoting Julie Sochalski."
+    },
+    {
+      "id": "f18",
+      "question": "howToStart",
+      "field": "howToStart",
+      "fact": "Graduates of any of the three kinds of nursing program (bachelor’s, associate’s or diploma) who have their license generally qualify for entry-level staff nurse jobs. Some employers, hospitals in particular, may still require a bachelor’s degree.",
+      "source": "bls-registered-nurses",
+      "passage": "Generally, licensed graduates of any of the three types of education programs (bachelor’s, associate’s, or diploma) qualify for entry-level positions as a staff nurse. However, employers—particularly those in hospitals—may require a bachelor’s degree.",
+      "exactText": false,
+      "covers": "Licensed graduates of nursing programs, entry-level staff nurse jobs only, whole U.S. It says “generally”, so it isn’t every job. “Diploma” means a diploma from a nursing program, not a high school diploma (see f8)."
+    }
+  ],
+  "gaps": [],
+  "flags": [
+    "This job has no plan, so “question” holds the field’s name.",
+    "bls.gov refused a plain download (error 403) and says bot activity outside its usage policy is prohibited. Its page opened in the page-reading tool, so each BLS passage was asked for more than once and matched (except the line named in the next flag), apart from straight or curly apostrophes. None was seen in the page’s own text, so all are marked “exactText”: false. A person should compare them with the page.",
+    "f1 joins the line that introduces the BLS duties list and its first three items, separated by semicolons. That introducing line was read only once, and its list items twice. f6 joins two sentences that were confirmed separately and may not sit side by side on the page.",
+    "How long an associate’s degree in nursing takes was left out. The page-reading tool gave two different answers from the same BLS page, so the reviewer or the guide’s researcher needs to read it directly.",
+    "careeronestop.org refused both the download and the page-reading tool (error 403), so its state-by-state license list wasn’t checked. BLS and NCSBN cover the license rule without it.",
+    "f6 and f7 are the hard parts of the job. They are there so that the description isn’t only good news, if they fit.",
+    "The Stanford source record was already in data/sources/ and isn’t used here.",
+    "f18 was added on January 1, 2027, after the checker’s first round. It answers howToStart more directly than f8 and f10. The page-reading tool gave its first sentence in full twice. A third reading gave only the end of that sentence word for word, and skipped the “However” sentence after it. The “However” sentence came back the same in both full readings, and matches f9. It wasn’t seen in the page’s own text, so a person should compare it with the page."
+  ],
+  "changed": [
+    "f18"
+  ]
+}

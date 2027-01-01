@@ -1,0 +1,219 @@
+{
+  "id": "nurse-practitioner",
+  "date": "2026-12-31",
+  "facts": [
+    {
+      "id": "f1",
+      "question": "description",
+      "field": "description",
+      "fact": "Nurse practitioners give primary or specialty care. They check patients, work out how to improve or manage their health, and talk with them about staying healthy.",
+      "source": "bls-advanced-practice-nurses",
+      "passage": "Nurse practitioners (NPs) serve as primary and specialty care providers, delivering advanced nursing services to patients and their families. They assess patients, determine how to improve or manage a patient’s health, and discuss ways to integrate health promotion strategies into a patient’s life.",
+      "exactText": false,
+      "covers": "Nurse practitioners, whole U.S. Page last changed October 29, 2026."
+    },
+    {
+      "id": "f2",
+      "question": "description",
+      "field": "description",
+      "fact": "Nurse practitioners usually care for one group of people, such as children, adults and older adults, or people who need mental health care.",
+      "source": "bls-advanced-practice-nurses",
+      "passage": "Nurse practitioners typically care for a certain population of people. For instance, NPs may work in adult and geriatric health, pediatric health, or psychiatric and mental health.",
+      "exactText": false,
+      "covers": "Nurse practitioners, whole U.S. Page last changed October 29, 2026."
+    },
+    {
+      "id": "f3",
+      "question": "description",
+      "field": "description",
+      "fact": "Many nurse practitioners work independently, prescribe medicine and order lab tests. What they’re allowed to do varies by state.",
+      "source": "bls-advanced-practice-nurses",
+      "passage": "Although the scope of their duties varies by state, many nurse practitioners work independently, prescribe medications, and order laboratory tests.",
+      "exactText": false,
+      "covers": "Nurse practitioners, whole U.S. Page last changed October 29, 2026. It says “many”, not all."
+    },
+    {
+      "id": "f4",
+      "question": "description",
+      "field": "description",
+      "fact": "Nurse practitioners check in with doctors and other health workers when they need to.",
+      "source": "bls-advanced-practice-nurses",
+      "passage": "Nurse practitioners consult with physicians and other health professionals when needed.",
+      "exactText": false,
+      "covers": "Nurse practitioners, whole U.S. Page last changed October 29, 2026."
+    },
+    {
+      "id": "f5",
+      "question": "description",
+      "field": "description",
+      "fact": "Daily work includes physical exams, finding out what’s wrong, and giving medicines and treatments.",
+      "source": "bls-advanced-practice-nurses",
+      "passage": "Perform physical exams and observe patients; Diagnose various health problems; Give patients medicines and treatments",
+      "exactText": false,
+      "covers": "Nurse practitioners, nurse midwives and nurse anesthetists together (BLS calls them APRNs), whole U.S. Page last changed October 29, 2026. The semicolons separate items in the page’s duties list, and other items sit between them."
+    },
+    {
+      "id": "f6",
+      "question": "description",
+      "field": "description",
+      "fact": "Nurse practitioners diagnose and treat both short-term and long-term illness, alone or in a team. They may order or read tests and may prescribe medicine.",
+      "source": "onet-nurse-practitioners",
+      "passage": "Diagnose and treat acute, episodic, or chronic illness, independently or as part of a healthcare team. May focus on health promotion and disease prevention. May order, perform, or interpret diagnostic tests such as lab work and x rays. May prescribe medication.",
+      "exactText": true,
+      "covers": "Nurse practitioners, whole U.S. O*NET record updated 2026."
+    },
+    {
+      "id": "f7",
+      "question": "description",
+      "field": "description",
+      "fact": "Tasks include keeping records, making treatment plans, treating infections, injuries, high blood pressure and diabetes, and teaching patients to manage an illness.",
+      "source": "onet-nurse-practitioners",
+      "passage": "Maintain complete and detailed records of patients' health care plans and prognoses. / Develop treatment plans, based on scientific rationale, standards of care, and professional practice guidelines. / Diagnose or treat chronic health care problems, such as high blood pressure and diabetes. / Diagnose or treat acute health care problems, such as illnesses, infections, or injuries. / Educate patients about self-management of acute or chronic illnesses, tailoring instructions to patients' individual circumstances.",
+      "exactText": true,
+      "covers": "Nurse practitioners, whole U.S. O*NET record updated 2026. The slashes separate items in the page’s task list, and other items sit between them."
+    },
+    {
+      "id": "f8",
+      "question": "description",
+      "field": "description",
+      "fact": "The work can be hard on the body and the emotions.",
+      "source": "bls-advanced-practice-nurses",
+      "passage": "APRN work can be both physically and emotionally demanding.",
+      "exactText": false,
+      "covers": "Nurse practitioners, nurse midwives and nurse anesthetists together (BLS calls them APRNs), whole U.S. Page last changed October 29, 2026."
+    },
+    {
+      "id": "f9",
+      "question": "description",
+      "field": "description",
+      "fact": "In hospitals and other healthcare facilities, they may work shifts, including nights, weekends and holidays.",
+      "source": "bls-advanced-practice-nurses",
+      "passage": "In hospitals and other healthcare facilities, they may work in shifts—including nights, weekends, and holidays—to provide round-the-clock patient care.",
+      "exactText": false,
+      "covers": "Nurse practitioners, nurse midwives and nurse anesthetists together (BLS calls them APRNs), whole U.S. Page last changed October 29, 2026. Only those in hospitals and other healthcare facilities. BLS says that those in doctors’ offices typically work normal business hours."
+    },
+    {
+      "id": "f10",
+      "question": "howToStart",
+      "field": "howToStart",
+      "fact": "A nurse practitioner has to become a registered nurse first. The RN license comes before the graduate program.",
+      "source": "bls-advanced-practice-nurses",
+      "passage": "An APRN must have a registered nursing (RN) license before pursuing education in one of the advanced practice roles, and a strong background in science is helpful.",
+      "exactText": false,
+      "covers": "Nurse practitioners, nurse midwives and nurse anesthetists together (BLS calls them APRNs), whole U.S. Page last changed October 29, 2026."
+    },
+    {
+      "id": "f11",
+      "question": "howToStart",
+      "field": "howToStart",
+      "fact": "A nurse practitioner needs at least a master’s degree.",
+      "source": "bls-advanced-practice-nurses",
+      "passage": "must have at least a master’s degree in their specialty role",
+      "exactText": false,
+      "covers": "Nurse practitioners, nurse midwives and nurse anesthetists together (BLS calls them APRNs), whole U.S. Page last changed October 29, 2026. This is the end of a longer sentence that starts “Nurse anesthetists, nurse midwives, and nurse practitioners”."
+    },
+    {
+      "id": "f12",
+      "question": "howToStart",
+      "field": "howToStart",
+      "fact": "Most graduate programs prefer people who already have a bachelor’s degree in nursing.",
+      "source": "bls-advanced-practice-nurses",
+      "passage": "Most APRN programs prefer candidates who have a bachelor’s degree in nursing.",
+      "exactText": false,
+      "covers": "Nurse practitioners, nurse midwives and nurse anesthetists together (BLS calls them APRNs), whole U.S. Page last changed October 29, 2026."
+    },
+    {
+      "id": "f13",
+      "question": "howToStart",
+      "field": "howToStart",
+      "fact": "Some schools have bridge programs for registered nurses who have an associate’s degree or diploma in nursing.",
+      "source": "bls-advanced-practice-nurses",
+      "passage": "However, some schools offer bridge programs for registered nurses with an associate’s degree or diploma in nursing.",
+      "exactText": false,
+      "covers": "Nurse practitioners, nurse midwives and nurse anesthetists together (BLS calls them APRNs), whole U.S. Page last changed October 29, 2026. It says “some schools”, so it isn’t an option everywhere."
+    },
+    {
+      "id": "f14",
+      "question": "howToStart",
+      "field": "howToStart",
+      "fact": "Most people O*NET surveyed said that a new hire needs a master’s degree. Others said a doctoral degree, and a few said a bachelor’s.",
+      "source": "onet-nurse-practitioners",
+      "passage": "How much education does a new hire need to perform a job in this occupation? Respondents said: / 65% / responded: / Master’s degree required / 26% / responded: / Doctoral degree required / 4% / responded: / Bachelor’s degree required",
+      "exactText": true,
+      "covers": "New hires in nurse practitioner jobs, whole U.S., from O*NET’s survey. The slashes separate lines on the page.",
+      "figureLeftOut": "65% master’s degree, 26% doctoral degree, 4% bachelor’s degree"
+    },
+    {
+      "id": "f15",
+      "question": "license",
+      "field": "license",
+      "fact": "Nurse practitioners need two licenses, a registered nurse license and an advanced practice one. They also have to finish an accredited graduate program and pass a national exam.",
+      "source": "bls-advanced-practice-nurses",
+      "passage": "In general, APRNs must have a registered nursing license, complete an accredited graduate-level program, pass a national certification exam, and have an APRN license.",
+      "exactText": false,
+      "covers": "Nurse practitioners, nurse midwives and nurse anesthetists together (BLS calls them APRNs), whole U.S. Page last changed October 29, 2026. It says “in general”. The next fact says that states differ."
+    },
+    {
+      "id": "f16",
+      "question": "license",
+      "field": "license",
+      "fact": "License rules vary by state.",
+      "source": "bls-advanced-practice-nurses",
+      "passage": "States’ requirements for APRNs vary.",
+      "exactText": false,
+      "covers": "Nurse practitioners, nurse midwives and nurse anesthetists together (BLS calls them APRNs), whole U.S. Page last changed October 29, 2026."
+    },
+    {
+      "id": "f17",
+      "question": "license",
+      "field": "license",
+      "fact": "Most states require national certification for the advanced practice license and title.",
+      "source": "bls-advanced-practice-nurses",
+      "passage": "To become licensed and use an APRN title, most states require national certification.",
+      "exactText": false,
+      "covers": "Nurse practitioners, nurse midwives and nurse anesthetists together (BLS calls them APRNs), whole U.S. Page last changed October 29, 2026. It says “most states”, not all."
+    },
+    {
+      "id": "f18",
+      "question": "license",
+      "field": "license",
+      "fact": "Advanced practice nurses, including nurse practitioners, are registered nurses with a master’s degree or more, trained for one role and one group of patients.",
+      "source": "ncsbn-aprn-consensus-model",
+      "passage": "They are registered nurses educated in a specific role and patient population at a Masters or post-Masters level.",
+      "exactText": true,
+      "covers": "Advanced practice registered nurses in the U.S. The same page names Certified Nurse Practitioner as one of the four roles. The page has no date."
+    },
+    {
+      "id": "f19",
+      "question": "license",
+      "field": "license",
+      "fact": "States don’t all regulate advanced practice nurses the same way, because some haven’t adopted every part of the shared model.",
+      "source": "ncsbn-aprn-consensus-model",
+      "passage": "there continue to be states that have not adopted all the elements of this regulatory framework. This can result in a lack of uniformity from one jurisdiction to another.",
+      "exactText": true,
+      "covers": "Advanced practice registered nurses in the U.S. The page has no date."
+    },
+    {
+      "id": "f20",
+      "question": "license",
+      "field": "license",
+      "fact": "An advanced practice nurse has to meet the rules of the state where the patient is.",
+      "source": "ncsbn-aprn-consensus-model",
+      "passage": "APRNs relocating to another state, providing care across state borders in person, telephonically or virtually must ensure they meet the regulatory requirements of the state where the patient is located at the time care is provided by the APRN.",
+      "exactText": true,
+      "covers": "Advanced practice registered nurses who move or treat patients in another state, U.S. The page has no date."
+    }
+  ],
+  "gaps": [],
+  "flags": [
+    "This job has no plan, so “question” holds the field’s name.",
+    "bls.gov refused a plain download (error 403) and says that bot activity outside its usage policy is prohibited. Its page opened in the page-reading tool, so the BLS passages were asked for more than once. None was seen in the page’s own text, so all are marked “exactText”: false. A person should compare them with the page.",
+    "The page-reading tool gave long BLS sentences in short pieces, and they’re joined here (f1, f3, f9, f10, f15). The last part of f10, “and a strong background in science is helpful”, was read only once. For f11, only the end of the sentence was read twice, so only that part is saved.",
+    "The BLS page covers three jobs together. f1 to f4 are about nurse practitioners alone. Every other BLS fact is about all three, so the text shouldn’t use a detail that belongs only to nurse anesthetists or nurse midwives.",
+    "f5 and f7 pick items from longer lists. Other items sit between them on the page.",
+    "O*NET’s survey (f14) has a few answers that say a bachelor’s degree is enough. BLS says at least a master’s degree (f11), and the license needs a graduate program (f15), so don’t write that a bachelor’s degree can be enough.",
+    "NCSBN also runs a site about a compact that would give advanced practice nurses one license for several states (aprncompact.com). The two pages opened there don’t say whether it’s in effect or list any states, so nothing about it is saved. The registered nurse compact is a separate agreement.",
+    "careeronestop.org refused the download (error 403), so its state-by-state license list wasn’t checked. BLS and NCSBN cover the license rule without it.",
+    "f8 and f9 are the hard parts of the job. They are there so that the description isn’t only good news, if they fit."
+  ]
+}

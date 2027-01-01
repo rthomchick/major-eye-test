@@ -1,0 +1,34 @@
+[
+  {
+    "about": "description, howToStart and license",
+    "note": "The passages from the Bureau of Labor Statistics page are marked “exactText”: false. They came through a page-reading tool, because the site refused a plain download. Compare each one with the page before signing: https://www.bls.gov/ooh/healthcare/nurse-anesthetists-nurse-midwives-and-nurse-practitioners.htm"
+  },
+  {
+    "about": "description b, howToStart and license",
+    "note": "These facts are about nurse practitioners, nurse midwives and nurse anesthetists together. The source says so for all three jobs, and nothing here belongs to only one of the other two."
+  },
+  {
+    "about": "description",
+    "note": "“May prescribe medicine” keeps the source’s “may”. The Bureau of Labor Statistics page also says that what nurse practitioners are allowed to do varies by state. That didn’t fit in the limit of 120 characters."
+  },
+  {
+    "about": "description",
+    "note": "Left out because of the limit: in hospitals and other healthcare facilities, they may work shifts that include nights, weekends and holidays. Those in doctors’ offices typically work normal business hours. The guide could say this in its own text."
+  },
+  {
+    "about": "howToStart",
+    "note": "“Programs” means the graduate programs for this job. The page shows the starting degree just before this line, so the line doesn’t repeat it. The figures for this job aren’t in yet. If the degree they show isn’t a master’s, this line needs another look, because the source says at least a master’s."
+  },
+  {
+    "about": "howToStart",
+    "note": "“Some take nurses with an associate degree” is about bridge programs, which some schools offer to registered nurses with an associate degree or a diploma in nursing. The term “bridge program” and the diploma were left out to fit 90 characters."
+  },
+  {
+    "about": "license",
+    "note": "“It” is the advanced practice registered nurse license. It’s separate from the registered nurse license, so a nurse practitioner holds both. “Graduate school” stands for the source’s “accredited graduate-level program”. The word “accredited” and the name of the license were left out to fit 90 characters."
+  },
+  {
+    "about": "license",
+    "note": "The source says “in general”, and that most states require national certification. “Rules vary by state” covers the states that differ. The line doesn’t say where to check, because there wasn’t room. No saved fact for this job names a place to check."
+  }
+]
