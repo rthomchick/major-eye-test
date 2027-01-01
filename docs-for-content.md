@@ -8,7 +8,7 @@ Jobs that come up now and then. To build a page, read `docs-for-builders.md`.
 - `scripts/college-data.ts` has the rules, the two school years and the six majors' figures. New years need new figures, checked by hand.
 - `showGrowth` in `data/majors.json` is Richard's decision. A major with under 100 graduates in the first year has to have it. `false` hides growth for any major, such as one with a federal code that was new in 2020.
 
-**Career and outcome files, once a year:** put the seven files in `downloads/`, then run `npm run downloads`. Git ignores that folder.
+**Career and outcome files, once a year:** put the seven files in `downloads/`, then run `npm run downloads`. Git ignores that folder. Next, run `npm run figures`. It fills in the outcome figures, and each job’s figures once `data/jobs/` has approved jobs. It lists anything that isn’t published, and any employer or degree that still needs an approved plain name. Each year, also check the ages and group codes that `scripts/figures.ts` says to check, because the files don’t give them.
 
 | File | Page | Used for |
 |---|---|---|

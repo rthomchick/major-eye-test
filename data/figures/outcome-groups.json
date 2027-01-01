@@ -1,0 +1,1614 @@
+{
+  "sources": {
+    "collegeScorecard": "scorecard-field-of-study",
+    "newYorkFed": "nyfed-outcomes"
+  },
+  "whoWasCounted": {
+    "pay": "Working graduates who received federal student aid and weren’t back in school",
+    "inCollegeJobs": "22 to 27",
+    "graduateDegree": "25 to 65",
+    "unemployment": "22 to 27"
+  },
+  "collegeScorecard": [
+    {
+      "id": "scorecard-accounting",
+      "pay": {
+        "amount": 76194,
+        "yearsAfter": 4
+      }
+    },
+    {
+      "id": "scorecard-aerospace-engineering",
+      "pay": {
+        "amount": 98207,
+        "yearsAfter": 4
+      }
+    },
+    {
+      "id": "scorecard-agricultural-and-domestic-animal-services",
+      "pay": {
+        "amount": 40334,
+        "yearsAfter": 4
+      }
+    },
+    {
+      "id": "scorecard-agricultural-business-and-management",
+      "pay": {
+        "amount": 66647,
+        "yearsAfter": 4
+      }
+    },
+    {
+      "id": "scorecard-agricultural-engineering",
+      "pay": {
+        "amount": 84624,
+        "yearsAfter": 4
+      }
+    },
+    {
+      "id": "scorecard-air-transportation",
+      "pay": {
+        "amount": 85825,
+        "yearsAfter": 4
+      }
+    },
+    {
+      "id": "scorecard-allied-health-diagnosis-and-treatment",
+      "pay": {
+        "amount": 70786,
+        "yearsAfter": 4
+      }
+    },
+    {
+      "id": "scorecard-american-sign-language",
+      "pay": {
+        "amount": 45044,
+        "yearsAfter": 4
+      }
+    },
+    {
+      "id": "scorecard-animal-science",
+      "pay": {
+        "amount": 49634,
+        "yearsAfter": 4
+      }
+    },
+    {
+      "id": "scorecard-anthropology",
+      "pay": {
+        "amount": 46676,
+        "yearsAfter": 4
+      }
+    },
+    {
+      "id": "scorecard-applied-horticulture-and-horticultural-business",
+      "pay": {
+        "amount": 58494,
+        "yearsAfter": 4
+      }
+    },
+    {
+      "id": "scorecard-applied-mathematics",
+      "pay": {
+        "amount": 91532,
+        "yearsAfter": 4
+      }
+    },
+    {
+      "id": "scorecard-archaeology",
+      "pay": {
+        "amount": 41748,
+        "yearsAfter": 4
+      }
+    },
+    {
+      "id": "scorecard-architectural-engineering",
+      "pay": {
+        "amount": 89406,
+        "yearsAfter": 4
+      }
+    },
+    {
+      "id": "scorecard-architecture",
+      "pay": {
+        "amount": 66914,
+        "yearsAfter": 4
+      }
+    },
+    {
+      "id": "scorecard-area-studies",
+      "pay": {
+        "amount": 56625,
+        "yearsAfter": 4
+      }
+    },
+    {
+      "id": "scorecard-arts-entertainment-and-media-management",
+      "pay": {
+        "amount": 48240,
+        "yearsAfter": 4
+      }
+    },
+    {
+      "id": "scorecard-astronomy-and-astrophysics",
+      "pay": {
+        "amount": 68333,
+        "yearsAfter": 4
+      }
+    },
+    {
+      "id": "scorecard-atmospheric-science-and-meteorology",
+      "pay": {
+        "amount": 60997,
+        "yearsAfter": 4
+      }
+    },
+    {
+      "id": "scorecard-biochemistry-biophysics-and-molecular-biology",
+      "pay": {
+        "amount": 65466,
+        "yearsAfter": 4
+      }
+    },
+    {
+      "id": "scorecard-biological-and-physical-sciences",
+      "pay": {
+        "amount": 58891,
+        "yearsAfter": 4
+      }
+    },
+    {
+      "id": "scorecard-biomathematics-bioinformatics-and-computational-biology",
+      "pay": {
+        "amount": 86713,
+        "yearsAfter": 4
+      }
+    },
+    {
+      "id": "scorecard-biomedical-engineering",
+      "pay": {
+        "amount": 93451,
+        "yearsAfter": 4
+      }
+    },
+    {
+      "id": "scorecard-biotechnology",
+      "pay": {
+        "amount": 67097,
+        "yearsAfter": 4
+      }
+    },
+    {
+      "id": "scorecard-business-administration-and-management",
+      "pay": {
+        "amount": 68257,
+        "yearsAfter": 4
+      }
+    },
+    {
+      "id": "scorecard-business-economics",
+      "pay": {
+        "amount": 77981,
+        "yearsAfter": 4
+      }
+    },
+    {
+      "id": "scorecard-cell-biology-and-anatomy",
+      "pay": {
+        "amount": 66697,
+        "yearsAfter": 4
+      }
+    },
+    {
+      "id": "scorecard-chemical-engineering",
+      "pay": {
+        "amount": 98158,
+        "yearsAfter": 4
+      }
+    },
+    {
+      "id": "scorecard-chemistry",
+      "pay": {
+        "amount": 65120,
+        "yearsAfter": 4
+      }
+    },
+    {
+      "id": "scorecard-city-and-regional-planning",
+      "pay": {
+        "amount": 66874,
+        "yearsAfter": 4
+      }
+    },
+    {
+      "id": "scorecard-civil-engineering",
+      "pay": {
+        "amount": 86517,
+        "yearsAfter": 4
+      }
+    },
+    {
+      "id": "scorecard-classics",
+      "pay": {
+        "amount": 49429,
+        "yearsAfter": 4
+      }
+    },
+    {
+      "id": "scorecard-clinical-laboratory-science",
+      "pay": {
+        "amount": 75975,
+        "yearsAfter": 4
+      }
+    },
+    {
+      "id": "scorecard-cognitive-science",
+      "pay": {
+        "amount": 81496,
+        "yearsAfter": 4
+      }
+    },
+    {
+      "id": "scorecard-communication-and-media-studies",
+      "pay": {
+        "amount": 56359,
+        "yearsAfter": 4
+      }
+    },
+    {
+      "id": "scorecard-communication-disorders",
+      "pay": {
+        "amount": 58928,
+        "yearsAfter": 4
+      }
+    },
+    {
+      "id": "scorecard-computer-engineering",
+      "pay": {
+        "amount": 109015,
+        "yearsAfter": 4
+      }
+    },
+    {
+      "id": "scorecard-computer-science",
+      "pay": {
+        "amount": 107009,
+        "yearsAfter": 4
+      }
+    },
+    {
+      "id": "scorecard-computer-software-and-media-applications",
+      "pay": {
+        "amount": 58894,
+        "yearsAfter": 4
+      }
+    },
+    {
+      "id": "scorecard-construction-management",
+      "pay": {
+        "amount": 95124,
+        "yearsAfter": 4
+      }
+    },
+    {
+      "id": "scorecard-criminal-justice-and-corrections",
+      "pay": {
+        "amount": 55378,
+        "yearsAfter": 4
+      }
+    },
+    {
+      "id": "scorecard-criminology",
+      "pay": {
+        "amount": 55556,
+        "yearsAfter": 4
+      }
+    },
+    {
+      "id": "scorecard-culinary-arts",
+      "pay": {
+        "amount": 47668,
+        "yearsAfter": 4
+      }
+    },
+    {
+      "id": "scorecard-dance",
+      "pay": {
+        "amount": 39980,
+        "yearsAfter": 4
+      }
+    },
+    {
+      "id": "scorecard-dental-support-services",
+      "pay": {
+        "amount": 68061,
+        "yearsAfter": 4
+      }
+    },
+    {
+      "id": "scorecard-design-and-applied-arts",
+      "pay": {
+        "amount": 51490,
+        "yearsAfter": 4
+      }
+    },
+    {
+      "id": "scorecard-east-asian-languages",
+      "pay": {
+        "amount": 51642,
+        "yearsAfter": 4
+      }
+    },
+    {
+      "id": "scorecard-ecology-and-evolution",
+      "pay": {
+        "amount": 48842,
+        "yearsAfter": 4
+      }
+    },
+    {
+      "id": "scorecard-economics",
+      "pay": {
+        "amount": 82686,
+        "yearsAfter": 4
+      }
+    },
+    {
+      "id": "scorecard-education",
+      "pay": {
+        "amount": 49808,
+        "yearsAfter": 4
+      }
+    },
+    {
+      "id": "scorecard-educational-media-design",
+      "pay": {
+        "amount": 55308,
+        "yearsAfter": 4
+      }
+    },
+    {
+      "id": "scorecard-electrical-electronics-and-communications-engineering",
+      "pay": {
+        "amount": 100647,
+        "yearsAfter": 4
+      }
+    },
+    {
+      "id": "scorecard-electrical-engineering-technology",
+      "pay": {
+        "amount": 84599,
+        "yearsAfter": 4
+      }
+    },
+    {
+      "id": "scorecard-engineering-physics",
+      "pay": {
+        "amount": 89154,
+        "yearsAfter": 4
+      }
+    },
+    {
+      "id": "scorecard-engineering-related",
+      "pay": {
+        "amount": 89619,
+        "yearsAfter": 4
+      }
+    },
+    {
+      "id": "scorecard-engineering-related-technology",
+      "pay": {
+        "amount": 74842,
+        "yearsAfter": 4
+      }
+    },
+    {
+      "id": "scorecard-english-language-and-literature",
+      "pay": {
+        "amount": 48590,
+        "yearsAfter": 4
+      }
+    },
+    {
+      "id": "scorecard-entrepreneurship",
+      "pay": {
+        "amount": 61027,
+        "yearsAfter": 4
+      }
+    },
+    {
+      "id": "scorecard-environmental-and-natural-resources-management-and-policy",
+      "pay": {
+        "amount": 56185,
+        "yearsAfter": 4
+      }
+    },
+    {
+      "id": "scorecard-environmental-engineering",
+      "pay": {
+        "amount": 81171,
+        "yearsAfter": 4
+      }
+    },
+    {
+      "id": "scorecard-ethnic-gender-and-group-studies",
+      "pay": {
+        "amount": 51710,
+        "yearsAfter": 4
+      }
+    },
+    {
+      "id": "scorecard-film-video-and-photography",
+      "pay": {
+        "amount": 43765,
+        "yearsAfter": 4
+      }
+    },
+    {
+      "id": "scorecard-finance",
+      "pay": {
+        "amount": 83343,
+        "yearsAfter": 4
+      }
+    },
+    {
+      "id": "scorecard-fine-and-studio-arts",
+      "pay": {
+        "amount": 41367,
+        "yearsAfter": 4
+      }
+    },
+    {
+      "id": "scorecard-fire-protection",
+      "pay": {
+        "amount": 86436,
+        "yearsAfter": 4
+      }
+    },
+    {
+      "id": "scorecard-food-science-and-technology",
+      "pay": {
+        "amount": 70873,
+        "yearsAfter": 4
+      }
+    },
+    {
+      "id": "scorecard-forestry",
+      "pay": {
+        "amount": 58784,
+        "yearsAfter": 4
+      }
+    },
+    {
+      "id": "scorecard-general-biology",
+      "pay": {
+        "amount": 57214,
+        "yearsAfter": 4
+      }
+    },
+    {
+      "id": "scorecard-general-computer-and-information-science",
+      "pay": {
+        "amount": 92374,
+        "yearsAfter": 4
+      }
+    },
+    {
+      "id": "scorecard-general-engineering",
+      "pay": {
+        "amount": 89359,
+        "yearsAfter": 4
+      }
+    },
+    {
+      "id": "scorecard-general-health-sciences",
+      "pay": {
+        "amount": 61296,
+        "yearsAfter": 4
+      }
+    },
+    {
+      "id": "scorecard-general-psychology",
+      "pay": {
+        "amount": 50706,
+        "yearsAfter": 4
+      }
+    },
+    {
+      "id": "scorecard-general-sales-and-merchandising",
+      "pay": {
+        "amount": 75399,
+        "yearsAfter": 4
+      }
+    },
+    {
+      "id": "scorecard-general-social-sciences",
+      "pay": {
+        "amount": 53366,
+        "yearsAfter": 4
+      }
+    },
+    {
+      "id": "scorecard-genetics",
+      "pay": {
+        "amount": 66076,
+        "yearsAfter": 4
+      }
+    },
+    {
+      "id": "scorecard-geography-and-cartography",
+      "pay": {
+        "amount": 57853,
+        "yearsAfter": 4
+      }
+    },
+    {
+      "id": "scorecard-geological-and-earth-sciences",
+      "pay": {
+        "amount": 60190,
+        "yearsAfter": 4
+      }
+    },
+    {
+      "id": "scorecard-germanic-languages",
+      "pay": {
+        "amount": 55459,
+        "yearsAfter": 4
+      }
+    },
+    {
+      "id": "scorecard-gerontology",
+      "pay": {
+        "amount": 54051,
+        "yearsAfter": 4
+      }
+    },
+    {
+      "id": "scorecard-grade-level-teaching",
+      "pay": {
+        "amount": 47382,
+        "yearsAfter": 4
+      }
+    },
+    {
+      "id": "scorecard-graphic-communications",
+      "pay": {
+        "amount": 43283,
+        "yearsAfter": 4
+      }
+    },
+    {
+      "id": "scorecard-health-and-medical-administration",
+      "pay": {
+        "amount": 58716,
+        "yearsAfter": 4
+      }
+    },
+    {
+      "id": "scorecard-history",
+      "pay": {
+        "amount": 50680,
+        "yearsAfter": 4
+      }
+    },
+    {
+      "id": "scorecard-homeland-security",
+      "pay": {
+        "amount": 70193,
+        "yearsAfter": 4
+      }
+    },
+    {
+      "id": "scorecard-hospitality-management",
+      "pay": {
+        "amount": 56726,
+        "yearsAfter": 4
+      }
+    },
+    {
+      "id": "scorecard-human-computer-interaction",
+      "pay": {
+        "amount": 50526,
+        "yearsAfter": 4
+      }
+    },
+    {
+      "id": "scorecard-human-development-and-family-studies",
+      "pay": {
+        "amount": 48568,
+        "yearsAfter": 4
+      }
+    },
+    {
+      "id": "scorecard-human-resources",
+      "pay": {
+        "amount": 68069,
+        "yearsAfter": 4
+      }
+    },
+    {
+      "id": "scorecard-human-services",
+      "pay": {
+        "amount": 48597,
+        "yearsAfter": 4
+      }
+    },
+    {
+      "id": "scorecard-industrial-engineering",
+      "pay": {
+        "amount": 98442,
+        "yearsAfter": 4
+      }
+    },
+    {
+      "id": "scorecard-information-science",
+      "pay": {
+        "amount": 85294,
+        "yearsAfter": 4
+      }
+    },
+    {
+      "id": "scorecard-information-technology-administration",
+      "pay": {
+        "amount": 85063,
+        "yearsAfter": 4
+      }
+    },
+    {
+      "id": "scorecard-insurance",
+      "pay": {
+        "amount": 88472,
+        "yearsAfter": 4
+      }
+    },
+    {
+      "id": "scorecard-intelligence-and-information-operations",
+      "pay": {
+        "amount": 75803,
+        "yearsAfter": 4
+      }
+    },
+    {
+      "id": "scorecard-international-and-globalization-studies",
+      "pay": {
+        "amount": 59972,
+        "yearsAfter": 4
+      }
+    },
+    {
+      "id": "scorecard-international-business",
+      "pay": {
+        "amount": 73201,
+        "yearsAfter": 4
+      }
+    },
+    {
+      "id": "scorecard-international-relations-and-national-security",
+      "pay": {
+        "amount": 66596,
+        "yearsAfter": 4
+      }
+    },
+    {
+      "id": "scorecard-journalism",
+      "pay": {
+        "amount": 56278,
+        "yearsAfter": 4
+      }
+    },
+    {
+      "id": "scorecard-landscape-architecture",
+      "pay": {
+        "amount": 66387,
+        "yearsAfter": 4
+      }
+    },
+    {
+      "id": "scorecard-legal-studies",
+      "pay": {
+        "amount": 61959,
+        "yearsAfter": 4
+      }
+    },
+    {
+      "id": "scorecard-legal-support-services",
+      "pay": {
+        "amount": 53266,
+        "yearsAfter": 4
+      }
+    },
+    {
+      "id": "scorecard-liberal-arts",
+      "pay": {
+        "amount": 53072,
+        "yearsAfter": 4
+      }
+    },
+    {
+      "id": "scorecard-library-science",
+      "pay": {
+        "amount": 36949,
+        "yearsAfter": 4
+      }
+    },
+    {
+      "id": "scorecard-linguistics-and-language-studies",
+      "pay": {
+        "amount": 49984,
+        "yearsAfter": 4
+      }
+    },
+    {
+      "id": "scorecard-management-information-systems",
+      "pay": {
+        "amount": 83290,
+        "yearsAfter": 4
+      }
+    },
+    {
+      "id": "scorecard-management-science-and-quantitative-methods",
+      "pay": {
+        "amount": 86176,
+        "yearsAfter": 4
+      }
+    },
+    {
+      "id": "scorecard-manufacturing-engineering",
+      "pay": {
+        "amount": 88451,
+        "yearsAfter": 4
+      }
+    },
+    {
+      "id": "scorecard-marketing",
+      "pay": {
+        "amount": 69303,
+        "yearsAfter": 4
+      }
+    },
+    {
+      "id": "scorecard-materials-engineering",
+      "pay": {
+        "amount": 91449,
+        "yearsAfter": 4
+      }
+    },
+    {
+      "id": "scorecard-mathematics",
+      "pay": {
+        "amount": 69562,
+        "yearsAfter": 4
+      }
+    },
+    {
+      "id": "scorecard-mechanical-engineering",
+      "pay": {
+        "amount": 92135,
+        "yearsAfter": 4
+      }
+    },
+    {
+      "id": "scorecard-mechanical-engineering-technology",
+      "pay": {
+        "amount": 82073,
+        "yearsAfter": 4
+      }
+    },
+    {
+      "id": "scorecard-medieval-and-renaissance-studies",
+      "pay": {
+        "amount": 44941,
+        "yearsAfter": 4
+      }
+    },
+    {
+      "id": "scorecard-microbiology-and-immunology",
+      "pay": {
+        "amount": 62582,
+        "yearsAfter": 4
+      }
+    },
+    {
+      "id": "scorecard-middle-eastern-languages",
+      "pay": {
+        "amount": 67612,
+        "yearsAfter": 4
+      }
+    },
+    {
+      "id": "scorecard-mining-and-mineral-engineering",
+      "pay": {
+        "amount": 101390,
+        "yearsAfter": 4
+      }
+    },
+    {
+      "id": "scorecard-museum-studies",
+      "pay": {
+        "amount": 36787,
+        "yearsAfter": 4
+      }
+    },
+    {
+      "id": "scorecard-music",
+      "pay": {
+        "amount": 42892,
+        "yearsAfter": 4
+      }
+    },
+    {
+      "id": "scorecard-natural-resources-conservation-and-research",
+      "pay": {
+        "amount": 55012,
+        "yearsAfter": 4
+      }
+    },
+    {
+      "id": "scorecard-naval-architecture-and-marine-engineering",
+      "pay": {
+        "amount": 114055,
+        "yearsAfter": 4
+      }
+    },
+    {
+      "id": "scorecard-neuroscience",
+      "pay": {
+        "amount": 62451,
+        "yearsAfter": 4
+      }
+    },
+    {
+      "id": "scorecard-nuclear-engineering",
+      "pay": {
+        "amount": 99297,
+        "yearsAfter": 4
+      }
+    },
+    {
+      "id": "scorecard-nursing",
+      "pay": {
+        "amount": 88910,
+        "yearsAfter": 4
+      }
+    },
+    {
+      "id": "scorecard-nutrition-science",
+      "pay": {
+        "amount": 60053,
+        "yearsAfter": 4
+      }
+    },
+    {
+      "id": "scorecard-operations-research",
+      "pay": {
+        "amount": 122531,
+        "yearsAfter": 4
+      }
+    },
+    {
+      "id": "scorecard-other-interdisciplinary-studies",
+      "pay": {
+        "amount": 55693,
+        "yearsAfter": 4
+      }
+    },
+    {
+      "id": "scorecard-outdoor-education",
+      "pay": {
+        "amount": 39157,
+        "yearsAfter": 4
+      }
+    },
+    {
+      "id": "scorecard-parks-and-recreation-facilities-management",
+      "pay": {
+        "amount": 50468,
+        "yearsAfter": 4
+      }
+    },
+    {
+      "id": "scorecard-parks-recreation-and-leisure-studies",
+      "pay": {
+        "amount": 50983,
+        "yearsAfter": 4
+      }
+    },
+    {
+      "id": "scorecard-peace-studies-and-conflict-resolution",
+      "pay": {
+        "amount": 63114,
+        "yearsAfter": 4
+      }
+    },
+    {
+      "id": "scorecard-petroleum-engineering",
+      "pay": {
+        "amount": 104823,
+        "yearsAfter": 4
+      }
+    },
+    {
+      "id": "scorecard-pharmacology-and-toxicology",
+      "pay": {
+        "amount": 68883,
+        "yearsAfter": 4
+      }
+    },
+    {
+      "id": "scorecard-pharmacy-and-pharmaceutical-sciences",
+      "pay": {
+        "amount": 116539,
+        "yearsAfter": 4
+      }
+    },
+    {
+      "id": "scorecard-philosophy",
+      "pay": {
+        "amount": 54455,
+        "yearsAfter": 4
+      }
+    },
+    {
+      "id": "scorecard-physics",
+      "pay": {
+        "amount": 76786,
+        "yearsAfter": 4
+      }
+    },
+    {
+      "id": "scorecard-physiology-and-related-sciences",
+      "pay": {
+        "amount": 62172,
+        "yearsAfter": 4
+      }
+    },
+    {
+      "id": "scorecard-plant-biology",
+      "pay": {
+        "amount": 49245,
+        "yearsAfter": 4
+      }
+    },
+    {
+      "id": "scorecard-plant-science",
+      "pay": {
+        "amount": 56567,
+        "yearsAfter": 4
+      }
+    },
+    {
+      "id": "scorecard-political-science-and-government",
+      "pay": {
+        "amount": 63293,
+        "yearsAfter": 4
+      }
+    },
+    {
+      "id": "scorecard-public-administration",
+      "pay": {
+        "amount": 65093,
+        "yearsAfter": 4
+      }
+    },
+    {
+      "id": "scorecard-public-health",
+      "pay": {
+        "amount": 58808,
+        "yearsAfter": 4
+      }
+    },
+    {
+      "id": "scorecard-public-policy",
+      "pay": {
+        "amount": 73721,
+        "yearsAfter": 4
+      }
+    },
+    {
+      "id": "scorecard-public-relations-advertising-and-applied-communication",
+      "pay": {
+        "amount": 63560,
+        "yearsAfter": 4
+      }
+    },
+    {
+      "id": "scorecard-quality-control-and-safety-technology",
+      "pay": {
+        "amount": 86525,
+        "yearsAfter": 4
+      }
+    },
+    {
+      "id": "scorecard-radio-television-and-digital-communication",
+      "pay": {
+        "amount": 50497,
+        "yearsAfter": 4
+      }
+    },
+    {
+      "id": "scorecard-real-estate",
+      "pay": {
+        "amount": 84821,
+        "yearsAfter": 4
+      }
+    },
+    {
+      "id": "scorecard-rehabilitation-and-therapy",
+      "pay": {
+        "amount": 55792,
+        "yearsAfter": 4
+      }
+    },
+    {
+      "id": "scorecard-religious-studies",
+      "pay": {
+        "amount": 41390,
+        "yearsAfter": 4
+      }
+    },
+    {
+      "id": "scorecard-research-psychology",
+      "pay": {
+        "amount": 55695,
+        "yearsAfter": 4
+      }
+    },
+    {
+      "id": "scorecard-robotics-and-automation-engineering",
+      "pay": {
+        "amount": 101649,
+        "yearsAfter": 4
+      }
+    },
+    {
+      "id": "scorecard-romance-languages",
+      "pay": {
+        "amount": 55000,
+        "yearsAfter": 4
+      }
+    },
+    {
+      "id": "scorecard-science-technology-and-society",
+      "pay": {
+        "amount": 67452,
+        "yearsAfter": 4
+      }
+    },
+    {
+      "id": "scorecard-second-language-teaching",
+      "pay": {
+        "amount": 42259,
+        "yearsAfter": 4
+      }
+    },
+    {
+      "id": "scorecard-security-science-and-technology",
+      "pay": {
+        "amount": 57805,
+        "yearsAfter": 4
+      }
+    },
+    {
+      "id": "scorecard-slavic-baltic-and-albanian-languages",
+      "pay": {
+        "amount": 62169,
+        "yearsAfter": 4
+      }
+    },
+    {
+      "id": "scorecard-social-work",
+      "pay": {
+        "amount": 51790,
+        "yearsAfter": 4
+      }
+    },
+    {
+      "id": "scorecard-sociology",
+      "pay": {
+        "amount": 52657,
+        "yearsAfter": 4
+      }
+    },
+    {
+      "id": "scorecard-soil-science",
+      "pay": {
+        "amount": 62122,
+        "yearsAfter": 4
+      }
+    },
+    {
+      "id": "scorecard-special-education",
+      "pay": {
+        "amount": 50499,
+        "yearsAfter": 4
+      }
+    },
+    {
+      "id": "scorecard-specialized-sales-and-merchandising",
+      "pay": {
+        "amount": 59631,
+        "yearsAfter": 4
+      }
+    },
+    {
+      "id": "scorecard-sports-kinesiology-and-physical-education",
+      "pay": {
+        "amount": 54562,
+        "yearsAfter": 4
+      }
+    },
+    {
+      "id": "scorecard-statistics",
+      "pay": {
+        "amount": 92425,
+        "yearsAfter": 4
+      }
+    },
+    {
+      "id": "scorecard-subject-area-teaching",
+      "pay": {
+        "amount": 51389,
+        "yearsAfter": 4
+      }
+    },
+    {
+      "id": "scorecard-sustainability-studies",
+      "pay": {
+        "amount": 57887,
+        "yearsAfter": 4
+      }
+    },
+    {
+      "id": "scorecard-theatre-arts",
+      "pay": {
+        "amount": 39775,
+        "yearsAfter": 4
+      }
+    },
+    {
+      "id": "scorecard-theology-and-ministry",
+      "pay": {
+        "amount": 44535,
+        "yearsAfter": 4
+      }
+    },
+    {
+      "id": "scorecard-veterinary-technology",
+      "pay": {
+        "amount": 44115,
+        "yearsAfter": 4
+      }
+    },
+    {
+      "id": "scorecard-wildlife-science-and-management",
+      "pay": {
+        "amount": 45338,
+        "yearsAfter": 4
+      }
+    },
+    {
+      "id": "scorecard-writing-studies",
+      "pay": {
+        "amount": 48471,
+        "yearsAfter": 4
+      }
+    },
+    {
+      "id": "scorecard-zoology-and-animal-biology",
+      "pay": {
+        "amount": 44055,
+        "yearsAfter": 4
+      }
+    }
+  ],
+  "newYorkFed": [
+    {
+      "id": "nyfed-accounting",
+      "inCollegeJobs": 79,
+      "graduateDegree": 34,
+      "unemployment": 2.6
+    },
+    {
+      "id": "nyfed-advertising-and-public-relations",
+      "inCollegeJobs": 62,
+      "graduateDegree": 23,
+      "unemployment": 5.7
+    },
+    {
+      "id": "nyfed-aerospace-engineering",
+      "inCollegeJobs": 85,
+      "graduateDegree": 46,
+      "unemployment": 2.2
+    },
+    {
+      "id": "nyfed-agriculture",
+      "inCollegeJobs": 43,
+      "graduateDegree": 23,
+      "unemployment": 1.4
+    },
+    {
+      "id": "nyfed-animal-and-plant-sciences",
+      "inCollegeJobs": 46,
+      "graduateDegree": 37,
+      "unemployment": 2.5
+    },
+    {
+      "id": "nyfed-anthropology",
+      "inCollegeJobs": 45,
+      "graduateDegree": 48,
+      "unemployment": 7.9
+    },
+    {
+      "id": "nyfed-architecture",
+      "inCollegeJobs": 74,
+      "graduateDegree": 41,
+      "unemployment": 6.8
+    },
+    {
+      "id": "nyfed-art-history",
+      "inCollegeJobs": 55,
+      "graduateDegree": 48,
+      "unemployment": 6.7
+    },
+    {
+      "id": "nyfed-biochemistry",
+      "inCollegeJobs": 58,
+      "graduateDegree": 72,
+      "unemployment": 2.7
+    },
+    {
+      "id": "nyfed-biology",
+      "inCollegeJobs": 49,
+      "graduateDegree": 64,
+      "unemployment": 4.3
+    },
+    {
+      "id": "nyfed-business-management",
+      "inCollegeJobs": 47,
+      "graduateDegree": 25,
+      "unemployment": 3.8
+    },
+    {
+      "id": "nyfed-chemical-engineering",
+      "inCollegeJobs": 82,
+      "graduateDegree": 48,
+      "unemployment": 4.7
+    },
+    {
+      "id": "nyfed-chemistry",
+      "inCollegeJobs": 57,
+      "graduateDegree": 67,
+      "unemployment": 4.3
+    },
+    {
+      "id": "nyfed-civil-engineering",
+      "inCollegeJobs": 84,
+      "graduateDegree": 37,
+      "unemployment": 2.3
+    },
+    {
+      "id": "nyfed-commercial-art-and-graphic-design",
+      "inCollegeJobs": 63,
+      "graduateDegree": 13,
+      "unemployment": 5.7
+    },
+    {
+      "id": "nyfed-communications",
+      "inCollegeJobs": 47,
+      "graduateDegree": 25,
+      "unemployment": 3.9
+    },
+    {
+      "id": "nyfed-computer-engineering",
+      "inCollegeJobs": 84,
+      "graduateDegree": 39,
+      "unemployment": 7.8
+    },
+    {
+      "id": "nyfed-computer-science",
+      "inCollegeJobs": 81,
+      "graduateDegree": 33,
+      "unemployment": 7
+    },
+    {
+      "id": "nyfed-construction-services",
+      "inCollegeJobs": 82,
+      "graduateDegree": 12,
+      "unemployment": 2.2
+    },
+    {
+      "id": "nyfed-criminal-justice",
+      "inCollegeJobs": 34,
+      "graduateDegree": 25,
+      "unemployment": 3.6
+    },
+    {
+      "id": "nyfed-early-childhood-education",
+      "inCollegeJobs": 78,
+      "graduateDegree": 44,
+      "unemployment": 6.6
+    },
+    {
+      "id": "nyfed-earth-sciences",
+      "inCollegeJobs": 69,
+      "graduateDegree": 46,
+      "unemployment": 3.8
+    },
+    {
+      "id": "nyfed-economics",
+      "inCollegeJobs": 67,
+      "graduateDegree": 42,
+      "unemployment": 3.5
+    },
+    {
+      "id": "nyfed-education",
+      "inCollegeJobs": 72,
+      "graduateDegree": 52,
+      "unemployment": 2.6
+    },
+    {
+      "id": "nyfed-electrical-engineering",
+      "inCollegeJobs": 79,
+      "graduateDegree": 48,
+      "unemployment": 3.2
+    },
+    {
+      "id": "nyfed-elementary-education",
+      "inCollegeJobs": 84,
+      "graduateDegree": 51,
+      "unemployment": 1.2
+    },
+    {
+      "id": "nyfed-engineering-technology",
+      "inCollegeJobs": 56,
+      "graduateDegree": 28,
+      "unemployment": 1.7
+    },
+    {
+      "id": "nyfed-english-language",
+      "inCollegeJobs": 51,
+      "graduateDegree": 46,
+      "unemployment": 6.1
+    },
+    {
+      "id": "nyfed-environmental-studies",
+      "inCollegeJobs": 49,
+      "graduateDegree": 32,
+      "unemployment": 6.3
+    },
+    {
+      "id": "nyfed-ethnic-studies",
+      "inCollegeJobs": 50,
+      "graduateDegree": 51,
+      "unemployment": 4.9
+    },
+    {
+      "id": "nyfed-family-and-consumer-sciences",
+      "inCollegeJobs": 54,
+      "graduateDegree": 36,
+      "unemployment": 4.3
+    },
+    {
+      "id": "nyfed-finance",
+      "inCollegeJobs": 72,
+      "graduateDegree": 31,
+      "unemployment": 2.8
+    },
+    {
+      "id": "nyfed-fine-arts",
+      "inCollegeJobs": 41,
+      "graduateDegree": 22,
+      "unemployment": 7.7
+    },
+    {
+      "id": "nyfed-foreign-language",
+      "inCollegeJobs": 46,
+      "graduateDegree": 53,
+      "unemployment": 1.6
+    },
+    {
+      "id": "nyfed-general-engineering",
+      "inCollegeJobs": 69,
+      "graduateDegree": 37,
+      "unemployment": 4.5
+    },
+    {
+      "id": "nyfed-general-social-sciences",
+      "inCollegeJobs": 62,
+      "graduateDegree": 39,
+      "unemployment": 2.3
+    },
+    {
+      "id": "nyfed-geography",
+      "inCollegeJobs": 57,
+      "graduateDegree": 35,
+      "unemployment": 1.6
+    },
+    {
+      "id": "nyfed-health-services",
+      "inCollegeJobs": 55,
+      "graduateDegree": 53,
+      "unemployment": 3.8
+    },
+    {
+      "id": "nyfed-history",
+      "inCollegeJobs": 50,
+      "graduateDegree": 51,
+      "unemployment": 4.3
+    },
+    {
+      "id": "nyfed-industrial-engineering",
+      "inCollegeJobs": 68,
+      "graduateDegree": 41,
+      "unemployment": 4.2
+    },
+    {
+      "id": "nyfed-information-systems-and-management",
+      "inCollegeJobs": 74,
+      "graduateDegree": 28,
+      "unemployment": 6
+    },
+    {
+      "id": "nyfed-interdisciplinary-studies",
+      "inCollegeJobs": 55,
+      "graduateDegree": 40,
+      "unemployment": 3.9
+    },
+    {
+      "id": "nyfed-international-affairs",
+      "inCollegeJobs": 55,
+      "graduateDegree": 46,
+      "unemployment": 6.1
+    },
+    {
+      "id": "nyfed-journalism",
+      "inCollegeJobs": 57,
+      "graduateDegree": 26,
+      "unemployment": 2.3
+    },
+    {
+      "id": "nyfed-leisure-and-hospitality",
+      "inCollegeJobs": 42,
+      "graduateDegree": 36,
+      "unemployment": 2.7
+    },
+    {
+      "id": "nyfed-liberal-arts",
+      "inCollegeJobs": 45,
+      "graduateDegree": 31,
+      "unemployment": 3.8
+    },
+    {
+      "id": "nyfed-marketing",
+      "inCollegeJobs": 51,
+      "graduateDegree": 20,
+      "unemployment": 4.4
+    },
+    {
+      "id": "nyfed-mass-media",
+      "inCollegeJobs": 48,
+      "graduateDegree": 19,
+      "unemployment": 5.2
+    },
+    {
+      "id": "nyfed-mathematics",
+      "inCollegeJobs": 74,
+      "graduateDegree": 51,
+      "unemployment": 5.8
+    },
+    {
+      "id": "nyfed-mechanical-engineering",
+      "inCollegeJobs": 80,
+      "graduateDegree": 39,
+      "unemployment": 4.4
+    },
+    {
+      "id": "nyfed-medical-technology",
+      "inCollegeJobs": 53,
+      "graduateDegree": 25,
+      "unemployment": 6.2
+    },
+    {
+      "id": "nyfed-miscellaneous-biological-science",
+      "inCollegeJobs": 53,
+      "graduateDegree": 59,
+      "unemployment": 4.4
+    },
+    {
+      "id": "nyfed-miscellaneous-engineering",
+      "inCollegeJobs": 74,
+      "graduateDegree": 46,
+      "unemployment": 3.7
+    },
+    {
+      "id": "nyfed-nursing",
+      "inCollegeJobs": 87,
+      "graduateDegree": 30,
+      "unemployment": 2.1
+    },
+    {
+      "id": "nyfed-nutrition-science",
+      "inCollegeJobs": 52,
+      "graduateDegree": 51,
+      "unemployment": 4.5
+    },
+    {
+      "id": "nyfed-performing-arts",
+      "inCollegeJobs": 36,
+      "graduateDegree": 38,
+      "unemployment": 7
+    },
+    {
+      "id": "nyfed-pharmacy",
+      "inCollegeJobs": 69,
+      "graduateDegree": 67,
+      "unemployment": 5.6
+    },
+    {
+      "id": "nyfed-philosophy",
+      "inCollegeJobs": 53,
+      "graduateDegree": 57,
+      "unemployment": 5.1
+    },
+    {
+      "id": "nyfed-physics",
+      "inCollegeJobs": 71,
+      "graduateDegree": 67,
+      "unemployment": 6.6
+    },
+    {
+      "id": "nyfed-political-science",
+      "inCollegeJobs": 51,
+      "graduateDegree": 53,
+      "unemployment": 4.5
+    },
+    {
+      "id": "nyfed-psychology",
+      "inCollegeJobs": 52,
+      "graduateDegree": 52,
+      "unemployment": 5
+    },
+    {
+      "id": "nyfed-public-policy-and-law",
+      "inCollegeJobs": 54,
+      "graduateDegree": 47,
+      "unemployment": 2.2
+    },
+    {
+      "id": "nyfed-secondary-education",
+      "inCollegeJobs": 78,
+      "graduateDegree": 53,
+      "unemployment": 2.1
+    },
+    {
+      "id": "nyfed-social-services",
+      "inCollegeJobs": 70,
+      "graduateDegree": 54,
+      "unemployment": 1.9
+    },
+    {
+      "id": "nyfed-sociology",
+      "inCollegeJobs": 48,
+      "graduateDegree": 39,
+      "unemployment": 4.6
+    },
+    {
+      "id": "nyfed-special-education",
+      "inCollegeJobs": 84,
+      "graduateDegree": 61,
+      "unemployment": 0.7
+    },
+    {
+      "id": "nyfed-theology-and-religion",
+      "inCollegeJobs": 53,
+      "graduateDegree": 46,
+      "unemployment": 3.1
+    },
+    {
+      "id": "nyfed-treatment-therapy",
+      "inCollegeJobs": 61,
+      "graduateDegree": 53,
+      "unemployment": 2.6
+    }
+  ]
+}

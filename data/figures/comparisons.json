@@ -1,0 +1,15 @@
+{
+  "allJobs": {
+    "growth": 3.5,
+    "yearlyPay": 50980,
+    "hourlyPay": 24.51,
+    "sources": {
+      "pay": "bls-pay",
+      "outlook": "bls-outlook"
+    }
+  },
+  "allRecentGraduates": {
+    "unemployment": 4.2,
+    "source": "nyfed-outcomes"
+  }
+}
