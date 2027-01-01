@@ -44,11 +44,26 @@
         "id": "music-education",
         "need": "must-have",
         "why": "BLS says some high school teachers specialize in music, and this is the second most common job for people with an education degree in the same data."
+      },
+      {
+        "id": "biology",
+        "need": "nice-to-have",
+        "why": "It shows a path that starts with a bachelor’s degree and uses biology every day. Choosing it is my judgment, because BLS lists elementary teachers, not high school teachers, in its top ten."
+      },
+      {
+        "id": "chemistry",
+        "need": "nice-to-have",
+        "why": "One of the ten most common jobs for people with a physical science degree in the same BLS data."
+      },
+      {
+        "id": "physics",
+        "need": "nice-to-have",
+        "why": "One of the ten most common jobs in the same BLS data, and BLS says people with a physics bachelor’s may become high school science teachers."
       }
     ],
     "mostlySelfEmployed": false,
     "artOrDesign": false,
-    "unsure": "The fit for Music Education. BLS says some high school teachers specialize in music, but the figures cover teachers of every subject."
+    "unsure": "The fit for Music Education. BLS says some high school teachers specialize in music, but the figures cover teachers of every subject. The same goes for Biology, Chemistry and Physics."
   },
   {
     "id": "middle-school-teacher",
@@ -136,6 +151,106 @@
     "unsure": "The fit. It usually needs a doctorate, and BLS expects few openings a year."
   },
   {
+    "id": "physician",
+    "name": "Physician",
+    "blsCode": "29-1229",
+    "blsName": "Physicians, All Other",
+    "codeSource": "downloads/occupation.xlsx, sheet “Table 1.2”, row 455; examples at https://www.bls.gov/soc/2018/major_groups.htm",
+    "majors": [
+      {
+        "id": "biochemistry",
+        "need": "nice-to-have",
+        "why": "The most common job for people with a biology degree, biochemistry included, in the BLS field-of-degree data (2024). It needs medical school."
+      },
+      {
+        "id": "biology",
+        "need": "must-have",
+        "why": "The most common job for people with a biology degree in the BLS field-of-degree data (2024). Leaving it out would hide where many biology graduates go and how much school it takes."
+      },
+      {
+        "id": "neuroscience",
+        "need": "nice-to-have",
+        "why": "The most common job for people with a biology degree in the same BLS data. Neurologists are counted separately, but this covers more graduates."
+      }
+    ],
+    "mostlySelfEmployed": false,
+    "artOrDesign": false,
+    "unsure": "The code and the name. BLS splits physicians into many jobs, and this one leaves out family doctors, pediatricians, surgeons and others. I chose it because it’s the one BLS lists as most common for biology degrees. The name may need to say so, such as Physician in another specialty."
+  },
+  {
+    "id": "medical-laboratory-technologist",
+    "name": "Medical laboratory technologist",
+    "blsCode": "29-2010",
+    "blsName": "Clinical Laboratory Technologists and Technicians",
+    "codeSource": "downloads/occupation.xlsx, sheet “Table 1.2”, row 466; group heading at https://www.bls.gov/soc/2018/major_groups.htm",
+    "majors": [
+      {
+        "id": "microbiology",
+        "need": "nice-to-have",
+        "why": "BLS says technologists usually have a bachelor’s degree in medical technology or a related life science. Choosing it for microbiology is my judgment."
+      }
+    ],
+    "mostlySelfEmployed": false,
+    "artOrDesign": false,
+    "unsure": "The code and the fit. BLS has a separate code for technologists (29-2011) but publishes figures only for this group, which includes technicians. A microbiology degree alone may not be enough, because certification usually needs an accredited program."
+  },
+  {
+    "id": "medical-scientist",
+    "name": "Medical scientist",
+    "blsCode": "19-1042",
+    "blsName": "Medical Scientists, Except Epidemiologists",
+    "codeSource": "downloads/occupation.xlsx, sheet “Table 1.2”, row 183; definition at https://www.bls.gov/soc/2018/major_groups.htm",
+    "majors": [
+      {
+        "id": "neuroscience",
+        "need": "must-have",
+        "why": "It’s the closest BLS job to brain research, and one of the most common jobs for people with a biology degree in the BLS field-of-degree data (2024)."
+      }
+    ],
+    "mostlySelfEmployed": false,
+    "artOrDesign": false,
+    "unsure": "The fit for Neuroscience. BLS defines this job as research on human disease and health, so it may leave out people who study how healthy brains work. It usually needs a doctorate."
+  },
+  {
+    "id": "zoologist-or-wildlife-biologist",
+    "name": "Zoologist or wildlife biologist",
+    "blsCode": "19-1023",
+    "blsName": "Zoologists and Wildlife Biologists",
+    "codeSource": "downloads/occupation.xlsx, sheet “Table 1.2”, row 176; “Marine Biologist” is an example at https://www.bls.gov/soc/2018/major_groups.htm",
+    "majors": [
+      {
+        "id": "biology",
+        "need": "nice-to-have",
+        "why": "BLS says some people prepare for this job by majoring in biology, and it shows the outdoor side of the major. Choosing it is my judgment."
+      },
+      {
+        "id": "marine-biology",
+        "need": "must-have",
+        "why": "BLS gives marine biologist as an example of this job, so it’s the job students will be looking for."
+      }
+    ],
+    "mostlySelfEmployed": false,
+    "artOrDesign": false,
+    "unsure": "The name. BLS counts marine biologists here, but Marine Biology students may not recognize the job from this name, and the figures cover people who study land animals too."
+  },
+  {
+    "id": "chemical-technician",
+    "name": "Chemical technician",
+    "blsCode": "19-4031",
+    "blsName": "Chemical Technicians",
+    "codeSource": "downloads/occupation.xlsx, sheet “Table 1.2”, row 219",
+    "majors": [
+      {
+        "id": "chemistry",
+        "need": "nice-to-have",
+        "why": "BLS says some employers prefer a bachelor’s degree, and that technicians with one may move up to chemist. Choosing it is my judgment."
+      }
+    ],
+    "mostlySelfEmployed": false,
+    "artOrDesign": false,
+    "unsure": "The fit. BLS lists a two-year degree as the typical start, so a chemistry degree is more than the job usually needs."
+  },
+  {
     "id": "registered-nurse",
     "name": "Registered nurse",
     "blsCode": "29-1141",
@@ -178,6 +293,206 @@
         "id": "philosophy",
         "need": "must-have",
         "why": "The most common job for people with a philosophy or religion degree in the BLS field-of-degree data (2024), and it needs law school."
+      }
+    ],
+    "mostlySelfEmployed": false,
+    "artOrDesign": false
+  },
+  {
+    "id": "microbiologist",
+    "name": "Microbiologist",
+    "blsCode": "19-1022",
+    "blsName": "Microbiologists",
+    "codeSource": "downloads/occupation.xlsx, sheet “Table 1.2”, row 175",
+    "majors": [
+      {
+        "id": "microbiology",
+        "need": "must-have",
+        "why": "BLS names microbiology as the degree for this job, and it usually starts with a bachelor’s."
+      }
+    ],
+    "mostlySelfEmployed": false,
+    "artOrDesign": false
+  },
+  {
+    "id": "biochemist-or-biophysicist",
+    "name": "Biochemist or biophysicist",
+    "blsCode": "19-1021",
+    "blsName": "Biochemists and Biophysicists",
+    "codeSource": "downloads/occupation.xlsx, sheet “Table 1.2”, row 174",
+    "majors": [
+      {
+        "id": "biochemistry",
+        "need": "must-have",
+        "why": "BLS names biochemistry as a degree for this job, and it’s the job closest to the major. Choosing it is my judgment, because it isn’t in the BLS top ten for biology degrees."
+      }
+    ],
+    "mostlySelfEmployed": false,
+    "artOrDesign": false
+  },
+  {
+    "id": "biological-technician",
+    "name": "Biological technician",
+    "blsCode": "19-4021",
+    "blsName": "Biological Technicians",
+    "codeSource": "downloads/occupation.xlsx, sheet “Table 1.2”, row 218; definition at https://www.bls.gov/soc/2018/major_groups.htm",
+    "majors": [
+      {
+        "id": "biochemistry",
+        "need": "nice-to-have",
+        "why": "BLS says it usually starts with a bachelor’s degree in biology or a related field, so it shows a path without graduate school. Choosing it for biochemistry is my judgment."
+      },
+      {
+        "id": "biology",
+        "need": "nice-to-have",
+        "why": "BLS says it usually starts with a bachelor’s degree in biology or a related field. Choosing it is my judgment, because it isn’t in the BLS top ten."
+      },
+      {
+        "id": "forensic-science",
+        "need": "nice-to-have",
+        "why": "BLS says it usually starts with a bachelor’s degree in biology or a related field, so it gives students an option outside crime labs. Choosing it is my judgment."
+      },
+      {
+        "id": "marine-biology",
+        "need": "nice-to-have",
+        "why": "BLS gives marine fisheries technician as an example of this job, and it usually starts with a bachelor’s degree. Choosing it is my judgment."
+      },
+      {
+        "id": "microbiology",
+        "need": "nice-to-have",
+        "why": "BLS gives bacteriology technician as an example of this job, and microbiology is among the courses it lists. Choosing it is my judgment."
+      },
+      {
+        "id": "neuroscience",
+        "need": "nice-to-have",
+        "why": "BLS says it usually starts with a bachelor’s degree in biology or a related field, so it shows a path without graduate school. Choosing it for neuroscience is my judgment."
+      }
+    ],
+    "mostlySelfEmployed": false,
+    "artOrDesign": false
+  },
+  {
+    "id": "chemist",
+    "name": "Chemist",
+    "blsCode": "19-2031",
+    "blsName": "Chemists",
+    "codeSource": "downloads/occupation.xlsx, sheet “Table 1.2”, row 191",
+    "majors": [
+      {
+        "id": "biochemistry",
+        "need": "nice-to-have",
+        "why": "BLS says it starts with a bachelor’s degree in chemistry or a related field. Choosing it for biochemistry is my judgment."
+      },
+      {
+        "id": "chemistry",
+        "need": "must-have",
+        "why": "One of the most common jobs for people with a physical science degree in the BLS field-of-degree data (2024), and the job the degree prepares students for."
+      },
+      {
+        "id": "forensic-science",
+        "need": "nice-to-have",
+        "why": "BLS counts forensic chemists as chemists, and one of this major’s federal codes is forensic chemistry. Choosing it is my judgment."
+      }
+    ],
+    "mostlySelfEmployed": false,
+    "artOrDesign": false
+  },
+  {
+    "id": "forensic-science-technician",
+    "name": "Forensic science technician",
+    "blsCode": "19-4092",
+    "blsName": "Forensic Science Technicians",
+    "codeSource": "downloads/occupation.xlsx, sheet “Table 1.2”, row 228; definition at https://www.bls.gov/soc/2018/major_groups.htm",
+    "majors": [
+      {
+        "id": "forensic-science",
+        "need": "must-have",
+        "why": "The job the degree prepares students for. BLS names forensic science as one of the degrees people start with."
+      }
+    ],
+    "mostlySelfEmployed": false,
+    "artOrDesign": false
+  },
+  {
+    "id": "geoscientist",
+    "name": "Geoscientist",
+    "blsCode": "19-2042",
+    "blsName": "Geoscientists, Except Hydrologists and Geographers",
+    "codeSource": "downloads/occupation.xlsx, sheet “Table 1.2”, row 195; definition at https://www.bls.gov/soc/2018/major_groups.htm",
+    "majors": [
+      {
+        "id": "geology",
+        "need": "must-have",
+        "why": "One of the most common jobs for people with a physical science degree in the BLS field-of-degree data (2024), and the job the degree prepares students for."
+      }
+    ],
+    "mostlySelfEmployed": false,
+    "artOrDesign": false
+  },
+  {
+    "id": "environmental-scientist",
+    "name": "Environmental scientist",
+    "blsCode": "19-2041",
+    "blsName": "Environmental Scientists and Specialists, Including Health",
+    "codeSource": "downloads/occupation.xlsx, sheet “Table 1.2”, row 194",
+    "majors": [
+      {
+        "id": "geology",
+        "need": "nice-to-have",
+        "why": "BLS says it starts with a degree in environmental science or a related field, such as physical science. Choosing it for geology is my judgment."
+      },
+      {
+        "id": "marine-biology",
+        "need": "nice-to-have",
+        "why": "BLS says it starts with a degree in environmental science or a related field, such as biology, and it’s a much bigger job than marine biologist. Choosing it is my judgment."
+      }
+    ],
+    "mostlySelfEmployed": false,
+    "artOrDesign": false
+  },
+  {
+    "id": "hydrologist",
+    "name": "Hydrologist",
+    "blsCode": "19-2043",
+    "blsName": "Hydrologists",
+    "codeSource": "downloads/occupation.xlsx, sheet “Table 1.2”, row 196",
+    "majors": [
+      {
+        "id": "geology",
+        "need": "nice-to-have",
+        "why": "BLS names geology first among the degrees for this job. Choosing it is my judgment, because it’s a small job and isn’t in the BLS top ten."
+      }
+    ],
+    "mostlySelfEmployed": false,
+    "artOrDesign": false
+  },
+  {
+    "id": "physicist",
+    "name": "Physicist",
+    "blsCode": "19-2012",
+    "blsName": "Physicists",
+    "codeSource": "downloads/occupation.xlsx, sheet “Table 1.2”, row 188",
+    "majors": [
+      {
+        "id": "physics",
+        "need": "must-have",
+        "why": "It’s the job closest to the subject itself, and the guide would mislead students if it didn’t say how much school it usually takes. Choosing it is my judgment, because it isn’t in the BLS top ten."
+      }
+    ],
+    "mostlySelfEmployed": false,
+    "artOrDesign": false
+  },
+  {
+    "id": "software-developer",
+    "name": "Software developer",
+    "blsCode": "15-1252",
+    "blsName": "Software Developers",
+    "codeSource": "downloads/occupation.xlsx, sheet “Table 1.2”, row 109",
+    "majors": [
+      {
+        "id": "physics",
+        "need": "nice-to-have",
+        "why": "One of the most common jobs for people with a physical science degree in the BLS field-of-degree data (2024), and it usually starts with a bachelor’s."
       }
     ],
     "mostlySelfEmployed": false,

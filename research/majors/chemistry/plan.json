@@ -1,0 +1,172 @@
+{
+  "major": "chemistry",
+  "date": "2026-12-31",
+  "jobs": [
+    {
+      "id": "chemist",
+      "need": "must-have",
+      "why": "One of the most common jobs for people with a physical science degree in the BLS field-of-degree data (2024), and the job the degree prepares students for."
+    },
+    {
+      "id": "chemical-technician",
+      "need": "nice-to-have",
+      "why": "BLS says some employers prefer a bachelor’s degree, and that technicians with one may move up to chemist. Choosing it is my judgment."
+    },
+    {
+      "id": "high-school-teacher",
+      "need": "nice-to-have",
+      "why": "One of the ten most common jobs for people with a physical science degree in the same BLS data."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "field": "tagline",
+      "required": true,
+      "ask": "What do chemistry students do that students in biochemistry or chemical engineering do less of?"
+    },
+    {
+      "id": "q2",
+      "field": "whatItsLike.overview",
+      "required": true,
+      "ask": "What do bachelor’s programs approved by the American Chemical Society cover, and how is time split between classes and labs?"
+    },
+    {
+      "id": "q3",
+      "field": "whatItsLike.firstYearCourses.courses",
+      "required": true,
+      "ask": "Which courses do chemistry students usually take in the first year, at a four-year college and at a community college?"
+    },
+    {
+      "id": "q4",
+      "field": "whatItsLike.inCollege.tags",
+      "required": true,
+      "ask": "How many lab hours does a chemistry degree require, how long is a typical lab, and is research or a thesis usually required?"
+    },
+    {
+      "id": "q5",
+      "field": "whatItsLike.atWork.tags",
+      "required": true,
+      "ask": "Where do chemists and chemical technicians work, and how do they split a normal week between the lab, the computer and a plant?"
+    },
+    {
+      "id": "q6",
+      "field": "whatItsLike.sliders",
+      "required": true,
+      "ask": "Which calculus and physics courses do chemistry programs require, and how much math is in physical chemistry?"
+    },
+    {
+      "id": "q7",
+      "field": "whatItsLike.sliders",
+      "required": true,
+      "ask": "How much of a chemistry degree is hands-on lab work, compared with lectures and problem sets?"
+    },
+    {
+      "id": "q8",
+      "field": "whatItsLike.sliders",
+      "required": true,
+      "ask": "Which chemist jobs are open with a bachelor’s, and which ones usually need a master’s or doctorate?"
+    },
+    {
+      "id": "q9",
+      "field": "whatItsLike.sliders",
+      "required": true,
+      "ask": "What do official sources say about the safety rules, protective gear and careful procedures in chemistry labs?"
+    },
+    {
+      "id": "q10",
+      "field": "whoItFits.interestScores",
+      "required": true,
+      "ask": "Which daily tasks and interest ratings does O*NET list for chemists, chemical technicians and chemistry teachers, and what do they show about each of the six interest types?"
+    },
+    {
+      "id": "q11",
+      "field": "whatItsLike.dayInTheLife",
+      "required": false,
+      "ask": "What does a day with a long afternoon lab look like for a chemistry student, including the report afterward?"
+    },
+    {
+      "id": "q12",
+      "field": "getReady.howYouGetIn",
+      "required": true,
+      "ask": "Is chemistry usually open to any admitted student, and do students have to pass a math or chemistry placement test before the first course?"
+    },
+    {
+      "id": "q13",
+      "field": "getReady.whereToCheck",
+      "required": true,
+      "ask": "Where can a student check whether a program is approved by the American Chemical Society, and does that approval matter for jobs or graduate school?"
+    },
+    {
+      "id": "q14",
+      "field": "getReady.collegesLookFor.everyone",
+      "required": true,
+      "ask": "Which high school classes, grades or other factors do colleges say they use to admit first-year students to chemistry or to science majors?"
+    },
+    {
+      "id": "q15",
+      "field": "getReady.collegesLookFor.transfer",
+      "required": false,
+      "ask": "Which chemistry, calculus and physics courses, and what grades, do colleges ask of students transferring into chemistry?"
+    },
+    {
+      "id": "q16",
+      "field": "getReady.whatToDo.communityCollege",
+      "required": true,
+      "ask": "Which chemistry, calculus and physics courses can a student finish at a community college, and is there a two-year chemistry transfer degree?"
+    },
+    {
+      "id": "q17",
+      "field": "getReady.pathway.communityCollege",
+      "required": true,
+      "ask": "Should a community college student finish full general and organic chemistry sequences before transfer, and what should they ask about lab credits?"
+    },
+    {
+      "id": "q18",
+      "field": "getReady.pathway.highSchool",
+      "required": true,
+      "ask": "Which high school science and math classes, and which activities, do colleges or the American Chemical Society recommend?"
+    },
+    {
+      "id": "q19",
+      "field": "careers.beforeFirstJob",
+      "required": true,
+      "ask": "What does the American Chemical Society suggest students do before a first job, such as internships, research, safety training or joining a student chapter?"
+    },
+    {
+      "id": "q20",
+      "field": "careers.jobs.line",
+      "required": false,
+      "ask": "When does a chemistry graduate start as a technician and when as a chemist, and what moves someone from one to the other?"
+    },
+    {
+      "id": "q21",
+      "field": "careers.jobs.line",
+      "required": false,
+      "ask": "What does a chemistry graduate need to teach high school in a public school, and can they add a teaching license after the degree?"
+    },
+    {
+      "id": "q22",
+      "field": "careers.whatAiChanges",
+      "required": true,
+      "ask": "Which parts of chemists’, technicians’ and teachers’ work do BLS or other official sources say AI may change, and which parts stay hands-on?"
+    },
+    {
+      "id": "q23",
+      "field": "getReady.tips",
+      "required": true,
+      "ask": "What free options can a high school student use if their school has no chemistry class or no lab?"
+    },
+    {
+      "id": "q24",
+      "field": "getReady.tips",
+      "required": true,
+      "ask": "What can a community college student do if their college doesn’t offer organic chemistry or calculus-based physics?"
+    }
+  ],
+  "flags": [
+    "Only Chemist is a must-have. If Richard turns down both other jobs, the guide has fewer than two jobs and the plan has to be revised.",
+    "The BLS field-of-degree data covers all physical science degrees together, not this major alone.",
+    "Physicians and college health teachers are more common than chemists in that BLS list. I left them out because both need years more school, and BLS doesn’t say how many of those people studied chemistry."
+  ]
+}
