@@ -60,6 +60,9 @@ The page-reading tool can return a summary instead of the page's own words.
 - If you can't, ask the tool for the exact words, then ask again separately to confirm them.
 - Set `exactText` to `true` only if you saw the words in the page's own text. Otherwise set it to `false`.
 - Copy the shortest passage that proves the fact, with any condition or limit beside it. For a table, copy the row and its headings.
+- Read the whole page first. Put any limit you find elsewhere on it in `covers`, and use the newest edition.
+- The passage has to be on the page that the source record links to. If it's on another page, save a record for that page.
+- Never identify a download as a browser. If a site refuses it, use the page-reading tool and record the refusal.
 
 ### Numbers
 
@@ -77,7 +80,7 @@ When you finish, run `node scripts/check.ts`. If it says that two records are th
 
 Guides only. All three are optional, so never stop for one.
 - **Photo:** pick one that follows the photo rules in `docs/spec.md`, and give a crop center. Save it in `suggestions.json`. Don't download it, because other researchers may be running. The session that called you downloads and crops it afterwards. Don't pick job photos yet: they wait until after the tester round.
-- **Quotes:** up to three. Follow the rules on the Quote page and the limit in `data/character-limits.json`. Open the original source and copy the exact words.
+- **Quotes:** up to three. Follow the rules on the Quote page and the limit in `data/character-limits.json`. Open the original source and copy the exact words. Suggest a quote only if the page you opened proves its year. Read the text around it before you write the setup line.
 - **Videos:** up to three. Say if you couldn't tell whether one has captions. The reviewer checks that.
 
 If a tool you need isn't available, skip that part and flag it.

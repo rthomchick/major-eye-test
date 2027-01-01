@@ -63,7 +63,7 @@ Save these under `quotes` in the round, not in `results`. Quotes are optional, s
 
 ## 5. Write the report
 
-Include every fact, with the supported ones. Give one result and a reason that a person can act on. "Source says 'may require', guide says 'requires'" is useful. "Unclear" isn't.
+Include every fact, with the supported ones. Give each source its own result, with one source ID in `source`. Give one result and a reason that a person can act on. "Source says 'may require', guide says 'requires'" is useful. "Unclear" isn't.
 
 Report how many claims you checked and how many got each result. If everything is supported, say so, and say that a named person still has to sign.
 
