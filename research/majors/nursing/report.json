@@ -1,6 +1,6 @@
 {
   "id": "nursing",
-  "version": "32dd35546e5c",
+  "version": "fc8d8d4292d0",
   "rounds": [
     {
       "round": 1,
@@ -704,6 +704,76 @@
           "source": "csulb-nursing-faq",
           "result": "supported",
           "why": "Fixed since round 1. The line that Long Beach accepts matching classes is gone. The page says “do not assume a course is equivalent even if it is accepted by another nursing program”. It’s one college’s rule, and “may not” doesn’t claim more than that. The corrected evidence (f120) is also exact and now has the limit on courses from outside California, but the guide no longer uses it.",
+          "sendTo": "nobody"
+        }
+      ]
+    },
+    {
+      "round": 3,
+      "date": "2027-01-01",
+      "results": [
+        {
+          "where": "whoItFits.thinkTwice 3",
+          "claim": "Nurses can come into contact with both infections and hazardous drugs.",
+          "source": "bls-registered-nurses",
+          "result": "supported",
+          "why": "The page-reading tool gave the same words as the saved passage. bls.gov refuses a plain download, so a person should still compare them. It says the work “may” put nurses in close contact with people who have infectious diseases, and that they “frequently” come into contact with hazardous drugs. “Can” is true of both, but it’s weaker than the source on drugs. The reviewer notes say so.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "careers.jobs registered-nurse a",
+          "claim": "A bachelor’s in nursing is one path to this job.",
+          "source": "bls-registered-nurses",
+          "result": "supported",
+          "why": "The page-reading tool gave the same words as the saved passage. bls.gov refuses a plain download, so a person should still compare them. A bachelor’s degree in nursing is the first of the three education paths it lists.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "careers.jobs registered-nurse b",
+          "claim": "Employers, especially hospitals, may require one.",
+          "source": "bls-registered-nurses",
+          "result": "supported",
+          "why": "The page-reading tool gave the same words as the saved passage. bls.gov refuses a plain download, so a person should still compare them. “One” now means a bachelor’s in nursing. That fits, because the sentence before it on the page is about the three types of nursing program. The guide keeps “may”.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "careers.whatAiChanges a",
+          "claim": "AI is being used more for nurses’ records and paperwork.",
+          "source": "aha-how-nurses-use-ai",
+          "result": "supported",
+          "why": "The page’s own text says AI is “increasingly being used to support nursing workflows, particularly documentation and other administrative tasks”. “More” matches “increasingly”, and the line doesn’t say that AI is used only for this. It fits the “probablyNot” answer.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "careers.whatAiChanges c",
+          "claim": "The American Nurses Association says it doesn’t replace nursing skills or judgment.",
+          "source": "ana-artificial-intelligence-position",
+          "result": "supported",
+          "why": "Word for word on the page, in its recommendations. The guide names the association, and the statement took effect in 2022. The same statement also says AI “might replace a nurse’s need to feed or administer medication”. The guide leaves that side out, and the reviewer notes cover it under f106. It fits the “probablyNot” answer.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "getReady.howYouGetIn a",
+          "claim": "Apply in high school",
+          "source": "uc-irvine-nursing-admissions",
+          "result": "supported",
+          "why": "The page’s own text says freshman applicants apply to the nursing program through the university’s application, and it asks for a high school GPA. This is one college. The line doesn’t say that colleges differ, but “what to do” for high school tells students to ask each college if it admits them from high school or later. The community college advice doesn’t say that.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "getReady.howYouGetIn b",
+          "claim": "or in college.",
+          "source": "indiana-university-nursing-direct-admission",
+          "result": "supported",
+          "why": "The page’s own text says students who aren’t picked for direct admission “will apply to the BSN program after completing all pre-nursing coursework”, and that most are admitted that way. This is one college too, and the reviewer notes say so.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "getReady.howYouGetIn c",
+          "claim": "It can be harder than getting into college.",
+          "source": "ohio-university-nursing-admission",
+          "result": "supported",
+          "why": "The words haven’t changed since round 2. The page’s own text still says admission to nursing “is more selective than general University admission”. “Can be” fits a fact from one college.",
           "sendTo": "nobody"
         }
       ]

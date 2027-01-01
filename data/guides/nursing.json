@@ -8,7 +8,7 @@
     },
     {
       "about": "passages to compare",
-      "note": "The Bureau of Labor Statistics passages came through a page-reading tool, because bls.gov refused a plain download. Before signing, compare them with https://www.bls.gov/ooh/healthcare/registered-nurses.htm and https://www.bls.gov/ooh/healthcare/nurse-anesthetists-nurse-midwives-and-nurse-practitioners.htm. They back the tagline, the overview (a, b), both tag lists, all three job lines, what AI changes (b), steps before your first job, and what to do for community college. In overview a, “microbiology psychology” has no comma because the tool gave it that way. Notes with no source on the page rest on them too: every slider except math, the first “love it” line, and the first four “think twice” lines."
+      "note": "The Bureau of Labor Statistics passages came through a page-reading tool, because bls.gov refused a plain download. Before signing, compare them with https://www.bls.gov/ooh/healthcare/registered-nurses.htm and https://www.bls.gov/ooh/healthcare/nurse-anesthetists-nurse-midwives-and-nurse-practitioners.htm. They back the tagline, the overview (a, b), both tag lists, all three job lines, steps before your first job, and what to do for community college. In overview a, “microbiology psychology” has no comma because the tool gave it that way. Notes with no source on the page rest on them too: every slider except math, the first “love it” line, and the first four “think twice” lines."
     },
     {
       "about": "single colleges",
@@ -36,15 +36,15 @@
     },
     {
       "about": "whoItFits.loveIt and thinkTwice",
-      "note": "Facts behind each line, in order. Love it: f5 and f8, f48, f49 and f50, f27. Think twice: f23, f26, f37, f36, f19 and f22. “Clinicals take time” rests on one college that recommends limited work hours (f19)."
+      "note": "Facts behind each line, in order. Love it: f5 and f8, f48, f49 and f50, f27. Think twice: f23, f26, f37, f36, f19 and f22. “Clinicals take time” rests on one college that recommends limited work hours (f19). The third “think twice” line says nurses “can” come into contact with both. For hazardous drugs, the source is stronger: it says nurses “frequently” do (f37). It also names “other substances”, which the line leaves out."
     },
     {
-      "about": "hard fact left out",
-      "note": "The Bureau of Labor Statistics also says that nurses “frequently come into contact with potentially harmful and hazardous drugs and other substances” (f37). “Think twice” covers only the infectious diseases in that passage. Decide whether to add the rest."
+      "about": "careers.jobs registered-nurse",
+      "note": "The line no longer explains “bachelor’s” as a four-year college degree. The style guide asks for an explanation the first time a term appears on a page."
     },
     {
       "about": "careers.whatAiChanges",
-      "note": "The sentence about records is from the American Hospital Association (2026), which isn’t on the official source list. It says AI is increasingly used, particularly for documentation and other administrative tasks. The line names only records, because the limit is 160 characters. The sentence about feeding is the American Nurses Association’s own position from 2022, not a forecast. The same statement also names hygiene and medicine, and says AI doesn’t replace nursing skills or judgment (f105). The source for lifting doesn’t mention AI, so the guide doesn’t say that lifting will stay the same. All of it is about nurses, not managers."
+      "note": "The sentence about records and paperwork is from the American Hospital Association (2026), which isn’t on the official source list. It says AI is increasingly used to support nurses’ work, particularly documentation and other administrative tasks (f103). The second sentence is the American Nurses Association’s own position from 2022, not a forecast (f105). Left out: the same statement says AI is useful for “assisting or taking over mechanical tasks such as feeding”, hygiene and giving out medicine (f106). The content models ask this part to say what stays hands-on. The text names skills and judgment instead, because no source we have says which hands-on tasks AI won’t change. All of it is about nurses, not managers."
     },
     {
       "about": "careers.beforeFirstJob",
@@ -52,7 +52,7 @@
     },
     {
       "about": "getReady.howYouGetIn",
-      "note": "“Harder than getting into college” rests on one college. Ohio University says admission to its nursing program “is more selective than general University admission” (f64), so the line says “can be”. “It” means getting into nursing. Two colleges also say that being admitted as a pre-nursing student doesn’t guarantee a place in nursing (f61, f62). That isn’t in the line, because the limit is 80 characters."
+      "note": "The two ways in come from one college each: UC Irvine takes applications to nursing from high school students (f63), and at Indiana University most students apply after pre-nursing classes (f60). No source says how many colleges offer either. “Harder than getting into college” rests on one college. Ohio University says admission to its nursing program “is more selective than general University admission” (f64), so the line says “can be”. “It” means getting into nursing. Two colleges also say that being admitted as a pre-nursing student doesn’t guarantee a place in nursing (f61, f62). That isn’t in the line, because the limit is 80 characters."
     },
     {
       "about": "getReady.collegesLookFor",
@@ -336,7 +336,7 @@
     "thinkTwice": [
       "You don’t want to work nights, weekends or holidays. Hospital shifts may include them.",
       "You don’t want to lift or move people. Nurses often do, and it can injure their backs.",
-      "You don’t want to be near infectious diseases. Nurses may be in close contact with them.",
+      "You’d rather avoid infections and hazardous drugs. Nurses can come into contact with both.",
       "You’d rather not be around suffering and emergencies. Nurses have to cope with both.",
       "You need a lot of paid hours during college. Clinicals take time, and they’re unpaid."
     ]
@@ -346,7 +346,7 @@
       {
         "job": "registered-nurse",
         "line": {
-          "text": "This major is one path here.[a] Employers, especially hospitals, may require a bachelor’s (four-year college) degree.[b]",
+          "text": "A bachelor’s in nursing is one path to this job.[a] Employers, especially hospitals, may require one.[b]",
           "proof": {
             "a": {
               "source": "bls-registered-nurses",
@@ -394,19 +394,15 @@
     ],
     "whatAiChanges": {
       "writtenFor": "probablyNot",
-      "text": "AI is helping nurses more, especially with records.[a] Lifting patients is hands-on.[b] The American Nurses Association says AI could take over tasks like feeding.[c]",
+      "text": "AI is being used more for nurses’ records and paperwork.[a] The American Nurses Association says it doesn’t replace nursing skills or judgment.[c]",
       "proof": {
         "a": {
           "source": "aha-how-nurses-use-ai",
           "passage": "AI is increasingly being used to support nursing workflows, particularly documentation and other administrative tasks."
         },
-        "b": {
-          "source": "bls-registered-nurses",
-          "passage": "They are vulnerable to back injuries because they often must lift and move patients."
-        },
         "c": {
           "source": "ana-artificial-intelligence-position",
-          "passage": "AI is particularly useful in health care with respect to assisting or taking over mechanical tasks such as feeding, attending to patient hygiene, fetching, and dispensing or titrating medication, as well as conducting diagnostics."
+          "passage": "advanced technologies, including AI, do not replace nursing skills or judgment."
         }
       }
     },
@@ -450,7 +446,7 @@
   },
   "getReady": {
     "howYouGetIn": {
-      "text": "You apply,[a] sometimes during college.[b] It can be harder than getting into college.[c]",
+      "text": "Apply in high school or in college.[a][b] It can be harder than getting into college.[c]",
       "proof": {
         "a": {
           "source": "uc-irvine-nursing-admissions",
