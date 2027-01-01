@@ -1,0 +1,186 @@
+[
+  {
+    "id": "music-director-or-composer",
+    "name": "Music director or composer",
+    "blsCode": "27-2041",
+    "blsName": "Music Directors and Composers",
+    "codeSource": "downloads/occupation.xlsx, sheet “Table 1.2”, row 385; definition at https://www.bls.gov/soc/2018/major_groups.htm",
+    "majors": [
+      {
+        "id": "music-education",
+        "need": "nice-to-have",
+        "why": "BLS says this job includes leading bands and choirs, and that some people in it also teach music in schools. Choosing it is my judgment."
+      }
+    ],
+    "mostlySelfEmployed": true,
+    "artOrDesign": false,
+    "unsure": "The fit. BLS puts composers in the same job, and few music education graduates may do that work full-time."
+  },
+  {
+    "id": "elementary-school-teacher",
+    "name": "Elementary school teacher",
+    "blsCode": "25-2021",
+    "blsName": "Elementary School Teachers, Except Special Education",
+    "codeSource": "downloads/occupation.xlsx, sheet “Table 1.2”, row 324; “Elementary School Music Teacher” is an example at https://www.bls.gov/soc/2018/major_groups.htm",
+    "majors": [
+      {
+        "id": "music-education",
+        "need": "must-have",
+        "why": "BLS names “elementary school music teacher” as an example of this job, and it’s the most common job for people with an education degree in the BLS field-of-degree data (2024)."
+      }
+    ],
+    "mostlySelfEmployed": false,
+    "artOrDesign": false,
+    "unsure": "The fit for Music Education. The code is right for elementary music teachers, but its figures cover teachers of every subject."
+  },
+  {
+    "id": "high-school-teacher",
+    "name": "High school teacher",
+    "blsCode": "25-2031",
+    "blsName": "Secondary School Teachers, Except Special and Career/Technical Education",
+    "codeSource": "downloads/occupation.xlsx, sheet “Table 1.2”, row 328; definition at https://www.bls.gov/soc/2018/major_groups.htm",
+    "majors": [
+      {
+        "id": "music-education",
+        "need": "must-have",
+        "why": "BLS says some high school teachers specialize in music, and this is the second most common job for people with an education degree in the same data."
+      }
+    ],
+    "mostlySelfEmployed": false,
+    "artOrDesign": false,
+    "unsure": "The fit for Music Education. BLS says some high school teachers specialize in music, but the figures cover teachers of every subject."
+  },
+  {
+    "id": "middle-school-teacher",
+    "name": "Middle school teacher",
+    "blsCode": "25-2022",
+    "blsName": "Middle School Teachers, Except Special and Career/Technical Education",
+    "codeSource": "downloads/occupation.xlsx, sheet “Table 1.2”, row 325; definition at https://www.bls.gov/soc/2018/major_groups.htm",
+    "majors": [
+      {
+        "id": "music-education",
+        "need": "nice-to-have",
+        "why": "Music is also taught between elementary and high school, and BLS counts those teachers separately. Choosing it is my judgment."
+      }
+    ],
+    "mostlySelfEmployed": false,
+    "artOrDesign": false,
+    "unsure": "Nearly the same as High school teacher and Elementary school teacher, though BLS gives each its own code. BLS doesn’t mention music for this one."
+  },
+  {
+    "id": "management-analyst",
+    "name": "Management analyst",
+    "blsCode": "13-1111",
+    "blsName": "Management Analysts",
+    "codeSource": "downloads/occupation.xlsx, sheet “Table 1.2”, row 68",
+    "majors": [
+      {
+        "id": "philosophy",
+        "need": "nice-to-have",
+        "why": "One of the most common jobs in the same BLS data that starts with a bachelor’s degree and doesn’t need a teaching license."
+      }
+    ],
+    "mostlySelfEmployed": false,
+    "artOrDesign": false,
+    "unsure": "The fit. BLS says some related experience is typical first, so philosophy graduates may not start here. The name may also need to be plainer, such as Management consultant."
+  },
+  {
+    "id": "paralegal",
+    "name": "Paralegal",
+    "blsCode": "23-2011",
+    "blsName": "Paralegals and Legal Assistants",
+    "codeSource": "downloads/occupation.xlsx, sheet “Table 1.2”, row 266",
+    "majors": [
+      {
+        "id": "philosophy",
+        "need": "nice-to-have",
+        "why": "It uses close reading and argument, and it lets a student try legal work before law school. Choosing it is my judgment, because it isn’t in the BLS top ten."
+      }
+    ],
+    "mostlySelfEmployed": false,
+    "artOrDesign": false,
+    "unsure": "The fit. BLS lists a two-year degree as the typical start, so a philosophy degree is more than the job usually needs."
+  },
+  {
+    "id": "health-services-manager",
+    "name": "Health services manager",
+    "blsCode": "11-9111",
+    "blsName": "Medical and Health Services Managers",
+    "codeSource": "downloads/occupation.xlsx, sheet “Table 1.2”, row 42",
+    "majors": [
+      {
+        "id": "nursing",
+        "need": "nice-to-have",
+        "why": "One of the most common jobs for people with a healthcare degree in the same BLS data, and it shows a path away from direct patient care."
+      }
+    ],
+    "mostlySelfEmployed": false,
+    "artOrDesign": false,
+    "unsure": "The fit. BLS says some related experience is typical first, so nurses would move into it later."
+  },
+  {
+    "id": "philosophy-or-religion-professor",
+    "name": "Philosophy or religion professor",
+    "blsCode": "25-1126",
+    "blsName": "Philosophy and Religion Teachers, Postsecondary",
+    "codeSource": "downloads/occupation.xlsx, sheet “Table 1.2”, row 313",
+    "majors": [
+      {
+        "id": "philosophy",
+        "need": "nice-to-have",
+        "why": "It’s the job closest to the subject itself, and students will expect to see it. Choosing it is my judgment, because it isn’t in the BLS top ten."
+      }
+    ],
+    "mostlySelfEmployed": false,
+    "artOrDesign": false,
+    "unsure": "The fit. It usually needs a doctorate, and BLS expects few openings a year."
+  },
+  {
+    "id": "registered-nurse",
+    "name": "Registered nurse",
+    "blsCode": "29-1141",
+    "blsName": "Registered Nurses",
+    "codeSource": "downloads/occupation.xlsx, sheet “Table 1.2”, row 437",
+    "majors": [
+      {
+        "id": "nursing",
+        "need": "must-have",
+        "why": "The most common job for people with a healthcare degree in the BLS field-of-degree data (2024), and the job the degree prepares students for."
+      }
+    ],
+    "mostlySelfEmployed": false,
+    "artOrDesign": false
+  },
+  {
+    "id": "nurse-practitioner",
+    "name": "Nurse practitioner",
+    "blsCode": "29-1171",
+    "blsName": "Nurse Practitioners",
+    "codeSource": "downloads/occupation.xlsx, sheet “Table 1.2”, row 440",
+    "majors": [
+      {
+        "id": "nursing",
+        "need": "nice-to-have",
+        "why": "The second most common job for people with a healthcare degree in the same BLS data, and it shows where graduate school can lead."
+      }
+    ],
+    "mostlySelfEmployed": false,
+    "artOrDesign": false
+  },
+  {
+    "id": "lawyer",
+    "name": "Lawyer",
+    "blsCode": "23-1011",
+    "blsName": "Lawyers",
+    "codeSource": "downloads/occupation.xlsx, sheet “Table 1.2”, row 259",
+    "majors": [
+      {
+        "id": "philosophy",
+        "need": "must-have",
+        "why": "The most common job for people with a philosophy or religion degree in the BLS field-of-degree data (2024), and it needs law school."
+      }
+    ],
+    "mostlySelfEmployed": false,
+    "artOrDesign": false
+  }
+]

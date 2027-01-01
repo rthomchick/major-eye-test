@@ -1,0 +1,167 @@
+{
+  "major": "nursing",
+  "date": "2026-12-31",
+  "jobs": [
+    {
+      "id": "registered-nurse",
+      "need": "must-have",
+      "why": "The most common job for people with a healthcare degree in the BLS field-of-degree data (2024), and the job the degree prepares students for."
+    },
+    {
+      "id": "nurse-practitioner",
+      "need": "nice-to-have",
+      "why": "The second most common job for people with a healthcare degree in the same BLS data, and it shows where graduate school can lead."
+    },
+    {
+      "id": "health-services-manager",
+      "need": "nice-to-have",
+      "why": "One of the most common jobs for people with a healthcare degree in the same BLS data, and it shows a path away from direct patient care."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "field": "tagline",
+      "required": true,
+      "ask": "What do nursing students do before they graduate that students in other health majors, such as health sciences or public health, usually don’t?"
+    },
+    {
+      "id": "q2",
+      "field": "whatItsLike.overview",
+      "required": true,
+      "ask": "What does a bachelor’s program in nursing cover, and how do students split their time between classes, skills labs and supervised work with patients?"
+    },
+    {
+      "id": "q3",
+      "field": "whatItsLike.firstYearCourses.courses",
+      "required": true,
+      "ask": "Which courses do nursing students usually take in the first year, at a four-year college and at a community college?"
+    },
+    {
+      "id": "q4",
+      "field": "whatItsLike.inCollege.tags",
+      "required": true,
+      "ask": "When does supervised work with patients usually start, where does it happen, and what hours can it take?"
+    },
+    {
+      "id": "q5",
+      "field": "whatItsLike.atWork.tags",
+      "required": true,
+      "ask": "Where do registered nurses work, what shifts do they work, and how much of the day is spent standing, walking or lifting?"
+    },
+    {
+      "id": "q6",
+      "field": "whatItsLike.sliders",
+      "required": true,
+      "ask": "Which math or statistics courses do nursing programs require, and do students have to pass a test on working out medicine doses?"
+    },
+    {
+      "id": "q7",
+      "field": "whatItsLike.sliders",
+      "required": true,
+      "ask": "Which science courses do nursing programs require, and how many of them have a lab?"
+    },
+    {
+      "id": "q8",
+      "field": "whatItsLike.sliders",
+      "required": true,
+      "ask": "What do official sources say about the emotional strain, pace, nights and weekends, and health risks of working as a registered nurse?"
+    },
+    {
+      "id": "q9",
+      "field": "whoItFits.interestScores",
+      "required": true,
+      "ask": "Which daily tasks and interest ratings does O*NET list for registered nurses, and what do they show about each of the six interest types?"
+    },
+    {
+      "id": "q10",
+      "field": "whatItsLike.dayInTheLife",
+      "required": false,
+      "ask": "What does a clinical day look like for a nursing student, including start time, length and what students are allowed to do?"
+    },
+    {
+      "id": "q11",
+      "field": "getReady.howYouGetIn",
+      "required": true,
+      "ask": "Do colleges admit nursing students straight from high school, make them apply after the first year or two, or both, and can a student be in the college but not get into nursing?"
+    },
+    {
+      "id": "q12",
+      "field": "getReady.whereToCheck",
+      "required": true,
+      "ask": "Where can a student check that a nursing program is approved by the state and accredited, and why does that matter for getting a license?"
+    },
+    {
+      "id": "q13",
+      "field": "getReady.collegesLookFor.everyone",
+      "required": true,
+      "ask": "Which high school classes, grades, tests or other factors do nursing programs say they use to admit first-year students?"
+    },
+    {
+      "id": "q14",
+      "field": "getReady.collegesLookFor.transfer",
+      "required": false,
+      "ask": "Which finished courses, grades, entrance exams or other factors do nursing programs use to admit transfer students, and how does that differ from first-year students?"
+    },
+    {
+      "id": "q15",
+      "field": "getReady.whatToDo.communityCollege",
+      "required": true,
+      "ask": "Can a student become a registered nurse with a two-year nursing degree from a community college, and how do they finish a bachelor’s degree afterward?"
+    },
+    {
+      "id": "q16",
+      "field": "getReady.pathway.communityCollege",
+      "required": true,
+      "ask": "Which community college classes do bachelor’s nursing programs usually require before transfer, do science credits expire, and what should a student ask about credits?"
+    },
+    {
+      "id": "q17",
+      "field": "getReady.pathway.highSchool",
+      "required": true,
+      "ask": "Which high school classes and health experiences, such as nursing assistant training or volunteering, do nursing programs or official sources recommend, and are there age limits?"
+    },
+    {
+      "id": "q18",
+      "field": "careers.beforeFirstJob",
+      "required": true,
+      "ask": "What does a graduate have to do before working as a registered nurse, including the national exam, the state license and any background check?"
+    },
+    {
+      "id": "q19",
+      "field": "careers.whatAiChanges",
+      "required": true,
+      "ask": "Which parts of a registered nurse’s work do BLS or other official sources say AI may change, and which parts stay hands-on?"
+    },
+    {
+      "id": "q20",
+      "field": "careers.jobs.line",
+      "required": false,
+      "ask": "What degree, license and nursing experience does a registered nurse need to become a nurse practitioner?"
+    },
+    {
+      "id": "q21",
+      "field": "careers.jobs.line",
+      "required": false,
+      "ask": "How do registered nurses move into managing a unit, clinic or other health service, and what experience or degree do employers look for?"
+    },
+    {
+      "id": "q22",
+      "field": "getReady.tips",
+      "required": true,
+      "ask": "What free options can a high school student use if their school has no anatomy, chemistry or health classes?"
+    },
+    {
+      "id": "q23",
+      "field": "getReady.tips",
+      "required": true,
+      "ask": "What can a community college student do if their college has no nursing program, or has a waiting list?"
+    }
+  ],
+  "flags": [
+    "Only Registered nurse is a must-have. If Richard turns down both other jobs, the guide has fewer than two jobs and the plan has to be revised.",
+    "The BLS field-of-degree data covers all healthcare degrees together, not nursing alone.",
+    "BLS lists a bachelor’s degree as the typical start for registered nurses, but a two-year degree may also lead to the license. Question 15 checks this, because it changes what community college students should be told.",
+    "The official source list has one nursing accreditor. I believe a second one accredits many bachelor’s programs, but I haven’t checked. The researcher should confirm it through the Council for Higher Education Accreditation."
+  ]
+}

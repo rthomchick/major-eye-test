@@ -1,0 +1,172 @@
+{
+  "major": "music-education",
+  "date": "2026-12-31",
+  "jobs": [
+    {
+      "id": "high-school-teacher",
+      "need": "must-have",
+      "why": "BLS says some high school teachers specialize in music, and this is the second most common job for people with an education degree in the same data."
+    },
+    {
+      "id": "elementary-school-teacher",
+      "need": "must-have",
+      "why": "BLS names “elementary school music teacher” as an example of this job, and it’s the most common job for people with an education degree in the BLS field-of-degree data (2024)."
+    },
+    {
+      "id": "middle-school-teacher",
+      "need": "nice-to-have",
+      "why": "Music is also taught between elementary and high school, and BLS counts those teachers separately. Choosing it is my judgment."
+    },
+    {
+      "id": "music-director-or-composer",
+      "need": "nice-to-have",
+      "why": "BLS says this job includes leading bands and choirs, and that some people in it also teach music in schools. Choosing it is my judgment."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "field": "tagline",
+      "required": true,
+      "ask": "How is music education different from music performance and from other teaching majors in what students have to learn?"
+    },
+    {
+      "id": "q2",
+      "field": "whatItsLike.overview",
+      "required": true,
+      "ask": "What do accredited music education programs cover, and how is time split between music, teaching classes and work in schools?"
+    },
+    {
+      "id": "q3",
+      "field": "whatItsLike.firstYearCourses.courses",
+      "required": true,
+      "ask": "Which courses do music education students usually take in the first year, such as music theory, ear training, piano, lessons and an ensemble?"
+    },
+    {
+      "id": "q4",
+      "field": "whatItsLike.inCollege.tags",
+      "required": true,
+      "ask": "How much practice, rehearsal and performing do music education programs require each term, and do students have to learn instruments other than their main one?"
+    },
+    {
+      "id": "q5",
+      "field": "whatItsLike.atWork.tags",
+      "required": true,
+      "ask": "What do school music teachers do in a normal week, including rehearsals, concerts and events outside school hours?"
+    },
+    {
+      "id": "q6",
+      "field": "whatItsLike.sliders",
+      "required": true,
+      "ask": "Which math courses, if any, do music education programs require?"
+    },
+    {
+      "id": "q7",
+      "field": "whatItsLike.sliders",
+      "required": true,
+      "ask": "How much of the degree is hands-on, such as conducting, playing and teaching, compared with reading and written work?"
+    },
+    {
+      "id": "q8",
+      "field": "whatItsLike.sliders",
+      "required": true,
+      "ask": "How often do school music teachers work evenings or weekends, and how much of the job is in front of a group?"
+    },
+    {
+      "id": "q9",
+      "field": "whoItFits.interestScores",
+      "required": true,
+      "ask": "Which daily tasks and interest ratings does O*NET list for elementary and high school teachers and for music directors, and what do they show about each of the six interest types?"
+    },
+    {
+      "id": "q10",
+      "field": "whatItsLike.dayInTheLife",
+      "required": false,
+      "ask": "What does a day look like for a music education student who has classes, practice, an ensemble rehearsal and time in a school?"
+    },
+    {
+      "id": "q11",
+      "field": "getReady.howYouGetIn",
+      "required": true,
+      "ask": "Do music education programs require an audition, is it separate from applying to the college, and do students also have to be admitted to the teaching program later?"
+    },
+    {
+      "id": "q12",
+      "field": "getReady.whereToCheck",
+      "required": true,
+      "ask": "Where can a student find a program’s audition requirements and dates, and check that it leads to a teaching license in their state?"
+    },
+    {
+      "id": "q13",
+      "field": "getReady.collegesLookFor.everyone",
+      "required": true,
+      "ask": "What do colleges say they look for in music education applicants, such as the audition, a theory or piano test, an interview, grades and recommendations?"
+    },
+    {
+      "id": "q14",
+      "field": "getReady.collegesLookFor.transfer",
+      "required": false,
+      "ask": "Do transfer students have to audition and take placement tests in theory, ear training or piano, and how does that affect how long the degree takes?"
+    },
+    {
+      "id": "q15",
+      "field": "getReady.whatToDo.communityCollege",
+      "required": true,
+      "ask": "Which music and general classes can a student finish at a community college, and which ones do four-year music education programs often not accept?"
+    },
+    {
+      "id": "q16",
+      "field": "getReady.pathway.communityCollege",
+      "required": true,
+      "ask": "What should a community college student finish before transfer, including lessons, ensembles, piano, an audition and any teaching program application?"
+    },
+    {
+      "id": "q17",
+      "field": "getReady.pathway.highSchool",
+      "required": true,
+      "ask": "What should a high school student do by grade to be ready for a music audition, including lessons, ensembles, theory and chances to teach or lead?"
+    },
+    {
+      "id": "q18",
+      "field": "careers.beforeFirstJob",
+      "required": true,
+      "ask": "What does a graduate have to do to teach music in a public school, including student teaching, tests, a background check and a state license?"
+    },
+    {
+      "id": "q19",
+      "field": "careers.jobs.line",
+      "required": false,
+      "ask": "Does a music teaching license usually cover all grades, from elementary through high school, or does it depend on the state?"
+    },
+    {
+      "id": "q20",
+      "field": "careers.jobs.line",
+      "required": false,
+      "ask": "How do music education graduates come to lead a community, church or professional group, and is it often part-time or combined with teaching?"
+    },
+    {
+      "id": "q21",
+      "field": "careers.whatAiChanges",
+      "required": true,
+      "ask": "Which parts of teaching and of leading a music group do BLS or other official sources say AI may change, and which parts stay hands-on?"
+    },
+    {
+      "id": "q22",
+      "field": "getReady.tips",
+      "required": true,
+      "ask": "What free ways are there to learn music theory and get ready for an audition without private lessons or a school music program?"
+    },
+    {
+      "id": "q23",
+      "field": "getReady.tips",
+      "required": true,
+      "ask": "What can a community college student do if their college has no ensemble, lessons or music theory classes?"
+    }
+  ],
+  "flags": [
+    "BLS has no separate job for school music teachers. The teacher figures cover teachers of every subject at that level, so each job’s line in this guide should say so.",
+    "I left out private music teacher. The closest BLS job, self-enrichment teachers, mixes in people who teach hobbies such as knitting, so its figures would mislead students.",
+    "The BLS field-of-degree data covers all education degrees together, not music education alone.",
+    "The major’s College Scorecard group covers teaching degrees in many subjects, not music alone. Richard has already approved it."
+  ]
+}
