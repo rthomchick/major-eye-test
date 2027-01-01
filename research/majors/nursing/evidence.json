@@ -899,10 +899,10 @@
       "question": "q16",
       "field": "getReady.pathway.communityCollege",
       "fact": "At another, older anatomy, physiology, math, microbiology and statistics courses have to be repeated or checked another way.",
-      "source": "indiana-university-nursing-time-limits",
+      "source": "indiana-university-nursing-time-limits-2026",
       "passage": "If any of these courses were taken more than seven years prior to the application to the nursing undergraduate degree, the applicant must validate the related knowledge and competencies through testing, portfolio, or repeating the course",
       "exactText": true,
-      "covers": "Indiana University Indianapolis, 2025–26 bulletin",
+      "covers": "Indiana University Indianapolis, 2026–27 bulletin",
       "figureLeftOut": "more than seven years"
     },
     {
@@ -1014,11 +1014,21 @@
       "id": "f98",
       "question": "q18",
       "field": "careers.beforeFirstJob",
-      "fact": "Registered nurses need a license from the state where they work.",
+      "fact": "Registered nurses need a state license. BLS says it has to come from the state where they work, but that isn’t always true: see f124.",
       "source": "bls-registered-nurses",
       "passage": "Registered nurses must have a nursing license issued by the state in which they work.",
       "exactText": false,
       "covers": "Registered nurses in the United States"
+    },
+    {
+      "id": "f124",
+      "question": "q18",
+      "field": "careers.beforeFirstJob",
+      "fact": "Some nurses can work in a state that didn’t issue their license. A multistate license from a nurse’s home state is valid in every state that has joined the Nurse Licensure Compact. In other states, they need that state’s own license.",
+      "source": "ncsbn-nurse-licensure-guidance",
+      "passage": "As a resident of a compact state you may be eligible for a multistate license. A multistate license issued by your home state is valid in all compact states. To practice in noncompact states, you must apply for a single-state license with the appropriate board of nursing.",
+      "exactText": true,
+      "covers": "Nurses whose home state is in the Nurse Licensure Compact, United States. Not every state is in it, and not every nurse there qualifies."
     },
     {
       "id": "f99",
@@ -1273,6 +1283,11 @@
     }
   ],
   "gaps": [],
+  "changed": [
+    "f87",
+    "f98",
+    "f124"
+  ],
   "flags": [
     "AI answer: “probablyNot”. The guide’s text on what AI changes has to match it: “Probably not. AI will change some of the work, but these jobs are expected to hold steady or grow.”",
     "For Richard: O*NET rates Conventional one point above Investigative for registered nurses (f43 and f44). The major’s approved types are Social and Investigative, so the guide’s Conventional score can’t be higher than its Investigative score. A tie fits both. The ratings are for the job, not the major.",
@@ -1293,6 +1308,8 @@
     "The facts that cut against the major are f16, f18, f19, f22, f25, f26, f36 to f41, f61, f62, f64, f83, f86 and f122.",
     "Photo: the nurse and the patient both show in profile, and their faces can be recognized. It isn’t a close-up, and there’s no logo or text. Richard should decide whether that’s fine. The photo of students practicing on a dummy (tz6R39IjUQE) was passed over because a sign with words is in the frame.",
     "Quotes: the words were found in the full text of the London edition on Project Gutenberg, which has no printed date. The National Library of Medicine dates the New York edition 1860. Two quotes are suggested and not three. The second says “her hands”, because of its age.",
-    "Videos: all three have English captions listed on YouTube that aren’t only automatic ones. Nobody has watched them for accuracy. The CareerOneStop video is from 2017 and the UMass Lowell one is from 2015."
+    "Videos: all three have English captions listed on YouTube that aren’t only automatic ones. Nobody has watched them for accuracy. The CareerOneStop video is from 2017 and the UMass Lowell one is from 2015.",
+    "Fix, round 1: the line in careers.beforeFirstJob can say that nurses need a state license, but not that it has to come from the state where they work. Use f124, and don’t use f98’s passage to prove where the license comes from. f124’s words are in the results part of the page’s license tool, so they show only after someone picks a compact state.",
+    "Fix, round 1: f87 now uses a new record for the 2026–27 bulletin, indiana-university-nursing-time-limits-2026. In the guide, change the source ID in getReady.collegesLookFor.transfer. The passage and the guide’s words stay the same. After that, nothing uses the old record, indiana-university-nursing-time-limits, and someone can delete it. The researcher can’t change or delete saved records."
   ]
 }

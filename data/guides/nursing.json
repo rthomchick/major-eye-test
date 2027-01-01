@@ -1,0 +1,17 @@
+{
+  "status": "draft",
+  "lastChecked": "2027-01-01",
+  "careers": {
+    "jobs": [
+      {
+        "job": "registered-nurse"
+      },
+      {
+        "job": "nurse-practitioner"
+      },
+      {
+        "job": "health-services-manager"
+      }
+    ]
+  }
+}
