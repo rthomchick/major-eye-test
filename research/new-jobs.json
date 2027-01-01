@@ -27,11 +27,16 @@
         "id": "music-education",
         "need": "must-have",
         "why": "BLS names “elementary school music teacher” as an example of this job, and it’s the most common job for people with an education degree in the BLS field-of-degree data (2024)."
+      },
+      {
+        "id": "liberal-arts",
+        "need": "must-have",
+        "why": "The most common job for people with a liberal arts degree in the BLS field-of-degree data (2024). It needs a teaching license. The guide would mislead students without it."
       }
     ],
     "mostlySelfEmployed": false,
     "artOrDesign": false,
-    "unsure": "The fit for Music Education. The code is right for elementary music teachers, but its figures cover teachers of every subject."
+    "unsure": "The fit for Music Education. The code is right for elementary music teachers, but its figures cover teachers of every subject. Liberal Arts uses this job too, and its graduates still need a teaching license."
   },
   {
     "id": "high-school-teacher",
@@ -64,11 +69,31 @@
         "id": "mathematics",
         "need": "nice-to-have",
         "why": "One of the most common jobs for people with a math degree in the BLS field-of-degree data (2024), though its figures cover teachers of every subject."
+      },
+      {
+        "id": "english-literature",
+        "need": "must-have",
+        "why": "One of the ten most common jobs for people with an English degree in the BLS field-of-degree data (2024), and BLS lists “High School English Teacher” as an example of it. The guide would mislead students without it."
+      },
+      {
+        "id": "history",
+        "need": "nice-to-have",
+        "why": "One of the ten most common jobs for people with a history degree in the same BLS data, and BLS lists “High School History Teacher” as an example of it."
+      },
+      {
+        "id": "japanese",
+        "need": "nice-to-have",
+        "why": "One of the ten most common jobs for people with a foreign language degree in the BLS field-of-degree data (2024). BLS lists a French teacher as an example, so language teachers are counted here."
+      },
+      {
+        "id": "spanish",
+        "need": "must-have",
+        "why": "One of the ten most common jobs for people with a foreign language degree in the BLS field-of-degree data (2024), and O*NET lists “Spanish Teacher” as a job title. The guide would mislead students without it."
       }
     ],
     "mostlySelfEmployed": false,
     "artOrDesign": false,
-    "unsure": "The fit for Music Education. BLS says some high school teachers specialize in music, but the figures cover teachers of every subject. The same goes for Biology, Chemistry, Physics and Mathematics."
+    "unsure": "The fit for Music Education. BLS says some high school teachers specialize in music, but the figures cover teachers of every subject. The same goes for Biology, Chemistry, Physics, Mathematics, English Literature, History, Japanese and Spanish."
   },
   {
     "id": "middle-school-teacher",
@@ -133,6 +158,11 @@
         "id": "political-science",
         "need": "nice-to-have",
         "why": "One of the ten most common jobs for people with a social science degree in the same BLS data. It shows a path into helping governments and companies run better."
+      },
+      {
+        "id": "japanese",
+        "need": "nice-to-have",
+        "why": "One of the ten most common jobs for people with a foreign language degree in the same BLS data. It shows a path into business, where Japanese may be an extra skill."
       }
     ],
     "mostlySelfEmployed": false,
@@ -558,11 +588,16 @@
         "id": "public-health",
         "need": "nice-to-have",
         "why": "It shows the face-to-face side of public health, and BLS says it can lead to health education work. Choosing it is my judgment."
+      },
+      {
+        "id": "spanish",
+        "need": "nice-to-have",
+        "why": "BLS says speaking another language helps in this job, and that some of these workers serve Spanish-speaking communities. Choosing it is my judgment."
       }
     ],
     "mostlySelfEmployed": false,
     "artOrDesign": false,
-    "unsure": "The fit. BLS lists a high school diploma as the typical start, so a public health degree is more than the job usually needs."
+    "unsure": "The fit. BLS lists a high school diploma as the typical start, so a public health or Spanish degree is more than the job usually needs."
   },
   {
     "id": "general-or-operations-manager",
@@ -1084,11 +1119,177 @@
         "id": "anthropology",
         "need": "nice-to-have",
         "why": "BLS names archaeology as a related degree for museum technicians and lists a bachelor’s as the typical start. Choosing it is my judgment."
+      },
+      {
+        "id": "history",
+        "need": "nice-to-have",
+        "why": "BLS names history as a related degree for museum technicians and lists a bachelor’s as the typical start. Choosing it is my judgment."
       }
     ],
     "mostlySelfEmployed": false,
     "artOrDesign": false,
-    "unsure": "The fit. BLS names archaeology as a related degree for museum technicians, not anthropology in general. Conservators usually need a master’s, and the figures cover both."
+    "unsure": "The fit for Anthropology. BLS names archaeology as a related degree for museum technicians, not anthropology in general. It names history too, so the fit for History is clearer. Conservators usually need a master’s, and the figures cover both."
+  },
+  {
+    "id": "interpreter-or-translator",
+    "name": "Interpreter or translator",
+    "blsCode": "27-3091",
+    "blsName": "Interpreters and Translators",
+    "codeSource": "downloads/occupation.xlsx, sheet “Table 1.2”, row 399; definition at https://www.bls.gov/soc/2018/major_groups.htm",
+    "majors": [
+      {
+        "id": "american-sign-language-and-deaf-studies",
+        "need": "must-have",
+        "why": "BLS names American Sign Language as a degree some interpreters have, and lists “American Sign Language Interpreter” as an example of this job. The guide would mislead students without it."
+      },
+      {
+        "id": "japanese",
+        "need": "must-have",
+        "why": "It’s the job that uses the language most directly, and BLS names foreign language as a common degree for it. The guide would mislead students without it."
+      },
+      {
+        "id": "linguistics",
+        "need": "nice-to-have",
+        "why": "O*NET lists “Linguist” as a job title here, and BLS names foreign language as a common degree for it. Many students will expect it, though it needs strong skill in a second language. Choosing it is my judgment."
+      },
+      {
+        "id": "spanish",
+        "need": "must-have",
+        "why": "It’s the job that uses the language most directly. BLS names foreign language as a common degree for it, and O*NET lists Spanish interpreter and Spanish translator as job titles. The guide would mislead students without it."
+      }
+    ],
+    "mostlySelfEmployed": true,
+    "artOrDesign": false,
+    "unsure": "The fit for American Sign Language & Deaf Studies and for Linguistics. BLS counts sign language interpreters with translators of every language, so the figures and the “Very high” AI rating may not fit live signing. Linguistics graduates also need strong skill in a second language."
+  },
+  {
+    "id": "elementary-special-education-teacher",
+    "name": "Elementary special education teacher",
+    "blsCode": "25-2052",
+    "blsName": "Special Education Teachers, Kindergarten and Elementary School",
+    "codeSource": "downloads/occupation.xlsx, sheet “Table 1.2”, row 332; https://www.bls.gov/ooh/education-training-and-library/special-education-teachers.htm",
+    "majors": [
+      {
+        "id": "american-sign-language-and-deaf-studies",
+        "need": "nice-to-have",
+        "why": "BLS counts teachers of students who are deaf or have hearing impairments in this kind of job. It needs a teaching license. Choosing it is my judgment."
+      }
+    ],
+    "mostlySelfEmployed": false,
+    "artOrDesign": false,
+    "unsure": "The code and the fit. The BLS list of job definitions splits this job into 25-2055 for kindergarten and 25-2056 for elementary school, but BLS publishes figures only for the two together, as 25-2052. It covers all special education, not only teachers of deaf students. It would show no pay range and no employers."
+  },
+  {
+    "id": "social-and-human-service-assistant",
+    "name": "Social and human service assistant",
+    "blsCode": "21-1093",
+    "blsName": "Social and Human Service Assistants",
+    "codeSource": "downloads/occupation.xlsx, sheet “Table 1.2”, row 249; https://www.bls.gov/ooh/community-and-social-service/social-and-human-service-assistants.htm",
+    "majors": [
+      {
+        "id": "american-sign-language-and-deaf-studies",
+        "need": "nice-to-have",
+        "why": "It’s a way to work with people day to day, including people with disabilities, without a graduate degree. Choosing it is my judgment."
+      }
+    ],
+    "mostlySelfEmployed": false,
+    "artOrDesign": false,
+    "unsure": "The fit. BLS lists a high school diploma as the typical start, so a degree is more than the job usually needs, and it doesn’t mention sign language."
+  },
+  {
+    "id": "foreign-language-professor",
+    "name": "Foreign language professor",
+    "blsCode": "25-1124",
+    "blsName": "Foreign Language and Literature Teachers, Postsecondary",
+    "codeSource": "downloads/occupation.xlsx, sheet “Table 1.2”, row 311; definition at https://www.bls.gov/soc/2018/major_groups.htm",
+    "majors": [
+      {
+        "id": "american-sign-language-and-deaf-studies",
+        "need": "nice-to-have",
+        "why": "BLS says this job includes people who teach American Sign Language at colleges. Choosing it is my judgment."
+      },
+      {
+        "id": "japanese",
+        "need": "nice-to-have",
+        "why": "BLS counts college teachers of languages other than English here. Choosing it is my judgment, because it isn’t in the BLS top ten."
+      },
+      {
+        "id": "spanish",
+        "need": "nice-to-have",
+        "why": "BLS counts college teachers of languages other than English here. Choosing it is my judgment, because it isn’t in the BLS top ten."
+      }
+    ],
+    "mostlySelfEmployed": false,
+    "artOrDesign": false,
+    "unsure": "The fit and the name. It usually needs a doctorate, and BLS expects few openings a year. BLS includes teachers of American Sign Language, which isn’t a foreign language in the U.S., so Richard may prefer “Language professor”."
+  },
+  {
+    "id": "librarian",
+    "name": "Librarian",
+    "blsCode": "25-4022",
+    "blsName": "Librarians and Media Collections Specialists",
+    "codeSource": "downloads/occupation.xlsx, sheet “Table 1.2”, row 347; job titles at https://www.onetonline.org/link/summary/25-4022.00",
+    "majors": [
+      {
+        "id": "english-literature",
+        "need": "nice-to-have",
+        "why": "One of the ten most common jobs for people with an English degree in the same BLS data. BLS lists a master’s as the typical start."
+      }
+    ],
+    "mostlySelfEmployed": false,
+    "artOrDesign": false,
+    "unsure": "The name. BLS also counts people who manage media collections here. The BLS page about librarians wouldn’t open, so I checked the job on O*NET."
+  },
+  {
+    "id": "archivist",
+    "name": "Archivist",
+    "blsCode": "25-4011",
+    "blsName": "Archivists",
+    "codeSource": "downloads/occupation.xlsx, sheet “Table 1.2”, row 344; https://www.bls.gov/ooh/education-training-and-library/curators-museum-technicians-and-conservators.htm",
+    "majors": [
+      {
+        "id": "history",
+        "need": "nice-to-have",
+        "why": "BLS names history as one of the master’s degrees archivists have, and the job is built on old letters and records. Choosing it is my judgment."
+      }
+    ],
+    "mostlySelfEmployed": false,
+    "artOrDesign": false,
+    "unsure": "The fit. BLS lists a master’s as the typical start and expects few openings a year. It’s close to Museum technician or conservator and to Historian, though BLS gives each its own code."
+  },
+  {
+    "id": "historian",
+    "name": "Historian",
+    "blsCode": "19-3093",
+    "blsName": "Historians",
+    "codeSource": "downloads/occupation.xlsx, sheet “Table 1.2”, row 211; https://www.bls.gov/ooh/life-physical-and-social-science/historians.htm",
+    "majors": [
+      {
+        "id": "history",
+        "need": "nice-to-have",
+        "why": "It’s the job the major is named for, and students will expect to see it. BLS lists a master’s as the typical start and counts few of these jobs."
+      }
+    ],
+    "mostlySelfEmployed": false,
+    "artOrDesign": false,
+    "unsure": "The fit. BLS counts only about 3,800 of these jobs, expects about 300 openings a year and lists a master’s as the typical start. I chose it because the major is named for it."
+  },
+  {
+    "id": "english-or-linguistics-professor",
+    "name": "English or linguistics professor",
+    "blsCode": "25-1123",
+    "blsName": "English Language and Literature Teachers, Postsecondary",
+    "codeSource": "downloads/occupation.xlsx, sheet “Table 1.2”, row 310; definition at https://www.bls.gov/soc/2018/major_groups.htm",
+    "majors": [
+      {
+        "id": "linguistics",
+        "need": "nice-to-have",
+        "why": "BLS puts college linguistics teachers in this job, so it’s the one closest to the subject itself. Choosing it is my judgment."
+      }
+    ],
+    "mostlySelfEmployed": false,
+    "artOrDesign": false,
+    "unsure": "The name and the fit. BLS includes linguistics in this job, but its name mentions only English, and most of the people in it may teach English. It usually needs a doctorate."
   },
   {
     "id": "registered-nurse",
@@ -1143,6 +1344,21 @@
         "id": "political-science",
         "need": "must-have",
         "why": "The most common job for people with a social science degree in the BLS field-of-degree data (2024), which includes political science. Leaving it out would hide a common path and how much school it takes."
+      },
+      {
+        "id": "english-literature",
+        "need": "nice-to-have",
+        "why": "The second most common job for people with an English degree in the same BLS data. It needs law school."
+      },
+      {
+        "id": "history",
+        "need": "must-have",
+        "why": "The most common job for people with a history degree in the BLS field-of-degree data (2024). Leaving it out would hide a common path and how much school it takes."
+      },
+      {
+        "id": "liberal-arts",
+        "need": "nice-to-have",
+        "why": "One of the ten most common jobs for people with a liberal arts degree in the same BLS data. It needs law school."
       }
     ],
     "mostlySelfEmployed": false,
@@ -1812,6 +2028,11 @@
         "id": "communication-sciences-and-disorders",
         "need": "must-have",
         "why": "One of the ten most common jobs for people with a healthcare degree in the BLS field-of-degree data (2024), and the job most closely tied to this major. The guide would mislead students without it."
+      },
+      {
+        "id": "linguistics",
+        "need": "nice-to-have",
+        "why": "It uses what linguistics teaches about sounds and how children learn to talk. It needs a master’s and a license. Choosing it is my judgment."
       }
     ],
     "mostlySelfEmployed": false,
@@ -2034,6 +2255,11 @@
         "id": "psychology",
         "need": "nice-to-have",
         "why": "It usually starts with a bachelor’s, and BLS has named psychology as useful coursework for it. Choosing it is my judgment, because it isn’t in the BLS top ten."
+      },
+      {
+        "id": "liberal-arts",
+        "need": "nice-to-have",
+        "why": "It usually starts with a bachelor’s and uses writing and working with people. Choosing it is my judgment, because it isn’t in the BLS top ten."
       }
     ],
     "mostlySelfEmployed": false,
@@ -2107,6 +2333,16 @@
         "id": "political-science",
         "need": "nice-to-have",
         "why": "BLS names social science as a typical degree for this job. The work includes speaking for an organization, which fits campaigns and public offices. Choosing it is my judgment."
+      },
+      {
+        "id": "creative-writing",
+        "need": "nice-to-have",
+        "why": "It’s a salaried job built on writing for an audience. BLS names communications, social science and business degrees for it, not English, so choosing it is my judgment."
+      },
+      {
+        "id": "liberal-arts",
+        "need": "nice-to-have",
+        "why": "It uses writing and knowing a little about many subjects, and it usually starts with a bachelor’s. Choosing it is my judgment, because it isn’t in the BLS top ten."
       }
     ],
     "mostlySelfEmployed": false,
@@ -2218,6 +2454,69 @@
         "id": "urban-and-regional-planning",
         "need": "must-have",
         "why": "It’s the job the major is named for. BLS says planners typically need a bachelor’s or master’s from an accredited planning program, and lists a master’s as the typical start. The guide would mislead students without it."
+      }
+    ],
+    "mostlySelfEmployed": false,
+    "artOrDesign": false
+  },
+  {
+    "id": "writer-or-author",
+    "name": "Writer or author",
+    "blsCode": "27-3043",
+    "blsName": "Writers and Authors",
+    "codeSource": "downloads/occupation.xlsx, sheet “Table 1.2”, row 397; definition at https://www.bls.gov/soc/2018/major_groups.htm",
+    "majors": [
+      {
+        "id": "creative-writing",
+        "need": "must-have",
+        "why": "It’s the job students picture when they choose this major, and one of the ten most common jobs for people with an English degree in the BLS field-of-degree data (2024), which includes writing degrees. The guide would mislead students without it."
+      },
+      {
+        "id": "english-literature",
+        "need": "nice-to-have",
+        "why": "One of the ten most common jobs for people with an English degree in the same BLS data, and BLS names English as a typical degree for it."
+      }
+    ],
+    "mostlySelfEmployed": true,
+    "artOrDesign": false
+  },
+  {
+    "id": "editor",
+    "name": "Editor",
+    "blsCode": "27-3041",
+    "blsName": "Editors",
+    "codeSource": "downloads/occupation.xlsx, sheet “Table 1.2”, row 395; https://www.bls.gov/ooh/media-and-communication/editors.htm",
+    "majors": [
+      {
+        "id": "creative-writing",
+        "need": "nice-to-have",
+        "why": "BLS names English as a typical degree for editors, and the major teaches students to improve drafts. Choosing it is my judgment, because it isn’t in the BLS top ten."
+      },
+      {
+        "id": "english-literature",
+        "need": "nice-to-have",
+        "why": "BLS names English as a typical degree for editors, and the job uses close reading every day. Choosing it is my judgment, because it isn’t in the BLS top ten."
+      }
+    ],
+    "mostlySelfEmployed": false,
+    "artOrDesign": false
+  },
+  {
+    "id": "technical-writer",
+    "name": "Technical writer",
+    "blsCode": "27-3042",
+    "blsName": "Technical Writers",
+    "codeSource": "downloads/occupation.xlsx, sheet “Table 1.2”, row 396; https://www.bls.gov/ooh/media-and-communication/technical-writers.htm",
+    "majors": [
+      {
+        "id": "creative-writing",
+        "need": "nice-to-have",
+        "why": "BLS names English as a typical degree for this job, and far fewer people in it work for themselves than in writer or author. Choosing it is my judgment."
+      },
+      {
+        "id": "linguistics",
+        "need": "nice-to-have",
+        "why": "It’s a job about making language clear, and it usually starts with a bachelor’s. BLS names English and communications degrees, not linguistics, so choosing it is my judgment."
       }
     ],
     "mostlySelfEmployed": false,

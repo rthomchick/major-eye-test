@@ -1,0 +1,206 @@
+{
+  "major": "american-sign-language-and-deaf-studies",
+  "date": "2026-12-31",
+  "jobs": [
+    {
+      "id": "interpreter-or-translator",
+      "need": "must-have",
+      "why": "BLS names American Sign Language as a degree some interpreters have, and lists “American Sign Language Interpreter” as an example of this job. The guide would mislead students without it."
+    },
+    {
+      "id": "elementary-special-education-teacher",
+      "need": "nice-to-have",
+      "why": "BLS counts teachers of students who are deaf or have hearing impairments in this kind of job. It needs a teaching license. Choosing it is my judgment."
+    },
+    {
+      "id": "social-and-human-service-assistant",
+      "need": "nice-to-have",
+      "why": "It’s a way to work with people day to day, including people with disabilities, without a graduate degree. Choosing it is my judgment."
+    },
+    {
+      "id": "foreign-language-professor",
+      "need": "nice-to-have",
+      "why": "BLS says this job includes people who teach American Sign Language at colleges. Choosing it is my judgment."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "field": "tagline",
+      "required": true,
+      "ask": "What do American Sign Language and Deaf Studies students learn that students of spoken languages don’t, such as using space, face and body to make meaning?"
+    },
+    {
+      "id": "q2",
+      "field": "whatItsLike.overview",
+      "required": true,
+      "ask": "What does a degree in American Sign Language or Deaf Studies cover, and how is time split between signing, Deaf culture and history, and interpreting?"
+    },
+    {
+      "id": "q3",
+      "field": "whatItsLike.firstYearCourses.courses",
+      "required": true,
+      "ask": "Which courses do students usually take in the first year, at a four-year college and at a community college, and is voice-free signing expected in class?"
+    },
+    {
+      "id": "q4",
+      "field": "whatItsLike.inCollege.tags",
+      "required": true,
+      "ask": "How much signing practice, video recording and time at Deaf community events do programs require?"
+    },
+    {
+      "id": "q5",
+      "field": "whatItsLike.atWork.tags",
+      "required": true,
+      "ask": "What do sign language interpreters, teachers of deaf students and human service assistants do in a normal week, and in which places?"
+    },
+    {
+      "id": "q6",
+      "field": "whatItsLike.sliders",
+      "required": true,
+      "ask": "How much of the major is live signing and group practice, compared with reading and writing about Deaf history and culture?"
+    },
+    {
+      "id": "q7",
+      "field": "whatItsLike.sliders",
+      "required": true,
+      "ask": "Which math and science courses, if any, do these programs require?"
+    },
+    {
+      "id": "q8",
+      "field": "whatItsLike.sliders",
+      "required": true,
+      "ask": "How physical and how tiring is interpreting, and how do interpreters share or limit long assignments?"
+    },
+    {
+      "id": "q9",
+      "field": "whatItsLike.sliders",
+      "required": true,
+      "ask": "How often do sign language interpreters work for themselves, by the hour, or on evenings and weekends?"
+    },
+    {
+      "id": "q10",
+      "field": "whatItsLike.sliders",
+      "required": true,
+      "ask": "Which jobs in this field need a certificate, license or graduate degree, and which are open with a bachelor’s alone?"
+    },
+    {
+      "id": "q11",
+      "field": "whoItFits.interestScores",
+      "required": true,
+      "ask": "Which daily tasks and interest ratings does O*NET list for interpreters, elementary special education teachers and social and human service assistants, and what do they show about each of the six interest types?"
+    },
+    {
+      "id": "q12",
+      "field": "whatItsLike.dayInTheLife",
+      "required": false,
+      "ask": "What does a day look like for a student with a signing class, a Deaf culture class and a community event?"
+    },
+    {
+      "id": "q13",
+      "field": "getReady.howYouGetIn",
+      "required": true,
+      "ask": "Can students declare this major freely, or do interpreting programs have a separate application or a signing test?"
+    },
+    {
+      "id": "q14",
+      "field": "getReady.whereToCheck",
+      "required": true,
+      "ask": "Where can a student check whether a program is in American Sign Language, Deaf Studies or interpreting, and whether the interpreting program is accredited?"
+    },
+    {
+      "id": "q15",
+      "field": "getReady.collegesLookFor.everyone",
+      "required": true,
+      "ask": "What do colleges look for in first-year applicants, and does American Sign Language count as a high school language requirement?"
+    },
+    {
+      "id": "q16",
+      "field": "getReady.collegesLookFor.transfer",
+      "required": false,
+      "ask": "Do transfer students take a signing placement test, and how does it affect how long the degree takes?"
+    },
+    {
+      "id": "q17",
+      "field": "getReady.whatToDo.communityCollege",
+      "required": true,
+      "ask": "Which American Sign Language and Deaf Studies courses can a student finish at a community college, and do four-year programs accept them?"
+    },
+    {
+      "id": "q18",
+      "field": "getReady.pathway.communityCollege",
+      "required": true,
+      "ask": "Is there a two-year interpreting or American Sign Language degree, does it transfer, and what should a student ask about signing level and credits?"
+    },
+    {
+      "id": "q19",
+      "field": "getReady.pathway.highSchool",
+      "required": true,
+      "ask": "Which high school classes and activities prepare students, such as American Sign Language, Deaf community events or volunteering, including for students whose school doesn’t teach it?"
+    },
+    {
+      "id": "q20",
+      "field": "careers.beforeFirstJob",
+      "required": true,
+      "ask": "What do official or association sources suggest students do before a first interpreting job, such as supervised hours, a mentor or a certification test?"
+    },
+    {
+      "id": "q21",
+      "field": "careers.jobs.line",
+      "required": false,
+      "ask": "Which certification do sign language interpreters need, does it require a bachelor’s degree, and which states also require a license?"
+    },
+    {
+      "id": "q22",
+      "field": "careers.jobs.line",
+      "required": false,
+      "ask": "How is working in schools, hospitals and courts different for sign language interpreters, and what extra credentials does each ask for?"
+    },
+    {
+      "id": "q23",
+      "field": "careers.jobs.line",
+      "required": false,
+      "ask": "What does it take to become a licensed teacher of deaf students, and can an American Sign Language or Deaf Studies degree count toward it?"
+    },
+    {
+      "id": "q24",
+      "field": "careers.jobs.line",
+      "required": false,
+      "ask": "Which human service jobs hire people who sign, and do they ask for a certain degree?"
+    },
+    {
+      "id": "q25",
+      "field": "careers.jobs.line",
+      "required": false,
+      "ask": "What do colleges ask of people who teach American Sign Language, including degree and certification?"
+    },
+    {
+      "id": "q26",
+      "field": "careers.whatAiChanges",
+      "required": true,
+      "ask": "Which parts of interpreters’, special education teachers’ and human service assistants’ work do BLS or other official sources say AI may change, and which parts still depend on a person, such as signing face to face?"
+    },
+    {
+      "id": "q27",
+      "field": "getReady.tips",
+      "required": true,
+      "ask": "What free ways are there to start learning American Sign Language, preferably from Deaf teachers or Deaf organizations?"
+    },
+    {
+      "id": "q28",
+      "field": "getReady.tips",
+      "required": true,
+      "ask": "What can a student do if their college or town has no Deaf community events or advanced signing classes?"
+    }
+  ],
+  "flags": [
+    "BLS counts sign language interpreters with every other interpreter and translator, so pay, growth and the AI rating cover spoken and written languages too. BLS rates the whole job “Very high” for AI, which may not fit live signing. The job’s line and “What AI changes” should say so.",
+    "None of the four BLS field-of-degree pages I opened (English, history, foreign language and liberal arts) mentions American Sign Language, so all of these choices rest on job descriptions and my judgment.",
+    "BLS publishes pay for elementary special education teachers only as part of a wider group, so that job would show no pay range and no employers, and the page would say so.",
+    "I left out rehabilitation counselor. It may fit, but BLS lists a master’s as the typical start.",
+    "Deaf, deaf and hard of hearing have different meanings, and many Deaf people don’t see being Deaf as a disability. The drafter should follow how Deaf organizations use these words, and the special education and human service jobs need careful wording.",
+    "The major covers two kinds of degree, American Sign Language and Deaf Studies. Question 14 asks how to tell them apart from interpreting programs.",
+    "If Richard turns down all three other jobs, the guide has fewer than two jobs and the plan has to be revised.",
+    "The official source list has the interpreters’ registry but no Deaf-led organization or interpreting accreditor. The researcher should look for both."
+  ]
+}

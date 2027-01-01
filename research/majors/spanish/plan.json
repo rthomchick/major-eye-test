@@ -1,0 +1,200 @@
+{
+  "major": "spanish",
+  "date": "2026-12-31",
+  "jobs": [
+    {
+      "id": "interpreter-or-translator",
+      "need": "must-have",
+      "why": "It’s the job that uses the language most directly. BLS names foreign language as a common degree for it, and O*NET lists Spanish interpreter and Spanish translator as job titles. The guide would mislead students without it."
+    },
+    {
+      "id": "high-school-teacher",
+      "need": "must-have",
+      "why": "One of the ten most common jobs for people with a foreign language degree in the BLS field-of-degree data (2024), and O*NET lists “Spanish Teacher” as a job title. The guide would mislead students without it."
+    },
+    {
+      "id": "community-health-worker",
+      "need": "nice-to-have",
+      "why": "BLS says speaking another language helps in this job, and that some of these workers serve Spanish-speaking communities. Choosing it is my judgment."
+    },
+    {
+      "id": "foreign-language-professor",
+      "need": "nice-to-have",
+      "why": "BLS counts college teachers of languages other than English here. Choosing it is my judgment, because it isn’t in the BLS top ten."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "field": "tagline",
+      "required": true,
+      "ask": "What do Spanish majors study beyond speaking the language, such as the literature, film and history of the many countries that speak it?"
+    },
+    {
+      "id": "q2",
+      "field": "whatItsLike.overview",
+      "required": true,
+      "ask": "What does a Spanish degree cover, and how is time split between language, literature, culture and linguistics?"
+    },
+    {
+      "id": "q3",
+      "field": "whatItsLike.firstYearCourses.courses",
+      "required": true,
+      "ask": "Which Spanish and general courses do students usually take in the first year, at a four-year college and at a community college?"
+    },
+    {
+      "id": "q4",
+      "field": "whatItsLike.inCollege.tags",
+      "required": true,
+      "ask": "How much speaking, reading and writing in Spanish do upper-level courses involve, and is study abroad required or expected?"
+    },
+    {
+      "id": "q5",
+      "field": "whatItsLike.atWork.tags",
+      "required": true,
+      "ask": "What do interpreters, Spanish teachers and community health workers do in a normal week?"
+    },
+    {
+      "id": "q6",
+      "field": "whatItsLike.sliders",
+      "required": true,
+      "ask": "How much of the major is conversation and group work, compared with reading and writing papers in Spanish?"
+    },
+    {
+      "id": "q7",
+      "field": "whatItsLike.sliders",
+      "required": true,
+      "ask": "Do programs have separate courses for students who grew up speaking Spanish at home?"
+    },
+    {
+      "id": "q8",
+      "field": "whatItsLike.sliders",
+      "required": true,
+      "ask": "Which math courses, if any, do Spanish programs require?"
+    },
+    {
+      "id": "q9",
+      "field": "whatItsLike.sliders",
+      "required": true,
+      "ask": "How often do interpreters and translators work for themselves, by the hour, or on evenings and weekends?"
+    },
+    {
+      "id": "q10",
+      "field": "whatItsLike.sliders",
+      "required": true,
+      "ask": "Which jobs in this field need a license, certificate or graduate degree, and which are open with a bachelor’s alone?"
+    },
+    {
+      "id": "q11",
+      "field": "whoItFits.interestScores",
+      "required": true,
+      "ask": "Which daily tasks and interest ratings does O*NET list for interpreters and translators, high school teachers, community health workers and language professors, and what do they show about each of the six interest types?"
+    },
+    {
+      "id": "q12",
+      "field": "whatItsLike.dayInTheLife",
+      "required": false,
+      "ask": "What does a day look like for a Spanish student with a conversation class, a literature class and a part-time job?"
+    },
+    {
+      "id": "q13",
+      "field": "getReady.howYouGetIn",
+      "required": true,
+      "ask": "Can students declare Spanish freely, and is there a placement test that decides where they start?"
+    },
+    {
+      "id": "q14",
+      "field": "getReady.whereToCheck",
+      "required": true,
+      "ask": "Where can a student check whether a college’s Spanish program offers courses for heritage speakers, teaching, or translation?"
+    },
+    {
+      "id": "q15",
+      "field": "getReady.collegesLookFor.everyone",
+      "required": true,
+      "ask": "What do colleges look for in first-year applicants in general, and how many years of a language do they expect?"
+    },
+    {
+      "id": "q16",
+      "field": "getReady.collegesLookFor.transfer",
+      "required": false,
+      "ask": "Do transfer students take a Spanish placement test, and how do earlier Spanish credits count?"
+    },
+    {
+      "id": "q17",
+      "field": "getReady.whatToDo.communityCollege",
+      "required": true,
+      "ask": "Which levels of Spanish can a student finish at a community college, and do four-year programs accept them?"
+    },
+    {
+      "id": "q18",
+      "field": "getReady.pathway.communityCollege",
+      "required": true,
+      "ask": "Is there a two-year Spanish transfer degree, and which courses should a student finish before moving?"
+    },
+    {
+      "id": "q19",
+      "field": "getReady.pathway.highSchool",
+      "required": true,
+      "ask": "Which high school classes and activities prepare students for Spanish, including advanced classes, volunteering and using Spanish at home?"
+    },
+    {
+      "id": "q20",
+      "field": "careers.beforeFirstJob",
+      "required": true,
+      "ask": "What do official sources suggest students do before a first job, such as study abroad, a language test, volunteering or a second major?"
+    },
+    {
+      "id": "q21",
+      "field": "careers.jobs.line",
+      "required": false,
+      "ask": "What certification do court and medical interpreters need, and which states require it?"
+    },
+    {
+      "id": "q22",
+      "field": "careers.jobs.line",
+      "required": false,
+      "ask": "What does a Spanish graduate need to teach in a public high school, including a license, a language test and student teaching?"
+    },
+    {
+      "id": "q23",
+      "field": "careers.jobs.line",
+      "required": false,
+      "ask": "What training do community health workers need, and how does speaking Spanish help someone get hired?"
+    },
+    {
+      "id": "q24",
+      "field": "careers.jobs.line",
+      "required": false,
+      "ask": "Which degree do colleges require to teach Spanish, and is it different at community colleges?"
+    },
+    {
+      "id": "q25",
+      "field": "careers.whatAiChanges",
+      "required": true,
+      "ask": "Which parts of interpreters’, language teachers’ and community health workers’ work do BLS or other official sources say AI may change, and which parts still depend on a person, such as earning someone’s trust in their own language?"
+    },
+    {
+      "id": "q26",
+      "field": "getReady.tips",
+      "required": true,
+      "ask": "What free ways can a student practice speaking Spanish outside class?"
+    },
+    {
+      "id": "q27",
+      "field": "getReady.tips",
+      "required": true,
+      "ask": "What can a student do if they can’t afford to study abroad or can’t leave work or family?"
+    }
+  ],
+  "flags": [
+    "BLS counts every language together for interpreters, teachers and professors. None of the figures is about Spanish alone, and each job’s line should say so.",
+    "BLS rates interpreter or translator “Very high” for AI. The guide should be open about it and say what still needs a person.",
+    "BLS lists a high school diploma as the typical start for community health workers, so a Spanish degree is more than that job usually needs. The guide should say so.",
+    "Many students who choose Spanish grew up speaking it. The guide should work for them and for beginners, and question 7 covers this.",
+    "The BLS field-of-degree data covers all foreign language degrees together, not Spanish alone.",
+    "Elementary school teacher is the most common job in that data. I left it out because it needs its own preparation and license, and Elementary Education has its own guide.",
+    "Marking two jobs must-have is my judgment. If Richard turns down either one, the plan has to be revised.",
+    "This guide and Japanese share three jobs. The jobs’ lines and question 1 need to show what’s different."
+  ]
+}

@@ -1,0 +1,205 @@
+{
+  "major": "linguistics",
+  "date": "2026-12-31",
+  "jobs": [
+    {
+      "id": "interpreter-or-translator",
+      "need": "nice-to-have",
+      "why": "O*NET lists “Linguist” as a job title here, and BLS names foreign language as a common degree for it. Many students will expect it, though it needs strong skill in a second language. Choosing it is my judgment."
+    },
+    {
+      "id": "speech-language-pathologist",
+      "need": "nice-to-have",
+      "why": "It uses what linguistics teaches about sounds and how children learn to talk. It needs a master’s and a license. Choosing it is my judgment."
+    },
+    {
+      "id": "technical-writer",
+      "need": "nice-to-have",
+      "why": "It’s a job about making language clear, and it usually starts with a bachelor’s. BLS names English and communications degrees, not linguistics, so choosing it is my judgment."
+    },
+    {
+      "id": "english-or-linguistics-professor",
+      "need": "nice-to-have",
+      "why": "BLS puts college linguistics teachers in this job, so it’s the one closest to the subject itself. Choosing it is my judgment."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "field": "tagline",
+      "required": true,
+      "ask": "What does linguistics study that a language major doesn’t, such as the sounds, grammar and meaning that all languages share?"
+    },
+    {
+      "id": "q2",
+      "field": "whatItsLike.overview",
+      "required": true,
+      "ask": "What does a linguistics degree cover, such as sounds, word and sentence structure, meaning and how children learn language, and how is class time usually spent?"
+    },
+    {
+      "id": "q3",
+      "field": "whatItsLike.firstYearCourses.courses",
+      "required": true,
+      "ask": "Which linguistics and general courses do students usually take in the first year, at a four-year college and at a community college?"
+    },
+    {
+      "id": "q4",
+      "field": "whatItsLike.inCollege.tags",
+      "required": true,
+      "ask": "How much of the coursework is problem sets, recording speakers, lab work and papers, and is a thesis required?"
+    },
+    {
+      "id": "q5",
+      "field": "whatItsLike.atWork.tags",
+      "required": true,
+      "ask": "What do interpreters, speech-language pathologists, technical writers and linguistics professors do in a normal week?"
+    },
+    {
+      "id": "q6",
+      "field": "whatItsLike.sliders",
+      "required": true,
+      "ask": "How much of the major is solving problems with data from languages, compared with reading and writing papers?"
+    },
+    {
+      "id": "q7",
+      "field": "whatItsLike.sliders",
+      "required": true,
+      "ask": "Do linguistics majors have to study a second language, and for how long?"
+    },
+    {
+      "id": "q8",
+      "field": "whatItsLike.sliders",
+      "required": true,
+      "ask": "Which math, statistics, logic or coding courses do linguistics programs require or suggest?"
+    },
+    {
+      "id": "q9",
+      "field": "whatItsLike.sliders",
+      "required": true,
+      "ask": "How much fieldwork or work with speakers do students do, and where?"
+    },
+    {
+      "id": "q10",
+      "field": "whatItsLike.sliders",
+      "required": true,
+      "ask": "How common is graduate school after a linguistics degree, and which jobs are open with a bachelor’s alone?"
+    },
+    {
+      "id": "q11",
+      "field": "whoItFits.interestScores",
+      "required": true,
+      "ask": "Which daily tasks and interest ratings does O*NET list for interpreters and translators, speech-language pathologists, technical writers and English and linguistics professors, and what do they show about each of the six interest types?"
+    },
+    {
+      "id": "q12",
+      "field": "whatItsLike.dayInTheLife",
+      "required": false,
+      "ask": "What does a day look like for a linguistics student with a problem set, a language class and a recording session?"
+    },
+    {
+      "id": "q13",
+      "field": "getReady.howYouGetIn",
+      "required": true,
+      "ask": "Can students usually declare linguistics without a separate application, and do many students find it only after they start college?"
+    },
+    {
+      "id": "q14",
+      "field": "getReady.whereToCheck",
+      "required": true,
+      "ask": "Where can a student check whether a college offers linguistics as its own major or inside English, anthropology or a language department?"
+    },
+    {
+      "id": "q15",
+      "field": "getReady.collegesLookFor.everyone",
+      "required": true,
+      "ask": "What do colleges look for in first-year applicants in general, since linguistics usually has no separate admission?"
+    },
+    {
+      "id": "q16",
+      "field": "getReady.collegesLookFor.transfer",
+      "required": false,
+      "ask": "Which language, math and general courses do colleges look for in students who transfer into linguistics?"
+    },
+    {
+      "id": "q17",
+      "field": "getReady.whatToDo.communityCollege",
+      "required": true,
+      "ask": "Which courses at a community college can count toward a linguistics major, if the college has no linguistics department?"
+    },
+    {
+      "id": "q18",
+      "field": "getReady.pathway.communityCollege",
+      "required": true,
+      "ask": "What should a community college student finish before transfer, such as a language, statistics and any introduction to linguistics?"
+    },
+    {
+      "id": "q19",
+      "field": "getReady.pathway.highSchool",
+      "required": true,
+      "ask": "Which high school classes and activities prepare students for linguistics, such as a language, computer science or a linguistics contest, and which are open to everyone?"
+    },
+    {
+      "id": "q20",
+      "field": "careers.beforeFirstJob",
+      "required": true,
+      "ask": "What does the Linguistic Society of America or another official source suggest linguistics majors do to get a first job, such as coding, a second language or research?"
+    },
+    {
+      "id": "q21",
+      "field": "careers.jobs.line",
+      "required": false,
+      "ask": "What does a linguistics graduate still need to become an interpreter or translator, such as fluency or a test?"
+    },
+    {
+      "id": "q22",
+      "field": "careers.jobs.line",
+      "required": false,
+      "ask": "Which extra courses does a linguistics graduate need before a master’s program in speech-language pathology?"
+    },
+    {
+      "id": "q23",
+      "field": "careers.jobs.line",
+      "required": false,
+      "ask": "What do linguistics graduates do at technology companies, and do those jobs need coding or a graduate degree?"
+    },
+    {
+      "id": "q24",
+      "field": "careers.jobs.line",
+      "required": false,
+      "ask": "Which samples or technical knowledge does a linguistics graduate need to start as a technical writer?"
+    },
+    {
+      "id": "q25",
+      "field": "careers.jobs.line",
+      "required": false,
+      "ask": "How long does it take to become a linguistics professor, and how hard are those jobs to get?"
+    },
+    {
+      "id": "q26",
+      "field": "careers.whatAiChanges",
+      "required": true,
+      "ask": "Which parts of interpreters’, speech-language pathologists’, technical writers’ and professors’ work do BLS or other official sources say AI may change, and which parts still depend on a person, such as helping a person learn to speak?"
+    },
+    {
+      "id": "q27",
+      "field": "getReady.tips",
+      "required": true,
+      "ask": "What free puzzles, courses or videos let a student try linguistics if their school doesn’t teach it?"
+    },
+    {
+      "id": "q28",
+      "field": "getReady.tips",
+      "required": true,
+      "ask": "What can a community college student do if their college has no linguistics courses?"
+    }
+  ],
+  "flags": [
+    "BLS has no separate job for linguists. It names them only as an example in a catch-all group of social scientists, whose figures would cover many unrelated jobs, so I didn’t propose it.",
+    "No single job would mislead students by being missing, so all four are nice-to-have. The guide still needs at least two of them.",
+    "Interpreter or translator could suggest that linguists are people who speak many languages. That job’s line has to clear this up.",
+    "Speech-language pathologist and professor both need graduate school. If Richard turns down both Interpreter or translator and Technical writer, every path would need more school, and the plan has to be revised.",
+    "Language technology is a path students may ask about. I left out Software developer and Data scientist because I have no source showing that linguistics graduates commonly go into them. Question 23 covers it, and both jobs are already proposed for other majors if Richard wants one added.",
+    "The BLS field-of-degree data puts linguistics with foreign languages. Linguistics and comparative literature degrees are 19% of that group.",
+    "Elementary and high school teachers are common in that data. I left them out because linguistics is rarely its own school subject. That’s my judgment."
+  ]
+}

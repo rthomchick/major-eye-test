@@ -1,0 +1,200 @@
+{
+  "major": "creative-writing",
+  "date": "2026-12-31",
+  "jobs": [
+    {
+      "id": "writer-or-author",
+      "need": "must-have",
+      "why": "It’s the job students picture when they choose this major, and one of the ten most common jobs for people with an English degree in the BLS field-of-degree data (2024), which includes writing degrees. The guide would mislead students without it."
+    },
+    {
+      "id": "editor",
+      "need": "nice-to-have",
+      "why": "BLS names English as a typical degree for editors, and the major teaches students to improve drafts. Choosing it is my judgment, because it isn’t in the BLS top ten."
+    },
+    {
+      "id": "technical-writer",
+      "need": "nice-to-have",
+      "why": "BLS names English as a typical degree for this job, and far fewer people in it work for themselves than in writer or author. Choosing it is my judgment."
+    },
+    {
+      "id": "public-relations-specialist",
+      "need": "nice-to-have",
+      "why": "It’s a salaried job built on writing for an audience. BLS names communications, social science and business degrees for it, not English, so choosing it is my judgment."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "field": "tagline",
+      "required": true,
+      "ask": "What do creative writing students do that English literature and journalism students do less of, such as writing and revising their own stories and poems?"
+    },
+    {
+      "id": "q2",
+      "field": "whatItsLike.overview",
+      "required": true,
+      "ask": "What does a creative writing degree cover, such as fiction, poetry, nonfiction and scripts, and how does a workshop class run?"
+    },
+    {
+      "id": "q3",
+      "field": "whatItsLike.firstYearCourses.courses",
+      "required": true,
+      "ask": "Which writing, literature and general courses do creative writing students usually take in the first year, at a four-year college and at a community college?"
+    },
+    {
+      "id": "q4",
+      "field": "whatItsLike.inCollege.tags",
+      "required": true,
+      "ask": "How much writing, reading and feedback does each term involve, and is a final manuscript or portfolio required?"
+    },
+    {
+      "id": "q5",
+      "field": "whatItsLike.atWork.tags",
+      "required": true,
+      "ask": "What do writers, editors, technical writers and public relations specialists do in a normal week?"
+    },
+    {
+      "id": "q6",
+      "field": "whatItsLike.sliders",
+      "required": true,
+      "ask": "How much of the major is writing alone, compared with group workshops and discussion?"
+    },
+    {
+      "id": "q7",
+      "field": "whatItsLike.sliders",
+      "required": true,
+      "ask": "How many literature courses do creative writing programs require beside the writing courses?"
+    },
+    {
+      "id": "q8",
+      "field": "whatItsLike.sliders",
+      "required": true,
+      "ask": "Which math courses, if any, do creative writing programs require?"
+    },
+    {
+      "id": "q9",
+      "field": "whatItsLike.sliders",
+      "required": true,
+      "ask": "How common is it for writers to work for themselves or combine writing with another job?"
+    },
+    {
+      "id": "q10",
+      "field": "whatItsLike.sliders",
+      "required": true,
+      "ask": "Is a graduate degree in writing needed for any of these jobs, or only for teaching at a college?"
+    },
+    {
+      "id": "q11",
+      "field": "whoItFits.interestScores",
+      "required": true,
+      "ask": "Which daily tasks and interest ratings does O*NET list for writers, editors, technical writers and public relations specialists, and what do they show about each of the six interest types?"
+    },
+    {
+      "id": "q12",
+      "field": "whatItsLike.dayInTheLife",
+      "required": false,
+      "ask": "What does a day look like for a creative writing student with a workshop, reading, writing time and a part-time job?"
+    },
+    {
+      "id": "q13",
+      "field": "getReady.howYouGetIn",
+      "required": true,
+      "ask": "Can students declare creative writing freely, or do some programs ask for a writing sample or a separate application?"
+    },
+    {
+      "id": "q14",
+      "field": "getReady.whereToCheck",
+      "required": true,
+      "ask": "Where can a student check whether creative writing is its own major or a track inside English, and whether it needs a portfolio?"
+    },
+    {
+      "id": "q15",
+      "field": "getReady.collegesLookFor.everyone",
+      "required": true,
+      "ask": "What do colleges look for in creative writing applicants, and how much does a writing sample count where one is asked for?"
+    },
+    {
+      "id": "q16",
+      "field": "getReady.collegesLookFor.transfer",
+      "required": false,
+      "ask": "Do transfer students have to send a writing sample, and do workshop credits from another college count?"
+    },
+    {
+      "id": "q17",
+      "field": "getReady.whatToDo.communityCollege",
+      "required": true,
+      "ask": "Which creative writing, literature and general courses can a student finish at a community college?"
+    },
+    {
+      "id": "q18",
+      "field": "getReady.pathway.communityCollege",
+      "required": true,
+      "ask": "Is there a two-year English or creative writing degree that transfers, and how can a student build a portfolio before transfer?"
+    },
+    {
+      "id": "q19",
+      "field": "getReady.pathway.highSchool",
+      "required": true,
+      "ask": "Which high school classes and activities prepare students for creative writing, such as a literary magazine, contests or a writing club?"
+    },
+    {
+      "id": "q20",
+      "field": "careers.beforeFirstJob",
+      "required": true,
+      "ask": "What do official or association sources suggest writing students do before a first job, such as internships, published work or a portfolio of samples?"
+    },
+    {
+      "id": "q21",
+      "field": "careers.jobs.line",
+      "required": false,
+      "ask": "How do writers usually earn a living, and how common is a full-time salaried writing job?"
+    },
+    {
+      "id": "q22",
+      "field": "careers.jobs.line",
+      "required": false,
+      "ask": "What do first jobs in book, magazine or online publishing ask for, and where are they?"
+    },
+    {
+      "id": "q23",
+      "field": "careers.jobs.line",
+      "required": false,
+      "ask": "What extra knowledge, such as software or science, do employers want from technical writers?"
+    },
+    {
+      "id": "q24",
+      "field": "careers.jobs.line",
+      "required": false,
+      "ask": "Which writing samples or internships help a creative writing graduate get a first public relations job?"
+    },
+    {
+      "id": "q25",
+      "field": "careers.whatAiChanges",
+      "required": true,
+      "ask": "Which parts of writers’, editors’, technical writers’ and public relations specialists’ work do BLS or other official sources say AI may change, and which parts still depend on a person, such as choosing what to say and checking that it’s true?"
+    },
+    {
+      "id": "q26",
+      "field": "getReady.tips",
+      "required": true,
+      "ask": "What free ways can a student get feedback on their writing if their school has no creative writing class or club?"
+    },
+    {
+      "id": "q27",
+      "field": "getReady.tips",
+      "required": true,
+      "ask": "What can a community college student do if their college offers only one creative writing course?"
+    }
+  ],
+  "flags": [
+    "BLS rates all four of these jobs “Very high” for AI. It expects writers and editors to shrink slightly and technical writers and public relations specialists to grow slightly. The guide should be open about it.",
+    "Most writers and authors work for themselves, and BLS pay covers employees only. The guide should say early that few people live on novels or poems alone, if a source supports it.",
+    "Writer or author includes advertising copywriters and scriptwriters in the BLS definition, so its figures aren’t only about books.",
+    "The BLS field-of-degree data covers all English degrees together. Writing and rhetoric degrees are 9% of them.",
+    "Elementary school teacher is the most common job in that data. I left it out because it needs its own preparation and license, and Elementary Education has its own guide.",
+    "If Richard turns down all three other jobs, the guide has fewer than two jobs and the plan has to be revised.",
+    "This guide and English Literature share Writer or author and Editor. Questions 1 and 7 need to show what’s different.",
+    "The official source list has no creative writing association. The researcher should look for one."
+  ]
+}

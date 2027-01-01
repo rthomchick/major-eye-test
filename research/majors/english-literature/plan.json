@@ -1,0 +1,210 @@
+{
+  "major": "english-literature",
+  "date": "2026-12-31",
+  "jobs": [
+    {
+      "id": "high-school-teacher",
+      "need": "must-have",
+      "why": "One of the ten most common jobs for people with an English degree in the BLS field-of-degree data (2024), and BLS lists “High School English Teacher” as an example of it. The guide would mislead students without it."
+    },
+    {
+      "id": "editor",
+      "need": "nice-to-have",
+      "why": "BLS names English as a typical degree for editors, and the job uses close reading every day. Choosing it is my judgment, because it isn’t in the BLS top ten."
+    },
+    {
+      "id": "writer-or-author",
+      "need": "nice-to-have",
+      "why": "One of the ten most common jobs for people with an English degree in the same BLS data, and BLS names English as a typical degree for it."
+    },
+    {
+      "id": "lawyer",
+      "need": "nice-to-have",
+      "why": "The second most common job for people with an English degree in the same BLS data. It needs law school."
+    },
+    {
+      "id": "librarian",
+      "need": "nice-to-have",
+      "why": "One of the ten most common jobs for people with an English degree in the same BLS data. BLS lists a master’s as the typical start."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "field": "tagline",
+      "required": true,
+      "ask": "What do English literature students practice that creative writing and history students do less of, such as reading a text closely and arguing what it means?"
+    },
+    {
+      "id": "q2",
+      "field": "whatItsLike.overview",
+      "required": true,
+      "ask": "What does an English literature degree cover, such as periods, authors and ways of reading, and how is class time usually spent?"
+    },
+    {
+      "id": "q3",
+      "field": "whatItsLike.firstYearCourses.courses",
+      "required": true,
+      "ask": "Which literature, writing and general courses do English majors usually take in the first year, at a four-year college and at a community college?"
+    },
+    {
+      "id": "q4",
+      "field": "whatItsLike.inCollege.tags",
+      "required": true,
+      "ask": "How many books and papers does a typical literature course involve, and is a thesis or final project required?"
+    },
+    {
+      "id": "q5",
+      "field": "whatItsLike.atWork.tags",
+      "required": true,
+      "ask": "What do high school English teachers, editors, writers, lawyers and librarians do in a normal week?"
+    },
+    {
+      "id": "q6",
+      "field": "whatItsLike.sliders",
+      "required": true,
+      "ask": "How much of the major is reading and writing alone, compared with class discussion?"
+    },
+    {
+      "id": "q7",
+      "field": "whatItsLike.sliders",
+      "required": true,
+      "ask": "Do English majors have to study a second language, older forms of English or literary theory?"
+    },
+    {
+      "id": "q8",
+      "field": "whatItsLike.sliders",
+      "required": true,
+      "ask": "Which math courses, if any, do English programs require?"
+    },
+    {
+      "id": "q9",
+      "field": "whatItsLike.sliders",
+      "required": true,
+      "ask": "How is work graded, and how much of it has no single right answer?"
+    },
+    {
+      "id": "q10",
+      "field": "whatItsLike.sliders",
+      "required": true,
+      "ask": "How common is graduate or law school after an English degree, and which jobs are open with a bachelor’s alone?"
+    },
+    {
+      "id": "q11",
+      "field": "whoItFits.interestScores",
+      "required": true,
+      "ask": "Which daily tasks and interest ratings does O*NET list for high school teachers, editors, writers, lawyers and librarians, and what do they show about each of the six interest types?"
+    },
+    {
+      "id": "q12",
+      "field": "whatItsLike.dayInTheLife",
+      "required": false,
+      "ask": "What does a day look like for an English student with a discussion class, a long reading and a paper due?"
+    },
+    {
+      "id": "q13",
+      "field": "getReady.howYouGetIn",
+      "required": true,
+      "ask": "Can students usually declare English without a separate application, and when do they have to choose it?"
+    },
+    {
+      "id": "q14",
+      "field": "getReady.whereToCheck",
+      "required": true,
+      "ask": "Where can a student check whether a college offers literature as its own major or as a track inside English, and whether it prepares students to teach?"
+    },
+    {
+      "id": "q15",
+      "field": "getReady.collegesLookFor.everyone",
+      "required": true,
+      "ask": "What do colleges look for in first-year applicants in general, since English usually has no separate admission?"
+    },
+    {
+      "id": "q16",
+      "field": "getReady.collegesLookFor.transfer",
+      "required": false,
+      "ask": "Which writing and literature courses do colleges look for in transfer students?"
+    },
+    {
+      "id": "q17",
+      "field": "getReady.whatToDo.communityCollege",
+      "required": true,
+      "ask": "Which composition and literature courses at a community college usually count toward an English major after transfer?"
+    },
+    {
+      "id": "q18",
+      "field": "getReady.pathway.communityCollege",
+      "required": true,
+      "ask": "Is there a two-year English transfer degree, and which courses should a student finish before moving?"
+    },
+    {
+      "id": "q19",
+      "field": "getReady.pathway.highSchool",
+      "required": true,
+      "ask": "Which high school classes and activities prepare students for English, such as literature, a language, the school paper or debate, and which are open to everyone?"
+    },
+    {
+      "id": "q20",
+      "field": "careers.beforeFirstJob",
+      "required": true,
+      "ask": "What do official or association sources suggest English majors do to get a first job, such as internships, a minor or a portfolio of writing?"
+    },
+    {
+      "id": "q21",
+      "field": "careers.jobs.line",
+      "required": false,
+      "ask": "What does an English graduate need to teach high school English in a public school, including a license and student teaching?"
+    },
+    {
+      "id": "q22",
+      "field": "careers.jobs.line",
+      "required": false,
+      "ask": "What do first jobs in publishing ask for, and do editors usually start as assistants?"
+    },
+    {
+      "id": "q23",
+      "field": "careers.jobs.line",
+      "required": false,
+      "ask": "What kinds of salaried writing jobs do English graduates get, and what do employers want to see?"
+    },
+    {
+      "id": "q24",
+      "field": "careers.jobs.line",
+      "required": false,
+      "ask": "Do law schools prefer any major, and what do law school sources say about English as preparation?"
+    },
+    {
+      "id": "q25",
+      "field": "careers.jobs.line",
+      "required": false,
+      "ask": "Which degree do librarians need, does it have to be accredited, and do school librarians also need a teaching license?"
+    },
+    {
+      "id": "q26",
+      "field": "careers.whatAiChanges",
+      "required": true,
+      "ask": "Which parts of teachers’, editors’, writers’, lawyers’ and librarians’ work do BLS or other official sources say AI may change, and which parts still depend on a person, such as leading a class or judging what a text means?"
+    },
+    {
+      "id": "q27",
+      "field": "getReady.tips",
+      "required": true,
+      "ask": "What free books, audiobooks and reading groups can a student use if their school offers few literature classes?"
+    },
+    {
+      "id": "q28",
+      "field": "getReady.tips",
+      "required": true,
+      "ask": "What can a student do if long reading is hard for them, or if English isn’t their first language?"
+    }
+  ],
+  "flags": [
+    "Elementary school teacher is the most common job in the BLS field-of-degree data for English degrees. I left it out because it needs its own preparation and license, and Elementary Education has its own guide.",
+    "Lawyer and librarian usually need graduate school, and high school teachers in public schools need a license. The guide should say which jobs are open with a bachelor’s alone.",
+    "BLS has no separate job for high school English teachers. The figures cover teachers of every subject.",
+    "BLS expects editors and writers to shrink slightly, and rates editor, writer, lawyer and librarian “Very high” for AI.",
+    "I left out English professor to keep to five jobs. It usually needs a doctorate, and it isn’t in the BLS top ten.",
+    "The BLS librarians page wouldn’t open for me, so its degree comes from the BLS file. If it won’t open for the researcher either, question 25 needs another official source.",
+    "The BLS field-of-degree data covers all English degrees together. English language and literature degrees are 91% of them."
+  ]
+}
