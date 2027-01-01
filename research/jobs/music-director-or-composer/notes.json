@@ -1,0 +1,42 @@
+[
+  {
+    "about": "pay: still open",
+    "note": "The checker found this, and the drafter can’t fix it in the job file. BLS pay for this job leaves out people who work for themselves, about a quarter of the people in it. With mostlySelfEmployed set to no, the page no longer says so. The note on every guide also says pay “covers everyone in each job” (payNote in data/pages/major.json), which isn’t true here. Richard needs to choose a fix outside this file: reword that shared note to say that pay covers employees only, or show the employees-only line for jobs where self-employment is common, not only where it’s “mostly”. His answer on mostlySelfEmployed can stay no either way."
+  },
+  {
+    "about": "mostlySelfEmployed",
+    "note": "Richard changed this from yes to no on January 1, 2027, because BLS shows that about 25% of people in this job work for themselves (24.7% in 2025, in downloads/matrix.xlsx and downloads/occupation.xlsx). The approved entry in research/new-jobs.json now says no too. So the page no longer adds “Pay covers employees only, not people who work for themselves.” for this job. docs/spec.md asks for that line where self-employment is common, and names music as an example. This setting is the only thing that shows it."
+  },
+  {
+    "about": "passages to compare",
+    "note": "The researcher couldn’t see the BLS passages in the page’s own text, because bls.gov blocked a direct download. Before signing, compare description a to e, howToStart a and b, and license a with https://www.bls.gov/ooh/entertainment-and-sports/music-directors-and-composers.htm. Compare license b with https://www.bls.gov/ooh/education-training-and-library/high-school-teachers.htm. Take extra care with description d. It was read as two halves of one sentence and joined."
+  },
+  {
+    "about": "license",
+    "note": "No source says that composers, or music directors outside public schools, don’t need a license. So the text doesn’t say “not required” or “usually not needed”. It gives only what BLS says, which is about public schools, and keeps its “may” (fact f26)."
+  },
+  {
+    "about": "license",
+    "note": "“Its rules” means the rules for a public school teaching license. The source is the BLS page for high school teachers (fact f28), because the page for this job doesn’t mention states."
+  },
+  {
+    "about": "howToStart",
+    "note": "The amount of experience is left out, because figures can’t be typed. The BLS page’s quick facts give “Less than 5 years” (fact f21)."
+  },
+  {
+    "about": "howToStart",
+    "note": "BLS and O*NET differ on education. BLS says at least a bachelor’s degree is typical, although it varies (fact f19), and that some workers may not need formal education (fact f20). In O*NET’s survey about what a new hire needs, a master’s was the most common answer: 28% said master’s, 24% bachelor’s and 21% doctoral (fact f25). The text follows BLS."
+  },
+  {
+    "about": "howToStart",
+    "note": "The checker asked for the line that some workers may not need a degree (fact f20), so it replaced the one about a master’s. BLS says “formal education”, and the text says “a degree” because the line follows the starting degree. Left out for space: employers may prefer a master’s for some of these jobs (fact f23), some people may benefit from a graduate degree (the rest of fact f20), writing popular music has no set education requirement (fact f24), and directors may play or sing in a group before they lead one (fact f22)."
+  },
+  {
+    "about": "description",
+    "note": "“Directors” is short for music directors, to fit the 120-character limit. The job’s name shows above it. The text keeps directors and composers apart, because BLS describes them as different work and not everyone does both."
+  },
+  {
+    "about": "description",
+    "note": "BLS says that performances are often on weekends too (fact f13). There was no room for weekends. Other hard parts left out for space: long days before a performance (fact f15), music groups that have trouble getting money (fact f16), and school music programs that may be cut (fact f17). Fact f17 fits Music Education’s own line about this job."
+  }
+]

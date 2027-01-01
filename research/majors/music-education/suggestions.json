@@ -1,0 +1,39 @@
+{
+  "photo": {
+    "page": "https://unsplash.com/photos/group-of-person-playing-violin-4TNd3hsW3PM",
+    "id": "4TNd3hsW3PM",
+    "photographer": "Samuel Sianipar",
+    "profile": "https://unsplash.com/@samthewam24",
+    "cropCenter": {
+      "x": 50,
+      "y": 50
+    },
+    "why": "Richard already chose it in docs/spec.md. It shows string players in an orchestra from behind, with no close faces. It’s landscape, 3:2, and a free photo on Unsplash, not Unsplash+."
+  },
+  "quotes": [
+    {
+      "words": "a great teacher is one who can light a spark in you",
+      "name": "Leonard Bernstein",
+      "whoTheyAre": "Conductor and composer",
+      "said": "1963",
+      "setup": "From his 1963 TV concert honoring his own music teachers",
+      "link": "https://leonardbernstein.com/lectures/television-scripts/young-peoples-concerts/tribute-to-teachers",
+      "passage": "You see, teaching is not just a dry business of scales and exercises; a great teacher is one who can light a spark in you, the spark that sets you on fire with enthusiasm for music, or for whatever you are studying.",
+      "why": "It’s about music teachers, and it was said to young people. The words are part of a longer sentence, so they start with a small letter. The script page gives the broadcast date, November 29, 1963."
+    }
+  ],
+  "videos": [
+    {
+      "link": "https://www.youtube.com/watch?v=GjMu2S_qGhE",
+      "title": "Become a Music Teacher with the University of Northern Iowa’s Music Education Major",
+      "madeBy": "University of Northern Iowa",
+      "why": "About a minute and a half, on a choral music education student. English captions are listed. Not watched."
+    },
+    {
+      "link": "https://www.youtube.com/watch?v=m1_PoNcvHOc",
+      "title": "From Student to Teacher: A Kean University Music Education Journey",
+      "madeBy": "Kean University",
+      "why": "About two minutes, from 2026, on a student getting ready to teach. English captions are listed. Not watched."
+    }
+  ]
+}

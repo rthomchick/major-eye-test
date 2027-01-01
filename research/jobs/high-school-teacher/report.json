@@ -1,0 +1,178 @@
+{
+  "id": "high-school-teacher",
+  "version": "e7ae7d6b38d4",
+  "rounds": [
+    {
+      "round": 1,
+      "date": "2027-01-01",
+      "results": [
+        {
+          "where": "description a",
+          "claim": "Teaches a subject",
+          "source": "bls-high-school-teachers",
+          "result": "supported",
+          "why": "The page-reading tool quoted the BLS duty exactly as saved: 'Plan lessons and instruct their students in the subject they teach'.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "description b",
+          "claim": "Grades work",
+          "source": "bls-high-school-teachers",
+          "result": "supported",
+          "why": "The page-reading tool quoted the BLS duty exactly as saved: 'Grade students’ assignments and exams'.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "description c",
+          "claim": "Keeps order",
+          "source": "onet-secondary-school-teachers",
+          "result": "supported",
+          "why": "Read in the page's own text, and the passage matches word for word. The page is for 25-2031.00, this job's code, and says 'Updated 2026'.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "description d",
+          "claim": "Often plans and grades on evenings and weekends.",
+          "source": "bls-high-school-teachers",
+          "result": "supported",
+          "why": "The page-reading tool quoted the BLS sentence exactly as saved. BLS says 'often' too, and the sentences around it add no limit.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "description e",
+          "claim": "It can be stressful.",
+          "source": "bls-high-school-teachers",
+          "result": "supported",
+          "why": "The page-reading tool quoted the BLS sentence exactly as saved. 'Can be' matches 'may be'. The sentence before it says that watching students learn may be rewarding, which doesn't change this claim.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "howToStart a",
+          "claim": "A bachelor’s without education courses can work.",
+          "source": "bls-high-school-teachers",
+          "result": "source-problem",
+          "why": "The saved passage is quoted correctly, but the evidence leaves out what BLS says right after it. Some alternative programs 'allow candidates to begin teaching immediately with supervision', but 'Other programs require students to take classes in education before they can teach.' So some of these graduates still need education classes first. BLS's Education section also says 'Many states require high school teachers to have majored in a content area, such as mathematics or science.' That isn't in the evidence either, and it matters to a student choosing a major. Save these as facts.",
+          "sendTo": "researcher"
+        },
+        {
+          "where": "howToStart a",
+          "claim": "A bachelor’s without education courses can work.",
+          "source": "bls-high-school-teachers",
+          "result": "writing-problem",
+          "why": "BLS says that these graduates can use 'an alternative route to certification or licensure'. The sentence drops the route, so a student can read it as saying that the degree alone is enough. It isn't in public schools, where every state requires a license, and some of the programs require education classes before teaching. Say that every state has another route to a license for people with a bachelor's degree but no education courses.",
+          "sendTo": "drafter"
+        },
+        {
+          "where": "howToStart b",
+          "claim": "Some states later require a master’s.",
+          "source": "bls-high-school-teachers",
+          "result": "supported",
+          "why": "The page-reading tool gave the sentence in two halves, and both match the saved passage. 'Later' fits 'after earning their teaching certification and obtaining a job'. BLS says it again in its licensing section.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "license a",
+          "claim": "Required in public schools",
+          "source": "bls-high-school-teachers",
+          "result": "supported",
+          "why": "The page-reading tool gave the sentence as saved. BLS says 'All states require' it, and limits it to public schools, as the text does.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "license b",
+          "claim": "But not always in private ones",
+          "source": "bls-high-school-teachers",
+          "result": "source-problem",
+          "why": "This is the wrong passage. 'Teachers in private schools do not need to meet state requirements' is in BLS's Education section, right after the lines about degrees, so it isn't clearly about licenses. The licensing section has a sentence that answers this directly, and the evidence leaves it out: 'Those who teach in private schools typically are not required to be licensed.' It comes right after the passage saved for license a. Save it as a fact, and correct what f25 covers.",
+          "sendTo": "researcher"
+        },
+        {
+          "where": "license b",
+          "claim": "But not always in private ones",
+          "source": "bls-high-school-teachers",
+          "result": "writing-problem",
+          "why": "'Not always' suggests that most private schools require a license. BLS says the opposite: private school teachers 'typically are not required to be licensed'. Once that sentence is in the evidence, say 'usually not in private ones'. 'Usually' also leaves room for North Dakota.",
+          "sendTo": "drafter"
+        },
+        {
+          "where": "license c",
+          "claim": "But not always in private ones",
+          "source": "north-dakota-school-approval-law",
+          "result": "supported",
+          "why": "Read in the PDF's own text, and the passage matches section 15.1-06-06.1, subsection 1a. It proves that at least one state asks for licensed or approved teachers in approved private schools. Two things for the reviewer. Section 15.1-06-07 of the same chapter has separate approval rules for private high schools with 50 students or fewer, and those ask for at least one licensed teacher for every 25 students, so the rule isn't the same for every private high school. A federal lawsuit filed on June 9, 2026 challenges the law. Valley News Live reported the filing, and a search found no ruling, but the court's own record wasn't checked. The PDF was made on June 30, 2026 and still has the rule.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "license d",
+          "claim": "Rules vary by state.",
+          "source": "bls-high-school-teachers",
+          "result": "supported",
+          "why": "The page-reading tool quoted the BLS line exactly as saved: requirements 'vary by state but generally involve the following'.",
+          "sendTo": "nobody"
+        }
+      ]
+    },
+    {
+      "round": 2,
+      "date": "2027-01-01",
+      "results": [
+        {
+          "where": "howToStart a",
+          "claim": "No education courses? States have another license route.",
+          "source": "bls-high-school-teachers",
+          "result": "supported",
+          "why": "Fixes round 1's source problem. The evidence now has the BLS sentences that were missing: some programs allow teaching 'immediately with supervision by an experienced teacher' (f28), others 'require students to take classes in education before they can teach' (f29), and many states require a major in a content area (f30). The page-reading tool quoted all three as saved.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "howToStart a",
+          "claim": "No education courses? States have another license route.",
+          "source": "bls-high-school-teachers",
+          "result": "supported",
+          "why": "Fixes round 1's writing problem. The text now says it's another route to a license, so the degree alone no longer sounds like enough. BLS says 'All states offer' it, for people 'who already have a bachelor’s degree but lack the education courses'. The page-reading tool gave the sentence in two halves, and both match. The text doesn't say that a bachelor's comes first. The page prints the starting degree right before this line, so check that it says bachelor's once the figures are added. That some routes need education classes first is left out for space, and notes.json tells the reviewer.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "howToStart b",
+          "claim": "Some later require a master’s.",
+          "source": "bls-high-school-teachers",
+          "result": "supported",
+          "why": "The page-reading tool gave the sentence in two parts, and both match the saved passage. 'Some' follows 'States', so it reads as some states, as BLS says. 'Later' fits 'after earning their teaching certification and obtaining a job'.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "license a",
+          "claim": "Required in public schools",
+          "source": "bls-high-school-teachers",
+          "result": "supported",
+          "why": "The page-reading tool quoted the BLS sentence as saved. 'All states require' it, for public schools only, and the text keeps that limit.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "license b",
+          "claim": "Required in public schools, but usually not in private ones.",
+          "source": "bls-high-school-teachers",
+          "result": "supported",
+          "why": "Fixes round 1's source problem. The proof is now the sentence from BLS's licensing section, right after the one used for license a: 'Those who teach in private schools typically are not required to be licensed.' The evidence has it as f27. It also now says that f25, from the Education section, isn't proof about licenses.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "license b",
+          "claim": "Required in public schools, but usually not in private ones.",
+          "source": "bls-high-school-teachers",
+          "result": "supported",
+          "why": "Fixes round 1's writing problem. 'Usually not' matches BLS's 'typically are not required', and leaves room for states such as North Dakota that do require it for some private schools. The text no longer cites North Dakota's law.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "license c",
+          "claim": "Rules vary by state.",
+          "source": "bls-high-school-teachers",
+          "result": "supported",
+          "why": "This was license d in round 1. The page-reading tool quoted the BLS line exactly as saved: requirements 'vary by state but generally involve the following'.",
+          "sendTo": "nobody"
+        }
+      ]
+    }
+  ]
+}

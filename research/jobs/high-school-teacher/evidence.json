@@ -1,0 +1,329 @@
+{
+  "id": "high-school-teacher",
+  "date": "2027-01-01",
+  "facts": [
+    {
+      "id": "f1",
+      "question": "description",
+      "field": "description",
+      "fact": "High school teachers plan lessons and teach their subject.",
+      "source": "bls-high-school-teachers",
+      "passage": "Plan lessons and instruct their students in the subject they teach",
+      "exactText": false,
+      "covers": "High school teachers, whole U.S. Page last changed August 27, 2026."
+    },
+    {
+      "id": "f2",
+      "question": "description",
+      "field": "description",
+      "fact": "They work out what each student is good at and where each one struggles.",
+      "source": "bls-high-school-teachers",
+      "passage": "Assess students’ abilities, strengths, and weaknesses",
+      "exactText": false,
+      "covers": "High school teachers, whole U.S. Page last changed August 27, 2026."
+    },
+    {
+      "id": "f3",
+      "question": "description",
+      "field": "description",
+      "fact": "They grade homework and tests.",
+      "source": "bls-high-school-teachers",
+      "passage": "Grade students’ assignments and exams",
+      "exactText": false,
+      "covers": "High school teachers, whole U.S. Page last changed August 27, 2026."
+    },
+    {
+      "id": "f4",
+      "question": "description",
+      "field": "description",
+      "fact": "They talk with parents about how students are doing.",
+      "source": "bls-high-school-teachers",
+      "passage": "Communicate with parents about students’ progress",
+      "exactText": false,
+      "covers": "High school teachers, whole U.S. Page last changed August 27, 2026."
+    },
+    {
+      "id": "f5",
+      "question": "description",
+      "field": "description",
+      "fact": "They teach by explaining, leading discussions and showing how things are done, in one subject or more.",
+      "source": "onet-secondary-school-teachers",
+      "passage": "Instruct through lectures, discussions, and demonstrations in one or more subjects, such as English, mathematics, or social studies.",
+      "exactText": true,
+      "covers": "High school teachers, whole U.S., all subjects. O*NET record updated 2026."
+    },
+    {
+      "id": "f6",
+      "question": "description",
+      "field": "description",
+      "fact": "They set rules for behavior and keep order in class.",
+      "source": "onet-secondary-school-teachers",
+      "passage": "Establish and enforce rules for behavior and procedures for maintaining order among students.",
+      "exactText": true,
+      "covers": "High school teachers, whole U.S., all subjects. O*NET record updated 2026. Third in O*NET’s task list."
+    },
+    {
+      "id": "f7",
+      "question": "description",
+      "field": "description",
+      "fact": "They write, give and grade tests and assignments to see how students are doing.",
+      "source": "onet-secondary-school-teachers",
+      "passage": "Prepare, administer, and grade tests and assignments to evaluate students' progress.",
+      "exactText": true,
+      "covers": "High school teachers, whole U.S., all subjects. O*NET record updated 2026."
+    },
+    {
+      "id": "f8",
+      "question": "description",
+      "field": "description",
+      "fact": "They often grade papers and prepare lessons in the evenings and on weekends.",
+      "source": "bls-high-school-teachers",
+      "passage": "They often spend time in the evenings and on weekends grading papers and preparing lessons.",
+      "exactText": false,
+      "covers": "High school teachers, whole U.S. Page last changed August 27, 2026."
+    },
+    {
+      "id": "f9",
+      "question": "description",
+      "field": "description",
+      "fact": "The job can be stressful.",
+      "source": "bls-high-school-teachers",
+      "passage": "However, teaching may be stressful.",
+      "exactText": false,
+      "covers": "High school teachers, whole U.S. Page last changed August 27, 2026. It says “may”. The same part of the page says that watching students learn can be rewarding."
+    },
+    {
+      "id": "f10",
+      "question": "description",
+      "field": "description",
+      "fact": "Some schools have large classes, and lack current technology and up-to-date textbooks.",
+      "source": "bls-high-school-teachers",
+      "passage": "Some schools have large classes and lack important teaching tools, such as current technology and up-to-date textbooks.",
+      "exactText": false,
+      "covers": "Some high schools, not all, whole U.S. Page last changed August 27, 2026."
+    },
+    {
+      "id": "f11",
+      "question": "description",
+      "field": "description",
+      "fact": "Teachers who coach sports or advise clubs usually do it before or after school.",
+      "source": "bls-high-school-teachers",
+      "passage": "Teachers who coach sports or advise clubs generally do so before or after school.",
+      "exactText": false,
+      "covers": "Only teachers who coach or advise clubs, whole U.S. Page last changed August 27, 2026."
+    },
+    {
+      "id": "f12",
+      "question": "description",
+      "field": "description",
+      "fact": "High school teachers usually teach grades 9 through 12.",
+      "source": "bls-high-school-teachers",
+      "passage": "High school teachers generally teach students from the 9th through 12th grades.",
+      "exactText": false,
+      "covers": "High school teachers, whole U.S. Page last changed August 27, 2026. It says “generally”."
+    },
+    {
+      "id": "f13",
+      "question": "howToStart",
+      "field": "howToStart",
+      "fact": "High school teachers usually need at least a bachelor’s degree.",
+      "source": "bls-high-school-teachers",
+      "passage": "High school teachers typically must have at least a bachelor’s degree.",
+      "exactText": false,
+      "covers": "High school teachers, whole U.S. Page last changed August 27, 2026. It says “typically”."
+    },
+    {
+      "id": "f14",
+      "question": "howToStart",
+      "field": "howToStart",
+      "fact": "In every state, public high school teachers need at least a bachelor’s degree.",
+      "source": "bls-high-school-teachers",
+      "passage": "All states require public high school teachers to have at least a bachelor’s degree",
+      "exactText": false,
+      "covers": "Public high schools only, every state. Page last changed August 27, 2026. The sentence goes on to say that the degree may be in education. The readings differed on how it ends, so that part is left out."
+    },
+    {
+      "id": "f15",
+      "question": "howToStart",
+      "field": "howToStart",
+      "fact": "Private schools usually look for a bachelor’s degree with a major in a subject area.",
+      "source": "bls-high-school-teachers",
+      "passage": "However, private schools typically seek high school teachers who have a bachelor’s degree and a major in a subject area.",
+      "exactText": false,
+      "covers": "Private high schools only, whole U.S. It says “typically”. Page last changed August 27, 2026."
+    },
+    {
+      "id": "f16",
+      "question": "howToStart",
+      "field": "howToStart",
+      "fact": "People who already have a bachelor’s degree but didn’t take the education courses can use another route to a license. Every state has one.",
+      "source": "bls-high-school-teachers",
+      "passage": "All states offer an alternative route to certification or licensure for people who already have a bachelor’s degree but lack the education courses required for certification.",
+      "exactText": false,
+      "covers": "People with a bachelor’s degree who want to teach in public schools, every state. Page last changed August 27, 2026. It’s another route to a license, so the degree alone isn’t enough. The routes differ: some let people start teaching right away with supervision (f28), and others require education classes first (f29). This fits a student who majors in the subject and not in education."
+    },
+    {
+      "id": "f17",
+      "question": "howToStart",
+      "field": "howToStart",
+      "fact": "Some states make high school teachers earn a master’s degree after they’re licensed and hired.",
+      "source": "bls-high-school-teachers",
+      "passage": "Some states require high school teachers to earn a master’s degree after earning their teaching certification and obtaining a job.",
+      "exactText": false,
+      "covers": "Some states only. The page doesn’t name them. It comes after starting the job, so it isn’t needed to start. Page last changed August 27, 2026."
+    },
+    {
+      "id": "f18",
+      "question": "howToStart",
+      "field": "howToStart",
+      "fact": "Most employers and workers asked said a new hire needs a bachelor’s degree. A few said a certificate beyond it.",
+      "source": "onet-secondary-school-teachers",
+      "passage": "How much education does a new hire need to perform a job in this occupation? Respondents said: 77% responded: Bachelor’s degree required / 8% responded: Post-baccalaureate certificate required / 8% responded: Post-master’s certificate required",
+      "exactText": true,
+      "covers": "People who answered O*NET’s survey about this job, whole U.S. The slashes separate items in the page’s list. The page doesn’t say here who answered.",
+      "figureLeftOut": "77% said a bachelor’s degree, 8% a post-baccalaureate certificate, 8% a post-master’s certificate"
+    },
+    {
+      "id": "f19",
+      "question": "license",
+      "field": "license",
+      "fact": "Public school teachers need a license or certificate from the state.",
+      "source": "bls-high-school-teachers",
+      "passage": "In addition, public school teachers must have a state-issued certification or license.",
+      "exactText": false,
+      "covers": "Public school teachers only, whole U.S. Page last changed August 27, 2026."
+    },
+    {
+      "id": "f20",
+      "question": "license",
+      "field": "license",
+      "fact": "Every state requires public school teachers to be licensed for the grade level they teach.",
+      "source": "bls-high-school-teachers",
+      "passage": "All states require teachers in public schools to be licensed or certified in the specific grade level they will teach.",
+      "exactText": false,
+      "covers": "Public school teachers only, every state. Page last changed August 27, 2026."
+    },
+    {
+      "id": "f21",
+      "question": "license",
+      "field": "license",
+      "fact": "The rules for getting a license vary by state.",
+      "source": "bls-high-school-teachers",
+      "passage": "Requirements for certification or licensure vary by state but generally involve the following:",
+      "exactText": false,
+      "covers": "Public school teachers, whole U.S. This line introduces the list that f22, f23 and f24 come from. Page last changed August 27, 2026."
+    },
+    {
+      "id": "f22",
+      "question": "license",
+      "field": "license",
+      "fact": "Getting a license generally includes student teaching.",
+      "source": "bls-high-school-teachers",
+      "passage": "Completion of a student-teaching program",
+      "exactText": false,
+      "covers": "Public school teachers. An item in a list of what state rules “generally involve”, so it may not be every state. Page last changed August 27, 2026."
+    },
+    {
+      "id": "f23",
+      "question": "license",
+      "field": "license",
+      "fact": "Getting a license generally includes passing a teaching test.",
+      "source": "bls-high-school-teachers",
+      "passage": "Passing a general teaching certification test",
+      "exactText": false,
+      "covers": "Public school teachers. An item in a list of what state rules “generally involve”, so it may not be every state. Page last changed August 27, 2026."
+    },
+    {
+      "id": "f24",
+      "question": "license",
+      "field": "license",
+      "fact": "Getting a license generally includes a background check.",
+      "source": "bls-high-school-teachers",
+      "passage": "Passing a background check",
+      "exactText": false,
+      "covers": "Public school teachers. An item in a list of what state rules “generally involve”, so it may not be every state. Page last changed August 27, 2026."
+    },
+    {
+      "id": "f25",
+      "question": "license",
+      "field": "license",
+      "fact": "BLS says private school teachers don’t have to meet state requirements. This line is about education, and doesn’t mention licenses. For licenses, use f27.",
+      "source": "bls-high-school-teachers",
+      "passage": "Teachers in private schools do not need to meet state requirements.",
+      "exactText": false,
+      "covers": "Private school teachers, whole U.S., as a general statement. It’s in the page’s Education section, between lines about degrees, so it doesn’t clearly cover licenses. Don’t use it as proof about licenses. Page last changed August 27, 2026."
+    },
+    {
+      "id": "f26",
+      "question": "license",
+      "field": "license",
+      "fact": "In North Dakota, a private school has to show that each classroom teacher is licensed or approved by the state board before the state approves the school.",
+      "source": "north-dakota-school-approval-law",
+      "passage": "In order to obtain certification that a nonpublic school is approved, the administrator of a nonpublic school shall submit to the superintendent of public instruction a compliance report verifying that: a. Each classroom teacher is licensed to teach by the education standards and practices board or approved to teach by the education standards and practices board;",
+      "exactText": true,
+      "covers": "Private (“nonpublic”) schools in North Dakota only. Section 15.1-06-06.1, subsection 1a. The document prints no date. The file was made June 30, 2026."
+    },
+    {
+      "id": "f27",
+      "question": "license",
+      "field": "license",
+      "fact": "Private school teachers usually don’t need a license.",
+      "source": "bls-high-school-teachers",
+      "passage": "Those who teach in private schools typically are not required to be licensed.",
+      "exactText": false,
+      "covers": "Private school teachers, whole U.S. It says “typically”, so not everywhere: see f26 for North Dakota. It’s in the page’s section on licenses, right after the passage in f20. Page last changed August 27, 2026."
+    },
+    {
+      "id": "f28",
+      "question": "howToStart",
+      "field": "howToStart",
+      "fact": "Some of the other routes to a license let people start teaching right away, supervised by an experienced teacher.",
+      "source": "bls-high-school-teachers",
+      "passage": "Some alternative certification programs allow candidates to begin teaching immediately with supervision by an experienced teacher.",
+      "exactText": false,
+      "covers": "Some programs only, for people who have a bachelor’s degree but not the education courses (f16). The page doesn’t say which states have them. It says that candidates get full certification after they complete the program. Page last changed August 27, 2026."
+    },
+    {
+      "id": "f29",
+      "question": "howToStart",
+      "field": "howToStart",
+      "fact": "Others make people take education classes before they can teach.",
+      "source": "bls-high-school-teachers",
+      "passage": "Other programs require students to take classes in education before they can teach.",
+      "exactText": false,
+      "covers": "Some programs only, for people who have a bachelor’s degree but not the education courses (f16). The page doesn’t say which states have them. Page last changed August 27, 2026."
+    },
+    {
+      "id": "f30",
+      "question": "howToStart",
+      "field": "howToStart",
+      "fact": "Many states require high school teachers to have majored in a subject, such as math or science.",
+      "source": "bls-high-school-teachers",
+      "passage": "Many states require high school teachers to have majored in a content area, such as mathematics or science.",
+      "exactText": false,
+      "covers": "Many states, not all. The page doesn’t name them. It follows the sentence about public high school teachers in f14, and the page covers private schools separately (f15). Page last changed August 27, 2026."
+    }
+  ],
+  "gaps": [],
+  "flags": [
+    "This job has no plan, so “question” holds the field’s name.",
+    "The license differs for public and private schools. Public school teachers need one in every state (f19, f20). Private school teachers usually don’t (f27), but North Dakota’s law requires licensed or approved teachers in approved private schools (f26). Safe meaning: required in public schools, and usually not in private ones. Use f27 as the proof for private schools, not f25.",
+    "A search result said that North Dakota’s private school rule is being challenged in court. The page about the case refused to open (error 403), so this is unconfirmed. Recheck the law before sign-off if the text relies on f26.",
+    "bls.gov refused a plain download (error 403). Its page opened in the page-reading tool, which gives only short quotes. Every BLS passage was asked for at least twice and matched, apart from straight or curly apostrophes. None was seen in the page’s own text, so all are “exactText”: false. A person should compare them with the page.",
+    "f16, f17 and f28 were each given as two halves of one sentence and joined here.",
+    "nasdtec.net, careeronestop.org and ed.gov refused both the download and the page-reading tool (error 403). So the state-by-state license lists, and the Education Department’s list of private school rules, weren’t checked.",
+    "The North Dakota Legislative Branch isn’t on the official source list. It’s the state’s own law, so it ranks with government data.",
+    "f8, f9 and f10 are the hard parts of the job. They are there so that the description isn’t only good news, if they fit.",
+    "The job covers teachers of every subject. Nothing here is only about music, so a music detail belongs in the guide’s own line.",
+    "BLS also says that a license to teach high school often covers more grades than 9 to 12. That was seen only in a summary, so it isn’t saved as a fact.",
+    "A bachelor’s degree without education courses isn’t enough by itself to teach in a public school. f16 is about another route to a license, and f28 and f29 show that some routes need education classes first. Many states also want a major in a subject (f30)."
+  ],
+  "changed": [
+    "f16",
+    "f25",
+    "f27",
+    "f28",
+    "f29",
+    "f30"
+  ]
+}

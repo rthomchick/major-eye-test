@@ -1,0 +1,114 @@
+{
+  "id": "middle-school-teacher",
+  "version": "ca687513d78d",
+  "rounds": [
+    {
+      "round": 1,
+      "date": "2027-01-01",
+      "results": [
+        {
+          "where": "description a",
+          "claim": "Teaches lessons",
+          "source": "onet-middle-school-teachers",
+          "result": "supported",
+          "why": "Read in the page’s own text, and the passage matches. O*NET lists instructing through lectures, discussions and demonstrations in one or more subjects.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "description b",
+          "claim": "Sets rules",
+          "source": "onet-middle-school-teachers",
+          "result": "supported",
+          "why": "Read in the page’s own text, and the passage matches. O*NET lists establishing and enforcing rules for behavior.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "description c",
+          "claim": "Talks to parents",
+          "source": "onet-middle-school-teachers",
+          "result": "supported",
+          "why": "Read in the page’s own text, and the passage matches. O*NET lists conferring with parents or guardians, among others, about behavior and school problems. A second task on the same list is meeting or writing to parents about children’s progress.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "description d",
+          "claim": "Often grades and plans on evenings and weekends.",
+          "source": "bls-middle-school-teachers",
+          "result": "supported",
+          "why": "BLS says ‘They often spend time in the evenings and on weekends grading papers and preparing lessons’, under Work Schedules. The sentences around it add no limit. The page-reading tool gave the same words when asked openly and again when asked to compare. It didn’t show the page’s own text, so a person should still compare them.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "description e",
+          "claim": "It can be stressful.",
+          "source": "bls-middle-school-teachers",
+          "result": "supported",
+          "why": "BLS says ‘However, teaching may be stressful’, and ‘can’ keeps the meaning of ‘may’. The sentence before says the work may also be rewarding, which doesn’t change this one. The page-reading tool gave the same words when asked openly and again when asked to compare. It didn’t show the page’s own text, so a person should still compare them.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "howToStart a",
+          "claim": "Many states require a major in a subject, like math.",
+          "source": "bls-middle-school-teachers",
+          "result": "writing-problem",
+          "why": "The words match BLS, but the line leaves out who the rule covers. Later in the same Education section, BLS says ‘Teachers in private schools do not need to meet state requirements’, and that private schools ‘typically seek’ a bachelor’s degree with a major in elementary education or a content area. As written, a student can think that a state’s major rule covers every middle school job. Say that it’s for public schools. This fits the 90-character limit: “In public schools, many states require a subject major, others elementary education.” The same fix covers howToStart b.",
+          "sendTo": "drafter"
+        },
+        {
+          "where": "howToStart b",
+          "claim": "Others require elementary education.",
+          "source": "bls-middle-school-teachers",
+          "result": "supported",
+          "why": "BLS says ‘Other states require middle school teachers to major in elementary education’, right after the sentence used for howToStart a. The missing public school limit applies here too, and is counted once, under howToStart a. The page-reading tool gave the same words when asked openly and again when asked to compare. It didn’t show the page’s own text, so a person should still compare them.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "license a",
+          "claim": "Required in public schools",
+          "source": "bls-middle-school-teachers",
+          "result": "supported",
+          "why": "BLS says ‘All states require teachers in public schools to be licensed or certified in the specific grade level that they will teach’. The page-reading tool gave the same words when asked openly and again when asked to compare. It didn’t show the page’s own text, so a person should still compare them.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "license b",
+          "claim": "But usually not in private ones.",
+          "source": "bls-middle-school-teachers",
+          "result": "supported",
+          "why": "BLS says ‘Those who teach in private schools typically do not need a license’, and ‘usually’ matches ‘typically’. The evidence lists Pennsylvania and North Dakota as exceptions (f35 and f36), which ‘usually’ allows for. Those two pages weren’t opened in this check, because the text doesn’t cite them. The page-reading tool gave the same words when asked openly and again when asked to compare. It didn’t show the page’s own text, so a person should still compare them.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "license c",
+          "claim": "Rules vary by state.",
+          "source": "bls-middle-school-teachers",
+          "result": "supported",
+          "why": "BLS says ‘Requirements for certification or licensure vary by state’, and goes on to list what they generally involve. The page-reading tool gave the same words when asked openly and again when asked to compare. It didn’t show the page’s own text, so a person should still compare them.",
+          "sendTo": "nobody"
+        }
+      ]
+    },
+    {
+      "round": 2,
+      "date": "2027-01-01",
+      "results": [
+        {
+          "where": "howToStart a",
+          "claim": "In public schools, many states require a major like math.",
+          "source": "bls-middle-school-teachers",
+          "result": "supported",
+          "why": "Fixed. The line now says that it’s about public schools. BLS says ‘Many states require middle school teachers to major in a content area, such as mathematics or history’. The public school limit isn’t in that passage. It comes from later in the same Education section: ‘Teachers in private schools do not need to meet state requirements.’ ‘A major like math’ is a fair short form of BLS’s ‘content area’. The page-reading tool gave the same words in two separate questions today. It didn’t show the page’s own text, so a person should still compare them.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "howToStart b",
+          "claim": "In public schools, others require elementary education.",
+          "source": "bls-middle-school-teachers",
+          "result": "supported",
+          "why": "The sentence changed, so it was checked again. BLS says ‘Other states require middle school teachers to major in elementary education’, right after the passage for howToStart a. ‘Others’ reads as other states, and the public school limit has the same support as in howToStart a. The page-reading tool gave the same words in two separate questions today. It didn’t show the page’s own text, so a person should still compare them.",
+          "sendTo": "nobody"
+        }
+      ]
+    }
+  ]
+}

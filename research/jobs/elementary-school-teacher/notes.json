@@ -1,0 +1,46 @@
+[
+  {
+    "about": "howToStart",
+    "note": "Still open from the checker’s second round, and yours to decide: the line leaves out that some states later require a master’s degree. It’s true (fact f25), and it costs students time and money. BLS says it comes after getting certified and hired, so it isn’t needed to start, and BLS doesn’t name the states. It was cut because both points didn’t fit in 90 characters. You can keep the line as it is and have each guide that uses this job say it. Or you can ask for a shorter line with both, such as “Other majors need teacher training for a license. Some states later require a master’s.” That one fits, but “other majors” is less clear about who needs the training. The high school teacher job already says it."
+  },
+  {
+    "about": "passages to compare",
+    "note": "The researcher couldn’t see the BLS passages in the page’s own text, because bls.gov blocked a direct download. Compare each with https://www.bls.gov/ooh/education-training-and-library/kindergarten-and-elementary-school-teachers.htm before signing: description c, d and e, howToStart a, and license a, b and c. Take extra care with howToStart a, which was read in pieces and joined. That page covers kindergarten and elementary school teachers together."
+  },
+  {
+    "about": "description",
+    "note": "It doesn’t say how many subjects they teach, because that differs. BLS says these teachers typically teach several subjects (fact f3), but some teach only art, music or physical education (fact f4). Each guide’s own line about this job should say which applies to that major."
+  },
+  {
+    "about": "description",
+    "note": "“Parents” stands for parents and guardians (fact f8). The 120-character limit left no room for both."
+  },
+  {
+    "about": "description",
+    "note": "Left out for space: watching children at lunch or recess (fact f9), and large classes and missing computers or textbooks in some schools (fact f16). BLS also says the work can be rewarding, in the same part of the page that says it may be stressful."
+  },
+  {
+    "about": "description",
+    "note": "Left out because the job text can’t show a figure: in O*NET’s survey, 97% said they work more than 40 hours in a typical week (fact f17), and 54% said they stand continually or almost continually (fact f18). Both are at https://www.onetonline.org/link/summary/25-2021.00."
+  },
+  {
+    "about": "howToStart",
+    "note": "“Teacher training” stands for a teacher education program, and “licensed” stands for BLS’s “certification to teach” (fact f22). BLS uses “licensed or certified” for the same rule (fact f27), and “licensed” matches the License line. That line says private schools usually don’t require a license, though BLS says they typically want the same degree as public ones (fact f21)."
+  },
+  {
+    "about": "howToStart",
+    "note": "The line doesn’t say that a major such as Music Education may already include the teacher training, because this job’s evidence doesn’t cover that. Each guide’s own line should say what its graduates still need, including Liberal Arts."
+  },
+  {
+    "about": "howToStart",
+    "note": "Left out for space: BLS says public schools typically want a bachelor’s degree in elementary education (fact f20). Public schools in some states also require a major in a content area, such as math (fact f24). People who already have a bachelor’s degree but not the education courses can use another route to a license in every state (fact f23)."
+  },
+  {
+    "about": "license",
+    "note": "“Usually not” follows BLS (fact f28), but some states do require it. Pennsylvania requires certified teachers in private academic schools that the state licenses, though not in registered religious schools (fact f34). North Dakota requires licensed or approved teachers in approved private schools (fact f35). A search result said North Dakota’s rule is being challenged in court, which isn’t confirmed. The text doesn’t cite either state."
+  },
+  {
+    "about": "license",
+    "note": "Left out for space: getting a license generally takes student teaching, a background check, and a teaching test and a subject test (facts f31, f32 and f33). Teachers also often have to keep taking classes to keep it (fact f36). The guides that use this job are a good place for these."
+  }
+]

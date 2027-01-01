@@ -1,0 +1,1694 @@
+{
+  "id": "music-education",
+  "date": "2027-01-01",
+  "facts": [
+    {
+      "id": "f1",
+      "question": "q1",
+      "field": "tagline",
+      "fact": "Music education degrees are built so graduates can qualify for a license to teach music in public schools.",
+      "source": "nasm-music-teacher-degree-titles",
+      "passage": "Standards pertaining to Music Education address content – knowledge, skills, experiences, competencies (see NASM Handbook, Standards for Accreditation VIII. and IX.O.) – consistent with the titles: Bachelor of Music in Music Education, Bachelor of Music Education, Bachelor of Arts in Music Education, and Bachelor of Science in Music Education, all of which are oriented toward qualifying for certification as a public school music teacher upon graduation.",
+      "exactText": true,
+      "covers": "Bachelor’s degrees with these titles at colleges accredited by the National Association of Schools of Music, United States, May 2024"
+    },
+    {
+      "id": "f2",
+      "question": "q1",
+      "field": "tagline",
+      "fact": "On top of the music skills all music majors learn, music education students learn how to teach and lead.",
+      "source": "nasm-handbook-2025-26",
+      "passage": "In addition to the common core of musicianship and general studies, the musician electing a career in school-based teaching must develop competencies in professional education and in specific areas of musicianship.",
+      "exactText": true,
+      "covers": "Music education degrees at colleges accredited by the National Association of Schools of Music, United States, 2025-26 edition"
+    },
+    {
+      "id": "f3",
+      "question": "q1",
+      "field": "tagline",
+      "fact": "A performance degree aims instead at playing or singing at the highest level, with a long solo concert in the last year.",
+      "source": "nasm-handbook-2025-26",
+      "passage": "Comprehensive capabilities in the major performing medium including the ability to work independently to prepare performances at the highest possible level; knowledge of applicable solo and ensemble literature; and orientation to and experience with the fundamentals of pedagogy. / Solo and ensemble performance in a variety of formal and informal settings. A senior recital is essential, and a junior recital is recommended.",
+      "exactText": true,
+      "covers": "Bachelor of Music in Performance degrees at accredited colleges, United States, 2025-26 edition"
+    },
+    {
+      "id": "f4",
+      "question": "q1",
+      "field": "tagline",
+      "fact": "Music makes up about half of the degree or more, which sets it apart from other teaching majors.",
+      "source": "nasm-handbook-2025-26",
+      "passage": "Curricula to accomplish this purpose normally adhere to the following structural guidelines: studies in music, including basic musicianship and performance normally comprise at least 50% of the total program; general studies, 30–35%; and professional education, 15–20%.",
+      "exactText": true,
+      "covers": "Music education degrees at colleges accredited by the National Association of Schools of Music, United States, 2025-26 edition. The source gives the share for music education only. It doesn’t describe other teaching majors",
+      "figureLeftOut": "At least 50%; 30–35%; 15–20%"
+    },
+    {
+      "id": "f5",
+      "question": "q1",
+      "field": "tagline",
+      "fact": "A music pedagogy degree is different: it prepares music teachers, but not for a public school license.",
+      "source": "nasm-music-teacher-degree-titles",
+      "passage": "Such programs are intended to prepare students for roles as professional music teachers, but not for state certification as a public school music teacher",
+      "exactText": true,
+      "covers": "Bachelor of Music in Pedagogy degrees at accredited colleges, United States, May 2024"
+    },
+    {
+      "id": "f6",
+      "question": "q2",
+      "field": "whatItsLike.overview",
+      "fact": "Music is the largest part of the degree, then general classes, then classes on teaching.",
+      "source": "nasm-handbook-2025-26",
+      "passage": "Curricula to accomplish this purpose normally adhere to the following structural guidelines: studies in music, including basic musicianship and performance normally comprise at least 50% of the total program; general studies, 30–35%; and professional education, 15–20%.",
+      "exactText": true,
+      "covers": "Music education degrees at colleges accredited by the National Association of Schools of Music, United States, 2025-26 edition. This is a guideline, and student teaching counts as teaching classes",
+      "figureLeftOut": "At least 50%; 30–35%; 15–20%"
+    },
+    {
+      "id": "f7",
+      "question": "q2",
+      "field": "whatItsLike.overview",
+      "fact": "Programs must give students chances to watch teachers and to teach.",
+      "source": "nasm-handbook-2025-26",
+      "passage": "Students must be provided opportunities for various types of observation and teaching.",
+      "exactText": true,
+      "covers": "Music education degrees at colleges accredited by the National Association of Schools of Music, United States, 2025-26 edition"
+    },
+    {
+      "id": "f8",
+      "question": "q2",
+      "field": "whatItsLike.overview",
+      "fact": "Students learn to conduct groups and lead a general music class.",
+      "source": "nasm-handbook-2025-26",
+      "passage": "The prospective music teacher must be a competent conductor, able to create accurate and musically expressive performances with various types of performing groups and in general classroom situations.",
+      "exactText": true,
+      "covers": "Music education degrees at colleges accredited by the National Association of Schools of Music, United States, 2025-26 edition"
+    },
+    {
+      "id": "f9",
+      "question": "q2",
+      "field": "whatItsLike.overview",
+      "fact": "At one college, students choose an instrumental path or a vocal path.",
+      "source": "luther-music-education-day",
+      "passage": "A music education major will prepare you for teaching an ensemble or elementary school music class. There are two paths: instrumental and vocal.",
+      "exactText": true,
+      "covers": "Luther College (Iowa) only, June 2026. Other colleges may divide it differently"
+    },
+    {
+      "id": "f10",
+      "question": "q2",
+      "field": "whatItsLike.overview",
+      "fact": "At one college, students spend time watching classes in public schools before they student teach.",
+      "source": "west-florida-music-education",
+      "passage": "All students must complete a total of 135 observation hours in the public schools during their time of study.",
+      "exactText": true,
+      "covers": "University of West Florida only, 2026-27 catalog. Other colleges may differ",
+      "figureLeftOut": "135 hours"
+    },
+    {
+      "id": "f11",
+      "question": "q2",
+      "field": "whatItsLike.overview",
+      "fact": "Student teaching fills a whole term.",
+      "source": "unlv-music-student-teaching",
+      "passage": "Student teaching is a full-time, full semester carefully supervised experience with a certified and experienced teacher.",
+      "exactText": true,
+      "covers": "University of Nevada, Las Vegas only, page updated September 30, 2026. Other colleges may differ. Case Western Reserve’s plan also gives the last spring to student teaching (f12)"
+    },
+    {
+      "id": "f12",
+      "question": "q2",
+      "field": "whatItsLike.overview",
+      "fact": "In one college’s plan, the last spring holds only student teaching and its seminar.",
+      "source": "case-western-music-education-plan",
+      "passage": "SPRING 4 / MUED 396A    Student Teaching in Music / MUED 396B    Student Teaching Seminar in Music",
+      "exactText": true,
+      "covers": "Case Western Reserve University only, plan updated July 2026. Other colleges may differ"
+    },
+    {
+      "id": "f13",
+      "question": "q3",
+      "field": "whatItsLike.firstYearCourses.courses",
+      "fact": "First-year students take music theory, ear training, class piano, lessons and an ensemble, plus English and math.",
+      "source": "memphis-choral-music-education-plan",
+      "passage": "FRESHMAN / Music Theory I / Class Piano I / Ear Training I / Applied Lessons / Ensemble / Mathematics",
+      "exactText": true,
+      "covers": "University of Memphis only, choral music education sample plan, 2026-27 catalog. Other colleges may differ"
+    },
+    {
+      "id": "f14",
+      "question": "q3",
+      "field": "whatItsLike.firstYearCourses.courses",
+      "fact": "First-year students take theory or music history, ear training (called aural skills), class piano, lessons, band or choir, and a first class on teaching.",
+      "source": "ashland-music-education-guide",
+      "passage": "Year 1 / Principal Applied Music / Major Ensemble: Band or Choir / Class Piano I / Music Theory I (FA odd) or MUS 320 Music Hist I(FA even) / Aural Skills I (FA odd) / Introduction to Teaching",
+      "exactText": true,
+      "covers": "Ashland University only, plan for students starting under the 2026 catalog. Other colleges may differ"
+    },
+    {
+      "id": "f15",
+      "question": "q3",
+      "field": "whatItsLike.firstYearCourses.courses",
+      "fact": "First-year students take theory, a musicianship class, lessons, an ensemble and a class on basic teaching skills, with class piano if they need it.",
+      "source": "case-western-music-education-plan",
+      "passage": "FALL 1 / Applied Lessons / (Primary Ensemble) / Music Theory / Musicianship / Basic Skills & Pedagogy / Class Piano (if needed)",
+      "exactText": true,
+      "covers": "Case Western Reserve University only, plan updated July 2026. Other colleges may differ. This version is for students who started in fall 2025"
+    },
+    {
+      "id": "f16",
+      "question": "q3",
+      "field": "whatItsLike.firstYearCourses.courses",
+      "fact": "Florida lists music theory, ear training, class piano, ensembles, lessons and an introduction to teaching as the early courses for this major.",
+      "source": "florida-music-education-prerequisites",
+      "passage": "MUT1111 MUSIC THEORY I / MUT1241 SIGHT SINGING AND EAR TRAINING / MVK1111 CLASS PIANO I / MUNx000-x999 Music Ensembles / MVWxx2x Applied Music: Woodwinds / EDF2005 INTRODUCTION TO THE TEACHING PROFESSION",
+      "exactText": true,
+      "covers": "Florida public colleges, 2026-27 manual, entry for the University of Central Florida. These are first- and second-year courses"
+    },
+    {
+      "id": "f17",
+      "question": "q4",
+      "field": "whatItsLike.inCollege.tags",
+      "fact": "Music education students have a weekly one-hour lesson and are expected to practice for it every week.",
+      "source": "western-connecticut-applied-lessons",
+      "passage": "Bachelor of Science in Music Education (MUS 180, 390) 2 SH Credit: Students enrolled in these degree programs receive weekly one-hour lessons per semester, plus an additional 6 hours of classroom instruction as a part of MUS 113 Convocation, Concert and Recital Repertoire. Students are expected to spend a minimum of six (6) additional hours of practice time per week in preparation for their applied lesson.",
+      "exactText": true,
+      "covers": "Western Connecticut State University only, page read January 1, 2027, no date shown. Other colleges may differ. This is practice for the lesson only. Ensemble rehearsals are extra",
+      "figureLeftOut": "At least 6 hours a week"
+    },
+    {
+      "id": "f18",
+      "question": "q4",
+      "field": "whatItsLike.inCollege.tags",
+      "fact": "Students take lessons and play or sing in a large ensemble every term until student teaching.",
+      "source": "west-florida-music-education",
+      "passage": "All students must be enrolled in applied lessons in every semester (excluding Summer) until graduation. Exception: when enrolled in the capstone student teaching internship. / Every student enrolled in applied lessons must participate each semester in a major ensemble sponsored by the Williams School of Music (Symphonic Band, Concert Band, UWF Singers, or Runge Strings).",
+      "exactText": true,
+      "covers": "University of West Florida only, 2026-27 catalog. Other colleges may differ"
+    },
+    {
+      "id": "f19",
+      "question": "q4",
+      "field": "whatItsLike.inCollege.tags",
+      "fact": "Lessons and ensembles normally run through the whole degree.",
+      "source": "nasm-handbook-2025-26",
+      "passage": "Normally, performance study and ensemble experience continue throughout the baccalaureate program.",
+      "exactText": true,
+      "covers": "All professional bachelor’s degrees in music at accredited colleges, United States, 2025-26 edition"
+    },
+    {
+      "id": "f20",
+      "question": "q4",
+      "field": "whatItsLike.inCollege.tags",
+      "fact": "Students perform for others every term and go to concerts.",
+      "source": "west-florida-music-education",
+      "passage": "Students are required to perform at least once during the semester. / All majors must attend a minimum number of concerts or recitals each semester in residence; the minimum number is determined by the number of concerts or recitals presented during the semester.",
+      "exactText": true,
+      "covers": "University of West Florida only, 2026-27 catalog. Other colleges may differ"
+    },
+    {
+      "id": "f21",
+      "question": "q4",
+      "field": "whatItsLike.inCollege.tags",
+      "fact": "Every future music teacher needs working piano and singing skills.",
+      "source": "nasm-handbook-2025-26",
+      "passage": "In addition to the skills required for all musicians, functional performance abilities in keyboard and the voice are essential.",
+      "exactText": true,
+      "covers": "Music education degrees at colleges accredited by the National Association of Schools of Music, United States, 2025-26 edition"
+    },
+    {
+      "id": "f22",
+      "question": "q4",
+      "field": "whatItsLike.inCollege.tags",
+      "fact": "Students who plan to teach band or orchestra learn wind, string and percussion instruments well enough to teach beginners.",
+      "source": "nasm-handbook-2025-26",
+      "passage": "Listed below are essential competencies and experiences for the instrumental music teaching specialization: / Knowledge of and performance ability on wind, string, and percussion instruments sufficient to teach beginning students effectively in groups.",
+      "exactText": true,
+      "covers": "Music education degrees at colleges accredited by the National Association of Schools of Music, United States, 2025-26 edition. Instrumental path only"
+    },
+    {
+      "id": "f23",
+      "question": "q4",
+      "field": "whatItsLike.inCollege.tags",
+      "fact": "Instrumental students take a class on each family of instruments. Voice students take classes on teaching singing.",
+      "source": "luther-music-education-day",
+      "passage": "As an instrumentalist, we have to take methods classes in each instrument: woodwind, brass, double reed, percussion, and strings, while vocalists take vocal pedagogy and a class on harmonizing instruments.",
+      "exactText": true,
+      "covers": "Luther College (Iowa) only, June 2026"
+    },
+    {
+      "id": "f24",
+      "question": "q4",
+      "field": "whatItsLike.inCollege.tags",
+      "fact": "The schedule is packed.",
+      "source": "luther-music-education-day",
+      "passage": "The music education curriculum keeps students very busy with packed course schedules.",
+      "exactText": true,
+      "covers": "One instrumental music education student’s account, Luther College (Iowa), June 2026. Not every program or student"
+    },
+    {
+      "id": "f25",
+      "question": "q5",
+      "field": "whatItsLike.atWork.tags",
+      "fact": "Band teachers teach each student their instrument, at their level.",
+      "source": "cobb-county-high-school-band-teacher",
+      "passage": "Instructs all students on their instruments at their level and to ensure each student’s progress by as much individualization as possible.",
+      "exactText": true,
+      "covers": "High school band teachers in the Cobb County School District, Georgia, job description revised September 2024. Other districts and choir or general music jobs may differ"
+    },
+    {
+      "id": "f26",
+      "question": "q5",
+      "field": "whatItsLike.atWork.tags",
+      "fact": "They choose the music and put on concerts.",
+      "source": "cobb-county-high-school-band-teacher",
+      "passage": "Presents concerts or programs as directed by the instructional needs of the students and the valid expectations of the community; selects music for performance which will further the student’s musical techniques, understanding and appreciation;",
+      "exactText": true,
+      "covers": "High school band teachers in the Cobb County School District, Georgia, job description revised September 2024. Other districts and choir or general music jobs may differ"
+    },
+    {
+      "id": "f27",
+      "question": "q5",
+      "field": "whatItsLike.atWork.tags",
+      "fact": "High school band teachers go with the band to every football game, and on trips and to parades.",
+      "source": "cobb-county-high-school-band-teacher",
+      "passage": "Accompanies and is responsible for the band’s performance on the field and in the stands at all the school’s football games; plans, accompanies and is responsible for the band on trips to marching and concert performances;",
+      "exactText": true,
+      "covers": "High school band teachers in the Cobb County School District, Georgia, job description revised September 2024. Other districts and choir or general music jobs may differ"
+    },
+    {
+      "id": "f28",
+      "question": "q5",
+      "field": "whatItsLike.atWork.tags",
+      "fact": "The job includes paperwork, such as instrument check-outs, uniform records, purchase orders and report cards.",
+      "source": "cobb-county-high-school-band-teacher",
+      "passage": "Fulfills all responsibilities of paper work such as inventory, purchase orders, instrument check-out forms, report cards, attendance, uniform records, music, library records, and rosters;",
+      "exactText": true,
+      "covers": "High school band teachers in the Cobb County School District, Georgia, job description revised September 2024. Other districts and choir or general music jobs may differ"
+    },
+    {
+      "id": "f29",
+      "question": "q5",
+      "field": "whatItsLike.atWork.tags",
+      "fact": "Band teachers have to recruit enough new students to keep the program going.",
+      "source": "cobb-county-high-school-band-teacher",
+      "passage": "Recruits or assists in recruiting an adequate number of new students in proper wind and percussion instrumentation into the band program to ensure its existence and to make continued improvement possible.",
+      "exactText": true,
+      "covers": "High school band teachers in the Cobb County School District, Georgia, job description revised September 2024. Other districts and choir or general music jobs may differ"
+    },
+    {
+      "id": "f30",
+      "question": "q5",
+      "field": "whatItsLike.atWork.tags",
+      "fact": "They keep in touch with parents.",
+      "source": "cobb-county-high-school-band-teacher",
+      "passage": "Maintains prompt and professional communication with parents.",
+      "exactText": true,
+      "covers": "High school band teachers in the Cobb County School District, Georgia, job description revised September 2024. Other districts and choir or general music jobs may differ"
+    },
+    {
+      "id": "f31",
+      "question": "q5",
+      "field": "whatItsLike.atWork.tags",
+      "fact": "People who lead music groups run rehearsals and performances, and study the music beforehand.",
+      "source": "onet-music-directors-and-composers",
+      "passage": "Direct groups at rehearsals and live or recorded performances to achieve desired effects such as tonal and harmonic balance dynamics, rhythm, and tempo. / Study scores to learn the music in detail, and to develop interpretations.",
+      "exactText": true,
+      "covers": "Music directors and composers, United States, O*NET 2026. Not only school teachers"
+    },
+    {
+      "id": "f32",
+      "question": "q5",
+      "field": "whatItsLike.atWork.tags",
+      "fact": "Elementary teachers teach students one at a time and in groups, and get materials and the room ready.",
+      "source": "onet-elementary-school-teachers",
+      "passage": "Instruct students individually and in groups, using teaching methods such as lectures, discussions, and demonstrations. / Prepare materials and classrooms for class activities.",
+      "exactText": true,
+      "covers": "Elementary school teachers of all subjects, United States, O*NET 2026"
+    },
+    {
+      "id": "f33",
+      "question": "q6",
+      "field": "whatItsLike.sliders",
+      "fact": "One college’s plan has one math course, in the first year.",
+      "source": "memphis-choral-music-education-plan",
+      "passage": "FRESHMAN / MATH                    …..      Mathematics                 3",
+      "exactText": true,
+      "covers": "University of Memphis only, choral music education sample plan, 2026-27 catalog. Other colleges may differ",
+      "figureLeftOut": "3 credits"
+    },
+    {
+      "id": "f34",
+      "question": "q6",
+      "field": "whatItsLike.sliders",
+      "fact": "One college’s plan has one general math course, in the first year.",
+      "source": "north-texas-music-education-transfer-guide",
+      "passage": "UNT Core: Mathematics",
+      "exactText": true,
+      "covers": "University of North Texas only, band path, 2024-25 transfer guide, revised July 19, 2024. Other colleges may differ"
+    },
+    {
+      "id": "f35",
+      "question": "q6",
+      "field": "whatItsLike.sliders",
+      "fact": "One college points these majors to general math, not calculus: Mathematical Thinking or Mathematics in Context.",
+      "source": "west-florida-music-education",
+      "passage": "Students are advised to complete the following courses to fulfill the mathematics pathway that aligns with the mathematics skills needed for success in their program and their career goals. / MGF 1130 | Mathematical Thinking | 3 / MGF 1131 | Mathematics in Context | 3",
+      "exactText": true,
+      "covers": "University of West Florida only, 2026-27 catalog. Other colleges may differ. The page doesn’t use the word calculus"
+    },
+    {
+      "id": "f36",
+      "question": "q6",
+      "field": "whatItsLike.sliders",
+      "fact": "Another college asks for a first course in statistics, in the first term.",
+      "source": "case-western-music-education-plan",
+      "passage": "FALL 1 / Introduction to Statistical Analysis for the / Social Sciences",
+      "exactText": true,
+      "covers": "Case Western Reserve University only, plan updated July 2026. Other colleges may differ",
+      "figureLeftOut": "3 credits"
+    },
+    {
+      "id": "f37",
+      "question": "q7",
+      "field": "whatItsLike.sliders",
+      "fact": "At least half of the degree is music, including performing.",
+      "source": "nasm-handbook-2025-26",
+      "passage": "Curricula to accomplish this purpose normally adhere to the following structural guidelines: studies in music, including basic musicianship and performance normally comprise at least 50% of the total program; general studies, 30–35%; and professional education, 15–20%.",
+      "exactText": true,
+      "covers": "Music education degrees at colleges accredited by the National Association of Schools of Music, United States, 2025-26 edition. Music here includes written work such as theory and history, so it isn’t a hands-on share",
+      "figureLeftOut": "At least 50%; 30–35%; 15–20%"
+    },
+    {
+      "id": "f38",
+      "question": "q7",
+      "field": "whatItsLike.sliders",
+      "fact": "Classes on each instrument are mostly playing and teaching.",
+      "source": "luther-music-education-day",
+      "passage": "They usually involve a mix of playing tests, where you play with different beginner and intermediate techniques, and teaching tests, where you teach one of your peers how to start playing the instrument.",
+      "exactText": true,
+      "covers": "One instrumental music education student’s account, Luther College (Iowa), June 2026. Not every program or student"
+    },
+    {
+      "id": "f39",
+      "question": "q7",
+      "field": "whatItsLike.sliders",
+      "fact": "Music history takes a lot of studying, reading and writing.",
+      "source": "luther-music-education-day",
+      "passage": "These classes require a lot of studying and reading because we have listening tests where we identify pieces and write about their forms and musical qualities.",
+      "exactText": true,
+      "covers": "One instrumental music education student’s account, Luther College (Iowa), June 2026. Not every program or student"
+    },
+    {
+      "id": "f40",
+      "question": "q7",
+      "field": "whatItsLike.sliders",
+      "fact": "Homework is mostly lesson plans and reading.",
+      "source": "luther-music-education-day",
+      "passage": "Most of my homework is made up of lesson plans or textbook readings.",
+      "exactText": true,
+      "covers": "One instrumental music education student’s account, Luther College (Iowa), June 2026. Not every program or student"
+    },
+    {
+      "id": "f41",
+      "question": "q7",
+      "field": "whatItsLike.sliders",
+      "fact": "A full term of student teaching is practice, not coursework.",
+      "source": "unlv-music-student-teaching",
+      "passage": "It is designed to provide opportunities for practical application of skills and knowledge previously gained in the classes specified in the curriculum.",
+      "exactText": true,
+      "covers": "University of Nevada, Las Vegas only, page updated September 30, 2026. Other colleges may differ"
+    },
+    {
+      "id": "f42",
+      "question": "q8",
+      "field": "whatItsLike.sliders",
+      "fact": "High school band teachers work extra hours each week, with band students or at district events.",
+      "source": "cobb-county-high-school-band-teacher",
+      "passage": "Spends a minimum average of 7 1/2 hours per week beyond the hours required of non-supplemented teacher in instructional (including performance) activities with band students or in county-wide meetings and events.",
+      "exactText": true,
+      "covers": "High school band teachers in the Cobb County School District, Georgia, job description revised September 2024. Other districts and choir or general music jobs may differ",
+      "figureLeftOut": "7 1/2 hours a week, on average, at least"
+    },
+    {
+      "id": "f43",
+      "question": "q8",
+      "field": "whatItsLike.sliders",
+      "fact": "High school teachers often work evenings and weekends to grade and plan.",
+      "source": "bls-high-school-teachers",
+      "passage": "They often spend time in the evenings and on weekends grading papers and preparing lessons.",
+      "exactText": false,
+      "covers": "High school teachers of all subjects, United States"
+    },
+    {
+      "id": "f44",
+      "question": "q8",
+      "field": "whatItsLike.sliders",
+      "fact": "Performances are often in the evening or on weekends.",
+      "source": "bls-music-directors-and-composers",
+      "passage": "Rehearsals and recording sessions may be held during standard business hours, but performances often take place in the evenings and on weekends.",
+      "exactText": false,
+      "covers": "Music directors and composers, United States. Not only school teachers"
+    },
+    {
+      "id": "f45",
+      "question": "q8",
+      "field": "whatItsLike.sliders",
+      "fact": "Most high school teachers speak in front of people every day.",
+      "source": "onet-secondary-school-teachers",
+      "passage": "Public Speaking — 72% responded “Every day.”",
+      "exactText": true,
+      "covers": "High school teachers of all subjects, United States, O*NET 2026",
+      "figureLeftOut": "72%"
+    },
+    {
+      "id": "f46",
+      "question": "q8",
+      "field": "whatItsLike.sliders",
+      "fact": "Most elementary teachers speak in front of people every day.",
+      "source": "onet-elementary-school-teachers",
+      "passage": "Public Speaking — 85% responded “Every day.”",
+      "exactText": true,
+      "covers": "Elementary school teachers of all subjects, United States, O*NET 2026",
+      "figureLeftOut": "85%"
+    },
+    {
+      "id": "f47",
+      "question": "q8",
+      "field": "whatItsLike.sliders",
+      "fact": "Almost all elementary teachers work more than 40 hours a week.",
+      "source": "onet-elementary-school-teachers",
+      "passage": "Duration of Typical Work Week — 97% responded “More than 40 hours.”",
+      "exactText": true,
+      "covers": "Elementary school teachers of all subjects, United States, O*NET 2026",
+      "figureLeftOut": "97%"
+    },
+    {
+      "id": "f48",
+      "question": "q9",
+      "field": "whoItFits.interestScores",
+      "fact": "Social is the highest of the six O*NET interest ratings for high school teachers.",
+      "source": "onet-high-school-interests",
+      "passage": "100 / Social — Work involves helping, teaching, advising, assisting, or providing service to others.",
+      "exactText": true,
+      "covers": "High school teachers of all subjects, United States, O*NET 2026. The rating is for the job, not the major",
+      "figureLeftOut": "100 of 100"
+    },
+    {
+      "id": "f49",
+      "question": "q9",
+      "field": "whoItFits.interestScores",
+      "fact": "Artistic is the second highest of the six O*NET interest ratings for high school teachers.",
+      "source": "onet-high-school-interests",
+      "passage": "46 / Artistic — Work involves creating original visual artwork, performances, written works, food, or music for a variety of media, or applying artistic principles to the design of various objects and materials.",
+      "exactText": true,
+      "covers": "High school teachers of all subjects, United States, O*NET 2026. The rating is for the job, not the major",
+      "figureLeftOut": "46 of 100"
+    },
+    {
+      "id": "f50",
+      "question": "q9",
+      "field": "whoItFits.interestScores",
+      "fact": "Conventional is the third highest of the six O*NET interest ratings for high school teachers.",
+      "source": "onet-high-school-interests",
+      "passage": "44 / Conventional — Work involves following procedures and regulations to organize information or data, typically in a business setting.",
+      "exactText": true,
+      "covers": "High school teachers of all subjects, United States, O*NET 2026. The rating is for the job, not the major",
+      "figureLeftOut": "44 of 100"
+    },
+    {
+      "id": "f51",
+      "question": "q9",
+      "field": "whoItFits.interestScores",
+      "fact": "Investigative is the fourth highest of the six O*NET interest ratings for high school teachers.",
+      "source": "onet-high-school-interests",
+      "passage": "37 / Investigative — Work involves studying and researching non-living objects, living organisms, disease or other forms of impairment, or human behavior.",
+      "exactText": true,
+      "covers": "High school teachers of all subjects, United States, O*NET 2026. The rating is for the job, not the major",
+      "figureLeftOut": "37 of 100"
+    },
+    {
+      "id": "f52",
+      "question": "q9",
+      "field": "whoItFits.interestScores",
+      "fact": "Enterprising is the fifth highest of the six O*NET interest ratings for high school teachers.",
+      "source": "onet-high-school-interests",
+      "passage": "32 / Enterprising — Work involves managing, negotiating, marketing, or selling, typically in a business setting, or leading or advising people in political and legal situations.",
+      "exactText": true,
+      "covers": "High school teachers of all subjects, United States, O*NET 2026. The rating is for the job, not the major",
+      "figureLeftOut": "32 of 100"
+    },
+    {
+      "id": "f53",
+      "question": "q9",
+      "field": "whoItFits.interestScores",
+      "fact": "Realistic is the lowest of the six O*NET interest ratings for high school teachers.",
+      "source": "onet-high-school-interests",
+      "passage": "29 / Realistic — Work involves designing, building, or repairing of equipment, materials, or structures, engaging in physical activity, or working outdoors.",
+      "exactText": true,
+      "covers": "High school teachers of all subjects, United States, O*NET 2026. The rating is for the job, not the major",
+      "figureLeftOut": "29 of 100"
+    },
+    {
+      "id": "f54",
+      "question": "q9",
+      "field": "whoItFits.interestScores",
+      "fact": "Social is the highest of the six O*NET interest ratings for elementary school teachers.",
+      "source": "onet-elementary-school-interests",
+      "passage": "100 / Social — Work involves helping, teaching, advising, assisting, or providing service to others.",
+      "exactText": true,
+      "covers": "Elementary school teachers of all subjects, United States, O*NET 2026. The rating is for the job, not the major",
+      "figureLeftOut": "100 of 100"
+    },
+    {
+      "id": "f55",
+      "question": "q9",
+      "field": "whoItFits.interestScores",
+      "fact": "Artistic is the second highest of the six O*NET interest ratings for elementary school teachers.",
+      "source": "onet-elementary-school-interests",
+      "passage": "48 / Artistic — Work involves creating original visual artwork, performances, written works, food, or music for a variety of media, or applying artistic principles to the design of various objects and materials.",
+      "exactText": true,
+      "covers": "Elementary school teachers of all subjects, United States, O*NET 2026. The rating is for the job, not the major",
+      "figureLeftOut": "48 of 100"
+    },
+    {
+      "id": "f56",
+      "question": "q9",
+      "field": "whoItFits.interestScores",
+      "fact": "Conventional is the third highest of the six O*NET interest ratings for elementary school teachers.",
+      "source": "onet-elementary-school-interests",
+      "passage": "46 / Conventional — Work involves following procedures and regulations to organize information or data, typically in a business setting.",
+      "exactText": true,
+      "covers": "Elementary school teachers of all subjects, United States, O*NET 2026. The rating is for the job, not the major",
+      "figureLeftOut": "46 of 100"
+    },
+    {
+      "id": "f57",
+      "question": "q9",
+      "field": "whoItFits.interestScores",
+      "fact": "Investigative is the fourth highest of the six O*NET interest ratings for elementary school teachers.",
+      "source": "onet-elementary-school-interests",
+      "passage": "39 / Investigative — Work involves studying and researching non-living objects, living organisms, disease or other forms of impairment, or human behavior.",
+      "exactText": true,
+      "covers": "Elementary school teachers of all subjects, United States, O*NET 2026. The rating is for the job, not the major",
+      "figureLeftOut": "39 of 100"
+    },
+    {
+      "id": "f58",
+      "question": "q9",
+      "field": "whoItFits.interestScores",
+      "fact": "Realistic is the fifth highest of the six O*NET interest ratings for elementary school teachers.",
+      "source": "onet-elementary-school-interests",
+      "passage": "27 / Realistic — Work involves designing, building, or repairing of equipment, materials, or structures, engaging in physical activity, or working outdoors.",
+      "exactText": true,
+      "covers": "Elementary school teachers of all subjects, United States, O*NET 2026. The rating is for the job, not the major",
+      "figureLeftOut": "27 of 100"
+    },
+    {
+      "id": "f59",
+      "question": "q9",
+      "field": "whoItFits.interestScores",
+      "fact": "Enterprising is the lowest of the six O*NET interest ratings for elementary school teachers.",
+      "source": "onet-elementary-school-interests",
+      "passage": "26 / Enterprising — Work involves managing, negotiating, marketing, or selling, typically in a business setting, or leading or advising people in political and legal situations.",
+      "exactText": true,
+      "covers": "Elementary school teachers of all subjects, United States, O*NET 2026. The rating is for the job, not the major",
+      "figureLeftOut": "26 of 100"
+    },
+    {
+      "id": "f60",
+      "question": "q9",
+      "field": "whoItFits.interestScores",
+      "fact": "Artistic is the highest of the six O*NET interest ratings for music directors and composers.",
+      "source": "onet-music-director-interests",
+      "passage": "100 / Artistic — Work involves creating original visual artwork, performances, written works, food, or music for a variety of media, or applying artistic principles to the design of various objects and materials.",
+      "exactText": true,
+      "covers": "Music directors and composers, United States, O*NET 2026. The rating is for the job, not the major",
+      "figureLeftOut": "100 of 100"
+    },
+    {
+      "id": "f61",
+      "question": "q9",
+      "field": "whoItFits.interestScores",
+      "fact": "Enterprising is the second highest of the six O*NET interest ratings for music directors and composers.",
+      "source": "onet-music-director-interests",
+      "passage": "64 / Enterprising — Work involves managing, negotiating, marketing, or selling, typically in a business setting, or leading or advising people in political and legal situations.",
+      "exactText": true,
+      "covers": "Music directors and composers, United States, O*NET 2026. The rating is for the job, not the major",
+      "figureLeftOut": "64 of 100"
+    },
+    {
+      "id": "f62",
+      "question": "q9",
+      "field": "whoItFits.interestScores",
+      "fact": "Social is the third highest of the six O*NET interest ratings for music directors and composers.",
+      "source": "onet-music-director-interests",
+      "passage": "34 / Social — Work involves helping, teaching, advising, assisting, or providing service to others.",
+      "exactText": true,
+      "covers": "Music directors and composers, United States, O*NET 2026. The rating is for the job, not the major",
+      "figureLeftOut": "34 of 100"
+    },
+    {
+      "id": "f63",
+      "question": "q9",
+      "field": "whoItFits.interestScores",
+      "fact": "Conventional is the fourth highest of the six O*NET interest ratings for music directors and composers.",
+      "source": "onet-music-director-interests",
+      "passage": "27 / Conventional — Work involves following procedures and regulations to organize information or data, typically in a business setting.",
+      "exactText": true,
+      "covers": "Music directors and composers, United States, O*NET 2026. The rating is for the job, not the major",
+      "figureLeftOut": "27 of 100"
+    },
+    {
+      "id": "f64",
+      "question": "q9",
+      "field": "whoItFits.interestScores",
+      "fact": "Investigative is the fifth highest of the six O*NET interest ratings for music directors and composers.",
+      "source": "onet-music-director-interests",
+      "passage": "21 / Investigative — Work involves studying and researching non-living objects, living organisms, disease or other forms of impairment, or human behavior.",
+      "exactText": true,
+      "covers": "Music directors and composers, United States, O*NET 2026. The rating is for the job, not the major",
+      "figureLeftOut": "21 of 100"
+    },
+    {
+      "id": "f65",
+      "question": "q9",
+      "field": "whoItFits.interestScores",
+      "fact": "Realistic is the lowest of the six O*NET interest ratings for music directors and composers.",
+      "source": "onet-music-director-interests",
+      "passage": "18 / Realistic — Work involves designing, building, or repairing of equipment, materials, or structures, engaging in physical activity, or working outdoors.",
+      "exactText": true,
+      "covers": "Music directors and composers, United States, O*NET 2026. The rating is for the job, not the major",
+      "figureLeftOut": "18 of 100"
+    },
+    {
+      "id": "f66",
+      "question": "q10",
+      "field": "whatItsLike.dayInTheLife",
+      "fact": "The day can start with a class on teaching one family of instruments.",
+      "source": "luther-music-education-day",
+      "passage": "Then, I go to my first class of the day: Percussion Methods.",
+      "exactText": true,
+      "covers": "One instrumental music education student’s account, Luther College (Iowa), June 2026. Not every program or student"
+    },
+    {
+      "id": "f67",
+      "question": "q10",
+      "field": "whatItsLike.dayInTheLife",
+      "fact": "Later in the morning there’s a music history class.",
+      "source": "luther-music-education-day",
+      "passage": "My second class of the day is Music History III.",
+      "exactText": true,
+      "covers": "One instrumental music education student’s account, Luther College (Iowa), June 2026. Not every program or student"
+    },
+    {
+      "id": "f68",
+      "question": "q10",
+      "field": "whatItsLike.dayInTheLife",
+      "fact": "A class on teaching elementary music includes work with children in a real classroom for half the term.",
+      "source": "luther-music-education-day",
+      "passage": "Then, for half of the semester, we get to go to a real classroom and work with elementary students. We make lesson plans and try them for the students.",
+      "exactText": true,
+      "covers": "One instrumental music education student’s account, Luther College (Iowa), June 2026. Not every program or student"
+    },
+    {
+      "id": "f69",
+      "question": "q10",
+      "field": "whatItsLike.dayInTheLife",
+      "fact": "After band rehearsal comes a private lesson.",
+      "source": "luther-music-education-day",
+      "passage": "After band rehearsal, I have my private lesson.",
+      "exactText": true,
+      "covers": "One instrumental music education student’s account, Luther College (Iowa), June 2026. Not every program or student"
+    },
+    {
+      "id": "f70",
+      "question": "q10",
+      "field": "whatItsLike.dayInTheLife",
+      "fact": "Homework fits into the afternoon and evening, and is mostly lesson plans or reading.",
+      "source": "luther-music-education-day",
+      "passage": "Most of my homework is made up of lesson plans or textbook readings.",
+      "exactText": true,
+      "covers": "One instrumental music education student’s account, Luther College (Iowa), June 2026. Not every program or student"
+    },
+    {
+      "id": "f71",
+      "question": "q10",
+      "field": "whatItsLike.dayInTheLife",
+      "fact": "Evenings often go to recitals, and a set number are required.",
+      "source": "luther-music-education-day",
+      "passage": "One of the music requirements is to go to 12 recitals per semester. There are recitals almost every weekend and a lot of evenings, so I try to get them done throughout the semester.",
+      "exactText": true,
+      "covers": "One instrumental music education student’s account, Luther College (Iowa), June 2026. Not every program or student",
+      "figureLeftOut": "12 recitals a semester"
+    },
+    {
+      "id": "f72",
+      "question": "q11",
+      "field": "getReady.howYouGetIn",
+      "fact": "Most music programs ask for an audition, either to get in or to place students.",
+      "source": "nasm-students-and-parents",
+      "passage": "Most music programs require auditions for entrance or placement.",
+      "exactText": true,
+      "covers": "Advice from the National Association of Schools of Music, United States. The page has no date"
+    },
+    {
+      "id": "f73",
+      "question": "q11",
+      "field": "getReady.howYouGetIn",
+      "fact": "Some programs are strict about auditions before you start. Others let you in first and decide later whether you can stay in the major.",
+      "source": "nasm-students-and-parents",
+      "passage": "For example, some have stringent audition requirements prior to admission while others have open admission policies followed by thorough examinations at some point in the program to determine whether the student may continue as a music major.",
+      "exactText": true,
+      "covers": "Advice from the National Association of Schools of Music, United States. The page has no date"
+    },
+    {
+      "id": "f74",
+      "question": "q11",
+      "field": "getReady.howYouGetIn",
+      "fact": "Applying to the college and applying to the music school are often separate.",
+      "source": "ohio-state-music-audition-tips",
+      "passage": "Often, application to the university is separate from application the music school.",
+      "exactText": true,
+      "covers": "General advice from The Ohio State University’s School of Music, no date shown"
+    },
+    {
+      "id": "f75",
+      "question": "q11",
+      "field": "getReady.howYouGetIn",
+      "fact": "At one college, music education applicants do a second audition of their own, as well as the one on their instrument.",
+      "source": "northwestern-music-education-audition",
+      "passage": "Music education applicants ALSO will have a separate music education audition consisting of the following four components:",
+      "exactText": true,
+      "covers": "Northwestern University only, page read January 1, 2027, no date shown. Other colleges may differ"
+    },
+    {
+      "id": "f76",
+      "question": "q11",
+      "field": "getReady.howYouGetIn",
+      "fact": "Students also apply to the teaching part of the program partway through college.",
+      "source": "central-florida-music-education",
+      "passage": "Application into the Professional Program must be made at the conclusion of 45 hours of course work.",
+      "exactText": true,
+      "covers": "University of Central Florida only, page read January 1, 2027, no date shown. Other colleges may differ",
+      "figureLeftOut": "45 credit hours"
+    },
+    {
+      "id": "f77",
+      "question": "q11",
+      "field": "getReady.howYouGetIn",
+      "fact": "To get into the teaching part, students need a minimum GPA.",
+      "source": "central-florida-music-education",
+      "passage": "Have a minimum overall GPA of 3.0 and a grade of \"C\" (2.0) or better in each performance, education, and music education course.",
+      "exactText": true,
+      "covers": "University of Central Florida only, page read January 1, 2027, no date shown. Other colleges may differ",
+      "figureLeftOut": "3.0"
+    },
+    {
+      "id": "f78",
+      "question": "q11",
+      "field": "getReady.howYouGetIn",
+      "fact": "At another college, students apply to the teacher education program in the second year.",
+      "source": "memphis-choral-music-education-plan",
+      "passage": "SOPHOMORE / Submit TEP application before 1/31",
+      "exactText": true,
+      "covers": "University of Memphis only, choral music education sample plan, 2026-27 catalog. Other colleges may differ. TEP is the teacher education program",
+      "figureLeftOut": "January 31"
+    },
+    {
+      "id": "f79",
+      "question": "q12",
+      "field": "getReady.whereToCheck",
+      "fact": "Get each school’s admission requirements early, from the school itself.",
+      "source": "nasm-students-and-parents",
+      "passage": "Begin by obtaining the admission requirements of schools you may wish to attend, the earlier, the better.",
+      "exactText": true,
+      "covers": "Advice from the National Association of Schools of Music, United States. The page has no date"
+    },
+    {
+      "id": "f80",
+      "question": "q12",
+      "field": "getReady.whereToCheck",
+      "fact": "Ask the music program directly for its requirements.",
+      "source": "nasm-students-and-parents",
+      "passage": "For specific application requirements, contact NASM accredited institutions directly.",
+      "exactText": true,
+      "covers": "Advice from the National Association of Schools of Music, United States. The page has no date"
+    },
+    {
+      "id": "f81",
+      "question": "q12",
+      "field": "getReady.whereToCheck",
+      "fact": "The National Association of Schools of Music has a free directory to search for accredited programs.",
+      "source": "nasm-accredited-institutions",
+      "passage": "Please use the search functions below to access the Directory List of NASM Accredited Institutions.",
+      "exactText": true,
+      "covers": "Colleges and schools accredited by the association, United States. Accreditation is voluntary, so a program that isn’t listed can still be good"
+    },
+    {
+      "id": "f82",
+      "question": "q12",
+      "field": "getReady.whereToCheck",
+      "fact": "Colleges must list the states where a program does and doesn’t meet the schooling rules for a license.",
+      "source": "federal-license-disclosure-rule",
+      "passage": "If an educational program is designed to meet educational requirements for a specific professional license or certification that is required for employment in an occupation, or is advertised as meeting such requirements, a list of all States where the institution has determined, including as part of the institution's obligation under § 668.14(b)(32) , that the program does and does not meet such requirements; and",
+      "exactText": true,
+      "covers": "Colleges that take federal student aid, United States, copy read January 1, 2027"
+    },
+    {
+      "id": "f83",
+      "question": "q12",
+      "field": "getReady.whereToCheck",
+      "fact": "One college links its license list from the program page.",
+      "source": "central-florida-music-education",
+      "passage": "For more information on how this program may prepare you in that regard, please visit the licensure disclosure for the Music Education BME program .",
+      "exactText": true,
+      "covers": "University of Central Florida only, page read January 1, 2027, no date shown. Other colleges may differ"
+    },
+    {
+      "id": "f84",
+      "question": "q13",
+      "field": "getReady.collegesLookFor.everyone",
+      "fact": "Applicants play or sing an audition on their main instrument.",
+      "source": "northwestern-music-education-audition",
+      "passage": "All Music Education applicants must submit prescreening materials (if required for the applicant's instrument) and complete a performance audition on their primary instrument.",
+      "exactText": true,
+      "covers": "Northwestern University only, page read January 1, 2027, no date shown. Other colleges may differ"
+    },
+    {
+      "id": "f85",
+      "question": "q13",
+      "field": "getReady.collegesLookFor.everyone",
+      "fact": "Applicants perform two pieces that contrast with each other.",
+      "source": "millersville-music-education-audition",
+      "passage": "You should prepare and perform two contrasting pieces of repertoire that best demonstrates your level of musical and technical mastery.",
+      "exactText": true,
+      "covers": "Millersville University only, page read January 1, 2027, no date shown. Other colleges may differ"
+    },
+    {
+      "id": "f86",
+      "question": "q13",
+      "field": "getReady.collegesLookFor.everyone",
+      "fact": "There can be an interview about why you want to teach music.",
+      "source": "northwestern-music-education-audition",
+      "passage": "An interview consisting of questions relevant to your interests in music teaching and learning among children and adolescents.",
+      "exactText": true,
+      "covers": "Northwestern University only, page read January 1, 2027, no date shown. Other colleges may differ. Millersville, Southern Methodist and Central Florida also interview applicants"
+    },
+    {
+      "id": "f87",
+      "question": "q13",
+      "field": "getReady.collegesLookFor.everyone",
+      "fact": "Another college also asks for an interview with the music education teachers.",
+      "source": "smu-music-audition-requirements",
+      "passage": "In addition to performing an audition on their principal instrument as outlined below, an interview must be completed with the music education or music therapy faculty.",
+      "exactText": true,
+      "covers": "Southern Methodist University only, page read January 1, 2027, no date shown. Other colleges may differ"
+    },
+    {
+      "id": "f88",
+      "question": "q13",
+      "field": "getReady.collegesLookFor.everyone",
+      "fact": "Sight-singing and piano checks can be there only to see where you’re starting from.",
+      "source": "northwestern-music-education-audition",
+      "passage": "*The diagnostic exams are just to help determine what your entry level skills are in these areas.",
+      "exactText": true,
+      "covers": "Northwestern University only, page read January 1, 2027, no date shown. Other colleges may differ"
+    },
+    {
+      "id": "f89",
+      "question": "q13",
+      "field": "getReady.collegesLookFor.everyone",
+      "fact": "A theory test can be used to place you in the right class, not to keep you out.",
+      "source": "millersville-music-education-audition",
+      "passage": "The Music Theory Evaluation is a Diagnostic Tool that the department uses in order to place incoming students into a theory class that matches their knowledge of music.",
+      "exactText": true,
+      "covers": "Millersville University only, page read January 1, 2027, no date shown. Other colleges may differ. The same page requires a minimum level of singing and ear skills"
+    },
+    {
+      "id": "f90",
+      "question": "q13",
+      "field": "getReady.collegesLookFor.everyone",
+      "fact": "The college itself looks most at high school grades and how hard the classes were.",
+      "source": "nacac-admission-factors",
+      "passage": "For the Fall 2023 admission cycle, NACAC member four-year colleges reported that the most important factors in admission decisions were grades in high school courses and strength of the high school curriculum.",
+      "exactText": true,
+      "covers": "First-year applicants to NACAC member four-year colleges, fall 2023. It’s about the college, not the music program",
+      "figureLeftOut": "Fall 2023"
+    },
+    {
+      "id": "f91",
+      "question": "q14",
+      "field": "getReady.collegesLookFor.transfer",
+      "fact": "Music majors who transfer still have to audition.",
+      "source": "central-washington-music-transfer",
+      "passage": "Even though you may have been a music major at your previous institution, whether 4-year university or 2-year college, in order to be accepted into the department as a music major you must first be accepted by audition in a primary area .",
+      "exactText": true,
+      "covers": "Central Washington University only, page read January 1, 2027, no date shown. Other colleges may differ"
+    },
+    {
+      "id": "f92",
+      "question": "q14",
+      "field": "getReady.collegesLookFor.transfer",
+      "fact": "Transfer students need both an audition and an interview.",
+      "source": "central-florida-music-education",
+      "passage": "Students transferring to UCF must pass an audition and interview to be accepted into the music education program",
+      "exactText": true,
+      "covers": "University of Central Florida only, page read January 1, 2027, no date shown. Other colleges may differ"
+    },
+    {
+      "id": "f93",
+      "question": "q14",
+      "field": "getReady.collegesLookFor.transfer",
+      "fact": "Which credits count depends on a theory test, a piano test and the audition.",
+      "source": "central-washington-music-transfer",
+      "passage": "The accepted credits are also dependent on the results of the theory placement exam and the piano placement exam, and the audition for the applied instructor.",
+      "exactText": true,
+      "covers": "Central Washington University only, page read January 1, 2027, no date shown. Other colleges may differ"
+    },
+    {
+      "id": "f94",
+      "question": "q14",
+      "field": "getReady.collegesLookFor.transfer",
+      "fact": "A transfer student with no music classes starts as a first-year, and the degree takes at least four more years.",
+      "source": "central-washington-music-transfer",
+      "passage": "If you do not have any courses in these areas, then you will begin at the first year level as a music major at CWU. Yes, you will be a freshman and it will take a minimum of four years to complete your music degree, follow the Freshman instructions our Incoming Music Students page.",
+      "exactText": true,
+      "covers": "Central Washington University only, page read January 1, 2027, no date shown. Other colleges may differ",
+      "figureLeftOut": "At least four years"
+    },
+    {
+      "id": "f95",
+      "question": "q14",
+      "field": "getReady.collegesLookFor.transfer",
+      "fact": "Transfer students can lose a lot of time if they aren’t ready for the second-year performance exam.",
+      "source": "southern-mississippi-music-transfer",
+      "passage": "Transfer students can lose quite a bit of time at Southern Miss if they are not already on track to take this jury before they arrive.",
+      "exactText": true,
+      "covers": "University of Southern Mississippi only, page updated February 6, 2026. Other colleges may differ"
+    },
+    {
+      "id": "f96",
+      "question": "q15",
+      "field": "getReady.whatToDo.communityCollege",
+      "fact": "Theory, ear training and general classes can be taken at a community college and count toward the degree.",
+      "source": "north-texas-music-education-transfer-guide",
+      "passage": "MUTH 1400 MUSI 1311 / MUTH 1410 MUSI 1116 / ENGL 1310 ENGL 1301 / UNT Core: Mathematics See list of approves courses",
+      "exactText": true,
+      "covers": "University of North Texas only, band path, 2024-25 transfer guide, revised July 19, 2024. Texas community college course numbers. Other colleges may differ"
+    },
+    {
+      "id": "f97",
+      "question": "q15",
+      "field": "getReady.whatToDo.communityCollege",
+      "fact": "Ensembles have no community college match in this guide.",
+      "source": "north-texas-music-education-transfer-guide",
+      "passage": "MULB 18xx1 N/A / MUED 2310 N/A",
+      "exactText": true,
+      "covers": "University of North Texas only, band path, 2024-25 transfer guide. MULB is a lab ensemble course and MUED is a music education course. Other colleges may differ"
+    },
+    {
+      "id": "f98",
+      "question": "q15",
+      "field": "getReady.whatToDo.communityCollege",
+      "fact": "Lessons taken somewhere else may not count the same.",
+      "source": "north-texas-music-education-transfer-guide",
+      "passage": "Lessons from any other school are not automatically equivalent to UNT lessons.",
+      "exactText": true,
+      "covers": "University of North Texas only, band path, 2024-25 transfer guide, revised July 19, 2024. Other colleges may differ"
+    },
+    {
+      "id": "f99",
+      "question": "q15",
+      "field": "getReady.whatToDo.communityCollege",
+      "fact": "At one college, theory and ear training classes from other colleges usually don’t count toward the degree’s theory requirement.",
+      "source": "bowling-green-music-placement",
+      "passage": "Music Theory and Aural Skills credits taken at other institutions typically transfer to BGSU as generic music credits and will not fulfill the music theory and aural skills credits required of the degree plans at BGSU.",
+      "exactText": true,
+      "covers": "Bowling Green State University only, page updated December 15, 2025. Other colleges may differ. It makes an exception for the full four-course sequence from an Ohio school covered by the state’s transfer rules, and students can test out"
+    },
+    {
+      "id": "f100",
+      "question": "q15",
+      "field": "getReady.whatToDo.communityCollege",
+      "fact": "Another college takes two years of theory, two years of lessons and basic piano.",
+      "source": "central-washington-music-transfer",
+      "passage": "We can accept credits for: / Two years of Music Theory (Written and Aural Skills.) / Two years of Applied lessons on a major instrument or voice. / Have developed basic piano skills (if piano is not your major instrument.)",
+      "exactText": true,
+      "covers": "Central Washington University only, page read January 1, 2027, no date shown. Other colleges may differ. It depends on placement tests and the audition",
+      "figureLeftOut": "Two years"
+    },
+    {
+      "id": "f101",
+      "question": "q15",
+      "field": "getReady.whatToDo.communityCollege",
+      "fact": "Florida’s common prerequisites for this major include four terms each of theory, ear training, piano and ensembles, plus an introduction to teaching.",
+      "source": "florida-music-education-prerequisites",
+      "passage": "MUT1111 MUSIC THEORY I / MUT1112 MUSIC THEORY II / MUT2116 MUSIC THEORY III / MUT2117 MUSIC THEORY IV / MUT1241 SIGHT SINGING AND EAR TRAINING / MUT1242 EAR TRAINING & SIGHT SINGING II / MUT2246 EAR TRAINING & SIGHT SINGING III / MUT2247 EAR TRAINING & SIGHT SINGING IV / Piano Proficiency Requirement / Repeat the course work for 4 semesters / MVK1111 CLASS PIANO I / National Accreditation Requirement / Repeat the course work for 4 semesters / MUNx000-x999 Music Ensembles / EDF2005 INTRODUCTION TO THE TEACHING PROFESSION",
+      "exactText": true,
+      "covers": "Florida public colleges, 2026-27 manual, entry for the University of Central Florida. The University of West Florida says they’re needed to graduate, not to get in",
+      "figureLeftOut": "4 semesters"
+    },
+    {
+      "id": "f102",
+      "question": "q15",
+      "field": "getReady.whatToDo.communityCollege",
+      "fact": "Accreditation doesn’t promise that credits will transfer.",
+      "source": "nasm-students-and-parents",
+      "passage": "accreditation alone does not ensure that an institution will accept transfer credits.",
+      "exactText": true,
+      "covers": "Advice from the National Association of Schools of Music, United States. The page has no date"
+    },
+    {
+      "id": "f103",
+      "question": "q16",
+      "field": "getReady.pathway.communityCollege",
+      "fact": "In a two-year music program made for transfer, students take lessons or performance classes the whole time.",
+      "source": "nasm-handbook-2025-26",
+      "passage": "Students shall be required to study performance privately or in classes throughout the two-year period.",
+      "exactText": true,
+      "covers": "Two-year college music programs accredited by the National Association of Schools of Music, United States, 2025-26 edition. Many community colleges aren’t accredited by it"
+    },
+    {
+      "id": "f104",
+      "question": "q16",
+      "field": "getReady.pathway.communityCollege",
+      "fact": "They also play or sing in a group every term.",
+      "source": "nasm-handbook-2025-26",
+      "passage": "Students shall be required to participate in at least one chamber or large ensemble each semester throughout the two-year period.",
+      "exactText": true,
+      "covers": "Two-year college music programs accredited by the National Association of Schools of Music, United States, 2025-26 edition"
+    },
+    {
+      "id": "f105",
+      "question": "q16",
+      "field": "getReady.pathway.communityCollege",
+      "fact": "Accredited two-year colleges normally offer a first course in music education.",
+      "source": "nasm-handbook-2025-26",
+      "passage": "Normally, two-year institutions offer at least one introductory course in music education.",
+      "exactText": true,
+      "covers": "Two-year college music programs accredited by the National Association of Schools of Music, United States, 2025-26 edition"
+    },
+    {
+      "id": "f106",
+      "question": "q16",
+      "field": "getReady.pathway.communityCollege",
+      "fact": "In the first year, ask for the list of transfer agreements, or ask each four-year college for its transfer rules.",
+      "source": "nasm-students-and-parents",
+      "passage": "Students at community colleges intending to transfer to four year institutions should get a list of articulation (transfer) agreements the community colleges maintain with other institutions, or inquire at the beginning of the freshman year regarding the transfer requirements and policies of institutions to which the student may transfer.",
+      "exactText": true,
+      "covers": "Advice from the National Association of Schools of Music, United States. The page has no date"
+    },
+    {
+      "id": "f107",
+      "question": "q16",
+      "field": "getReady.pathway.communityCollege",
+      "fact": "Transfer students should start the audition process as early as they can. They can’t take classes for music majors until they’ve auditioned and been accepted.",
+      "source": "central-washington-music-transfer",
+      "passage": "If you have not yet auditioned, it's critical you begin the process explained on our Music Program Auditions & Admissions ASAP! You may not register for music major courses, until you have auditioned and been accepted.",
+      "exactText": true,
+      "covers": "Central Washington University only, page read January 1, 2027, no date shown. Other colleges may differ. It says to start the audition process early. It doesn’t say to work with a teacher"
+    },
+    {
+      "id": "f108",
+      "question": "q16",
+      "field": "getReady.pathway.communityCollege",
+      "fact": "Contact the music program at least one term before you transfer.",
+      "source": "west-florida-music-education",
+      "passage": "Transfer students are advised to contact the Williams School of Music at least one semester prior to their anticipated date of enrollment in order to ensure a smooth transition into the music curriculum at UWF.",
+      "exactText": true,
+      "covers": "University of West Florida only, 2026-27 catalog. Other colleges may differ. This is about first contact. The same page sets an earlier audition deadline (f155)",
+      "figureLeftOut": "One semester"
+    },
+    {
+      "id": "f109",
+      "question": "q16",
+      "field": "getReady.pathway.communityCollege",
+      "fact": "Everyone has to pass a piano test to graduate, including transfer students.",
+      "source": "north-texas-music-education-transfer-guide",
+      "passage": "All Music Education majors are required to pass the UNT Piano Proficiency exam for graduation.",
+      "exactText": true,
+      "covers": "University of North Texas only, band path, 2024-25 transfer guide, revised July 19, 2024. Other colleges may differ"
+    },
+    {
+      "id": "f110",
+      "question": "q17",
+      "field": "getReady.pathway.highSchool",
+      "fact": "Start getting ready years ahead: take lessons, go to concerts and listen to recordings.",
+      "source": "ohio-state-music-audition-tips",
+      "passage": "Prepare to be a music student — start years in advance / Take lessons. Attend live concerts. Listen to recordings.",
+      "exactText": true,
+      "covers": "General advice from The Ohio State University’s School of Music, no date shown"
+    },
+    {
+      "id": "f111",
+      "question": "q17",
+      "field": "getReady.pathway.highSchool",
+      "fact": "Learn some piano and singing, even if they aren’t your main instrument.",
+      "source": "ohio-state-music-audition-tips",
+      "passage": "If not your primary instruments, consider at least a few years of piano lessons and take some voice lessons.",
+      "exactText": true,
+      "covers": "General advice from The Ohio State University’s School of Music, no date shown",
+      "figureLeftOut": "A few years"
+    },
+    {
+      "id": "f112",
+      "question": "q17",
+      "field": "getReady.pathway.highSchool",
+      "fact": "Play or sing in as many kinds of groups as you can.",
+      "source": "nasm-students-and-parents",
+      "passage": "Ensemble experiences of all kinds should be sought.",
+      "exactText": true,
+      "covers": "Advice from the National Association of Schools of Music, United States. The page has no date. It says how to prepare, not what you need to get in"
+    },
+    {
+      "id": "f113",
+      "question": "q17",
+      "field": "getReady.pathway.highSchool",
+      "fact": "Ask your music teachers about theory, or take AP Music if your school has it.",
+      "source": "nasm-students-and-parents",
+      "passage": "Work with your music teachers, enroll in an AP music course if it is available in your high school, take classes at your community music school, and otherwise explore opportunities to gain initial acquaintance with this material.",
+      "exactText": true,
+      "covers": "Advice from the National Association of Schools of Music, United States. The page has no date"
+    },
+    {
+      "id": "f114",
+      "question": "q17",
+      "field": "getReady.pathway.highSchool",
+      "fact": "Future teachers should try to watch classes and help teach, with a teacher guiding them.",
+      "source": "nasm-students-and-parents",
+      "passage": "For example, composers should practice composing, prospective teachers should try to observe and gain teaching experiences under appropriate supervision, those interested in music scholarship or criticism should practice writing and speaking on musical topics.",
+      "exactText": true,
+      "covers": "Advice from the National Association of Schools of Music, United States. The page has no date"
+    },
+    {
+      "id": "f115",
+      "question": "q17",
+      "field": "getReady.pathway.highSchool",
+      "fact": "This is how to prepare, not a list of what you must do to get in.",
+      "source": "nasm-students-and-parents",
+      "passage": "The suggestions below indicate how you can best prepare during the high school years, not what you must achieve to apply or be accepted.",
+      "exactText": true,
+      "covers": "Advice from the National Association of Schools of Music, United States. The page has no date"
+    },
+    {
+      "id": "f116",
+      "question": "q17",
+      "field": "getReady.pathway.highSchool",
+      "fact": "At one college, students should contact the music school in the fall of senior year.",
+      "source": "west-florida-music-education",
+      "passage": "Entering freshmen are advised to contact the Williams School of Music in the fall semester of their senior year in high school in order to secure information regarding scholarship auditions and general information",
+      "exactText": true,
+      "covers": "University of West Florida only, 2026-27 catalog. Other colleges may differ"
+    },
+    {
+      "id": "f117",
+      "question": "q17",
+      "field": "getReady.pathway.highSchool",
+      "fact": "Apply and audition at more than two schools, so you have a choice.",
+      "source": "ohio-state-music-audition-tips",
+      "passage": "Apply to and audition at more than two schools so you will have a choice.",
+      "exactText": true,
+      "covers": "General advice from The Ohio State University’s School of Music, no date shown",
+      "figureLeftOut": "More than two"
+    },
+    {
+      "id": "f118",
+      "question": "q18",
+      "field": "careers.beforeFirstJob",
+      "fact": "Student teaching is full-time for a whole term, with an experienced, licensed teacher.",
+      "source": "unlv-music-student-teaching",
+      "passage": "Student teaching is a full-time, full semester carefully supervised experience with a certified and experienced teacher.",
+      "exactText": true,
+      "covers": "University of Nevada, Las Vegas only, page updated September 30, 2026. Other colleges may differ"
+    },
+    {
+      "id": "f119",
+      "question": "q18",
+      "field": "careers.beforeFirstJob",
+      "fact": "To get a license, teachers usually need a bachelor’s degree, student teaching, a background check and tests. The details depend on the state.",
+      "source": "bls-high-school-teachers",
+      "passage": "Requirements for certification or licensure vary by state but generally involve the following: / A bachelor's degree with a minimum grade point average / Completion of a student-teaching program / Passing a background check / Passing a general teaching certification test, as well as a test that demonstrates their knowledge in the subject they will teach.",
+      "exactText": false,
+      "covers": "Public high school teachers of all subjects, United States"
+    },
+    {
+      "id": "f120",
+      "question": "q18",
+      "field": "careers.beforeFirstJob",
+      "fact": "Every state requires public school teachers to have a license.",
+      "source": "bls-high-school-teachers",
+      "passage": "All states require teachers in public schools to be licensed or certified in the specific grade level they will teach.",
+      "exactText": false,
+      "covers": "Public high school teachers, United States"
+    },
+    {
+      "id": "f121",
+      "question": "q18",
+      "field": "careers.beforeFirstJob",
+      "fact": "Private schools usually don’t require a license.",
+      "source": "bls-high-school-teachers",
+      "passage": "Those who teach in private schools typically are not required to be licensed.",
+      "exactText": false,
+      "covers": "Private high school teachers, United States"
+    },
+    {
+      "id": "f122",
+      "question": "q18",
+      "field": "careers.beforeFirstJob",
+      "fact": "Almost every state has a test on music knowledge.",
+      "source": "ecs-music-educator-tests",
+      "passage": "All states require a content knowledge test for licensure except Iowa.",
+      "exactText": true,
+      "covers": "All states, February 15, 2023. The source says it may not be complete. Its own table shows Montana’s test as one option, so “almost every state” is safer",
+      "figureLeftOut": "All states but Iowa"
+    },
+    {
+      "id": "f123",
+      "question": "q18",
+      "field": "careers.beforeFirstJob",
+      "fact": "In Florida, this college’s students must pass three state tests, one of them on music.",
+      "source": "west-florida-music-education",
+      "passage": "In addition to successful completion of coursework, the student must pass the three Florida Teaching Certification Exams (FTCE - General Knowledge, Music Subject Matter, and Professional Area) to be eligible for a FLDOE letter of eligibility for certification in Florida.",
+      "exactText": true,
+      "covers": "Florida, University of West Florida 2026-27 catalog",
+      "figureLeftOut": "Three"
+    },
+    {
+      "id": "f124",
+      "question": "q19",
+      "field": "careers.jobs.line",
+      "fact": "In Texas, one music certificate covers every grade, from early childhood through 12th grade.",
+      "source": "texas-education-agency-educator-standards",
+      "passage": "The standards for all-level certificates are found below: / Music (Grades EC-12): The standards include Music (Grades EC-12) and Pedagogy and Professional Responsibilities (EC-Grade 12)",
+      "exactText": true,
+      "covers": "Texas only, page read January 1, 2027, no date shown. EC means early childhood. Texas calls the license a certificate. Separately, the state’s general certificate for early childhood through 6th grade also includes music standards"
+    },
+    {
+      "id": "f125",
+      "question": "q19",
+      "field": "careers.jobs.line",
+      "fact": "Iowa has two music endorsements for teachers: one for kindergarten through 8th grade, and one for 5th through 12th grade.",
+      "source": "iowa-teacher-endorsement-rule",
+      "passage": "Music. K-8 and 5-12. Completion of 24 semester hours in music to include coursework in music theory (at least two courses), music history (at least two courses), applied music, a methods course in each of the following: general, choral, and instrumental music, and for the 5-12 endorsement only, coursework in conducting.",
+      "exactText": true,
+      "covers": "Iowa only, rule 282—13.10, last changed effective February 26, 2025. These are endorsements, which are added to a teaching license. Middle school grades fall under both",
+      "figureLeftOut": "24 semester hours"
+    },
+    {
+      "id": "f126",
+      "question": "q20",
+      "field": "careers.jobs.line",
+      "fact": "People who lead music work with church choirs, youth orchestras, and school or college groups.",
+      "source": "bls-music-directors-and-composers",
+      "passage": "Music directors may work with a variety of musical groups, including church choirs, youth orchestras, and high school or college bands, choirs, or orchestras.",
+      "exactText": false,
+      "covers": "Music directors and composers, United States. The source doesn’t say what they majored in"
+    },
+    {
+      "id": "f127",
+      "question": "q20",
+      "field": "careers.jobs.line",
+      "fact": "Some of them also teach music in schools.",
+      "source": "bls-music-directors-and-composers",
+      "passage": "Others teach music in elementary, middle, or high schools.",
+      "exactText": false,
+      "covers": "Music directors and composers, United States"
+    },
+    {
+      "id": "f128",
+      "question": "q20",
+      "field": "careers.jobs.line",
+      "fact": "Some work as a singer or player in a group before they lead one.",
+      "source": "bls-music-directors-and-composers",
+      "passage": "Music directors and composers may work as musicians and singers in a group, a choir, or an orchestra before they take on a leadership role.",
+      "exactText": false,
+      "covers": "Music directors and composers, United States. The source says “may”"
+    },
+    {
+      "id": "f129",
+      "question": "q20",
+      "field": "careers.jobs.line",
+      "fact": "Part-time work is common.",
+      "source": "bls-music-directors-and-composers",
+      "passage": "Part-time work is common for music directors and composers, and work schedules may vary.",
+      "exactText": false,
+      "covers": "Music directors and composers, United States"
+    },
+    {
+      "id": "f130",
+      "question": "q20",
+      "field": "careers.jobs.line",
+      "fact": "School music programs can be cut when money is short.",
+      "source": "bls-music-directors-and-composers",
+      "passage": "In addition, growth may be limited for music directors in schools due to struggles with school funding, and music programs may be cut.",
+      "exactText": false,
+      "covers": "Music directors in schools, United States"
+    },
+    {
+      "id": "f131",
+      "question": "q20",
+      "field": "careers.jobs.line",
+      "fact": "When states and towns are short of money, schools may lay off teachers.",
+      "source": "bls-high-school-teachers",
+      "passage": "If state and local governments experience budget deficits, school boards may lay off employees, including teachers.",
+      "exactText": false,
+      "covers": "High school teachers of all subjects, United States"
+    },
+    {
+      "id": "f132",
+      "question": "q21",
+      "field": "careers.whatAiChanges",
+      "fact": "AI can check whether a student’s pitch and rhythm are right, and grade theory and ear training.",
+      "source": "nafme-ai-guiding-principles",
+      "passage": "AI is great for handling the technical side of music assessment: / Checking pitch and rhythmic accuracy / Grading theory and ear training exercises",
+      "exactText": true,
+      "covers": "Guidance from the National Association for Music Education, United States, July 29, 2025"
+    },
+    {
+      "id": "f133",
+      "question": "q21",
+      "field": "careers.whatAiChanges",
+      "fact": "AI can help draft emails to parents.",
+      "source": "nafme-ai-guiding-principles",
+      "passage": "AI-Powered Communication / Drafting parent emails, newsletters, and announcements",
+      "exactText": true,
+      "covers": "Guidance from the National Association for Music Education, United States, July 29, 2025"
+    },
+    {
+      "id": "f134",
+      "question": "q21",
+      "field": "careers.whatAiChanges",
+      "fact": "AI can help write lesson plans.",
+      "source": "nafme-ai-guiding-principles",
+      "passage": "Generating Custom Lesson Plans / Creating detailed, standards-aligned lesson plans for music theory, history, and performance",
+      "exactText": true,
+      "covers": "Guidance from the National Association for Music Education, United States, July 29, 2025"
+    },
+    {
+      "id": "f135",
+      "question": "q21",
+      "field": "careers.whatAiChanges",
+      "fact": "AI can’t judge how expressive a performance is the way a teacher can.",
+      "source": "nafme-ai-guiding-principles",
+      "passage": "It really can’t judge musicality, expression, interpretation, or stage presence the way a teacher can.",
+      "exactText": true,
+      "covers": "Guidance from the National Association for Music Education, United States, July 29, 2025"
+    },
+    {
+      "id": "f136",
+      "question": "q21",
+      "field": "careers.whatAiChanges",
+      "fact": "Supporting and mentoring students stays with the teacher.",
+      "source": "nafme-ai-guiding-principles",
+      "passage": "While AI can assist with certain tasks, it cannot replicate the essential human aspects of music teaching, such as social-emotional support, mentorship, and fostering musical expressivity.",
+      "exactText": true,
+      "covers": "Guidance from the National Association for Music Education, United States, July 29, 2025"
+    },
+    {
+      "id": "f137",
+      "question": "q21",
+      "field": "careers.whatAiChanges",
+      "fact": "AI that performs live with a large group isn’t available yet, but the association expects it.",
+      "source": "nafme-ai-guiding-principles",
+      "passage": "AI models for live large ensemble performances are not currently available, but someday they will be.",
+      "exactText": true,
+      "covers": "Guidance from the National Association for Music Education, United States, July 29, 2025"
+    },
+    {
+      "id": "f138",
+      "question": "q21",
+      "field": "careers.whatAiChanges",
+      "fact": "A high AI rating from BLS doesn’t mean jobs will go away.",
+      "source": "bls-ai",
+      "passage": "Exposure does not imply job loss, productivity gains, automation probability, or wage effects.",
+      "exactText": false,
+      "covers": "All jobs BLS rates, United States, page updated November 30, 2026"
+    },
+    {
+      "id": "f139",
+      "question": "q22",
+      "field": "getReady.tips",
+      "fact": "Everything on musictheory.net is free, with no ads.",
+      "source": "musictheory-net-faq",
+      "passage": "Yes, all content on the site is available free of charge and without ads.",
+      "exactText": true,
+      "covers": "musictheory.net, page read January 1, 2027"
+    },
+    {
+      "id": "f140",
+      "question": "q22",
+      "field": "getReady.tips",
+      "fact": "Open Music Theory is a free online textbook for college music theory, and it works on a phone.",
+      "source": "open-music-theory-introduction",
+      "passage": "Unlike textbooks from big name publishers which cost hundreds of dollars, OMT is completely free to use. / The whole textbook is natively online and responsive to mobile devices, which means students can comfortably use the textbook on their smartphones.",
+      "exactText": true,
+      "covers": "Open Music Theory, page read January 1, 2027. It’s written for college students"
+    },
+    {
+      "id": "f141",
+      "question": "q22",
+      "field": "getReady.tips",
+      "fact": "Record yourself and practice playing all the way through and from different places.",
+      "source": "ohio-state-music-audition-tips",
+      "passage": "Record your music. Practice playing straight through and starting at different places.",
+      "exactText": true,
+      "covers": "General advice from The Ohio State University’s School of Music, no date shown"
+    },
+    {
+      "id": "f142",
+      "question": "q22",
+      "field": "getReady.tips",
+      "fact": "Some colleges give a free trial lesson, so ask.",
+      "source": "pepperdine-music-audition-tips",
+      "passage": "On a case-by-case basis, Pepperdine offers free, half-hour trial lessons for you and our professors.",
+      "exactText": true,
+      "covers": "Pepperdine University only, page read January 1, 2027, no date shown. Other colleges may differ. “Some colleges” needs more than this one source, so name it or say “ask whether”",
+      "figureLeftOut": "Half an hour"
+    },
+    {
+      "id": "f143",
+      "question": "q23",
+      "field": "getReady.tips",
+      "fact": "The Association of Concert Bands has a free directory for finding a community band near you.",
+      "source": "concert-bands-find-a-band",
+      "passage": "The directory is searchable by Band Name, City, State, or you can enter your location and it will sort the bands by distance.",
+      "exactText": true,
+      "covers": "Member bands that chose to be listed. Concert bands only, not choirs or orchestras. The page doesn’t say whether bands take beginners or charge dues"
+    },
+    {
+      "id": "f144",
+      "question": "q23",
+      "field": "getReady.tips",
+      "fact": "A free online textbook can cover music theory if the college doesn’t teach it.",
+      "source": "open-music-theory-introduction",
+      "passage": "Open Music Theory (OMT) is an open educational resource intended to serve as the primary text and workbook for undergraduate music theory courses.",
+      "exactText": true,
+      "covers": "Open Music Theory, page read January 1, 2027. Studying it alone earns no college credit"
+    },
+    {
+      "id": "f145",
+      "question": "q23",
+      "field": "getReady.tips",
+      "fact": "Students can test out of some theory classes at one college, so studying alone can still help.",
+      "source": "bowling-green-music-placement",
+      "passage": "Students transferring to the College of Musical Arts will take the Theory Placement Exam as outlined above and may take additional tests to place out of theory and aural skills classes at BGSU.",
+      "exactText": true,
+      "covers": "Bowling Green State University only, page updated December 15, 2025. Other colleges may differ"
+    },
+    {
+      "id": "f146",
+      "question": "q23",
+      "field": "getReady.tips",
+      "fact": "Transferring without music classes can mean starting the music degree from the beginning.",
+      "source": "central-washington-music-transfer",
+      "passage": "If you do not have any courses in these areas, then you will begin at the first year level as a music major at CWU.",
+      "exactText": true,
+      "covers": "Central Washington University only, page read January 1, 2027, no date shown. Other colleges may differ"
+    },
+    {
+      "id": "f147",
+      "question": "q10",
+      "field": "whatItsLike.dayInTheLife",
+      "fact": "The page gives a time for each part of the student’s day: first class at 8 a.m., music history at 9:15, lunch at 10:15, elementary teaching class at 11, band and a private lesson from 12:15 p.m., studying at 2:45, recitals and events at 6, and homework at 8.",
+      "source": "luther-music-education-day",
+      "passage": "8 a.m. Toast and Instrumental Methods / 9:15 a.m. Music Coursework / 10:15 a.m. Lunch / 11 a.m. Teaching in Theory and Practice / 12:15 p.m. Playing Music / 2:45 p.m. Studying / 6 p.m. Going to Events and Recitals / 8 p.m. More Homework and Relaxing",
+      "exactText": true,
+      "covers": "One instrumental music education student’s account, Luther College (Iowa), June 2026. These are section headings. Not every program or student"
+    },
+    {
+      "id": "f148",
+      "question": "q19",
+      "field": "careers.jobs.line",
+      "fact": "High school teachers teach many subjects. Some teach core subjects, and others teach electives such as music.",
+      "source": "bls-high-school-teachers",
+      "passage": "Some teach core subjects, such as math, science, or history. Others specialize in elective courses, such as art, music, or physical education.",
+      "exactText": false,
+      "covers": "High school teachers of all subjects, United States, page updated August 27, 2026"
+    },
+    {
+      "id": "f149",
+      "question": "q19",
+      "field": "careers.jobs.line",
+      "fact": "Elementary teachers usually teach several subjects, and some specialize in one, such as music.",
+      "source": "bls-kindergarten-and-elementary-school-teachers",
+      "passage": "Kindergarten and elementary school teachers typically instruct students in several subjects throughout the day. / There are kindergarten and elementary school teachers who specialize in subjects such as art, music, or physical education.",
+      "exactText": false,
+      "covers": "Kindergarten and elementary school teachers, United States, page updated August 27, 2026"
+    },
+    {
+      "id": "f150",
+      "question": "q19",
+      "field": "careers.jobs.line",
+      "fact": "Middle school teachers teach different subjects, and some specialize in one.",
+      "source": "bls-middle-school-teachers",
+      "passage": "Some middle school teachers specialize in teaching a particular subject, such as science or math. / In many schools, middle school teachers are responsible for certain subjects.",
+      "exactText": false,
+      "covers": "Middle school teachers of all subjects, United States, page updated August 27, 2026. The page doesn’t mention music anywhere"
+    },
+    {
+      "id": "f151",
+      "question": "q19",
+      "field": "careers.jobs.line",
+      "fact": "The government’s job group for elementary school teachers includes music teachers along with teachers of other subjects.",
+      "source": "bls-occupation-definitions-2018",
+      "passage": "25-2021 Elementary School Teachers, Except Special Education / Teach academic and social skills to students at the elementary school level. / Illustrative examples: 4th Grade Math Teacher, Elementary School Music Teacher",
+      "exactText": false,
+      "covers": "United States, job group 25-2021, which is the code behind this job’s figures. 2018 definitions. Leaves out special education and short-term substitute teachers"
+    },
+    {
+      "id": "f152",
+      "question": "q19",
+      "field": "careers.jobs.line",
+      "fact": "The government’s job group for middle school teachers covers teachers of one or more subjects, not one subject in particular.",
+      "source": "bls-occupation-definitions-2018",
+      "passage": "25-2022 Middle School Teachers, Except Special and Career/Technical Education / Teach one or more subjects to students at the middle, intermediate, or junior high school level.",
+      "exactText": false,
+      "covers": "United States, job group 25-2022, which is the code behind this job’s figures. 2018 definitions. Its examples don’t include a music teacher. Leaves out special education, career and technical, and short-term substitute teachers"
+    },
+    {
+      "id": "f153",
+      "question": "q14",
+      "field": "getReady.collegesLookFor.transfer",
+      "fact": "Students need a minimum GPA across all their earlier college classes, plus an audition.",
+      "source": "west-florida-music-education",
+      "passage": "To be admitted into the program, students must audition for the faculty at least one semester prior to enrollment into the program and have a cumulative GPA of 2.50 in all previously attempted college work.",
+      "exactText": true,
+      "covers": "University of West Florida only, 2026-27 catalog. Other colleges may differ. It applies to everyone with earlier college classes, including transfer students",
+      "figureLeftOut": "2.50"
+    },
+    {
+      "id": "f154",
+      "question": "q14",
+      "field": "getReady.collegesLookFor.transfer",
+      "fact": "Transfer students must pass a state teaching test before they can get into the program.",
+      "source": "west-florida-music-education",
+      "passage": "Transfer students must have passed the FLDOE General Knowledge Exam prior to admittance into the program.",
+      "exactText": true,
+      "covers": "University of West Florida only, 2026-27 catalog. Other colleges may differ. The test is Florida’s (FLDOE is the Florida Department of Education)"
+    },
+    {
+      "id": "f155",
+      "question": "q16",
+      "field": "getReady.pathway.communityCollege",
+      "fact": "Students must audition at least one term before they start, so they need to ask about audition dates earlier than that.",
+      "source": "west-florida-music-education",
+      "passage": "To be admitted into the program, students must audition for the faculty at least one semester prior to enrollment into the program and have a cumulative GPA of 2.50 in all previously attempted college work.",
+      "exactText": true,
+      "covers": "University of West Florida only, 2026-27 catalog. Other colleges may differ. The rule is the audition deadline. Asking earlier follows from it, and the page doesn’t say it",
+      "figureLeftOut": "One semester; 2.50"
+    },
+    {
+      "id": "f156",
+      "question": "q16",
+      "field": "getReady.pathway.communityCollege",
+      "fact": "Auditions can be months before you start: early in the spring for the next school year.",
+      "source": "north-texas-music-education-transfer-guide",
+      "passage": "All students applying for the Music Education degree in the College of Music must audition and be accepted on their major performing instrument (or voice). Auditions are held early in the spring semester for the following year’s admittance.",
+      "exactText": true,
+      "covers": "University of North Texas only, band path, 2024-25 transfer guide, revised July 19, 2024. Other colleges may differ"
+    },
+    {
+      "id": "f157",
+      "question": "q18",
+      "field": "whatItsLike.sliders",
+      "fact": "Some states make teachers finish a master’s degree after they’re licensed and have a job.",
+      "source": "bls-high-school-teachers",
+      "passage": "Some states require teachers to complete a master's degree after receiving their certification and obtaining a job.",
+      "exactText": false,
+      "covers": "High school teachers of all subjects, United States. Some states only, and the page doesn’t name them. It comes after starting the job, so it isn’t needed to start. BLS’s middle school and elementary school pages have the same sentence. Page last changed August 27, 2026"
+    }
+  ],
+  "gaps": [
+    {
+      "question": "q17",
+      "field": "getReady.pathway.highSchool",
+      "required": true,
+      "tried": [
+        "National Association of Schools of Music, advice for students",
+        "Ohio State’s audition tips",
+        "Case Western Reserve, Northwestern and West Florida admission pages"
+      ],
+      "needs": "No source found sets out what to do grade by grade. The steps are sourced (f110 to f117), but only senior fall has a time attached (f116). Write the steps in order without saying that a source ties each one to a grade."
+    },
+    {
+      "question": "q20",
+      "field": "careers.jobs.line",
+      "required": false,
+      "tried": [
+        "BLS, music directors and composers",
+        "O*NET, music directors and composers",
+        "Chorus America (no page found)"
+      ],
+      "needs": "A source that says how music education graduates in particular come to lead a community or church group. The BLS facts are about everyone in the job."
+    },
+    {
+      "question": "q21",
+      "field": "careers.whatAiChanges",
+      "required": true,
+      "tried": [
+        "BLS pages on high school teachers, elementary teachers, and music directors: none mentions AI",
+        "BLS page on AI ratings: explains the ratings only",
+        "U.S. Department of Education report on AI: the site refused",
+        "O*NET"
+      ],
+      "needs": "An official source on which tasks AI may change. The facts found are from the National Association for Music Education, which is enough to write from if the text names it."
+    },
+    {
+      "question": "q23",
+      "field": "getReady.tips",
+      "required": true,
+      "tried": [
+        "Searches for cross-enrollment between community colleges and nearby colleges",
+        "Association of Concert Bands",
+        "Chorus America, whose “find a chorus” links returned page not found"
+      ],
+      "needs": "A source for taking lessons or an ensemble at another college, and a directory of community choirs or orchestras. The tip can be written from the band directory and the free textbook."
+    }
+  ],
+  "flags": [
+    "AI answer: “probablyNot”. The guide’s text on what AI changes has to match it: “Probably not. AI will change some of the work, but these jobs are expected to hold steady or grow.”",
+    "The text for all four jobs is still waiting for Richard’s sign-off, so the check script says it “isn’t approved yet”. That doesn’t stop the draft.",
+    "For Richard: these sources aren’t on the official source list: National Association for Music Education, Education Commission of the States, Cobb County School District, Cornell Law School’s copy of the federal rule, musictheory.net, Open Music Theory, Association of Concert Bands, Texas Education Agency, Iowa Board of Educational Examiners, and the colleges’ own pages.",
+    "Most facts on courses, practice, auditions, transfer and the teaching program come from one college each. Name the college or say it varies. Don’t write “most programs” from them.",
+    "For Richard: O*NET’s ratings are for the jobs, not the major. Teachers rate highest on Social and music directors highest on Artistic, which fits the major’s approved types. Artistic is only two points above Conventional for both kinds of teacher, and music directors rate Enterprising second (64). The guide’s six scores are a judgment from these.",
+    "The day in the life comes from one student’s account at Luther College. The page names the student. Don’t use the name.",
+    "Facts that cut against the major: extra hours every week (f42), evening and weekend work (f43, f44), packed schedules (f24), a full-time term of student teaching (f11), lost time when transferring (f94, f95), part-time work (f129), school music programs being cut (f130), and teacher layoffs (f131). The guide should include some of them.",
+    "Old sources: the state test list (February 2023), the North Texas transfer guide (2024-25, no newer one found), and the job definitions (2018). Recheck them before relying on a date or a rule.",
+    "bls.gov refuses plain downloads (error 403), so it was read only through the page-reading tool. Its passages are marked “exactText”: false. In f119 and some others the tool gave long sentences in two halves, which are joined here. A person should compare them with the page.",
+    "nafme.org refuses plain downloads (error 403). Its two PDFs were read from the copies that the page-reading tool saved. ed.gov refused both ways, so its AI report wasn’t used.",
+    "The Florida manual’s page only loads in a browser, so its passages came from the page as shown there. Each public university in Florida has its own entry, and only Central Florida’s was opened.",
+    "Photo: Richard already chose it in docs/spec.md. It isn’t downloaded and isn’t in data/photos.json yet.",
+    "Videos: English captions are listed for both, but nobody has watched them. Each is a college’s own promotion and names a student. Check them before use.",
+    "For the drafter: no fact uses the 2023 license table (nafme-state-music-certification-2023) or the 2015 Mt. San Antonio guide (mt-san-antonio-college-music-majors) any more. The guide still cites both, so replace those proofs with f124, f125 and f107. Their source records can be deleted after that.",
+    "For the drafter: f107 no longer supports working on an audition “with a teacher”. Only the 2015 guide said that to community college students.",
+    "For the drafter: the day in the life can use the page’s real times (f147) or keep made-up ones, but the reviewer note that says the evidence has none is now wrong. The real times would make it one student’s real schedule, and the page’s set line says it isn’t.",
+    "For the drafter: a job line can’t say that the middle school figures include music teachers. No source found says so (f150, f152). Elementary is sourced (f151).",
+    "For the drafter: “Contact the music program a term or more ahead” is too late at West Florida, where the audition itself is due a term ahead (f155).",
+    "For the drafter: f124 and f125 each prove one state only. Write “In Texas” and “In Iowa”, not “In some states, such as”.",
+    "For the drafter: f157 is the evidence for the second sentence of the new graduate school slider note, and f1 is the evidence for the first. The slider’s reason can now point to f157 instead of the high school teacher job record. The plan has no question about graduate school, so f157 is filed under q18, on what a graduate has to do to teach."
+  ],
+  "changed": [
+    "f157"
+  ]
+}
