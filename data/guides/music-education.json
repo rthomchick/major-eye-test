@@ -1,0 +1,770 @@
+{
+  "status": "ready-for-review",
+  "lastChecked": "2027-01-01",
+  "reviewerNotes": [
+    {
+      "about": "careers.jobs",
+      "note": "Needs a decision before signing. The middle school line says “In Iowa, music is added to a teaching license by grade range.” The checker found that its source doesn’t say “added to”. It only shows two grade ranges, kindergarten through 8th grade and 5th through 12th grade (f125). The checker says another Iowa rule has new teachers recommended for a license and its endorsements together, so “added” could make a student think they need another license first. The checker’s suggested wording is “In Iowa, music teachers qualify by grade range.” The line wasn’t changed, because the one round of fixes is over."
+    },
+    {
+      "about": "whatItsLike.dayInTheLife",
+      "note": "Facts behind each stop: percussion class f66 and f38; music history f67 and f39; classroom visit f68; rehearsal and lesson f69; evening f70 and f71. The clock times are made up on purpose. The student’s page gives real ones (f147): first class 8 am, music history 9:15, teaching class 11, band and lesson from 12:15 pm, recitals 6, homework 8. Using them would make this one student’s real schedule, and the page’s set line says it isn’t."
+    },
+    {
+      "about": "whatItsLike.dayInTheLife",
+      "note": "Every stop comes from one student’s account at Luther College. The page’s set line says “An example day, not one student’s real schedule.” Decide whether that line is fair here. The student isn’t named."
+    },
+    {
+      "about": "careers.jobs",
+      "note": "The pay, growth and AI figures for the teaching jobs cover many subjects, because the Bureau of Labor Statistics has no separate job for school music teachers. The elementary group names music teachers as an example (f151). No source found says the middle school group includes them (f150, f152), so that line doesn’t say so. The high school line rests on a page about the job, not on the definition behind its figures (f148)."
+    },
+    {
+      "about": "careers.jobs",
+      "note": "The license lines each cover one state, from that state’s own source. Texas has one certificate for early childhood through 12th grade (f124), which the guide calls a license. Iowa has two music endorsements, one for kindergarten through 8th grade and one for 5th through 12th grade (f125). Middle school grades fall under both."
+    },
+    {
+      "about": "careers.jobs",
+      "note": "No source says how music education graduates in particular come to lead a community or church group. The music director line describes everyone in that job (f126, f127)."
+    },
+    {
+      "about": "careers.whatAiChanges",
+      "note": "No government source was found on which tasks AI may change. The text uses guidance from the National Association for Music Education, and names it. The guidance is about teaching music, not about composing or leading professional groups."
+    },
+    {
+      "about": "getReady.howYouGetIn",
+      "note": "The source says “Most music programs require auditions for entrance or placement” (f72). I wrote “usually”, because the style guide allows “most” only when it’s filled in from data. Some programs let students in first and decide later whether they can stay in the major (f73). “You may have to apply again later” rests on Central Florida and Memphis, where students apply to the teaching part during college (f76, f78)."
+    },
+    {
+      "about": "getReady.whatToDo.communityCollege",
+      "note": "“Music theory credits may not count” rests on Bowling Green State University, where theory and ear training credits from other colleges typically don’t meet the degree’s requirement (f99). It makes an exception for a full sequence from some Ohio colleges, and students can test out. Central Washington does accept these credits, depending on placement tests and the audition (f93, f100)."
+    },
+    {
+      "about": "getReady.collegesLookFor",
+      "note": "Each item comes from one college and names it, except high school grades. Millersville asks for two contrasting pieces (f85). The grades item is about getting into the college, not the music program. It covers first-year applicants in a survey of member colleges for fall 2023 (f90). Central Florida’s second application comes after 45 credit hours and needs at least a 3.0 GPA (f76, f77). West Florida’s minimum for earlier college classes is 2.50 (f153). Its state test is Florida’s General Knowledge Exam (f154)."
+    },
+    {
+      "about": "getReady.pathway.highSchool",
+      "note": "No source found sets out what to do grade by grade. The steps have sources, but placing them in 9th to 11th grade is my judgment. Facts: 9th–10th grade f110 and f112; 11th grade f111, f113 and f114; 12th grade f116, f74 and f117; first year of college f17, f76 and f78. Ohio State’s advice is to audition at more than two schools, which I wrote as “several”."
+    },
+    {
+      "about": "getReady.pathway.communityCollege",
+      "note": "Facts: at community college f106, f100, f101, f103 and f104; before transfer f93, f99, f107, f155 and f156; after transfer f76, f77, f109, f94 and f95. West Florida wants the audition at least one semester before you start (f155). North Texas holds auditions early in the spring for the next year (f156). Asking about dates earlier than that is my advice, and neither page says it."
+    },
+    {
+      "about": "getReady.tips",
+      "note": "No source was found for taking lessons or joining a group at another college, or for a directory of choirs or orchestras. The directory used lists concert bands only, and doesn’t say whether they take beginners or charge dues (f143). The checker saw that the directory may ask people to log in, and that they should select “cancel”. That isn’t in the evidence, so the tip leaves it out."
+    },
+    {
+      "about": "getReady.tips",
+      "note": "Central Washington says a transfer student with no music classes needs at least four more years (f94). The tip leaves out the number."
+    },
+    {
+      "about": "getReady.tips",
+      "note": "Pepperdine’s free trial lessons are half an hour and offered case by case (f142). It’s the only college found that offers them."
+    },
+    {
+      "about": "getReady.pathway",
+      "note": "Figures left out of “Ask about the teaching program’s GPA and deadline”: Central Florida wants the application after 45 credit hours, with at least a 3.0 GPA (f76, f77). Memphis wants it before January 31 of the second year (f78)."
+    },
+    {
+      "about": "careers.beforeFirstJob",
+      "note": "Student teaching as a full-time term comes from one college (f118), which is named. The license steps come from a page about high school teachers (f119, f120)."
+    },
+    {
+      "about": "whoItFits",
+      "note": "Facts behind “You’ll probably love it if”: f25, f31, f19, f21 and f68. Facts behind “Think twice if”: f27, f43 and f44; f3; f17 and f18; f130. The football games and trips come from one Georgia school district’s job description for high school band teachers."
+    },
+    {
+      "about": "whatItsLike tags",
+      "note": "Lessons and music groups have a national source, which says they “normally” continue through the degree (f19). Some tags rest on one source each: hours of weekly practice, Western Connecticut, at least 6 hours a week (f17); packed schedules, one Luther College student (f24). Teaching instruments, planning concerts, paperwork and talking with parents come from one Georgia district’s job description for high school band teachers (f25, f26, f28, f30)."
+    },
+    {
+      "about": "whatItsLike.overview",
+      "note": "“Programs that meet national music standards” means programs accredited by the National Association of Schools of Music. Its guideline is at least 50% music, 30–35% general studies and 15–20% teaching classes (f6)."
+    },
+    {
+      "about": "sources",
+      "note": "The bls.gov passages came from a page-reading tool, so compare them with the page before signing: f43, f44, f119, f120, f126, f127, f130, f131, f148, f150, f151 and f152."
+    },
+    {
+      "about": "sources",
+      "note": "These sources aren’t on the official source list: National Association for Music Education, Cobb County School District, Texas Education Agency, Iowa Board of Educational Examiners, musictheory.net, Open Music Theory, Association of Concert Bands and the colleges’ own pages."
+    }
+  ],
+  "tagline": {
+    "text": "Train as a musician while learning to conduct and teach music in public schools.",
+    "proof": [
+      {
+        "source": "nasm-handbook-2025-26",
+        "passage": "In addition to the common core of musicianship and general studies, the musician electing a career in school-based teaching must develop competencies in professional education and in specific areas of musicianship."
+      },
+      {
+        "source": "nasm-handbook-2025-26",
+        "passage": "The prospective music teacher must be a competent conductor, able to create accurate and musically expressive performances with various types of performing groups and in general classroom situations."
+      },
+      {
+        "source": "nasm-music-teacher-degree-titles",
+        "passage": "Standards pertaining to Music Education address content – knowledge, skills, experiences, competencies (see NASM Handbook, Standards for Accreditation VIII. and IX.O.) – consistent with the titles: Bachelor of Music in Music Education, Bachelor of Music Education, Bachelor of Arts in Music Education, and Bachelor of Science in Music Education, all of which are oriented toward qualifying for certification as a public school music teacher upon graduation."
+      }
+    ]
+  },
+  "whatItsLike": {
+    "overview": {
+      "text": "In programs that meet national music standards, music is normally the biggest part, then general classes, then classes on teaching.[a] You learn to conduct groups and lead music in a classroom.[b] Programs also have to give you chances to watch teachers and to teach.[c] A student at Luther College in Iowa describes packed course schedules.[d]",
+      "proof": {
+        "a": {
+          "source": "nasm-handbook-2025-26",
+          "passage": "Curricula to accomplish this purpose normally adhere to the following structural guidelines: studies in music, including basic musicianship and performance normally comprise at least 50% of the total program; general studies, 30–35%; and professional education, 15–20%."
+        },
+        "b": {
+          "source": "nasm-handbook-2025-26",
+          "passage": "The prospective music teacher must be a competent conductor, able to create accurate and musically expressive performances with various types of performing groups and in general classroom situations."
+        },
+        "c": {
+          "source": "nasm-handbook-2025-26",
+          "passage": "Students must be provided opportunities for various types of observation and teaching."
+        },
+        "d": {
+          "source": "luther-music-education-day",
+          "passage": "The music education curriculum keeps students very busy with packed course schedules."
+        }
+      }
+    },
+    "firstYearCourses": {
+      "courses": [
+        "Music Theory I",
+        "Ear Training I",
+        "Class Piano I",
+        "Voice or instrument lessons",
+        "Band or choir"
+      ],
+      "proof": [
+        {
+          "source": "memphis-choral-music-education-plan",
+          "passage": "FRESHMAN / Music Theory I / Class Piano I / Ear Training I / Applied Lessons / Ensemble / Mathematics"
+        },
+        {
+          "source": "ashland-music-education-guide",
+          "passage": "Year 1 / Principal Applied Music / Major Ensemble: Band or Choir / Class Piano I / Music Theory I (FA odd) or MUS 320 Music Hist I(FA even) / Aural Skills I (FA odd) / Introduction to Teaching"
+        },
+        {
+          "source": "case-western-music-education-plan",
+          "passage": "FALL 1 / Applied Lessons / (Primary Ensemble) / Music Theory / Musicianship / Basic Skills & Pedagogy / Class Piano (if needed)"
+        }
+      ]
+    },
+    "inCollege": {
+      "tags": [
+        "Lessons every year",
+        "Hours of weekly practice",
+        "Band, choir or orchestra",
+        "Piano and singing skills",
+        "Conducting groups",
+        "Packed schedules"
+      ],
+      "proof": [
+        {
+          "source": "nasm-handbook-2025-26",
+          "passage": "Normally, performance study and ensemble experience continue throughout the baccalaureate program."
+        },
+        {
+          "source": "western-connecticut-applied-lessons",
+          "passage": "Bachelor of Science in Music Education (MUS 180, 390) 2 SH Credit: Students enrolled in these degree programs receive weekly one-hour lessons per semester, plus an additional 6 hours of classroom instruction as a part of MUS 113 Convocation, Concert and Recital Repertoire. Students are expected to spend a minimum of six (6) additional hours of practice time per week in preparation for their applied lesson."
+        },
+        {
+          "source": "west-florida-music-education",
+          "passage": "All students must be enrolled in applied lessons in every semester (excluding Summer) until graduation. Exception: when enrolled in the capstone student teaching internship. / Every student enrolled in applied lessons must participate each semester in a major ensemble sponsored by the Williams School of Music (Symphonic Band, Concert Band, UWF Singers, or Runge Strings)."
+        },
+        {
+          "source": "nasm-handbook-2025-26",
+          "passage": "In addition to the skills required for all musicians, functional performance abilities in keyboard and the voice are essential."
+        },
+        {
+          "source": "nasm-handbook-2025-26",
+          "passage": "The prospective music teacher must be a competent conductor, able to create accurate and musically expressive performances with various types of performing groups and in general classroom situations."
+        },
+        {
+          "source": "luther-music-education-day",
+          "passage": "The music education curriculum keeps students very busy with packed course schedules."
+        }
+      ]
+    },
+    "atWork": {
+      "tags": [
+        "Leading rehearsals",
+        "Teaching instruments",
+        "Planning concerts",
+        "Evenings and weekends",
+        "Paperwork",
+        "Talking with parents"
+      ],
+      "proof": [
+        {
+          "source": "onet-music-directors-and-composers",
+          "passage": "Direct groups at rehearsals and live or recorded performances to achieve desired effects such as tonal and harmonic balance dynamics, rhythm, and tempo. / Study scores to learn the music in detail, and to develop interpretations."
+        },
+        {
+          "source": "cobb-county-high-school-band-teacher",
+          "passage": "Instructs all students on their instruments at their level and to ensure each student’s progress by as much individualization as possible."
+        },
+        {
+          "source": "cobb-county-high-school-band-teacher",
+          "passage": "Presents concerts or programs as directed by the instructional needs of the students and the valid expectations of the community; selects music for performance which will further the student’s musical techniques, understanding and appreciation;"
+        },
+        {
+          "source": "bls-high-school-teachers",
+          "passage": "They often spend time in the evenings and on weekends grading papers and preparing lessons."
+        },
+        {
+          "source": "bls-music-directors-and-composers",
+          "passage": "Rehearsals and recording sessions may be held during standard business hours, but performances often take place in the evenings and on weekends."
+        },
+        {
+          "source": "cobb-county-high-school-band-teacher",
+          "passage": "Fulfills all responsibilities of paper work such as inventory, purchase orders, instrument check-out forms, report cards, attendance, uniform records, music, library records, and rosters;"
+        },
+        {
+          "source": "cobb-county-high-school-band-teacher",
+          "passage": "Maintains prompt and professional communication with parents."
+        }
+      ]
+    },
+    "sliders": [
+      {
+        "pair": "light-math-to-math-heavy",
+        "step": 1,
+        "note": "Colleges may ask for general math or a first course in statistics.",
+        "reason": "The plans at Memphis, North Texas and Case Western Reserve each show a single math or statistics course, and West Florida points to general math (f33 to f36). A reviewer could argue for 2, because one of the four asks for statistics."
+      },
+      {
+        "pair": "reading-and-discussion-to-labs-and-hands-on-work",
+        "step": 4,
+        "note": "You play, conduct and teach, but music history takes reading and writing.",
+        "reason": "Playing, conducting and teaching run through the degree (f8, f19, f38, f41). It isn’t a 5, because music history and homework bring a lot of reading and writing (f39, f40)."
+      },
+      {
+        "pair": "regular-hours-to-nights-and-weekends",
+        "step": 4,
+        "note": "Performances are often on evenings and weekends, and so is grading.",
+        "reason": "Performances, grading and band events often fall outside the normal day (f27, f42, f43, f44). It isn’t a 5, because classes and many rehearsals are in the daytime. Elementary music teachers may have fewer events, so a 3 is arguable."
+      },
+      {
+        "pair": "behind-the-scenes-to-out-front",
+        "step": 5,
+        "note": "You perform in college, then teach and lead groups at work.",
+        "reason": "West Florida students perform every term (f20), and O*NET shows that public speaking is a daily task for high school and elementary teachers (f45, f46). Planning and paperwork happen offstage (f28), so a 4 is arguable."
+      },
+      {
+        "pair": "job-after-a-bachelors-to-graduate-school",
+        "step": 2,
+        "note": "The degree is planned so you can qualify to teach when you graduate.",
+        "reason": "The degree is aimed at a public school license upon graduation (f1). It isn’t a 1, because the high school teacher job record says some states later require a master’s degree."
+      }
+    ],
+    "dayInTheLife": {
+      "title": "A day of classes, rehearsal and a private lesson",
+      "stops": [
+        {
+          "time": "9 am",
+          "activity": "Percussion class",
+          "detail": "Try beginner techniques, and teach a classmate to play."
+        },
+        {
+          "time": "10:30 am",
+          "activity": "Music history class",
+          "detail": "Identify pieces by listening, and write about their form."
+        },
+        {
+          "time": "12:30 pm",
+          "activity": "Elementary classroom",
+          "detail": "Try out your lesson plan with the students."
+        },
+        {
+          "time": "3 pm",
+          "activity": "Rehearsal, then a lesson",
+          "detail": "Rehearse with the band, then have your private lesson."
+        },
+        {
+          "time": "7 pm",
+          "activity": "Recital or homework",
+          "detail": "Go to a required recital, or read and write lesson plans."
+        }
+      ]
+    }
+  },
+  "whoItFits": {
+    "interestScores": {
+      "R": {
+        "score": 2,
+        "sentence": "You play instruments, but there’s little building or repair work.",
+        "reason": "O*NET rates Realistic lowest or second lowest for teachers and lowest for music directors (f53, f58, f65). Those ratings cover teachers of all subjects. It isn’t a 1, because playing and teaching instruments is physical, and band teachers work on the field at football games (f27)."
+      },
+      "I": {
+        "score": 2,
+        "sentence": "You study how pieces are put together in theory and history classes.",
+        "reason": "O*NET puts Investigative fourth for teachers and fifth for music directors (f51, f57, f64). Theory and history involve some analysis (f39), so a 3 is arguable."
+      },
+      "A": {
+        "score": 4,
+        "sentence": "You perform, choose music for concerts and shape how a group sounds.",
+        "reason": "O*NET rates Artistic highest for music directors (f60), but only second for teachers, at under half of Social (f49, f55). At least half of the degree is music (f4), so a 5 is arguable."
+      },
+      "S": {
+        "score": 5,
+        "sentence": "You teach students one at a time and in groups, and help them improve.",
+        "reason": "O*NET gives Social its top rating for high school and elementary teachers (f48, f54), and teaching is the degree’s purpose (f1). It’s lower for music directors (f62)."
+      },
+      "E": {
+        "score": 3,
+        "sentence": "You direct groups, and band teachers may have to recruit new students.",
+        "reason": "O*NET rates Enterprising second for music directors (f61) but fifth or last for teachers (f52, f59). Leading rehearsals and recruiting (f29, f31) put it in the middle. A 2 is arguable."
+      },
+      "C": {
+        "score": 3,
+        "sentence": "You plan lessons and keep records, such as who has which instrument.",
+        "reason": "O*NET rates Conventional third for teachers, just behind Artistic (f50, f56), and fourth for music directors (f63). Band teachers also have a lot of paperwork (f28)."
+      }
+    },
+    "loveIt": [
+      "You like helping each person get better at their own instrument.",
+      "You like getting a group to sound good together.",
+      "You want to keep taking lessons and making music with a group through college.",
+      "You’d enjoy learning piano and singing along with your main instrument.",
+      "You like planning a lesson, then trying it with students."
+    ],
+    "thinkTwice": [
+      "You don’t want to work evenings or weekends, or travel with a band to games.",
+      "You want to focus on performing. A performance degree is built around that.",
+      "You want a light schedule. Lessons, practice and rehearsals add to your classes.",
+      "You want work that doesn’t depend on school budgets. Music programs may be cut."
+    ]
+  },
+  "careers": {
+    "jobs": [
+      {
+        "job": "high-school-teacher",
+        "line": {
+          "text": "Figures cover teachers of many subjects.[a] If public budgets fall short, schools may lay off teachers.[b]",
+          "proof": {
+            "a": {
+              "source": "bls-high-school-teachers",
+              "passage": "Some teach core subjects, such as math, science, or history. Others specialize in elective courses, such as art, music, or physical education."
+            },
+            "b": {
+              "source": "bls-high-school-teachers",
+              "passage": "If state and local governments experience budget deficits, school boards may lay off employees, including teachers."
+            }
+          }
+        }
+      },
+      {
+        "job": "elementary-school-teacher",
+        "line": {
+          "text": "Figures cover teachers of many subjects, music included.[a] In Texas, one music license covers every grade.[b]",
+          "proof": {
+            "a": {
+              "source": "bls-occupation-definitions-2018",
+              "passage": "25-2021 Elementary School Teachers, Except Special Education / Teach academic and social skills to students at the elementary school level. / Illustrative examples: 4th Grade Math Teacher, Elementary School Music Teacher"
+            },
+            "b": {
+              "source": "texas-education-agency-educator-standards",
+              "passage": "The standards for all-level certificates are found below: / Music (Grades EC-12): The standards include Music (Grades EC-12) and Pedagogy and Professional Responsibilities (EC-Grade 12)"
+            }
+          }
+        }
+      },
+      {
+        "job": "middle-school-teacher",
+        "line": {
+          "text": "Figures cover teachers of many subjects.[a][b] In Iowa, music is added to a teaching license by grade range.[c]",
+          "proof": {
+            "a": {
+              "source": "bls-middle-school-teachers",
+              "passage": "Some middle school teachers specialize in teaching a particular subject, such as science or math. / In many schools, middle school teachers are responsible for certain subjects."
+            },
+            "b": {
+              "source": "bls-occupation-definitions-2018",
+              "passage": "25-2022 Middle School Teachers, Except Special and Career/Technical Education / Teach one or more subjects to students at the middle, intermediate, or junior high school level."
+            },
+            "c": {
+              "source": "iowa-teacher-endorsement-rule",
+              "passage": "Music. K-8 and 5-12. Completion of 24 semester hours in music to include coursework in music theory (at least two courses), music history (at least two courses), applied music, a methods course in each of the following: general, choral, and instrumental music, and for the 5-12 endorsement only, coursework in conducting."
+            }
+          }
+        }
+      },
+      {
+        "job": "music-director-or-composer",
+        "line": {
+          "text": "Some lead church choirs or youth orchestras, and others teach in schools.[a][b] School music programs may be cut.[c]",
+          "proof": {
+            "a": {
+              "source": "bls-music-directors-and-composers",
+              "passage": "Music directors may work with a variety of musical groups, including church choirs, youth orchestras, and high school or college bands, choirs, or orchestras."
+            },
+            "b": {
+              "source": "bls-music-directors-and-composers",
+              "passage": "Others teach music in elementary, middle, or high schools."
+            },
+            "c": {
+              "source": "bls-music-directors-and-composers",
+              "passage": "In addition, growth may be limited for music directors in schools due to struggles with school funding, and music programs may be cut."
+            }
+          }
+        }
+      }
+    ],
+    "whatAiChanges": {
+      "writtenFor": "probablyNot",
+      "text": "The National Association for Music Education says AI can check pitch and help plan lessons.[a][b] It can’t judge expression or mentor the way a teacher can.[c][d]",
+      "proof": {
+        "a": {
+          "source": "nafme-ai-guiding-principles",
+          "passage": "AI is great for handling the technical side of music assessment: / Checking pitch and rhythmic accuracy / Grading theory and ear training exercises"
+        },
+        "b": {
+          "source": "nafme-ai-guiding-principles",
+          "passage": "Generating Custom Lesson Plans / Creating detailed, standards-aligned lesson plans for music theory, history, and performance"
+        },
+        "c": {
+          "source": "nafme-ai-guiding-principles",
+          "passage": "It really can’t judge musicality, expression, interpretation, or stage presence the way a teacher can."
+        },
+        "d": {
+          "source": "nafme-ai-guiding-principles",
+          "passage": "While AI can assist with certain tasks, it cannot replicate the essential human aspects of music teaching, such as social-emotional support, mentorship, and fostering musical expressivity."
+        }
+      }
+    },
+    "beforeFirstJob": [
+      {
+        "when": "Now",
+        "title": "Watch and help teach",
+        "text": "Ask a music teacher if you can watch a class or help teach, with the teacher guiding you.[a]",
+        "proof": {
+          "a": {
+            "source": "nasm-students-and-parents",
+            "passage": "For example, composers should practice composing, prospective teachers should try to observe and gain teaching experiences under appropriate supervision, those interested in music scholarship or criticism should practice writing and speaking on musical topics."
+          }
+        }
+      },
+      {
+        "when": "Late in your degree",
+        "title": "Finish your student teaching",
+        "text": "At the University of Nevada, Las Vegas, you work with an experienced teacher full-time for a term.[a] Check your college.",
+        "proof": {
+          "a": {
+            "source": "unlv-music-student-teaching",
+            "passage": "Student teaching is a full-time, full semester carefully supervised experience with a certified and experienced teacher."
+          }
+        }
+      },
+      {
+        "when": "Before you’re hired",
+        "title": "Get your teaching license",
+        "text": "Public schools require one.[a] It usually takes tests, student teaching and a background check. Rules vary by state.[b]",
+        "proof": {
+          "a": {
+            "source": "bls-high-school-teachers",
+            "passage": "All states require teachers in public schools to be licensed or certified in the specific grade level they will teach."
+          },
+          "b": {
+            "source": "bls-high-school-teachers",
+            "passage": "Requirements for certification or licensure vary by state but generally involve the following: / A bachelor's degree with a minimum grade point average / Completion of a student-teaching program / Passing a background check / Passing a general teaching certification test, as well as a test that demonstrates their knowledge in the subject they will teach."
+          }
+        }
+      }
+    ]
+  },
+  "getReady": {
+    "howYouGetIn": {
+      "text": "Usually by audition, to get in or be placed.[a] You may have to apply again later.[b][c]",
+      "proof": {
+        "a": {
+          "source": "nasm-students-and-parents",
+          "passage": "Most music programs require auditions for entrance or placement."
+        },
+        "b": {
+          "source": "central-florida-music-education",
+          "passage": "Application into the Professional Program must be made at the conclusion of 45 hours of course work."
+        },
+        "c": {
+          "source": "memphis-choral-music-education-plan",
+          "passage": "SOPHOMORE / Submit TEP application before 1/31"
+        }
+      }
+    },
+    "whereToCheck": "Read the music program’s audition page. Ask which states’ license rules it meets.",
+    "whatToDo": {
+      "highSchool": {
+        "text": "Join a music group, and take lessons if you can.[a][b] Learn some piano and singing, whatever you play.[c]",
+        "proof": {
+          "a": {
+            "source": "nasm-students-and-parents",
+            "passage": "Ensemble experiences of all kinds should be sought."
+          },
+          "b": {
+            "source": "ohio-state-music-audition-tips",
+            "passage": "Prepare to be a music student — start years in advance / Take lessons. Attend live concerts. Listen to recordings."
+          },
+          "c": {
+            "source": "ohio-state-music-audition-tips",
+            "passage": "If not your primary instruments, consider at least a few years of piano lessons and take some voice lessons."
+          }
+        }
+      },
+      "communityCollege": {
+        "text": "Music theory credits may not count toward the major, so ask early.[a][b] Begin the audition process early too.[c]",
+        "proof": {
+          "a": {
+            "source": "bowling-green-music-placement",
+            "passage": "Music Theory and Aural Skills credits taken at other institutions typically transfer to BGSU as generic music credits and will not fulfill the music theory and aural skills credits required of the degree plans at BGSU."
+          },
+          "b": {
+            "source": "nasm-students-and-parents",
+            "passage": "Students at community colleges intending to transfer to four year institutions should get a list of articulation (transfer) agreements the community colleges maintain with other institutions, or inquire at the beginning of the freshman year regarding the transfer requirements and policies of institutions to which the student may transfer."
+          },
+          "c": {
+            "source": "central-washington-music-transfer",
+            "passage": "If you have not yet auditioned, it's critical you begin the process explained on our Music Program Auditions & Admissions ASAP! You may not register for music major courses, until you have auditioned and been accepted."
+          }
+        }
+      }
+    },
+    "collegesLookFor": {
+      "everyone": [
+        {
+          "title": "An audition",
+          "text": "Millersville University asks you to perform pieces that contrast.",
+          "proof": [
+            {
+              "source": "millersville-music-education-audition",
+              "passage": "You should prepare and perform two contrasting pieces of repertoire that best demonstrates your level of musical and technical mastery."
+            }
+          ]
+        },
+        {
+          "title": "An interview",
+          "text": "Northwestern University asks about your interest in teaching music.",
+          "proof": [
+            {
+              "source": "northwestern-music-education-audition",
+              "passage": "An interview consisting of questions relevant to your interests in music teaching and learning among children and adolescents."
+            }
+          ]
+        },
+        {
+          "title": "Grades, for the college",
+          "text": "In a survey, colleges put high school grades and hard classes first.",
+          "proof": [
+            {
+              "source": "nacac-admission-factors",
+              "passage": "For the Fall 2023 admission cycle, NACAC member four-year colleges reported that the most important factors in admission decisions were grades in high school courses and strength of the high school curriculum."
+            }
+          ]
+        },
+        {
+          "title": "A second application",
+          "text": "The University of Central Florida has one later, with a minimum GPA.",
+          "proof": [
+            {
+              "source": "central-florida-music-education",
+              "passage": "Application into the Professional Program must be made at the conclusion of 45 hours of course work."
+            },
+            {
+              "source": "central-florida-music-education",
+              "passage": "Have a minimum overall GPA of 3.0 and a grade of \"C\" (2.0) or better in each performance, education, and music education course."
+            }
+          ]
+        }
+      ],
+      "transfer": [
+        {
+          "title": "An audition",
+          "text": "Central Washington University requires it, even from music majors.",
+          "proof": [
+            {
+              "source": "central-washington-music-transfer",
+              "passage": "Even though you may have been a music major at your previous institution, whether 4-year university or 2-year college, in order to be accepted into the department as a music major you must first be accepted by audition in a primary area ."
+            }
+          ]
+        },
+        {
+          "title": "An interview",
+          "text": "The University of Central Florida requires one, plus an audition.",
+          "proof": [
+            {
+              "source": "central-florida-music-education",
+              "passage": "Students transferring to UCF must pass an audition and interview to be accepted into the music education program"
+            }
+          ]
+        },
+        {
+          "title": "College grades",
+          "text": "The University of West Florida sets a minimum GPA for past classes.",
+          "proof": [
+            {
+              "source": "west-florida-music-education",
+              "passage": "To be admitted into the program, students must audition for the faculty at least one semester prior to enrollment into the program and have a cumulative GPA of 2.50 in all previously attempted college work."
+            }
+          ]
+        },
+        {
+          "title": "A state teaching test",
+          "text": "The University of West Florida requires transfer students to pass one.",
+          "proof": [
+            {
+              "source": "west-florida-music-education",
+              "passage": "Transfer students must have passed the FLDOE General Knowledge Exam prior to admittance into the program."
+            }
+          ]
+        }
+      ]
+    },
+    "pathway": {
+      "highSchool": {
+        "grades9And10": {
+          "title": "Start playing and listening",
+          "items": [
+            "Join a band, choir or other music group",
+            "Take lessons if you can",
+            "Go to concerts and listen to recordings"
+          ]
+        },
+        "grade11": {
+          "title": "Add piano, singing and theory",
+          "items": [
+            "Learn some piano and singing",
+            "Ask a music teacher to help you learn theory",
+            "Ask to watch or help teach a music class"
+          ]
+        },
+        "grade12": {
+          "title": "Apply and audition",
+          "items": [
+            "Contact music programs in the fall",
+            "Ask if the music program has its own application",
+            "Apply and audition at several colleges"
+          ]
+        },
+        "firstYearOfCollege": {
+          "title": "Practice and plan ahead",
+          "items": [
+            "Practice for your lessons every week",
+            "Ask about the teaching program’s GPA and deadline"
+          ]
+        }
+      },
+      "communityCollege": {
+        "atCommunityCollege": {
+          "title": "Start music classes early",
+          "items": [
+            "Ask which colleges agree to take your credits",
+            "Take theory, ear training and piano classes",
+            "Take lessons and join a music group"
+          ]
+        },
+        "beforeTransfer": {
+          "title": "Check your credits and prepare",
+          "items": [
+            "Ask which credits count toward the major",
+            "Start the audition process as early as you can",
+            "Ask about audition dates well before you transfer"
+          ]
+        },
+        "afterTransfer": {
+          "title": "Plan the rest of your degree",
+          "items": [
+            "Ask how long the degree will take from here",
+            "Ask about the teaching program’s GPA and deadline",
+            "Ask if you have to pass a piano test to graduate"
+          ]
+        }
+      }
+    },
+    "tips": [
+      {
+        "question": "No music theory class?",
+        "answer": "Everything on musictheory.net is free. Open Music Theory is a free online textbook written for college classes.",
+        "for": "both",
+        "proof": [
+          {
+            "source": "musictheory-net-faq",
+            "passage": "Yes, all content on the site is available free of charge and without ads."
+          },
+          {
+            "source": "open-music-theory-introduction",
+            "passage": "Unlike textbooks from big name publishers which cost hundreds of dollars, OMT is completely free to use. / The whole textbook is natively online and responsive to mobile devices, which means students can comfortably use the textbook on their smartphones."
+          },
+          {
+            "source": "open-music-theory-introduction",
+            "passage": "Open Music Theory (OMT) is an open educational resource intended to serve as the primary text and workbook for undergraduate music theory courses."
+          }
+        ]
+      },
+      {
+        "question": "No band near you?",
+        "answer": "Search the Association of Concert Bands directory. Ask each band about age, skill level and cost before you go.",
+        "for": "both",
+        "proof": [
+          {
+            "source": "concert-bands-find-a-band",
+            "passage": "The directory is searchable by Band Name, City, State, or you can enter your location and it will sort the bands by distance."
+          }
+        ]
+      },
+      {
+        "question": "No private lessons?",
+        "answer": "Record yourself playing straight through. Ask colleges about trial lessons. Pepperdine University offers some for free.",
+        "for": "high-school",
+        "proof": [
+          {
+            "source": "ohio-state-music-audition-tips",
+            "passage": "Record your music. Practice playing straight through and starting at different places."
+          },
+          {
+            "source": "pepperdine-music-audition-tips",
+            "passage": "On a case-by-case basis, Pepperdine offers free, half-hour trial lessons for you and our professors."
+          }
+        ]
+      },
+      {
+        "question": "No music classes at your college?",
+        "answer": "You may have to start the degree from the beginning. Central Washington University does this. Ask before you transfer.",
+        "for": "community-college",
+        "proof": [
+          {
+            "source": "central-washington-music-transfer",
+            "passage": "If you do not have any courses in these areas, then you will begin at the first year level as a music major at CWU."
+          }
+        ]
+      }
+    ]
+  },
+  "relatedMajors": [
+    {
+      "major": "music-performance",
+      "reason": "Also has lessons and group rehearsals, with the focus on playing for audiences."
+    },
+    {
+      "major": "music-general",
+      "reason": "Also has lessons, theory and ear training, without the focus on teaching."
+    },
+    {
+      "major": "music-therapy",
+      "reason": "Uses guitar, piano and voice to help patients instead of teaching a class."
+    },
+    {
+      "major": "art-education",
+      "reason": "Also mixes making art with planning lessons and practice teaching."
+    },
+    {
+      "major": "elementary-education",
+      "reason": "Also has lesson plans and student teaching, for reading, math and science."
+    },
+    {
+      "major": "secondary-education",
+      "reason": "Also has student teaching, in a high school subject such as history or math."
+    }
+  ]
+}
