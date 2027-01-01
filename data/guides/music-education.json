@@ -4,7 +4,7 @@
   "reviewerNotes": [
     {
       "about": "whatItsLike.sliders",
-      "note": "Needs a decision before signing. The graduate school note says “You can teach after graduating. Some states later require a master’s.” Richard approved it on January 1, 2027. The checker then found that the first sentence says more than its source. The source says these degrees are aimed at qualifying for a public school license upon graduation (f1), not that graduates can teach. Public school teachers need a state license (f120). The checker’s suggested wording is “You can get a license after college. Some states later require a master’s.” It’s 74 characters, and the limit is 80. The note wasn’t changed, because Richard approved it and the one round of fixes is over. The guide does say that public schools require a license, under “What to do before your first job”. The second sentence is supported (f157). Its source is about high school teachers of all subjects."
+      "note": "Richard approved the wording of the graduate school note on January 1, 2027: “You can get a license after college. Some states later require a master’s.” It replaces “You can teach after graduating”, which the checker found said more than its source. The source says these degrees are aimed at qualifying for a public school license upon graduation (f1). The degree isn’t the only requirement. States generally also ask for student teaching, a background check and tests (f119), which the guide covers under “What to do before your first job”. The second sentence rests on f157, which is about high school teachers of all subjects and doesn’t name the states."
     },
     {
       "about": "careers.jobs",
@@ -88,11 +88,15 @@
     },
     {
       "about": "sources",
-      "note": "The bls.gov passages came from a page-reading tool, so compare them with the page before signing: f43, f44, f119, f120, f126, f127, f130, f131, f148, f150, f151, f152 and f157."
+      "note": "The bls.gov passages came from a page-reading tool, so compare them with the page before signing: f43, f44, f126, f127, f130, f131, f148, f150, f151 and f152. In its newest round, the checker opened the high school teachers page itself and found that f119, f120 and f157 match."
     },
     {
       "about": "sources",
       "note": "These sources aren’t on the official source list: National Association for Music Education, Cobb County School District, Texas Education Agency, Iowa Board of Educational Examiners, musictheory.net, Open Music Theory, Association of Concert Bands and the colleges’ own pages."
+    },
+    {
+      "about": "quotes",
+      "note": "The suggested Leonard Bernstein quote can’t be used as it stands, and it isn’t in the guide. Its setup line says he was honoring “his own music teachers”. The page says “some of my own teachers”, and they include a philosophy teacher and an English teacher. The checker suggests “Honoring some of his own teachers”. The setup line is in suggestions.json, so the researcher would need to fix it."
     }
   ],
   "tagline": {
@@ -261,7 +265,7 @@
       {
         "pair": "job-after-a-bachelors-to-graduate-school",
         "step": 2,
-        "note": "You can teach after graduating. Some states later require a master’s.",
+        "note": "You can get a license after college. Some states later require a master’s.",
         "reason": "The degree is aimed at a public school license upon graduation (f1). It isn’t a 1, because some states require a master’s degree after a teacher is licensed and has a job (f157). That source doesn’t name the states."
       }
     ],

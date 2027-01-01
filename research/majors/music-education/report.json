@@ -1,6 +1,6 @@
 {
   "id": "music-education",
-  "version": "2d65a7162700",
+  "version": "538608a51fee",
   "rounds": [
     {
       "round": 1,
@@ -1353,6 +1353,52 @@
           "link": "https://leonardbernstein.com/lectures/television-scripts/young-peoples-concerts/tribute-to-teachers",
           "result": "writing-problem",
           "why": "Copied from round 2, because the setup line hasn’t changed. I didn’t open the page again. The setup says he was honoring “his own music teachers”, but the page says “some of my own teachers”, and they include a philosophy teacher and an English teacher. “Honoring some of his own teachers” would match."
+        }
+      ]
+    },
+    {
+      "round": 4,
+      "date": "2027-01-01",
+      "results": [
+        {
+          "where": "whatItsLike.sliders 5",
+          "claim": "You can get a license after college.",
+          "source": "nasm-music-teacher-degree-titles",
+          "result": "supported",
+          "why": "Fixed. The passage is word for word in the PDF. It says these degrees are “oriented toward qualifying for certification as a public school music teacher upon graduation”, so a license is what they lead to. The note says “can”, so it doesn’t promise one. It doesn’t mention the other steps, such as tests, but the guide lists them under “Get your teaching license”.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "whatItsLike.sliders 5",
+          "claim": "Some states later require a master’s.",
+          "source": "bls-high-school-teachers",
+          "result": "supported",
+          "why": "I read the page itself, and the passage is word for word. Some states require it “after receiving their certification and obtaining a job”, so “later” is right. The page covers high school teachers of all subjects and doesn’t name the states. It was last changed August 27, 2026, which matches the source record. It supports a 2.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "careers.beforeFirstJob 3 a",
+          "claim": "Public schools require one.",
+          "source": "bls-high-school-teachers",
+          "result": "supported",
+          "why": "Checked again because the new slider note leaves the license details to this step. I read the page itself, and the passage is word for word. All states require a license in public schools. The page says private schools typically don’t, and the guide says only “public schools”.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "careers.beforeFirstJob 3 b",
+          "claim": "It usually takes tests, student teaching and a background check. Rules vary by state.",
+          "source": "bls-high-school-teachers",
+          "result": "supported",
+          "why": "Checked again for the same reason. I read the page itself, and the listed items match. It says requirements “vary by state but generally involve” them, so “usually” is right. It also lists a bachelor’s degree, which a student in this major would have.",
+          "sendTo": "nobody"
+        }
+      ],
+      "quotes": [
+        {
+          "words": "a great teacher is one who can light a spark in you",
+          "link": "https://leonardbernstein.com/lectures/television-scripts/young-peoples-concerts/tribute-to-teachers",
+          "result": "writing-problem",
+          "why": "Copied from round 3, because the setup line still hasn’t changed. I didn’t open the page again. The setup says he was honoring “his own music teachers”, but the page says “some of my own teachers”, and they include a philosophy teacher and an English teacher. “Honoring some of his own teachers” would match."
         }
       ]
     }
