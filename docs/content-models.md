@@ -56,7 +56,7 @@ Every kind of content in Major Eye Test has a model here: what it’s for, its f
 
 **Richard decides**
 
-1. The lists that match jobs to BLS codes and majors to outcome groups.
+1. The list that matches jobs to BLS codes. Majors were matched to outcome groups on Dec 31, 2026.
 
 **Still to be written or checked**
 
@@ -313,13 +313,13 @@ One shared record per job, used by every guide that lists it. Each record stands
 | **Job name** | Yes | Claude, approved with the code | Plain and singular, such as “Hydrologist” | Models |
 | **Description** | Yes | Skill | Sourced. What the person does all day. True for every major that uses it. | Style guide, Models (shared) |
 | **Typical pay** | Yes | Script | Yearly, or hourly if that’s all BLS publishes. Never converted. | Spec |
-| **Pay range** | If published | Script | Hidden if BLS only has it for a wider group, and the page says so | Spec |
+| **Pay range** | If published | Script | Hidden if BLS only has the job as part of a wider group. Typical pay, growth and the AI rating then cover the whole group, and the page says so. | Spec |
 | **Degree to start** | Yes | Script | BLS’s typical starting degree | Models |
 | **How to start** | No | Skill | Sourced. Adds what the degree misses, such as “Some employers prefer a master’s”. | Models |
 | **License** | Yes | Skill | Sourced. Says so when none is usually needed, and that rules vary by state. | Spec, Models (shared) |
 | **Growth, openings, jobs today** | Yes | Script | Growth runs to 2035 | Spec |
 | **AI rating** | If published | Script | Low, Moderate, High or Very high | Spec |
-| **Who hires** | If published | Script | Top three employers and their shares, in plain names | Spec, Models (names) |
+| **Who hires** | If published | Script | The three largest of 62 kinds of employer, with their shares, in plain names. An employer is left out if BLS hides a share that could be larger. Shares are of everyone in the job, the self-employed included, who aren’t listed. | Spec, Models (names) |
 | **Mostly self-employed** | Yes | Claude suggests, Richard approves | Yes adds “Pay covers employees only” | Spec (rule), Models (field) |
 | **Art or design job** | Yes | Claude suggests, Richard approves | Yes adds the note that ratings mostly leave out image and video tools | Spec (rule), Models (field) |
 | **Data record** | Yes | Script | File names, data year and download date | Spec |
@@ -351,6 +351,7 @@ Everything shows in Careers, with the same content on desktop and phone.
 | Missing | What shows |
 | --- | --- |
 | Pay range | Typical pay alone, with “Range not published for this job” |
+| Figures for this job alone | The wider group’s typical pay, growth and AI rating, with no range or employers, and a line that says so |
 | Pay above BLS’s cap | “More than” and the cap from that year’s file |
 | Who hires | That part is hidden |
 | AI rating for one job | “Not rated” in the table. The answer uses the rated jobs. |

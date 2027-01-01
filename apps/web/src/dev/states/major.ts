@@ -65,6 +65,18 @@ export const majorStates: Record<string, MajorState> = {
     },
   },
   'no-employers': { tests: 1, only: 'careers', change: (c) => delete firstJob(c).whoHires },
+  // Tour guide takes the first job's place. Its figures are for a wider group
+  'wider-group': {
+    tests: 1,
+    only: 'careers',
+    change: (c) => (c.guides.geology.careers.jobs[0] = { job: 'tour-guide' }),
+    shows: [
+      { find: '.ct-paths [role=tab][aria-selected=true]', saying: 'Tour guide' },
+      { find: '.ct-paths .ct-salary__s', saying: 'Range not published for this job', count: 1 },
+      { find: '.ct-paths__paynote', saying: 'Pay, growth and the AI rating are for a wider group of jobs that includes this one. No pay range or employers are published for this job alone.', count: 1 },
+      { find: '.ct-hires', count: 0 },
+    ],
+  },
   'some-not-rated': { tests: 1, only: 'careers', change: (c) => delete firstJob(c).aiRating },
   'none-rated': { tests: 1, only: 'careers', change: (c) => c.guides.geology.careers.jobs.forEach((j: any) => delete c.jobFigures[j.job].aiRating) },
   // Two jobs now shrink, so the set answer isn't the one the guide's text was written for

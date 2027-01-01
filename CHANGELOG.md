@@ -7,6 +7,8 @@ What changed in Major Eye Test, newest first.
 ### Added
 
 - `npm run figures`, which fills in the outcome figures, and job figures once jobs are approved, from the yearly files. A figure that isn’t published is left out and listed. It can show a job’s figures with the file and row each came from, without saving anything.
+- A note for jobs that the Bureau of Labor Statistics publishes only as part of a wider group. It sits under the pay and says that pay, growth and the AI rating are for the group, and that no pay range or employers are published. `npm run figures` marks these jobs with `wideGroup`, and the build stops if one has a pay range or employers. The documents have the new rules, as Richard approved them on Dec 31, 2026.
+- A sample job, Tour guide, and a private page that show the note, at `/dev/states/major/wider-group`. A check opens the page and looks for the note, the missing pay range and no Who hires.
 - Plain names for the 62 kinds of employer and 7 degree levels that BLS uses.
 - Outcome figures: pay for 170 College Scorecard groups, and the shares and unemployment for 68 New York Fed groups, in `data/figures/outcome-groups.json`. Figures for all U.S. jobs and all recent graduates are in `data/figures/comparisons.json`.
 - Outcome groups for all 290 majors, in `data/majors.json`, and how each of the 244 groups reads in a sentence, in `data/outcome-groups.json`. 272 majors have a College Scorecard group and 158 have a New York Fed group. The rest say “none”. Richard approved them on Dec 31, 2026; the reasons are in `research/majors/outcome-groups.md`.

@@ -244,5 +244,27 @@
       "aiRating": "bls-ai",
       "whoHires": "bls-employers"
     }
+  },
+  {
+    "id": "tour-guide",
+    "blsCode": "39-7010",
+    "blsName": "Made up",
+    "pay": {
+      "per": "year",
+      "median": {
+        "amount": 38000
+      }
+    },
+    "degreeToStart": "Bachelor’s degree",
+    "growth": 6.3,
+    "openings": 9000,
+    "jobsToday": 52000,
+    "aiRating": "Moderate",
+    "wideGroup": true,
+    "sources": {
+      "pay": "bls-pay",
+      "outlook": "bls-outlook",
+      "aiRating": "bls-ai"
+    }
   }
 ]

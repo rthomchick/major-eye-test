@@ -124,6 +124,7 @@ const grouped = job('33-3030');
 same('a job that BLS only has as a group shows typical pay alone', grouped.figures.pay, { per: 'year', median: { amount: 42000 } });
 is('and no employers, and it’s listed', !('whoHires' in grouped.figures) && !('whoHires' in grouped.figures.sources) && /only for a group of jobs, “Grouped Jobs”/.test(grouped.missing[0]), grouped);
 same('so does one of BLS’s special codes for a group', job('21-1018').figures.pay, { per: 'year', median: { amount: 42000 } });
+same('both are marked as part of a wider group, and no other job is', ['33-3030', '21-1018', '11-1011', '22-2022', '44-4043'].map((c) => job(c).figures.wideGroup), [true, true, undefined, undefined, undefined]);
 same('high pay above BLS’s limit', job('44-4041').figures.pay, { per: 'year', median: { amount: 180000 }, low: { amount: 100000 }, high: { amount: 239200, moreThan: true } });
 same('typical pay above it', job('44-4042').figures.pay.median, { amount: 239200, moreThan: true });
 same('hourly pay above it', job('44-4043').figures.pay.median, { amount: 115, moreThan: true });

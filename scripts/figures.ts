@@ -176,6 +176,7 @@ export function jobFigures(files: Files, job: { id: string; blsCode: string }) {
     jobsToday,
     ...(aiRating && { aiRating }),
     ...(hires.length && { whoHires: hires.map(({ employer, share }) => ({ employer, share: Math.round(share) })) }),
+    ...(group && { wideGroup: true as const }),
     sources: { pay: 'bls-pay', outlook: 'bls-outlook', ...(aiRating && { aiRating: 'bls-ai' }), ...(hires.length && { whoHires: 'bls-employers' }) },
   };
   return { figures, trail, missing, selfEmployed: number(ahead.get('Percent self-employed, 2025')) };

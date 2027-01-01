@@ -42,6 +42,7 @@ Give every new sample at least one of them.
 | All 60 colleges, including two closed and three in U.S. territories | Studio Art |
 | Pay above the government's limit | Mining engineer, in Geology |
 | Hourly pay, and mostly self-employed | Translator, in Italian |
+| Figures only for a wider group of jobs | Tour guide, at `/dev/states/major/wider-group`. No sample guide lists it |
 
 ## Saved histories
 
