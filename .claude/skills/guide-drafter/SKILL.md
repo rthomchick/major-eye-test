@@ -39,6 +39,7 @@ If a required field has no evidence, leave it out, add a reviewer note, finish t
 - **Sliders and interest scores are estimates.** Give each one a reason a reviewer could disagree with. Name the evidence behind it when there is some.
 - **Jobs:** use the job's own record. Put anything true only for this major in the guide's line about that job.
 - **Get ready:** write both routes with equal care. Write each one for that student instead of adapting the other.
+- **Fields with no place for a source,** such as a day in the life, "think twice" and slider notes: the same rule applies. Every detail has to be in `evidence.json`. Don't add a step or a reason to make it read better. For a day in the life, add a reviewer note that lists the fact ID behind each stop.
 - **Related majors:** use only IDs from `data/majors.json`.
 - **Leave out** the video, because the reviewer picks it, and the Ask questions, because Ask is off.
 
