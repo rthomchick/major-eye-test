@@ -1,0 +1,106 @@
+{
+  "id": "nurse-practitioner",
+  "version": "1b04c81a69de",
+  "rounds": [
+    {
+      "round": 1,
+      "date": "2027-01-01",
+      "results": [
+        {
+          "where": "description a",
+          "claim": "Finds out why patients are sick, treats them and may prescribe medicine.",
+          "source": "onet-nurse-practitioners",
+          "result": "supported",
+          "why": "Read in the page's own text, and the passage matches word for word. 'Diagnose and treat' illness covers the first two parts, and the text keeps the source's 'may' for prescribing. The record's title, organization and year (2026) match the page.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "description b",
+          "claim": "The work can be hard on the body and emotions.",
+          "source": "bls-advanced-practice-nurses",
+          "result": "supported",
+          "why": "The page-reading tool quoted the BLS sentence exactly as saved, and the sentences around it add no limit. It's about nurse practitioners, nurse midwives and nurse anesthetists together. The record's title, organization and date (October 29, 2026) match the page.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "howToStart a",
+          "claim": "Most programs prefer a bachelor’s in nursing.",
+          "source": "bls-advanced-practice-nurses",
+          "result": "supported",
+          "why": "The page-reading tool quoted the BLS sentence exactly as saved. The text keeps both 'most' and 'prefer'.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "howToStart b",
+          "claim": "Some take nurses with an associate degree.",
+          "source": "bls-advanced-practice-nurses",
+          "result": "supported",
+          "why": "The page-reading tool quoted the BLS sentence exactly as saved. 'Some schools' became 'some', which fits. BLS means registered nurses, and the license line says that you become one first.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "license a",
+          "claim": "Become a registered nurse,",
+          "source": "bls-advanced-practice-nurses",
+          "result": "supported",
+          "why": "The page-reading tool quoted the BLS sentence as saved, in two pieces that join up. It says an APRN 'must have a registered nursing (RN) license' before the advanced education.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "license b",
+          "claim": "then pass an exam for an advanced license.",
+          "source": "bls-advanced-practice-nurses",
+          "result": "writing-problem",
+          "why": "The passage is quoted correctly, but the text skips a step that it requires. BLS says APRNs must 'complete an accredited graduate-level program' between the registered nurse license and the exam. 'Become a registered nurse, then pass an exam' reads as if a registered nurse can go straight to the exam. Name the graduate program in this line. Showing the starting degree elsewhere on the page doesn't tell students that the license depends on it.",
+          "sendTo": "drafter"
+        },
+        {
+          "where": "license c",
+          "claim": "Rules vary by state.",
+          "source": "bls-advanced-practice-nurses",
+          "result": "supported",
+          "why": "The page-reading tool quoted the BLS sentence exactly as saved. NCSBN's page, read in its own text, also says that states differ. This also covers BLS's 'most states require national certification'.",
+          "sendTo": "nobody"
+        }
+      ]
+    },
+    {
+      "round": 2,
+      "date": "2027-01-01",
+      "results": [
+        {
+          "where": "license (opening)",
+          "claim": "Required.",
+          "source": "bls-advanced-practice-nurses",
+          "result": "supported",
+          "why": "Proved by passage b, which the sentence after it cites. BLS says that APRNs, which include nurse practitioners, must “have an APRN license”.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "license a",
+          "claim": "Registered nurses get it",
+          "source": "bls-advanced-practice-nurses",
+          "result": "supported",
+          "why": "The page-reading tool gave the BLS sentence as saved, in two pieces that join up. An APRN “must have a registered nursing (RN) license” before the advanced education. BLS also says that some graduate programs take people without a nursing bachelor’s and prepare them for the RN exam. They still become registered nurses first, so the line holds for them too.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "license b",
+          "claim": "after graduate school and an exam.",
+          "source": "bls-advanced-practice-nurses",
+          "result": "supported",
+          "why": "This fixes the problem from round 1. The line now names the graduate program that comes before the exam. The page-reading tool gave the BLS sentence as saved, in pieces that join up: “complete an accredited graduate-level program, pass a national certification exam”. BLS says “in general”, and “Rules vary by state” covers that.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "license c",
+          "claim": "Rules vary by state.",
+          "source": "bls-advanced-practice-nurses",
+          "result": "supported",
+          "why": "The words didn’t change, but they now cover the “in general” in the sentence before. The page-reading tool quoted the BLS sentence exactly as saved.",
+          "sendTo": "nobody"
+        }
+      ]
+    }
+  ]
+}

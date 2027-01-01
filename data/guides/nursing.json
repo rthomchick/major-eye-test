@@ -1,0 +1,719 @@
+{
+  "status": "ready-for-review",
+  "lastChecked": "2027-01-01",
+  "reviewerNotes": [
+    {
+      "about": "day in the life",
+      "note": "Facts behind each stop. 7 am: f53. 8 am: f54. 9 am: f55. 10 am: f56. 1 pm: f57 and f58. The times are the source’s own, except that its closing group meeting is at 3 pm. It’s in the 1 pm stop because a day can have five stops at most. All of it comes from one student’s post on New York University’s site, which says that clinical days vary. Basic care in f59 includes vital signs, bathing and helping patients walk."
+    },
+    {
+      "about": "passages to compare",
+      "note": "The Bureau of Labor Statistics passages came through a page-reading tool, because bls.gov refused a plain download. Before signing, compare them with https://www.bls.gov/ooh/healthcare/registered-nurses.htm and https://www.bls.gov/ooh/healthcare/nurse-anesthetists-nurse-midwives-and-nurse-practitioners.htm. They back the tagline, the overview (a, b), both tag lists, all three job lines, steps before your first job, and what to do for community college. In overview a, “microbiology psychology” has no comma because the tool gave it that way. Notes with no source on the page rest on them too: every slider except math, the first “love it” line, and the first four “think twice” lines."
+    },
+    {
+      "about": "single colleges",
+      "note": "Most facts about admission, courses, clinical hours and credits come from single colleges, and several are in California. The guide says “some” only where two colleges back it, and names the college or says “can”, “may” or “sometimes” elsewhere. No source counts how many colleges do any of this."
+    },
+    {
+      "about": "whatItsLike.firstYearCourses",
+      "note": "These four are in the first year of both sample plans we have: the University of Iowa (f10) and Ventura College (f12). Two colleges is a small base for “typical”. Ventura also lists physiology and microbiology in the first year, and Iowa puts them in the second (f35)."
+    },
+    {
+      "about": "whatItsLike.atWork",
+      "note": "The tags describe registered nurses only. The sources for them don’t cover nurse practitioners or managers."
+    },
+    {
+      "about": "whatItsLike.overview",
+      "note": "The short explanations of anatomy, physiology and microbiology are plain definitions, not facts from a source."
+    },
+    {
+      "about": "whatItsLike.sliders",
+      "note": "No source backs these fields on the page, so here are the facts behind the notes. Science: f5. Math: f28, f29, f31. On your feet: f25, f50. Nights and weekends: f23, f24. Emotional load: f36."
+    },
+    {
+      "about": "whoItFits.interestScores",
+      "note": "O*NET’s ratings for registered nurses, out of 100: Social 76, Conventional 63, Investigative 62, Realistic 41, Enterprising 23, Artistic 6. They’re for the job, not the major. Conventional is one point above Investigative there, but the major’s approved types are Social and Investigative, so the two are tied here. The facts behind the sentences are f48 (Social), f49 (Investigative), f50 (Conventional), f51 (Realistic), f52 (Enterprising) and f47 (Artistic)."
+    },
+    {
+      "about": "whoItFits.loveIt and thinkTwice",
+      "note": "Facts behind each line, in order. Love it: f5 and f8, f48, f49 and f50, f27. Think twice: f23, f26, f37, f36, f19 and f22. “Clinicals take time” rests on one college that recommends limited work hours (f19). The third “think twice” line says nurses “can” come into contact with both. For hazardous drugs, the source is stronger: it says nurses “frequently” do (f37). It also names “other substances”, which the line leaves out."
+    },
+    {
+      "about": "careers.jobs registered-nurse",
+      "note": "“(four-year)” explains the term “bachelor’s”, following the style guide’s list of terms. It isn’t from the Bureau of Labor Statistics passage (f81), and it isn’t a claim about how long a nursing degree takes. The check script warns about it as a number word."
+    },
+    {
+      "about": "careers.whatAiChanges",
+      "note": "The sentence about records and paperwork is from the American Hospital Association (2026), which isn’t on the official source list. It says AI is increasingly used to support nurses’ work, particularly documentation and other administrative tasks (f103). The second sentence is the American Nurses Association’s own position from 2022, not a forecast (f105). Left out: the same statement says AI is useful for “assisting or taking over mechanical tasks such as feeding”, hygiene and giving out medicine (f106). The content models ask this part to say what stays hands-on. The text names skills and judgment instead, because no source we have says which hands-on tasks AI won’t change. All of it is about nurses, not managers."
+    },
+    {
+      "about": "careers.beforeFirstJob",
+      "note": "The license line doesn’t say which state the license comes from, because a multistate license from a nurse’s home state is valid in every state in the Nurse Licensure Compact (f124). Step 1 has no source marker because it’s advice. It follows f92, f93 and f97."
+    },
+    {
+      "about": "getReady.howYouGetIn",
+      "note": "The two ways in come from one college each: UC Irvine takes applications to nursing from high school students (f63), and at Indiana University most students apply after pre-nursing classes (f60). No source says how many colleges offer either. “Harder than getting into college” rests on one college. Ohio University says admission to its nursing program “is more selective than general University admission” (f64), so the line says “can be”. “It” means getting into nursing. Two colleges also say that being admitted as a pre-nursing student doesn’t guarantee a place in nursing (f61, f62). That isn’t in the line, because the limit is 80 characters."
+    },
+    {
+      "about": "getReady.collegesLookFor",
+      "note": "Exact figures left out. Survey: fall 2023, four-year colleges that belong to the National Association for College Admission Counseling, about getting into the college and not nursing (f70). The line doesn’t show the year, because guides can’t have typed figures. UC Irvine: two years of lab science and a 3.0 high school GPA (f71, f72). Ohio University: four units of math and three of science, for students admitted straight to nursing (f73). UCLA: grades of C or better, a 3.5 GPA, a year each of biology and general chemistry, and a semester of organic chemistry (f34, f76, f77). Age of science classes: five years at Long Beach (f86), seven at Indiana University Indianapolis, where a student can also prove the knowledge by test or portfolio (f87). Indiana University counts health care experience only for direct admission from high school (f75), and says most nursing students get in the traditional way, after pre-nursing classes (f60). It also counts community service and volunteering, which the line leaves out."
+    },
+    {
+      "about": "whatItsLike: figures left out",
+      "note": "Clinicals at the University of Illinois Chicago: one or two days a week, six to 12 hours a day (f16). The University of Iowa’s plan lists the first practicum in the third year (f20). The dose test at UMass Amherst needs at least 90% (f32). In O*NET’s survey, 61% of nurses are exposed to disease or infections every day (f38), 42% deal with angry or rude people every day (f39) and 57% say a mistake would be extremely serious (f41)."
+    },
+    {
+      "about": "getReady.pathway",
+      "note": "The steps are advice with no place for a source. Facts behind them. High school: f71, f73, f92, f93, f97, f60, f63, f65, f61. Community college: f21, f88, f33, f86, f87, f91, f78, f15, f20, f17, f102. Age limits left out: 16 for UCLA Health’s volunteers (f97) and for nursing assistants in Arizona (f94). North Carolina recommends 16½ for nurse aide training (f95)."
+    },
+    {
+      "about": "getReady.whereToCheck",
+      "note": "Graduates have to show that they finished an approved program to take the national exam (f65). Approval and accreditation are different, and only approval fits in the line. Two groups accredit nursing programs: the Commission on Collegiate Nursing Education (f67) and the Accreditation Commission for Education in Nursing (f68). The first isn’t on the official source list."
+    },
+    {
+      "about": "relatedMajors",
+      "note": "Left out. The evidence covers only one related major, through one college’s online health sciences degree (f3). That isn’t enough to compare majors, so the map uses the app’s own data."
+    },
+    {
+      "about": "length of an associate degree",
+      "note": "Left out, because the researcher got different answers from the same page."
+    },
+    {
+      "about": "getReady.tips 4",
+      "note": "“A class that counts at one may not count at another” is from California State University, Long Beach, which tells applicants not to assume it (f88). The tip no longer says that Long Beach accepts matching classes, because it can’t guarantee that for community colleges outside California (f120)."
+    }
+  ],
+  "tagline": {
+    "text": "Care for patients, with a nurse supervising, before you finish your degree.",
+    "proof": [
+      {
+        "source": "bls-registered-nurses",
+        "passage": "All programs include supervised clinical experience."
+      },
+      {
+        "source": "ana-nursing-clinicals",
+        "passage": "Clinical rotations in nursing allow students to work on practical nursing skills in various health care settings under the supervision of an RN clinical instructor."
+      },
+      {
+        "source": "ana-nursing-clinicals",
+        "passage": "depending on what stage you're at in the nursing program / Obtaining vital signs / Bathing or dressing patients / Assisting patients to walk or toilet / Administering medication"
+      }
+    ]
+  },
+  "whatItsLike": {
+    "overview": {
+      "text": "You usually take anatomy (the body’s parts), physiology (how they work), microbiology (tiny living things) and psychology.[a] All programs also include supervised practice with patients, called clinicals.[b] In clinicals, you use skills from class and the lab[c] in places that give health care.[d] They’re unpaid,[e] and at some colleges they can fall on nights and weekends.[f][g]",
+      "proof": {
+        "a": {
+          "source": "bls-registered-nurses",
+          "passage": "Nursing education programs usually include courses in anatomy, physiology, microbiology psychology, and social and behavioral sciences."
+        },
+        "b": {
+          "source": "bls-registered-nurses",
+          "passage": "All programs include supervised clinical experience."
+        },
+        "c": {
+          "source": "ana-nursing-clinicals",
+          "passage": "Nursing clinicals offer opportunities to apply the skills you learn in classroom and laboratory settings."
+        },
+        "d": {
+          "source": "ana-nursing-clinicals",
+          "passage": "Clinical rotations in nursing allow students to work on practical nursing skills in various health care settings under the supervision of an RN clinical instructor."
+        },
+        "e": {
+          "source": "ana-nursing-clinicals",
+          "passage": "Although the time spent in a nursing clinical is unpaid, the knowledge you gain is invaluable."
+        },
+        "f": {
+          "source": "uic-nursing-clinical-experiences",
+          "passage": "Schedules may include day, evening, weekend and occasional night shifts."
+        },
+        "g": {
+          "source": "university-of-arizona-nursing-faq",
+          "passage": "Classes run Monday-Friday but clincial experience may be on nights and weekends"
+        }
+      }
+    },
+    "firstYearCourses": {
+      "courses": [
+        "Human anatomy",
+        "Chemistry",
+        "Psychology",
+        "Writing"
+      ],
+      "proof": [
+        {
+          "source": "university-of-iowa-nursing-plans-of-study",
+          "passage": "RHET:1030 Rhetoric / ACB:3110 Principles of Human Anatomy / BIOL:1141 Human Biology: Health Professions / CHEM:1080 General Chemistry II / PSY:1001 Elementary Psychology"
+        },
+        {
+          "source": "ventura-college-nursing-degree",
+          "passage": "Human Anatomy (Program prerequisite) / Elementary Chemistry / Academic Reading and Writing / Human Physiology (Program prerequisite; satisfies VCCCD GE Area 5) / Introduction to Psychology / General Microbiology"
+        },
+        {
+          "source": "university-of-iowa-nursing-plans-of-study",
+          "passage": "reflect a typical progression through curriculum. Individual course schedules and sequences may vary."
+        }
+      ]
+    },
+    "inCollege": {
+      "tags": [
+        "Science classes",
+        "Lab practice",
+        "Supervised patient care",
+        "Unpaid clinicals",
+        "Nights at some colleges"
+      ],
+      "proof": [
+        {
+          "source": "bls-registered-nurses",
+          "passage": "Nursing education programs usually include courses in anatomy, physiology, microbiology psychology, and social and behavioral sciences."
+        },
+        {
+          "source": "ana-nursing-clinicals",
+          "passage": "Nursing clinicals offer opportunities to apply the skills you learn in classroom and laboratory settings."
+        },
+        {
+          "source": "ana-nursing-clinicals",
+          "passage": "Clinical rotations in nursing allow students to work on practical nursing skills in various health care settings under the supervision of an RN clinical instructor."
+        },
+        {
+          "source": "ana-nursing-clinicals",
+          "passage": "depending on what stage you're at in the nursing program / Obtaining vital signs / Bathing or dressing patients / Assisting patients to walk or toilet / Administering medication"
+        },
+        {
+          "source": "ana-nursing-clinicals",
+          "passage": "Although the time spent in a nursing clinical is unpaid, the knowledge you gain is invaluable."
+        },
+        {
+          "source": "uic-nursing-clinical-experiences",
+          "passage": "Schedules may include day, evening, weekend and occasional night shifts."
+        },
+        {
+          "source": "university-of-arizona-nursing-faq",
+          "passage": "Classes run Monday-Friday but clincial experience may be on nights and weekends"
+        }
+      ]
+    },
+    "atWork": {
+      "tags": [
+        "Working on a team",
+        "Walking and standing",
+        "Lifting patients",
+        "Detailed records",
+        "Nights in some jobs",
+        "Office hours in some jobs"
+      ],
+      "proof": [
+        {
+          "source": "onet-registered-nurses",
+          "passage": "Consult and coordinate with healthcare team members to assess, plan, implement, or evaluate patient care plans."
+        },
+        {
+          "source": "bls-registered-nurses",
+          "passage": "Registered nurses may spend a lot of time walking, bending, stretching, and standing."
+        },
+        {
+          "source": "bls-registered-nurses",
+          "passage": "They are vulnerable to back injuries because they often must lift and move patients."
+        },
+        {
+          "source": "onet-registered-nurses",
+          "passage": "Maintain accurate, detailed reports and records."
+        },
+        {
+          "source": "bls-registered-nurses",
+          "passage": "Nurses who work in hospitals and nursing care facilities usually work in shifts to provide round-the-clock coverage. They may work nights, weekends, and holidays."
+        },
+        {
+          "source": "bls-registered-nurses",
+          "passage": "Nurses who work in offices, schools, and other places that do not provide 24-hour care are more likely to work regular business hours."
+        }
+      ]
+    },
+    "sliders": [
+      {
+        "pair": "light-science-to-science-heavy",
+        "step": 4,
+        "note": "Programs usually include anatomy, physiology and microbiology.",
+        "reason": "Estimate. These sciences are usual in nursing programs (f5), and the two colleges we checked for labs require them in anatomy and physiology (f33, f34). It isn’t a 5, because programs also include social sciences (f5) and supervised clinical practice (f2)."
+      },
+      {
+        "pair": "light-math-to-math-heavy",
+        "step": 3,
+        "note": "Math varies by college. It can include statistics and working out doses.",
+        "reason": "Estimate. It matches the major’s math level, Moderate. One college requires statistics (f29), another lists it in its sample plan (f28), and a third tests students on medicine doses (f31). No source we have shows advanced math as required."
+      },
+      {
+        "pair": "at-a-desk-to-on-your-feet",
+        "step": 4,
+        "note": "Nurses may walk, bend and stand a lot. They also keep detailed records.",
+        "reason": "Estimate. Nurses may spend a lot of time walking, bending, stretching and standing (f25), and often lift and move patients (f26). It isn’t a 5, because they also keep detailed records (f50). No source says how the time splits."
+      },
+      {
+        "pair": "regular-hours-to-nights-and-weekends",
+        "step": 4,
+        "note": "Hospital nurses may work nights. Offices are more likely to have regular hours.",
+        "reason": "Estimate. Nurses in hospitals and nursing care facilities usually work shifts that may include nights, weekends and holidays (f23). It isn’t a 5, because offices and schools are more likely to have regular business hours (f24)."
+      },
+      {
+        "pair": "lighter-emotional-load-to-heavier-emotional-load",
+        "step": 5,
+        "note": "Nurses have to cope with suffering, emergencies and other stress.",
+        "reason": "Estimate. The source says nurses need to cope with human suffering, emergencies and other stressors (f36). Many nurses surveyed also deal with angry or rude people every day (f39), and more than half said a mistake would be extremely serious (f41). A reviewer could argue for a 4, because we have no source that compares nursing with other jobs."
+      }
+    ],
+    "dayInTheLife": {
+      "title": "A hospital day for a nursing student",
+      "stops": [
+        {
+          "time": "7 am",
+          "activity": "Meet your group",
+          "detail": "Go over your patient assignments together."
+        },
+        {
+          "time": "8 am",
+          "activity": "Read patients’ charts",
+          "detail": "First, meet the nurse you’re paired with."
+        },
+        {
+          "time": "9 am",
+          "activity": "Meet a patient",
+          "detail": "Check them from head to toe."
+        },
+        {
+          "time": "10 am",
+          "activity": "Help with basic care",
+          "detail": "You may also give medicine, with supervision."
+        },
+        {
+          "time": "1 pm",
+          "activity": "Check patients again",
+          "detail": "Write up the care you gave, then talk it over as a group."
+        }
+      ]
+    }
+  },
+  "whoItFits": {
+    "interestScores": {
+      "R": {
+        "score": 3,
+        "sentence": "Nurses prepare patients for exams and treatments, and set up rooms and tools.",
+        "reason": "Estimate. O*NET rates Realistic fourth for registered nurses, well below the first three (f45). The hands-on tasks in f51 keep it at 3. A reviewer could argue for a 2."
+      },
+      "I": {
+        "score": 4,
+        "sentence": "Nurses watch for changes in patients and make sense of test results.",
+        "reason": "Estimate. O*NET rates Investigative third, one point below Conventional (f44), and lists watching symptoms and interpreting tests as tasks (f49). It’s the major’s second type."
+      },
+      "A": {
+        "score": 1,
+        "sentence": "Making art or performing is a very small part of this work.",
+        "reason": "Estimate. Artistic is O*NET’s lowest rating for registered nurses (f47)."
+      },
+      "S": {
+        "score": 5,
+        "sentence": "Nurses teach people and families about health and preventing disease.",
+        "reason": "Estimate. Social is O*NET’s highest rating for registered nurses (f42), and teaching patients is a listed task (f48). It’s the major’s first type."
+      },
+      "E": {
+        "score": 2,
+        "sentence": "Some nurses direct other health care staff.",
+        "reason": "Estimate. O*NET rates Enterprising low (f46). It isn’t a 1, because some nurses supervise staff or run a unit (f52)."
+      },
+      "C": {
+        "score": 4,
+        "sentence": "Nurses keep accurate, detailed records.",
+        "reason": "Estimate. O*NET rates Conventional second, one point above Investigative (f43, f44), and lists record keeping as a task (f50). It ties with Investigative because no type may score above the major’s own two."
+      }
+    },
+    "loveIt": [
+      "You like learning how the body works, then using it to care for someone.",
+      "You like teaching people how to stay healthy.",
+      "You like noticing changes in people and keeping careful notes.",
+      "You like working with a team to plan someone’s care."
+    ],
+    "thinkTwice": [
+      "You don’t want to work nights, weekends or holidays. Hospital shifts may include them.",
+      "You don’t want to lift or move people. Nurses often do, and it can injure their backs.",
+      "You’d rather avoid infections and hazardous drugs. Nurses can come into contact with both.",
+      "You’d rather not be around suffering and emergencies. Nurses have to cope with both.",
+      "You need a lot of paid hours during college. Clinicals take time, and they’re unpaid."
+    ]
+  },
+  "careers": {
+    "jobs": [
+      {
+        "job": "registered-nurse",
+        "line": {
+          "text": "A bachelor’s (four-year) degree in nursing is one path to this job.[a] Employers, especially hospitals, may require one.[b]",
+          "proof": {
+            "a": {
+              "source": "bls-registered-nurses",
+              "passage": "Registered nurses usually take one of three education paths: a bachelor’s degree in nursing, an associate’s degree in nursing, or a diploma from an approved nursing program."
+            },
+            "b": {
+              "source": "bls-registered-nurses",
+              "passage": "Generally, licensed graduates of any of the three types of education programs (bachelor’s, associate’s, or diploma) qualify for entry-level positions as a staff nurse. However, employers—particularly those in hospitals—may require a bachelor’s degree."
+            }
+          }
+        }
+      },
+      {
+        "job": "nurse-practitioner",
+        "line": {
+          "text": "Nurses get their registered nurse license first,[a] then earn at least a master’s (graduate) degree.[b]",
+          "proof": {
+            "a": {
+              "source": "bls-advanced-practice-nurses",
+              "passage": "An APRN must have a registered nursing (RN) license before pursuing education in one of the advanced practice roles, and a strong background in science is helpful."
+            },
+            "b": {
+              "source": "bls-advanced-practice-nurses",
+              "passage": "must have at least a master’s degree in their specialty role"
+            }
+          }
+        }
+      },
+      {
+        "job": "health-services-manager",
+        "line": {
+          "text": "Nurses can move up to director of nursing and similar jobs.[a] Increasingly, these jobs require a graduate degree.[b]",
+          "proof": {
+            "a": {
+              "source": "bls-registered-nurses",
+              "passage": "In management, nurses may advance from assistant clinical nurse manager, charge nurse, or head nurse to more senior-level administrative roles, such as assistant director or director of nursing, vice president of nursing, or chief nursing officer."
+            },
+            "b": {
+              "source": "bls-registered-nurses",
+              "passage": "Increasingly, management-level nursing positions require a graduate degree in nursing or health services administration."
+            }
+          }
+        }
+      }
+    ],
+    "whatAiChanges": {
+      "writtenFor": "probablyNot",
+      "text": "AI is being used more for nurses’ records and paperwork.[a] The American Nurses Association says it doesn’t replace nursing skills or judgment.[c]",
+      "proof": {
+        "a": {
+          "source": "aha-how-nurses-use-ai",
+          "passage": "AI is increasingly being used to support nursing workflows, particularly documentation and other administrative tasks."
+        },
+        "c": {
+          "source": "ana-artificial-intelligence-position",
+          "passage": "advanced technologies, including AI, do not replace nursing skills or judgment."
+        }
+      }
+    },
+    "beforeFirstJob": [
+      {
+        "when": "Now",
+        "title": "See the work up close",
+        "text": "Volunteer at a hospital, clinic or nursing home, or ask to follow a nurse at work. Ask about age limits first."
+      },
+      {
+        "when": "During college",
+        "title": "Ask about background checks",
+        "text": "Some states require a criminal background check for a license.[a] Places where you do clinicals may too.[b] Ask early.",
+        "proof": {
+          "a": {
+            "source": "bls-registered-nurses",
+            "passage": "Other requirements for licensing, such as passing a criminal background check, vary by state."
+          },
+          "b": {
+            "source": "csulb-nursing-faq",
+            "passage": "The majority of healthcare agencies require that nursing students have a clear criminal background check and a 12-panel urine and drug screen in order to participate in clinical placement(s) at their respective facilities; background checks will be required of all students upon enrollment."
+          }
+        }
+      },
+      {
+        "when": "After you graduate",
+        "title": "Pass the exam and get your license",
+        "text": "You need to finish an approved program and pass an exam to get a license.[a] Check your state’s rules before you sign up.[b]",
+        "proof": {
+          "a": {
+            "source": "bls-registered-nurses",
+            "passage": "To become licensed, nurses must graduate from an approved nursing program and pass a qualifying exam."
+          },
+          "b": {
+            "source": "ncsbn-nclex-exams",
+            "passage": "Before registering, candidates should make sure they meet the requirements determined by their NRB. Contact the NRB where you plan to practice for licensure/registration requirements."
+          }
+        }
+      }
+    ]
+  },
+  "getReady": {
+    "howYouGetIn": {
+      "text": "Apply in high school or in college.[a][b] It can be harder than getting into college.[c]",
+      "proof": {
+        "a": {
+          "source": "uc-irvine-nursing-admissions",
+          "passage": "Freshman applicants to the BS in Nursing Science program will apply by completing the online UC Application by November 30th."
+        },
+        "b": {
+          "source": "indiana-university-nursing-direct-admission",
+          "passage": "Students who are not selected for direct admission will begin their college career as pre-nursing majors and will apply to the BSN program after completing all pre-nursing coursework. / The IU School of Nursing accepts a limited number of direct admit students each year / The majority of nursing students will still be admitted traditionally."
+        },
+        "c": {
+          "source": "ohio-university-nursing-admission",
+          "passage": "the Bachelor of Science in Nursing (BSN) program maintains a limited class size, and admission is more selective than general University admission."
+        }
+      }
+    },
+    "whereToCheck": "Check the program’s own site. Ask your state board of nursing if it’s approved.",
+    "whatToDo": {
+      "highSchool": {
+        "text": "Ask each college if it admits you to nursing from high school or later, and what happens if you don’t get in."
+      },
+      "communityCollege": {
+        "text": "Choose: become a nurse with an associate degree[a] and finish a bachelor’s later,[b] or transfer first.",
+        "proof": {
+          "a": {
+            "source": "bls-registered-nurses",
+            "passage": "Registered nurses usually take one of three education paths: a bachelor’s degree in nursing, an associate’s degree in nursing, or a diploma from an approved nursing program."
+          },
+          "b": {
+            "source": "bls-registered-nurses",
+            "passage": "Registered nurses with an ADN, ASN, or diploma may go back to school to earn a bachelor's degree through an RN-to-BSN program."
+          }
+        }
+      }
+    },
+    "collegesLookFor": {
+      "everyone": [
+        {
+          "title": "High school grades",
+          "text": "In a survey, colleges said grades and challenging classes matter most.",
+          "proof": [
+            {
+              "source": "nacac-admission-factors",
+              "passage": "For the Fall 2023 admission cycle, NACAC member four-year colleges reported that the most important factors in admission decisions were grades in high school courses and strength of the high school curriculum."
+            }
+          ]
+        },
+        {
+          "title": "Biology and chemistry",
+          "text": "Some nursing programs ask for both in high school.",
+          "proof": [
+            {
+              "source": "uc-irvine-nursing-admissions",
+              "passage": "Completion of two years of high school laboratory science (biology & chemistry)."
+            },
+            {
+              "source": "ohio-university-nursing-admission",
+              "passage": "4 units of math coursework / 3 units of science coursework (at least 1 biology and 1 chemistry unit)"
+            }
+          ]
+        },
+        {
+          "title": "Math classes",
+          "text": "Ohio University asks for math if you want to start in nursing.",
+          "proof": [
+            {
+              "source": "ohio-university-nursing-admission",
+              "passage": "4 units of math coursework / 3 units of science coursework (at least 1 biology and 1 chemistry unit)"
+            }
+          ]
+        },
+        {
+          "title": "Health care experience",
+          "text": "Indiana University looks at this if you want to start in nursing.",
+          "proof": [
+            {
+              "source": "indiana-university-nursing-direct-admission",
+              "passage": "The invitation is based on high school academic performance and experiential engagement as provided at time of application. / Hands-on healthcare experiences / Community service and volunteer activities"
+            },
+            {
+              "source": "indiana-university-nursing-direct-admission",
+              "passage": "Students who are not selected for direct admission will begin their college career as pre-nursing majors and will apply to the BSN program after completing all pre-nursing coursework. / The IU School of Nursing accepts a limited number of direct admit students each year / The majority of nursing students will still be admitted traditionally."
+            }
+          ]
+        }
+      ],
+      "transfer": [
+        {
+          "title": "Science classes",
+          "text": "Some programs require chemistry, anatomy and physiology first.",
+          "proof": [
+            {
+              "source": "ucla-nursing-transfer-preparation",
+              "passage": "One year of general biology for the major (cellular and molecular) / One year of general chemistry for the major / One semester of organic chemistry for the major / Human anatomy with lab / Human physiology with lab"
+            },
+            {
+              "source": "csulb-nursing-faq",
+              "passage": "Prerequisite courses in the natural sciences (anatomy, physiology, microbiology, chemistry) must have been taken within the last 5 years."
+            },
+            {
+              "source": "csulb-nursing-faq",
+              "passage": "All prerequisites must be completed before the School of Nursing Application period."
+            }
+          ]
+        },
+        {
+          "title": "Recent science credits",
+          "text": "Some programs limit how old your science classes can be.",
+          "proof": [
+            {
+              "source": "csulb-nursing-faq",
+              "passage": "Prerequisite courses in the natural sciences (anatomy, physiology, microbiology, chemistry) must have been taken within the last 5 years."
+            },
+            {
+              "source": "indiana-university-nursing-time-limits-2026",
+              "passage": "If any of these courses were taken more than seven years prior to the application to the nursing undergraduate degree, the applicant must validate the related knowledge and competencies through testing, portfolio, or repeating the course"
+            }
+          ]
+        },
+        {
+          "title": "College grades",
+          "text": "Programs can set a minimum GPA and minimum grades. Ask each one.",
+          "proof": [
+            {
+              "source": "ucla-nursing-transfer-preparation",
+              "passage": "Applicants must complete the following course requirements for the prelicensure nursing program with grades of C or better."
+            },
+            {
+              "source": "ucla-nursing-transfer-preparation",
+              "passage": "a minimum cumulative GPA of 3.5 in all transferable courses"
+            }
+          ]
+        }
+      ]
+    },
+    "pathway": {
+      "highSchool": {
+        "grades9And10": {
+          "title": "Start with science and math",
+          "items": [
+            "Take biology with a lab.",
+            "Keep taking math.",
+            "Try a health science class if there is one."
+          ]
+        },
+        "grade11": {
+          "title": "See what the work is like",
+          "items": [
+            "Take chemistry with a lab.",
+            "Volunteer at a hospital, clinic or nursing home.",
+            "Ask about age limits before you apply."
+          ]
+        },
+        "grade12": {
+          "title": "Compare programs and apply",
+          "items": [
+            "Ask if you’d start in nursing or apply later.",
+            "Check that the nursing program is approved.",
+            "Check each nursing program’s deadline."
+          ]
+        },
+        "firstYearOfCollege": {
+          "title": "Start classes and plan your next step",
+          "items": [
+            "If you’re not in nursing yet, ask when to apply.",
+            "Plan what you’ll do if you don’t get in."
+          ]
+        }
+      },
+      "communityCollege": {
+        "atCommunityCollege": {
+          "title": "Choose classes that count",
+          "items": [
+            "Ask if your college has its own nursing program.",
+            "Ask which credits count toward a nursing degree.",
+            "Take anatomy, physiology and microbiology."
+          ]
+        },
+        "beforeTransfer": {
+          "title": "Check your credits and apply",
+          "items": [
+            "Ask if any of your science classes are too old.",
+            "Ask which classes to finish before you apply.",
+            "Ask if nursing has a separate application."
+          ]
+        },
+        "afterTransfer": {
+          "title": "Get ready for clinicals",
+          "items": [
+            "Ask when clinicals start and which hours they use.",
+            "Plan how you’ll get to clinicals.",
+            "Ask about background checks and drug tests."
+          ]
+        }
+      }
+    },
+    "tips": [
+      {
+        "question": "No chemistry at your high school?",
+        "answer": "Khan Academy has a free high school chemistry course online.",
+        "for": "high-school",
+        "proof": [
+          {
+            "source": "khan-academy-about",
+            "passage": "Khan Academy is a free tool for anyone—students, teachers, and parents alike. / Khan Academy is a 501(c)(3) nonprofit organization."
+          },
+          {
+            "source": "khan-academy-high-school-chemistry",
+            "passage": "High school chemistry / 11 UNITS"
+          }
+        ]
+      },
+      {
+        "question": "No health classes?",
+        "answer": "Ask your counselor about job shadowing, which means following someone at work. Indiana University suggests it.",
+        "for": "high-school",
+        "proof": [
+          {
+            "source": "indiana-university-nursing-direct-admission",
+            "passage": "Join HOSA-Future Health Professionals, complete health sciences coursework, and shadowing"
+          }
+        ]
+      },
+      {
+        "question": "No anatomy class?",
+        "answer": "Try Khan Academy’s free lessons on the body. OpenStax also has a free college textbook on anatomy and physiology.",
+        "for": "both",
+        "proof": [
+          {
+            "source": "khan-academy-about",
+            "passage": "Khan Academy is a free tool for anyone—students, teachers, and parents alike. / Khan Academy is a 501(c)(3) nonprofit organization."
+          },
+          {
+            "source": "khan-academy-health-and-medicine",
+            "passage": "Introduction to human body systems / Circulatory system anatomy and physiology"
+          },
+          {
+            "source": "openstax-anatomy-and-physiology",
+            "passage": "You can access this textbook for free in web view or PDF through OpenStax.org, and for a low-cost in print."
+          }
+        ]
+      },
+      {
+        "question": "No nursing program at your college?",
+        "answer": "Ask other nursing programs if your classes would count. A class that counts at one may not count at another.",
+        "for": "community-college",
+        "proof": [
+          {
+            "source": "csulb-nursing-faq",
+            "passage": "Also, do not assume a course is equivalent even if it is accepted by another nursing program."
+          }
+        ]
+      },
+      {
+        "question": "Is the nursing program full?",
+        "answer": "Ask how it fills spots. A college may keep a waiting list, or have you apply again if you’re not picked.",
+        "for": "community-college",
+        "proof": [
+          {
+            "source": "ventura-college-nursing-degree",
+            "passage": "The Associate Degree in Nursing (ADN) program is impacted and generally has a waiting list."
+          },
+          {
+            "source": "citrus-college-nursing-faq",
+            "passage": "No, we do not maintain a waitlist. Qualified applicants who are not selected for entry are encouraged to reapply during the next application period."
+          }
+        ]
+      }
+    ]
+  }
+}

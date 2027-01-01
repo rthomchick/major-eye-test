@@ -1,0 +1,114 @@
+{
+  "id": "registered-nurse",
+  "version": "2b850303f3c4",
+  "rounds": [
+    {
+      "round": 1,
+      "date": "2027-01-01",
+      "results": [
+        {
+          "where": "description a",
+          "claim": "Checks patients, gives medicine, notes changes",
+          "source": "onet-registered-nurses",
+          "result": "supported",
+          "why": "Read in the page's own text. The four tasks are the first four on O*NET's list, word for word, and cover checking vital signs, giving medicine and recording changes. The slashes stand for breaks between list items.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "description b",
+          "claim": "Works with doctors",
+          "source": "bls-registered-nurses",
+          "result": "supported",
+          "why": "The page-reading tool quoted the BLS duty exactly as saved: 'Consult and collaborate with doctors and other healthcare professionals'.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "description c",
+          "claim": "Often lifts patients, which can injure the back.",
+          "source": "bls-registered-nurses",
+          "result": "supported",
+          "why": "The page-reading tool quoted the BLS sentence exactly as saved. It says nurses 'often must lift and move patients' and are 'vulnerable to back injuries', and the sentences around it add no limit.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "howToStart a",
+          "claim": "A diploma or associate degree in nursing works for some jobs",
+          "source": "bls-registered-nurses",
+          "result": "source-problem",
+          "why": "Both saved passages are quoted correctly, but the evidence leaves out the BLS sentence that answers this directly. Under Education, BLS says: 'Generally, licensed graduates of any of the three types of education programs (bachelor's, associate's, or diploma) qualify for entry-level positions as a staff nurse.' The next sentence is the one saved as f9, that employers, particularly hospitals, may require a bachelor's degree. 'Works for some jobs' undersells the community college route. Save the 'Generally' sentence as a fact, so the line can say that these routes generally qualify for entry-level staff nurse jobs, but that some employers may want a bachelor's degree.",
+          "sendTo": "researcher"
+        },
+        {
+          "where": "howToStart a",
+          "claim": "A diploma",
+          "source": "bls-registered-nurses",
+          "result": "writing-problem",
+          "why": "BLS says 'a diploma from an approved nursing program'. In 'A diploma or associate (community college) degree in nursing', a high school student can read 'diploma' as a high school diploma, which isn't enough. Make clear that it's a nursing diploma.",
+          "sendTo": "drafter"
+        },
+        {
+          "where": "howToStart b",
+          "claim": "Not all",
+          "source": "onet-registered-nurses",
+          "result": "supported",
+          "why": "Read in the page's own text, and the passage matches. O*NET lists 'Bachelor's degree required for some jobs', so the shorter degrees don't work for every job. BLS also says some employers may require a bachelor's degree.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "license a",
+          "claim": "Required.",
+          "source": "bls-registered-nurses",
+          "result": "supported",
+          "why": "The page-reading tool quoted the BLS sentence exactly as saved: nurses 'must have a nursing license issued by the state in which they work'. O*NET's page also says 'Licensing or registration required'.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "license b",
+          "claim": "You finish an approved nursing program and pass an exam.",
+          "source": "bls-registered-nurses",
+          "result": "supported",
+          "why": "The page-reading tool quoted the BLS sentence exactly as saved. It says nurses 'must graduate from an approved nursing program and pass a qualifying exam'.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "license c",
+          "claim": "Rules vary by state.",
+          "source": "ncsbn-nurse-licensure-guidance",
+          "result": "supported",
+          "why": "Read in the page's own text, and the passage matches. That passage says requirements 'can vary by state'. The same page also says 'Licensure requirements vary by state', and BLS says other requirements 'vary by state'.",
+          "sendTo": "nobody"
+        }
+      ]
+    },
+    {
+      "round": 2,
+      "date": "2027-01-01",
+      "results": [
+        {
+          "where": "howToStart a",
+          "claim": "A nursing diploma or associate (community college) degree usually works, but not always.",
+          "source": "bls-registered-nurses",
+          "result": "supported",
+          "why": "Fixes round 1's source problem. BLS's Education section says licensed graduates of all three kinds of program 'generally' qualify for entry-level staff nurse positions, and 'usually' matches that. The next sentence, that employers, particularly hospitals, may require a bachelor's degree, backs 'not always'. The page-reading tool gave the first sentence in parts that match the saved passage, gave the second in full, and confirmed that they sit side by side. It didn't show the page's own text, so a person should still compare them. BLS doesn't mention community colleges: those words are the style guide's explanation of 'associate degree', and the notes say so.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "howToStart a",
+          "claim": "A nursing diploma",
+          "source": "bls-registered-nurses",
+          "result": "supported",
+          "why": "Fixes round 1's writing problem. BLS says 'a diploma from an approved nursing program', and 'nursing diploma' can't be read as a high school diploma.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "howToStart b",
+          "claim": "But not always",
+          "source": "onet-registered-nurses",
+          "result": "supported",
+          "why": "Read in the page's own text, and the passage matches. O*NET lists 'Bachelor's degree required for some jobs', so the shorter routes don't work for every job. The slashes stand for breaks between list items.",
+          "sendTo": "nobody"
+        }
+      ]
+    }
+  ]
+}

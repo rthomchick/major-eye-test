@@ -1,0 +1,249 @@
+{
+  "id": "health-services-manager",
+  "date": "2027-01-01",
+  "facts": [
+    {
+      "id": "f1",
+      "question": "description",
+      "field": "description",
+      "fact": "These managers plan and run the business side of healthcare providers.",
+      "source": "bls-medical-and-health-services-managers",
+      "passage": "Medical and health services managers plan, direct, and coordinate the business activities of healthcare providers.",
+      "exactText": false,
+      "covers": "Medical and health services managers, whole U.S. Page last changed August 27, 2026."
+    },
+    {
+      "id": "f2",
+      "question": "description",
+      "field": "description",
+      "fact": "They plan and track budgets and manage money, including patient fees and billing.",
+      "source": "bls-medical-and-health-services-managers",
+      "passage": "Prepare and monitor budgets and manage finances, including patient fees and billing",
+      "exactText": false,
+      "covers": "Medical and health services managers, whole U.S. Page last changed August 27, 2026."
+    },
+    {
+      "id": "f3",
+      "question": "description",
+      "field": "description",
+      "fact": "They hire, train and supervise staff.",
+      "source": "bls-medical-and-health-services-managers",
+      "passage": "Recruit, train, and supervise staff members",
+      "exactText": false,
+      "covers": "Medical and health services managers, whole U.S. Page last changed August 27, 2026."
+    },
+    {
+      "id": "f4",
+      "question": "description",
+      "field": "description",
+      "fact": "They make the staff’s work schedules.",
+      "source": "bls-medical-and-health-services-managers",
+      "passage": "Create work schedules",
+      "exactText": false,
+      "covers": "Medical and health services managers, whole U.S. Page last changed August 27, 2026."
+    },
+    {
+      "id": "f5",
+      "question": "description",
+      "field": "description",
+      "fact": "They make sure the place they work follows laws and regulations.",
+      "source": "bls-medical-and-health-services-managers",
+      "passage": "Ensure that the facility in which they work complies with laws and regulations",
+      "exactText": false,
+      "covers": "Medical and health services managers, whole U.S. Page last changed August 27, 2026."
+    },
+    {
+      "id": "f6",
+      "question": "description",
+      "field": "description",
+      "fact": "They keep records of the facility’s services, such as how many beds are in use.",
+      "source": "bls-medical-and-health-services-managers",
+      "passage": "Keep and organize records of facility services, such as the number of inpatient beds used",
+      "exactText": false,
+      "covers": "Medical and health services managers, whole U.S. Page last changed August 27, 2026."
+    },
+    {
+      "id": "f7",
+      "question": "description",
+      "field": "description",
+      "fact": "O*NET’s first listed task is directing, supervising and evaluating the work of medical, nursing, office and other staff.",
+      "source": "onet-medical-and-health-services-managers",
+      "passage": "Direct, supervise and evaluate work activities of medical, nursing, technical, clerical, service, maintenance, and other personnel.",
+      "exactText": true,
+      "covers": "Medical and health services managers, whole U.S. O*NET record updated 2026."
+    },
+    {
+      "id": "f8",
+      "question": "description",
+      "field": "description",
+      "fact": "They set staff schedules based on workload, space and equipment.",
+      "source": "onet-medical-and-health-services-managers",
+      "passage": "Establish work schedules and assignments for staff, according to workload, space, and equipment availability.",
+      "exactText": true,
+      "covers": "Medical and health services managers, whole U.S. O*NET record updated 2026."
+    },
+    {
+      "id": "f9",
+      "question": "description",
+      "field": "description",
+      "fact": "They handle money tasks such as accounting, budgets and approving spending.",
+      "source": "onet-medical-and-health-services-managers",
+      "passage": "Conduct and administer fiscal operations, including accounting, planning budgets, authorizing expenditures, establishing rates for services, and coordinating financial reporting.",
+      "exactText": true,
+      "covers": "Medical and health services managers, whole U.S. O*NET record updated 2026."
+    },
+    {
+      "id": "f10",
+      "question": "description",
+      "field": "description",
+      "fact": "Evening or weekend work may be required in places that never close, such as hospitals and nursing homes.",
+      "source": "bls-medical-and-health-services-managers",
+      "passage": "Evening or weekend work may be required in healthcare settings that operate around the clock, such as hospitals and nursing homes.",
+      "exactText": false,
+      "covers": "Managers in healthcare settings that operate around the clock, whole U.S. It says “may”. Not all managers."
+    },
+    {
+      "id": "f11",
+      "question": "description",
+      "field": "description",
+      "fact": "They may need to be on call for emergencies.",
+      "source": "bls-medical-and-health-services-managers",
+      "passage": "Medical and health services managers may need to be on call in case of emergencies.",
+      "exactText": false,
+      "covers": "Medical and health services managers, whole U.S. Page last changed August 27, 2026."
+    },
+    {
+      "id": "f12",
+      "question": "description",
+      "field": "description",
+      "fact": "Most work full time, and some work longer weeks than that.",
+      "source": "bls-medical-and-health-services-managers",
+      "passage": "Most medical and health services managers work full time, and some work more than 40 hours per week.",
+      "exactText": false,
+      "covers": "Medical and health services managers, whole U.S. Page last changed August 27, 2026.",
+      "figureLeftOut": "more than 40 hours per week"
+    },
+    {
+      "id": "f13",
+      "question": "description",
+      "field": "description",
+      "fact": "BLS says this job has one of the highest rates of injuries and illnesses.",
+      "source": "bls-medical-and-health-services-managers",
+      "passage": "Medical and health services managers have one of the highest rates of injuries and illnesses of all occupations.",
+      "exactText": false,
+      "covers": "Medical and health services managers, whole U.S. Page last changed August 27, 2026."
+    },
+    {
+      "id": "f14",
+      "question": "howToStart",
+      "field": "howToStart",
+      "fact": "A bachelor’s degree is typical, but what’s required depends on the facility and the role.",
+      "source": "bls-medical-and-health-services-managers",
+      "passage": "Medical and health services managers typically need a bachelor’s degree to enter the occupation; however, educational requirements vary by facility and specific function.",
+      "exactText": false,
+      "covers": "Medical and health services managers, whole U.S. Page last changed August 27, 2026."
+    },
+    {
+      "id": "f15",
+      "question": "howToStart",
+      "field": "howToStart",
+      "fact": "People also typically need work experience first, in an office or patient care role at a hospital or other healthcare facility.",
+      "source": "bls-medical-and-health-services-managers",
+      "passage": "Prospective managers also typically need work experience in an administrative or clinical role in a hospital or other healthcare facility.",
+      "exactText": false,
+      "covers": "Medical and health services managers, whole U.S. Page last changed August 27, 2026."
+    },
+    {
+      "id": "f16",
+      "question": "howToStart",
+      "field": "howToStart",
+      "fact": "Some employers hire people with an associate’s degree, and others prefer a master’s.",
+      "source": "bls-medical-and-health-services-managers",
+      "passage": "For example, some employers hire candidates with an associate’s degree; others prefer to hire those with a master’s degree.",
+      "exactText": false,
+      "covers": "Medical and health services managers, whole U.S. Page last changed August 27, 2026."
+    },
+    {
+      "id": "f17",
+      "question": "howToStart",
+      "field": "howToStart",
+      "fact": "Nursing home administrators may have worked for years as registered nurses first.",
+      "source": "bls-medical-and-health-services-managers",
+      "passage": "For example, nursing home administrators may have years of experience working as a registered nurse.",
+      "exactText": false,
+      "covers": "Nursing home administrators, whole U.S. An example, not a rule. Page last changed August 27, 2026."
+    },
+    {
+      "id": "f18",
+      "question": "howToStart",
+      "field": "howToStart",
+      "fact": "Top executive jobs may require a master’s degree.",
+      "source": "bls-medical-and-health-services-managers",
+      "passage": "Advancement to top level executive positions may require a master’s degree.",
+      "exactText": false,
+      "covers": "Managers moving up to top executive jobs, whole U.S. Not starting jobs."
+    },
+    {
+      "id": "f19",
+      "question": "howToStart",
+      "field": "howToStart",
+      "fact": "When O*NET asked what a new hire needs, a bachelor’s degree was the most common answer, followed by a master’s and then a two-year degree.",
+      "source": "onet-medical-and-health-services-managers",
+      "passage": "How much education does a new hire need to perform a job in this occupation? Respondents said: 46% responded: Bachelor’s degree required / 21% responded: Master’s degree required / 11% responded: Associate’s degree or other 2-year degree required",
+      "exactText": true,
+      "covers": "New hires in this job, whole U.S., from O*NET’s survey. The slashes separate items in the page’s list.",
+      "figureLeftOut": "46% bachelor’s, 21% master’s, 11% associate’s or other two-year degree"
+    },
+    {
+      "id": "f20",
+      "question": "license",
+      "field": "license",
+      "fact": "Some of these managers need a state license.",
+      "source": "bls-medical-and-health-services-managers",
+      "passage": "Some medical and health services managers need a state-issued license.",
+      "exactText": false,
+      "covers": "Medical and health services managers, whole U.S. Page last changed August 27, 2026."
+    },
+    {
+      "id": "f21",
+      "question": "license",
+      "field": "license",
+      "fact": "Every state requires a license to run a nursing home, and the rules vary by state.",
+      "source": "bls-medical-and-health-services-managers",
+      "passage": "For example, all states require licensure for nursing home administrators; requirements vary by state.",
+      "exactText": false,
+      "covers": "Nursing home administrators only, all states. Page last changed August 27, 2026."
+    },
+    {
+      "id": "f22",
+      "question": "license",
+      "field": "license",
+      "fact": "Some jobs may require a license as a registered nurse or social worker.",
+      "source": "bls-medical-and-health-services-managers",
+      "passage": "Some positions may require candidates to be licensed as a registered nurse or social worker.",
+      "exactText": false,
+      "covers": "Some positions in this job, whole U.S. Page last changed August 27, 2026."
+    },
+    {
+      "id": "f23",
+      "question": "license",
+      "field": "license",
+      "fact": "Each state sets its own rules for licensing people who run nursing homes, and for assisted living and home care managers where it licenses them.",
+      "source": "nab-state-licensure-requirements",
+      "passage": "Each state has its own requirements for obtaining an NHA, RCAL, or HCBS license, as well as different requirements for being an AIT or for continuing education once a license is granted.",
+      "exactText": true,
+      "covers": "Nursing home administrators (NHA), and managers of assisted living (RCAL) and home and community based services (HCBS), whole U.S. The page has no date. It also says “if the state offers RCAL or HCBS licensure”, so not every state may license those two."
+    }
+  ],
+  "gaps": [],
+  "flags": [
+    "This job has no plan, so “question” holds the field’s name.",
+    "bls.gov refused a plain download during the registered nurse research, so it wasn’t tried again. This page was read only through the page-reading tool, which quotes short pieces and not whole sections. All BLS passages are marked “exactText”: false. A person should compare them with the page.",
+    "The longer BLS sentences (f10, f14 and f15) came back in two pieces and were joined here.",
+    "f11, f12 and f20 to f22 came back the same in two separate readings, as did f1 to f6, f10, f13, f14 and f16. f15 matched in both, in pieces. f17 and f18 were read word for word only once.",
+    "f13 is surprising for an office-based job. The page-reading tool gave the same sentence twice, under an “Injuries and Illnesses” heading, but the reviewer should look at the page before any text relies on it.",
+    "BLS says “some” managers need a license. No source says that most don’t, so the text shouldn’t say “most”.",
+    "Experience usually comes first, so new graduates, Nursing graduates included, would typically start in another job. Richard approved the job with that noted. f14 and f15 back it up.",
+    "careeronestop.org refused the download (error 403), so its state-by-state license list wasn’t checked. BLS and the National Association of Long Term Care Administrator Boards cover the license rule without it."
+  ]
+}

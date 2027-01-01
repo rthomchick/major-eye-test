@@ -1,0 +1,55 @@
+{
+  "photo": {
+    "page": "https://unsplash.com/photos/a-woman-with-a-stethoscope-listening-to-a-patient-LbUOh89q4Es",
+    "id": "LbUOh89q4Es",
+    "photographer": "CDC",
+    "profile": "https://unsplash.com/@cdc",
+    "cropCenter": {
+      "x": 50,
+      "y": 50
+    },
+    "why": "It shows someone in scrubs taking a patient’s blood pressure, which is the work itself. It’s landscape, close to 3:2 already, and a free photo on Unsplash, not Unsplash+."
+  },
+  "quotes": [
+    {
+      "words": "Apprehension, uncertainty, waiting, expectation, fear of surprise, do a patient more harm than any exertion.",
+      "name": "Florence Nightingale",
+      "whoTheyAre": "Nurse and author of Notes on Nursing",
+      "said": "1860",
+      "setup": "From her 1860 book, on what worry does to patients",
+      "link": "https://www.gutenberg.org/files/17366/17366-h/17366-h.htm",
+      "passage": "Apprehension, uncertainty, waiting, expectation, fear of surprise, do a patient more harm than any exertion.",
+      "why": "It shows that nursing is about how a patient feels, not only about treatment."
+    },
+    {
+      "words": "Every nurse ought to be careful to wash her hands very frequently during the day.",
+      "name": "Florence Nightingale",
+      "whoTheyAre": "Nurse and author of Notes on Nursing",
+      "said": "1860",
+      "setup": "From her 1860 book, on keeping patients’ rooms clean",
+      "link": "https://www.gutenberg.org/files/17366/17366-h/17366-h.htm",
+      "passage": "Every nurse ought to be careful to wash her hands very frequently during the day.",
+      "why": "It’s short and concrete, and nurses still do it."
+    }
+  ],
+  "videos": [
+    {
+      "link": "https://www.youtube.com/watch?v=x4Y_2fpET0U",
+      "title": "Registered Nurses Career Video",
+      "madeBy": "CareerOneStop",
+      "why": "A short look at the job from CareerOneStop, which is on the official source list. English and Spanish captions are listed."
+    },
+    {
+      "link": "https://www.youtube.com/watch?v=GvEU1Bq8GCw",
+      "title": "Nursing Simulation Lab at Westfield State University",
+      "madeBy": "Westfield State University",
+      "why": "Shows the kind of lab where nursing students practice. English captions are listed."
+    },
+    {
+      "link": "https://www.youtube.com/watch?v=Rc1DAsNyQi4",
+      "title": "Students Gain Experience in the Nursing Simulation Labs (0:49)",
+      "madeBy": "UMass Lowell",
+      "why": "Under a minute, and shows students practicing. English captions are listed."
+    }
+  ]
+}

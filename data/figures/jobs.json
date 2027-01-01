@@ -1,0 +1,128 @@
+[
+  {
+    "id": "health-services-manager",
+    "blsCode": "11-9111",
+    "blsName": "Medical and Health Services Managers",
+    "pay": {
+      "per": "year",
+      "median": {
+        "amount": 123860
+      },
+      "low": {
+        "amount": 73390
+      },
+      "high": {
+        "amount": 224340
+      }
+    },
+    "degreeToStart": "Bachelor's degree",
+    "growth": 24.2,
+    "openings": 62300,
+    "jobsToday": 640400,
+    "aiRating": "High",
+    "whoHires": [
+      {
+        "employer": "Hospitals; state, local, and private",
+        "share": 28
+      },
+      {
+        "employer": "Offices of physicians",
+        "share": 13
+      },
+      {
+        "employer": "Nursing and residential care facilities",
+        "share": 9
+      }
+    ],
+    "sources": {
+      "pay": "bls-pay",
+      "outlook": "bls-outlook",
+      "aiRating": "bls-ai",
+      "whoHires": "bls-employers"
+    }
+  },
+  {
+    "id": "nurse-practitioner",
+    "blsCode": "29-1171",
+    "blsName": "Nurse Practitioners",
+    "pay": {
+      "per": "year",
+      "median": {
+        "amount": 132300
+      },
+      "low": {
+        "amount": 101340
+      },
+      "high": {
+        "amount": 174420
+      }
+    },
+    "degreeToStart": "Master's degree",
+    "growth": 41,
+    "openings": 29400,
+    "jobsToday": 336300,
+    "aiRating": "High",
+    "whoHires": [
+      {
+        "employer": "Offices of physicians",
+        "share": 45
+      },
+      {
+        "employer": "Hospitals; state, local, and private",
+        "share": 24
+      },
+      {
+        "employer": "Outpatient care centers",
+        "share": 9
+      }
+    ],
+    "sources": {
+      "pay": "bls-pay",
+      "outlook": "bls-outlook",
+      "aiRating": "bls-ai",
+      "whoHires": "bls-employers"
+    }
+  },
+  {
+    "id": "registered-nurse",
+    "blsCode": "29-1141",
+    "blsName": "Registered Nurses",
+    "pay": {
+      "per": "year",
+      "median": {
+        "amount": 97550
+      },
+      "low": {
+        "amount": 68940
+      },
+      "high": {
+        "amount": 137470
+      }
+    },
+    "degreeToStart": "Bachelor's degree",
+    "growth": 5.6,
+    "openings": 180800,
+    "jobsToday": 3465400,
+    "aiRating": "High",
+    "whoHires": [
+      {
+        "employer": "Hospitals; state, local, and private",
+        "share": 59
+      },
+      {
+        "employer": "Offices of physicians",
+        "share": 7
+      },
+      {
+        "employer": "Home healthcare services",
+        "share": 6
+      }
+    ],
+    "sources": {
+      "pay": "bls-pay",
+      "outlook": "bls-outlook",
+      "aiRating": "bls-ai",
+      "whoHires": "bls-employers"
+    }
+  }
+]
