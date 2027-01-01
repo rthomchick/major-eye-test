@@ -1,7 +1,7 @@
 [
   {
-    "where": "pay note on the page",
-    "change": "Richard settled the pay problem. The shared payNote in data/pages/major.json now says pay “covers employees in each job”, for every guide. Update the reviewer notes that ask him to decide. No text in the job changes.",
+    "where": "mostlySelfEmployed",
+    "change": "Change it back to true. Richard’s rule is that 20% or more counts as yes, and BLS shows about 25%. research/new-jobs.json has the answer. The general pay note keeps its new wording, “covers employees in each job”. Update the reviewer notes about pay and self-employment: this job is no longer an exception, and docs/spec.md line 165 needs no change. No other text changes.",
     "sendTo": "drafter",
     "by": "Richard",
     "date": "2027-01-01"

@@ -1,6 +1,6 @@
 {
   "id": "music-director-or-composer",
-  "version": "c59087427b04",
+  "version": "5c056dec79f8",
   "rounds": [
     {
       "round": 1,
@@ -158,6 +158,36 @@
           "source": "bls-music-directors-and-composers",
           "result": "supported",
           "why": "The round 3 problem is fixed the way Richard chose. The page no longer says that pay covers everyone. It says “employees”, but it doesn’t say outright that people who work for themselves are left out, as the line for mostly self-employed jobs does. The setting still matches BLS: 25% on the page, and 24.7% for 2025 in occupation.xlsx. The job’s text hasn’t changed since round 2.",
+          "sendTo": "nobody"
+        }
+      ]
+    },
+    {
+      "round": 5,
+      "date": "2027-01-01",
+      "results": [
+        {
+          "where": "mostlySelfEmployed",
+          "claim": "Self-employment is common enough in this job to get the line about pay.",
+          "source": "bls-music-directors-and-composers",
+          "result": "supported",
+          "why": "Richard’s change is in place and fits his rule that 20% or more is a yes. The BLS page lists self-employed workers at 25, and occupation.xlsx and matrix.xlsx both give 24.7% for 2025. The job file and research/new-jobs.json both say yes. “Mostly” is only the field’s name, and students don’t see it. The job’s text hasn’t changed since round 2.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "employeesOnly line on the page",
+          "claim": "Pay covers employees only, not people who work for themselves.",
+          "source": "bls-music-directors-and-composers",
+          "result": "supported",
+          "why": "The yes brings this line back for this job. The page-reading tool quoted the BLS page as saying that its pay data “does not include pay for self-employed workers”. BLS’s questions page about the pay survey agrees: it counts full-time and part-time workers who are paid a wage or salary, and leaves out the self-employed.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "pay note on the page",
+          "claim": "Pay covers employees in each job.",
+          "source": "bls-music-directors-and-composers",
+          "result": "supported",
+          "why": "The shared note keeps its new words in data/pages/major.json, as Richard asked. It’s true for this job for the same reason, and it agrees with the job’s own line.",
           "sendTo": "nobody"
         }
       ]
