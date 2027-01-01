@@ -1,0 +1,178 @@
+{
+  "major": "physics",
+  "date": "2026-12-31",
+  "jobs": [
+    {
+      "id": "physicist",
+      "need": "must-have",
+      "why": "It’s the job closest to the subject itself, and the guide would mislead students if it didn’t say how much school it usually takes. Choosing it is my judgment, because it isn’t in the BLS top ten."
+    },
+    {
+      "id": "software-developer",
+      "need": "nice-to-have",
+      "why": "One of the most common jobs for people with a physical science degree in the BLS field-of-degree data (2024), and it usually starts with a bachelor’s."
+    },
+    {
+      "id": "high-school-teacher",
+      "need": "nice-to-have",
+      "why": "One of the ten most common jobs in the same BLS data, and BLS says people with a physics bachelor’s may become high school science teachers."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "field": "tagline",
+      "required": true,
+      "ask": "What do physics students do that engineering or math students do less of?"
+    },
+    {
+      "id": "q2",
+      "field": "whatItsLike.overview",
+      "required": true,
+      "ask": "What do bachelor’s programs in physics cover, and how is time split between theory, problem sets and labs?"
+    },
+    {
+      "id": "q3",
+      "field": "whatItsLike.firstYearCourses.courses",
+      "required": true,
+      "ask": "Which courses do physics students usually take in the first year, at a four-year college and at a community college?"
+    },
+    {
+      "id": "q4",
+      "field": "whatItsLike.inCollege.tags",
+      "required": true,
+      "ask": "How much time do problem sets take, how many lab courses are required, and is research or a thesis usually expected?"
+    },
+    {
+      "id": "q5",
+      "field": "whatItsLike.atWork.tags",
+      "required": true,
+      "ask": "What do physics graduates do in a normal week as researchers, in software and in teaching?"
+    },
+    {
+      "id": "q6",
+      "field": "whatItsLike.sliders",
+      "required": true,
+      "ask": "Which math courses do physics programs require beyond calculus, and how early do students need them?"
+    },
+    {
+      "id": "q7",
+      "field": "whatItsLike.sliders",
+      "required": true,
+      "ask": "How much coding do physics courses require?"
+    },
+    {
+      "id": "q8",
+      "field": "whatItsLike.sliders",
+      "required": true,
+      "ask": "How much of the degree is theory, compared with building and running experiments?"
+    },
+    {
+      "id": "q9",
+      "field": "whatItsLike.sliders",
+      "required": true,
+      "ask": "What share of physics bachelor’s graduates go to graduate school, and what share start work, according to the American Institute of Physics?"
+    },
+    {
+      "id": "q10",
+      "field": "whoItFits.interestScores",
+      "required": true,
+      "ask": "Which daily tasks and interest ratings does O*NET list for physicists, software developers and physics teachers, and what do they show about each of the six interest types?"
+    },
+    {
+      "id": "q11",
+      "field": "whatItsLike.dayInTheLife",
+      "required": false,
+      "ask": "What does a day look like for a physics student, including lectures, a lab and time on problem sets with others?"
+    },
+    {
+      "id": "q12",
+      "field": "getReady.howYouGetIn",
+      "required": true,
+      "ask": "Is physics usually open to any admitted student, and do students have to be ready for calculus in the first term?"
+    },
+    {
+      "id": "q13",
+      "field": "getReady.whereToCheck",
+      "required": true,
+      "ask": "Where can a student check a college’s math placement rules and which physics degrees it offers, such as a more applied one?"
+    },
+    {
+      "id": "q14",
+      "field": "getReady.collegesLookFor.everyone",
+      "required": true,
+      "ask": "Which high school classes, grades or other factors do colleges say they use to admit first-year students to physics or to science majors?"
+    },
+    {
+      "id": "q15",
+      "field": "getReady.collegesLookFor.transfer",
+      "required": false,
+      "ask": "Which physics, calculus and other math courses, and what grades, do colleges ask of students transferring into physics?"
+    },
+    {
+      "id": "q16",
+      "field": "getReady.whatToDo.communityCollege",
+      "required": true,
+      "ask": "Which calculus-based physics and math courses for the major can a student finish at a community college, and is there a two-year physics transfer degree?"
+    },
+    {
+      "id": "q17",
+      "field": "getReady.pathway.communityCollege",
+      "required": true,
+      "ask": "Should a community college student finish the full calculus and physics sequence before transfer, does algebra-based physics count, and what should they ask about credits?"
+    },
+    {
+      "id": "q18",
+      "field": "getReady.pathway.highSchool",
+      "required": true,
+      "ask": "Which high school math and physics classes, and which activities, do colleges or official sources recommend, and what if a student hasn’t reached calculus?"
+    },
+    {
+      "id": "q19",
+      "field": "careers.beforeFirstJob",
+      "required": true,
+      "ask": "What does the American Institute of Physics suggest students do before a first job, such as research, internships or learning to code?"
+    },
+    {
+      "id": "q20",
+      "field": "careers.jobs.line",
+      "required": false,
+      "ask": "How long does it take to become a physicist, and which physicist jobs, such as federal ones, are open with a bachelor’s?"
+    },
+    {
+      "id": "q21",
+      "field": "careers.jobs.line",
+      "required": false,
+      "ask": "What do employers look for when they hire physics graduates as software developers, and which computing courses help?"
+    },
+    {
+      "id": "q22",
+      "field": "careers.jobs.line",
+      "required": false,
+      "ask": "What does a physics graduate need to teach high school in a public school, and can they add a teaching license after the degree?"
+    },
+    {
+      "id": "q23",
+      "field": "careers.whatAiChanges",
+      "required": true,
+      "ask": "Which parts of physicists’, software developers’ and teachers’ work do BLS or other official sources say AI may change, and which parts still depend on a person?"
+    },
+    {
+      "id": "q24",
+      "field": "getReady.tips",
+      "required": true,
+      "ask": "What free options can a high school student use if their school has no physics or calculus class?"
+    },
+    {
+      "id": "q25",
+      "field": "getReady.tips",
+      "required": true,
+      "ask": "What can a community college student do if their college doesn’t offer calculus-based physics?"
+    }
+  ],
+  "flags": [
+    "BLS lists a doctorate as the typical start for physicists. If Richard turns down both other jobs, the guide has fewer than two jobs and the plan has to be revised.",
+    "The BLS field-of-degree data covers all physical science degrees together, not this major alone.",
+    "Many physics graduates may work in engineering, but BLS lists no engineering job in its top ten for physical science degrees, so I left it out. The American Institute of Physics may have better data."
+  ]
+}

@@ -1,0 +1,197 @@
+{
+  "major": "economics",
+  "date": "2026-12-31",
+  "jobs": [
+    {
+      "id": "economist",
+      "need": "must-have",
+      "why": "It’s the job the major is named for, and BLS says it typically needs at least a master’s. The guide would mislead students without it."
+    },
+    {
+      "id": "financial-analyst",
+      "need": "nice-to-have",
+      "why": "It uses the data and market analysis in the major and usually starts with a bachelor’s. Choosing it is my judgment, because BLS names finance and business as the typical degrees."
+    },
+    {
+      "id": "management-analyst",
+      "need": "nice-to-have",
+      "why": "One of the ten most common jobs for people with a social science degree in the BLS field-of-degree data (2024), which includes economics."
+    },
+    {
+      "id": "market-research-analyst-or-marketing-specialist",
+      "need": "nice-to-have",
+      "why": "BLS names social science as a typical degree for this job and lists no experience as typical first. Choosing it is my judgment."
+    },
+    {
+      "id": "budget-analyst",
+      "need": "nice-to-have",
+      "why": "BLS names social science as a typical degree for this job and says economics and statistics courses help. It shows a path into government work."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "field": "tagline",
+      "required": true,
+      "ask": "What do economics students learn about how people and countries make choices that business and finance students learn less of?"
+    },
+    {
+      "id": "q2",
+      "field": "whatItsLike.overview",
+      "required": true,
+      "ask": "What does an economics degree cover, and how do a Bachelor of Arts and a Bachelor of Science in economics differ?"
+    },
+    {
+      "id": "q3",
+      "field": "whatItsLike.firstYearCourses.courses",
+      "required": true,
+      "ask": "Which economics, math and general courses do students usually take in the first year, at a four-year college and at a community college?"
+    },
+    {
+      "id": "q4",
+      "field": "whatItsLike.inCollege.tags",
+      "required": true,
+      "ask": "How much of the major is problem sets, graphs, data projects, reading and papers?"
+    },
+    {
+      "id": "q5",
+      "field": "whatItsLike.atWork.tags",
+      "required": true,
+      "ask": "What do economists, financial analysts, management analysts, market research analysts and budget analysts do in a normal week?"
+    },
+    {
+      "id": "q6",
+      "field": "whatItsLike.sliders",
+      "required": true,
+      "ask": "Which math courses do economics programs require, such as calculus and statistics, and how much more math does graduate school expect?"
+    },
+    {
+      "id": "q7",
+      "field": "whatItsLike.sliders",
+      "required": true,
+      "ask": "Do economics students learn to code or use statistics software, and is it required?"
+    },
+    {
+      "id": "q8",
+      "field": "whatItsLike.sliders",
+      "required": true,
+      "ask": "How much of the major is theory and models, compared with working on real data or cases?"
+    },
+    {
+      "id": "q9",
+      "field": "whatItsLike.sliders",
+      "required": true,
+      "ask": "Which economics careers start with a bachelor’s, and which need a master’s or doctorate?"
+    },
+    {
+      "id": "q10",
+      "field": "whoItFits.interestScores",
+      "required": true,
+      "ask": "Which daily tasks and interest ratings does O*NET list for economists, financial analysts, management analysts, market research analysts and budget analysts, and what do they show about each of the six interest types?"
+    },
+    {
+      "id": "q11",
+      "field": "whatItsLike.dayInTheLife",
+      "required": false,
+      "ask": "What does a day look like for an economics student with a math class, a data project and a part-time job?"
+    },
+    {
+      "id": "q12",
+      "field": "getReady.howYouGetIn",
+      "required": true,
+      "ask": "Can students declare economics freely, or do some colleges limit it or ask for certain math and economics grades first?"
+    },
+    {
+      "id": "q13",
+      "field": "getReady.whereToCheck",
+      "required": true,
+      "ask": "Where can a student check whether economics is in the business school or the arts and sciences college, and whether it has its own entry rules?"
+    },
+    {
+      "id": "q14",
+      "field": "getReady.collegesLookFor.everyone",
+      "required": true,
+      "ask": "What do colleges look for in first-year applicants to economics, and does the math level matter?"
+    },
+    {
+      "id": "q15",
+      "field": "getReady.collegesLookFor.transfer",
+      "required": false,
+      "ask": "Which economics, calculus and statistics courses, and what grades, do colleges ask of transfer students?"
+    },
+    {
+      "id": "q16",
+      "field": "getReady.whatToDo.communityCollege",
+      "required": true,
+      "ask": "Can a student finish both introductory economics courses and calculus at a community college, and do they count toward the major?"
+    },
+    {
+      "id": "q17",
+      "field": "getReady.pathway.communityCollege",
+      "required": true,
+      "ask": "Is there a two-year economics transfer degree, and how does it differ from a business transfer degree?"
+    },
+    {
+      "id": "q18",
+      "field": "getReady.pathway.highSchool",
+      "required": true,
+      "ask": "Which high school classes and activities prepare students for economics, such as calculus, statistics, economics or an economics contest?"
+    },
+    {
+      "id": "q19",
+      "field": "careers.beforeFirstJob",
+      "required": true,
+      "ask": "What do official or association sources suggest economics students do before a first job, such as internships, research work or learning statistics software?"
+    },
+    {
+      "id": "q20",
+      "field": "careers.jobs.line",
+      "required": false,
+      "ask": "What can someone with only a bachelor’s in economics do in government or research, and which federal economist jobs accept it?"
+    },
+    {
+      "id": "q21",
+      "field": "careers.jobs.line",
+      "required": false,
+      "ask": "How does an economics degree compare with a finance degree when employers hire financial analysts?"
+    },
+    {
+      "id": "q22",
+      "field": "careers.jobs.line",
+      "required": false,
+      "ask": "Do consulting firms hire economics graduates as analysts right after college, or do they want experience first?"
+    },
+    {
+      "id": "q23",
+      "field": "careers.jobs.line",
+      "required": false,
+      "ask": "Which governments and organizations hire budget analysts, and what do they look for in a first job?"
+    },
+    {
+      "id": "q24",
+      "field": "careers.whatAiChanges",
+      "required": true,
+      "ask": "Which parts of economists’, financial analysts’, management analysts’, market research analysts’ and budget analysts’ work do BLS or other official sources say AI may change, and which parts still depend on a person’s judgment?"
+    },
+    {
+      "id": "q25",
+      "field": "getReady.tips",
+      "required": true,
+      "ask": "What free ways can a high school student learn economics if their school doesn’t teach it?"
+    },
+    {
+      "id": "q26",
+      "field": "getReady.tips",
+      "required": true,
+      "ask": "What can a community college student do if their college doesn’t offer the calculus or statistics course an economics program requires?"
+    }
+  ],
+  "flags": [
+    "BLS lists a master’s as the typical start for economists. The guide should say so, and show that other jobs start with a bachelor’s.",
+    "The BLS field-of-degree data covers all social science degrees together, not this major alone.",
+    "Lawyer is the most common job in that data. I left it out because it’s already in the Political Science and International Relations plans, and students may not link it to economics. That’s my judgment.",
+    "I left out accountant and financial manager, also in that top ten, because the Accounting and Finance guides cover them.",
+    "Management analyst usually needs some related experience first, so the guide shouldn’t present it as a sure first job.",
+    "If Richard turns down all four other jobs, the guide has fewer than two jobs and the plan has to be revised."
+  ]
+}

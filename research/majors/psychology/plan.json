@@ -1,0 +1,203 @@
+{
+  "major": "psychology",
+  "date": "2026-12-31",
+  "jobs": [
+    {
+      "id": "clinical-or-counseling-psychologist",
+      "need": "must-have",
+      "why": "It’s the job students picture when they choose this major, and BLS says it typically needs a doctorate. Leaving it out would hide how much school it takes."
+    },
+    {
+      "id": "mental-health-or-substance-abuse-counselor",
+      "need": "must-have",
+      "why": "One of the ten most common jobs for people with a psychology degree in the BLS field-of-degree data (2024), and much bigger than psychologist. The guide would mislead students without it."
+    },
+    {
+      "id": "school-or-career-counselor",
+      "need": "nice-to-have",
+      "why": "One of the ten most common jobs for people with a psychology degree in the same BLS data. School counselors usually need a master’s."
+    },
+    {
+      "id": "child-family-or-school-social-worker",
+      "need": "nice-to-have",
+      "why": "BLS says some employers hire people with a psychology degree for social work jobs that start with a bachelor’s. Choosing it is my judgment."
+    },
+    {
+      "id": "human-resources-specialist",
+      "need": "nice-to-have",
+      "why": "It usually starts with a bachelor’s, and BLS has named psychology as useful coursework for it. Choosing it is my judgment, because it isn’t in the BLS top ten."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "field": "tagline",
+      "required": true,
+      "ask": "What do psychology students learn about testing ideas on how people think and act that sociology and social work students learn less of?"
+    },
+    {
+      "id": "q2",
+      "field": "whatItsLike.overview",
+      "required": true,
+      "ask": "What does a psychology degree cover, such as research methods, the brain, development and mental illness, and how much of it is about therapy?"
+    },
+    {
+      "id": "q3",
+      "field": "whatItsLike.firstYearCourses.courses",
+      "required": true,
+      "ask": "Which psychology, statistics and general courses do students usually take in the first year, at a four-year college and at a community college?"
+    },
+    {
+      "id": "q4",
+      "field": "whatItsLike.inCollege.tags",
+      "required": true,
+      "ask": "How much of the major is reading, research studies, statistics and writing, and do students have to take part in or run a study?"
+    },
+    {
+      "id": "q5",
+      "field": "whatItsLike.atWork.tags",
+      "required": true,
+      "ask": "What do psychologists, mental health counselors, school counselors, social workers and human resources specialists do in a normal week?"
+    },
+    {
+      "id": "q6",
+      "field": "whatItsLike.sliders",
+      "required": true,
+      "ask": "Which statistics, math and science courses do psychology programs require, and how do a Bachelor of Arts and a Bachelor of Science differ?"
+    },
+    {
+      "id": "q7",
+      "field": "whatItsLike.sliders",
+      "required": true,
+      "ask": "What share of psychology graduates go on to graduate school, and which jobs are open with a bachelor’s alone?"
+    },
+    {
+      "id": "q8",
+      "field": "whatItsLike.sliders",
+      "required": true,
+      "ask": "How emotionally heavy is counseling and social work, and what do official sources say about stress in these jobs?"
+    },
+    {
+      "id": "q9",
+      "field": "whatItsLike.sliders",
+      "required": true,
+      "ask": "How much of the major is science and data, compared with talking with people?"
+    },
+    {
+      "id": "q10",
+      "field": "whoItFits.interestScores",
+      "required": true,
+      "ask": "Which daily tasks and interest ratings does O*NET list for clinical psychologists, mental health counselors, school counselors, child and family social workers and human resources specialists, and what do they show about each of the six interest types?"
+    },
+    {
+      "id": "q11",
+      "field": "whatItsLike.dayInTheLife",
+      "required": false,
+      "ask": "What does a day look like for a psychology student with a statistics class, time in a research lab and a part-time job?"
+    },
+    {
+      "id": "q12",
+      "field": "getReady.howYouGetIn",
+      "required": true,
+      "ask": "Can students usually declare psychology freely, or do some colleges limit it or ask for certain courses and grades first?"
+    },
+    {
+      "id": "q13",
+      "field": "getReady.whereToCheck",
+      "required": true,
+      "ask": "Where can a student check whether psychology has its own entry rules at a college, and which courses it requires first?"
+    },
+    {
+      "id": "q14",
+      "field": "getReady.collegesLookFor.everyone",
+      "required": true,
+      "ask": "What do colleges look for in first-year applicants to psychology, and do math and science classes matter?"
+    },
+    {
+      "id": "q15",
+      "field": "getReady.collegesLookFor.transfer",
+      "required": false,
+      "ask": "Which psychology, statistics and biology courses, and what grades, do colleges ask of transfer students?"
+    },
+    {
+      "id": "q16",
+      "field": "getReady.whatToDo.communityCollege",
+      "required": true,
+      "ask": "Which psychology courses can a student finish at a community college, and is there a two-year psychology transfer degree?"
+    },
+    {
+      "id": "q17",
+      "field": "getReady.pathway.communityCollege",
+      "required": true,
+      "ask": "Which psychology courses usually don’t transfer as upper-level credit, and where should statistics and research methods be taken?"
+    },
+    {
+      "id": "q18",
+      "field": "getReady.pathway.highSchool",
+      "required": true,
+      "ask": "Which high school classes and activities prepare students for psychology, such as statistics, biology, psychology or volunteering?"
+    },
+    {
+      "id": "q19",
+      "field": "careers.beforeFirstJob",
+      "required": true,
+      "ask": "What do official or association sources suggest psychology students do before a first job or graduate school, such as lab work or helping at a community agency?"
+    },
+    {
+      "id": "q20",
+      "field": "careers.jobs.line",
+      "required": false,
+      "ask": "How many years does it take to become a clinical or counseling psychologist, including the doctorate, supervised hours and license?"
+    },
+    {
+      "id": "q21",
+      "field": "careers.jobs.line",
+      "required": false,
+      "ask": "Which counseling jobs can someone start with a bachelor’s, and which need a master’s and a license?"
+    },
+    {
+      "id": "q22",
+      "field": "careers.jobs.line",
+      "required": false,
+      "ask": "What do states require of school counselors, and do academic or career advisors need the same?"
+    },
+    {
+      "id": "q23",
+      "field": "careers.jobs.line",
+      "required": false,
+      "ask": "When can a psychology graduate work as a social worker, and when is a social work degree or license required?"
+    },
+    {
+      "id": "q24",
+      "field": "careers.jobs.line",
+      "required": false,
+      "ask": "Do employers hire psychology graduates as human resources specialists right after college?"
+    },
+    {
+      "id": "q25",
+      "field": "careers.whatAiChanges",
+      "required": true,
+      "ask": "Which parts of psychologists’, counselors’, social workers’ and human resources specialists’ work do BLS or other official sources say AI may change, and which parts still depend on a person?"
+    },
+    {
+      "id": "q26",
+      "field": "getReady.tips",
+      "required": true,
+      "ask": "What free ways can a high school student learn about psychology if their school doesn’t teach it?"
+    },
+    {
+      "id": "q27",
+      "field": "getReady.tips",
+      "required": true,
+      "ask": "What can a community college student do to get research or helping experience if their college has no psychology lab?"
+    }
+  ],
+  "flags": [
+    "Three of the five jobs usually need graduate school, and all three need a license in at least some cases. The guide should say early that a psychology degree alone doesn’t make someone a psychologist or therapist.",
+    "Elementary school teacher is the most common job in the BLS field-of-degree data for psychology degrees. I left it out because teaching usually needs its own preparation and license, and Elementary Education has its own guide.",
+    "BLS publishes pay for mental health and substance abuse counselors only as one group, so that job would show no pay range and no employers, and the page would say so.",
+    "Psychologist, Mental health or substance abuse counselor and School or career counselor can sound alike. BLS gives each its own code, but the guide has to show the difference.",
+    "Marking two jobs must-have is my judgment. If Richard turns down either one, the plan has to be revised.",
+    "Mental illness can be a sensitive topic for readers. The drafter should keep the wording neutral and never suggest the major as a way to treat oneself."
+  ]
+}

@@ -1,0 +1,173 @@
+{
+  "major": "biochemistry",
+  "date": "2026-12-31",
+  "jobs": [
+    {
+      "id": "biochemist-or-biophysicist",
+      "need": "must-have",
+      "why": "BLS names biochemistry as a degree for this job, and it’s the job closest to the major. Choosing it is my judgment, because it isn’t in the BLS top ten for biology degrees."
+    },
+    {
+      "id": "biological-technician",
+      "need": "nice-to-have",
+      "why": "BLS says it usually starts with a bachelor’s degree in biology or a related field, so it shows a path without graduate school. Choosing it for biochemistry is my judgment."
+    },
+    {
+      "id": "chemist",
+      "need": "nice-to-have",
+      "why": "BLS says it starts with a bachelor’s degree in chemistry or a related field. Choosing it for biochemistry is my judgment."
+    },
+    {
+      "id": "family-doctor",
+      "need": "nice-to-have",
+      "why": "It shows the medical school path. BLS lists other physicians, not family doctors, as the most common job for people with a biology degree, biochemistry included (2024), so choosing this one is my judgment."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "field": "tagline",
+      "required": true,
+      "ask": "How is biochemistry different from biology and from chemistry in what students study and do in the lab?"
+    },
+    {
+      "id": "q2",
+      "field": "whatItsLike.overview",
+      "required": true,
+      "ask": "What do bachelor’s programs in biochemistry cover, and how do students split their time between chemistry, biology and lab work?"
+    },
+    {
+      "id": "q3",
+      "field": "whatItsLike.firstYearCourses.courses",
+      "required": true,
+      "ask": "Which courses do biochemistry students usually take in the first year, at a four-year college and at a community college?"
+    },
+    {
+      "id": "q4",
+      "field": "whatItsLike.inCollege.tags",
+      "required": true,
+      "ask": "How many hours a week do lab courses take, when does the biochemistry lab itself start, and is a research project or thesis usually required?"
+    },
+    {
+      "id": "q5",
+      "field": "whatItsLike.atWork.tags",
+      "required": true,
+      "ask": "Where do biochemists and biological technicians work, and how do they split a normal week between the lab and the computer?"
+    },
+    {
+      "id": "q6",
+      "field": "whatItsLike.sliders",
+      "required": true,
+      "ask": "Which math, physics and statistics courses do biochemistry programs require?"
+    },
+    {
+      "id": "q7",
+      "field": "whatItsLike.sliders",
+      "required": true,
+      "ask": "How much of the degree is lab work, compared with lectures, reading and problem sets?"
+    },
+    {
+      "id": "q8",
+      "field": "whatItsLike.sliders",
+      "required": true,
+      "ask": "How common is graduate or medical school after a biochemistry degree, and which jobs are open with a bachelor’s alone?"
+    },
+    {
+      "id": "q9",
+      "field": "whoItFits.interestScores",
+      "required": true,
+      "ask": "Which daily tasks and interest ratings does O*NET list for biochemists, biological technicians and chemists, and what do they show about each of the six interest types?"
+    },
+    {
+      "id": "q10",
+      "field": "whatItsLike.dayInTheLife",
+      "required": false,
+      "ask": "What does a day with a lab course look like for a biochemistry student, including how long the lab lasts and the work it adds afterward?"
+    },
+    {
+      "id": "q11",
+      "field": "getReady.howYouGetIn",
+      "required": true,
+      "ask": "Do colleges admit students straight into biochemistry, or do students have to finish certain chemistry, biology or math courses with a minimum grade first?"
+    },
+    {
+      "id": "q12",
+      "field": "getReady.whereToCheck",
+      "required": true,
+      "ask": "Where can a student check a college’s rules for entering biochemistry, and whether the major sits in the chemistry or the biology department?"
+    },
+    {
+      "id": "q13",
+      "field": "getReady.collegesLookFor.everyone",
+      "required": true,
+      "ask": "Which high school classes, grades or other factors do colleges say they use to admit first-year students to biochemistry or to science majors?"
+    },
+    {
+      "id": "q14",
+      "field": "getReady.collegesLookFor.transfer",
+      "required": false,
+      "ask": "Which chemistry, biology, calculus and physics courses, and what grades, do colleges ask of students transferring into biochemistry?"
+    },
+    {
+      "id": "q15",
+      "field": "getReady.whatToDo.communityCollege",
+      "required": true,
+      "ask": "Which chemistry, biology and math courses for a biochemistry degree can a student finish at a community college, and which ones have to wait?"
+    },
+    {
+      "id": "q16",
+      "field": "getReady.pathway.communityCollege",
+      "required": true,
+      "ask": "Should a community college student finish the full organic chemistry sequence before transfer, do labs have to match, and what should they ask about credits?"
+    },
+    {
+      "id": "q17",
+      "field": "getReady.pathway.highSchool",
+      "required": true,
+      "ask": "Which high school science and math classes, and which science activities, do colleges or official sources recommend for biochemistry?"
+    },
+    {
+      "id": "q18",
+      "field": "careers.beforeFirstJob",
+      "required": true,
+      "ask": "What do official or association sources suggest students do before a first lab job, such as research with a professor, an internship or learning certain lab methods?"
+    },
+    {
+      "id": "q19",
+      "field": "careers.jobs.line",
+      "required": false,
+      "ask": "Which biochemist jobs are open with a bachelor’s or master’s degree, and which need a doctorate?"
+    },
+    {
+      "id": "q20",
+      "field": "careers.jobs.line",
+      "required": false,
+      "ask": "Which courses does a biochemistry student still need for medical school, and do medical schools prefer any major?"
+    },
+    {
+      "id": "q21",
+      "field": "careers.whatAiChanges",
+      "required": true,
+      "ask": "Which parts of biochemists’, technicians’ and chemists’ work do BLS or other official sources say AI may change, and which parts stay hands-on in the lab?"
+    },
+    {
+      "id": "q22",
+      "field": "getReady.tips",
+      "required": true,
+      "ask": "What free options can a high school student use if their school has no advanced chemistry or biology class?"
+    },
+    {
+      "id": "q23",
+      "field": "getReady.tips",
+      "required": true,
+      "ask": "What can a community college student do if their college doesn’t offer organic chemistry or calculus?"
+    }
+  ],
+  "flags": [
+    "BLS lists a doctorate as the typical start for biochemists, but says some entry-level jobs are open with a bachelor’s or master’s degree. Question 19 checks this.",
+    "Only Biochemist or biophysicist is a must-have. The guide also needs at least one of the other three.",
+    "The BLS field-of-degree data covers all biology degrees together, not this major alone. BLS says 60% of people with a biology degree also have an advanced degree, so the guide should be open about graduate school.",
+    "The official source list has no biochemistry association. The researcher should look for one.",
+    "Richard turned down Physician and accepted Family doctor in its place. BLS lists “Physicians, all other” as the most common job for people with a biology degree, and family doctors aren’t in that group. The guide shouldn’t say family doctor is the most common job."
+  ]
+}

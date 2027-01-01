@@ -1,0 +1,179 @@
+{
+  "major": "information-technology",
+  "date": "2026-12-31",
+  "jobs": [
+    {
+      "id": "network-administrator",
+      "need": "must-have",
+      "why": "It’s the closest BLS job to setting up and running networks, which is what the major teaches, and BLS lists a bachelor’s as the typical start. Choosing it is my judgment, because it isn’t in the BLS top ten."
+    },
+    {
+      "id": "computer-support-specialist",
+      "need": "must-have",
+      "why": "One of the ten most common jobs for people with a computing degree in the BLS field-of-degree data (2024). The guide would mislead students if it hid that many start here, and that the job often doesn’t ask for a bachelor’s."
+    },
+    {
+      "id": "information-security-analyst",
+      "need": "nice-to-have",
+      "why": "One of the ten most common jobs for people with a computing degree in the BLS field-of-degree data (2024), and BLS says many people in it first worked in an IT department."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "field": "tagline",
+      "required": true,
+      "ask": "What do information technology students do that computer science and information systems students do less of?"
+    },
+    {
+      "id": "q2",
+      "field": "whatItsLike.overview",
+      "required": true,
+      "ask": "What do accredited bachelor’s programs in information technology have to cover, according to ABET, and how is time split between networks, servers, security and coding?"
+    },
+    {
+      "id": "q3",
+      "field": "whatItsLike.firstYearCourses.courses",
+      "required": true,
+      "ask": "Which networking, hardware, coding and math courses do information technology students usually take in the first year, at a four-year college and at a community college?"
+    },
+    {
+      "id": "q4",
+      "field": "whatItsLike.inCollege.tags",
+      "required": true,
+      "ask": "How much of the work is hands-on labs with equipment, online labs, group projects and written instructions?"
+    },
+    {
+      "id": "q5",
+      "field": "whatItsLike.atWork.tags",
+      "required": true,
+      "ask": "What do information technology graduates do in a normal week as network administrators, support specialists and security analysts?"
+    },
+    {
+      "id": "q6",
+      "field": "whatItsLike.sliders",
+      "required": true,
+      "ask": "How much math do information technology programs require, and which courses?"
+    },
+    {
+      "id": "q7",
+      "field": "whatItsLike.sliders",
+      "required": true,
+      "ask": "How much coding do information technology programs require, compared with computer science?"
+    },
+    {
+      "id": "q8",
+      "field": "whatItsLike.sliders",
+      "required": true,
+      "ask": "Do IT jobs often mean being on call, or working nights and weekends when systems go down?"
+    },
+    {
+      "id": "q9",
+      "field": "whatItsLike.sliders",
+      "required": true,
+      "ask": "How much of the work is helping people, compared with working on equipment or alone?"
+    },
+    {
+      "id": "q10",
+      "field": "whoItFits.interestScores",
+      "required": true,
+      "ask": "Which daily tasks and interest ratings does O*NET list for network administrators, support specialists and security analysts, and what do they show about each of the six interest types?"
+    },
+    {
+      "id": "q11",
+      "field": "whatItsLike.dayInTheLife",
+      "required": false,
+      "ask": "What does a day look like for an information technology student, including a networking lab, an online class and a part-time job?"
+    },
+    {
+      "id": "q12",
+      "field": "getReady.howYouGetIn",
+      "required": true,
+      "ask": "Is information technology usually open to any admitted student, and do many colleges offer it online or in the evening?"
+    },
+    {
+      "id": "q13",
+      "field": "getReady.whereToCheck",
+      "required": true,
+      "ask": "Where can a student check whether an information technology program is accredited by ABET, and which certifications its courses prepare students for?"
+    },
+    {
+      "id": "q14",
+      "field": "getReady.collegesLookFor.everyone",
+      "required": true,
+      "ask": "Which high school classes, grades or other factors do colleges say they use to admit first-year students to information technology or computing majors?"
+    },
+    {
+      "id": "q15",
+      "field": "getReady.collegesLookFor.transfer",
+      "required": false,
+      "ask": "Which networking, programming and math courses, and what grades, do colleges ask of students transferring into information technology?"
+    },
+    {
+      "id": "q16",
+      "field": "getReady.whatToDo.communityCollege",
+      "required": true,
+      "ask": "Which networking and support courses can a student finish at a community college, and which bachelor’s programs accept a job-focused two-year IT degree in full?"
+    },
+    {
+      "id": "q17",
+      "field": "getReady.pathway.communityCollege",
+      "required": true,
+      "ask": "Can a community college student work in IT support while finishing a bachelor’s, and how do certifications and job-focused credits transfer?"
+    },
+    {
+      "id": "q18",
+      "field": "getReady.pathway.highSchool",
+      "required": true,
+      "ask": "Which high school classes, career and technical programs and activities, such as SkillsUSA, do colleges or official sources recommend?"
+    },
+    {
+      "id": "q19",
+      "field": "careers.beforeFirstJob",
+      "required": true,
+      "ask": "What do official sources suggest students do before a first IT job, such as a campus help desk job, an apprenticeship or certifications?"
+    },
+    {
+      "id": "q20",
+      "field": "careers.jobs.line",
+      "required": false,
+      "ask": "Which network administrator jobs ask for a bachelor’s, and which accept a two-year degree or certificate?"
+    },
+    {
+      "id": "q21",
+      "field": "careers.jobs.line",
+      "required": false,
+      "ask": "What does a bachelor’s add for someone who starts in computer support, and what do people usually move into next?"
+    },
+    {
+      "id": "q22",
+      "field": "careers.jobs.line",
+      "required": false,
+      "ask": "Which experience and certifications help someone move from IT support into security?"
+    },
+    {
+      "id": "q23",
+      "field": "careers.whatAiChanges",
+      "required": true,
+      "ask": "Which parts of network administrators’, support specialists’ and security analysts’ work do BLS or other official sources say AI may change, and which parts still depend on a person?"
+    },
+    {
+      "id": "q24",
+      "field": "getReady.tips",
+      "required": true,
+      "ask": "What free ways can a high school student learn networking or computer repair if their school has no IT class?"
+    },
+    {
+      "id": "q25",
+      "field": "getReady.tips",
+      "required": true,
+      "ask": "What can a community college student do if their college has no networking lab, or if certification exams cost too much?"
+    }
+  ],
+  "flags": [
+    "BLS expects the number of network administrator and computer support jobs to shrink. Both are must-have, so the guide should be open about it.",
+    "BLS lists some college, without a degree, as the typical start for computer user support, so a bachelor’s is more than that job usually needs.",
+    "Marking two jobs must-have is my judgment. If Richard turns down either one, the plan has to be revised.",
+    "The BLS field-of-degree data covers all computing degrees together, not this major alone."
+  ]
+}

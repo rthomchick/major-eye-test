@@ -1,0 +1,185 @@
+{
+  "major": "game-design-and-development",
+  "date": "2026-12-31",
+  "jobs": [
+    {
+      "id": "web-or-game-designer",
+      "need": "must-have",
+      "why": "O*NET puts video game designers under this BLS job, and a game design guide without a game designer would mislead students. Its figures also cover people who design websites and apps."
+    },
+    {
+      "id": "software-developer",
+      "need": "nice-to-have",
+      "why": "Games are software, and programs that teach game development teach coding. Choosing it is my judgment, because the BLS field-of-degree pages I opened don’t name game design."
+    },
+    {
+      "id": "special-effects-artist-or-animator",
+      "need": "nice-to-have",
+      "why": "The BLS definition includes work for computer games, and BLS mentions game design degrees for this job. Choosing it is my judgment."
+    },
+    {
+      "id": "software-tester",
+      "need": "nice-to-have",
+      "why": "Games have to be tested before they’re released. Choosing it is my judgment, and its figures cover testers of all software."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "field": "tagline",
+      "required": true,
+      "ask": "What do game design and development students do that computer science and animation students do less of?"
+    },
+    {
+      "id": "q2",
+      "field": "whatItsLike.overview",
+      "required": true,
+      "ask": "What do bachelor’s programs in game design and development cover, and how do design-focused programs differ from coding-focused ones?"
+    },
+    {
+      "id": "q3",
+      "field": "whatItsLike.firstYearCourses.courses",
+      "required": true,
+      "ask": "Which design, art and coding courses do game students usually take in the first year, at a four-year college and at a community college?"
+    },
+    {
+      "id": "q4",
+      "field": "whatItsLike.inCollege.tags",
+      "required": true,
+      "ask": "How much of the work is team projects, coding, art and testing, and do students usually finish a playable game?"
+    },
+    {
+      "id": "q5",
+      "field": "whatItsLike.atWork.tags",
+      "required": true,
+      "ask": "What do graduates do in a normal week as game designers, game programmers, game artists and testers?"
+    },
+    {
+      "id": "q6",
+      "field": "whatItsLike.sliders",
+      "required": true,
+      "ask": "How much coding do game programs require, and can a student choose a path with less of it?"
+    },
+    {
+      "id": "q7",
+      "field": "whatItsLike.sliders",
+      "required": true,
+      "ask": "How much math and physics do game programs require, and does it depend on the path?"
+    },
+    {
+      "id": "q8",
+      "field": "whatItsLike.sliders",
+      "required": true,
+      "ask": "How much of the degree is team work, compared with working alone?"
+    },
+    {
+      "id": "q9",
+      "field": "whatItsLike.sliders",
+      "required": true,
+      "ask": "Do game jobs often mean long hours before a release, short contracts or layoffs, according to official sources or large surveys of people in the field?"
+    },
+    {
+      "id": "q10",
+      "field": "whoItFits.interestScores",
+      "required": true,
+      "ask": "Which daily tasks and interest ratings does O*NET list for video game designers, software developers, special effects artists and animators, and software testers, and what do they show about each of the six interest types?"
+    },
+    {
+      "id": "q11",
+      "field": "whatItsLike.dayInTheLife",
+      "required": false,
+      "ask": "What does a day look like for a game student, including a design class, a coding or art lab and a team meeting?"
+    },
+    {
+      "id": "q12",
+      "field": "getReady.howYouGetIn",
+      "required": true,
+      "ask": "Do game programs usually ask for a portfolio or separate application, or are they open to any admitted student, and does it depend on whether the degree is in art or computing?"
+    },
+    {
+      "id": "q13",
+      "field": "getReady.whereToCheck",
+      "required": true,
+      "ask": "Where can a student check whether a game program asks for a portfolio, and whether it leads to an art degree or a science degree?"
+    },
+    {
+      "id": "q14",
+      "field": "getReady.collegesLookFor.everyone",
+      "required": true,
+      "ask": "Which high school classes, grades, portfolio pieces or other factors do colleges say they use to admit first-year students to game programs?"
+    },
+    {
+      "id": "q15",
+      "field": "getReady.collegesLookFor.transfer",
+      "required": false,
+      "ask": "Which art, coding and math courses, and what portfolio, do colleges ask of students transferring into game programs?"
+    },
+    {
+      "id": "q16",
+      "field": "getReady.whatToDo.communityCollege",
+      "required": true,
+      "ask": "Which coding, art and design courses for the major can a student finish at a community college, and do any offer two-year game degrees?"
+    },
+    {
+      "id": "q17",
+      "field": "getReady.pathway.communityCollege",
+      "required": true,
+      "ask": "Do two-year game degrees and studio credits usually transfer, and when should a student build a transfer portfolio?"
+    },
+    {
+      "id": "q18",
+      "field": "getReady.pathway.highSchool",
+      "required": true,
+      "ask": "Which high school art, coding and math classes and activities, such as game jams, do colleges or official sources recommend?"
+    },
+    {
+      "id": "q19",
+      "field": "careers.beforeFirstJob",
+      "required": true,
+      "ask": "What do official or association sources suggest game students do before a first job, such as a portfolio, finished small games or internships?"
+    },
+    {
+      "id": "q20",
+      "field": "careers.jobs.line",
+      "required": false,
+      "ask": "Do new graduates get hired as game designers right away, or do they usually start in another role?"
+    },
+    {
+      "id": "q21",
+      "field": "careers.jobs.line",
+      "required": false,
+      "ask": "Which coding skills and courses do game studios ask of new programmers, and do they prefer a computer science degree?"
+    },
+    {
+      "id": "q22",
+      "field": "careers.jobs.line",
+      "required": false,
+      "ask": "What do studios expect in an artist’s portfolio, and how common is contract work?"
+    },
+    {
+      "id": "q23",
+      "field": "careers.whatAiChanges",
+      "required": true,
+      "ask": "Which parts of game designers’, software developers’, animators’ and testers’ work do BLS or other official sources say AI may change, and which parts still depend on a person?"
+    },
+    {
+      "id": "q24",
+      "field": "getReady.tips",
+      "required": true,
+      "ask": "Which free game-making tools can a high school student use if their school has no coding or art class?"
+    },
+    {
+      "id": "q25",
+      "field": "getReady.tips",
+      "required": true,
+      "ask": "What can a community college student do if their college has no game courses?"
+    }
+  ],
+  "flags": [
+    "No BLS job is only for game designers. The closest one also covers website and app designers, so its pay, growth and employers won’t describe game jobs alone. The guide should say so if Richard approves it.",
+    "If Richard turns down web-or-game-designer, the plan has to be revised, and the guide would have no game designer job.",
+    "The BLS field-of-degree pages I opened don’t name game design, so none of these choices come from them.",
+    "The federal codes for this major include both an art program and a computing program, so admissions, courses and jobs can differ a lot between colleges.",
+    "BLS says most special effects artists and animators work for themselves, so the page will say their pay covers employees only."
+  ]
+}

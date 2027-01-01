@@ -1,0 +1,184 @@
+{
+  "major": "computer-science",
+  "date": "2026-12-31",
+  "jobs": [
+    {
+      "id": "software-developer",
+      "need": "must-have",
+      "why": "The most common job for people with a computing degree in the BLS field-of-degree data (2024), by a wide margin. Leaving it out would hide where most of the field goes."
+    },
+    {
+      "id": "computer-systems-analyst",
+      "need": "nice-to-have",
+      "why": "One of the ten most common jobs for people with a computing degree in the BLS field-of-degree data (2024), and it usually starts with a bachelor’s."
+    },
+    {
+      "id": "information-security-analyst",
+      "need": "nice-to-have",
+      "why": "One of the ten most common jobs for people with a computing degree in the BLS field-of-degree data (2024). BLS says some related experience is typical first."
+    },
+    {
+      "id": "data-scientist",
+      "need": "nice-to-have",
+      "why": "BLS names computer science as a common degree for this job. Choosing it is my judgment, because it isn’t in the BLS top ten for computing degrees."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "field": "tagline",
+      "required": true,
+      "ask": "What do computer science students study that software engineering and information technology students study less of, such as algorithms and theory?"
+    },
+    {
+      "id": "q2",
+      "field": "whatItsLike.overview",
+      "required": true,
+      "ask": "What do accredited bachelor’s programs in computer science have to cover, according to ABET, and how is time split between programming, theory and math?"
+    },
+    {
+      "id": "q3",
+      "field": "whatItsLike.firstYearCourses.courses",
+      "required": true,
+      "ask": "Which computing and math courses do computer science students usually take in the first year, at a four-year college and at a community college?"
+    },
+    {
+      "id": "q4",
+      "field": "whatItsLike.inCollege.tags",
+      "required": true,
+      "ask": "How much of the work is coding projects, problem sets and group projects, and is a senior project usually required?"
+    },
+    {
+      "id": "q5",
+      "field": "whatItsLike.atWork.tags",
+      "required": true,
+      "ask": "What do computer science graduates do in a normal week as software developers, systems analysts, security analysts and data scientists?"
+    },
+    {
+      "id": "q6",
+      "field": "whatItsLike.sliders",
+      "required": true,
+      "ask": "Which math courses do computer science programs require, such as calculus, discrete math, linear algebra and statistics?"
+    },
+    {
+      "id": "q7",
+      "field": "whatItsLike.sliders",
+      "required": true,
+      "ask": "How much of the degree is writing code, and do programs expect coding experience before the first class?"
+    },
+    {
+      "id": "q8",
+      "field": "whatItsLike.sliders",
+      "required": true,
+      "ask": "How much of the degree is theory, compared with building working programs?"
+    },
+    {
+      "id": "q9",
+      "field": "whatItsLike.sliders",
+      "required": true,
+      "ask": "Do most computer science graduates start work after the bachelor’s, and which computing jobs usually ask for a graduate degree?"
+    },
+    {
+      "id": "q10",
+      "field": "whoItFits.interestScores",
+      "required": true,
+      "ask": "Which daily tasks and interest ratings does O*NET list for software developers, systems analysts, security analysts and data scientists, and what do they show about each of the six interest types?"
+    },
+    {
+      "id": "q11",
+      "field": "whatItsLike.dayInTheLife",
+      "required": false,
+      "ask": "What does a day look like for a computer science student, including lectures, lab time, coding assignments and a job or commute?"
+    },
+    {
+      "id": "q12",
+      "field": "getReady.howYouGetIn",
+      "required": true,
+      "ask": "Is computer science open to any admitted student, or do colleges often limit it by separate application, direct admission or grades in early courses?"
+    },
+    {
+      "id": "q13",
+      "field": "getReady.whereToCheck",
+      "required": true,
+      "ask": "Where can a student check whether a college admits straight into computer science, and how hard it is to switch in later?"
+    },
+    {
+      "id": "q14",
+      "field": "getReady.collegesLookFor.everyone",
+      "required": true,
+      "ask": "Which high school classes, grades or other factors do colleges say they use to admit first-year students to computer science, and do they ask for coding experience?"
+    },
+    {
+      "id": "q15",
+      "field": "getReady.collegesLookFor.transfer",
+      "required": false,
+      "ask": "Which programming and math courses, and what grades, do colleges ask of students transferring into computer science, and is transfer more limited than for other majors?"
+    },
+    {
+      "id": "q16",
+      "field": "getReady.whatToDo.communityCollege",
+      "required": true,
+      "ask": "Which programming, discrete math and calculus courses for the major can a student finish at a community college, and is there a two-year computer science transfer degree?"
+    },
+    {
+      "id": "q17",
+      "field": "getReady.pathway.communityCollege",
+      "required": true,
+      "ask": "How do a community college’s computer science transfer degree and its job-focused computing degrees differ, and how can a student check that the programming language and credits will transfer?"
+    },
+    {
+      "id": "q18",
+      "field": "getReady.pathway.highSchool",
+      "required": true,
+      "ask": "Which high school math and computing classes and activities do colleges or official sources recommend, and what if a student has never coded?"
+    },
+    {
+      "id": "q19",
+      "field": "careers.beforeFirstJob",
+      "required": true,
+      "ask": "What do official or association sources suggest computer science students do before a first job, such as internships, shared code projects or research?"
+    },
+    {
+      "id": "q20",
+      "field": "careers.jobs.line",
+      "required": false,
+      "ask": "Which computer science courses and projects do employers of new software developers look for?"
+    },
+    {
+      "id": "q21",
+      "field": "careers.jobs.line",
+      "required": false,
+      "ask": "What does a computer science graduate usually do first to move into security analyst work, and do certifications matter?"
+    },
+    {
+      "id": "q22",
+      "field": "careers.jobs.line",
+      "required": false,
+      "ask": "Which extra statistics courses or degrees does a computer science graduate need to work as a data scientist?"
+    },
+    {
+      "id": "q23",
+      "field": "careers.whatAiChanges",
+      "required": true,
+      "ask": "Which parts of software developers’, systems analysts’, security analysts’ and data scientists’ work do BLS or other official sources say AI may change, and which parts still depend on a person?"
+    },
+    {
+      "id": "q24",
+      "field": "getReady.tips",
+      "required": true,
+      "ask": "What free ways can a high school student learn to code if their school has no computer science class, or if they don’t have a computer at home?"
+    },
+    {
+      "id": "q25",
+      "field": "getReady.tips",
+      "required": true,
+      "ask": "What can a community college student do if their college doesn’t offer discrete math, data structures or the programming language their transfer college uses?"
+    }
+  ],
+  "flags": [
+    "The BLS field-of-degree data covers all computing degrees together. Computer science is the largest part of it, but the figures aren’t for this major alone.",
+    "If Richard turns down all three other jobs, the guide has fewer than two jobs and the plan has to be revised.",
+    "I left out computer programmer, which is in the BLS top ten, because students would find it hard to tell from software developer.",
+    "I left out the broad BLS jobs in that list, such as “Computer occupations, all other” and “Managers, all other”, because students couldn’t tell what the person does."
+  ]
+}

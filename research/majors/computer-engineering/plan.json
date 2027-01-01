@@ -1,0 +1,178 @@
+{
+  "major": "computer-engineering",
+  "date": "2026-12-31",
+  "jobs": [
+    {
+      "id": "computer-hardware-engineer",
+      "need": "must-have",
+      "why": "BLS says this job typically starts with a bachelor’s in computer engineering or a related field. It’s the closest match to the major, and the guide would mislead students without it."
+    },
+    {
+      "id": "software-developer",
+      "need": "must-have",
+      "why": "The most common job for people with an engineering degree in the BLS field-of-degree data (2024), which includes computer engineering, and a much bigger job than computer hardware engineer. Leaving it out would hide where many graduates may go."
+    },
+    {
+      "id": "electrical-engineer",
+      "need": "nice-to-have",
+      "why": "One of the ten most common jobs for people with an engineering degree in the BLS field-of-degree data (2024), and it uses the circuits half of the major. Choosing it is my judgment."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "field": "tagline",
+      "required": true,
+      "ask": "What do computer engineering students do that computer science students and electrical engineering students do less of?"
+    },
+    {
+      "id": "q2",
+      "field": "whatItsLike.overview",
+      "required": true,
+      "ask": "What do accredited bachelor’s programs in computer engineering have to cover, according to ABET, and how is time split between hardware and software?"
+    },
+    {
+      "id": "q3",
+      "field": "whatItsLike.firstYearCourses.courses",
+      "required": true,
+      "ask": "Which math, physics, programming and engineering courses do computer engineering students usually take in the first year, at a four-year college and at a community college?"
+    },
+    {
+      "id": "q4",
+      "field": "whatItsLike.inCollege.tags",
+      "required": true,
+      "ask": "How much of the work is circuit labs, coding projects, problem sets and team projects, and is a senior design project required?"
+    },
+    {
+      "id": "q5",
+      "field": "whatItsLike.atWork.tags",
+      "required": true,
+      "ask": "What do computer engineering graduates do in a normal week as hardware engineers, software developers and electrical engineers?"
+    },
+    {
+      "id": "q6",
+      "field": "whatItsLike.sliders",
+      "required": true,
+      "ask": "Which math courses do computer engineering programs require, such as calculus, differential equations and discrete math?"
+    },
+    {
+      "id": "q7",
+      "field": "whatItsLike.sliders",
+      "required": true,
+      "ask": "How much coding do computer engineering programs require, compared with computer science?"
+    },
+    {
+      "id": "q8",
+      "field": "whatItsLike.sliders",
+      "required": true,
+      "ask": "How much of the degree is hands-on work with circuits and devices, compared with theory?"
+    },
+    {
+      "id": "q9",
+      "field": "whatItsLike.sliders",
+      "required": true,
+      "ask": "Do most graduates start work after the bachelor’s, and which hardware or chip design jobs ask for a master’s?"
+    },
+    {
+      "id": "q10",
+      "field": "whoItFits.interestScores",
+      "required": true,
+      "ask": "Which daily tasks and interest ratings does O*NET list for computer hardware engineers, software developers and electrical engineers, and what do they show about each of the six interest types?"
+    },
+    {
+      "id": "q11",
+      "field": "whatItsLike.dayInTheLife",
+      "required": false,
+      "ask": "What does a day look like for a computer engineering student, including lectures, a circuits lab and a coding assignment?"
+    },
+    {
+      "id": "q12",
+      "field": "getReady.howYouGetIn",
+      "required": true,
+      "ask": "Do colleges admit students straight into computer engineering, or into engineering first, and is the major often limited by grades or space?"
+    },
+    {
+      "id": "q13",
+      "field": "getReady.whereToCheck",
+      "required": true,
+      "ask": "Where can a student check that a computer engineering program is accredited by ABET, and whether a college combines it with electrical engineering or computer science?"
+    },
+    {
+      "id": "q14",
+      "field": "getReady.collegesLookFor.everyone",
+      "required": true,
+      "ask": "Which high school math, science and computing classes, grades or other factors do colleges say they use to admit first-year students to engineering or computer engineering?"
+    },
+    {
+      "id": "q15",
+      "field": "getReady.collegesLookFor.transfer",
+      "required": false,
+      "ask": "Which calculus, physics, programming and circuits courses, and what grades, do colleges ask of students transferring into computer engineering?"
+    },
+    {
+      "id": "q16",
+      "field": "getReady.whatToDo.communityCollege",
+      "required": true,
+      "ask": "Which math, physics, programming and circuits courses for the major can a student finish at a community college, and is there a two-year engineering transfer degree?"
+    },
+    {
+      "id": "q17",
+      "field": "getReady.pathway.communityCollege",
+      "required": true,
+      "ask": "Should a community college student choose an engineering or a computer science transfer degree for this major, and what should they ask about the programming language and credits?"
+    },
+    {
+      "id": "q18",
+      "field": "getReady.pathway.highSchool",
+      "required": true,
+      "ask": "Which high school math, physics and computing classes, and which activities such as robotics or small electronics projects, do colleges or official sources recommend?"
+    },
+    {
+      "id": "q19",
+      "field": "careers.beforeFirstJob",
+      "required": true,
+      "ask": "What do official or association sources suggest computer engineering students do before a first job, such as internships, hardware projects or shared code?"
+    },
+    {
+      "id": "q20",
+      "field": "careers.jobs.line",
+      "required": false,
+      "ask": "What do employers look for when they hire new computer hardware engineers, and where are those jobs located?"
+    },
+    {
+      "id": "q21",
+      "field": "careers.jobs.line",
+      "required": false,
+      "ask": "Which extra computing courses do computer engineering graduates need to compete with computer science graduates for software jobs?"
+    },
+    {
+      "id": "q22",
+      "field": "careers.jobs.line",
+      "required": false,
+      "ask": "Which power or circuits courses does a computer engineering graduate need to work as an electrical engineer?"
+    },
+    {
+      "id": "q23",
+      "field": "careers.whatAiChanges",
+      "required": true,
+      "ask": "Which parts of computer hardware engineers’, software developers’ and electrical engineers’ work do BLS or other official sources say AI may change, and which parts still depend on a person?"
+    },
+    {
+      "id": "q24",
+      "field": "getReady.tips",
+      "required": true,
+      "ask": "What free or low-cost ways can a high school student learn coding and electronics if their school has neither class?"
+    },
+    {
+      "id": "q25",
+      "field": "getReady.tips",
+      "required": true,
+      "ask": "What can a community college student do if their college doesn’t offer a circuits or digital logic course?"
+    }
+  ],
+  "flags": [
+    "The BLS field-of-degree data covers all engineering degrees together, not this major alone.",
+    "This plan has two must-have jobs. Software developer is already must-have for Computer Science, Mathematics and Software Engineering.",
+    "Circuit designers may be counted under a separate BLS job, Electronics engineers, except computer (17-2072). I left it out because students would find it hard to tell from electrical engineer."
+  ]
+}

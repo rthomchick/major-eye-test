@@ -1,0 +1,198 @@
+{
+  "major": "graphic-design",
+  "date": "2026-12-31",
+  "jobs": [
+    {
+      "id": "graphic-designer",
+      "need": "must-have",
+      "why": "It’s the job the major is named for, and it’s listed second, after elementary school teacher, among the most common jobs for people with an arts degree in the BLS field-of-degree data for fine and performing arts (2024). The guide would mislead students without it."
+    },
+    {
+      "id": "web-or-game-designer",
+      "need": "nice-to-have",
+      "why": "BLS counts website and app designers here, and many design programs teach screens as well as print. Choosing it is my judgment."
+    },
+    {
+      "id": "art-director",
+      "need": "nice-to-have",
+      "why": "One of the ten most common jobs for people with an arts degree in the same BLS data. BLS lists five or more years of experience first, so it’s a later step."
+    },
+    {
+      "id": "special-effects-artist-or-animator",
+      "need": "nice-to-have",
+      "why": "It covers moving images for ads and video, and BLS names computer graphics as a typical degree for it. Choosing it is my judgment."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "field": "tagline",
+      "required": true,
+      "ask": "What do graphic design students do that studio art, animation and marketing students do less of?"
+    },
+    {
+      "id": "q2",
+      "field": "whatItsLike.overview",
+      "required": true,
+      "ask": "What does a graphic design degree cover, such as type, color, layout, branding and screen design?"
+    },
+    {
+      "id": "q3",
+      "field": "whatItsLike.firstYearCourses.courses",
+      "required": true,
+      "ask": "Which drawing, design, type and general courses do graphic design students usually take in the first year, at a four-year college and at a community college?"
+    },
+    {
+      "id": "q4",
+      "field": "whatItsLike.inCollege.tags",
+      "required": true,
+      "ask": "How many studio hours and critiques does each term involve, and is a portfolio required at the end?"
+    },
+    {
+      "id": "q5",
+      "field": "whatItsLike.atWork.tags",
+      "required": true,
+      "ask": "What do graphic designers, web or app designers, art directors and animators do in a normal week?"
+    },
+    {
+      "id": "q6",
+      "field": "whatItsLike.sliders",
+      "required": true,
+      "ask": "How much of the work follows a client’s brief, compared with the student’s or designer’s own ideas?"
+    },
+    {
+      "id": "q7",
+      "field": "whatItsLike.sliders",
+      "required": true,
+      "ask": "How much of the degree is creative work, compared with learning software and technical skills such as coding for the web?"
+    },
+    {
+      "id": "q8",
+      "field": "whatItsLike.sliders",
+      "required": true,
+      "ask": "Which math courses, if any, do graphic design programs require?"
+    },
+    {
+      "id": "q9",
+      "field": "whatItsLike.sliders",
+      "required": true,
+      "ask": "How fast do design projects move at work, and how often do designers face short deadlines?"
+    },
+    {
+      "id": "q10",
+      "field": "whoItFits.interestScores",
+      "required": true,
+      "ask": "Which daily tasks and interest ratings does O*NET list for graphic designers, web or app designers, art directors and animators, and what do they show about each of the six interest types?"
+    },
+    {
+      "id": "q11",
+      "field": "whatItsLike.dayInTheLife",
+      "required": false,
+      "ask": "What does a day look like for a graphic design student with a studio class, a critique, project time and a part-time job?"
+    },
+    {
+      "id": "q12",
+      "field": "getReady.howYouGetIn",
+      "required": true,
+      "ask": "Do graphic design programs ask for a portfolio, and is it needed to enter the college, or after the first year to stay in the major?"
+    },
+    {
+      "id": "q13",
+      "field": "getReady.whereToCheck",
+      "required": true,
+      "ask": "Where can a student find a program’s portfolio rules and deadline, and check whether there’s a review after the first year?"
+    },
+    {
+      "id": "q14",
+      "field": "getReady.collegesLookFor.everyone",
+      "required": true,
+      "ask": "What do colleges look for in a graphic design portfolio, and do they accept work that isn’t design, such as drawing or photography?"
+    },
+    {
+      "id": "q15",
+      "field": "getReady.collegesLookFor.transfer",
+      "required": false,
+      "ask": "Do transfer students need a portfolio, and how does it decide which studio year they start in?"
+    },
+    {
+      "id": "q16",
+      "field": "getReady.whatToDo.highSchool",
+      "required": true,
+      "ask": "Which classes and projects, such as art, yearbook or posters for a club, help a high school student build a portfolio?"
+    },
+    {
+      "id": "q17",
+      "field": "getReady.whatToDo.communityCollege",
+      "required": true,
+      "ask": "Which drawing, design, software and general courses can a student finish at a community college, and which transfer?"
+    },
+    {
+      "id": "q18",
+      "field": "getReady.pathway.communityCollege",
+      "required": true,
+      "ask": "Is there a two-year graphic design degree that leads to a job or to transfer, and what should a student finish before a portfolio review?"
+    },
+    {
+      "id": "q19",
+      "field": "getReady.pathway.highSchool",
+      "required": true,
+      "ask": "What should a high school student do by grade to get ready for graphic design?"
+    },
+    {
+      "id": "q20",
+      "field": "careers.beforeFirstJob",
+      "required": true,
+      "ask": "What do official or association sources suggest design students do before a first job, such as internships, freelance work or a portfolio website?"
+    },
+    {
+      "id": "q21",
+      "field": "careers.jobs.line",
+      "required": false,
+      "ask": "What do employers look for in a new graphic designer’s portfolio, and where are most first jobs?"
+    },
+    {
+      "id": "q22",
+      "field": "careers.jobs.line",
+      "required": false,
+      "ask": "Which extra skills, such as user research or coding, do web and app design jobs ask for?"
+    },
+    {
+      "id": "q23",
+      "field": "careers.jobs.line",
+      "required": false,
+      "ask": "Which jobs do art directors usually hold first?"
+    },
+    {
+      "id": "q24",
+      "field": "careers.jobs.line",
+      "required": false,
+      "ask": "How can a graphic design student move into motion graphics?"
+    },
+    {
+      "id": "q25",
+      "field": "careers.whatAiChanges",
+      "required": true,
+      "ask": "Which parts of graphic design, web design, art direction and animation do BLS or other official sources say AI may change, and which parts still depend on a person?"
+    },
+    {
+      "id": "q26",
+      "field": "getReady.tips",
+      "required": true,
+      "ask": "Which free design programs and lessons can a student use if their school has no design class or paid software?"
+    },
+    {
+      "id": "q27",
+      "field": "getReady.tips",
+      "required": true,
+      "ask": "What can a community college student do if their college has no graphic design program?"
+    }
+  ],
+  "flags": [
+    "BLS expects the number of graphic designers to shrink slightly and rates the job “Very high” for AI. It expects web and app designers to grow. The guide should be open about both.",
+    "Just over 20% of graphic designers work for themselves, so Richard’s 20% rule makes this a yes and the page will say pay covers employees only.",
+    "The BLS field-of-degree data covers all arts degrees together. Commercial art and graphic design is the largest group, at 26%.",
+    "This job is shared with Animation and Studio Art, so its text has to be true for all three.",
+    "The College Scorecard group covers all design and applied arts degrees, including Fashion Design, so both majors use the same group.",
+    "The official source list has no graphic design association. It does have the National Association of Schools of Art and Design."
+  ]
+}

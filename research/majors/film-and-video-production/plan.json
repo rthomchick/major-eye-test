@@ -1,0 +1,204 @@
+{
+  "major": "film-and-video-production",
+  "date": "2026-12-31",
+  "jobs": [
+    {
+      "id": "film-or-video-editor",
+      "need": "must-have",
+      "why": "BLS names film as a typical degree for this job and lists no experience as typical first. The guide would mislead students without it."
+    },
+    {
+      "id": "camera-operator",
+      "need": "nice-to-have",
+      "why": "BLS names film as a typical degree for this job and lists no experience as typical first. Choosing it is my judgment."
+    },
+    {
+      "id": "producer-or-director",
+      "need": "must-have",
+      "why": "It’s the job students picture when they choose this major, and BLS names film as a typical degree for it. The guide would mislead students without it. BLS says it usually takes some experience first."
+    },
+    {
+      "id": "special-effects-artist-or-animator",
+      "need": "nice-to-have",
+      "why": "The BLS definition includes work on movies and music videos. Choosing it is my judgment."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "field": "tagline",
+      "required": true,
+      "ask": "What do film and video production students do that film studies, animation and journalism students do less of?"
+    },
+    {
+      "id": "q2",
+      "field": "whatItsLike.overview",
+      "required": true,
+      "ask": "What does a film and video production degree cover, such as directing, camera, lighting, sound, editing and writing scripts?"
+    },
+    {
+      "id": "q3",
+      "field": "whatItsLike.firstYearCourses.courses",
+      "required": true,
+      "ask": "Which production, film history, writing and general courses do film students usually take in the first year, at a four-year college and at a community college?"
+    },
+    {
+      "id": "q4",
+      "field": "whatItsLike.inCollege.tags",
+      "required": true,
+      "ask": "How many films does a student usually help make each term, and how are crew roles shared?"
+    },
+    {
+      "id": "q5",
+      "field": "whatItsLike.atWork.tags",
+      "required": true,
+      "ask": "What do film and video editors, camera operators, producers and directors, and special effects artists do in a normal week?"
+    },
+    {
+      "id": "q6",
+      "field": "whatItsLike.sliders",
+      "required": true,
+      "ask": "How much of the degree is making films, compared with studying film history and theory?"
+    },
+    {
+      "id": "q7",
+      "field": "whatItsLike.sliders",
+      "required": true,
+      "ask": "How much film work is done in a crew, and how much is done alone, such as editing?"
+    },
+    {
+      "id": "q8",
+      "field": "whatItsLike.sliders",
+      "required": true,
+      "ask": "How often do film crews work nights, weekends or long days, and how often do they travel?"
+    },
+    {
+      "id": "q9",
+      "field": "whatItsLike.sliders",
+      "required": true,
+      "ask": "How common is it to work from project to project, compared with having a steady job?"
+    },
+    {
+      "id": "q10",
+      "field": "whatItsLike.sliders",
+      "required": true,
+      "ask": "Which math courses, if any, do film programs require?"
+    },
+    {
+      "id": "q11",
+      "field": "whoItFits.interestScores",
+      "required": true,
+      "ask": "Which daily tasks and interest ratings does O*NET list for film and video editors, camera operators, producers and directors, and special effects artists, and what do they show about each of the six interest types?"
+    },
+    {
+      "id": "q12",
+      "field": "whatItsLike.dayInTheLife",
+      "required": false,
+      "ask": "What does a day look like for a film student with a class, a shoot, editing time and a part-time job?"
+    },
+    {
+      "id": "q13",
+      "field": "getReady.howYouGetIn",
+      "required": true,
+      "ask": "Do film programs ask for a creative portfolio or a second application, and is it separate from applying to the college?"
+    },
+    {
+      "id": "q14",
+      "field": "getReady.whereToCheck",
+      "required": true,
+      "ask": "Where can a student find a film program’s portfolio rules and deadline, and check which equipment students can borrow?"
+    },
+    {
+      "id": "q15",
+      "field": "getReady.collegesLookFor.everyone",
+      "required": true,
+      "ask": "What do colleges look for in film applicants, such as a short film, a writing sample or an essay?"
+    },
+    {
+      "id": "q16",
+      "field": "getReady.collegesLookFor.transfer",
+      "required": false,
+      "ask": "Do transfer students need a portfolio, and do production credits from another college count toward the major?"
+    },
+    {
+      "id": "q17",
+      "field": "getReady.whatToDo.highSchool",
+      "required": true,
+      "ask": "Which classes and projects, such as video, photography, theater or writing, help a high school student get ready for film?"
+    },
+    {
+      "id": "q18",
+      "field": "getReady.whatToDo.communityCollege",
+      "required": true,
+      "ask": "Which production, editing and general courses can a student finish at a community college, and which transfer?"
+    },
+    {
+      "id": "q19",
+      "field": "getReady.pathway.communityCollege",
+      "required": true,
+      "ask": "Is there a two-year film or video degree that leads to a job or to transfer, and what should a student finish first?"
+    },
+    {
+      "id": "q20",
+      "field": "getReady.pathway.highSchool",
+      "required": true,
+      "ask": "What should a high school student do by grade to get ready for film, such as making short videos with a phone?"
+    },
+    {
+      "id": "q21",
+      "field": "careers.beforeFirstJob",
+      "required": true,
+      "ask": "What do official or association sources suggest film students do before a first job, such as internships, crew work or a reel?"
+    },
+    {
+      "id": "q22",
+      "field": "careers.jobs.line",
+      "required": false,
+      "ask": "What are first jobs on a film or video crew called, and how do people find them?"
+    },
+    {
+      "id": "q23",
+      "field": "careers.jobs.line",
+      "required": false,
+      "ask": "Where do editors and camera operators work outside movies, such as TV news, companies or weddings?"
+    },
+    {
+      "id": "q24",
+      "field": "careers.jobs.line",
+      "required": false,
+      "ask": "Which jobs do producers and directors usually hold first, and how long does it take?"
+    },
+    {
+      "id": "q25",
+      "field": "careers.jobs.line",
+      "required": false,
+      "ask": "What extra training would a film graduate need for special effects work?"
+    },
+    {
+      "id": "q26",
+      "field": "careers.whatAiChanges",
+      "required": true,
+      "ask": "Which parts of editing, camera, directing and special effects work do BLS or other official sources say AI may change, and which parts still need a person on set?"
+    },
+    {
+      "id": "q27",
+      "field": "getReady.tips",
+      "required": true,
+      "ask": "Which free editing programs and lessons can a student use if their school has no film class or equipment?"
+    },
+    {
+      "id": "q28",
+      "field": "getReady.tips",
+      "required": true,
+      "ask": "What can a community college student do if their college has no film courses, cameras or crew to work with?"
+    }
+  ],
+  "flags": [
+    "BLS says more than a third of editors and camera operators, a fifth of producers and directors, and most special effects artists work for themselves. The page will say pay covers employees only for all four.",
+    "BLS rates all four jobs “High” for AI. The BLS ratings mostly leave out image and video tools, which matter a lot for this major.",
+    "The BLS field-of-degree data covers all arts degrees together. Film, video and photography are 9% of them. Producer or director is in the top ten for communications degrees, not arts degrees.",
+    "I left out audio or video technician and sound engineering technician, because BLS says neither usually needs a bachelor’s. They may suit community college students, so the researcher could mention them in words.",
+    "There are no New York Fed figures for this major, and its College Scorecard group also covers photography.",
+    "The official source list has no film association or union. The researcher should look for one."
+  ]
+}

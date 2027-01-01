@@ -1,0 +1,197 @@
+{
+  "major": "communication-studies",
+  "date": "2026-12-31",
+  "jobs": [
+    {
+      "id": "public-relations-specialist",
+      "need": "must-have",
+      "why": "BLS names communications as a typical degree for this job and lists no experience as typical first. The other jobs here are open to many majors, so the guide would mislead students without one that asks for this degree."
+    },
+    {
+      "id": "human-resources-specialist",
+      "need": "nice-to-have",
+      "why": "One of the ten most common jobs for people with a communications degree in the BLS field-of-degree data for communications (2024). BLS lists no experience as typical first."
+    },
+    {
+      "id": "market-research-analyst-or-marketing-specialist",
+      "need": "nice-to-have",
+      "why": "One of the ten most common jobs for people with a communications degree in the same BLS data. BLS lists no experience as typical first."
+    },
+    {
+      "id": "marketing-manager",
+      "need": "nice-to-have",
+      "why": "The second most common job for people with a communications degree in the same BLS data. BLS lists five or more years of experience first, so it’s a later step."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "field": "tagline",
+      "required": true,
+      "ask": "What do communication studies students learn that journalism, marketing and psychology students learn less of?"
+    },
+    {
+      "id": "q2",
+      "field": "whatItsLike.overview",
+      "required": true,
+      "ask": "What does a communication studies degree cover, such as public speaking, persuasion, relationships, teams and media?"
+    },
+    {
+      "id": "q3",
+      "field": "whatItsLike.firstYearCourses.courses",
+      "required": true,
+      "ask": "Which speech, communication and general courses do communication studies students usually take in the first year, at a four-year college and at a community college?"
+    },
+    {
+      "id": "q4",
+      "field": "whatItsLike.inCollege.tags",
+      "required": true,
+      "ask": "How many speeches, group projects, papers and discussions does each term usually involve?"
+    },
+    {
+      "id": "q5",
+      "field": "whatItsLike.atWork.tags",
+      "required": true,
+      "ask": "What do public relations specialists, human resources specialists, market research analysts and marketing managers do in a normal week?"
+    },
+    {
+      "id": "q6",
+      "field": "whatItsLike.sliders",
+      "required": true,
+      "ask": "How much of the degree is theory and research about communication, compared with practice such as speeches and campaigns?"
+    },
+    {
+      "id": "q7",
+      "field": "whatItsLike.sliders",
+      "required": true,
+      "ask": "Do communication studies programs require statistics, research methods or other math?"
+    },
+    {
+      "id": "q8",
+      "field": "whatItsLike.sliders",
+      "required": true,
+      "ask": "How much writing does the degree require, compared with speaking?"
+    },
+    {
+      "id": "q9",
+      "field": "whatItsLike.sliders",
+      "required": true,
+      "ask": "How much of the day do people in these jobs spend with other people, and how much alone at a desk?"
+    },
+    {
+      "id": "q10",
+      "field": "whoItFits.interestScores",
+      "required": true,
+      "ask": "Which daily tasks and interest ratings does O*NET list for public relations specialists, human resources specialists, market research analysts and marketing managers, and what do they show about each of the six interest types?"
+    },
+    {
+      "id": "q11",
+      "field": "whatItsLike.dayInTheLife",
+      "required": false,
+      "ask": "What does a day look like for a communication studies student with a speech class, a group project, reading and a part-time job?"
+    },
+    {
+      "id": "q12",
+      "field": "getReady.howYouGetIn",
+      "required": true,
+      "ask": "Can students declare communication studies freely, or do some colleges require certain grades or courses first?"
+    },
+    {
+      "id": "q13",
+      "field": "getReady.whereToCheck",
+      "required": true,
+      "ask": "Where can a student check whether a college’s communication major is about human communication, media or public relations, and whether entry is limited?"
+    },
+    {
+      "id": "q14",
+      "field": "getReady.collegesLookFor.everyone",
+      "required": true,
+      "ask": "What do colleges look for in applicants to communication studies, and is anything asked for beyond the usual application?"
+    },
+    {
+      "id": "q15",
+      "field": "getReady.collegesLookFor.transfer",
+      "required": false,
+      "ask": "Which courses or grades do transfer students need to enter the communication major?"
+    },
+    {
+      "id": "q16",
+      "field": "getReady.whatToDo.highSchool",
+      "required": true,
+      "ask": "Which classes and activities, such as speech, debate, theater or student government, help a high school student get ready?"
+    },
+    {
+      "id": "q17",
+      "field": "getReady.whatToDo.communityCollege",
+      "required": true,
+      "ask": "Which public speaking, communication and general courses can a student finish at a community college?"
+    },
+    {
+      "id": "q18",
+      "field": "getReady.pathway.communityCollege",
+      "required": true,
+      "ask": "Is there a two-year communication degree that transfers, and what should a student finish before moving to a four-year college?"
+    },
+    {
+      "id": "q19",
+      "field": "getReady.pathway.highSchool",
+      "required": true,
+      "ask": "What should a high school student do by grade to practice speaking, writing and leading a group?"
+    },
+    {
+      "id": "q20",
+      "field": "careers.beforeFirstJob",
+      "required": true,
+      "ask": "What do official or association sources suggest communication students do before a first job, such as internships, campus media or a portfolio?"
+    },
+    {
+      "id": "q21",
+      "field": "careers.jobs.line",
+      "required": false,
+      "ask": "What do employers ask for in a first public relations job, and which writing samples help?"
+    },
+    {
+      "id": "q22",
+      "field": "careers.jobs.line",
+      "required": false,
+      "ask": "Which courses or certificates help a communication graduate get a first job in human resources?"
+    },
+    {
+      "id": "q23",
+      "field": "careers.jobs.line",
+      "required": false,
+      "ask": "What statistics or software skills do employers want for market research or marketing jobs?"
+    },
+    {
+      "id": "q24",
+      "field": "careers.jobs.line",
+      "required": false,
+      "ask": "Which jobs do marketing managers usually hold first?"
+    },
+    {
+      "id": "q25",
+      "field": "careers.whatAiChanges",
+      "required": true,
+      "ask": "Which parts of public relations, human resources, market research and marketing work do BLS or other official sources say AI may change, and which parts still depend on a person?"
+    },
+    {
+      "id": "q26",
+      "field": "getReady.tips",
+      "required": true,
+      "ask": "What free ways can a student practice public speaking if their school has no speech class or debate team?"
+    },
+    {
+      "id": "q27",
+      "field": "getReady.tips",
+      "required": true,
+      "ask": "What can a community college student do if their college has no internship program or campus media?"
+    }
+  ],
+  "flags": [
+    "BLS rates all four jobs “Very high” for AI, and expects all four to grow. The guide should explain both.",
+    "The BLS field-of-degree data covers all communications degrees together. Communications is 55% of them, and journalism, mass media, and advertising and public relations make up the rest.",
+    "“Managers, all other” is the most common job in that data. I left it out because it isn’t one job a student could picture.",
+    "Elementary school teacher is also in the top ten. I left it out because it needs its own preparation and license, and Elementary Education has its own guide.",
+    "The official source list has no communication association. The researcher should look for one."
+  ]
+}

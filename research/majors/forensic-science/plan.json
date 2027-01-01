@@ -1,0 +1,179 @@
+{
+  "major": "forensic-science",
+  "date": "2026-12-31",
+  "jobs": [
+    {
+      "id": "forensic-science-technician",
+      "need": "must-have",
+      "why": "The job the degree prepares students for. BLS names forensic science as one of the degrees people start with."
+    },
+    {
+      "id": "chemist",
+      "need": "nice-to-have",
+      "why": "BLS counts forensic chemists as chemists, and one of this major’s federal codes is forensic chemistry. Choosing it is my judgment."
+    },
+    {
+      "id": "biological-technician",
+      "need": "nice-to-have",
+      "why": "BLS says it usually starts with a bachelor’s degree in biology or a related field, so it gives students an option outside crime labs. Choosing it is my judgment."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "field": "tagline",
+      "required": true,
+      "ask": "How is forensic science different from criminal justice and from a chemistry or biology degree in what students study?"
+    },
+    {
+      "id": "q2",
+      "field": "whatItsLike.overview",
+      "required": true,
+      "ask": "What do accredited forensic science programs cover, and how is time split between science courses, forensic labs and legal topics?"
+    },
+    {
+      "id": "q3",
+      "field": "whatItsLike.firstYearCourses.courses",
+      "required": true,
+      "ask": "Which courses do forensic science students usually take in the first year, at a four-year college and at a community college?"
+    },
+    {
+      "id": "q4",
+      "field": "whatItsLike.inCollege.tags",
+      "required": true,
+      "ask": "How much lab work do accredited forensic science programs require, and is an internship or a final project required?"
+    },
+    {
+      "id": "q5",
+      "field": "whatItsLike.atWork.tags",
+      "required": true,
+      "ask": "How do the jobs of people who work in a crime lab and people who work at crime scenes differ, including on-call hours?"
+    },
+    {
+      "id": "q6",
+      "field": "whatItsLike.sliders",
+      "required": true,
+      "ask": "Which math and statistics courses do accredited forensic science programs require?"
+    },
+    {
+      "id": "q7",
+      "field": "whatItsLike.sliders",
+      "required": true,
+      "ask": "How much chemistry and biology do the programs require, compared with criminal justice courses?"
+    },
+    {
+      "id": "q8",
+      "field": "whatItsLike.sliders",
+      "required": true,
+      "ask": "What do official sources say about the emotional strain of the work, such as seeing crime scenes, and about night or on-call work?"
+    },
+    {
+      "id": "q9",
+      "field": "whatItsLike.sliders",
+      "required": true,
+      "ask": "How strict are the procedures for handling evidence, and how much writing and record-keeping does the job involve?"
+    },
+    {
+      "id": "q10",
+      "field": "whoItFits.interestScores",
+      "required": true,
+      "ask": "Which daily tasks and interest ratings does O*NET list for forensic science technicians, chemists and biological technicians, and what do they show about each of the six interest types?"
+    },
+    {
+      "id": "q11",
+      "field": "whatItsLike.dayInTheLife",
+      "required": false,
+      "ask": "What does a day with a forensic lab course look like for a student, including writing up results?"
+    },
+    {
+      "id": "q12",
+      "field": "getReady.howYouGetIn",
+      "required": true,
+      "ask": "Do forensic science programs admit students straight from high school, or make them apply later, and do any run a background check?"
+    },
+    {
+      "id": "q13",
+      "field": "getReady.whereToCheck",
+      "required": true,
+      "ask": "Where can a student check whether a program is accredited by the Forensic Science Education Programs Accreditation Commission, and does that matter to employers?"
+    },
+    {
+      "id": "q14",
+      "field": "getReady.collegesLookFor.everyone",
+      "required": true,
+      "ask": "Which high school classes, grades or other factors do colleges say they use to admit first-year students to forensic science?"
+    },
+    {
+      "id": "q15",
+      "field": "getReady.collegesLookFor.transfer",
+      "required": false,
+      "ask": "Which chemistry, biology, physics and math courses, and what grades, do colleges ask of students transferring into forensic science?"
+    },
+    {
+      "id": "q16",
+      "field": "getReady.whatToDo.communityCollege",
+      "required": true,
+      "ask": "Which science courses for the major can a student finish at a community college, and does a two-year forensic or criminal justice degree transfer into it?"
+    },
+    {
+      "id": "q17",
+      "field": "getReady.pathway.communityCollege",
+      "required": true,
+      "ask": "Which chemistry, biology and math courses should a community college student finish before transfer, and what should they ask about credits?"
+    },
+    {
+      "id": "q18",
+      "field": "getReady.pathway.highSchool",
+      "required": true,
+      "ask": "Which high school classes and activities do accredited programs or official sources recommend, and are there age limits for crime lab visits or programs?"
+    },
+    {
+      "id": "q19",
+      "field": "careers.beforeFirstJob",
+      "required": true,
+      "ask": "What do crime labs check before hiring, such as a background check, drug test or certain science courses, and what should a student do early to be ready?"
+    },
+    {
+      "id": "q20",
+      "field": "careers.jobs.line",
+      "required": false,
+      "ask": "Which courses do DNA analysts need, and can a chemistry or biology graduate get the same crime lab jobs?"
+    },
+    {
+      "id": "q21",
+      "field": "careers.jobs.line",
+      "required": false,
+      "ask": "Do crime scene investigators usually start as police officers, and how does that path differ from working in a lab?"
+    },
+    {
+      "id": "q22",
+      "field": "careers.jobs.line",
+      "required": false,
+      "ask": "What do official sources say about how many people apply for crime lab jobs, and what helps an applicant?"
+    },
+    {
+      "id": "q23",
+      "field": "careers.whatAiChanges",
+      "required": true,
+      "ask": "Which parts of evidence testing and reporting do BLS or other official sources say AI may change, and which parts still need a person, including in court?"
+    },
+    {
+      "id": "q24",
+      "field": "getReady.tips",
+      "required": true,
+      "ask": "What free options can a high school student use if their school has no forensic science or advanced chemistry class?"
+    },
+    {
+      "id": "q25",
+      "field": "getReady.tips",
+      "required": true,
+      "ask": "What can a community college student do if their college has no forensic science program?"
+    }
+  ],
+  "flags": [
+    "The BLS field-of-degree pages I opened don’t name forensic science, so the second and third jobs are my judgment.",
+    "I left out detectives, because BLS lists a high school diploma and some related work experience as the typical start. The guide should still explain the difference, and question 21 covers it.",
+    "Only Forensic science technician is a must-have. If Richard turns down both other jobs, the guide has fewer than two jobs and the plan has to be revised.",
+    "The College Scorecard group is security science and technology, which may sound unlike a science degree. Richard has already approved it."
+  ]
+}

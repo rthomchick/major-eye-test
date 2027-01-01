@@ -1,0 +1,197 @@
+{
+  "major": "elementary-education",
+  "date": "2026-12-31",
+  "jobs": [
+    {
+      "id": "elementary-school-teacher",
+      "need": "must-have",
+      "why": "The job the major is named for, and the most common job for people with an education degree in the BLS field-of-degree data (2024)."
+    },
+    {
+      "id": "kindergarten-teacher",
+      "need": "nice-to-have",
+      "why": "BLS describes kindergarten and elementary teachers together and names elementary education as the typical degree for both."
+    },
+    {
+      "id": "middle-school-teacher",
+      "need": "nice-to-have",
+      "why": "BLS says some states ask middle school teachers to have a major in elementary education."
+    },
+    {
+      "id": "school-principal",
+      "need": "nice-to-have",
+      "why": "School leaders are the third most common job in the same BLS data. It shows where teaching can lead, though it usually takes a master’s and experience."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "field": "tagline",
+      "required": true,
+      "ask": "What makes elementary education different from early childhood and secondary education, such as learning to teach every subject?"
+    },
+    {
+      "id": "q2",
+      "field": "whatItsLike.overview",
+      "required": true,
+      "ask": "What do accredited elementary education programs cover, and how is time split between subjects, teaching methods and work in schools?"
+    },
+    {
+      "id": "q3",
+      "field": "whatItsLike.firstYearCourses.courses",
+      "required": true,
+      "ask": "Which courses do elementary education students usually take in the first year, at a four-year college and at a community college?"
+    },
+    {
+      "id": "q4",
+      "field": "whatItsLike.inCollege.tags",
+      "required": true,
+      "ask": "How many hours do students spend in classrooms before and during student teaching, and can they hold a job during student teaching?"
+    },
+    {
+      "id": "q5",
+      "field": "whatItsLike.atWork.tags",
+      "required": true,
+      "ask": "What do elementary teachers do in a normal week, including planning, grading, meetings with families and work after school hours?"
+    },
+    {
+      "id": "q6",
+      "field": "whatItsLike.sliders",
+      "required": true,
+      "ask": "Which math courses do elementary education programs require, including courses on teaching math?"
+    },
+    {
+      "id": "q7",
+      "field": "whatItsLike.sliders",
+      "required": true,
+      "ask": "How many subjects do students learn to teach, and do they also pick one to focus on?"
+    },
+    {
+      "id": "q8",
+      "field": "whatItsLike.sliders",
+      "required": true,
+      "ask": "How much of the job is in front of a class, compared with planning and paperwork?"
+    },
+    {
+      "id": "q9",
+      "field": "whatItsLike.sliders",
+      "required": true,
+      "ask": "How much do teachers follow a set curriculum, compared with planning their own lessons?"
+    },
+    {
+      "id": "q10",
+      "field": "whoItFits.interestScores",
+      "required": true,
+      "ask": "Which daily tasks and interest ratings does O*NET list for elementary, kindergarten and middle school teachers and for principals, and what do they show about each of the six interest types?"
+    },
+    {
+      "id": "q11",
+      "field": "whatItsLike.dayInTheLife",
+      "required": false,
+      "ask": "What does a day look like for an elementary education student who has classes, time in a school and a part-time job?"
+    },
+    {
+      "id": "q12",
+      "field": "getReady.howYouGetIn",
+      "required": true,
+      "ask": "Do students have to apply to the teaching program after they start college, and what grades, tests and background checks does it ask for?"
+    },
+    {
+      "id": "q13",
+      "field": "getReady.whereToCheck",
+      "required": true,
+      "ask": "Where can a student check that a program is approved by their state, and whether the license works in another state?"
+    },
+    {
+      "id": "q14",
+      "field": "getReady.collegesLookFor.everyone",
+      "required": true,
+      "ask": "What do colleges and teaching programs look for in elementary education applicants, such as grades, tests, an interview or time with children?"
+    },
+    {
+      "id": "q15",
+      "field": "getReady.collegesLookFor.transfer",
+      "required": false,
+      "ask": "Which courses, grades, tests and classroom hours do teaching programs ask of transfer students?"
+    },
+    {
+      "id": "q16",
+      "field": "getReady.whatToDo.highSchool",
+      "required": true,
+      "ask": "What can a high school student do to try out teaching, such as a future teachers program, tutoring or a summer camp job?"
+    },
+    {
+      "id": "q17",
+      "field": "getReady.whatToDo.communityCollege",
+      "required": true,
+      "ask": "Is there a two-year teaching degree made for transfer, and which courses in it count toward a bachelor’s in elementary education?"
+    },
+    {
+      "id": "q18",
+      "field": "getReady.pathway.communityCollege",
+      "required": true,
+      "ask": "When should a community college student take the tests and apply to the teaching program so that transfer doesn’t add time?"
+    },
+    {
+      "id": "q19",
+      "field": "getReady.pathway.highSchool",
+      "required": true,
+      "ask": "Which high school classes help most, given that elementary teachers teach reading, math, science and social studies?"
+    },
+    {
+      "id": "q20",
+      "field": "careers.beforeFirstJob",
+      "required": true,
+      "ask": "What does a graduate have to do before teaching in a public school, including student teaching, tests, a background check and a state license?"
+    },
+    {
+      "id": "q21",
+      "field": "careers.jobs.line",
+      "required": false,
+      "ask": "Which grades does an elementary license usually cover, and does it include kindergarten and middle school?"
+    },
+    {
+      "id": "q22",
+      "field": "careers.jobs.line",
+      "required": false,
+      "ask": "What does an elementary education graduate need to teach one subject in middle school?"
+    },
+    {
+      "id": "q23",
+      "field": "careers.jobs.line",
+      "required": false,
+      "ask": "What degree, license and years of teaching does it usually take to become a principal?"
+    },
+    {
+      "id": "q24",
+      "field": "careers.jobs.line",
+      "required": false,
+      "ask": "Do states ask new elementary teachers to pass a separate test on teaching reading?"
+    },
+    {
+      "id": "q25",
+      "field": "careers.whatAiChanges",
+      "required": true,
+      "ask": "Which parts of elementary, kindergarten and middle school teachers’ and principals’ work do BLS or other official sources say AI may change, and which parts still depend on a person?"
+    },
+    {
+      "id": "q26",
+      "field": "getReady.tips",
+      "required": true,
+      "ask": "What can a high school student do if their school has no teaching program or club?"
+    },
+    {
+      "id": "q27",
+      "field": "getReady.tips",
+      "required": true,
+      "ask": "What can a community college student do if their college has no teaching transfer degree, such as working as a teaching assistant or joining a paid training program?"
+    }
+  ],
+  "flags": [
+    "BLS expects slightly fewer elementary, kindergarten and middle school teaching jobs by 2035. It still expects many openings each year as people leave. The guide should show both, using the figures from the data.",
+    "Kindergarten, Elementary and Middle school teacher are nearly the same work. BLS gives each its own code, but the guide has to show the difference.",
+    "I left out Special education teacher, which is in the same BLS top ten, because it has its own guide and often its own license.",
+    "School principal comes years after the degree. If Richard would rather show only first jobs, the guide still has three.",
+    "The major’s College Scorecard group covers teaching degrees at several grade levels, and Early Childhood Education uses the same one."
+  ]
+}

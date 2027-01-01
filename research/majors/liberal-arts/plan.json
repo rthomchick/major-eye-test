@@ -1,0 +1,200 @@
+{
+  "major": "liberal-arts",
+  "date": "2026-12-31",
+  "jobs": [
+    {
+      "id": "elementary-school-teacher",
+      "need": "must-have",
+      "why": "The most common job for people with a liberal arts degree in the BLS field-of-degree data (2024). It needs a teaching license. The guide would mislead students without it."
+    },
+    {
+      "id": "human-resources-specialist",
+      "need": "nice-to-have",
+      "why": "It usually starts with a bachelor’s and uses writing and working with people. Choosing it is my judgment, because it isn’t in the BLS top ten."
+    },
+    {
+      "id": "public-relations-specialist",
+      "need": "nice-to-have",
+      "why": "It uses writing and knowing a little about many subjects, and it usually starts with a bachelor’s. Choosing it is my judgment, because it isn’t in the BLS top ten."
+    },
+    {
+      "id": "lawyer",
+      "need": "nice-to-have",
+      "why": "One of the ten most common jobs for people with a liberal arts degree in the same BLS data. It needs law school."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "field": "tagline",
+      "required": true,
+      "ask": "What makes liberal arts different from majoring in one subject, such as English or history?"
+    },
+    {
+      "id": "q2",
+      "field": "whatItsLike.overview",
+      "required": true,
+      "ask": "What does a liberal arts degree cover, how many subjects does it include, and do students choose a focus?"
+    },
+    {
+      "id": "q3",
+      "field": "whatItsLike.firstYearCourses.courses",
+      "required": true,
+      "ask": "Which courses do liberal arts students usually take in the first year, at a four-year college and at a community college?"
+    },
+    {
+      "id": "q4",
+      "field": "whatItsLike.inCollege.tags",
+      "required": true,
+      "ask": "How much reading, writing, lab and art work does the degree include, and is a final project required?"
+    },
+    {
+      "id": "q5",
+      "field": "whatItsLike.atWork.tags",
+      "required": true,
+      "ask": "What do elementary school teachers, human resources specialists, public relations specialists and lawyers do in a normal week?"
+    },
+    {
+      "id": "q6",
+      "field": "whatItsLike.sliders",
+      "required": true,
+      "ask": "How many different subjects do students take, and how deep do they go in any one of them?"
+    },
+    {
+      "id": "q7",
+      "field": "whatItsLike.sliders",
+      "required": true,
+      "ask": "Which math and science courses do liberal arts programs require?"
+    },
+    {
+      "id": "q8",
+      "field": "whatItsLike.sliders",
+      "required": true,
+      "ask": "How much freedom do students have to build their own plan, compared with a set list of courses?"
+    },
+    {
+      "id": "q9",
+      "field": "whatItsLike.sliders",
+      "required": true,
+      "ask": "How much of the work is writing and discussion, compared with labs, studio or other hands-on work?"
+    },
+    {
+      "id": "q10",
+      "field": "whatItsLike.sliders",
+      "required": true,
+      "ask": "How common is graduate school after a liberal arts degree, and which jobs are open with a bachelor’s alone?"
+    },
+    {
+      "id": "q11",
+      "field": "whoItFits.interestScores",
+      "required": true,
+      "ask": "Which daily tasks and interest ratings does O*NET list for elementary school teachers, human resources specialists, public relations specialists and lawyers, and what do they show about each of the six interest types?"
+    },
+    {
+      "id": "q12",
+      "field": "whatItsLike.dayInTheLife",
+      "required": false,
+      "ask": "What does a day look like for a liberal arts student with classes in three different subjects and a part-time job?"
+    },
+    {
+      "id": "q13",
+      "field": "getReady.howYouGetIn",
+      "required": true,
+      "ask": "Can students usually declare liberal arts without a separate application, and is it often designed for people finishing a degree they started earlier?"
+    },
+    {
+      "id": "q14",
+      "field": "getReady.whereToCheck",
+      "required": true,
+      "ask": "Where can a student check whether a college’s liberal arts, liberal studies or general studies degree is the same thing, and whether it leads to a teaching license?"
+    },
+    {
+      "id": "q15",
+      "field": "getReady.collegesLookFor.everyone",
+      "required": true,
+      "ask": "What do colleges look for in first-year applicants in general, since liberal arts usually has no separate admission?"
+    },
+    {
+      "id": "q16",
+      "field": "getReady.collegesLookFor.transfer",
+      "required": false,
+      "ask": "How do colleges count credits from several subjects or several colleges when a student transfers into liberal arts?"
+    },
+    {
+      "id": "q17",
+      "field": "getReady.whatToDo.communityCollege",
+      "required": true,
+      "ask": "How is a two-year liberal arts degree different from a four-year one, and does it cover the general courses a four-year college asks for?"
+    },
+    {
+      "id": "q18",
+      "field": "getReady.pathway.communityCollege",
+      "required": true,
+      "ask": "What should a student with a two-year liberal arts degree check before transfer, such as the major they’ll enter and which credits count toward it?"
+    },
+    {
+      "id": "q19",
+      "field": "getReady.pathway.highSchool",
+      "required": true,
+      "ask": "Which high school classes and activities help a student who likes many subjects, and which are open to everyone?"
+    },
+    {
+      "id": "q20",
+      "field": "careers.beforeFirstJob",
+      "required": true,
+      "ask": "What do official sources suggest liberal arts majors do to get a first job, such as a minor, a certificate, internships or career services?"
+    },
+    {
+      "id": "q21",
+      "field": "careers.jobs.line",
+      "required": false,
+      "ask": "Does a liberal arts or liberal studies degree lead to an elementary teaching license, and what else does a state require?"
+    },
+    {
+      "id": "q22",
+      "field": "careers.jobs.line",
+      "required": false,
+      "ask": "Do employers hire human resources specialists with a liberal arts degree, and does a certificate or internship help?"
+    },
+    {
+      "id": "q23",
+      "field": "careers.jobs.line",
+      "required": false,
+      "ask": "Which writing samples or internships help a liberal arts graduate get a first public relations job?"
+    },
+    {
+      "id": "q24",
+      "field": "careers.jobs.line",
+      "required": false,
+      "ask": "Do law schools prefer any major, and what do law school sources say about a broad degree?"
+    },
+    {
+      "id": "q25",
+      "field": "careers.whatAiChanges",
+      "required": true,
+      "ask": "Which parts of elementary school teachers’, human resources specialists’, public relations specialists’ and lawyers’ work do BLS or other official sources say AI may change, and which parts still depend on a person, such as working with children or handling a hard conversation?"
+    },
+    {
+      "id": "q26",
+      "field": "getReady.tips",
+      "required": true,
+      "ask": "How can a student try out many subjects for free before choosing a major?"
+    },
+    {
+      "id": "q27",
+      "field": "getReady.tips",
+      "required": true,
+      "ask": "What can a student do if their college doesn’t offer a liberal arts bachelor’s, such as a general studies or build-your-own major?"
+    }
+  ],
+  "flags": [
+    "Liberal arts can mean a broad major, a two-year transfer degree or a whole kind of college. Many community college students will know it only as the two-year degree. The guide should clear this up early, and questions 17 and 18 cover it.",
+    "No single job defines this major. I marked only Elementary school teacher as must-have, because it’s the most common one in the BLS data.",
+    "Several common jobs in that BLS list don’t need a bachelor’s, such as retail salesperson and administrative assistant. I left them out, but the guide shouldn’t suggest that every graduate gets a job that needs a degree.",
+    "Registered nurse is also in the BLS top ten. I left it out because it needs its own nursing degree, so it probably reflects people who went back to school. That’s my judgment.",
+    "The second most common job in the data is “Managers, all other”. I left it out because BLS uses it for managers who don’t fit any other group, so it wouldn’t tell students much.",
+    "BLS names human resources, business and communications degrees for human resources specialists, and communications, social science and business for public relations specialists. It doesn’t name liberal arts for either one.",
+    "If Richard turns down all three other jobs, the guide has fewer than two jobs and the plan has to be revised.",
+    "The official source list has no liberal arts association. The researcher should look for one."
+  ]
+}

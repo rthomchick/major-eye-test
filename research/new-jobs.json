@@ -1,0 +1,4265 @@
+[
+  {
+    "id": "family-doctor",
+    "name": "Family doctor",
+    "blsCode": "29-1215",
+    "blsName": "Family Medicine Physicians",
+    "codeSource": "downloads/occupation.xlsx, sheet “Table 1.2”, row 447; definition at https://www.onetonline.org/link/summary/29-1215.00",
+    "majors": [
+      {
+        "id": "biochemistry",
+        "need": "nice-to-have",
+        "why": "It shows the medical school path. BLS lists other physicians, not family doctors, as the most common job for people with a biology degree, biochemistry included (2024), so choosing this one is my judgment."
+      },
+      {
+        "id": "biology",
+        "need": "must-have",
+        "why": "Many biology graduates become doctors, and leaving that path out would hide how much school it takes. BLS lists other physicians, not family doctors, as the most common job for people with a biology degree (2024), so choosing this one is my judgment."
+      },
+      {
+        "id": "neuroscience",
+        "need": "nice-to-have",
+        "why": "It shows the medical school path, next to two research jobs. BLS lists other physicians, not family doctors, as the most common job for people with a biology degree (2024), so choosing this one is my judgment."
+      },
+      {
+        "id": "biomedical-sciences",
+        "need": "must-have",
+        "why": "Many students pick this major to prepare for medical school, so leaving out doctors would mislead them. BLS lists other physicians, not family doctors, as the most common job for people with a biology degree (2024), so choosing this one is my judgment."
+      }
+    ],
+    "mostlySelfEmployed": false,
+    "artOrDesign": false,
+    "unsure": "The fit. BLS lists “Physicians, all other” as the most common job for people with a biology degree, and family doctors aren’t in that group. I couldn’t find how many biology graduates become family doctors. For Neuroscience, students may expect neurologist instead.",
+    "decision": {
+      "answer": "yes",
+      "by": "Richard",
+      "date": "2026-12-31"
+    }
+  },
+  {
+    "id": "music-director-or-composer",
+    "name": "Music director or composer",
+    "blsCode": "27-2041",
+    "blsName": "Music Directors and Composers",
+    "codeSource": "downloads/occupation.xlsx, sheet “Table 1.2”, row 385; definition at https://www.bls.gov/soc/2018/major_groups.htm",
+    "majors": [
+      {
+        "id": "music-education",
+        "need": "nice-to-have",
+        "why": "BLS says this job includes leading bands and choirs, and that some people in it also teach music in schools. Choosing it is my judgment."
+      },
+      {
+        "id": "music-performance",
+        "need": "nice-to-have",
+        "why": "BLS names performing arts as a typical degree for this job, and says many people in it start as musicians or singers. Choosing it is my judgment."
+      }
+    ],
+    "mostlySelfEmployed": true,
+    "artOrDesign": false,
+    "unsure": "The fit. BLS puts composers in the same job, and few music education or music performance graduates may do that work full-time.",
+    "decision": {
+      "answer": "yes",
+      "by": "Richard",
+      "date": "2026-12-31"
+    }
+  },
+  {
+    "id": "elementary-school-teacher",
+    "name": "Elementary school teacher",
+    "blsCode": "25-2021",
+    "blsName": "Elementary School Teachers, Except Special Education",
+    "codeSource": "downloads/occupation.xlsx, sheet “Table 1.2”, row 324; “Elementary School Music Teacher” is an example at https://www.bls.gov/soc/2018/major_groups.htm",
+    "majors": [
+      {
+        "id": "music-education",
+        "need": "must-have",
+        "why": "BLS names “elementary school music teacher” as an example of this job, and it’s the most common job for people with an education degree in the BLS field-of-degree data (2024)."
+      },
+      {
+        "id": "liberal-arts",
+        "need": "must-have",
+        "why": "The most common job for people with a liberal arts degree in the BLS field-of-degree data (2024). It needs a teaching license. The guide would mislead students without it."
+      },
+      {
+        "id": "early-childhood-education",
+        "need": "nice-to-have",
+        "why": "The same license usually reaches third grade, and this is the most common job for people with an education degree in the same BLS data."
+      },
+      {
+        "id": "elementary-education",
+        "need": "must-have",
+        "why": "The job the major is named for, and the most common job for people with an education degree in the BLS field-of-degree data (2024)."
+      },
+      {
+        "id": "physical-and-health-education",
+        "need": "must-have",
+        "why": "BLS says some elementary teachers specialize in physical education, and this is the most common job for people with an education degree in the same data. Without it, students could think the major leads only to high schools."
+      }
+    ],
+    "mostlySelfEmployed": false,
+    "artOrDesign": false,
+    "unsure": "The fit for Music Education. The code is right for elementary music teachers, but its figures cover teachers of every subject. Liberal Arts uses this job too, and its graduates still need a teaching license. The same goes for gym teachers in Physical & Health Education. The fit is clear for Elementary Education and Early Childhood Education.",
+    "decision": {
+      "answer": "yes",
+      "by": "Richard",
+      "date": "2026-12-31"
+    }
+  },
+  {
+    "id": "high-school-teacher",
+    "name": "High school teacher",
+    "blsCode": "25-2031",
+    "blsName": "Secondary School Teachers, Except Special and Career/Technical Education",
+    "codeSource": "downloads/occupation.xlsx, sheet “Table 1.2”, row 328; definition at https://www.bls.gov/soc/2018/major_groups.htm",
+    "majors": [
+      {
+        "id": "music-education",
+        "need": "must-have",
+        "why": "BLS says some high school teachers specialize in music, and this is the second most common job for people with an education degree in the same data."
+      },
+      {
+        "id": "biology",
+        "need": "nice-to-have",
+        "why": "It shows a path that starts with a bachelor’s degree and uses biology every day. Choosing it is my judgment, because BLS lists elementary teachers, not high school teachers, in its top ten."
+      },
+      {
+        "id": "chemistry",
+        "need": "nice-to-have",
+        "why": "One of the ten most common jobs for people with a physical science degree in the same BLS data."
+      },
+      {
+        "id": "physics",
+        "need": "nice-to-have",
+        "why": "One of the ten most common jobs in the same BLS data, and BLS says people with a physics bachelor’s may become high school science teachers."
+      },
+      {
+        "id": "mathematics",
+        "need": "nice-to-have",
+        "why": "One of the most common jobs for people with a math degree in the BLS field-of-degree data (2024), though its figures cover teachers of every subject."
+      },
+      {
+        "id": "english-literature",
+        "need": "must-have",
+        "why": "One of the ten most common jobs for people with an English degree in the BLS field-of-degree data (2024), and BLS lists “High School English Teacher” as an example of it. The guide would mislead students without it."
+      },
+      {
+        "id": "history",
+        "need": "nice-to-have",
+        "why": "One of the ten most common jobs for people with a history degree in the same BLS data, and BLS lists “High School History Teacher” as an example of it."
+      },
+      {
+        "id": "japanese",
+        "need": "nice-to-have",
+        "why": "One of the ten most common jobs for people with a foreign language degree in the BLS field-of-degree data (2024). BLS lists a French teacher as an example, so language teachers are counted here."
+      },
+      {
+        "id": "spanish",
+        "need": "must-have",
+        "why": "One of the ten most common jobs for people with a foreign language degree in the BLS field-of-degree data (2024), and O*NET lists “Spanish Teacher” as a job title. The guide would mislead students without it."
+      },
+      {
+        "id": "studio-art",
+        "need": "nice-to-have",
+        "why": "One of the ten most common jobs for people with an arts degree in the same BLS data. Teaching art in a public school also needs a license."
+      },
+      {
+        "id": "physical-and-health-education",
+        "need": "must-have",
+        "why": "BLS names physical education as a subject some high school teachers specialize in, and it’s one of the ten most common jobs for people with a recreation and fitness degree in the BLS field-of-degree data (2024)."
+      },
+      {
+        "id": "secondary-education",
+        "need": "must-have",
+        "why": "The job the major is named for, and the second most common job for people with an education degree in the BLS field-of-degree data (2024)."
+      }
+    ],
+    "mostlySelfEmployed": false,
+    "artOrDesign": false,
+    "unsure": "The fit for Music Education. BLS says some high school teachers specialize in music, but the figures cover teachers of every subject. The same goes for Biology, Chemistry, Physics, Mathematics, English Literature, History, Japanese, Spanish and Studio Art. For Physical & Health Education, BLS names physical education on its page for this job but not health. The fit is clear for Secondary Education.",
+    "decision": {
+      "answer": "yes",
+      "by": "Richard",
+      "date": "2026-12-31"
+    }
+  },
+  {
+    "id": "middle-school-teacher",
+    "name": "Middle school teacher",
+    "blsCode": "25-2022",
+    "blsName": "Middle School Teachers, Except Special and Career/Technical Education",
+    "codeSource": "downloads/occupation.xlsx, sheet “Table 1.2”, row 325; definition at https://www.bls.gov/soc/2018/major_groups.htm",
+    "majors": [
+      {
+        "id": "music-education",
+        "need": "nice-to-have",
+        "why": "Music is also taught between elementary and high school, and BLS counts those teachers separately. Choosing it is my judgment."
+      },
+      {
+        "id": "elementary-education",
+        "need": "nice-to-have",
+        "why": "BLS says some states ask middle school teachers to have a major in elementary education."
+      },
+      {
+        "id": "physical-and-health-education",
+        "need": "nice-to-have",
+        "why": "Gym and health are also taught in middle school, and BLS counts those teachers separately. Choosing it is my judgment."
+      },
+      {
+        "id": "secondary-education",
+        "need": "nice-to-have",
+        "why": "BLS says many states ask middle school teachers to major in the subject they teach, which is how this major works. Many licenses may cover both levels. Choosing it is my judgment."
+      }
+    ],
+    "mostlySelfEmployed": false,
+    "artOrDesign": false,
+    "unsure": "Nearly the same as High school teacher and Elementary school teacher, though BLS gives each its own code. BLS doesn’t mention music for this one. The same goes for gym and health in Physical & Health Education.",
+    "decision": {
+      "answer": "yes",
+      "by": "Richard",
+      "date": "2026-12-31"
+    }
+  },
+  {
+    "id": "management-analyst",
+    "name": "Management analyst",
+    "blsCode": "13-1111",
+    "blsName": "Management Analysts",
+    "codeSource": "downloads/occupation.xlsx, sheet “Table 1.2”, row 68",
+    "majors": [
+      {
+        "id": "philosophy",
+        "need": "nice-to-have",
+        "why": "One of the most common jobs in the same BLS data that starts with a bachelor’s degree and doesn’t need a teaching license."
+      },
+      {
+        "id": "information-systems",
+        "need": "nice-to-have",
+        "why": "One of the ten most common jobs for people with a computing degree in the BLS field-of-degree data (2024), and it uses the business half of the major."
+      },
+      {
+        "id": "health-care-administration",
+        "need": "nice-to-have",
+        "why": "It shows a path into advising hospitals and other organizations on how to run better. Choosing it is my judgment."
+      },
+      {
+        "id": "business-administration",
+        "need": "nice-to-have",
+        "why": "One of the ten most common jobs for people with a business degree in the same BLS data, and it shows a path into advising other companies."
+      },
+      {
+        "id": "entrepreneurship",
+        "need": "nice-to-have",
+        "why": "One of the ten most common jobs for people with a business degree in the BLS field-of-degree data (2024), and some people in it work for themselves."
+      },
+      {
+        "id": "economics",
+        "need": "nice-to-have",
+        "why": "One of the ten most common jobs for people with a social science degree in the BLS field-of-degree data (2024), which includes economics."
+      },
+      {
+        "id": "international-relations",
+        "need": "nice-to-have",
+        "why": "One of the ten most common jobs for people with a social science degree in the same BLS data. It shows a path into advising governments and companies."
+      },
+      {
+        "id": "political-science",
+        "need": "nice-to-have",
+        "why": "One of the ten most common jobs for people with a social science degree in the same BLS data. It shows a path into helping governments and companies run better."
+      },
+      {
+        "id": "japanese",
+        "need": "nice-to-have",
+        "why": "One of the ten most common jobs for people with a foreign language degree in the same BLS data. It shows a path into business, where Japanese may be an extra skill."
+      }
+    ],
+    "mostlySelfEmployed": false,
+    "artOrDesign": false,
+    "unsure": "The fit. BLS says some related experience is typical first, so graduates of these majors may not start here. The name may also need to be plainer, such as Management consultant.",
+    "decision": {
+      "answer": "yes",
+      "by": "Richard",
+      "date": "2026-12-31"
+    }
+  },
+  {
+    "id": "paralegal",
+    "name": "Paralegal",
+    "blsCode": "23-2011",
+    "blsName": "Paralegals and Legal Assistants",
+    "codeSource": "downloads/occupation.xlsx, sheet “Table 1.2”, row 266",
+    "majors": [
+      {
+        "id": "philosophy",
+        "need": "nice-to-have",
+        "why": "It uses close reading and argument, and it lets a student try legal work before law school. Choosing it is my judgment, because it isn’t in the BLS top ten."
+      },
+      {
+        "id": "political-science",
+        "need": "nice-to-have",
+        "why": "BLS names social science as a common degree for paralegals. It lets a student try legal work before law school."
+      },
+      {
+        "id": "criminal-justice",
+        "need": "nice-to-have",
+        "why": "One of the ten most common jobs in the same BLS data, and it shows the court side of the major."
+      }
+    ],
+    "mostlySelfEmployed": false,
+    "artOrDesign": false,
+    "unsure": "The fit. BLS lists a two-year degree as the typical start, so a philosophy, political science or criminal justice degree is more than the job usually needs.",
+    "decision": {
+      "answer": "yes",
+      "by": "Richard",
+      "date": "2026-12-31"
+    }
+  },
+  {
+    "id": "health-services-manager",
+    "name": "Health services manager",
+    "blsCode": "11-9111",
+    "blsName": "Medical and Health Services Managers",
+    "codeSource": "downloads/occupation.xlsx, sheet “Table 1.2”, row 42",
+    "majors": [
+      {
+        "id": "nursing",
+        "need": "nice-to-have",
+        "why": "One of the most common jobs for people with a healthcare degree in the same BLS data, and it shows a path away from direct patient care."
+      },
+      {
+        "id": "health-care-administration",
+        "need": "must-have",
+        "why": "BLS names health administration as a typical degree for this job, and it’s one of the ten most common jobs for people with a healthcare degree in the BLS field-of-degree data (2024). The guide would mislead students without it."
+      },
+      {
+        "id": "health-sciences",
+        "need": "nice-to-have",
+        "why": "One of the ten most common jobs in the same BLS data, and it shows a path away from direct patient care."
+      },
+      {
+        "id": "public-health",
+        "need": "nice-to-have",
+        "why": "BLS names public health administration as a related degree, and it’s one of the ten most common jobs for people with a healthcare degree in the BLS field-of-degree data (2024)."
+      }
+    ],
+    "mostlySelfEmployed": false,
+    "artOrDesign": false,
+    "unsure": "The fit. BLS says some related experience is typical first, so graduates of Nursing, Health Sciences and Public Health would move into it later. Health Care Administration graduates may start in another job too, but it’s still must-have for that guide.",
+    "decision": {
+      "answer": "yes",
+      "by": "Richard",
+      "date": "2026-12-31"
+    }
+  },
+  {
+    "id": "philosophy-or-religion-professor",
+    "name": "Philosophy or religion professor",
+    "blsCode": "25-1126",
+    "blsName": "Philosophy and Religion Teachers, Postsecondary",
+    "codeSource": "downloads/occupation.xlsx, sheet “Table 1.2”, row 313",
+    "majors": [
+      {
+        "id": "philosophy",
+        "need": "nice-to-have",
+        "why": "It’s the job closest to the subject itself, and students will expect to see it. Choosing it is my judgment, because it isn’t in the BLS top ten."
+      }
+    ],
+    "mostlySelfEmployed": false,
+    "artOrDesign": false,
+    "unsure": "The fit. It usually needs a doctorate, and BLS expects few openings a year.",
+    "decision": {
+      "answer": "yes",
+      "by": "Richard",
+      "date": "2026-12-31"
+    }
+  },
+  {
+    "id": "physician",
+    "name": "Physician",
+    "blsCode": "29-1229",
+    "blsName": "Physicians, All Other",
+    "codeSource": "downloads/occupation.xlsx, sheet “Table 1.2”, row 455; examples at https://www.bls.gov/soc/2018/major_groups.htm",
+    "majors": [
+      {
+        "id": "biochemistry",
+        "need": "nice-to-have",
+        "why": "The most common job for people with a biology degree, biochemistry included, in the BLS field-of-degree data (2024). It needs medical school."
+      },
+      {
+        "id": "biology",
+        "need": "must-have",
+        "why": "The most common job for people with a biology degree in the BLS field-of-degree data (2024). Leaving it out would hide where many biology graduates go and how much school it takes."
+      },
+      {
+        "id": "neuroscience",
+        "need": "nice-to-have",
+        "why": "The most common job for people with a biology degree in the same BLS data. Neurologists are counted separately, but this covers more graduates."
+      },
+      {
+        "id": "biomedical-sciences",
+        "need": "must-have",
+        "why": "The most common job for people with a biology degree in the BLS field-of-degree data (2024). Many students pick this major to prepare for medical school, so leaving it out would mislead them."
+      }
+    ],
+    "mostlySelfEmployed": false,
+    "artOrDesign": false,
+    "unsure": "The code and the name. BLS splits physicians into many jobs, and this one leaves out family doctors, pediatricians, surgeons and others. I chose it because it’s the one BLS lists as most common for biology degrees. The name may need to say so, such as Physician in another specialty.",
+    "decision": {
+      "answer": "no",
+      "by": "Richard",
+      "date": "2026-12-31"
+    }
+  },
+  {
+    "id": "medical-laboratory-technologist",
+    "name": "Medical laboratory technologist",
+    "blsCode": "29-2010",
+    "blsName": "Clinical Laboratory Technologists and Technicians",
+    "codeSource": "downloads/occupation.xlsx, sheet “Table 1.2”, row 466; group heading at https://www.bls.gov/soc/2018/major_groups.htm",
+    "majors": [
+      {
+        "id": "microbiology",
+        "need": "nice-to-have",
+        "why": "BLS says technologists usually have a bachelor’s degree in medical technology or a related life science. Choosing it for microbiology is my judgment."
+      }
+    ],
+    "mostlySelfEmployed": false,
+    "artOrDesign": false,
+    "unsure": "The code and the fit. BLS has a separate code for technologists (29-2011) but publishes figures only for this group, which includes technicians. A microbiology degree alone may not be enough, because certification usually needs an accredited program.",
+    "decision": {
+      "answer": "yes",
+      "by": "Richard",
+      "date": "2026-12-31"
+    }
+  },
+  {
+    "id": "medical-scientist",
+    "name": "Medical scientist",
+    "blsCode": "19-1042",
+    "blsName": "Medical Scientists, Except Epidemiologists",
+    "codeSource": "downloads/occupation.xlsx, sheet “Table 1.2”, row 183; definition at https://www.bls.gov/soc/2018/major_groups.htm",
+    "majors": [
+      {
+        "id": "neuroscience",
+        "need": "must-have",
+        "why": "It’s the closest BLS job to brain research, and one of the most common jobs for people with a biology degree in the BLS field-of-degree data (2024)."
+      },
+      {
+        "id": "biomedical-sciences",
+        "need": "nice-to-have",
+        "why": "One of the ten most common jobs for people with a biology degree in the BLS field-of-degree data (2024), and it’s about research on human disease."
+      }
+    ],
+    "mostlySelfEmployed": false,
+    "artOrDesign": false,
+    "unsure": "The fit for Neuroscience. BLS defines this job as research on human disease and health, so it may leave out people who study how healthy brains work. It usually needs a doctorate.",
+    "decision": {
+      "answer": "yes",
+      "by": "Richard",
+      "date": "2026-12-31"
+    }
+  },
+  {
+    "id": "zoologist-or-wildlife-biologist",
+    "name": "Zoologist or wildlife biologist",
+    "blsCode": "19-1023",
+    "blsName": "Zoologists and Wildlife Biologists",
+    "codeSource": "downloads/occupation.xlsx, sheet “Table 1.2”, row 176; “Marine Biologist” is an example at https://www.bls.gov/soc/2018/major_groups.htm",
+    "majors": [
+      {
+        "id": "biology",
+        "need": "nice-to-have",
+        "why": "BLS says some people prepare for this job by majoring in biology, and it shows the outdoor side of the major. Choosing it is my judgment."
+      },
+      {
+        "id": "marine-biology",
+        "need": "must-have",
+        "why": "BLS gives marine biologist as an example of this job, so it’s the job students will be looking for."
+      },
+      {
+        "id": "conservation-biology",
+        "need": "must-have",
+        "why": "This job studies animals and how to protect their habitats, which is what the major is about, and BLS names natural resources and biology degrees for it. The guide would mislead students without it."
+      },
+      {
+        "id": "fisheries-and-wildlife",
+        "need": "must-have",
+        "why": "BLS says this job typically starts with a bachelor’s in wildlife biology, zoology or a related field. The guide would mislead students without it."
+      }
+    ],
+    "mostlySelfEmployed": false,
+    "artOrDesign": false,
+    "unsure": "The name. BLS counts marine biologists here, but Marine Biology students may not recognize the job from this name, and the figures cover people who study land animals too. The fit is clear for Fisheries & Wildlife and Conservation Biology.",
+    "decision": {
+      "answer": "yes",
+      "by": "Richard",
+      "date": "2026-12-31"
+    }
+  },
+  {
+    "id": "chemical-technician",
+    "name": "Chemical technician",
+    "blsCode": "19-4031",
+    "blsName": "Chemical Technicians",
+    "codeSource": "downloads/occupation.xlsx, sheet “Table 1.2”, row 219",
+    "majors": [
+      {
+        "id": "chemistry",
+        "need": "nice-to-have",
+        "why": "BLS says some employers prefer a bachelor’s degree, and that technicians with one may move up to chemist. Choosing it is my judgment."
+      }
+    ],
+    "mostlySelfEmployed": false,
+    "artOrDesign": false,
+    "unsure": "The fit. BLS lists a two-year degree as the typical start, so a chemistry degree is more than the job usually needs.",
+    "decision": {
+      "answer": "yes",
+      "by": "Richard",
+      "date": "2026-12-31"
+    }
+  },
+  {
+    "id": "web-or-game-designer",
+    "name": "Web, app or game designer",
+    "blsCode": "15-1255",
+    "blsName": "Web and Digital Interface Designers",
+    "codeSource": "downloads/occupation.xlsx, sheet “Table 1.2”, row 112; O*NET lists “Video Game Designers” as 15-1255.01 at https://www.onetonline.org/link/summary/15-1255.01",
+    "majors": [
+      {
+        "id": "game-design-and-development",
+        "need": "must-have",
+        "why": "O*NET puts video game designers under this BLS job, and a game design guide without a game designer would mislead students. Its figures also cover people who design websites and apps."
+      },
+      {
+        "id": "cognitive-science",
+        "need": "nice-to-have",
+        "why": "O*NET lists user experience jobs under this BLS job, and that work uses what the major teaches about how people see, learn and decide. Choosing it is my judgment."
+      },
+      {
+        "id": "animation",
+        "need": "nice-to-have",
+        "why": "O*NET puts video game designers under this BLS job, and games use animated characters and screens. Choosing it is my judgment."
+      },
+      {
+        "id": "graphic-design",
+        "need": "nice-to-have",
+        "why": "BLS counts website and app designers here, and many design programs teach screens as well as print. Choosing it is my judgment."
+      }
+    ],
+    "mostlySelfEmployed": false,
+    "artOrDesign": true,
+    "unsure": "The code, the name and the art-or-design answer. BLS has no job only for game designers. O*NET puts them under this one, whose figures also cover people who design websites and apps, and may mostly describe them. I said yes to art or design because the work is visual, but BLS lists it with computer jobs. Cognitive Science would use it for user experience work, where “game” in the name may not fit. Animation would use it for games, and Graphic Design for websites and apps.",
+    "decision": {
+      "answer": "yes",
+      "by": "Richard",
+      "date": "2026-12-31"
+    }
+  },
+  {
+    "id": "information-security-analyst",
+    "name": "Information security analyst",
+    "blsCode": "15-1212",
+    "blsName": "Information Security Analysts",
+    "codeSource": "downloads/occupation.xlsx, sheet “Table 1.2”, row 97",
+    "majors": [
+      {
+        "id": "computer-science",
+        "need": "nice-to-have",
+        "why": "One of the ten most common jobs for people with a computing degree in the BLS field-of-degree data (2024). BLS says some related experience is typical first."
+      },
+      {
+        "id": "cybersecurity",
+        "need": "must-have",
+        "why": "It’s the job the degree is named for, and one of the ten most common jobs for people with a computing degree in the BLS field-of-degree data (2024). The guide would mislead students without it."
+      },
+      {
+        "id": "information-technology",
+        "need": "nice-to-have",
+        "why": "One of the ten most common jobs for people with a computing degree in the BLS field-of-degree data (2024), and BLS says many people in it first worked in an IT department."
+      }
+    ],
+    "mostlySelfEmployed": false,
+    "artOrDesign": false,
+    "unsure": "The fit as a first job. BLS says some related experience is typical first, so graduates may start in another IT job. It’s still must-have for Cybersecurity.",
+    "decision": {
+      "answer": "yes",
+      "by": "Richard",
+      "date": "2026-12-31"
+    }
+  },
+  {
+    "id": "computer-support-specialist",
+    "name": "Computer support specialist",
+    "blsCode": "15-1232",
+    "blsName": "Computer User Support Specialists",
+    "codeSource": "downloads/occupation.xlsx, sheet “Table 1.2”, row 101; group and examples at https://www.bls.gov/soc/2018/major_groups.htm",
+    "majors": [
+      {
+        "id": "cybersecurity",
+        "need": "nice-to-have",
+        "why": "One of the ten most common jobs for people with a computing degree in the BLS field-of-degree data (2024), and a place to start, because BLS says security analysts usually need some related experience."
+      },
+      {
+        "id": "information-technology",
+        "need": "must-have",
+        "why": "One of the ten most common jobs for people with a computing degree in the BLS field-of-degree data (2024). The guide would mislead students if it hid that many start here, and that the job often doesn’t ask for a bachelor’s."
+      }
+    ],
+    "mostlySelfEmployed": false,
+    "artOrDesign": false,
+    "unsure": "The code and the fit. BLS splits computer support into helping users (this code) and network support (15-1231), and this name could mean either. BLS lists some college, without a degree, as the typical start, so a bachelor’s is more than the job usually needs.",
+    "decision": {
+      "answer": "yes",
+      "by": "Richard",
+      "date": "2026-12-31"
+    }
+  },
+  {
+    "id": "it-manager",
+    "name": "IT manager",
+    "blsCode": "11-3021",
+    "blsName": "Computer and Information Systems Managers",
+    "codeSource": "downloads/occupation.xlsx, sheet “Table 1.2”, row 20; definition at https://www.bls.gov/soc/2018/major_groups.htm",
+    "majors": [
+      {
+        "id": "information-systems",
+        "need": "nice-to-have",
+        "why": "One of the most common jobs for people with a computing degree in the BLS field-of-degree data (2024). BLS lists five or more years of experience first, so it’s a later step."
+      }
+    ],
+    "mostlySelfEmployed": false,
+    "artOrDesign": false,
+    "unsure": "The fit. BLS lists five or more years of related experience first, so graduates would move into it later.",
+    "decision": {
+      "answer": "yes",
+      "by": "Richard",
+      "date": "2026-12-31"
+    }
+  },
+  {
+    "id": "operations-research-analyst",
+    "name": "Operations research analyst",
+    "blsCode": "15-2031",
+    "blsName": "Operations Research Analysts",
+    "codeSource": "downloads/occupation.xlsx, sheet “Table 1.2”, row 117",
+    "majors": [
+      {
+        "id": "data-science",
+        "need": "nice-to-have",
+        "why": "It uses the same mix of data, math and code to help organizations decide what to do, and it usually starts with a bachelor’s. Choosing it is my judgment."
+      },
+      {
+        "id": "statistics",
+        "need": "nice-to-have",
+        "why": "It uses statistics to help organizations decide what to do, and it usually starts with a bachelor’s. Choosing it is my judgment."
+      },
+      {
+        "id": "industrial-and-systems-engineering",
+        "need": "nice-to-have",
+        "why": "BLS names engineering among the related degrees for this job, and it uses the math and data side of the major. Choosing it is my judgment."
+      }
+    ],
+    "mostlySelfEmployed": false,
+    "artOrDesign": false,
+    "unsure": "The name. Students may not know what operations research is, but I didn’t find a plainer name that BLS uses.",
+    "decision": {
+      "answer": "yes",
+      "by": "Richard",
+      "date": "2026-12-31"
+    }
+  },
+  {
+    "id": "engineering-manager",
+    "name": "Engineering manager",
+    "blsCode": "11-9041",
+    "blsName": "Architectural and Engineering Managers",
+    "codeSource": "downloads/occupation.xlsx, sheet “Table 1.2”, row 36; definition at https://www.bls.gov/soc/2018/major_groups.htm",
+    "majors": [
+      {
+        "id": "civil-engineering",
+        "need": "nice-to-have",
+        "why": "One of the ten most common jobs for people with an engineering degree in the BLS field-of-degree data (2024). BLS lists five or more years of experience first, so it’s a later step."
+      },
+      {
+        "id": "mechanical-engineering",
+        "need": "nice-to-have",
+        "why": "One of the ten most common jobs for people with an engineering degree in the BLS field-of-degree data (2024). BLS lists five or more years of experience first, so it’s a later step."
+      }
+    ],
+    "mostlySelfEmployed": false,
+    "artOrDesign": false,
+    "unsure": "The name and the fit. BLS puts managers of architects in the same job, and this name leaves them out. BLS lists five or more years of related experience first, so graduates would move into it later.",
+    "decision": {
+      "answer": "yes",
+      "by": "Richard",
+      "date": "2026-12-31"
+    }
+  },
+  {
+    "id": "industrial-production-manager",
+    "name": "Industrial production manager",
+    "blsCode": "11-3051",
+    "blsName": "Industrial Production Managers",
+    "codeSource": "downloads/occupation.xlsx, sheet “Table 1.2”, row 22; definition at https://www.bls.gov/soc/2018/major_groups.htm",
+    "majors": [
+      {
+        "id": "industrial-and-systems-engineering",
+        "need": "nice-to-have",
+        "why": "BLS names engineering as a common degree for this job. It lists five or more years of experience first, so it’s a later step."
+      }
+    ],
+    "mostlySelfEmployed": false,
+    "artOrDesign": false,
+    "unsure": "The name and the fit. Students may not know this name, and “Factory manager” may be plainer. BLS lists five or more years of related experience first, so graduates would move into it later.",
+    "decision": {
+      "answer": "yes",
+      "by": "Richard",
+      "date": "2026-12-31"
+    }
+  },
+  {
+    "id": "logistician",
+    "name": "Logistician",
+    "blsCode": "13-1081",
+    "blsName": "Logisticians",
+    "codeSource": "downloads/occupation.xlsx, sheet “Table 1.2”, row 66; definition at https://www.bls.gov/soc/2018/major_groups.htm",
+    "majors": [
+      {
+        "id": "industrial-and-systems-engineering",
+        "need": "nice-to-have",
+        "why": "BLS lists industrial engineer as similar to this job, and both work on moving goods with less waste. Choosing it is my judgment, because BLS doesn’t name engineering among the degrees for it."
+      },
+      {
+        "id": "supply-chain-management",
+        "need": "must-have",
+        "why": "BLS names logistics and supply chain management as typical degrees for this job and lists no experience as typical first. The guide would mislead students without it."
+      }
+    ],
+    "mostlySelfEmployed": false,
+    "artOrDesign": false,
+    "unsure": "The name, and the fit for Industrial & Systems Engineering. Students may not know this name. BLS names logistics, supply chain and business degrees for it, not engineering.",
+    "decision": {
+      "answer": "yes",
+      "by": "Richard",
+      "date": "2026-12-31"
+    }
+  },
+  {
+    "id": "medical-records-specialist",
+    "name": "Medical records specialist",
+    "blsCode": "29-2072",
+    "blsName": "Medical Records Specialists",
+    "codeSource": "downloads/occupation.xlsx, sheet “Table 1.2”, row 485",
+    "majors": [
+      {
+        "id": "health-care-administration",
+        "need": "nice-to-have",
+        "why": "BLS says some health services managers start out in medical records, so it shows an early step. Choosing it is my judgment."
+      }
+    ],
+    "mostlySelfEmployed": false,
+    "artOrDesign": false,
+    "unsure": "The fit. BLS lists a certificate after high school as the typical start, so a health care administration degree is more than the job usually needs.",
+    "decision": {
+      "answer": "yes",
+      "by": "Richard",
+      "date": "2026-12-31"
+    }
+  },
+  {
+    "id": "fitness-trainer",
+    "name": "Fitness trainer or instructor",
+    "blsCode": "39-9031",
+    "blsName": "Exercise Trainers and Group Fitness Instructors",
+    "codeSource": "downloads/occupation.xlsx, sheet “Table 1.2”, row 641",
+    "majors": [
+      {
+        "id": "kinesiology-and-exercise-science",
+        "need": "nice-to-have",
+        "why": "One of the ten most common jobs in the same BLS data. BLS says employers may prefer a degree in exercise science or kinesiology."
+      }
+    ],
+    "mostlySelfEmployed": false,
+    "artOrDesign": false,
+    "unsure": "The fit. BLS lists a high school diploma as the typical start, so a kinesiology degree is more than the job usually needs, though BLS says employers may prefer one.",
+    "decision": {
+      "answer": "yes",
+      "by": "Richard",
+      "date": "2026-12-31"
+    }
+  },
+  {
+    "id": "food-scientist",
+    "name": "Food scientist",
+    "blsCode": "19-1012",
+    "blsName": "Food Scientists and Technologists",
+    "codeSource": "downloads/occupation.xlsx, sheet “Table 1.2”, row 171",
+    "majors": [
+      {
+        "id": "nutrition-and-dietetics",
+        "need": "nice-to-have",
+        "why": "It shows the food industry side of the major, and it usually starts with a bachelor’s degree. Choosing it is my judgment."
+      },
+      {
+        "id": "food-science",
+        "need": "must-have",
+        "why": "BLS names food science as a typical degree for this job, and it’s the job the major is named for. The guide would mislead students without it."
+      }
+    ],
+    "mostlySelfEmployed": false,
+    "artOrDesign": false,
+    "unsure": "The fit for Nutrition & Dietetics. BLS says people prepare with food chemistry, food microbiology and food engineering classes, which a nutrition degree may not cover in full. The fit is clear for Food Science.",
+    "decision": {
+      "answer": "yes",
+      "by": "Richard",
+      "date": "2026-12-31"
+    }
+  },
+  {
+    "id": "community-health-worker",
+    "name": "Community health worker",
+    "blsCode": "21-1094",
+    "blsName": "Community Health Workers",
+    "codeSource": "downloads/occupation.xlsx, sheet “Table 1.2”, row 250",
+    "majors": [
+      {
+        "id": "public-health",
+        "need": "nice-to-have",
+        "why": "It shows the face-to-face side of public health, and BLS says it can lead to health education work. Choosing it is my judgment."
+      },
+      {
+        "id": "spanish",
+        "need": "nice-to-have",
+        "why": "BLS says speaking another language helps in this job, and that some of these workers serve Spanish-speaking communities. Choosing it is my judgment."
+      },
+      {
+        "id": "human-services",
+        "need": "nice-to-have",
+        "why": "It’s the same kind of work, connecting people with help, in a health setting. Choosing it is my judgment."
+      }
+    ],
+    "mostlySelfEmployed": false,
+    "artOrDesign": false,
+    "unsure": "The fit. BLS lists a high school diploma as the typical start, so a public health, Spanish or human services degree is more than the job usually needs.",
+    "decision": {
+      "answer": "yes",
+      "by": "Richard",
+      "date": "2026-12-31"
+    }
+  },
+  {
+    "id": "general-or-operations-manager",
+    "name": "General or operations manager",
+    "blsCode": "11-1021",
+    "blsName": "General and Operations Managers",
+    "codeSource": "downloads/occupation.xlsx, sheet “Table 1.2”, row 7; definition at https://www.bls.gov/soc/2018/major_groups.htm",
+    "majors": [
+      {
+        "id": "business-administration",
+        "need": "must-have",
+        "why": "It’s the BLS job closest to what the major teaches, which is how the parts of a company run together, and it’s one of the ten most common jobs for people with a business degree in the BLS field-of-degree data (2024)."
+      },
+      {
+        "id": "entrepreneurship",
+        "need": "must-have",
+        "why": "BLS has no job only for business owners. This is the closest one to running a whole business from day to day. Choosing it is my judgment."
+      }
+    ],
+    "mostlySelfEmployed": false,
+    "artOrDesign": false,
+    "unsure": "The fit. BLS lists five or more years of related experience first, so graduates would move into it later. For Entrepreneurship, BLS has no job only for business owners, and very few people in this one work for themselves.",
+    "decision": {
+      "answer": "yes",
+      "by": "Richard",
+      "date": "2026-12-31"
+    }
+  },
+  {
+    "id": "entertainment-or-recreation-manager",
+    "name": "Entertainment or recreation manager",
+    "blsCode": "11-9072",
+    "blsName": "Entertainment and Recreation Managers, Except Gambling",
+    "codeSource": "downloads/occupation.xlsx, sheet “Table 1.2”, row 40; definition at https://www.bls.gov/soc/2018/major_groups.htm",
+    "majors": [
+      {
+        "id": "sport-management",
+        "need": "must-have",
+        "why": "It’s the closest BLS job to running a sports or fitness center, and BLS says fitness and recreational sports centers are among its largest employers. Choosing it is my judgment."
+      }
+    ],
+    "mostlySelfEmployed": false,
+    "artOrDesign": false,
+    "unsure": "The code and the fit. No BLS job is only for people who run teams or stadiums. This one also covers parks, cruise ships and amusement parks, and BLS puts stadium managers under Facilities managers (11-3013).",
+    "decision": {
+      "answer": "yes",
+      "by": "Richard",
+      "date": "2026-12-31"
+    }
+  },
+  {
+    "id": "hotel-or-lodging-manager",
+    "name": "Hotel or lodging manager",
+    "blsCode": "11-9081",
+    "blsName": "Lodging Managers",
+    "codeSource": "downloads/occupation.xlsx, sheet “Table 1.2”, row 41; definition at https://www.bls.gov/soc/2018/major_groups.htm",
+    "majors": [
+      {
+        "id": "hospitality-and-tourism-management",
+        "need": "must-have",
+        "why": "BLS names hospitality and hotel management as typical degrees for this job. The guide would mislead students without it."
+      }
+    ],
+    "mostlySelfEmployed": true,
+    "artOrDesign": false,
+    "unsure": "The name and the fit. BLS says “Lodging managers”, and I added “Hotel” because students know it better. BLS lists a high school diploma as the typical start, so a degree is more than the job usually needs.",
+    "decision": {
+      "answer": "yes",
+      "by": "Richard",
+      "date": "2026-12-31"
+    }
+  },
+  {
+    "id": "restaurant-or-food-service-manager",
+    "name": "Restaurant or food service manager",
+    "blsCode": "11-9051",
+    "blsName": "Food Service Managers",
+    "codeSource": "downloads/occupation.xlsx, sheet “Table 1.2”, row 37; definition at https://www.bls.gov/soc/2018/major_groups.htm",
+    "majors": [
+      {
+        "id": "hospitality-and-tourism-management",
+        "need": "must-have",
+        "why": "BLS names restaurant and hospitality management as a typical degree for this job, and it has far more jobs than hotel management does."
+      }
+    ],
+    "mostlySelfEmployed": true,
+    "artOrDesign": false,
+    "unsure": "The name and the fit. BLS says “Food service managers”, and I added “Restaurant” because students know it better. BLS lists a high school diploma as the typical start, so a degree is more than the job usually needs.",
+    "decision": {
+      "answer": "yes",
+      "by": "Richard",
+      "date": "2026-12-31"
+    }
+  },
+  {
+    "id": "market-research-analyst-or-marketing-specialist",
+    "name": "Market research analyst or marketing specialist",
+    "blsCode": "13-1161",
+    "blsName": "Market Research Analysts and Marketing Specialists",
+    "codeSource": "downloads/occupation.xlsx, sheet “Table 1.2”, row 73; definition at https://www.bls.gov/soc/2018/major_groups.htm",
+    "majors": [
+      {
+        "id": "entrepreneurship",
+        "need": "nice-to-have",
+        "why": "It uses what the major teaches about testing an idea with customers, and BLS lists no experience as typical first. Choosing it is my judgment."
+      },
+      {
+        "id": "marketing",
+        "need": "must-have",
+        "why": "BLS counts both market researchers and marketing specialists in this job, names marketing courses as important for it, and lists no experience as typical first. The guide would mislead students without it."
+      },
+      {
+        "id": "anthropology",
+        "need": "nice-to-have",
+        "why": "BLS names social science as a typical degree for this job, and it uses interviews and watching how people behave. Choosing it is my judgment."
+      },
+      {
+        "id": "economics",
+        "need": "nice-to-have",
+        "why": "BLS names social science as a typical degree for this job and lists no experience as typical first. Choosing it is my judgment."
+      },
+      {
+        "id": "sociology",
+        "need": "nice-to-have",
+        "why": "BLS names social science as a typical degree for this job, and it uses surveys and statistics. Choosing it is my judgment."
+      },
+      {
+        "id": "communication-studies",
+        "need": "nice-to-have",
+        "why": "One of the ten most common jobs for people with a communications degree in the same BLS data. BLS lists no experience as typical first."
+      }
+    ],
+    "mostlySelfEmployed": false,
+    "artOrDesign": false,
+    "unsure": "The name. It’s long, but either half alone would leave out many of the people BLS counts. “Marketing specialist” would be shorter.",
+    "decision": {
+      "answer": "yes",
+      "by": "Richard",
+      "date": "2026-12-31"
+    }
+  },
+  {
+    "id": "chief-executive",
+    "name": "Chief executive",
+    "blsCode": "11-1011",
+    "blsName": "Chief Executives",
+    "codeSource": "downloads/occupation.xlsx, sheet “Table 1.2”, row 6; definition at https://www.bls.gov/soc/2018/major_groups.htm",
+    "majors": [
+      {
+        "id": "entrepreneurship",
+        "need": "nice-to-have",
+        "why": "The fourth most common job for people with a business degree in the same BLS data, and more than one in five people in it work for themselves. It’s a later step."
+      }
+    ],
+    "mostlySelfEmployed": true,
+    "artOrDesign": false,
+    "unsure": "The fit. I chose it because many people in it work for themselves, but BLS describes people who run organizations, including governors and school superintendents, not new business owners. Its high pay could mislead students. BLS lists five or more years of related experience first, so graduates would move into it later.",
+    "decision": {
+      "answer": "no",
+      "by": "Richard",
+      "date": "2026-12-31"
+    }
+  },
+  {
+    "id": "financial-manager",
+    "name": "Financial manager",
+    "blsCode": "11-3031",
+    "blsName": "Financial Managers",
+    "codeSource": "downloads/occupation.xlsx, sheet “Table 1.2”, row 21",
+    "majors": [
+      {
+        "id": "accounting",
+        "need": "nice-to-have",
+        "why": "The third most common job for people with a business degree in the same BLS data. BLS names accountant as a common step before it, so it’s a later move."
+      },
+      {
+        "id": "finance",
+        "need": "nice-to-have",
+        "why": "The third most common job for people with a business degree in the BLS field-of-degree data (2024). BLS lists five or more years of experience first, so it’s a later step."
+      }
+    ],
+    "mostlySelfEmployed": false,
+    "artOrDesign": false,
+    "unsure": "The fit. BLS lists five or more years of related experience first, so graduates would move into it later.",
+    "decision": {
+      "answer": "yes",
+      "by": "Richard",
+      "date": "2026-12-31"
+    }
+  },
+  {
+    "id": "marketing-manager",
+    "name": "Marketing manager",
+    "blsCode": "11-2021",
+    "blsName": "Marketing Managers",
+    "codeSource": "downloads/occupation.xlsx, sheet “Table 1.2”, row 11",
+    "majors": [
+      {
+        "id": "marketing",
+        "need": "nice-to-have",
+        "why": "BLS names marketing as a typical degree for this job, and students often have it in mind. BLS lists five or more years of experience first, so it’s a later step."
+      },
+      {
+        "id": "communication-studies",
+        "need": "nice-to-have",
+        "why": "The second most common job for people with a communications degree in the same BLS data. BLS lists five or more years of experience first, so it’s a later step."
+      }
+    ],
+    "mostlySelfEmployed": false,
+    "artOrDesign": false,
+    "unsure": "The fit. BLS lists five or more years of related experience first, so graduates would move into it later.",
+    "decision": {
+      "answer": "yes",
+      "by": "Richard",
+      "date": "2026-12-31"
+    }
+  },
+  {
+    "id": "sales-manager",
+    "name": "Sales manager",
+    "blsCode": "11-2022",
+    "blsName": "Sales Managers",
+    "codeSource": "downloads/occupation.xlsx, sheet “Table 1.2”, row 12",
+    "majors": [
+      {
+        "id": "marketing",
+        "need": "nice-to-have",
+        "why": "BLS says people usually study business, including marketing courses, for this job. It shows the sales side of the major. Choosing it is my judgment."
+      }
+    ],
+    "mostlySelfEmployed": false,
+    "artOrDesign": false,
+    "unsure": "The fit. BLS says some related experience is typical first, so graduates would usually start in another sales job.",
+    "decision": {
+      "answer": "yes",
+      "by": "Richard",
+      "date": "2026-12-31"
+    }
+  },
+  {
+    "id": "human-resources-manager",
+    "name": "Human resources manager",
+    "blsCode": "11-3121",
+    "blsName": "Human Resources Managers",
+    "codeSource": "downloads/occupation.xlsx, sheet “Table 1.2”, row 26",
+    "majors": [
+      {
+        "id": "human-resource-management",
+        "need": "nice-to-have",
+        "why": "BLS names human resources as a typical degree for this job and says managers often start as specialists. It’s a later step."
+      }
+    ],
+    "mostlySelfEmployed": false,
+    "artOrDesign": false,
+    "unsure": "The fit. BLS lists five or more years of related experience first, so graduates would move into it later.",
+    "decision": {
+      "answer": "yes",
+      "by": "Richard",
+      "date": "2026-12-31"
+    }
+  },
+  {
+    "id": "transportation-or-warehouse-manager",
+    "name": "Transportation or warehouse manager",
+    "blsCode": "11-3071",
+    "blsName": "Transportation, Storage, and Distribution Managers",
+    "codeSource": "downloads/occupation.xlsx, sheet “Table 1.2”, row 24; definition at https://www.bls.gov/soc/2018/major_groups.htm",
+    "majors": [
+      {
+        "id": "supply-chain-management",
+        "need": "nice-to-have",
+        "why": "BLS says some people prepare for this job in supply chain management and logistics programs. It lists five or more years of experience first, so it’s a later step."
+      }
+    ],
+    "mostlySelfEmployed": false,
+    "artOrDesign": false,
+    "unsure": "The name and the fit. I shortened the BLS name, and “Warehouse manager” is one of its examples. BLS lists a high school diploma as the typical start, along with five or more years of related experience.",
+    "decision": {
+      "answer": "yes",
+      "by": "Richard",
+      "date": "2026-12-31"
+    }
+  },
+  {
+    "id": "buyer-or-purchasing-agent",
+    "name": "Buyer or purchasing agent",
+    "blsCode": "13-1020",
+    "blsName": "Buyers and Purchasing Agents",
+    "codeSource": "downloads/occupation.xlsx, sheet “Table 1.2”, row 55; definition at https://www.bls.gov/soc/2018/major_groups.htm",
+    "majors": [
+      {
+        "id": "supply-chain-management",
+        "need": "nice-to-have",
+        "why": "BLS names supply management and business among the typical degrees for this job, and it shows the buying side of the major. Choosing it is my judgment."
+      },
+      {
+        "id": "fashion-design",
+        "need": "nice-to-have",
+        "why": "This BLS group includes people who choose what stores sell, which uses what students learn about clothes, fabric and customers. Choosing it is my judgment."
+      },
+      {
+        "id": "agricultural-economics-and-agribusiness",
+        "need": "nice-to-have",
+        "why": "BLS says people who want to buy farm products may benefit from a background in agriculture, and it shows the trading side of the major. Choosing it is my judgment."
+      }
+    ],
+    "mostlySelfEmployed": false,
+    "artOrDesign": false,
+    "unsure": "The code. BLS splits this into buyers for farms, for stores and for everyone else, but publishes figures only for the whole group. The page would show no pay range and no employers. The fit for Fashion Design is also unsure, because the figures cover every kind of buyer, not only fashion. For Agricultural Economics & Agribusiness, BLS says a background in agriculture helps buyers of farm products, but the figures cover every kind of buyer.",
+    "decision": {
+      "answer": "yes",
+      "by": "Richard",
+      "date": "2026-12-31"
+    }
+  },
+  {
+    "id": "retail-supervisor",
+    "name": "Retail supervisor",
+    "blsCode": "41-1011",
+    "blsName": "First-Line Supervisors of Retail Sales Workers",
+    "codeSource": "downloads/occupation.xlsx, sheet “Table 1.2”, row 647",
+    "majors": [
+      {
+        "id": "business-administration",
+        "need": "nice-to-have",
+        "why": "One of the ten most common jobs for people with a business degree in the same BLS data. It shows that many graduates start in stores, not only in offices."
+      },
+      {
+        "id": "fashion-design",
+        "need": "nice-to-have",
+        "why": "One of the ten most common jobs for people with an arts degree in the BLS field-of-degree data for fine and performing arts (2024). That data doesn’t show fashion alone, so choosing it is my judgment."
+      }
+    ],
+    "mostlySelfEmployed": true,
+    "artOrDesign": false,
+    "unsure": "The name and the fit. I shortened the BLS name. BLS lists a high school diploma as the typical start, so a business degree is more than the job usually needs, and it expects the number of jobs to shrink.",
+    "decision": {
+      "answer": "yes",
+      "by": "Richard",
+      "date": "2026-12-31"
+    }
+  },
+  {
+    "id": "loan-officer",
+    "name": "Loan officer",
+    "blsCode": "13-2072",
+    "blsName": "Loan Officers",
+    "codeSource": "downloads/occupation.xlsx, sheet “Table 1.2”, row 88",
+    "majors": [
+      {
+        "id": "finance",
+        "need": "nice-to-have",
+        "why": "BLS names finance as a typical degree for this job, and it shows a path into local banks and credit unions. Choosing it is my judgment."
+      },
+      {
+        "id": "agricultural-economics-and-agribusiness",
+        "need": "nice-to-have",
+        "why": "Farms borrow money, and this job decides who gets loans. Choosing it is my judgment, because BLS names business and finance degrees for it, not agriculture."
+      }
+    ],
+    "mostlySelfEmployed": false,
+    "artOrDesign": false,
+    "unsure": "The fit as a first job. BLS says some related experience is typical first, such as working in a bank. For Agricultural Economics & Agribusiness, BLS names business and finance degrees, not agriculture.",
+    "decision": {
+      "answer": "yes",
+      "by": "Richard",
+      "date": "2026-12-31"
+    }
+  },
+  {
+    "id": "training-and-development-specialist",
+    "name": "Training and development specialist",
+    "blsCode": "13-1151",
+    "blsName": "Training and Development Specialists",
+    "codeSource": "downloads/occupation.xlsx, sheet “Table 1.2”, row 72",
+    "majors": [
+      {
+        "id": "human-resource-management",
+        "need": "nice-to-have",
+        "why": "BLS names human resources among the typical fields of study, and it shows the teaching side of the major. Choosing it is my judgment."
+      }
+    ],
+    "mostlySelfEmployed": false,
+    "artOrDesign": false,
+    "unsure": "The fit as a first job. BLS says some related experience is typical first, so graduates may start in another human resources job.",
+    "decision": {
+      "answer": "yes",
+      "by": "Richard",
+      "date": "2026-12-31"
+    }
+  },
+  {
+    "id": "pay-or-benefits-specialist",
+    "name": "Pay or benefits specialist",
+    "blsCode": "13-1141",
+    "blsName": "Compensation, Benefits, and Job Analysis Specialists",
+    "codeSource": "downloads/occupation.xlsx, sheet “Table 1.2”, row 71",
+    "majors": [
+      {
+        "id": "human-resource-management",
+        "need": "nice-to-have",
+        "why": "BLS says employers want human resources experience for this job, and it shows the side of the major that works with numbers. Choosing it is my judgment."
+      }
+    ],
+    "mostlySelfEmployed": false,
+    "artOrDesign": false,
+    "unsure": "The name and the fit. I used “Pay” because students may not know “Compensation”, and left out job analysis. BLS says some related experience is typical first.",
+    "decision": {
+      "answer": "yes",
+      "by": "Richard",
+      "date": "2026-12-31"
+    }
+  },
+  {
+    "id": "agent-for-athletes-or-artists",
+    "name": "Agent for athletes or artists",
+    "blsCode": "13-1011",
+    "blsName": "Agents and Business Managers of Artists, Performers, and Athletes",
+    "codeSource": "downloads/occupation.xlsx, sheet “Table 1.2”, row 54; definition at https://www.bls.gov/soc/2018/major_groups.htm",
+    "majors": [
+      {
+        "id": "sport-management",
+        "need": "nice-to-have",
+        "why": "Students often connect this job with the major. BLS counts few of these jobs and says some experience is typical first. Choosing it is my judgment."
+      }
+    ],
+    "mostlySelfEmployed": true,
+    "artOrDesign": false,
+    "unsure": "The name and the fit. I shortened the BLS name. Its figures also cover agents for actors, musicians and writers, BLS counts few of these jobs, and some related experience is typical first.",
+    "decision": {
+      "answer": "yes",
+      "by": "Richard",
+      "date": "2026-12-31"
+    }
+  },
+  {
+    "id": "tax-examiner-or-revenue-agent",
+    "name": "Tax examiner or revenue agent",
+    "blsCode": "13-2081",
+    "blsName": "Tax Examiners and Collectors, and Revenue Agents",
+    "codeSource": "downloads/occupation.xlsx, sheet “Table 1.2”, row 90; definition at https://www.bls.gov/soc/2018/major_groups.htm",
+    "majors": [
+      {
+        "id": "accounting",
+        "need": "nice-to-have",
+        "why": "BLS names accounting as a typical degree for this job, and it shows a path into government work. Choosing it is my judgment."
+      }
+    ],
+    "mostlySelfEmployed": false,
+    "artOrDesign": false,
+    "unsure": "The name. I shortened the BLS name, which also includes tax collectors.",
+    "decision": {
+      "answer": "yes",
+      "by": "Richard",
+      "date": "2026-12-31"
+    }
+  },
+  {
+    "id": "sociologist",
+    "name": "Sociologist",
+    "blsCode": "19-3041",
+    "blsName": "Sociologists",
+    "codeSource": "downloads/occupation.xlsx, sheet “Table 1.2”, row 206; “Criminologist” is an example of this job at https://www.bls.gov/soc/2018/major_groups.htm",
+    "majors": [
+      {
+        "id": "criminology",
+        "need": "nice-to-have",
+        "why": "BLS counts criminologists in this job, so it’s the closest match to the major’s name. It usually needs a master’s."
+      },
+      {
+        "id": "sociology",
+        "need": "must-have",
+        "why": "It’s the job the major is named for, and BLS lists a master’s as the typical start. The guide would mislead students without it."
+      }
+    ],
+    "mostlySelfEmployed": false,
+    "artOrDesign": false,
+    "unsure": "The fit. BLS counts very few of these jobs and lists a master’s as the typical start, so most sociology and criminology graduates won’t work in it. BLS counts criminologists here, so the Criminology guide would show this name too.",
+    "decision": {
+      "answer": "yes",
+      "by": "Richard",
+      "date": "2026-12-31"
+    }
+  },
+  {
+    "id": "political-scientist",
+    "name": "Political scientist",
+    "blsCode": "19-3094",
+    "blsName": "Political Scientists",
+    "codeSource": "downloads/occupation.xlsx, sheet “Table 1.2”, row 212; https://www.bls.gov/ooh/life-physical-and-social-science/political-scientists.htm",
+    "majors": [
+      {
+        "id": "international-relations",
+        "need": "must-have",
+        "why": "BLS says international relations is one of the main areas political scientists specialize in, so it’s the BLS job closest to the major. The guide would mislead students without it."
+      },
+      {
+        "id": "political-science",
+        "need": "nice-to-have",
+        "why": "It’s the job the major is named for, and students will expect to see it. BLS lists a master’s as the typical start and counts few of these jobs."
+      }
+    ],
+    "mostlySelfEmployed": false,
+    "artOrDesign": false,
+    "unsure": "The fit. BLS counts few of these jobs, expects the number to shrink, and lists a master’s as the typical start. I chose it for International Relations because BLS has no job named for that major.",
+    "decision": {
+      "answer": "yes",
+      "by": "Richard",
+      "date": "2026-12-31"
+    }
+  },
+  {
+    "id": "clinical-or-counseling-psychologist",
+    "name": "Clinical or counseling psychologist",
+    "blsCode": "19-3033",
+    "blsName": "Clinical and Counseling Psychologists",
+    "codeSource": "downloads/occupation.xlsx, sheet “Table 1.2”, row 203; https://www.bls.gov/ooh/life-physical-and-social-science/psychologists.htm",
+    "majors": [
+      {
+        "id": "psychology",
+        "need": "must-have",
+        "why": "It’s the job students picture when they choose this major, and BLS says it typically needs a doctorate. Leaving it out would hide how much school it takes."
+      }
+    ],
+    "mostlySelfEmployed": false,
+    "artOrDesign": false,
+    "unsure": "The code. BLS splits psychologists into four jobs, and this one leaves out school psychologists, workplace psychologists and others. I chose it because it’s the largest and the one I think students picture. It usually needs a doctorate.",
+    "decision": {
+      "answer": "yes",
+      "by": "Richard",
+      "date": "2026-12-31"
+    }
+  },
+  {
+    "id": "mental-health-or-substance-abuse-counselor",
+    "name": "Mental health or substance abuse counselor",
+    "blsCode": "21-1018",
+    "blsName": "Substance Abuse, Behavioral Disorder, and Mental Health Counselors",
+    "codeSource": "downloads/occupation.xlsx, sheet “Table 1.2”, row 239; https://www.bls.gov/ooh/community-and-social-service/substance-abuse-behavioral-disorder-and-mental-health-counselors.htm",
+    "majors": [
+      {
+        "id": "psychology",
+        "need": "must-have",
+        "why": "One of the ten most common jobs for people with a psychology degree in the BLS field-of-degree data (2024), and much bigger than psychologist. The guide would mislead students without it."
+      },
+      {
+        "id": "human-services",
+        "need": "nice-to-have",
+        "why": "One of the ten most common jobs in the same BLS data. It often needs a master’s, though BLS says some substance abuse counseling jobs take less."
+      }
+    ],
+    "mostlySelfEmployed": false,
+    "artOrDesign": false,
+    "unsure": "The name and the code. I shortened the BLS name. BLS publishes figures only for the whole group, so the page would show no pay range and no employers. BLS lists a master’s as the typical start, but says some substance abuse counseling jobs take a bachelor’s or less. That makes the fit for Human Services unsure too.",
+    "decision": {
+      "answer": "yes",
+      "by": "Richard",
+      "date": "2026-12-31"
+    }
+  },
+  {
+    "id": "school-or-career-counselor",
+    "name": "School or career counselor",
+    "blsCode": "21-1012",
+    "blsName": "Educational, Guidance, and Career Counselors and Advisors",
+    "codeSource": "downloads/occupation.xlsx, sheet “Table 1.2”, row 236; https://www.bls.gov/ooh/community-and-social-service/school-and-career-counselors.htm",
+    "majors": [
+      {
+        "id": "psychology",
+        "need": "nice-to-have",
+        "why": "One of the ten most common jobs for people with a psychology degree in the same BLS data. School counselors usually need a master’s."
+      },
+      {
+        "id": "secondary-education",
+        "need": "nice-to-have",
+        "why": "One of the ten most common jobs in the same BLS data. School counselors usually need a master’s."
+      }
+    ],
+    "mostlySelfEmployed": false,
+    "artOrDesign": false,
+    "unsure": "The name. I shortened the BLS name, which also covers college academic advisors. School counselors usually need a master’s, but some advisors may not.",
+    "decision": {
+      "answer": "yes",
+      "by": "Richard",
+      "date": "2026-12-31"
+    }
+  },
+  {
+    "id": "child-family-or-school-social-worker",
+    "name": "Child, family or school social worker",
+    "blsCode": "21-1021",
+    "blsName": "Child, Family, and School Social Workers",
+    "codeSource": "downloads/occupation.xlsx, sheet “Table 1.2”, row 242; https://www.bls.gov/ooh/community-and-social-service/social-workers.htm",
+    "majors": [
+      {
+        "id": "psychology",
+        "need": "nice-to-have",
+        "why": "BLS says some employers hire people with a psychology degree for social work jobs that start with a bachelor’s. Choosing it is my judgment."
+      },
+      {
+        "id": "sociology",
+        "need": "nice-to-have",
+        "why": "BLS says some employers hire people with a sociology degree for social work jobs that start with a bachelor’s."
+      },
+      {
+        "id": "social-work",
+        "need": "must-have",
+        "why": "The biggest group of social workers BLS counts separately, and it can start with a bachelor’s in social work. The guide would mislead students without it."
+      }
+    ],
+    "mostlySelfEmployed": false,
+    "artOrDesign": false,
+    "unsure": "The fit. BLS says a social work degree is the most common requirement for starting jobs, though some employers hire people with psychology or sociology degrees. Some states also license this work. The fit is clear for Social Work.",
+    "decision": {
+      "answer": "yes",
+      "by": "Richard",
+      "date": "2026-12-31"
+    }
+  },
+  {
+    "id": "probation-officer",
+    "name": "Probation officer",
+    "blsCode": "21-1092",
+    "blsName": "Probation Officers and Correctional Treatment Specialists",
+    "codeSource": "downloads/occupation.xlsx, sheet “Table 1.2”, row 248; https://www.bls.gov/ooh/community-and-social-service/probation-officers-and-correctional-treatment-specialists.htm",
+    "majors": [
+      {
+        "id": "criminology",
+        "need": "must-have",
+        "why": "BLS names criminal justice and social science as typical degrees for this job and lists a bachelor’s as the typical start. Without it, the guide would have no job that usually asks for this level of degree and works directly with people who broke the law."
+      },
+      {
+        "id": "sociology",
+        "need": "nice-to-have",
+        "why": "BLS names social science as a common degree for this job and lists a bachelor’s as the typical start. Choosing it is my judgment."
+      },
+      {
+        "id": "criminal-justice",
+        "need": "must-have",
+        "why": "One of the ten most common jobs in the same BLS data, and BLS lists a bachelor’s as the typical start. Without it, students could think the major leads only to policing."
+      }
+    ],
+    "mostlySelfEmployed": false,
+    "artOrDesign": false,
+    "unsure": "The name. I shortened the BLS name, which also covers correctional treatment specialists.",
+    "decision": {
+      "answer": "yes",
+      "by": "Richard",
+      "date": "2026-12-31"
+    }
+  },
+  {
+    "id": "police-officer",
+    "name": "Police officer",
+    "blsCode": "33-3051",
+    "blsName": "Police and Sheriff's Patrol Officers",
+    "codeSource": "downloads/occupation.xlsx, sheet “Table 1.2”, row 545; https://www.bls.gov/ooh/protective-service/police-and-detectives.htm",
+    "majors": [
+      {
+        "id": "criminology",
+        "need": "nice-to-have",
+        "why": "BLS names social science as a common degree for police, and students will expect to see it. Choosing it is my judgment, because the job usually doesn’t need a degree."
+      },
+      {
+        "id": "criminal-justice",
+        "need": "must-have",
+        "why": "The most common job for people with a criminal justice degree in the BLS field-of-degree data (2024). The guide would mislead students without it, and it has to say that the job usually doesn’t need a degree."
+      }
+    ],
+    "mostlySelfEmployed": false,
+    "artOrDesign": false,
+    "unsure": "The name and the fit. I shortened the BLS name, which also covers sheriffs’ patrol officers. BLS lists a high school diploma as the typical start, so a criminology or criminal justice degree is more than the job usually needs.",
+    "decision": {
+      "answer": "yes",
+      "by": "Richard",
+      "date": "2026-12-31"
+    }
+  },
+  {
+    "id": "cartographer",
+    "name": "Cartographer",
+    "blsCode": "17-1021",
+    "blsName": "Cartographers and Photogrammetrists",
+    "codeSource": "downloads/occupation.xlsx, sheet “Table 1.2”, row 127; https://www.bls.gov/ooh/architecture-and-engineering/cartographers-and-photogrammetrists.htm",
+    "majors": [
+      {
+        "id": "urban-and-regional-planning",
+        "need": "nice-to-have",
+        "why": "Planning programs usually teach mapping software, and this job is built on it. It usually starts with a bachelor’s. Choosing it is my judgment."
+      }
+    ],
+    "mostlySelfEmployed": false,
+    "artOrDesign": false,
+    "unsure": "The name and the fit. Students may know “Mapmaker” better, and I left out photogrammetrists, who make maps from photos. BLS names mapping, geography and surveying degrees for it, not planning, and some states require a surveyor’s license.",
+    "decision": {
+      "answer": "yes",
+      "by": "Richard",
+      "date": "2026-12-31"
+    }
+  },
+  {
+    "id": "museum-technician-or-conservator",
+    "name": "Museum technician or conservator",
+    "blsCode": "25-4013",
+    "blsName": "Museum Technicians and Conservators",
+    "codeSource": "downloads/occupation.xlsx, sheet “Table 1.2”, row 346; https://www.bls.gov/ooh/education-training-and-library/curators-museum-technicians-and-conservators.htm",
+    "majors": [
+      {
+        "id": "anthropology",
+        "need": "nice-to-have",
+        "why": "BLS names archaeology as a related degree for museum technicians and lists a bachelor’s as the typical start. Choosing it is my judgment."
+      },
+      {
+        "id": "history",
+        "need": "nice-to-have",
+        "why": "BLS names history as a related degree for museum technicians and lists a bachelor’s as the typical start. Choosing it is my judgment."
+      }
+    ],
+    "mostlySelfEmployed": false,
+    "artOrDesign": false,
+    "unsure": "The fit for Anthropology. BLS names archaeology as a related degree for museum technicians, not anthropology in general. It names history too, so the fit for History is clearer. Conservators usually need a master’s, and the figures cover both.",
+    "decision": {
+      "answer": "yes",
+      "by": "Richard",
+      "date": "2026-12-31"
+    }
+  },
+  {
+    "id": "interpreter-or-translator",
+    "name": "Interpreter or translator",
+    "blsCode": "27-3091",
+    "blsName": "Interpreters and Translators",
+    "codeSource": "downloads/occupation.xlsx, sheet “Table 1.2”, row 399; definition at https://www.bls.gov/soc/2018/major_groups.htm",
+    "majors": [
+      {
+        "id": "american-sign-language-and-deaf-studies",
+        "need": "must-have",
+        "why": "BLS names American Sign Language as a degree some interpreters have, and lists “American Sign Language Interpreter” as an example of this job. The guide would mislead students without it."
+      },
+      {
+        "id": "japanese",
+        "need": "must-have",
+        "why": "It’s the job that uses the language most directly, and BLS names foreign language as a common degree for it. The guide would mislead students without it."
+      },
+      {
+        "id": "linguistics",
+        "need": "nice-to-have",
+        "why": "O*NET lists “Linguist” as a job title here, and BLS names foreign language as a common degree for it. Many students will expect it, though it needs strong skill in a second language. Choosing it is my judgment."
+      },
+      {
+        "id": "spanish",
+        "need": "must-have",
+        "why": "It’s the job that uses the language most directly. BLS names foreign language as a common degree for it, and O*NET lists Spanish interpreter and Spanish translator as job titles. The guide would mislead students without it."
+      }
+    ],
+    "mostlySelfEmployed": true,
+    "artOrDesign": false,
+    "unsure": "The fit for American Sign Language & Deaf Studies and for Linguistics. BLS counts sign language interpreters with translators of every language, so the figures and the “Very high” AI rating may not fit live signing. Linguistics graduates also need strong skill in a second language.",
+    "decision": {
+      "answer": "yes",
+      "by": "Richard",
+      "date": "2026-12-31"
+    }
+  },
+  {
+    "id": "elementary-special-education-teacher",
+    "name": "Elementary special education teacher",
+    "blsCode": "25-2052",
+    "blsName": "Special Education Teachers, Kindergarten and Elementary School",
+    "codeSource": "downloads/occupation.xlsx, sheet “Table 1.2”, row 332; https://www.bls.gov/ooh/education-training-and-library/special-education-teachers.htm",
+    "majors": [
+      {
+        "id": "american-sign-language-and-deaf-studies",
+        "need": "nice-to-have",
+        "why": "BLS counts teachers of students who are deaf or have hearing impairments in this kind of job. It needs a teaching license. Choosing it is my judgment."
+      },
+      {
+        "id": "special-education",
+        "need": "must-have",
+        "why": "The biggest group of special education teachers in the BLS files, and one of the ten most common jobs for people with an education degree in the BLS field-of-degree data (2024)."
+      }
+    ],
+    "mostlySelfEmployed": false,
+    "artOrDesign": false,
+    "unsure": "The code and the fit. The BLS list of job definitions splits this job into 25-2055 for kindergarten and 25-2056 for elementary school, but BLS publishes figures only for the two together, as 25-2052. It covers all special education, not only teachers of deaf students, so the fit is unsure for American Sign Language & Deaf Studies but clear for Special Education. It would show no pay range and no employers.",
+    "decision": {
+      "answer": "yes",
+      "by": "Richard",
+      "date": "2026-12-31"
+    }
+  },
+  {
+    "id": "social-and-human-service-assistant",
+    "name": "Social and human service assistant",
+    "blsCode": "21-1093",
+    "blsName": "Social and Human Service Assistants",
+    "codeSource": "downloads/occupation.xlsx, sheet “Table 1.2”, row 249; https://www.bls.gov/ooh/community-and-social-service/social-and-human-service-assistants.htm",
+    "majors": [
+      {
+        "id": "american-sign-language-and-deaf-studies",
+        "need": "nice-to-have",
+        "why": "It’s a way to work with people day to day, including people with disabilities, without a graduate degree. Choosing it is my judgment."
+      },
+      {
+        "id": "human-services",
+        "need": "must-have",
+        "why": "BLS names human services as a degree some employers want for this job, and it’s one of the ten most common jobs for people with a public policy or social services degree in the BLS field-of-degree data (2024). The guide would mislead students without it."
+      }
+    ],
+    "mostlySelfEmployed": false,
+    "artOrDesign": false,
+    "unsure": "The fit. BLS lists a high school diploma as the typical start, so a degree is more than the job usually needs, and BLS doesn’t mention sign language. BLS does say some employers want a degree in human services, and it’s must-have for that guide.",
+    "decision": {
+      "answer": "yes",
+      "by": "Richard",
+      "date": "2026-12-31"
+    }
+  },
+  {
+    "id": "foreign-language-professor",
+    "name": "Language professor",
+    "blsCode": "25-1124",
+    "blsName": "Foreign Language and Literature Teachers, Postsecondary",
+    "codeSource": "downloads/occupation.xlsx, sheet “Table 1.2”, row 311; definition at https://www.bls.gov/soc/2018/major_groups.htm",
+    "majors": [
+      {
+        "id": "american-sign-language-and-deaf-studies",
+        "need": "nice-to-have",
+        "why": "BLS says this job includes people who teach American Sign Language at colleges. Choosing it is my judgment."
+      },
+      {
+        "id": "japanese",
+        "need": "nice-to-have",
+        "why": "BLS counts college teachers of languages other than English here. Choosing it is my judgment, because it isn’t in the BLS top ten."
+      },
+      {
+        "id": "spanish",
+        "need": "nice-to-have",
+        "why": "BLS counts college teachers of languages other than English here. Choosing it is my judgment, because it isn’t in the BLS top ten."
+      }
+    ],
+    "mostlySelfEmployed": false,
+    "artOrDesign": false,
+    "unsure": "The fit and the name. It usually needs a doctorate, and BLS expects few openings a year. BLS includes teachers of American Sign Language, which isn’t a foreign language in the U.S., so Richard may prefer “Language professor”.",
+    "decision": {
+      "answer": "yes",
+      "by": "Richard",
+      "date": "2026-12-31"
+    }
+  },
+  {
+    "id": "librarian",
+    "name": "Librarian",
+    "blsCode": "25-4022",
+    "blsName": "Librarians and Media Collections Specialists",
+    "codeSource": "downloads/occupation.xlsx, sheet “Table 1.2”, row 347; job titles at https://www.onetonline.org/link/summary/25-4022.00",
+    "majors": [
+      {
+        "id": "english-literature",
+        "need": "nice-to-have",
+        "why": "One of the ten most common jobs for people with an English degree in the same BLS data. BLS lists a master’s as the typical start."
+      }
+    ],
+    "mostlySelfEmployed": false,
+    "artOrDesign": false,
+    "unsure": "The name. BLS also counts people who manage media collections here. The BLS page about librarians wouldn’t open, so I checked the job on O*NET.",
+    "decision": {
+      "answer": "yes",
+      "by": "Richard",
+      "date": "2026-12-31"
+    }
+  },
+  {
+    "id": "archivist",
+    "name": "Archivist",
+    "blsCode": "25-4011",
+    "blsName": "Archivists",
+    "codeSource": "downloads/occupation.xlsx, sheet “Table 1.2”, row 344; https://www.bls.gov/ooh/education-training-and-library/curators-museum-technicians-and-conservators.htm",
+    "majors": [
+      {
+        "id": "history",
+        "need": "nice-to-have",
+        "why": "BLS names history as one of the master’s degrees archivists have, and the job is built on old letters and records. Choosing it is my judgment."
+      }
+    ],
+    "mostlySelfEmployed": false,
+    "artOrDesign": false,
+    "unsure": "The fit. BLS lists a master’s as the typical start and expects few openings a year. It’s close to Museum technician or conservator and to Historian, though BLS gives each its own code.",
+    "decision": {
+      "answer": "yes",
+      "by": "Richard",
+      "date": "2026-12-31"
+    }
+  },
+  {
+    "id": "historian",
+    "name": "Historian",
+    "blsCode": "19-3093",
+    "blsName": "Historians",
+    "codeSource": "downloads/occupation.xlsx, sheet “Table 1.2”, row 211; https://www.bls.gov/ooh/life-physical-and-social-science/historians.htm",
+    "majors": [
+      {
+        "id": "history",
+        "need": "nice-to-have",
+        "why": "It’s the job the major is named for, and students will expect to see it. BLS lists a master’s as the typical start and counts few of these jobs."
+      }
+    ],
+    "mostlySelfEmployed": false,
+    "artOrDesign": false,
+    "unsure": "The fit. BLS counts only about 3,800 of these jobs, expects about 300 openings a year and lists a master’s as the typical start. I chose it because the major is named for it.",
+    "decision": {
+      "answer": "yes",
+      "by": "Richard",
+      "date": "2026-12-31"
+    }
+  },
+  {
+    "id": "english-or-linguistics-professor",
+    "name": "English or linguistics professor",
+    "blsCode": "25-1123",
+    "blsName": "English Language and Literature Teachers, Postsecondary",
+    "codeSource": "downloads/occupation.xlsx, sheet “Table 1.2”, row 310; definition at https://www.bls.gov/soc/2018/major_groups.htm",
+    "majors": [
+      {
+        "id": "linguistics",
+        "need": "nice-to-have",
+        "why": "BLS puts college linguistics teachers in this job, so it’s the one closest to the subject itself. Choosing it is my judgment."
+      }
+    ],
+    "mostlySelfEmployed": false,
+    "artOrDesign": false,
+    "unsure": "The name and the fit. BLS includes linguistics in this job, but its name mentions only English, and most of the people in it may teach English. It usually needs a doctorate.",
+    "decision": {
+      "answer": "yes",
+      "by": "Richard",
+      "date": "2026-12-31"
+    }
+  },
+  {
+    "id": "art-director",
+    "name": "Art director",
+    "blsCode": "27-1011",
+    "blsName": "Art Directors",
+    "codeSource": "downloads/occupation.xlsx, sheet “Table 1.2”, row 359; definition at https://www.bls.gov/soc/2018/major_groups.htm",
+    "majors": [
+      {
+        "id": "animation",
+        "need": "nice-to-have",
+        "why": "One of the ten most common jobs for people with an arts degree in the same BLS data. BLS lists five or more years of experience first, so it’s a later step."
+      },
+      {
+        "id": "graphic-design",
+        "need": "nice-to-have",
+        "why": "One of the ten most common jobs for people with an arts degree in the same BLS data. BLS lists five or more years of experience first, so it’s a later step."
+      },
+      {
+        "id": "studio-art",
+        "need": "nice-to-have",
+        "why": "One of the ten most common jobs for people with an arts degree in the same BLS data, and BLS names fine arts as a typical degree for it. BLS lists five or more years of experience first, so it’s a later step."
+      }
+    ],
+    "mostlySelfEmployed": true,
+    "artOrDesign": true,
+    "unsure": "The fit. BLS lists five or more years of related experience first, so graduates of Animation, Graphic Design and Studio Art would move into it later.",
+    "decision": {
+      "answer": "yes",
+      "by": "Richard",
+      "date": "2026-12-31"
+    }
+  },
+  {
+    "id": "art-drama-or-music-professor",
+    "name": "Art, drama or music professor",
+    "blsCode": "25-1121",
+    "blsName": "Art, Drama, and Music Teachers, Postsecondary",
+    "codeSource": "downloads/occupation.xlsx, sheet “Table 1.2”, row 308; definition at https://www.bls.gov/soc/2018/major_groups.htm",
+    "majors": [
+      {
+        "id": "music-performance",
+        "need": "nice-to-have",
+        "why": "Many performers also teach, and the BLS definition includes piano professors. BLS lists a master’s as the typical start. Choosing it is my judgment."
+      },
+      {
+        "id": "studio-art",
+        "need": "nice-to-have",
+        "why": "The BLS definition includes teaching fine art, design and crafts at a college. BLS lists a master’s as the typical start. Choosing it is my judgment."
+      }
+    ],
+    "mostlySelfEmployed": false,
+    "artOrDesign": false,
+    "unsure": "The fit. It usually needs a master’s, and its figures cover art, drama and music together. I said no to art or design because the job is teaching.",
+    "decision": {
+      "answer": "yes",
+      "by": "Richard",
+      "date": "2026-12-31"
+    }
+  },
+  {
+    "id": "fine-artist",
+    "name": "Fine artist or illustrator",
+    "blsCode": "27-1013",
+    "blsName": "Fine Artists, Including Painters, Sculptors, and Illustrators",
+    "codeSource": "downloads/occupation.xlsx, sheet “Table 1.2”, row 361; definition at https://www.bls.gov/soc/2018/major_groups.htm",
+    "majors": [
+      {
+        "id": "studio-art",
+        "need": "must-have",
+        "why": "It’s the job students picture when they choose this major, and BLS names studio art as a common degree for it. The guide would mislead students without it."
+      }
+    ],
+    "mostlySelfEmployed": true,
+    "artOrDesign": true,
+    "unsure": "The name. BLS counts painters, sculptors and illustrators together. “Fine artist” alone would be shorter but would hide illustrators.",
+    "decision": {
+      "answer": "yes",
+      "by": "Richard",
+      "date": "2026-12-31"
+    }
+  },
+  {
+    "id": "film-or-video-editor",
+    "name": "Film or video editor",
+    "blsCode": "27-4032",
+    "blsName": "Film and Video Editors",
+    "codeSource": "downloads/occupation.xlsx, sheet “Table 1.2”, row 411; definition at https://www.bls.gov/soc/2018/major_groups.htm",
+    "majors": [
+      {
+        "id": "film-and-video-production",
+        "need": "must-have",
+        "why": "BLS names film as a typical degree for this job and lists no experience as typical first. The guide would mislead students without it."
+      }
+    ],
+    "mostlySelfEmployed": true,
+    "artOrDesign": true,
+    "unsure": "The art-or-design answer. BLS lists this with media equipment jobs, not art and design. I said yes because the note is about image and video tools, which this job uses.",
+    "decision": {
+      "answer": "yes",
+      "by": "Richard",
+      "date": "2026-12-31"
+    }
+  },
+  {
+    "id": "camera-operator",
+    "name": "Camera operator",
+    "blsCode": "27-4031",
+    "blsName": "Camera Operators, Television, Video, and Film",
+    "codeSource": "downloads/occupation.xlsx, sheet “Table 1.2”, row 410; definition at https://www.bls.gov/soc/2018/major_groups.htm",
+    "majors": [
+      {
+        "id": "film-and-video-production",
+        "need": "nice-to-have",
+        "why": "BLS names film as a typical degree for this job and lists no experience as typical first. Choosing it is my judgment."
+      }
+    ],
+    "mostlySelfEmployed": true,
+    "artOrDesign": true,
+    "unsure": "The art-or-design answer, for the same reason as Film or video editor. The two jobs are also close, and BLS describes them on one page, but each has its own code and figures.",
+    "decision": {
+      "answer": "yes",
+      "by": "Richard",
+      "date": "2026-12-31"
+    }
+  },
+  {
+    "id": "producer-or-director",
+    "name": "Producer or director",
+    "blsCode": "27-2012",
+    "blsName": "Producers and Directors",
+    "codeSource": "downloads/occupation.xlsx, sheet “Table 1.2”, row 376; definition at https://www.bls.gov/soc/2018/major_groups.htm",
+    "majors": [
+      {
+        "id": "film-and-video-production",
+        "need": "must-have",
+        "why": "It’s the job students picture when they choose this major, and BLS names film as a typical degree for it. The guide would mislead students without it. BLS says it usually takes some experience first."
+      },
+      {
+        "id": "journalism",
+        "need": "nice-to-have",
+        "why": "One of the ten most common jobs for people with a communications degree in the BLS field-of-degree data for communications (2024), which includes journalism. It covers TV and video work. BLS says it usually takes some experience first."
+      }
+    ],
+    "mostlySelfEmployed": true,
+    "artOrDesign": false,
+    "unsure": "The fit and the art-or-design answer. BLS says it usually takes some related experience first, and its figures cover film, TV, radio and theater together. I said no to art or design because the work is mostly leading people, but video tools may affect it.",
+    "decision": {
+      "answer": "yes",
+      "by": "Richard",
+      "date": "2026-12-31"
+    }
+  },
+  {
+    "id": "architect",
+    "name": "Architect",
+    "blsCode": "17-1011",
+    "blsName": "Architects, Except Landscape and Naval",
+    "codeSource": "downloads/occupation.xlsx, sheet “Table 1.2”, row 124; https://www.bls.gov/ooh/architecture-and-engineering/architects.htm",
+    "majors": [
+      {
+        "id": "architecture",
+        "need": "must-have",
+        "why": "It’s by far the most common job for people with an architecture degree in the BLS field-of-degree data for architecture (2024). The guide would mislead students without it."
+      }
+    ],
+    "mostlySelfEmployed": false,
+    "artOrDesign": false,
+    "unsure": "The art-or-design answer. Architects design buildings and use image tools, but BLS lists them with engineering jobs, so I said no.",
+    "decision": {
+      "answer": "yes",
+      "by": "Richard",
+      "date": "2026-12-31"
+    }
+  },
+  {
+    "id": "interior-designer",
+    "name": "Interior designer",
+    "blsCode": "27-1025",
+    "blsName": "Interior Designers",
+    "codeSource": "downloads/occupation.xlsx, sheet “Table 1.2”, row 369; https://www.bls.gov/ooh/arts-and-design/interior-designers.htm",
+    "majors": [
+      {
+        "id": "architecture",
+        "need": "nice-to-have",
+        "why": "One of the ten most common jobs for people with an architecture degree in the same BLS data. Some states limit the work to licensed designers."
+      }
+    ],
+    "mostlySelfEmployed": true,
+    "artOrDesign": true,
+    "unsure": "The fit. It’s in the BLS top ten for architecture degrees, but some states limit the work or the title to licensed designers, who need an interior design degree.",
+    "decision": {
+      "answer": "yes",
+      "by": "Richard",
+      "date": "2026-12-31"
+    }
+  },
+  {
+    "id": "kindergarten-teacher",
+    "name": "Kindergarten teacher",
+    "blsCode": "25-2012",
+    "blsName": "Kindergarten Teachers, Except Special Education",
+    "codeSource": "downloads/occupation.xlsx, sheet “Table 1.2”, row 322; https://www.bls.gov/ooh/education-training-and-library/kindergarten-and-elementary-school-teachers.htm",
+    "majors": [
+      {
+        "id": "early-childhood-education",
+        "need": "nice-to-have",
+        "why": "BLS says an early childhood teaching license covers preschool through third grade, and this job usually starts with a bachelor’s. Choosing it is my judgment."
+      },
+      {
+        "id": "elementary-education",
+        "need": "nice-to-have",
+        "why": "BLS describes kindergarten and elementary teachers together and names elementary education as the typical degree for both."
+      }
+    ],
+    "mostlySelfEmployed": false,
+    "artOrDesign": false,
+    "unsure": "Nearly the same as Elementary school teacher, though BLS gives each its own code. BLS describes the two together on one page.",
+    "decision": {
+      "answer": "yes",
+      "by": "Richard",
+      "date": "2026-12-31"
+    }
+  },
+  {
+    "id": "childcare-center-director",
+    "name": "Childcare center director",
+    "blsCode": "11-9031",
+    "blsName": "Education and Childcare Administrators, Preschool and Daycare",
+    "codeSource": "downloads/occupation.xlsx, sheet “Table 1.2”, row 32; https://www.bls.gov/ooh/management/preschool-and-childcare-center-directors.htm",
+    "majors": [
+      {
+        "id": "early-childhood-education",
+        "need": "nice-to-have",
+        "why": "BLS says employers may prefer early childhood education coursework. It usually takes several years of experience first. Choosing it is my judgment."
+      }
+    ],
+    "mostlySelfEmployed": false,
+    "artOrDesign": false,
+    "unsure": "The name and the fit. I shortened the BLS name, which also covers preschool directors. BLS says most of these jobs need several years of experience first.",
+    "decision": {
+      "answer": "yes",
+      "by": "Richard",
+      "date": "2026-12-31"
+    }
+  },
+  {
+    "id": "school-principal",
+    "name": "School principal",
+    "blsCode": "11-9032",
+    "blsName": "Education Administrators, Kindergarten through Secondary",
+    "codeSource": "downloads/occupation.xlsx, sheet “Table 1.2”, row 33; https://www.bls.gov/ooh/management/elementary-middle-and-high-school-principals.htm",
+    "majors": [
+      {
+        "id": "elementary-education",
+        "need": "nice-to-have",
+        "why": "School leaders are the third most common job in the same BLS data. It shows where teaching can lead, though it usually takes a master’s and experience."
+      },
+      {
+        "id": "secondary-education",
+        "need": "nice-to-have",
+        "why": "School leaders are the third most common job in the same BLS data. It shows where teaching can lead, though it usually takes a master’s and experience."
+      }
+    ],
+    "mostlySelfEmployed": false,
+    "artOrDesign": false,
+    "unsure": "The name and the fit. The BLS name also covers other school leaders, such as assistant principals. BLS lists a master’s as the typical start, so graduates would move into it years later.",
+    "decision": {
+      "answer": "yes",
+      "by": "Richard",
+      "date": "2026-12-31"
+    }
+  },
+  {
+    "id": "detective",
+    "name": "Detective or criminal investigator",
+    "blsCode": "33-3021",
+    "blsName": "Detectives and Criminal Investigators",
+    "codeSource": "downloads/occupation.xlsx, sheet “Table 1.2”, row 541; https://www.bls.gov/ooh/protective-service/police-and-detectives.htm",
+    "majors": [
+      {
+        "id": "criminal-justice",
+        "need": "nice-to-have",
+        "why": "One of the ten most common jobs in the same BLS data, and students will expect to see it. BLS says detectives typically begin as police officers."
+      }
+    ],
+    "mostlySelfEmployed": false,
+    "artOrDesign": false,
+    "unsure": "The fit. BLS says detectives typically begin as police officers, so graduates would move into it later. The Criminology guide left it out for that reason. BLS lists a high school diploma as the typical start.",
+    "decision": {
+      "answer": "yes",
+      "by": "Richard",
+      "date": "2026-12-31"
+    }
+  },
+  {
+    "id": "social-or-community-service-manager",
+    "name": "Social or community service manager",
+    "blsCode": "11-9151",
+    "blsName": "Social and Community Service Managers",
+    "codeSource": "downloads/occupation.xlsx, sheet “Table 1.2”, row 46; https://www.bls.gov/ooh/management/social-and-community-service-managers.htm",
+    "majors": [
+      {
+        "id": "human-services",
+        "need": "nice-to-have",
+        "why": "One of the ten most common jobs in the same BLS data, and it usually needs a bachelor’s. BLS says experience comes first."
+      },
+      {
+        "id": "social-work",
+        "need": "nice-to-have",
+        "why": "BLS names social work as a degree for this job, and it’s one of the ten most common jobs for people with a public policy or social services degree in the BLS field-of-degree data (2024). Experience comes first."
+      }
+    ],
+    "mostlySelfEmployed": false,
+    "artOrDesign": false,
+    "unsure": "The fit. BLS says experience usually comes first, so Human Services and Social Work graduates would move into it later.",
+    "decision": {
+      "answer": "yes",
+      "by": "Richard",
+      "date": "2026-12-31"
+    }
+  },
+  {
+    "id": "healthcare-social-worker",
+    "name": "Healthcare social worker",
+    "blsCode": "21-1022",
+    "blsName": "Healthcare Social Workers",
+    "codeSource": "downloads/occupation.xlsx, sheet “Table 1.2”, row 243; https://www.bls.gov/ooh/community-and-social-service/social-workers.htm",
+    "majors": [
+      {
+        "id": "social-work",
+        "need": "nice-to-have",
+        "why": "It shows the hospital side of the major, where BLS lists a master’s as the typical start. Choosing it is my judgment."
+      }
+    ],
+    "mostlySelfEmployed": false,
+    "artOrDesign": false,
+    "unsure": "The fit. BLS lists a master’s as the typical start, so a bachelor’s in social work usually isn’t enough. It’s also close to the other two social worker jobs, though BLS gives each its own code.",
+    "decision": {
+      "answer": "yes",
+      "by": "Richard",
+      "date": "2026-12-31"
+    }
+  },
+  {
+    "id": "mental-health-or-substance-abuse-social-worker",
+    "name": "Mental health or substance abuse social worker",
+    "blsCode": "21-1023",
+    "blsName": "Mental Health and Substance Abuse Social Workers",
+    "codeSource": "downloads/occupation.xlsx, sheet “Table 1.2”, row 244; https://www.bls.gov/ooh/community-and-social-service/social-workers.htm",
+    "majors": [
+      {
+        "id": "social-work",
+        "need": "nice-to-have",
+        "why": "It shows the counseling side of the major, and how much more school and licensing that takes. Choosing it is my judgment."
+      }
+    ],
+    "mostlySelfEmployed": false,
+    "artOrDesign": false,
+    "unsure": "Nearly the same name as Mental health or substance abuse counselor (21-1018), and students could mix them up. BLS gives each its own code. BLS lists a master’s as the typical start.",
+    "decision": {
+      "answer": "yes",
+      "by": "Richard",
+      "date": "2026-12-31"
+    }
+  },
+  {
+    "id": "high-school-special-education-teacher",
+    "name": "High school special education teacher",
+    "blsCode": "25-2058",
+    "blsName": "Special Education Teachers, Secondary School",
+    "codeSource": "downloads/occupation.xlsx, sheet “Table 1.2”, row 334; https://www.bls.gov/ooh/education-training-and-library/special-education-teachers.htm",
+    "majors": [
+      {
+        "id": "special-education",
+        "need": "must-have",
+        "why": "The second biggest group. Without it, students could think the major leads only to teaching young children, and it’s the best safeguard that the guide has two jobs."
+      }
+    ],
+    "mostlySelfEmployed": false,
+    "artOrDesign": false,
+    "unsure": "Nearly the same as the other special education teacher jobs, though BLS gives each school level its own code.",
+    "decision": {
+      "answer": "yes",
+      "by": "Richard",
+      "date": "2026-12-31"
+    }
+  },
+  {
+    "id": "middle-school-special-education-teacher",
+    "name": "Middle school special education teacher",
+    "blsCode": "25-2057",
+    "blsName": "Special Education Teachers, Middle School",
+    "codeSource": "downloads/occupation.xlsx, sheet “Table 1.2”, row 333; https://www.bls.gov/ooh/education-training-and-library/special-education-teachers.htm",
+    "majors": [
+      {
+        "id": "special-education",
+        "need": "nice-to-have",
+        "why": "BLS counts these teachers separately, and the same license may cover them. Choosing it is my judgment."
+      }
+    ],
+    "mostlySelfEmployed": false,
+    "artOrDesign": false,
+    "unsure": "Nearly the same as the other special education teacher jobs, though BLS gives each school level its own code. The guide would still make sense without it.",
+    "decision": {
+      "answer": "no",
+      "by": "Richard",
+      "date": "2026-12-31"
+    }
+  },
+  {
+    "id": "preschool-special-education-teacher",
+    "name": "Preschool special education teacher",
+    "blsCode": "25-2051",
+    "blsName": "Special Education Teachers, Preschool",
+    "codeSource": "downloads/occupation.xlsx, sheet “Table 1.2”, row 331; https://www.bls.gov/ooh/education-training-and-library/special-education-teachers.htm",
+    "majors": [
+      {
+        "id": "special-education",
+        "need": "nice-to-have",
+        "why": "It shows early help for children before kindergarten, a different kind of day from a school classroom. Choosing it is my judgment."
+      }
+    ],
+    "mostlySelfEmployed": false,
+    "artOrDesign": false,
+    "unsure": "Nearly the same as the other special education teacher jobs, though BLS gives each school level its own code. BLS counts few of these jobs.",
+    "decision": {
+      "answer": "yes",
+      "by": "Richard",
+      "date": "2026-12-31"
+    }
+  },
+  {
+    "id": "farmer-rancher-or-farm-manager",
+    "name": "Farmer, rancher or farm manager",
+    "blsCode": "11-9013",
+    "blsName": "Farmers, Ranchers, and Other Agricultural Managers",
+    "codeSource": "downloads/occupation.xlsx, sheet “Table 1.2”, row 29; definition at https://www.bls.gov/soc/2018/major_groups.htm",
+    "majors": [
+      {
+        "id": "agricultural-economics-and-agribusiness",
+        "need": "must-have",
+        "why": "The most common job for people with an agriculture degree in the BLS field-of-degree data (2024), and the business the whole major is built around. The guide would mislead students without it."
+      },
+      {
+        "id": "animal-science",
+        "need": "nice-to-have",
+        "why": "The most common job for people with an agriculture degree in the same BLS data. It includes people who raise cattle, pigs, poultry and dairy cows."
+      },
+      {
+        "id": "horticulture",
+        "need": "nice-to-have",
+        "why": "The most common job for people with an agriculture degree in the same BLS data. BLS includes people who run greenhouses, nurseries and orchards."
+      }
+    ],
+    "mostlySelfEmployed": true,
+    "artOrDesign": false,
+    "unsure": "The name and the fit. I shortened the BLS name, which also covers people who run greenhouses, nurseries and fish farms, so Horticulture students may not see themselves in it. BLS lists a high school diploma as the typical start, along with five or more years of related experience.",
+    "decision": {
+      "answer": "yes",
+      "by": "Richard",
+      "date": "2026-12-31"
+    }
+  },
+  {
+    "id": "wholesale-sales-representative",
+    "name": "Wholesale sales representative",
+    "blsCode": "41-4012",
+    "blsName": "Sales Representatives, Wholesale and Manufacturing, Except Technical and Scientific Products",
+    "codeSource": "downloads/occupation.xlsx, sheet “Table 1.2”, row 665; described at https://www.bls.gov/ooh/sales/wholesale-and-manufacturing-sales-representatives.htm",
+    "majors": [
+      {
+        "id": "agricultural-economics-and-agribusiness",
+        "need": "nice-to-have",
+        "why": "One of the ten most common jobs for people with an agriculture degree in the same BLS data. It fits selling seed, feed and food to farms and stores."
+      }
+    ],
+    "mostlySelfEmployed": false,
+    "artOrDesign": false,
+    "unsure": "The code, the name and the fit. I shortened the BLS name. BLS has a separate code for selling technical and scientific products (41-4011), and its page names agriculture as a useful degree for that one. I chose this one because it’s in the BLS top ten for agriculture degrees. BLS lists a high school diploma as the typical start.",
+    "decision": {
+      "answer": "yes",
+      "by": "Richard",
+      "date": "2026-12-31"
+    }
+  },
+  {
+    "id": "animal-scientist",
+    "name": "Animal scientist",
+    "blsCode": "19-1011",
+    "blsName": "Animal Scientists",
+    "codeSource": "downloads/occupation.xlsx, sheet “Table 1.2”, row 170; described at https://www.bls.gov/ooh/life-physical-and-social-science/agricultural-and-food-scientists.htm",
+    "majors": [
+      {
+        "id": "animal-science",
+        "need": "nice-to-have",
+        "why": "BLS names animal science as a typical degree for this job, and it’s the job the major is named for. It’s a small job, so most graduates won’t work in it."
+      }
+    ],
+    "mostlySelfEmployed": false,
+    "artOrDesign": false,
+    "unsure": "The fit. BLS counts only about 3,400 of these jobs and expects about 200 openings a year, so few animal science graduates will work in it. I chose it because the major is named for it.",
+    "decision": {
+      "answer": "yes",
+      "by": "Richard",
+      "date": "2026-12-31"
+    }
+  },
+  {
+    "id": "agricultural-or-food-inspector",
+    "name": "Agricultural or food inspector",
+    "blsCode": "45-2011",
+    "blsName": "Agricultural Inspectors",
+    "codeSource": "downloads/occupation.xlsx, sheet “Table 1.2”, row 747; “Food Inspector” is a sample title at https://www.onetonline.org/link/summary/45-2011.00",
+    "majors": [
+      {
+        "id": "animal-science",
+        "need": "nice-to-have",
+        "why": "It includes checking animals and meat for health and safety, and BLS lists a bachelor’s as the typical start. Choosing it is my judgment."
+      },
+      {
+        "id": "food-science",
+        "need": "nice-to-have",
+        "why": "It checks that food and the places that make it are safe, and BLS lists a bachelor’s as the typical start. Choosing it is my judgment."
+      }
+    ],
+    "mostlySelfEmployed": false,
+    "artOrDesign": false,
+    "unsure": "The name and the fit. I added “food” because O*NET lists food inspectors here, but the BLS name doesn’t say it. BLS lists a bachelor’s as the typical start, while O*NET says a high school diploma is usually enough.",
+    "decision": {
+      "answer": "yes",
+      "by": "Richard",
+      "date": "2026-12-31"
+    }
+  },
+  {
+    "id": "conservation-scientist",
+    "name": "Conservation scientist",
+    "blsCode": "19-1031",
+    "blsName": "Conservation Scientists",
+    "codeSource": "downloads/occupation.xlsx, sheet “Table 1.2”, row 179; definition at https://www.bls.gov/soc/2018/major_groups.htm",
+    "majors": [
+      {
+        "id": "conservation-biology",
+        "need": "nice-to-have",
+        "why": "BLS says biology can be a related degree for this job, and it protects land that plants and animals need. Choosing it is my judgment, because much of it is about soil, farms and ranches."
+      },
+      {
+        "id": "environmental-science",
+        "need": "nice-to-have",
+        "why": "Tied for the second most common job for people with a natural resources degree in the same BLS data. Environmental science is the largest part of those degrees."
+      },
+      {
+        "id": "environmental-studies",
+        "need": "nice-to-have",
+        "why": "Tied with environmental scientist as the second most common job for people with a natural resources degree in the same BLS data. It includes working with landowners and governments."
+      },
+      {
+        "id": "fisheries-and-wildlife",
+        "need": "nice-to-have",
+        "why": "BLS names natural resources as a typical degree for this job, and it improves land that wildlife needs. Choosing it is my judgment."
+      },
+      {
+        "id": "forestry",
+        "need": "nice-to-have",
+        "why": "Tied for the second most common job for people with a natural resources degree in the BLS field-of-degree data (2024), and BLS names forestry as a typical degree for it."
+      }
+    ],
+    "mostlySelfEmployed": false,
+    "artOrDesign": false,
+    "unsure": "The fit for Conservation Biology and Environmental Studies. The name sounds like work with endangered animals, but BLS mostly describes caring for soil, forests and ranch land. BLS names forestry, natural resources, agriculture and biology degrees, not environmental studies. The fit is clear for Forestry.",
+    "decision": {
+      "answer": "yes",
+      "by": "Richard",
+      "date": "2026-12-31"
+    }
+  },
+  {
+    "id": "environmental-technician",
+    "name": "Environmental technician",
+    "blsCode": "19-4042",
+    "blsName": "Environmental Science and Protection Technicians, Including Health",
+    "codeSource": "downloads/occupation.xlsx, sheet “Table 1.2”, row 221; described at https://www.bls.gov/ooh/life-physical-and-social-science/environmental-science-and-protection-technicians.htm",
+    "majors": [
+      {
+        "id": "environmental-science",
+        "need": "nice-to-have",
+        "why": "BLS names environmental science as a typical degree for this job, and it includes collecting samples and testing for pollution. It usually needs only a two-year degree."
+      }
+    ],
+    "mostlySelfEmployed": false,
+    "artOrDesign": false,
+    "unsure": "The name and the fit. I shortened the BLS name. BLS lists a two-year degree as the typical start, so a bachelor’s is more than the job usually needs. It’s also close to Environmental scientist, though BLS gives each its own code.",
+    "decision": {
+      "answer": "yes",
+      "by": "Richard",
+      "date": "2026-12-31"
+    }
+  },
+  {
+    "id": "fish-or-game-warden",
+    "name": "Fish or game warden",
+    "blsCode": "33-3031",
+    "blsName": "Fish and Game Wardens",
+    "codeSource": "downloads/occupation.xlsx, sheet “Table 1.2”, row 542; described at https://www.bls.gov/ooh/protective-service/police-and-detectives.htm",
+    "majors": [
+      {
+        "id": "fisheries-and-wildlife",
+        "need": "nice-to-have",
+        "why": "BLS names wildlife science as a useful degree for this job, and it enforces the hunting and fishing rules students learn about. It’s a small job."
+      }
+    ],
+    "mostlySelfEmployed": false,
+    "artOrDesign": false,
+    "unsure": "The fit. It’s law enforcement work, BLS counts only about 6,200 of these jobs, and it expects the number to shrink. BLS lists a bachelor’s as the typical start but says some state and federal wardens don’t need one.",
+    "decision": {
+      "answer": "yes",
+      "by": "Richard",
+      "date": "2026-12-31"
+    }
+  },
+  {
+    "id": "food-science-technician",
+    "name": "Food science technician",
+    "blsCode": "19-4013",
+    "blsName": "Food Science Technicians",
+    "codeSource": "downloads/occupation.xlsx, sheet “Table 1.2”, row 217; described at https://www.bls.gov/ooh/life-physical-and-social-science/agricultural-and-food-science-technicians.htm",
+    "majors": [
+      {
+        "id": "food-science",
+        "need": "nice-to-have",
+        "why": "It tests food for quality and safety in the same labs, and BLS counts more of these jobs than food scientists. It usually needs only a two-year degree. Choosing it is my judgment."
+      }
+    ],
+    "mostlySelfEmployed": false,
+    "artOrDesign": false,
+    "unsure": "The fit. BLS lists a two-year degree as the typical start, so a food science degree is more than the job usually needs. The name is also close to Food scientist, though BLS gives each its own code.",
+    "decision": {
+      "answer": "yes",
+      "by": "Richard",
+      "date": "2026-12-31"
+    }
+  },
+  {
+    "id": "forest-or-conservation-technician",
+    "name": "Forest or conservation technician",
+    "blsCode": "19-4071",
+    "blsName": "Forest and Conservation Technicians",
+    "codeSource": "downloads/occupation.xlsx, sheet “Table 1.2”, row 226; definition at https://www.bls.gov/soc/2018/major_groups.htm",
+    "majors": [
+      {
+        "id": "forestry",
+        "need": "nice-to-have",
+        "why": "It measures trees, leads crews and helps prevent and fight wildfires, and BLS counts more of these jobs than foresters. It usually needs only a two-year degree. Choosing it is my judgment."
+      }
+    ],
+    "mostlySelfEmployed": false,
+    "artOrDesign": false,
+    "unsure": "The fit. BLS lists a two-year degree as the typical start, so a forestry degree is more than the job usually needs, and BLS expects the number of jobs to shrink. The BLS page about this job wouldn’t open, so I checked the definition on another BLS page.",
+    "decision": {
+      "answer": "yes",
+      "by": "Richard",
+      "date": "2026-12-31"
+    }
+  },
+  {
+    "id": "soil-or-plant-scientist",
+    "name": "Soil or plant scientist",
+    "blsCode": "19-1013",
+    "blsName": "Soil and Plant Scientists",
+    "codeSource": "downloads/occupation.xlsx, sheet “Table 1.2”, row 172; “Horticulturist” is an example at https://www.bls.gov/soc/2018/major_groups.htm",
+    "majors": [
+      {
+        "id": "horticulture",
+        "need": "must-have",
+        "why": "BLS gives horticulturist as an example of this job, and it’s in the top ten for agriculture degrees in the BLS field-of-degree data (2024). The guide would mislead students without it."
+      }
+    ],
+    "mostlySelfEmployed": false,
+    "artOrDesign": false,
+    "unsure": "The name. BLS counts horticulturists here, but Horticulture students may not recognize the job from this name, and the figures cover people who study soil and farm crops too.",
+    "decision": {
+      "answer": "yes",
+      "by": "Richard",
+      "date": "2026-12-31"
+    }
+  },
+  {
+    "id": "landscaping-supervisor",
+    "name": "Landscaping supervisor",
+    "blsCode": "37-1012",
+    "blsName": "First-Line Supervisors of Landscaping, Lawn Service, and Groundskeeping Workers",
+    "codeSource": "downloads/occupation.xlsx, sheet “Table 1.2”, row 585; described at https://www.onetonline.org/link/summary/37-1012.00",
+    "majors": [
+      {
+        "id": "horticulture",
+        "need": "nice-to-have",
+        "why": "It leads the crews that plant and care for gardens, parks and golf courses, and many people in it run their own business. Choosing it is my judgment."
+      }
+    ],
+    "mostlySelfEmployed": true,
+    "artOrDesign": false,
+    "unsure": "The name and the fit. I shortened the BLS name, which also covers lawn care and groundskeeping. BLS lists a high school diploma and some related experience as the typical start, so a horticulture degree is more than the job usually needs.",
+    "decision": {
+      "answer": "yes",
+      "by": "Richard",
+      "date": "2026-12-31"
+    }
+  },
+  {
+    "id": "environmental-scientist",
+    "name": "Environmental scientist",
+    "blsCode": "19-2041",
+    "blsName": "Environmental Scientists and Specialists, Including Health",
+    "codeSource": "downloads/occupation.xlsx, sheet “Table 1.2”, row 194",
+    "majors": [
+      {
+        "id": "geology",
+        "need": "nice-to-have",
+        "why": "BLS says it starts with a degree in environmental science or a related field, such as physical science. Choosing it for geology is my judgment."
+      },
+      {
+        "id": "marine-biology",
+        "need": "nice-to-have",
+        "why": "BLS says it starts with a degree in environmental science or a related field, such as biology, and it’s a much bigger job than marine biologist. Choosing it is my judgment."
+      },
+      {
+        "id": "environmental-engineering",
+        "need": "nice-to-have",
+        "why": "It works on the same pollution problems with less design work, and it usually starts with a bachelor’s. Choosing it is my judgment, because BLS doesn’t name engineering among the degrees for it."
+      },
+      {
+        "id": "conservation-biology",
+        "need": "nice-to-have",
+        "why": "BLS names biology and natural resources among the degrees for this job, and it’s a much bigger job than wildlife biologist. Choosing it is my judgment."
+      },
+      {
+        "id": "environmental-science",
+        "need": "must-have",
+        "why": "BLS says this job starts with a bachelor’s in environmental science or a related field, and it’s in the top ten for natural resources degrees in the BLS field-of-degree data (2024). The guide would mislead students without it."
+      },
+      {
+        "id": "environmental-studies",
+        "need": "must-have",
+        "why": "It’s the job many students will expect, and it’s in the top ten for natural resources degrees in the BLS field-of-degree data (2024). The guide would mislead students if it didn’t say that this job may need more science than the major requires."
+      }
+    ],
+    "mostlySelfEmployed": false,
+    "artOrDesign": false,
+    "unsure": "The fit for Environmental Studies. BLS names environmental science, natural resources, biology and physical science degrees, not environmental studies, so those graduates may need more science courses. The fit is clear for Environmental Science.",
+    "decision": {
+      "answer": "yes",
+      "by": "Richard",
+      "date": "2026-12-31"
+    }
+  },
+  {
+    "id": "project-management-specialist",
+    "name": "Project management specialist",
+    "blsCode": "13-1082",
+    "blsName": "Project Management Specialists",
+    "codeSource": "downloads/occupation.xlsx, sheet “Table 1.2”, row 67; definition at https://www.bls.gov/soc/2018/major_groups.htm",
+    "majors": [
+      {
+        "id": "business-administration",
+        "need": "nice-to-have",
+        "why": "BLS names business as a typical degree for this job and lists no experience as typical first. Choosing it is my judgment."
+      },
+      {
+        "id": "urban-and-regional-planning",
+        "need": "nice-to-have",
+        "why": "Planners keep projects on time and on budget with many groups involved, and this job usually starts with a bachelor’s and no experience. Choosing it is my judgment."
+      },
+      {
+        "id": "architecture",
+        "need": "nice-to-have",
+        "why": "One of the ten most common jobs for people with an architecture degree in the same BLS data. BLS lists no experience as typical first."
+      },
+      {
+        "id": "environmental-studies",
+        "need": "nice-to-have",
+        "why": "One of the ten most common jobs for people with a natural resources degree in the same BLS data. BLS lists no experience as typical first."
+      }
+    ],
+    "mostlySelfEmployed": false,
+    "artOrDesign": false,
+    "unsure": "The fit for Environmental Studies. It’s in the BLS top ten for natural resources degrees, but BLS names business and project management degrees for it.",
+    "decision": {
+      "answer": "yes",
+      "by": "Richard",
+      "date": "2026-12-31"
+    }
+  },
+  {
+    "id": "urban-or-regional-planner",
+    "name": "Urban or regional planner",
+    "blsCode": "19-3051",
+    "blsName": "Urban and Regional Planners",
+    "codeSource": "downloads/occupation.xlsx, sheet “Table 1.2”, row 207; https://www.bls.gov/ooh/life-physical-and-social-science/urban-and-regional-planners.htm",
+    "majors": [
+      {
+        "id": "urban-and-regional-planning",
+        "need": "must-have",
+        "why": "It’s the job the major is named for. BLS says planners typically need a bachelor’s or master’s from an accredited planning program, and lists a master’s as the typical start. The guide would mislead students without it."
+      },
+      {
+        "id": "environmental-studies",
+        "need": "nice-to-have",
+        "why": "It deals with how people use land, which is close to the heart of this major. Choosing it is my judgment, because it usually needs a master’s and BLS doesn’t name environmental studies for it."
+      }
+    ],
+    "mostlySelfEmployed": false,
+    "artOrDesign": false,
+    "unsure": "The fit for Environmental Studies. BLS lists a master’s as the typical start and doesn’t name environmental studies as a degree for it. The fit is clear for Urban & Regional Planning.",
+    "decision": {
+      "answer": "yes",
+      "by": "Richard",
+      "date": "2026-12-31"
+    }
+  },
+  {
+    "id": "registered-nurse",
+    "name": "Registered nurse",
+    "blsCode": "29-1141",
+    "blsName": "Registered Nurses",
+    "codeSource": "downloads/occupation.xlsx, sheet “Table 1.2”, row 437",
+    "majors": [
+      {
+        "id": "nursing",
+        "need": "must-have",
+        "why": "The most common job for people with a healthcare degree in the BLS field-of-degree data (2024), and the job the degree prepares students for."
+      }
+    ],
+    "mostlySelfEmployed": false,
+    "artOrDesign": false,
+    "decision": {
+      "answer": "yes",
+      "by": "Richard",
+      "date": "2026-12-31"
+    }
+  },
+  {
+    "id": "nurse-practitioner",
+    "name": "Nurse practitioner",
+    "blsCode": "29-1171",
+    "blsName": "Nurse Practitioners",
+    "codeSource": "downloads/occupation.xlsx, sheet “Table 1.2”, row 440",
+    "majors": [
+      {
+        "id": "nursing",
+        "need": "nice-to-have",
+        "why": "The second most common job for people with a healthcare degree in the same BLS data, and it shows where graduate school can lead."
+      }
+    ],
+    "mostlySelfEmployed": false,
+    "artOrDesign": false,
+    "decision": {
+      "answer": "yes",
+      "by": "Richard",
+      "date": "2026-12-31"
+    }
+  },
+  {
+    "id": "lawyer",
+    "name": "Lawyer",
+    "blsCode": "23-1011",
+    "blsName": "Lawyers",
+    "codeSource": "downloads/occupation.xlsx, sheet “Table 1.2”, row 259",
+    "majors": [
+      {
+        "id": "philosophy",
+        "need": "must-have",
+        "why": "The most common job for people with a philosophy or religion degree in the BLS field-of-degree data (2024), and it needs law school."
+      },
+      {
+        "id": "international-relations",
+        "need": "nice-to-have",
+        "why": "The most common job for people with a social science degree in the BLS field-of-degree data (2024). It needs law school."
+      },
+      {
+        "id": "political-science",
+        "need": "must-have",
+        "why": "The most common job for people with a social science degree in the BLS field-of-degree data (2024), which includes political science. Leaving it out would hide a common path and how much school it takes."
+      },
+      {
+        "id": "english-literature",
+        "need": "nice-to-have",
+        "why": "The second most common job for people with an English degree in the same BLS data. It needs law school."
+      },
+      {
+        "id": "history",
+        "need": "must-have",
+        "why": "The most common job for people with a history degree in the BLS field-of-degree data (2024). Leaving it out would hide a common path and how much school it takes."
+      },
+      {
+        "id": "liberal-arts",
+        "need": "nice-to-have",
+        "why": "One of the ten most common jobs for people with a liberal arts degree in the same BLS data. It needs law school."
+      },
+      {
+        "id": "criminal-justice",
+        "need": "nice-to-have",
+        "why": "The third most common job in the same BLS data. It needs law school."
+      }
+    ],
+    "mostlySelfEmployed": false,
+    "artOrDesign": false,
+    "decision": {
+      "answer": "yes",
+      "by": "Richard",
+      "date": "2026-12-31"
+    }
+  },
+  {
+    "id": "microbiologist",
+    "name": "Microbiologist",
+    "blsCode": "19-1022",
+    "blsName": "Microbiologists",
+    "codeSource": "downloads/occupation.xlsx, sheet “Table 1.2”, row 175",
+    "majors": [
+      {
+        "id": "microbiology",
+        "need": "must-have",
+        "why": "BLS names microbiology as the degree for this job, and it usually starts with a bachelor’s."
+      }
+    ],
+    "mostlySelfEmployed": false,
+    "artOrDesign": false,
+    "decision": {
+      "answer": "yes",
+      "by": "Richard",
+      "date": "2026-12-31"
+    }
+  },
+  {
+    "id": "biochemist-or-biophysicist",
+    "name": "Biochemist or biophysicist",
+    "blsCode": "19-1021",
+    "blsName": "Biochemists and Biophysicists",
+    "codeSource": "downloads/occupation.xlsx, sheet “Table 1.2”, row 174",
+    "majors": [
+      {
+        "id": "biochemistry",
+        "need": "must-have",
+        "why": "BLS names biochemistry as a degree for this job, and it’s the job closest to the major. Choosing it is my judgment, because it isn’t in the BLS top ten for biology degrees."
+      }
+    ],
+    "mostlySelfEmployed": false,
+    "artOrDesign": false,
+    "decision": {
+      "answer": "yes",
+      "by": "Richard",
+      "date": "2026-12-31"
+    }
+  },
+  {
+    "id": "biological-technician",
+    "name": "Biological technician",
+    "blsCode": "19-4021",
+    "blsName": "Biological Technicians",
+    "codeSource": "downloads/occupation.xlsx, sheet “Table 1.2”, row 218; definition at https://www.bls.gov/soc/2018/major_groups.htm",
+    "majors": [
+      {
+        "id": "biochemistry",
+        "need": "nice-to-have",
+        "why": "BLS says it usually starts with a bachelor’s degree in biology or a related field, so it shows a path without graduate school. Choosing it for biochemistry is my judgment."
+      },
+      {
+        "id": "biology",
+        "need": "nice-to-have",
+        "why": "BLS says it usually starts with a bachelor’s degree in biology or a related field. Choosing it is my judgment, because it isn’t in the BLS top ten."
+      },
+      {
+        "id": "forensic-science",
+        "need": "nice-to-have",
+        "why": "BLS says it usually starts with a bachelor’s degree in biology or a related field, so it gives students an option outside crime labs. Choosing it is my judgment."
+      },
+      {
+        "id": "marine-biology",
+        "need": "nice-to-have",
+        "why": "BLS gives marine fisheries technician as an example of this job, and it usually starts with a bachelor’s degree. Choosing it is my judgment."
+      },
+      {
+        "id": "microbiology",
+        "need": "nice-to-have",
+        "why": "BLS gives bacteriology technician as an example of this job, and microbiology is among the courses it lists. Choosing it is my judgment."
+      },
+      {
+        "id": "neuroscience",
+        "need": "nice-to-have",
+        "why": "BLS says it usually starts with a bachelor’s degree in biology or a related field, so it shows a path without graduate school. Choosing it for neuroscience is my judgment."
+      },
+      {
+        "id": "biomedical-sciences",
+        "need": "nice-to-have",
+        "why": "BLS says it usually starts with a bachelor’s degree in biology or a related field, so it shows a path without graduate school. Choosing it is my judgment."
+      },
+      {
+        "id": "conservation-biology",
+        "need": "nice-to-have",
+        "why": "BLS gives wildlife technician as an example of this job, and it usually starts with a bachelor’s in biology or natural resources. Choosing it is my judgment."
+      },
+      {
+        "id": "fisheries-and-wildlife",
+        "need": "nice-to-have",
+        "why": "BLS gives wildlife technician and marine fisheries technician as examples of this job, and it’s a common kind of first job in the field. Choosing it is my judgment."
+      }
+    ],
+    "mostlySelfEmployed": false,
+    "artOrDesign": false,
+    "decision": {
+      "answer": "yes",
+      "by": "Richard",
+      "date": "2026-12-31"
+    }
+  },
+  {
+    "id": "chemist",
+    "name": "Chemist",
+    "blsCode": "19-2031",
+    "blsName": "Chemists",
+    "codeSource": "downloads/occupation.xlsx, sheet “Table 1.2”, row 191",
+    "majors": [
+      {
+        "id": "biochemistry",
+        "need": "nice-to-have",
+        "why": "BLS says it starts with a bachelor’s degree in chemistry or a related field. Choosing it for biochemistry is my judgment."
+      },
+      {
+        "id": "chemistry",
+        "need": "must-have",
+        "why": "One of the most common jobs for people with a physical science degree in the BLS field-of-degree data (2024), and the job the degree prepares students for."
+      },
+      {
+        "id": "forensic-science",
+        "need": "nice-to-have",
+        "why": "BLS counts forensic chemists as chemists, and one of this major’s federal codes is forensic chemistry. Choosing it is my judgment."
+      }
+    ],
+    "mostlySelfEmployed": false,
+    "artOrDesign": false,
+    "decision": {
+      "answer": "yes",
+      "by": "Richard",
+      "date": "2026-12-31"
+    }
+  },
+  {
+    "id": "forensic-science-technician",
+    "name": "Forensic science technician",
+    "blsCode": "19-4092",
+    "blsName": "Forensic Science Technicians",
+    "codeSource": "downloads/occupation.xlsx, sheet “Table 1.2”, row 228; definition at https://www.bls.gov/soc/2018/major_groups.htm",
+    "majors": [
+      {
+        "id": "forensic-science",
+        "need": "must-have",
+        "why": "The job the degree prepares students for. BLS names forensic science as one of the degrees people start with."
+      }
+    ],
+    "mostlySelfEmployed": false,
+    "artOrDesign": false,
+    "decision": {
+      "answer": "yes",
+      "by": "Richard",
+      "date": "2026-12-31"
+    }
+  },
+  {
+    "id": "geoscientist",
+    "name": "Geoscientist",
+    "blsCode": "19-2042",
+    "blsName": "Geoscientists, Except Hydrologists and Geographers",
+    "codeSource": "downloads/occupation.xlsx, sheet “Table 1.2”, row 195; definition at https://www.bls.gov/soc/2018/major_groups.htm",
+    "majors": [
+      {
+        "id": "geology",
+        "need": "must-have",
+        "why": "One of the most common jobs for people with a physical science degree in the BLS field-of-degree data (2024), and the job the degree prepares students for."
+      }
+    ],
+    "mostlySelfEmployed": false,
+    "artOrDesign": false,
+    "decision": {
+      "answer": "yes",
+      "by": "Richard",
+      "date": "2026-12-31"
+    }
+  },
+  {
+    "id": "hydrologist",
+    "name": "Hydrologist",
+    "blsCode": "19-2043",
+    "blsName": "Hydrologists",
+    "codeSource": "downloads/occupation.xlsx, sheet “Table 1.2”, row 196",
+    "majors": [
+      {
+        "id": "geology",
+        "need": "nice-to-have",
+        "why": "BLS names geology first among the degrees for this job. Choosing it is my judgment, because it’s a small job and isn’t in the BLS top ten."
+      },
+      {
+        "id": "environmental-science",
+        "need": "nice-to-have",
+        "why": "It studies water, including pollution. BLS mentions environmental science programs on its page for this job. Choosing it is my judgment, because geology and hydrology degrees are named first."
+      }
+    ],
+    "mostlySelfEmployed": false,
+    "artOrDesign": false,
+    "decision": {
+      "answer": "yes",
+      "by": "Richard",
+      "date": "2026-12-31"
+    }
+  },
+  {
+    "id": "physicist",
+    "name": "Physicist",
+    "blsCode": "19-2012",
+    "blsName": "Physicists",
+    "codeSource": "downloads/occupation.xlsx, sheet “Table 1.2”, row 188",
+    "majors": [
+      {
+        "id": "physics",
+        "need": "must-have",
+        "why": "It’s the job closest to the subject itself, and the guide would mislead students if it didn’t say how much school it usually takes. Choosing it is my judgment, because it isn’t in the BLS top ten."
+      }
+    ],
+    "mostlySelfEmployed": false,
+    "artOrDesign": false,
+    "decision": {
+      "answer": "yes",
+      "by": "Richard",
+      "date": "2026-12-31"
+    }
+  },
+  {
+    "id": "software-developer",
+    "name": "Software developer",
+    "blsCode": "15-1252",
+    "blsName": "Software Developers",
+    "codeSource": "downloads/occupation.xlsx, sheet “Table 1.2”, row 109",
+    "majors": [
+      {
+        "id": "physics",
+        "need": "nice-to-have",
+        "why": "One of the most common jobs for people with a physical science degree in the BLS field-of-degree data (2024), and it usually starts with a bachelor’s."
+      },
+      {
+        "id": "computer-science",
+        "need": "must-have",
+        "why": "The most common job for people with a computing degree in the BLS field-of-degree data (2024), by a wide margin. Leaving it out would hide where most of the field goes."
+      },
+      {
+        "id": "data-science",
+        "need": "nice-to-have",
+        "why": "Data science students learn to code, and this is the most common job for both computing and math degrees in the BLS field-of-degree data (2024). Choosing it for data science is my judgment."
+      },
+      {
+        "id": "game-design-and-development",
+        "need": "nice-to-have",
+        "why": "Games are software, and programs that teach game development teach coding. Choosing it is my judgment, because the BLS field-of-degree pages I opened don’t name game design."
+      },
+      {
+        "id": "information-systems",
+        "need": "nice-to-have",
+        "why": "The most common job for people with a computing degree in the BLS field-of-degree data (2024), which includes information systems."
+      },
+      {
+        "id": "mathematics",
+        "need": "must-have",
+        "why": "The most common job for people with a math degree in the BLS field-of-degree data (2024). Leaving it out would hide where many math graduates go."
+      },
+      {
+        "id": "software-engineering",
+        "need": "must-have",
+        "why": "BLS gives “software engineer” as an example of this job, and it’s the job the degree prepares students for. The guide would mislead students without it."
+      },
+      {
+        "id": "aerospace-engineering",
+        "need": "nice-to-have",
+        "why": "The most common job for people with an engineering degree in the BLS field-of-degree data (2024), and BLS names engineering as a related degree for it. Choosing it for this major is my judgment."
+      },
+      {
+        "id": "computer-engineering",
+        "need": "must-have",
+        "why": "The most common job for people with an engineering degree in the BLS field-of-degree data (2024), which includes computer engineering, and a much bigger job than computer hardware engineer. Leaving it out would hide where many graduates may go."
+      },
+      {
+        "id": "electrical-engineering",
+        "need": "nice-to-have",
+        "why": "The most common job for people with an engineering degree in the BLS field-of-degree data (2024), and electrical engineering is the largest part of that data. BLS names engineering as a related degree for it."
+      },
+      {
+        "id": "cognitive-science",
+        "need": "must-have",
+        "why": "It’s one of the ten most common jobs in the BLS field-of-degree group that includes cognitive science, and many of these programs teach coding. Making it the must-have is my judgment, because no single job defines this major."
+      }
+    ],
+    "mostlySelfEmployed": false,
+    "artOrDesign": false,
+    "decision": {
+      "answer": "yes",
+      "by": "Richard",
+      "date": "2026-12-31"
+    }
+  },
+  {
+    "id": "computer-systems-analyst",
+    "name": "Computer systems analyst",
+    "blsCode": "15-1211",
+    "blsName": "Computer Systems Analysts",
+    "codeSource": "downloads/occupation.xlsx, sheet “Table 1.2”, row 96",
+    "majors": [
+      {
+        "id": "computer-science",
+        "need": "nice-to-have",
+        "why": "One of the ten most common jobs for people with a computing degree in the BLS field-of-degree data (2024), and it usually starts with a bachelor’s."
+      },
+      {
+        "id": "information-systems",
+        "need": "must-have",
+        "why": "BLS names information systems as a common degree for this job, and it’s one of the ten most common jobs for people with a computing degree in the BLS field-of-degree data (2024). It’s the closest match to what the major teaches."
+      },
+      {
+        "id": "software-engineering",
+        "need": "nice-to-have",
+        "why": "One of the ten most common jobs for people with a computing degree in the BLS field-of-degree data (2024), and it uses the planning part of the degree. Choosing it for this major is my judgment."
+      }
+    ],
+    "mostlySelfEmployed": false,
+    "artOrDesign": false,
+    "decision": {
+      "answer": "yes",
+      "by": "Richard",
+      "date": "2026-12-31"
+    }
+  },
+  {
+    "id": "network-administrator",
+    "name": "Network administrator",
+    "blsCode": "15-1244",
+    "blsName": "Network and Computer Systems Administrators",
+    "codeSource": "downloads/occupation.xlsx, sheet “Table 1.2”, row 106",
+    "majors": [
+      {
+        "id": "cybersecurity",
+        "need": "nice-to-have",
+        "why": "BLS says many security analysts first worked in an IT department, often in this job. Choosing it is my judgment, because it isn’t in the BLS top ten for computing degrees."
+      },
+      {
+        "id": "information-technology",
+        "need": "must-have",
+        "why": "It’s the closest BLS job to setting up and running networks, which is what the major teaches, and BLS lists a bachelor’s as the typical start. Choosing it is my judgment, because it isn’t in the BLS top ten."
+      }
+    ],
+    "mostlySelfEmployed": false,
+    "artOrDesign": false,
+    "decision": {
+      "answer": "yes",
+      "by": "Richard",
+      "date": "2026-12-31"
+    }
+  },
+  {
+    "id": "software-tester",
+    "name": "Software tester",
+    "blsCode": "15-1253",
+    "blsName": "Software Quality Assurance Analysts and Testers",
+    "codeSource": "downloads/occupation.xlsx, sheet “Table 1.2”, row 110",
+    "majors": [
+      {
+        "id": "game-design-and-development",
+        "need": "nice-to-have",
+        "why": "Games have to be tested before they’re released. Choosing it is my judgment, and its figures cover testers of all software."
+      },
+      {
+        "id": "software-engineering",
+        "need": "nice-to-have",
+        "why": "Testing is a core part of the degree, and BLS covers this job on the same page as software developers. Choosing it is my judgment."
+      }
+    ],
+    "mostlySelfEmployed": false,
+    "artOrDesign": false,
+    "decision": {
+      "answer": "yes",
+      "by": "Richard",
+      "date": "2026-12-31"
+    }
+  },
+  {
+    "id": "data-scientist",
+    "name": "Data scientist",
+    "blsCode": "15-2051",
+    "blsName": "Data Scientists",
+    "codeSource": "downloads/occupation.xlsx, sheet “Table 1.2”, row 119",
+    "majors": [
+      {
+        "id": "computer-science",
+        "need": "nice-to-have",
+        "why": "BLS names computer science as a common degree for this job. Choosing it is my judgment, because it isn’t in the BLS top ten for computing degrees."
+      },
+      {
+        "id": "data-science",
+        "need": "must-have",
+        "why": "It’s the job the degree is named for, and the guide would mislead students without it. Choosing it is my judgment, because the BLS field-of-degree data doesn’t name data science."
+      },
+      {
+        "id": "mathematics",
+        "need": "nice-to-have",
+        "why": "One of the most common jobs for people with a math degree in the BLS field-of-degree data (2024), and BLS names math as a common degree for it."
+      },
+      {
+        "id": "statistics",
+        "need": "nice-to-have",
+        "why": "One of the most common jobs for people with a math or statistics degree in the BLS field-of-degree data (2024), and it usually starts with a bachelor’s."
+      },
+      {
+        "id": "cognitive-science",
+        "need": "nice-to-have",
+        "why": "It uses the statistics and computer modeling in the major, though BLS names math and computing degrees for it. Choosing it is my judgment."
+      }
+    ],
+    "mostlySelfEmployed": false,
+    "artOrDesign": false,
+    "decision": {
+      "answer": "yes",
+      "by": "Richard",
+      "date": "2026-12-31"
+    }
+  },
+  {
+    "id": "statistician",
+    "name": "Statistician",
+    "blsCode": "15-2041",
+    "blsName": "Statisticians",
+    "codeSource": "downloads/occupation.xlsx, sheet “Table 1.2”, row 118",
+    "majors": [
+      {
+        "id": "statistics",
+        "need": "must-have",
+        "why": "It’s the job the degree is named for, and the guide would mislead students if it didn’t say that it usually takes a master’s. Choosing it is my judgment, because it isn’t in the BLS top ten."
+      }
+    ],
+    "mostlySelfEmployed": false,
+    "artOrDesign": false,
+    "decision": {
+      "answer": "yes",
+      "by": "Richard",
+      "date": "2026-12-31"
+    }
+  },
+  {
+    "id": "actuary",
+    "name": "Actuary",
+    "blsCode": "15-2011",
+    "blsName": "Actuaries",
+    "codeSource": "downloads/occupation.xlsx, sheet “Table 1.2”, row 115",
+    "majors": [
+      {
+        "id": "mathematics",
+        "need": "nice-to-have",
+        "why": "One of the ten most common jobs for people with a math degree in the BLS field-of-degree data (2024), and BLS names math first among the degrees that lead to it."
+      },
+      {
+        "id": "statistics",
+        "need": "nice-to-have",
+        "why": "One of the ten most common jobs for people with a math or statistics degree in the BLS field-of-degree data (2024), and its exams and coursework include statistics."
+      }
+    ],
+    "mostlySelfEmployed": false,
+    "artOrDesign": false,
+    "decision": {
+      "answer": "yes",
+      "by": "Richard",
+      "date": "2026-12-31"
+    }
+  },
+  {
+    "id": "special-effects-artist-or-animator",
+    "name": "Special effects artist or animator",
+    "blsCode": "27-1014",
+    "blsName": "Special Effects Artists and Animators",
+    "codeSource": "downloads/occupation.xlsx, sheet “Table 1.2”, row 362; definition at https://www.bls.gov/soc/2018/major_groups.htm",
+    "majors": [
+      {
+        "id": "game-design-and-development",
+        "need": "nice-to-have",
+        "why": "The BLS definition includes work for computer games, and BLS mentions game design degrees for this job. Choosing it is my judgment."
+      },
+      {
+        "id": "animation",
+        "need": "must-have",
+        "why": "It’s the job the major is named for, and BLS names animation as a typical degree for it. The guide would mislead students without it."
+      },
+      {
+        "id": "film-and-video-production",
+        "need": "nice-to-have",
+        "why": "The BLS definition includes work on movies and music videos. Choosing it is my judgment."
+      },
+      {
+        "id": "graphic-design",
+        "need": "nice-to-have",
+        "why": "It covers moving images for ads and video, and BLS names computer graphics as a typical degree for it. Choosing it is my judgment."
+      }
+    ],
+    "mostlySelfEmployed": true,
+    "artOrDesign": true,
+    "decision": {
+      "answer": "yes",
+      "by": "Richard",
+      "date": "2026-12-31"
+    }
+  },
+  {
+    "id": "aerospace-engineer",
+    "name": "Aerospace engineer",
+    "blsCode": "17-2011",
+    "blsName": "Aerospace Engineers",
+    "codeSource": "downloads/occupation.xlsx, sheet “Table 1.2”, row 130; definition at https://www.bls.gov/soc/2018/major_groups.htm",
+    "majors": [
+      {
+        "id": "aerospace-engineering",
+        "need": "must-have",
+        "why": "BLS says this job typically starts with a bachelor’s in aerospace engineering or a related field, and it’s one of the ten most common jobs for people with an engineering degree in the BLS field-of-degree data (2024). The guide would mislead students without it."
+      },
+      {
+        "id": "mechanical-engineering",
+        "need": "nice-to-have",
+        "why": "One of the ten most common jobs for people with an engineering degree in the BLS field-of-degree data (2024). BLS lists mechanical engineer as similar to it. Choosing it for this major is my judgment."
+      }
+    ],
+    "mostlySelfEmployed": false,
+    "artOrDesign": false,
+    "decision": {
+      "answer": "yes",
+      "by": "Richard",
+      "date": "2026-12-31"
+    }
+  },
+  {
+    "id": "bioengineer-or-biomedical-engineer",
+    "name": "Bioengineer or biomedical engineer",
+    "blsCode": "17-2031",
+    "blsName": "Bioengineers and Biomedical Engineers",
+    "codeSource": "downloads/occupation.xlsx, sheet “Table 1.2”, row 132; definition at https://www.bls.gov/soc/2018/major_groups.htm",
+    "majors": [
+      {
+        "id": "biomedical-engineering",
+        "need": "must-have",
+        "why": "BLS says this job typically starts with a bachelor’s in bioengineering, biomedical engineering or a related engineering field. The guide would mislead students without it."
+      }
+    ],
+    "mostlySelfEmployed": false,
+    "artOrDesign": false,
+    "decision": {
+      "answer": "yes",
+      "by": "Richard",
+      "date": "2026-12-31"
+    }
+  },
+  {
+    "id": "chemical-engineer",
+    "name": "Chemical engineer",
+    "blsCode": "17-2041",
+    "blsName": "Chemical Engineers",
+    "codeSource": "downloads/occupation.xlsx, sheet “Table 1.2”, row 133; definition at https://www.bls.gov/soc/2018/major_groups.htm",
+    "majors": [
+      {
+        "id": "chemical-engineering",
+        "need": "must-have",
+        "why": "BLS says this job typically starts with a bachelor’s in chemical engineering or a related field. The guide would mislead students without it."
+      }
+    ],
+    "mostlySelfEmployed": false,
+    "artOrDesign": false,
+    "decision": {
+      "answer": "yes",
+      "by": "Richard",
+      "date": "2026-12-31"
+    }
+  },
+  {
+    "id": "civil-engineer",
+    "name": "Civil engineer",
+    "blsCode": "17-2051",
+    "blsName": "Civil Engineers",
+    "codeSource": "downloads/occupation.xlsx, sheet “Table 1.2”, row 134; definition at https://www.bls.gov/soc/2018/major_groups.htm",
+    "majors": [
+      {
+        "id": "civil-engineering",
+        "need": "must-have",
+        "why": "BLS says this job typically starts with a bachelor’s in civil engineering or a related field, and it’s the third most common job for people with an engineering degree in the BLS field-of-degree data (2024). The guide would mislead students without it."
+      },
+      {
+        "id": "environmental-engineering",
+        "need": "nice-to-have",
+        "why": "The third most common job for people with an engineering degree in the BLS field-of-degree data (2024). BLS lists it as similar to environmental engineer, and it includes water systems. Choosing it for this major is my judgment."
+      }
+    ],
+    "mostlySelfEmployed": false,
+    "artOrDesign": false,
+    "decision": {
+      "answer": "yes",
+      "by": "Richard",
+      "date": "2026-12-31"
+    }
+  },
+  {
+    "id": "construction-manager",
+    "name": "Construction manager",
+    "blsCode": "11-9021",
+    "blsName": "Construction Managers",
+    "codeSource": "downloads/occupation.xlsx, sheet “Table 1.2”, row 30",
+    "majors": [
+      {
+        "id": "civil-engineering",
+        "need": "nice-to-have",
+        "why": "BLS names engineering as a typical degree for this job, and lists civil engineer as similar. Choosing it is my judgment."
+      },
+      {
+        "id": "architecture",
+        "need": "nice-to-have",
+        "why": "One of the ten most common jobs for people with an architecture degree in the same BLS data. It shows the building side of the work."
+      }
+    ],
+    "mostlySelfEmployed": true,
+    "artOrDesign": false,
+    "decision": {
+      "answer": "yes",
+      "by": "Richard",
+      "date": "2026-12-31"
+    }
+  },
+  {
+    "id": "computer-hardware-engineer",
+    "name": "Computer hardware engineer",
+    "blsCode": "17-2061",
+    "blsName": "Computer Hardware Engineers",
+    "codeSource": "downloads/occupation.xlsx, sheet “Table 1.2”, row 135; definition at https://www.bls.gov/soc/2018/major_groups.htm",
+    "majors": [
+      {
+        "id": "computer-engineering",
+        "need": "must-have",
+        "why": "BLS says this job typically starts with a bachelor’s in computer engineering or a related field. It’s the closest match to the major, and the guide would mislead students without it."
+      },
+      {
+        "id": "electrical-engineering",
+        "need": "nice-to-have",
+        "why": "BLS names electrical engineering as a related degree for this job. Choosing it is my judgment."
+      }
+    ],
+    "mostlySelfEmployed": false,
+    "artOrDesign": false,
+    "decision": {
+      "answer": "yes",
+      "by": "Richard",
+      "date": "2026-12-31"
+    }
+  },
+  {
+    "id": "electrical-engineer",
+    "name": "Electrical engineer",
+    "blsCode": "17-2071",
+    "blsName": "Electrical Engineers",
+    "codeSource": "downloads/occupation.xlsx, sheet “Table 1.2”, row 137; definition at https://www.bls.gov/soc/2018/major_groups.htm",
+    "majors": [
+      {
+        "id": "computer-engineering",
+        "need": "nice-to-have",
+        "why": "One of the ten most common jobs for people with an engineering degree in the BLS field-of-degree data (2024), and it uses the circuits half of the major. Choosing it is my judgment."
+      },
+      {
+        "id": "electrical-engineering",
+        "need": "must-have",
+        "why": "BLS says this job typically starts with a bachelor’s in electrical engineering or a related field, and it’s one of the ten most common jobs for people with an engineering degree in the BLS field-of-degree data (2024). The guide would mislead students without it."
+      }
+    ],
+    "mostlySelfEmployed": false,
+    "artOrDesign": false,
+    "decision": {
+      "answer": "yes",
+      "by": "Richard",
+      "date": "2026-12-31"
+    }
+  },
+  {
+    "id": "environmental-engineer",
+    "name": "Environmental engineer",
+    "blsCode": "17-2081",
+    "blsName": "Environmental Engineers",
+    "codeSource": "downloads/occupation.xlsx, sheet “Table 1.2”, row 139; definition at https://www.bls.gov/soc/2018/major_groups.htm",
+    "majors": [
+      {
+        "id": "chemical-engineering",
+        "need": "nice-to-have",
+        "why": "BLS names chemical engineering as a related degree for this job. Choosing it is my judgment."
+      },
+      {
+        "id": "civil-engineering",
+        "need": "nice-to-have",
+        "why": "BLS names civil engineering as a related degree for this job. Choosing it is my judgment."
+      },
+      {
+        "id": "environmental-engineering",
+        "need": "must-have",
+        "why": "BLS says this job typically starts with a bachelor’s in environmental engineering or a related field. The guide would mislead students without it."
+      }
+    ],
+    "mostlySelfEmployed": false,
+    "artOrDesign": false,
+    "decision": {
+      "answer": "yes",
+      "by": "Richard",
+      "date": "2026-12-31"
+    }
+  },
+  {
+    "id": "industrial-engineer",
+    "name": "Industrial engineer",
+    "blsCode": "17-2112",
+    "blsName": "Industrial Engineers",
+    "codeSource": "downloads/occupation.xlsx, sheet “Table 1.2”, row 142; definition at https://www.bls.gov/soc/2018/major_groups.htm",
+    "majors": [
+      {
+        "id": "biomedical-engineering",
+        "need": "nice-to-have",
+        "why": "O*NET gives “quality engineer” as a title for this job, and BLS says other engineering degrees can lead to it. Choosing it for quality work at medical device companies is my judgment."
+      },
+      {
+        "id": "chemical-engineering",
+        "need": "nice-to-have",
+        "why": "O*NET gives “process engineer” as a title for this job, and BLS says other engineering degrees can lead to it. Choosing it for this major is my judgment."
+      },
+      {
+        "id": "industrial-and-systems-engineering",
+        "need": "must-have",
+        "why": "BLS says this job typically starts with a bachelor’s in industrial engineering or a related field, and it’s one of the ten most common jobs for people with an engineering degree in the BLS field-of-degree data (2024). The guide would mislead students without it."
+      },
+      {
+        "id": "mechanical-engineering",
+        "need": "nice-to-have",
+        "why": "BLS names mechanical engineering as a related degree for this job, and it’s one of the ten most common jobs for people with an engineering degree in the BLS field-of-degree data (2024)."
+      }
+    ],
+    "mostlySelfEmployed": false,
+    "artOrDesign": false,
+    "decision": {
+      "answer": "yes",
+      "by": "Richard",
+      "date": "2026-12-31"
+    }
+  },
+  {
+    "id": "mechanical-engineer",
+    "name": "Mechanical engineer",
+    "blsCode": "17-2141",
+    "blsName": "Mechanical Engineers",
+    "codeSource": "downloads/occupation.xlsx, sheet “Table 1.2”, row 145; definition at https://www.bls.gov/soc/2018/major_groups.htm",
+    "majors": [
+      {
+        "id": "aerospace-engineering",
+        "need": "nice-to-have",
+        "why": "One of the ten most common jobs for people with an engineering degree in the BLS field-of-degree data (2024). BLS lists it as similar to aerospace engineer. Choosing it for this major is my judgment."
+      },
+      {
+        "id": "biomedical-engineering",
+        "need": "nice-to-have",
+        "why": "One of the ten most common jobs for people with an engineering degree in the BLS field-of-degree data (2024). BLS lists it as similar to biomedical engineer. Choosing it for this major is my judgment."
+      },
+      {
+        "id": "mechanical-engineering",
+        "need": "must-have",
+        "why": "BLS says this job typically starts with a bachelor’s in mechanical engineering or mechanical engineering technology, and it’s one of the ten most common jobs for people with an engineering degree in the BLS field-of-degree data (2024). The guide would mislead students without it."
+      }
+    ],
+    "mostlySelfEmployed": false,
+    "artOrDesign": false,
+    "decision": {
+      "answer": "yes",
+      "by": "Richard",
+      "date": "2026-12-31"
+    }
+  },
+  {
+    "id": "physician-assistant",
+    "name": "Physician assistant",
+    "blsCode": "29-1071",
+    "blsName": "Physician Assistants",
+    "codeSource": "downloads/occupation.xlsx, sheet “Table 1.2”, row 425",
+    "majors": [
+      {
+        "id": "biomedical-sciences",
+        "need": "nice-to-have",
+        "why": "BLS says people who enter these programs often have a bachelor’s in healthcare or a related field, such as biology. It shows a shorter path to treating patients. Choosing it is my judgment."
+      },
+      {
+        "id": "health-sciences",
+        "need": "nice-to-have",
+        "why": "BLS says people who enter these programs often have a bachelor’s in healthcare or a related field. Choosing it is my judgment."
+      }
+    ],
+    "mostlySelfEmployed": false,
+    "artOrDesign": false,
+    "decision": {
+      "answer": "yes",
+      "by": "Richard",
+      "date": "2026-12-31"
+    }
+  },
+  {
+    "id": "speech-language-pathologist",
+    "name": "Speech-language pathologist",
+    "blsCode": "29-1127",
+    "blsName": "Speech-Language Pathologists",
+    "codeSource": "downloads/occupation.xlsx, sheet “Table 1.2”, row 433",
+    "majors": [
+      {
+        "id": "communication-sciences-and-disorders",
+        "need": "must-have",
+        "why": "One of the ten most common jobs for people with a healthcare degree in the BLS field-of-degree data (2024), and the job most closely tied to this major. The guide would mislead students without it."
+      },
+      {
+        "id": "linguistics",
+        "need": "nice-to-have",
+        "why": "It uses what linguistics teaches about sounds and how children learn to talk. It needs a master’s and a license. Choosing it is my judgment."
+      }
+    ],
+    "mostlySelfEmployed": false,
+    "artOrDesign": false,
+    "decision": {
+      "answer": "yes",
+      "by": "Richard",
+      "date": "2026-12-31"
+    }
+  },
+  {
+    "id": "audiologist",
+    "name": "Audiologist",
+    "blsCode": "29-1181",
+    "blsName": "Audiologists",
+    "codeSource": "downloads/occupation.xlsx, sheet “Table 1.2”, row 441",
+    "majors": [
+      {
+        "id": "communication-sciences-and-disorders",
+        "need": "must-have",
+        "why": "It’s the hearing side of the major, and without it the guide would have fewer than two jobs. Choosing it is my judgment, because it isn’t in the BLS top ten."
+      }
+    ],
+    "mostlySelfEmployed": false,
+    "artOrDesign": false,
+    "decision": {
+      "answer": "yes",
+      "by": "Richard",
+      "date": "2026-12-31"
+    }
+  },
+  {
+    "id": "physical-therapist",
+    "name": "Physical therapist",
+    "blsCode": "29-1123",
+    "blsName": "Physical Therapists",
+    "codeSource": "downloads/occupation.xlsx, sheet “Table 1.2”, row 429",
+    "majors": [
+      {
+        "id": "health-sciences",
+        "need": "must-have",
+        "why": "One of the ten most common jobs for people with a healthcare degree in the BLS field-of-degree data (2024). Many jobs students expect from this major need graduate school, and the guide would hide that without an example."
+      },
+      {
+        "id": "kinesiology-and-exercise-science",
+        "need": "must-have",
+        "why": "The most common job for people with a recreation and fitness degree in the BLS field-of-degree data (2024). Leaving it out would hide where many graduates go and how much school it takes."
+      }
+    ],
+    "mostlySelfEmployed": false,
+    "artOrDesign": false,
+    "decision": {
+      "answer": "yes",
+      "by": "Richard",
+      "date": "2026-12-31"
+    }
+  },
+  {
+    "id": "occupational-therapist",
+    "name": "Occupational therapist",
+    "blsCode": "29-1122",
+    "blsName": "Occupational Therapists",
+    "codeSource": "downloads/occupation.xlsx, sheet “Table 1.2”, row 428",
+    "majors": [
+      {
+        "id": "health-sciences",
+        "need": "nice-to-have",
+        "why": "Also one of the ten most common jobs in the same BLS data. BLS says the graduate programs may accept any bachelor’s, as long as students have the science courses."
+      }
+    ],
+    "mostlySelfEmployed": false,
+    "artOrDesign": false,
+    "decision": {
+      "answer": "yes",
+      "by": "Richard",
+      "date": "2026-12-31"
+    }
+  },
+  {
+    "id": "health-education-specialist",
+    "name": "Health education specialist",
+    "blsCode": "21-1091",
+    "blsName": "Health Education Specialists",
+    "codeSource": "downloads/occupation.xlsx, sheet “Table 1.2”, row 247",
+    "majors": [
+      {
+        "id": "health-sciences",
+        "need": "nice-to-have",
+        "why": "BLS lists a bachelor’s degree as the typical start, so it shows a path without graduate school. Choosing it is my judgment."
+      },
+      {
+        "id": "nutrition-and-dietetics",
+        "need": "nice-to-have",
+        "why": "BLS says employers may accept healthcare and related majors, and it starts with a bachelor’s degree. Choosing it is my judgment."
+      },
+      {
+        "id": "public-health",
+        "need": "nice-to-have",
+        "why": "BLS lists a bachelor’s degree as the typical start, so it shows a path without graduate school. Choosing it is my judgment."
+      },
+      {
+        "id": "physical-and-health-education",
+        "need": "nice-to-have",
+        "why": "It uses the health side of the major outside a school, and it usually starts with a bachelor’s. Choosing it is my judgment."
+      }
+    ],
+    "mostlySelfEmployed": false,
+    "artOrDesign": false,
+    "decision": {
+      "answer": "yes",
+      "by": "Richard",
+      "date": "2026-12-31"
+    }
+  },
+  {
+    "id": "exercise-physiologist",
+    "name": "Exercise physiologist",
+    "blsCode": "29-1128",
+    "blsName": "Exercise Physiologists",
+    "codeSource": "downloads/occupation.xlsx, sheet “Table 1.2”, row 434",
+    "majors": [
+      {
+        "id": "kinesiology-and-exercise-science",
+        "need": "must-have",
+        "why": "BLS names exercise science and kinesiology as typical degrees for this job, and it usually starts with a bachelor’s. The guide would mislead students without it."
+      }
+    ],
+    "mostlySelfEmployed": true,
+    "artOrDesign": false,
+    "decision": {
+      "answer": "yes",
+      "by": "Richard",
+      "date": "2026-12-31"
+    }
+  },
+  {
+    "id": "athletic-trainer",
+    "name": "Athletic trainer",
+    "blsCode": "29-9091",
+    "blsName": "Athletic Trainers",
+    "codeSource": "downloads/occupation.xlsx, sheet “Table 1.2”, row 494",
+    "majors": [
+      {
+        "id": "kinesiology-and-exercise-science",
+        "need": "nice-to-have",
+        "why": "Students often connect this job with the major, and BLS says it now typically takes a master’s degree. Choosing it is my judgment."
+      }
+    ],
+    "mostlySelfEmployed": false,
+    "artOrDesign": false,
+    "decision": {
+      "answer": "yes",
+      "by": "Richard",
+      "date": "2026-12-31"
+    }
+  },
+  {
+    "id": "dietitian-or-nutritionist",
+    "name": "Dietitian or nutritionist",
+    "blsCode": "29-1031",
+    "blsName": "Dietitians and Nutritionists",
+    "codeSource": "downloads/occupation.xlsx, sheet “Table 1.2”, row 422",
+    "majors": [
+      {
+        "id": "nutrition-and-dietetics",
+        "need": "must-have",
+        "why": "BLS names dietetics and nutrition as typical degrees for this job, and it’s the job the major is named for. The guide would mislead students without it."
+      }
+    ],
+    "mostlySelfEmployed": false,
+    "artOrDesign": false,
+    "decision": {
+      "answer": "yes",
+      "by": "Richard",
+      "date": "2026-12-31"
+    }
+  },
+  {
+    "id": "epidemiologist",
+    "name": "Epidemiologist",
+    "blsCode": "19-1041",
+    "blsName": "Epidemiologists",
+    "codeSource": "downloads/occupation.xlsx, sheet “Table 1.2”, row 182",
+    "majors": [
+      {
+        "id": "public-health",
+        "need": "must-have",
+        "why": "Tracking outbreaks is the work students most often connect with public health, and BLS says it typically takes a master’s degree. The guide would mislead students without it."
+      }
+    ],
+    "mostlySelfEmployed": false,
+    "artOrDesign": false,
+    "decision": {
+      "answer": "yes",
+      "by": "Richard",
+      "date": "2026-12-31"
+    }
+  },
+  {
+    "id": "accountant-or-auditor",
+    "name": "Accountant or auditor",
+    "blsCode": "13-2011",
+    "blsName": "Accountants and Auditors",
+    "codeSource": "downloads/occupation.xlsx, sheet “Table 1.2”, row 76",
+    "majors": [
+      {
+        "id": "accounting",
+        "need": "must-have",
+        "why": "The most common job for people with a business degree in the BLS field-of-degree data (2024), and the job the major is named for. The guide would mislead students without it."
+      }
+    ],
+    "mostlySelfEmployed": false,
+    "artOrDesign": false,
+    "decision": {
+      "answer": "yes",
+      "by": "Richard",
+      "date": "2026-12-31"
+    }
+  },
+  {
+    "id": "financial-analyst",
+    "name": "Financial analyst",
+    "blsCode": "13-2051",
+    "blsName": "Financial and Investment Analysts",
+    "codeSource": "downloads/occupation.xlsx, sheet “Table 1.2”, row 81; definition at https://www.bls.gov/soc/2018/major_groups.htm",
+    "majors": [
+      {
+        "id": "finance",
+        "need": "must-have",
+        "why": "BLS names finance as the typical degree for this job and lists no experience as typical first. The guide would mislead students without it."
+      },
+      {
+        "id": "economics",
+        "need": "nice-to-have",
+        "why": "It uses the data and market analysis in the major and usually starts with a bachelor’s. Choosing it is my judgment, because BLS names finance and business as the typical degrees."
+      }
+    ],
+    "mostlySelfEmployed": false,
+    "artOrDesign": false,
+    "decision": {
+      "answer": "yes",
+      "by": "Richard",
+      "date": "2026-12-31"
+    }
+  },
+  {
+    "id": "personal-financial-advisor",
+    "name": "Personal financial advisor",
+    "blsCode": "13-2052",
+    "blsName": "Personal Financial Advisors",
+    "codeSource": "downloads/occupation.xlsx, sheet “Table 1.2”, row 82",
+    "majors": [
+      {
+        "id": "finance",
+        "need": "nice-to-have",
+        "why": "Students often connect this job with the major, and it shows a path that’s mostly working with people. Choosing it is my judgment."
+      }
+    ],
+    "mostlySelfEmployed": false,
+    "artOrDesign": false,
+    "decision": {
+      "answer": "yes",
+      "by": "Richard",
+      "date": "2026-12-31"
+    }
+  },
+  {
+    "id": "human-resources-specialist",
+    "name": "Human resources specialist",
+    "blsCode": "13-1071",
+    "blsName": "Human Resources Specialists",
+    "codeSource": "downloads/occupation.xlsx, sheet “Table 1.2”, row 62",
+    "majors": [
+      {
+        "id": "business-administration",
+        "need": "nice-to-have",
+        "why": "One of the ten most common jobs for people with a business degree in the same BLS data. BLS lists no experience as typical first, so it can be a first job."
+      },
+      {
+        "id": "human-resource-management",
+        "need": "must-have",
+        "why": "BLS names human resources as a typical degree for this job, and it’s one of the ten most common jobs for people with a business degree in the BLS field-of-degree data (2024). The guide would mislead students without it."
+      },
+      {
+        "id": "psychology",
+        "need": "nice-to-have",
+        "why": "It usually starts with a bachelor’s, and BLS has named psychology as useful coursework for it. Choosing it is my judgment, because it isn’t in the BLS top ten."
+      },
+      {
+        "id": "liberal-arts",
+        "need": "nice-to-have",
+        "why": "It usually starts with a bachelor’s and uses writing and working with people. Choosing it is my judgment, because it isn’t in the BLS top ten."
+      },
+      {
+        "id": "communication-studies",
+        "need": "nice-to-have",
+        "why": "One of the ten most common jobs for people with a communications degree in the BLS field-of-degree data for communications (2024). BLS lists no experience as typical first."
+      }
+    ],
+    "mostlySelfEmployed": false,
+    "artOrDesign": false,
+    "decision": {
+      "answer": "yes",
+      "by": "Richard",
+      "date": "2026-12-31"
+    }
+  },
+  {
+    "id": "event-planner",
+    "name": "Event planner",
+    "blsCode": "13-1121",
+    "blsName": "Meeting, Convention, and Event Planners",
+    "codeSource": "downloads/occupation.xlsx, sheet “Table 1.2”, row 69",
+    "majors": [
+      {
+        "id": "hospitality-and-tourism-management",
+        "need": "nice-to-have",
+        "why": "BLS says some event planners come from hospitality management, and it usually starts with a bachelor’s. Choosing it is my judgment."
+      },
+      {
+        "id": "sport-management",
+        "need": "nice-to-have",
+        "why": "Game days are large events, and BLS lists no experience as typical first. Choosing it is my judgment."
+      }
+    ],
+    "mostlySelfEmployed": false,
+    "artOrDesign": false,
+    "decision": {
+      "answer": "yes",
+      "by": "Richard",
+      "date": "2026-12-31"
+    }
+  },
+  {
+    "id": "public-relations-specialist",
+    "name": "Public relations specialist",
+    "blsCode": "27-3031",
+    "blsName": "Public Relations Specialists",
+    "codeSource": "downloads/occupation.xlsx, sheet “Table 1.2”, row 393; definition at https://www.bls.gov/soc/2018/major_groups.htm",
+    "majors": [
+      {
+        "id": "marketing",
+        "need": "nice-to-have",
+        "why": "BLS names business as one typical degree for this job and includes social media work in it. Choosing it is my judgment."
+      },
+      {
+        "id": "sport-management",
+        "need": "nice-to-have",
+        "why": "It covers the work of promoting a team and dealing with the press, and it usually starts with a bachelor’s. Choosing it is my judgment."
+      },
+      {
+        "id": "international-relations",
+        "need": "nice-to-have",
+        "why": "BLS names social science as a typical degree for this job and lists no experience as typical first. Choosing it is my judgment."
+      },
+      {
+        "id": "political-science",
+        "need": "nice-to-have",
+        "why": "BLS names social science as a typical degree for this job. The work includes speaking for an organization, which fits campaigns and public offices. Choosing it is my judgment."
+      },
+      {
+        "id": "creative-writing",
+        "need": "nice-to-have",
+        "why": "It’s a salaried job built on writing for an audience. BLS names communications, social science and business degrees for it, not English, so choosing it is my judgment."
+      },
+      {
+        "id": "liberal-arts",
+        "need": "nice-to-have",
+        "why": "It uses writing and knowing a little about many subjects, and it usually starts with a bachelor’s. Choosing it is my judgment, because it isn’t in the BLS top ten."
+      },
+      {
+        "id": "communication-studies",
+        "need": "must-have",
+        "why": "BLS names communications as a typical degree for this job and lists no experience as typical first. The other jobs here are open to many majors, so the guide would mislead students without one that asks for this degree."
+      },
+      {
+        "id": "journalism",
+        "need": "nice-to-have",
+        "why": "BLS names communications as a typical degree for this job, and it uses the same interviewing and writing skills. There are far more of these jobs than news jobs. Choosing it is my judgment."
+      }
+    ],
+    "mostlySelfEmployed": false,
+    "artOrDesign": false,
+    "decision": {
+      "answer": "yes",
+      "by": "Richard",
+      "date": "2026-12-31"
+    }
+  },
+  {
+    "id": "coach-or-scout",
+    "name": "Coach or scout",
+    "blsCode": "27-2022",
+    "blsName": "Coaches and Scouts",
+    "codeSource": "downloads/occupation.xlsx, sheet “Table 1.2”, row 379; definition at https://www.bls.gov/soc/2018/major_groups.htm",
+    "majors": [
+      {
+        "id": "sport-management",
+        "need": "nice-to-have",
+        "why": "One of the ten most common jobs for people with a recreation and fitness degree in the BLS field-of-degree data (2024). BLS names sports management among the fields coaches study."
+      },
+      {
+        "id": "physical-and-health-education",
+        "need": "nice-to-have",
+        "why": "BLS names physical education as a field coaches study, and says high schools often hire teachers to coach."
+      }
+    ],
+    "mostlySelfEmployed": false,
+    "artOrDesign": false,
+    "decision": {
+      "answer": "yes",
+      "by": "Richard",
+      "date": "2026-12-31"
+    }
+  },
+  {
+    "id": "anthropologist-or-archeologist",
+    "name": "Anthropologist or archeologist",
+    "blsCode": "19-3091",
+    "blsName": "Anthropologists and Archeologists",
+    "codeSource": "downloads/occupation.xlsx, sheet “Table 1.2”, row 209; https://www.bls.gov/ooh/life-physical-and-social-science/anthropologists-and-archeologists.htm",
+    "majors": [
+      {
+        "id": "anthropology",
+        "need": "must-have",
+        "why": "It’s the job the major is named for, and BLS says it typically needs at least a master’s. The guide would mislead students without it."
+      }
+    ],
+    "mostlySelfEmployed": false,
+    "artOrDesign": false,
+    "decision": {
+      "answer": "yes",
+      "by": "Richard",
+      "date": "2026-12-31"
+    }
+  },
+  {
+    "id": "social-science-research-assistant",
+    "name": "Social science research assistant",
+    "blsCode": "19-4061",
+    "blsName": "Social Science Research Assistants",
+    "codeSource": "downloads/occupation.xlsx, sheet “Table 1.2”, row 225; job titles at https://www.onetonline.org/link/details/19-4061.00",
+    "majors": [
+      {
+        "id": "anthropology",
+        "need": "nice-to-have",
+        "why": "BLS says people with a bachelor’s in anthropology and some field or internship experience can work as research assistants."
+      },
+      {
+        "id": "cognitive-science",
+        "need": "nice-to-have",
+        "why": "O*NET says this job includes helping with lab and survey research, and it lets a student try research before graduate school. Choosing it is my judgment."
+      },
+      {
+        "id": "criminology",
+        "need": "nice-to-have",
+        "why": "The major teaches how to collect and study crime data, and this job helps researchers do that. Choosing it is my judgment."
+      },
+      {
+        "id": "sociology",
+        "need": "nice-to-have",
+        "why": "It uses the survey and interview skills in the major, and it usually starts with a bachelor’s. Choosing it is my judgment."
+      }
+    ],
+    "mostlySelfEmployed": false,
+    "artOrDesign": false,
+    "decision": {
+      "answer": "yes",
+      "by": "Richard",
+      "date": "2026-12-31"
+    }
+  },
+  {
+    "id": "economist",
+    "name": "Economist",
+    "blsCode": "19-3011",
+    "blsName": "Economists",
+    "codeSource": "downloads/occupation.xlsx, sheet “Table 1.2”, row 199; https://www.bls.gov/ooh/life-physical-and-social-science/economists.htm",
+    "majors": [
+      {
+        "id": "economics",
+        "need": "must-have",
+        "why": "It’s the job the major is named for, and BLS says it typically needs at least a master’s. The guide would mislead students without it."
+      }
+    ],
+    "mostlySelfEmployed": false,
+    "artOrDesign": false,
+    "decision": {
+      "answer": "yes",
+      "by": "Richard",
+      "date": "2026-12-31"
+    }
+  },
+  {
+    "id": "budget-analyst",
+    "name": "Budget analyst",
+    "blsCode": "13-2031",
+    "blsName": "Budget Analysts",
+    "codeSource": "downloads/occupation.xlsx, sheet “Table 1.2”, row 78; https://www.bls.gov/ooh/business-and-financial/budget-analysts.htm",
+    "majors": [
+      {
+        "id": "economics",
+        "need": "nice-to-have",
+        "why": "BLS names social science as a typical degree for this job and says economics and statistics courses help. It shows a path into government work."
+      }
+    ],
+    "mostlySelfEmployed": false,
+    "artOrDesign": false,
+    "decision": {
+      "answer": "yes",
+      "by": "Richard",
+      "date": "2026-12-31"
+    }
+  },
+  {
+    "id": "writer-or-author",
+    "name": "Writer or author",
+    "blsCode": "27-3043",
+    "blsName": "Writers and Authors",
+    "codeSource": "downloads/occupation.xlsx, sheet “Table 1.2”, row 397; definition at https://www.bls.gov/soc/2018/major_groups.htm",
+    "majors": [
+      {
+        "id": "creative-writing",
+        "need": "must-have",
+        "why": "It’s the job students picture when they choose this major, and one of the ten most common jobs for people with an English degree in the BLS field-of-degree data (2024), which includes writing degrees. The guide would mislead students without it."
+      },
+      {
+        "id": "english-literature",
+        "need": "nice-to-have",
+        "why": "One of the ten most common jobs for people with an English degree in the same BLS data, and BLS names English as a typical degree for it."
+      }
+    ],
+    "mostlySelfEmployed": true,
+    "artOrDesign": false,
+    "decision": {
+      "answer": "yes",
+      "by": "Richard",
+      "date": "2026-12-31"
+    }
+  },
+  {
+    "id": "editor",
+    "name": "Editor",
+    "blsCode": "27-3041",
+    "blsName": "Editors",
+    "codeSource": "downloads/occupation.xlsx, sheet “Table 1.2”, row 395; https://www.bls.gov/ooh/media-and-communication/editors.htm",
+    "majors": [
+      {
+        "id": "creative-writing",
+        "need": "nice-to-have",
+        "why": "BLS names English as a typical degree for editors, and the major teaches students to improve drafts. Choosing it is my judgment, because it isn’t in the BLS top ten."
+      },
+      {
+        "id": "english-literature",
+        "need": "nice-to-have",
+        "why": "BLS names English as a typical degree for editors, and the job uses close reading every day. Choosing it is my judgment, because it isn’t in the BLS top ten."
+      },
+      {
+        "id": "journalism",
+        "need": "nice-to-have",
+        "why": "Editors check and improve news stories, and BLS lists some related experience first. Choosing it is my judgment, because it isn’t in the BLS top ten for communications degrees."
+      }
+    ],
+    "mostlySelfEmployed": false,
+    "artOrDesign": false,
+    "decision": {
+      "answer": "yes",
+      "by": "Richard",
+      "date": "2026-12-31"
+    }
+  },
+  {
+    "id": "technical-writer",
+    "name": "Technical writer",
+    "blsCode": "27-3042",
+    "blsName": "Technical Writers",
+    "codeSource": "downloads/occupation.xlsx, sheet “Table 1.2”, row 396; https://www.bls.gov/ooh/media-and-communication/technical-writers.htm",
+    "majors": [
+      {
+        "id": "creative-writing",
+        "need": "nice-to-have",
+        "why": "BLS names English as a typical degree for this job, and far fewer people in it work for themselves than in writer or author. Choosing it is my judgment."
+      },
+      {
+        "id": "linguistics",
+        "need": "nice-to-have",
+        "why": "It’s a job about making language clear, and it usually starts with a bachelor’s. BLS names English and communications degrees, not linguistics, so choosing it is my judgment."
+      }
+    ],
+    "mostlySelfEmployed": false,
+    "artOrDesign": false,
+    "decision": {
+      "answer": "yes",
+      "by": "Richard",
+      "date": "2026-12-31"
+    }
+  },
+  {
+    "id": "graphic-designer",
+    "name": "Graphic designer",
+    "blsCode": "27-1024",
+    "blsName": "Graphic Designers",
+    "codeSource": "downloads/occupation.xlsx, sheet “Table 1.2”, row 368; definition at https://www.bls.gov/soc/2018/major_groups.htm",
+    "majors": [
+      {
+        "id": "animation",
+        "need": "nice-to-have",
+        "why": "Listed second, after elementary school teacher, among the most common jobs for people with an arts degree in the BLS field-of-degree data for fine and performing arts (2024). That data doesn’t show animation alone, so choosing it is my judgment."
+      },
+      {
+        "id": "graphic-design",
+        "need": "must-have",
+        "why": "It’s the job the major is named for, and it’s listed second, after elementary school teacher, among the most common jobs for people with an arts degree in the BLS field-of-degree data for fine and performing arts (2024). The guide would mislead students without it."
+      },
+      {
+        "id": "studio-art",
+        "need": "nice-to-have",
+        "why": "Listed second, after elementary school teacher, among the most common jobs for people with an arts degree in the BLS field-of-degree data for fine and performing arts (2024), and BLS names fine arts as a related degree for it."
+      }
+    ],
+    "mostlySelfEmployed": true,
+    "artOrDesign": true,
+    "decision": {
+      "answer": "yes",
+      "by": "Richard",
+      "date": "2026-12-31"
+    }
+  },
+  {
+    "id": "fashion-designer",
+    "name": "Fashion designer",
+    "blsCode": "27-1022",
+    "blsName": "Fashion Designers",
+    "codeSource": "downloads/occupation.xlsx, sheet “Table 1.2”, row 366; definition at https://www.bls.gov/soc/2018/major_groups.htm",
+    "majors": [
+      {
+        "id": "fashion-design",
+        "need": "must-have",
+        "why": "It’s the job the major is named for, and BLS names fashion design as a typical degree for it. The guide would mislead students without it."
+      }
+    ],
+    "mostlySelfEmployed": true,
+    "artOrDesign": true,
+    "decision": {
+      "answer": "yes",
+      "by": "Richard",
+      "date": "2026-12-31"
+    }
+  },
+  {
+    "id": "journalist",
+    "name": "Journalist",
+    "blsCode": "27-3023",
+    "blsName": "News Analysts, Reporters, and Journalists",
+    "codeSource": "downloads/occupation.xlsx, sheet “Table 1.2”, row 392; definition at https://www.bls.gov/soc/2018/major_groups.htm",
+    "majors": [
+      {
+        "id": "journalism",
+        "need": "must-have",
+        "why": "It’s the job the major is named for, and BLS names journalism as a typical degree for it. The guide would mislead students without it."
+      }
+    ],
+    "mostlySelfEmployed": false,
+    "artOrDesign": false,
+    "decision": {
+      "answer": "yes",
+      "by": "Richard",
+      "date": "2026-12-31"
+    }
+  },
+  {
+    "id": "musician-or-singer",
+    "name": "Musician or singer",
+    "blsCode": "27-2042",
+    "blsName": "Musicians and Singers",
+    "codeSource": "downloads/occupation.xlsx, sheet “Table 1.2”, row 386; definition at https://www.bls.gov/soc/2018/major_groups.htm",
+    "majors": [
+      {
+        "id": "music-performance",
+        "need": "must-have",
+        "why": "It’s the job the major is named for. BLS says classical and opera performers may earn a degree in performance. The guide would mislead students without it."
+      }
+    ],
+    "mostlySelfEmployed": true,
+    "artOrDesign": false,
+    "decision": {
+      "answer": "yes",
+      "by": "Richard",
+      "date": "2026-12-31"
+    }
+  },
+  {
+    "id": "preschool-teacher",
+    "name": "Preschool teacher",
+    "blsCode": "25-2011",
+    "blsName": "Preschool Teachers, Except Special Education",
+    "codeSource": "downloads/occupation.xlsx, sheet “Table 1.2”, row 321; https://www.bls.gov/ooh/education-training-and-library/preschool-teachers.htm",
+    "majors": [
+      {
+        "id": "early-childhood-education",
+        "need": "must-have",
+        "why": "The job the major is named for. BLS names early childhood education as the degree for it, and it’s one of the ten most common jobs for people with an education degree in the BLS field-of-degree data (2024)."
+      }
+    ],
+    "mostlySelfEmployed": false,
+    "artOrDesign": false,
+    "decision": {
+      "answer": "yes",
+      "by": "Richard",
+      "date": "2026-12-31"
+    }
+  },
+  {
+    "id": "veterinarian",
+    "name": "Veterinarian",
+    "blsCode": "29-1131",
+    "blsName": "Veterinarians",
+    "codeSource": "downloads/occupation.xlsx, sheet “Table 1.2”, row 436; described at https://www.bls.gov/ooh/healthcare/veterinarians.htm",
+    "majors": [
+      {
+        "id": "animal-science",
+        "need": "must-have",
+        "why": "The third most common job for people with an agriculture degree in the BLS field-of-degree data (2024), and the goal of many animal science students. Leaving it out would hide how much school it takes."
+      }
+    ],
+    "mostlySelfEmployed": false,
+    "artOrDesign": false,
+    "decision": {
+      "answer": "yes",
+      "by": "Richard",
+      "date": "2026-12-31"
+    }
+  },
+  {
+    "id": "forester",
+    "name": "Forester",
+    "blsCode": "19-1032",
+    "blsName": "Foresters",
+    "codeSource": "downloads/occupation.xlsx, sheet “Table 1.2”, row 180; described at https://www.bls.gov/ooh/life-physical-and-social-science/conservation-scientists.htm",
+    "majors": [
+      {
+        "id": "forestry",
+        "need": "must-have",
+        "why": "BLS says this job typically starts with a bachelor’s in forestry or a related field. The guide would mislead students without it."
+      }
+    ],
+    "mostlySelfEmployed": false,
+    "artOrDesign": false,
+    "decision": {
+      "answer": "yes",
+      "by": "Richard",
+      "date": "2026-12-31"
+    }
+  }
+]

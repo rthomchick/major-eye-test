@@ -1,0 +1,172 @@
+{
+  "major": "aerospace-engineering",
+  "date": "2026-12-31",
+  "jobs": [
+    {
+      "id": "aerospace-engineer",
+      "need": "must-have",
+      "why": "BLS says this job typically starts with a bachelor’s in aerospace engineering or a related field, and it’s one of the ten most common jobs for people with an engineering degree in the BLS field-of-degree data (2024). The guide would mislead students without it."
+    },
+    {
+      "id": "mechanical-engineer",
+      "need": "nice-to-have",
+      "why": "One of the ten most common jobs for people with an engineering degree in the BLS field-of-degree data (2024). BLS lists it as similar to aerospace engineer. Choosing it for this major is my judgment."
+    },
+    {
+      "id": "software-developer",
+      "need": "nice-to-have",
+      "why": "The most common job for people with an engineering degree in the BLS field-of-degree data (2024), and BLS names engineering as a related degree for it. Choosing it for this major is my judgment."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "field": "tagline",
+      "required": true,
+      "ask": "What do aerospace engineering students study that mechanical engineering students study less of, such as flight, orbits and propulsion?"
+    },
+    {
+      "id": "q2",
+      "field": "whatItsLike.overview",
+      "required": true,
+      "ask": "What do accredited bachelor’s programs in aerospace engineering have to cover, according to ABET, and how do aircraft and spacecraft tracks differ?"
+    },
+    {
+      "id": "q3",
+      "field": "whatItsLike.firstYearCourses.courses",
+      "required": true,
+      "ask": "Which math, physics, chemistry and engineering courses do aerospace engineering students usually take in the first year, at a four-year college and at a community college?"
+    },
+    {
+      "id": "q4",
+      "field": "whatItsLike.inCollege.tags",
+      "required": true,
+      "ask": "How much of the work is problem sets, wind tunnel or other labs, computer modeling and team design projects, and is a senior design project required?"
+    },
+    {
+      "id": "q5",
+      "field": "whatItsLike.atWork.tags",
+      "required": true,
+      "ask": "What do aerospace engineers do in a normal week, where do they work, and how much is at a computer compared with testing?"
+    },
+    {
+      "id": "q6",
+      "field": "whatItsLike.sliders",
+      "required": true,
+      "ask": "Which math courses do aerospace engineering programs require beyond calculus, such as differential equations?"
+    },
+    {
+      "id": "q7",
+      "field": "whatItsLike.sliders",
+      "required": true,
+      "ask": "How much of the degree is theory, compared with building and testing?"
+    },
+    {
+      "id": "q8",
+      "field": "whatItsLike.sliders",
+      "required": true,
+      "ask": "How much coding do aerospace engineering programs require, and in which tools?"
+    },
+    {
+      "id": "q9",
+      "field": "whatItsLike.sliders",
+      "required": true,
+      "ask": "Do most graduates start work after the bachelor’s, and which aerospace jobs usually ask for a graduate degree?"
+    },
+    {
+      "id": "q10",
+      "field": "whoItFits.interestScores",
+      "required": true,
+      "ask": "Which daily tasks and interest ratings does O*NET list for aerospace engineers, mechanical engineers and software developers, and what do they show about each of the six interest types?"
+    },
+    {
+      "id": "q11",
+      "field": "whatItsLike.dayInTheLife",
+      "required": false,
+      "ask": "What does a day look like for an aerospace engineering student, including lectures, a lab, problem sets and time on a student rocket or aircraft team?"
+    },
+    {
+      "id": "q12",
+      "field": "getReady.howYouGetIn",
+      "required": true,
+      "ask": "Do colleges admit students straight into aerospace engineering, or into engineering first with a choice of major later, and are there grade limits?"
+    },
+    {
+      "id": "q13",
+      "field": "getReady.whereToCheck",
+      "required": true,
+      "ask": "Where can a student check that an aerospace engineering program is accredited by ABET, and how a college admits students to it?"
+    },
+    {
+      "id": "q14",
+      "field": "getReady.collegesLookFor.everyone",
+      "required": true,
+      "ask": "Which high school math and science classes, grades or other factors do colleges say they use to admit first-year students to engineering or aerospace engineering?"
+    },
+    {
+      "id": "q15",
+      "field": "getReady.collegesLookFor.transfer",
+      "required": false,
+      "ask": "Which calculus, physics, chemistry and engineering courses, and what grades, do colleges ask of students transferring into aerospace engineering?"
+    },
+    {
+      "id": "q16",
+      "field": "getReady.whatToDo.communityCollege",
+      "required": true,
+      "ask": "Which math, physics and early engineering courses for the major can a student finish at a community college, and is there a two-year engineering transfer degree?"
+    },
+    {
+      "id": "q17",
+      "field": "getReady.pathway.communityCollege",
+      "required": true,
+      "ask": "How many colleges in a state usually offer aerospace engineering, and how should a community college student choose courses that fit both it and mechanical engineering as a backup?"
+    },
+    {
+      "id": "q18",
+      "field": "getReady.pathway.highSchool",
+      "required": true,
+      "ask": "Which high school math and science classes, and which activities such as rocketry or robotics clubs, do colleges or official sources recommend?"
+    },
+    {
+      "id": "q19",
+      "field": "careers.beforeFirstJob",
+      "required": true,
+      "ask": "What do official or association sources suggest aerospace engineering students do before a first job, such as internships, co-ops or design teams?"
+    },
+    {
+      "id": "q20",
+      "field": "careers.jobs.line",
+      "required": false,
+      "ask": "How often do aerospace jobs require U.S. citizenship or a security clearance, and what should students who aren’t citizens know?"
+    },
+    {
+      "id": "q21",
+      "field": "careers.jobs.line",
+      "required": false,
+      "ask": "What do employers look for when they hire aerospace engineering graduates as mechanical engineers or software developers?"
+    },
+    {
+      "id": "q22",
+      "field": "careers.whatAiChanges",
+      "required": true,
+      "ask": "Which parts of aerospace engineers’, mechanical engineers’ and software developers’ work do BLS or other official sources say AI may change, and which parts still depend on a person?"
+    },
+    {
+      "id": "q23",
+      "field": "getReady.tips",
+      "required": true,
+      "ask": "What free ways can a high school student learn about flight or spacecraft if their school has no physics, calculus or engineering class?"
+    },
+    {
+      "id": "q24",
+      "field": "getReady.tips",
+      "required": true,
+      "ask": "What can a community college student do if their college doesn’t offer statics, dynamics or other early engineering courses?"
+    }
+  ],
+  "flags": [
+    "The BLS field-of-degree data covers all engineering degrees together, not this major alone.",
+    "Many aerospace jobs may be limited to U.S. citizens. I haven’t checked this, so a question covers it. It matters for students who aren’t citizens.",
+    "If Richard turns down both other jobs, the guide has fewer than two jobs and the plan has to be revised."
+  ]
+}

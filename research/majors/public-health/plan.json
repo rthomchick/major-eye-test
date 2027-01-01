@@ -1,0 +1,191 @@
+{
+  "major": "public-health",
+  "date": "2026-12-31",
+  "jobs": [
+    {
+      "id": "epidemiologist",
+      "need": "must-have",
+      "why": "Tracking outbreaks is the work students most often connect with public health, and BLS says it typically takes a master’s degree. The guide would mislead students without it."
+    },
+    {
+      "id": "health-education-specialist",
+      "need": "nice-to-have",
+      "why": "BLS lists a bachelor’s degree as the typical start, so it shows a path without graduate school. Choosing it is my judgment."
+    },
+    {
+      "id": "community-health-worker",
+      "need": "nice-to-have",
+      "why": "It shows the face-to-face side of public health, and BLS says it can lead to health education work. Choosing it is my judgment."
+    },
+    {
+      "id": "health-services-manager",
+      "need": "nice-to-have",
+      "why": "BLS names public health administration as a related degree, and it’s one of the ten most common jobs for people with a healthcare degree in the BLS field-of-degree data (2024)."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "field": "tagline",
+      "required": true,
+      "ask": "What do public health students learn about keeping whole communities healthy that nursing and health sciences students, who focus on single patients, learn less?"
+    },
+    {
+      "id": "q2",
+      "field": "whatItsLike.overview",
+      "required": true,
+      "ask": "What do accredited bachelor’s programs in public health have to cover, according to the Council on Education for Public Health, and which areas can students choose?"
+    },
+    {
+      "id": "q3",
+      "field": "whatItsLike.firstYearCourses.courses",
+      "required": true,
+      "ask": "Which courses do public health students usually take in the first year, at a four-year college and at a community college?"
+    },
+    {
+      "id": "q4",
+      "field": "whatItsLike.inCollege.tags",
+      "required": true,
+      "ask": "Do programs require an internship, a community project or a final project, and how much of the work is group work, data or writing?"
+    },
+    {
+      "id": "q5",
+      "field": "whatItsLike.atWork.tags",
+      "required": true,
+      "ask": "Where do public health graduates work, such as health departments, nonprofits, hospitals and schools, and how much time is spent in an office compared with the community?"
+    },
+    {
+      "id": "q6",
+      "field": "whatItsLike.sliders",
+      "required": true,
+      "ask": "Which statistics, math and data courses do public health programs require, and do students learn to code?"
+    },
+    {
+      "id": "q7",
+      "field": "whatItsLike.sliders",
+      "required": true,
+      "ask": "How many biology or chemistry courses does the degree require, and how does that differ between a Bachelor of Arts and a Bachelor of Science?"
+    },
+    {
+      "id": "q8",
+      "field": "whatItsLike.sliders",
+      "required": true,
+      "ask": "How common is a master’s in public health after this degree, and which jobs are open with the bachelor’s alone?"
+    },
+    {
+      "id": "q9",
+      "field": "whatItsLike.sliders",
+      "required": true,
+      "ask": "How long do public health programs or studies usually take to show results, and how does work change during an outbreak?"
+    },
+    {
+      "id": "q10",
+      "field": "whoItFits.interestScores",
+      "required": true,
+      "ask": "Which daily tasks and interest ratings does O*NET list for epidemiologists, health education specialists, community health workers and health services managers, and what do they show about each of the six interest types?"
+    },
+    {
+      "id": "q11",
+      "field": "whatItsLike.dayInTheLife",
+      "required": false,
+      "ask": "What does a day look like for a public health student with classes, a data assignment and a community project, job or commute?"
+    },
+    {
+      "id": "q12",
+      "field": "getReady.howYouGetIn",
+      "required": true,
+      "ask": "Is public health usually open to any admitted student, or do some colleges ask students to apply after certain courses?"
+    },
+    {
+      "id": "q13",
+      "field": "getReady.whereToCheck",
+      "required": true,
+      "ask": "Where can a student check whether a public health program is accredited, and does it matter for a job or graduate school?"
+    },
+    {
+      "id": "q14",
+      "field": "getReady.collegesLookFor.everyone",
+      "required": true,
+      "ask": "Which high school classes, grades or other factors do colleges say they use to admit first-year students to public health?"
+    },
+    {
+      "id": "q15",
+      "field": "getReady.collegesLookFor.transfer",
+      "required": false,
+      "ask": "Which statistics, biology and social science courses, and what grades, do colleges ask of students transferring into public health?"
+    },
+    {
+      "id": "q16",
+      "field": "getReady.whatToDo.communityCollege",
+      "required": true,
+      "ask": "Is there a two-year public health transfer degree, and which statistics, biology and social science courses can a student finish at a community college?"
+    },
+    {
+      "id": "q17",
+      "field": "getReady.pathway.communityCollege",
+      "required": true,
+      "ask": "How does a community health worker certificate compare with a transfer degree, and can its credits count toward a bachelor’s?"
+    },
+    {
+      "id": "q18",
+      "field": "getReady.pathway.highSchool",
+      "required": true,
+      "ask": "Which high school classes and activities, such as statistics, biology or volunteering with a community group, do colleges or official sources recommend?"
+    },
+    {
+      "id": "q19",
+      "field": "careers.beforeFirstJob",
+      "required": true,
+      "ask": "What do official or association sources suggest public health students do before a first job, such as an internship at a health department, a certification or a second language?"
+    },
+    {
+      "id": "q20",
+      "field": "careers.jobs.line",
+      "required": false,
+      "ask": "What degree, statistics skills and experience does an epidemiologist need, and how long does a master’s in public health take?"
+    },
+    {
+      "id": "q21",
+      "field": "careers.jobs.line",
+      "required": false,
+      "ask": "Which certification do health education specialists need, and does a public health degree meet its course requirements?"
+    },
+    {
+      "id": "q22",
+      "field": "careers.jobs.line",
+      "required": false,
+      "ask": "Which states certify community health workers, and how does a bachelor’s degree change the jobs open to them?"
+    },
+    {
+      "id": "q23",
+      "field": "careers.jobs.line",
+      "required": false,
+      "ask": "How do public health graduates move into managing a clinic or health program, and what experience or degree do employers look for?"
+    },
+    {
+      "id": "q24",
+      "field": "careers.whatAiChanges",
+      "required": true,
+      "ask": "Which parts of epidemiologists’, health education specialists’, community health workers’ and health services managers’ work do BLS or other official sources say AI may change, and which parts still depend on a person?"
+    },
+    {
+      "id": "q25",
+      "field": "getReady.tips",
+      "required": true,
+      "ask": "What free ways can a high school student learn statistics or public health if their school has no class in either?"
+    },
+    {
+      "id": "q26",
+      "field": "getReady.tips",
+      "required": true,
+      "ask": "What can a community college student do if their college has no public health courses?"
+    }
+  ],
+  "flags": [
+    "Epidemiologist usually needs a master’s, and BLS expects few openings a year. The guide shouldn’t present it as a first job.",
+    "If Richard turns down all three other jobs, the guide has fewer than two jobs and the plan has to be revised.",
+    "BLS gives no self-employed share for epidemiologists, so that answer is no under Richard’s rule.",
+    "The BLS field-of-degree data covers all healthcare degrees together, not this major alone. More than half of them are in nursing.",
+    "Environmental scientist is already on the list for other majors, and BLS counts some public health work there. I left it out because the degree it usually takes is in natural science."
+  ]
+}

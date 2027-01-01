@@ -1,0 +1,197 @@
+{
+  "major": "political-science",
+  "date": "2026-12-31",
+  "jobs": [
+    {
+      "id": "lawyer",
+      "need": "must-have",
+      "why": "The most common job for people with a social science degree in the BLS field-of-degree data (2024), which includes political science. Leaving it out would hide a common path and how much school it takes."
+    },
+    {
+      "id": "political-scientist",
+      "need": "nice-to-have",
+      "why": "It’s the job the major is named for, and students will expect to see it. BLS lists a master’s as the typical start and counts few of these jobs."
+    },
+    {
+      "id": "paralegal",
+      "need": "nice-to-have",
+      "why": "BLS names social science as a common degree for paralegals. It lets a student try legal work before law school."
+    },
+    {
+      "id": "public-relations-specialist",
+      "need": "nice-to-have",
+      "why": "BLS names social science as a typical degree for this job. The work includes speaking for an organization, which fits campaigns and public offices. Choosing it is my judgment."
+    },
+    {
+      "id": "management-analyst",
+      "need": "nice-to-have",
+      "why": "One of the ten most common jobs for people with a social science degree in the same BLS data. It shows a path into helping governments and companies run better."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "field": "tagline",
+      "required": true,
+      "ask": "What do political science students study about power, elections and government that history and sociology students study less?"
+    },
+    {
+      "id": "q2",
+      "field": "whatItsLike.overview",
+      "required": true,
+      "ask": "What are the main parts of a political science degree, such as American politics, other countries, political ideas and world affairs?"
+    },
+    {
+      "id": "q3",
+      "field": "whatItsLike.firstYearCourses.courses",
+      "required": true,
+      "ask": "Which political science courses and general courses do students usually take in the first year, at a four-year college and at a community college?"
+    },
+    {
+      "id": "q4",
+      "field": "whatItsLike.inCollege.tags",
+      "required": true,
+      "ask": "How much of the major is reading, writing, debate and data work, and is an internship or thesis required?"
+    },
+    {
+      "id": "q5",
+      "field": "whatItsLike.atWork.tags",
+      "required": true,
+      "ask": "What do lawyers, political scientists, paralegals, public relations specialists and management analysts do in a normal week?"
+    },
+    {
+      "id": "q6",
+      "field": "whatItsLike.sliders",
+      "required": true,
+      "ask": "Do political science programs require statistics or research methods, and how much data work do students do?"
+    },
+    {
+      "id": "q7",
+      "field": "whatItsLike.sliders",
+      "required": true,
+      "ask": "How much writing and reading does the major involve, compared with exams that have one right answer?"
+    },
+    {
+      "id": "q8",
+      "field": "whatItsLike.sliders",
+      "required": true,
+      "ask": "How common is law school or other graduate school after this degree, and which jobs are open with a bachelor’s alone?"
+    },
+    {
+      "id": "q9",
+      "field": "whatItsLike.sliders",
+      "required": true,
+      "ask": "Which jobs in politics and law have long or uneven hours, such as campaign or trial work?"
+    },
+    {
+      "id": "q10",
+      "field": "whoItFits.interestScores",
+      "required": true,
+      "ask": "Which daily tasks and interest ratings does O*NET list for lawyers, political scientists, paralegals, public relations specialists and management analysts, and what do they show about each of the six interest types?"
+    },
+    {
+      "id": "q11",
+      "field": "whatItsLike.dayInTheLife",
+      "required": false,
+      "ask": "What does a day look like for a political science student with classes, a local internship and a part-time job?"
+    },
+    {
+      "id": "q12",
+      "field": "getReady.howYouGetIn",
+      "required": true,
+      "ask": "Can students usually declare political science without a separate application, and when do they have to choose it?"
+    },
+    {
+      "id": "q13",
+      "field": "getReady.whereToCheck",
+      "required": true,
+      "ask": "Where can a student check what a college’s political science major covers and whether it offers a pre-law or public policy focus?"
+    },
+    {
+      "id": "q14",
+      "field": "getReady.collegesLookFor.everyone",
+      "required": true,
+      "ask": "What do colleges look for in first-year applicants in general, since political science usually has no separate admission?"
+    },
+    {
+      "id": "q15",
+      "field": "getReady.collegesLookFor.transfer",
+      "required": false,
+      "ask": "Which courses and grades do colleges look for in transfer students who plan to major in political science?"
+    },
+    {
+      "id": "q16",
+      "field": "getReady.whatToDo.communityCollege",
+      "required": true,
+      "ask": "Which political science courses do community colleges usually offer, and do they count toward the major after transfer?"
+    },
+    {
+      "id": "q17",
+      "field": "getReady.pathway.communityCollege",
+      "required": true,
+      "ask": "Is there a two-year political science transfer degree, and do state government course rules affect which credits transfer?"
+    },
+    {
+      "id": "q18",
+      "field": "getReady.pathway.highSchool",
+      "required": true,
+      "ask": "Which high school classes and activities prepare students for political science, such as government, statistics, debate or student government?"
+    },
+    {
+      "id": "q19",
+      "field": "careers.beforeFirstJob",
+      "required": true,
+      "ask": "What do official or association sources suggest political science students do before a first job, such as internships with a campaign, court or local government?"
+    },
+    {
+      "id": "q20",
+      "field": "careers.jobs.line",
+      "required": false,
+      "ask": "Do law schools require or prefer any major, and how long and costly is the path to becoming a lawyer?"
+    },
+    {
+      "id": "q21",
+      "field": "careers.jobs.line",
+      "required": false,
+      "ask": "What can someone with only a bachelor’s in political science do in government, on a campaign or for an elected official?"
+    },
+    {
+      "id": "q22",
+      "field": "careers.jobs.line",
+      "required": false,
+      "ask": "Do law firms hire political science graduates as paralegals, or do they want a certificate first?"
+    },
+    {
+      "id": "q23",
+      "field": "careers.jobs.line",
+      "required": false,
+      "ask": "How do people get jobs speaking for a government office or campaign, and what do they need to show?"
+    },
+    {
+      "id": "q24",
+      "field": "careers.whatAiChanges",
+      "required": true,
+      "ask": "Which parts of lawyers’, political scientists’, paralegals’, public relations specialists’ and management analysts’ work do BLS or other official sources say AI may change, and which parts still depend on a person’s judgment?"
+    },
+    {
+      "id": "q25",
+      "field": "getReady.tips",
+      "required": true,
+      "ask": "What free ways can a high school student take part in politics or local government if their school has no government club or debate team?"
+    },
+    {
+      "id": "q26",
+      "field": "getReady.tips",
+      "required": true,
+      "ask": "What can a community college student do if unpaid internships aren’t possible because of work or family?"
+    }
+  ],
+  "flags": [
+    "Lawyer needs law school and political scientist usually needs a master’s. If Richard turns down all three other jobs, the guide would suggest that every path needs more school, so the plan has to be revised.",
+    "The BLS field-of-degree data covers all social science degrees together, not this major alone.",
+    "BLS lists a two-year degree as the typical start for paralegals, and expects almost no change in the number of jobs. The guide should be open about both.",
+    "I left out elected official. BLS counts legislators as a job, but it isn’t a job that people are hired for, and its pay would mislead students. That’s my judgment.",
+    "Politics can divide readers. The drafter should keep examples balanced and name no current politicians or parties.",
+    "The official source list has no political science association. The researcher should look for one."
+  ]
+}

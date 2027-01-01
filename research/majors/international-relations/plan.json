@@ -1,0 +1,194 @@
+{
+  "major": "international-relations",
+  "date": "2026-12-31",
+  "jobs": [
+    {
+      "id": "political-scientist",
+      "need": "must-have",
+      "why": "BLS says international relations is one of the main areas political scientists specialize in, so it’s the BLS job closest to the major. The guide would mislead students without it."
+    },
+    {
+      "id": "lawyer",
+      "need": "nice-to-have",
+      "why": "The most common job for people with a social science degree in the BLS field-of-degree data (2024). It needs law school."
+    },
+    {
+      "id": "management-analyst",
+      "need": "nice-to-have",
+      "why": "One of the ten most common jobs for people with a social science degree in the same BLS data. It shows a path into advising governments and companies."
+    },
+    {
+      "id": "public-relations-specialist",
+      "need": "nice-to-have",
+      "why": "BLS names social science as a typical degree for this job and lists no experience as typical first. Choosing it is my judgment."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "field": "tagline",
+      "required": true,
+      "ask": "What do international relations students study about how countries deal with each other that political science students study less?"
+    },
+    {
+      "id": "q2",
+      "field": "whatItsLike.overview",
+      "required": true,
+      "ask": "What does an international relations degree cover, such as politics, economics, history and a language, and do students choose a region or topic?"
+    },
+    {
+      "id": "q3",
+      "field": "whatItsLike.firstYearCourses.courses",
+      "required": true,
+      "ask": "Which courses do international relations students usually take in the first year, at a four-year college and at a community college?"
+    },
+    {
+      "id": "q4",
+      "field": "whatItsLike.inCollege.tags",
+      "required": true,
+      "ask": "How much of the major is reading, writing, discussion and group simulations such as Model UN, and is study abroad or a thesis required?"
+    },
+    {
+      "id": "q5",
+      "field": "whatItsLike.atWork.tags",
+      "required": true,
+      "ask": "What do political scientists, lawyers, management analysts and public relations specialists do in a normal week?"
+    },
+    {
+      "id": "q6",
+      "field": "whatItsLike.sliders",
+      "required": true,
+      "ask": "How many years of a language do programs require, and can a student test out of it?"
+    },
+    {
+      "id": "q7",
+      "field": "whatItsLike.sliders",
+      "required": true,
+      "ask": "Which math, statistics and economics courses do international relations programs require?"
+    },
+    {
+      "id": "q8",
+      "field": "whatItsLike.sliders",
+      "required": true,
+      "ask": "How much travel or living abroad do careers in this field involve, including the Foreign Service?"
+    },
+    {
+      "id": "q9",
+      "field": "whatItsLike.sliders",
+      "required": true,
+      "ask": "How common is graduate school in this field, and which jobs are open with a bachelor’s alone?"
+    },
+    {
+      "id": "q10",
+      "field": "whoItFits.interestScores",
+      "required": true,
+      "ask": "Which daily tasks and interest ratings does O*NET list for political scientists, lawyers, management analysts and public relations specialists, and what do they show about each of the six interest types?"
+    },
+    {
+      "id": "q11",
+      "field": "whatItsLike.dayInTheLife",
+      "required": false,
+      "ask": "What does a day look like for an international relations student with a language class, a seminar and a part-time job?"
+    },
+    {
+      "id": "q12",
+      "field": "getReady.howYouGetIn",
+      "required": true,
+      "ask": "Can students declare international relations freely, or do some colleges have a separate school or application for it?"
+    },
+    {
+      "id": "q13",
+      "field": "getReady.whereToCheck",
+      "required": true,
+      "ask": "Where can a student check whether a college offers international relations as its own major or as part of political science?"
+    },
+    {
+      "id": "q14",
+      "field": "getReady.collegesLookFor.everyone",
+      "required": true,
+      "ask": "What do colleges look for in first-year applicants to international relations, and do years of a language matter?"
+    },
+    {
+      "id": "q15",
+      "field": "getReady.collegesLookFor.transfer",
+      "required": false,
+      "ask": "Which language, economics and politics courses do colleges look for in transfer students?"
+    },
+    {
+      "id": "q16",
+      "field": "getReady.whatToDo.communityCollege",
+      "required": true,
+      "ask": "Which international relations, language and economics courses can a student finish at a community college?"
+    },
+    {
+      "id": "q17",
+      "field": "getReady.pathway.communityCollege",
+      "required": true,
+      "ask": "Is there a two-year degree that transfers into international relations, and how can a student keep up a language while transferring?"
+    },
+    {
+      "id": "q18",
+      "field": "getReady.pathway.highSchool",
+      "required": true,
+      "ask": "Which high school classes and activities prepare students for international relations, such as a language, world history, economics or Model UN?"
+    },
+    {
+      "id": "q19",
+      "field": "careers.beforeFirstJob",
+      "required": true,
+      "ask": "What do official sources suggest students do before a first job, such as State Department internships, language study or volunteer service abroad?"
+    },
+    {
+      "id": "q20",
+      "field": "careers.jobs.line",
+      "required": false,
+      "ask": "How does someone become a Foreign Service officer, including the test, age, citizenship and security rules, and is a certain degree required?"
+    },
+    {
+      "id": "q21",
+      "field": "careers.jobs.line",
+      "required": false,
+      "ask": "Which federal jobs, such as intelligence or foreign affairs work, hire international relations graduates, and which require U.S. citizenship?"
+    },
+    {
+      "id": "q22",
+      "field": "careers.jobs.line",
+      "required": false,
+      "ask": "What can someone with only a bachelor’s in international relations do at a research group, nonprofit or campaign?"
+    },
+    {
+      "id": "q23",
+      "field": "careers.jobs.line",
+      "required": false,
+      "ask": "How do lawyers come to work on international cases, and what do law schools ask for?"
+    },
+    {
+      "id": "q24",
+      "field": "careers.whatAiChanges",
+      "required": true,
+      "ask": "Which parts of political scientists’, lawyers’, management analysts’ and public relations specialists’ work do BLS or other official sources say AI may change, and which parts still depend on a person?"
+    },
+    {
+      "id": "q25",
+      "field": "getReady.tips",
+      "required": true,
+      "ask": "What free ways can a student learn a language or world affairs if their school offers few languages?"
+    },
+    {
+      "id": "q26",
+      "field": "getReady.tips",
+      "required": true,
+      "ask": "What can a student do if they can’t afford to study abroad or can’t leave work or family?"
+    }
+  ],
+  "flags": [
+    "Students will expect diplomat, and I couldn’t confirm which BLS job counts Foreign Service officers. I left it out as a job, and questions 8 and 20 cover it in words.",
+    "Political scientist is a small job, BLS expects it to shrink, and it usually needs a master’s. The guide should be open about all three.",
+    "Many government jobs in this field may require U.S. citizenship. I haven’t checked this, so questions 20 and 21 cover it. It matters for students who aren’t citizens.",
+    "I left out interpreter or translator. BLS names language and business degrees for it, not international relations, and it needs strong skill in a second language.",
+    "The BLS field-of-degree data covers all social science degrees together, not this major alone.",
+    "If Richard turns down all three other jobs, the guide has fewer than two jobs and the plan has to be revised.",
+    "This guide and Political Science share all four of these jobs. The jobs’ lines and questions 1 and 2 need to show what’s different.",
+    "The official source list has no source for Foreign Service jobs. The researcher should use the State Department."
+  ]
+}

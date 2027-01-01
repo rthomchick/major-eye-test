@@ -1,0 +1,205 @@
+{
+  "major": "special-education",
+  "date": "2026-12-31",
+  "jobs": [
+    {
+      "id": "elementary-special-education-teacher",
+      "need": "must-have",
+      "why": "The biggest group of special education teachers in the BLS files, and one of the ten most common jobs for people with an education degree in the BLS field-of-degree data (2024)."
+    },
+    {
+      "id": "high-school-special-education-teacher",
+      "need": "must-have",
+      "why": "The second biggest group. Without it, students could think the major leads only to teaching young children, and it’s the best safeguard that the guide has two jobs."
+    },
+    {
+      "id": "preschool-special-education-teacher",
+      "need": "nice-to-have",
+      "why": "It shows early help for children before kindergarten, a different kind of day from a school classroom. Choosing it is my judgment."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "field": "tagline",
+      "required": true,
+      "ask": "What do special education students learn that other teaching majors learn less about, such as writing learning plans and adapting lessons?"
+    },
+    {
+      "id": "q2",
+      "field": "whatItsLike.overview",
+      "required": true,
+      "ask": "What do accredited special education programs cover, and do students also earn a license in elementary or another kind of teaching?"
+    },
+    {
+      "id": "q3",
+      "field": "whatItsLike.firstYearCourses.courses",
+      "required": true,
+      "ask": "Which courses do special education students usually take in the first year, at a four-year college and at a community college?"
+    },
+    {
+      "id": "q4",
+      "field": "whatItsLike.inCollege.tags",
+      "required": true,
+      "ask": "How many hours do students spend in schools, and do they work with students of different ages and disabilities?"
+    },
+    {
+      "id": "q5",
+      "field": "whatItsLike.atWork.tags",
+      "required": true,
+      "ask": "What do special education teachers do in a normal week, including teaching, learning plans, meetings with families and work with therapists and other teachers?"
+    },
+    {
+      "id": "q6",
+      "field": "whatItsLike.sliders",
+      "required": true,
+      "ask": "Which math courses do special education programs require, including courses on teaching math?"
+    },
+    {
+      "id": "q7",
+      "field": "whatItsLike.sliders",
+      "required": true,
+      "ask": "How much of the job is paperwork and legal rules, compared with teaching?"
+    },
+    {
+      "id": "q8",
+      "field": "whatItsLike.sliders",
+      "required": true,
+      "ask": "How much do special education teachers work with one student or a small group, compared with a full class or other adults?"
+    },
+    {
+      "id": "q9",
+      "field": "whatItsLike.sliders",
+      "required": true,
+      "ask": "What do official sources say about the physical and emotional demands of the job?"
+    },
+    {
+      "id": "q10",
+      "field": "whoItFits.interestScores",
+      "required": true,
+      "ask": "Which daily tasks and interest ratings does O*NET list for special education teachers at each school level, and what do they show about each of the six interest types?"
+    },
+    {
+      "id": "q11",
+      "field": "whatItsLike.dayInTheLife",
+      "required": false,
+      "ask": "What does a day look like for a special education student with classes, time in a school and a job as an aide?"
+    },
+    {
+      "id": "q12",
+      "field": "getReady.howYouGetIn",
+      "required": true,
+      "ask": "Do students have to apply to the teaching program after they start college, and what grades, tests and background checks does it ask for?"
+    },
+    {
+      "id": "q13",
+      "field": "getReady.whereToCheck",
+      "required": true,
+      "ask": "Where can a student check which ages and disabilities a program’s license covers in their state?"
+    },
+    {
+      "id": "q14",
+      "field": "getReady.collegesLookFor.everyone",
+      "required": true,
+      "ask": "What do colleges and teaching programs look for in special education applicants, such as grades, tests, an interview or time with people with disabilities?"
+    },
+    {
+      "id": "q15",
+      "field": "getReady.collegesLookFor.transfer",
+      "required": false,
+      "ask": "Which courses, grades, tests and classroom hours do programs ask of transfer students?"
+    },
+    {
+      "id": "q16",
+      "field": "getReady.whatToDo.highSchool",
+      "required": true,
+      "ask": "What can a high school student do to try out this work, such as a peer buddy program, Special Olympics or a summer camp, and what are the age limits?"
+    },
+    {
+      "id": "q17",
+      "field": "getReady.whatToDo.communityCollege",
+      "required": true,
+      "ask": "Which education courses can a student finish at a community college, and is there a two-year teaching degree that fits special education?"
+    },
+    {
+      "id": "q18",
+      "field": "getReady.pathway.communityCollege",
+      "required": true,
+      "ask": "When should a community college student take the tests and apply to the teaching program so that transfer doesn’t add time?"
+    },
+    {
+      "id": "q19",
+      "field": "getReady.pathway.highSchool",
+      "required": true,
+      "ask": "Which high school classes and activities help, such as psychology, child development or sign language?"
+    },
+    {
+      "id": "q20",
+      "field": "careers.beforeFirstJob",
+      "required": true,
+      "ask": "What does a graduate have to do before teaching in a public school, including student teaching, tests, a background check and a state license?"
+    },
+    {
+      "id": "q21",
+      "field": "careers.jobs.line",
+      "required": false,
+      "ask": "Do states license special education by age, by kind of disability or both, and can one license cover preschool through high school?"
+    },
+    {
+      "id": "q22",
+      "field": "careers.jobs.line",
+      "required": false,
+      "ask": "Which states ask for a degree in special education itself, and which accept another teaching degree with extra courses?"
+    },
+    {
+      "id": "q23",
+      "field": "careers.jobs.line",
+      "required": false,
+      "ask": "How does special education work in high school differ, such as helping students plan for jobs, college and living on their own?"
+    },
+    {
+      "id": "q24",
+      "field": "careers.jobs.line",
+      "required": false,
+      "ask": "Where do preschool special education teachers work, and do they visit children at home?"
+    },
+    {
+      "id": "q25",
+      "field": "careers.jobs.line",
+      "required": false,
+      "ask": "Do official sources list special education as a teacher shortage area, and can people teach while they finish a license?"
+    },
+    {
+      "id": "q26",
+      "field": "careers.whatAiChanges",
+      "required": true,
+      "ask": "Which parts of special education teachers’ work do BLS or other official sources say AI may change, and which parts still depend on a person?"
+    },
+    {
+      "id": "q27",
+      "field": "getReady.tips",
+      "required": true,
+      "ask": "What can a high school student do if their school has no peer buddy or future teachers program?"
+    },
+    {
+      "id": "q28",
+      "field": "getReady.tips",
+      "required": true,
+      "ask": "What can a community college student do if their college has no special education courses, such as working as a teaching assistant?"
+    },
+    {
+      "id": "q29",
+      "field": "getReady.tips",
+      "required": true,
+      "ask": "What support can a student with a disability get while training to be a teacher?"
+    }
+  ],
+  "flags": [
+    "All three jobs are nearly the same work at different school levels. BLS gives each its own code, but the guide has to show the difference.",
+    "BLS publishes the elementary job only together with kindergarten, so it would show no pay range and no employers. The other two have both.",
+    "BLS expects little or no change in the number of special education teachers by 2035. Question 25 checks whether official sources also report shortages.",
+    "I left out Special education teachers, all other, because it’s a catch-all. I left out Teaching assistant because it usually doesn’t need a bachelor’s.",
+    "Richard turned down Middle school special education teacher as a job, but graduates may still teach that age. The guide shouldn’t suggest the major skips middle school. Question 21 covers which ages a license includes.",
+    "The drafter should follow the style guide on how to write about disability, and never describe students as problems or as inspiring just for having one."
+  ]
+}

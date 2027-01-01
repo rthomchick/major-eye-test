@@ -1,0 +1,189 @@
+{
+  "major": "fashion-design",
+  "date": "2026-12-31",
+  "jobs": [
+    {
+      "id": "fashion-designer",
+      "need": "must-have",
+      "why": "It’s the job the major is named for, and BLS names fashion design as a typical degree for it. The guide would mislead students without it."
+    },
+    {
+      "id": "buyer-or-purchasing-agent",
+      "need": "nice-to-have",
+      "why": "This BLS group includes people who choose what stores sell, which uses what students learn about clothes, fabric and customers. Choosing it is my judgment."
+    },
+    {
+      "id": "retail-supervisor",
+      "need": "nice-to-have",
+      "why": "One of the ten most common jobs for people with an arts degree in the BLS field-of-degree data for fine and performing arts (2024). That data doesn’t show fashion alone, so choosing it is my judgment."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "field": "tagline",
+      "required": true,
+      "ask": "What do fashion design students do that fashion merchandising, graphic design and costume design students do less of?"
+    },
+    {
+      "id": "q2",
+      "field": "whatItsLike.overview",
+      "required": true,
+      "ask": "What does a fashion design degree cover, such as sketching, patternmaking, sewing, fabrics and a final collection?"
+    },
+    {
+      "id": "q3",
+      "field": "whatItsLike.firstYearCourses.courses",
+      "required": true,
+      "ask": "Which drawing, sewing, fabric and general courses do fashion design students usually take in the first year, at a four-year college and at a community college?"
+    },
+    {
+      "id": "q4",
+      "field": "whatItsLike.inCollege.tags",
+      "required": true,
+      "ask": "How many studio and sewing hours does each term involve, and is a collection or portfolio required at the end?"
+    },
+    {
+      "id": "q5",
+      "field": "whatItsLike.atWork.tags",
+      "required": true,
+      "ask": "What do fashion designers, buyers and retail supervisors do in a normal week?"
+    },
+    {
+      "id": "q6",
+      "field": "whatItsLike.sliders",
+      "required": true,
+      "ask": "How much of the degree is creative design, compared with technical work such as patterns, fit and design software?"
+    },
+    {
+      "id": "q7",
+      "field": "whatItsLike.sliders",
+      "required": true,
+      "ask": "Which math, if any, do fashion design programs require, and how is measuring used in patternmaking?"
+    },
+    {
+      "id": "q8",
+      "field": "whatItsLike.sliders",
+      "required": true,
+      "ask": "How much do fashion designers travel, and how busy do they get before a deadline or show?"
+    },
+    {
+      "id": "q9",
+      "field": "whatItsLike.sliders",
+      "required": true,
+      "ask": "How common is it for fashion designers to work for themselves, compared with working for a clothing company?"
+    },
+    {
+      "id": "q10",
+      "field": "whoItFits.interestScores",
+      "required": true,
+      "ask": "Which daily tasks and interest ratings does O*NET list for fashion designers, buyers and retail supervisors, and what do they show about each of the six interest types?"
+    },
+    {
+      "id": "q11",
+      "field": "whatItsLike.dayInTheLife",
+      "required": false,
+      "ask": "What does a day look like for a fashion design student with a sewing studio, a drawing class, project time and a part-time job?"
+    },
+    {
+      "id": "q12",
+      "field": "getReady.howYouGetIn",
+      "required": true,
+      "ask": "Do fashion design programs ask for a portfolio or a design exercise, and is it needed to enter the college, the major, or both?"
+    },
+    {
+      "id": "q13",
+      "field": "getReady.whereToCheck",
+      "required": true,
+      "ask": "Where can a student find a program’s portfolio rules and deadline, and check whether it teaches design, merchandising or both?"
+    },
+    {
+      "id": "q14",
+      "field": "getReady.collegesLookFor.everyone",
+      "required": true,
+      "ask": "What do colleges look for in a fashion design portfolio, and do they expect sewn pieces as well as sketches?"
+    },
+    {
+      "id": "q15",
+      "field": "getReady.collegesLookFor.transfer",
+      "required": false,
+      "ask": "Do transfer students need a portfolio, and do sewing and patternmaking credits from another college count?"
+    },
+    {
+      "id": "q16",
+      "field": "getReady.whatToDo.highSchool",
+      "required": true,
+      "ask": "Which classes and projects, such as art, sewing or theater costumes, help a high school student build a portfolio?"
+    },
+    {
+      "id": "q17",
+      "field": "getReady.whatToDo.communityCollege",
+      "required": true,
+      "ask": "Which sewing, patternmaking, drawing and general courses can a student finish at a community college, and which transfer?"
+    },
+    {
+      "id": "q18",
+      "field": "getReady.pathway.communityCollege",
+      "required": true,
+      "ask": "Is there a two-year fashion design degree that leads to a job or to a four-year program, and what should a student finish before transfer?"
+    },
+    {
+      "id": "q19",
+      "field": "getReady.pathway.highSchool",
+      "required": true,
+      "ask": "What should a high school student do by grade to get ready for fashion design, such as learning to sew and keeping a sketchbook?"
+    },
+    {
+      "id": "q20",
+      "field": "careers.beforeFirstJob",
+      "required": true,
+      "ask": "What do official or association sources suggest fashion design students do before a first job, such as internships, assistant work or a portfolio?"
+    },
+    {
+      "id": "q21",
+      "field": "careers.jobs.line",
+      "required": false,
+      "ask": "What are first jobs in fashion design called, and which cities are most of them in?"
+    },
+    {
+      "id": "q22",
+      "field": "careers.jobs.line",
+      "required": false,
+      "ask": "How do fashion graduates become store buyers, and do they need business courses or store experience?"
+    },
+    {
+      "id": "q23",
+      "field": "careers.jobs.line",
+      "required": false,
+      "ask": "Does working in a store while in college help a graduate move into design or buying?"
+    },
+    {
+      "id": "q24",
+      "field": "careers.whatAiChanges",
+      "required": true,
+      "ask": "Which parts of fashion designers’, buyers’ and retail supervisors’ work do BLS or other official sources say AI may change, and which parts stay hands-on?"
+    },
+    {
+      "id": "q25",
+      "field": "getReady.tips",
+      "required": true,
+      "ask": "What free or low-cost ways can a student learn to sew or make patterns without a machine at home or a class at school?"
+    },
+    {
+      "id": "q26",
+      "field": "getReady.tips",
+      "required": true,
+      "ask": "What can a community college student do if their college has no fashion program?"
+    }
+  ],
+  "flags": [
+    "The major’s own job is small. BLS counts few fashion designers and expects almost no growth, so the guide should be honest about competition if a source supports it.",
+    "More than a third of fashion designers work for themselves, so the page will say their pay covers employees only.",
+    "The buyer figures cover every kind of buyer, not only fashion, and BLS publishes no pay range or employers for the group.",
+    "BLS says retail supervisors usually start with a high school diploma, and expects the number of jobs to shrink. The guide should say a degree isn’t needed for it.",
+    "I left out patternmaker, though it uses the major’s skills directly. BLS counts very few of these jobs, expects a large drop, and lists a high school diploma as the typical start.",
+    "If Richard turns down both buyer and retail supervisor, the guide has fewer than two jobs and the plan has to be revised.",
+    "The BLS field-of-degree data covers all arts degrees together and doesn’t name fashion. There are no New York Fed figures for this major.",
+    "The official source list has no fashion association. It does have the National Association of Schools of Art and Design."
+  ]
+}

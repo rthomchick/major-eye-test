@@ -1,0 +1,192 @@
+{
+  "major": "early-childhood-education",
+  "date": "2026-12-31",
+  "jobs": [
+    {
+      "id": "preschool-teacher",
+      "need": "must-have",
+      "why": "The job the major is named for. BLS names early childhood education as the degree for it, and it’s one of the ten most common jobs for people with an education degree in the BLS field-of-degree data (2024)."
+    },
+    {
+      "id": "kindergarten-teacher",
+      "need": "nice-to-have",
+      "why": "BLS says an early childhood teaching license covers preschool through third grade, and this job usually starts with a bachelor’s. Choosing it is my judgment."
+    },
+    {
+      "id": "elementary-school-teacher",
+      "need": "nice-to-have",
+      "why": "The same license usually reaches third grade, and this is the most common job for people with an education degree in the same BLS data."
+    },
+    {
+      "id": "childcare-center-director",
+      "need": "nice-to-have",
+      "why": "BLS says employers may prefer early childhood education coursework. It usually takes several years of experience first. Choosing it is my judgment."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "field": "tagline",
+      "required": true,
+      "ask": "What do early childhood education students learn about babies, toddlers and play that elementary education students learn less about?"
+    },
+    {
+      "id": "q2",
+      "field": "whatItsLike.overview",
+      "required": true,
+      "ask": "What do accredited early childhood education programs cover, and how is time split between child development, teaching methods and work with young children?"
+    },
+    {
+      "id": "q3",
+      "field": "whatItsLike.firstYearCourses.courses",
+      "required": true,
+      "ask": "Which courses do early childhood education students usually take in the first year, such as child development, at a four-year college and at a community college?"
+    },
+    {
+      "id": "q4",
+      "field": "whatItsLike.inCollege.tags",
+      "required": true,
+      "ask": "How many hours do students spend observing and teaching in childcare centers, preschools and schools, and when does that start?"
+    },
+    {
+      "id": "q5",
+      "field": "whatItsLike.atWork.tags",
+      "required": true,
+      "ask": "What do preschool teachers, kindergarten teachers and childcare center directors do in a normal day, including lifting, cleaning up, naps and talking with families?"
+    },
+    {
+      "id": "q6",
+      "field": "whatItsLike.sliders",
+      "required": true,
+      "ask": "Which math courses do early childhood education programs require, including courses on teaching math?"
+    },
+    {
+      "id": "q7",
+      "field": "whatItsLike.sliders",
+      "required": true,
+      "ask": "How much of the degree is hands-on with children, compared with reading and written work?"
+    },
+    {
+      "id": "q8",
+      "field": "whatItsLike.sliders",
+      "required": true,
+      "ask": "How much of the workday is spent on your feet or on the floor, and what hours do childcare centers and schools keep?"
+    },
+    {
+      "id": "q9",
+      "field": "whatItsLike.sliders",
+      "required": true,
+      "ask": "How much freedom do preschool and kindergarten teachers have to plan their own activities?"
+    },
+    {
+      "id": "q10",
+      "field": "whoItFits.interestScores",
+      "required": true,
+      "ask": "Which daily tasks and interest ratings does O*NET list for preschool teachers, kindergarten teachers, elementary teachers and childcare center directors, and what do they show about each of the six interest types?"
+    },
+    {
+      "id": "q11",
+      "field": "whatItsLike.dayInTheLife",
+      "required": false,
+      "ask": "What does a day look like for an early childhood education student who works part-time at a childcare center?"
+    },
+    {
+      "id": "q12",
+      "field": "getReady.howYouGetIn",
+      "required": true,
+      "ask": "Do students have to apply to the teaching program after they start college, and what grades, tests and background checks does it ask for?"
+    },
+    {
+      "id": "q13",
+      "field": "getReady.whereToCheck",
+      "required": true,
+      "ask": "Where can a student check whether a program is accredited and whether it leads to a teaching license in their state, and for which ages?"
+    },
+    {
+      "id": "q14",
+      "field": "getReady.collegesLookFor.everyone",
+      "required": true,
+      "ask": "What do colleges look for in early childhood education applicants, such as grades, experience with children or an interview?"
+    },
+    {
+      "id": "q15",
+      "field": "getReady.collegesLookFor.transfer",
+      "required": false,
+      "ask": "Which courses, grades, tests and hours with children do programs ask of transfer students?"
+    },
+    {
+      "id": "q16",
+      "field": "getReady.whatToDo.highSchool",
+      "required": true,
+      "ask": "Can a high school student earn a Child Development Associate credential or work with young children, and what are the age limits?"
+    },
+    {
+      "id": "q17",
+      "field": "getReady.whatToDo.communityCollege",
+      "required": true,
+      "ask": "What can someone do with a two-year early childhood degree, and does it count in full toward a bachelor’s?"
+    },
+    {
+      "id": "q18",
+      "field": "getReady.pathway.communityCollege",
+      "required": true,
+      "ask": "Which community college early childhood courses often don’t transfer, and what should a student ask about a transfer agreement?"
+    },
+    {
+      "id": "q19",
+      "field": "getReady.pathway.highSchool",
+      "required": true,
+      "ask": "Which high school classes and activities help, such as child development, psychology, babysitting or volunteering?"
+    },
+    {
+      "id": "q20",
+      "field": "careers.beforeFirstJob",
+      "required": true,
+      "ask": "What does a graduate have to do before teaching, including student teaching, tests, a background check, first aid training and a state license?"
+    },
+    {
+      "id": "q21",
+      "field": "careers.jobs.line",
+      "required": false,
+      "ask": "How do the degree and license rules differ for preschool teachers in public schools, Head Start and private childcare centers?"
+    },
+    {
+      "id": "q22",
+      "field": "careers.jobs.line",
+      "required": false,
+      "ask": "Which grades can someone teach with an early childhood license, and does it vary by state?"
+    },
+    {
+      "id": "q23",
+      "field": "careers.jobs.line",
+      "required": false,
+      "ask": "How do teachers become childcare center directors, and which states require a license or credential for the job?"
+    },
+    {
+      "id": "q24",
+      "field": "careers.whatAiChanges",
+      "required": true,
+      "ask": "Which parts of preschool, kindergarten and elementary teachers’ and childcare center directors’ work do BLS or other official sources say AI may change, and which parts stay hands-on?"
+    },
+    {
+      "id": "q25",
+      "field": "getReady.tips",
+      "required": true,
+      "ask": "What free ways are there to learn about child development if a high school has no class in it?"
+    },
+    {
+      "id": "q26",
+      "field": "getReady.tips",
+      "required": true,
+      "ask": "What help can a community college student who already works in childcare get with the cost of classes or a credential?"
+    }
+  ],
+  "flags": [
+    "Pay for preschool teachers is much lower than for kindergarten teachers in the BLS files. The guide should be open about it, using the figures from the data.",
+    "BLS lists an associate’s degree as the typical start for preschool teachers, so a bachelor’s is more than some jobs need. The guide should explain what the bachelor’s adds.",
+    "I left out Childcare worker. BLS lists a high school diploma as the typical start, so its figures could mislead students about what the degree leads to. Some graduates do take these jobs.",
+    "The major’s College Scorecard group covers teaching degrees at several grade levels, and Elementary Education uses the same one.",
+    "The BLS field-of-degree data covers all education degrees together. It names early childhood education as one of them.",
+    "If Richard turns down all three other jobs, the guide has fewer than two jobs and the plan has to be revised."
+  ]
+}

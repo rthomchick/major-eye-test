@@ -1,0 +1,191 @@
+{
+  "major": "animation",
+  "date": "2026-12-31",
+  "jobs": [
+    {
+      "id": "special-effects-artist-or-animator",
+      "need": "must-have",
+      "why": "It’s the job the major is named for, and BLS names animation as a typical degree for it. The guide would mislead students without it."
+    },
+    {
+      "id": "graphic-designer",
+      "need": "nice-to-have",
+      "why": "Listed second, after elementary school teacher, among the most common jobs for people with an arts degree in the BLS field-of-degree data for fine and performing arts (2024). That data doesn’t show animation alone, so choosing it is my judgment."
+    },
+    {
+      "id": "web-or-game-designer",
+      "need": "nice-to-have",
+      "why": "O*NET puts video game designers under this BLS job, and games use animated characters and screens. Choosing it is my judgment."
+    },
+    {
+      "id": "art-director",
+      "need": "nice-to-have",
+      "why": "One of the ten most common jobs for people with an arts degree in the same BLS data. BLS lists five or more years of experience first, so it’s a later step."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "field": "tagline",
+      "required": true,
+      "ask": "What do animation students do that graphic design, film and game design students do less of, such as making characters move frame by frame?"
+    },
+    {
+      "id": "q2",
+      "field": "whatItsLike.overview",
+      "required": true,
+      "ask": "What does an animation degree cover, such as drawing, storyboards, 2D and 3D animation, and a final film or demo reel?"
+    },
+    {
+      "id": "q3",
+      "field": "whatItsLike.firstYearCourses.courses",
+      "required": true,
+      "ask": "Which drawing, design, animation and general courses do animation students usually take in the first year, at a four-year college and at a community college?"
+    },
+    {
+      "id": "q4",
+      "field": "whatItsLike.inCollege.tags",
+      "required": true,
+      "ask": "How many studio hours, critiques and group projects does each term involve, and is a demo reel or final film required?"
+    },
+    {
+      "id": "q5",
+      "field": "whatItsLike.atWork.tags",
+      "required": true,
+      "ask": "What do animators, graphic designers, web or game designers and art directors do in a normal week?"
+    },
+    {
+      "id": "q6",
+      "field": "whatItsLike.sliders",
+      "required": true,
+      "ask": "How much of the degree is drawing and art, compared with learning software and technical skills such as rigging?"
+    },
+    {
+      "id": "q7",
+      "field": "whatItsLike.sliders",
+      "required": true,
+      "ask": "Which math or coding courses, if any, do animation programs require?"
+    },
+    {
+      "id": "q8",
+      "field": "whatItsLike.sliders",
+      "required": true,
+      "ask": "How long does a student or studio animation project usually take, and how much of it is done alone or in a team?"
+    },
+    {
+      "id": "q9",
+      "field": "whatItsLike.sliders",
+      "required": true,
+      "ask": "How often do animators work long hours near a deadline, or move from one contract to the next?"
+    },
+    {
+      "id": "q10",
+      "field": "whoItFits.interestScores",
+      "required": true,
+      "ask": "Which daily tasks and interest ratings does O*NET list for animators, graphic designers, web or game designers and art directors, and what do they show about each of the six interest types?"
+    },
+    {
+      "id": "q11",
+      "field": "whatItsLike.dayInTheLife",
+      "required": false,
+      "ask": "What does a day look like for an animation student with a studio class, critique, lab time and a part-time job?"
+    },
+    {
+      "id": "q12",
+      "field": "getReady.howYouGetIn",
+      "required": true,
+      "ask": "Do animation programs ask for a portfolio, and is it needed to enter the college, to enter the major, or both?"
+    },
+    {
+      "id": "q13",
+      "field": "getReady.whereToCheck",
+      "required": true,
+      "ask": "Where can a student find a program’s portfolio rules and deadline, and check whether it teaches 2D, 3D or both?"
+    },
+    {
+      "id": "q14",
+      "field": "getReady.collegesLookFor.everyone",
+      "required": true,
+      "ask": "What do colleges say they look for in an animation portfolio, such as drawing from life, characters or storyboards, and what else counts?"
+    },
+    {
+      "id": "q15",
+      "field": "getReady.collegesLookFor.transfer",
+      "required": false,
+      "ask": "Do transfer students need a new portfolio, and do studio credits from another college count toward the major?"
+    },
+    {
+      "id": "q16",
+      "field": "getReady.whatToDo.highSchool",
+      "required": true,
+      "ask": "Which classes and projects can a high school student finish to have drawings and short animations ready for a portfolio?"
+    },
+    {
+      "id": "q17",
+      "field": "getReady.whatToDo.communityCollege",
+      "required": true,
+      "ask": "Which drawing, design and animation courses can a student finish at a community college, and which ones do four-year programs often not accept?"
+    },
+    {
+      "id": "q18",
+      "field": "getReady.pathway.communityCollege",
+      "required": true,
+      "ask": "What should a community college student finish before transfer, including general courses, studio courses, a portfolio and its deadline?"
+    },
+    {
+      "id": "q19",
+      "field": "getReady.pathway.highSchool",
+      "required": true,
+      "ask": "What should a high school student do by grade to get ready for an animation program, such as life drawing and short practice clips?"
+    },
+    {
+      "id": "q20",
+      "field": "careers.beforeFirstJob",
+      "required": true,
+      "ask": "What do official or association sources suggest animation students do before a first job, such as an internship and a demo reel?"
+    },
+    {
+      "id": "q21",
+      "field": "careers.jobs.line",
+      "required": false,
+      "ask": "What do studios ask for in a first animation job, and how long should a demo reel be?"
+    },
+    {
+      "id": "q22",
+      "field": "careers.jobs.line",
+      "required": false,
+      "ask": "How do graphic design and web or game design jobs use animation skills, and what else would a graduate need to learn?"
+    },
+    {
+      "id": "q23",
+      "field": "careers.jobs.line",
+      "required": false,
+      "ask": "Which jobs do art directors usually hold first, and how do animators move up to it?"
+    },
+    {
+      "id": "q24",
+      "field": "careers.whatAiChanges",
+      "required": true,
+      "ask": "Which parts of animators’, graphic designers’, web or game designers’ and art directors’ work do BLS or other official sources say AI may change, and which parts still depend on a person?"
+    },
+    {
+      "id": "q25",
+      "field": "getReady.tips",
+      "required": true,
+      "ask": "Which free animation programs and lessons can a student use if their school has no animation class?"
+    },
+    {
+      "id": "q26",
+      "field": "getReady.tips",
+      "required": true,
+      "ask": "What can a community college student do if their college has no animation courses or computer lab with the right software?"
+    }
+  ],
+  "flags": [
+    "BLS says most animators work for themselves, so the page will say their pay covers employees only. It expects almost no change in the number of jobs, and rates the job “High” for AI.",
+    "The BLS field-of-degree data covers all arts degrees together and doesn’t name animation.",
+    "Animation’s College Scorecard group is Graphic Communications, which covers more than animation. There are no New York Fed figures for it.",
+    "The web-or-game-designer figures also cover website and app designers.",
+    "The official source list has no animation association. It does have the National Association of Schools of Art and Design."
+  ]
+}

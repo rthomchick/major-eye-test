@@ -1,0 +1,180 @@
+{
+  "major": "communication-sciences-and-disorders",
+  "date": "2026-12-31",
+  "jobs": [
+    {
+      "id": "speech-language-pathologist",
+      "need": "must-have",
+      "why": "One of the ten most common jobs for people with a healthcare degree in the BLS field-of-degree data (2024), and the job most closely tied to this major. The guide would mislead students without it."
+    },
+    {
+      "id": "audiologist",
+      "need": "must-have",
+      "why": "It’s the hearing side of the major, and without it the guide would have fewer than two jobs. Choosing it is my judgment, because it isn’t in the BLS top ten."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "field": "tagline",
+      "required": true,
+      "ask": "What do communication sciences and disorders students learn about speech, language, hearing and swallowing that linguistics, psychology and special education students don’t?"
+    },
+    {
+      "id": "q2",
+      "field": "whatItsLike.overview",
+      "required": true,
+      "ask": "What do bachelor’s programs in communication sciences and disorders cover, and how is the degree split between science, language development and learning about disorders?"
+    },
+    {
+      "id": "q3",
+      "field": "whatItsLike.firstYearCourses.courses",
+      "required": true,
+      "ask": "Which courses do communication sciences and disorders students usually take in the first year, at a four-year college and at a community college?"
+    },
+    {
+      "id": "q4",
+      "field": "whatItsLike.inCollege.tags",
+      "required": true,
+      "ask": "Do bachelor’s programs include watching or helping in a speech or hearing clinic, and how many observation hours do students need before graduate school?"
+    },
+    {
+      "id": "q5",
+      "field": "whatItsLike.atWork.tags",
+      "required": true,
+      "ask": "Where do speech-language pathologists and audiologists work, such as schools, hospitals and clinics, and how do the daily routine and hours differ?"
+    },
+    {
+      "id": "q6",
+      "field": "whatItsLike.sliders",
+      "required": true,
+      "ask": "Which math and statistics courses do communication sciences and disorders programs require?"
+    },
+    {
+      "id": "q7",
+      "field": "whatItsLike.sliders",
+      "required": true,
+      "ask": "Which biology, physics or chemistry courses does the national certification ask for, and how much of the degree is science?"
+    },
+    {
+      "id": "q8",
+      "field": "whatItsLike.sliders",
+      "required": true,
+      "ask": "How many graduates go on to a master’s or doctorate, and what can they do with a bachelor’s alone?"
+    },
+    {
+      "id": "q9",
+      "field": "whatItsLike.sliders",
+      "required": true,
+      "ask": "How much of a speech-language pathologist’s day is spent with patients or students, compared with writing notes and reports?"
+    },
+    {
+      "id": "q10",
+      "field": "whatItsLike.sliders",
+      "required": true,
+      "ask": "What do official sources say about the emotional side of this work, such as helping people after a stroke or families of young children?"
+    },
+    {
+      "id": "q11",
+      "field": "whoItFits.interestScores",
+      "required": true,
+      "ask": "Which daily tasks and interest ratings does O*NET list for speech-language pathologists and audiologists, and what do they show about each of the six interest types?"
+    },
+    {
+      "id": "q12",
+      "field": "whatItsLike.dayInTheLife",
+      "required": false,
+      "ask": "What does a day look like for a communication sciences and disorders student with classes, clinic observation and a job or a commute?"
+    },
+    {
+      "id": "q13",
+      "field": "getReady.howYouGetIn",
+      "required": true,
+      "ask": "Is the bachelor’s program usually open to any admitted student, or do some colleges ask students to apply after the first year or two?"
+    },
+    {
+      "id": "q14",
+      "field": "getReady.whereToCheck",
+      "required": true,
+      "ask": "Where can a student check which graduate programs in speech-language pathology or audiology are accredited, and why does that matter for getting a license?"
+    },
+    {
+      "id": "q15",
+      "field": "getReady.collegesLookFor.everyone",
+      "required": true,
+      "ask": "Which high school classes, grades or other factors do colleges say they use to admit first-year students who choose communication sciences and disorders?"
+    },
+    {
+      "id": "q16",
+      "field": "getReady.collegesLookFor.transfer",
+      "required": false,
+      "ask": "Which courses and grades do colleges ask of students transferring into communication sciences and disorders, and can they still finish in two years?"
+    },
+    {
+      "id": "q17",
+      "field": "getReady.whatToDo.communityCollege",
+      "required": true,
+      "ask": "Which courses for the major can a student finish at a community college, and how do two-year speech-language pathology assistant programs compare with the transfer path?"
+    },
+    {
+      "id": "q18",
+      "field": "getReady.pathway.communityCollege",
+      "required": true,
+      "ask": "Which science, statistics and psychology classes should a student finish before transfer, and do credits from an assistant program count toward the bachelor’s?"
+    },
+    {
+      "id": "q19",
+      "field": "getReady.pathway.highSchool",
+      "required": true,
+      "ask": "Which high school classes and activities, such as biology, psychology or working with children, do colleges or official sources recommend?"
+    },
+    {
+      "id": "q20",
+      "field": "careers.beforeFirstJob",
+      "required": true,
+      "ask": "What has to happen before someone works as a speech-language pathologist or audiologist, including the graduate degree, supervised practice, exam and state license?"
+    },
+    {
+      "id": "q21",
+      "field": "careers.jobs.line",
+      "required": false,
+      "ask": "How long does a master’s in speech-language pathology take, how do programs choose students, and what does a graduate with a different major need first?"
+    },
+    {
+      "id": "q22",
+      "field": "careers.jobs.line",
+      "required": false,
+      "ask": "How long does a doctor of audiology degree take, and which courses and experience do programs ask for?"
+    },
+    {
+      "id": "q23",
+      "field": "careers.jobs.line",
+      "required": false,
+      "ask": "Which states let someone with a bachelor’s or associate degree work as a speech-language pathology assistant, and what do they require?"
+    },
+    {
+      "id": "q24",
+      "field": "careers.whatAiChanges",
+      "required": true,
+      "ask": "Which parts of speech-language pathologists’ and audiologists’ work do BLS or other official sources say AI may change, and which parts still depend on a person?"
+    },
+    {
+      "id": "q25",
+      "field": "getReady.tips",
+      "required": true,
+      "ask": "What free ways can a high school student explore speech and hearing work if their school has no related class?"
+    },
+    {
+      "id": "q26",
+      "field": "getReady.tips",
+      "required": true,
+      "ask": "What can a community college student do if their college has no communication sciences and disorders courses?"
+    }
+  ],
+  "flags": [
+    "Both jobs need a graduate degree. BLS has no job of its own for speech-language pathology assistants. O*NET puts them under “Healthcare support workers, all other” (31-9099), whose figures cover many other jobs, so I left it out. Questions 8 and 23 cover work with a bachelor’s in words.",
+    "With only two jobs, the guide has to stop if Richard turns down either one.",
+    "The BLS field-of-degree data covers all healthcare degrees together, not this major alone. More than half of them are in nursing.",
+    "The guide should say early that most careers in this major take graduate school, because students may not expect it."
+  ]
+}

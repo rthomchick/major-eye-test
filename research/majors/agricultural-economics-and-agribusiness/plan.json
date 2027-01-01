@@ -1,0 +1,187 @@
+{
+  "major": "agricultural-economics-and-agribusiness",
+  "date": "2026-12-31",
+  "jobs": [
+    {
+      "id": "farmer-rancher-or-farm-manager",
+      "need": "must-have",
+      "why": "The most common job for people with an agriculture degree in the BLS field-of-degree data (2024), and the business the whole major is built around. The guide would mislead students without it."
+    },
+    {
+      "id": "buyer-or-purchasing-agent",
+      "need": "nice-to-have",
+      "why": "BLS says people who want to buy farm products may benefit from a background in agriculture, and it shows the trading side of the major. Choosing it is my judgment."
+    },
+    {
+      "id": "wholesale-sales-representative",
+      "need": "nice-to-have",
+      "why": "One of the ten most common jobs for people with an agriculture degree in the same BLS data. It fits selling seed, feed and food to farms and stores."
+    },
+    {
+      "id": "loan-officer",
+      "need": "nice-to-have",
+      "why": "Farms borrow money, and this job decides who gets loans. Choosing it is my judgment, because BLS names business and finance degrees for it, not agriculture."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "field": "tagline",
+      "required": true,
+      "ask": "What do agricultural economics and agribusiness students study that business or economics students usually don’t?"
+    },
+    {
+      "id": "q2",
+      "field": "whatItsLike.overview",
+      "required": true,
+      "ask": "What do bachelor’s programs in agricultural economics and in agribusiness cover, and how do the two differ?"
+    },
+    {
+      "id": "q3",
+      "field": "whatItsLike.firstYearCourses.courses",
+      "required": true,
+      "ask": "Which economics, accounting, agriculture and math courses do students in this major usually take in the first year, at a four-year college and at a community college?"
+    },
+    {
+      "id": "q4",
+      "field": "whatItsLike.inCollege.tags",
+      "required": true,
+      "ask": "How much of the major is spreadsheets, case studies, farm or company visits and team projects?"
+    },
+    {
+      "id": "q5",
+      "field": "whatItsLike.atWork.tags",
+      "required": true,
+      "ask": "How do farm managers, buyers, sales representatives and farm loan officers split their time between the office, the road and the farm?"
+    },
+    {
+      "id": "q6",
+      "field": "whatItsLike.sliders",
+      "required": true,
+      "ask": "Which calculus and statistics courses do agricultural economics and agribusiness programs require, and does one need more math than the other?"
+    },
+    {
+      "id": "q7",
+      "field": "whatItsLike.sliders",
+      "required": true,
+      "ask": "How much of the major is working with numbers and data, compared with working with people such as farmers and customers?"
+    },
+    {
+      "id": "q8",
+      "field": "whatItsLike.sliders",
+      "required": true,
+      "ask": "Which jobs are open with a bachelor’s alone, and when do agricultural economists need a master’s?"
+    },
+    {
+      "id": "q9",
+      "field": "whatItsLike.sliders",
+      "required": true,
+      "ask": "How much do weather, seasons and changing crop prices affect the pace and hours of this work?"
+    },
+    {
+      "id": "q10",
+      "field": "whoItFits.interestScores",
+      "required": true,
+      "ask": "Which daily tasks and interest ratings does O*NET list for farm managers, buyers of farm products, wholesale sales representatives and loan officers, and what do they show about each of the six interest types?"
+    },
+    {
+      "id": "q11",
+      "field": "whatItsLike.dayInTheLife",
+      "required": false,
+      "ask": "What does a day look like for an agribusiness student with an economics class, a spreadsheet lab and a job or a commute?"
+    },
+    {
+      "id": "q12",
+      "field": "getReady.howYouGetIn",
+      "required": true,
+      "ask": "Do colleges admit students straight into this major, and is it usually in the college of agriculture or the business school, with different rules for each?"
+    },
+    {
+      "id": "q13",
+      "field": "getReady.whereToCheck",
+      "required": true,
+      "ask": "Where can a student check which college or school inside a university runs the major, and whether it limits entry?"
+    },
+    {
+      "id": "q14",
+      "field": "getReady.collegesLookFor.everyone",
+      "required": true,
+      "ask": "Which high school classes, grades or other factors do colleges say they use to admit first-year students to agricultural economics, agribusiness or agriculture programs?"
+    },
+    {
+      "id": "q15",
+      "field": "getReady.collegesLookFor.transfer",
+      "required": false,
+      "ask": "Which economics, accounting, calculus and statistics courses, and what grades, do colleges ask of students transferring into this major?"
+    },
+    {
+      "id": "q16",
+      "field": "getReady.whatToDo.communityCollege",
+      "required": true,
+      "ask": "Which economics, accounting, math and agriculture courses for the major can a student finish at a community college?"
+    },
+    {
+      "id": "q17",
+      "field": "getReady.pathway.communityCollege",
+      "required": true,
+      "ask": "Is there a two-year agriculture business transfer degree, how does it differ from a job-training agribusiness degree, and what should students ask about credits?"
+    },
+    {
+      "id": "q18",
+      "field": "getReady.pathway.highSchool",
+      "required": true,
+      "ask": "Which high school classes and activities, such as statistics, economics, FFA or 4-H, do colleges or official sources recommend for this major, including for students who don’t live near farms?"
+    },
+    {
+      "id": "q19",
+      "field": "careers.beforeFirstJob",
+      "required": true,
+      "ask": "What do official or association sources suggest agribusiness students do before a first job, such as internships with a farm, lender or food company?"
+    },
+    {
+      "id": "q20",
+      "field": "careers.jobs.line",
+      "required": false,
+      "ask": "What help, training or loans does the U.S. Department of Agriculture offer people who want to start farming without family land?"
+    },
+    {
+      "id": "q21",
+      "field": "careers.jobs.line",
+      "required": false,
+      "ask": "What does a farm loan officer need, including any license, and do farm lenders hire agriculture graduates without banking experience?"
+    },
+    {
+      "id": "q22",
+      "field": "careers.jobs.line",
+      "required": false,
+      "ask": "What do sources say about sales jobs in seed, feed, equipment or food companies for new agriculture graduates?"
+    },
+    {
+      "id": "q23",
+      "field": "careers.whatAiChanges",
+      "required": true,
+      "ask": "Which parts of farm managers’, buyers’, sales representatives’ and loan officers’ work do BLS or other official sources say AI may change, and which parts still need visits and trust?"
+    },
+    {
+      "id": "q24",
+      "field": "getReady.tips",
+      "required": true,
+      "ask": "What free options can a high school student use to learn about farm business if their school has no agriculture or economics class?"
+    },
+    {
+      "id": "q25",
+      "field": "getReady.tips",
+      "required": true,
+      "ask": "What can a community college student do if their college has no agriculture courses?"
+    }
+  ],
+  "flags": [
+    "Farmer, rancher or farm manager needs five or more years of experience in the BLS data, and most people in it work for themselves. The guide should be open about the cost of land and how long it takes.",
+    "Only that job is a must-have. If Richard turns down all three other jobs, the guide has fewer than two jobs and the plan has to be revised.",
+    "BLS publishes figures for buyers only as one group that covers every kind of buyer, so that job would show no pay range and no employers, and the page would say so.",
+    "I left out economist. BLS lists a master’s as the typical start, and its page for that job doesn’t name agricultural economics. Question 8 covers it in words.",
+    "The BLS field-of-degree data covers all agriculture degrees together. It doesn’t show agricultural economics or agribusiness alone.",
+    "I left out “Managers, all other”, chief executive and farmworker, which are also in the BLS top ten. The first isn’t one job a student could picture, the second comes much later, and the third needs no degree.",
+    "The official source list has no agriculture agency or agribusiness association. The researcher should look for one, starting with the U.S. Department of Agriculture."
+  ]
+}

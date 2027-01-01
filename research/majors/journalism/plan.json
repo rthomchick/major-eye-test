@@ -1,0 +1,197 @@
+{
+  "major": "journalism",
+  "date": "2026-12-31",
+  "jobs": [
+    {
+      "id": "journalist",
+      "need": "must-have",
+      "why": "It’s the job the major is named for, and BLS names journalism as a typical degree for it. The guide would mislead students without it."
+    },
+    {
+      "id": "public-relations-specialist",
+      "need": "nice-to-have",
+      "why": "BLS names communications as a typical degree for this job, and it uses the same interviewing and writing skills. There are far more of these jobs than news jobs. Choosing it is my judgment."
+    },
+    {
+      "id": "editor",
+      "need": "nice-to-have",
+      "why": "Editors check and improve news stories, and BLS lists some related experience first. Choosing it is my judgment, because it isn’t in the BLS top ten for communications degrees."
+    },
+    {
+      "id": "producer-or-director",
+      "need": "nice-to-have",
+      "why": "One of the ten most common jobs for people with a communications degree in the BLS field-of-degree data for communications (2024), which includes journalism. It covers TV and video work. BLS says it usually takes some experience first."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "field": "tagline",
+      "required": true,
+      "ask": "What do journalism students do that communication studies, English and film students do less of, such as reporting real stories on a deadline?"
+    },
+    {
+      "id": "q2",
+      "field": "whatItsLike.overview",
+      "required": true,
+      "ask": "What do accredited journalism programs cover, such as reporting, writing, video, audio, media law and ethics?"
+    },
+    {
+      "id": "q3",
+      "field": "whatItsLike.firstYearCourses.courses",
+      "required": true,
+      "ask": "Which reporting, writing, media and general courses do journalism students usually take in the first year, at a four-year college and at a community college?"
+    },
+    {
+      "id": "q4",
+      "field": "whatItsLike.inCollege.tags",
+      "required": true,
+      "ask": "How much reporting, interviewing and student media work does each term involve, and is an internship required?"
+    },
+    {
+      "id": "q5",
+      "field": "whatItsLike.atWork.tags",
+      "required": true,
+      "ask": "What do journalists, public relations specialists, editors and producers do in a normal week?"
+    },
+    {
+      "id": "q6",
+      "field": "whatItsLike.sliders",
+      "required": true,
+      "ask": "How fast do news deadlines move, and how often do journalists work nights, weekends or holidays?"
+    },
+    {
+      "id": "q7",
+      "field": "whatItsLike.sliders",
+      "required": true,
+      "ask": "How much of the job is out in the community, compared with at a desk?"
+    },
+    {
+      "id": "q8",
+      "field": "whatItsLike.sliders",
+      "required": true,
+      "ask": "Which math, statistics or data courses, if any, do journalism programs require?"
+    },
+    {
+      "id": "q9",
+      "field": "whatItsLike.sliders",
+      "required": true,
+      "ask": "How much of the degree is writing, compared with video, audio and photos?"
+    },
+    {
+      "id": "q10",
+      "field": "whatItsLike.sliders",
+      "required": true,
+      "ask": "How stressful or dangerous can news reporting be, and what do official sources say about it?"
+    },
+    {
+      "id": "q11",
+      "field": "whoItFits.interestScores",
+      "required": true,
+      "ask": "Which daily tasks and interest ratings does O*NET list for journalists, public relations specialists, editors and producers, and what do they show about each of the six interest types?"
+    },
+    {
+      "id": "q12",
+      "field": "whatItsLike.dayInTheLife",
+      "required": false,
+      "ask": "What does a day look like for a journalism student with a class, an interview, student newsroom time and a part-time job?"
+    },
+    {
+      "id": "q13",
+      "field": "getReady.howYouGetIn",
+      "required": true,
+      "ask": "Can students declare journalism freely, or do some programs have a separate application or grade requirement?"
+    },
+    {
+      "id": "q14",
+      "field": "getReady.whereToCheck",
+      "required": true,
+      "ask": "Where can a student check whether a program is accredited, and whether students have to apply to the major after they start college?"
+    },
+    {
+      "id": "q15",
+      "field": "getReady.collegesLookFor.everyone",
+      "required": true,
+      "ask": "What do colleges look for in journalism applicants, and do writing samples or student media work count?"
+    },
+    {
+      "id": "q16",
+      "field": "getReady.collegesLookFor.transfer",
+      "required": false,
+      "ask": "Which courses and grades do transfer students need, and do journalism programs limit how many media credits transfer?"
+    },
+    {
+      "id": "q17",
+      "field": "getReady.whatToDo.highSchool",
+      "required": true,
+      "ask": "Which classes and activities, such as a school newspaper, yearbook or podcast, help a high school student get ready?"
+    },
+    {
+      "id": "q18",
+      "field": "getReady.whatToDo.communityCollege",
+      "required": true,
+      "ask": "Which reporting, writing and general courses can a student finish at a community college, and can they write for its newspaper?"
+    },
+    {
+      "id": "q19",
+      "field": "getReady.pathway.communityCollege",
+      "required": true,
+      "ask": "Is there a two-year journalism degree that transfers, and what should a student finish, including published work, before moving?"
+    },
+    {
+      "id": "q20",
+      "field": "getReady.pathway.highSchool",
+      "required": true,
+      "ask": "What should a high school student do by grade to get ready for journalism?"
+    },
+    {
+      "id": "q21",
+      "field": "careers.beforeFirstJob",
+      "required": true,
+      "ask": "What do official or association sources suggest journalism students do before a first job, such as internships, student media and published samples?"
+    },
+    {
+      "id": "q22",
+      "field": "careers.jobs.line",
+      "required": false,
+      "ask": "Where do new journalists usually find a first job, and do they often have to move for it?"
+    },
+    {
+      "id": "q23",
+      "field": "careers.jobs.line",
+      "required": false,
+      "ask": "How do journalism graduates move into public relations, and how is that work different from news?"
+    },
+    {
+      "id": "q24",
+      "field": "careers.jobs.line",
+      "required": false,
+      "ask": "What experience do employers want before someone becomes an editor or a news producer?"
+    },
+    {
+      "id": "q25",
+      "field": "careers.whatAiChanges",
+      "required": true,
+      "ask": "Which parts of reporting, editing, public relations and producing do BLS or other official sources say AI may change, and which parts still depend on a person, such as interviewing and checking facts?"
+    },
+    {
+      "id": "q26",
+      "field": "getReady.tips",
+      "required": true,
+      "ask": "How can a student practice reporting for free if their school has no newspaper or journalism class?"
+    },
+    {
+      "id": "q27",
+      "field": "getReady.tips",
+      "required": true,
+      "ask": "What can a community college student do if their college has no student newspaper or journalism courses?"
+    }
+  ],
+  "flags": [
+    "BLS expects the number of news jobs to shrink, and rates the job “Very high” for AI. The guide should be open about it, and show where else graduates go.",
+    "The BLS field-of-degree data covers all communications degrees together. Journalism is 18% of them, and journalist isn’t in the top ten jobs.",
+    "Journalist is my plain name for the BLS job, which also covers news analysts and reporters.",
+    "The editor figures cover books, magazines and websites as well as news.",
+    "Producer or director includes movies and theater, so its figures aren’t only about news."
+  ]
+}

@@ -1,0 +1,197 @@
+{
+  "major": "sociology",
+  "date": "2026-12-31",
+  "jobs": [
+    {
+      "id": "sociologist",
+      "need": "must-have",
+      "why": "It’s the job the major is named for, and BLS lists a master’s as the typical start. The guide would mislead students without it."
+    },
+    {
+      "id": "child-family-or-school-social-worker",
+      "need": "nice-to-have",
+      "why": "BLS says some employers hire people with a sociology degree for social work jobs that start with a bachelor’s."
+    },
+    {
+      "id": "social-science-research-assistant",
+      "need": "nice-to-have",
+      "why": "It uses the survey and interview skills in the major, and it usually starts with a bachelor’s. Choosing it is my judgment."
+    },
+    {
+      "id": "market-research-analyst-or-marketing-specialist",
+      "need": "nice-to-have",
+      "why": "BLS names social science as a typical degree for this job, and it uses surveys and statistics. Choosing it is my judgment."
+    },
+    {
+      "id": "probation-officer",
+      "need": "nice-to-have",
+      "why": "BLS names social science as a common degree for this job and lists a bachelor’s as the typical start. Choosing it is my judgment."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "field": "tagline",
+      "required": true,
+      "ask": "What do sociology students study about groups, such as family, race and work, that psychology and anthropology students study less?"
+    },
+    {
+      "id": "q2",
+      "field": "whatItsLike.overview",
+      "required": true,
+      "ask": "What does a sociology degree cover, and do students choose a focus such as crime, health, family or inequality?"
+    },
+    {
+      "id": "q3",
+      "field": "whatItsLike.firstYearCourses.courses",
+      "required": true,
+      "ask": "Which sociology courses and general courses do students usually take in the first year, at a four-year college and at a community college?"
+    },
+    {
+      "id": "q4",
+      "field": "whatItsLike.inCollege.tags",
+      "required": true,
+      "ask": "How much of the major is reading, discussion, surveys, interviews and data work, and is a research project or internship required?"
+    },
+    {
+      "id": "q5",
+      "field": "whatItsLike.atWork.tags",
+      "required": true,
+      "ask": "What do sociologists, child and family social workers, research assistants, market research analysts and probation officers do in a normal week?"
+    },
+    {
+      "id": "q6",
+      "field": "whatItsLike.sliders",
+      "required": true,
+      "ask": "Which statistics and research methods courses do sociology programs require?"
+    },
+    {
+      "id": "q7",
+      "field": "whatItsLike.sliders",
+      "required": true,
+      "ask": "How much of the coursework is discussing open questions and writing papers, compared with exams that have one right answer?"
+    },
+    {
+      "id": "q8",
+      "field": "whatItsLike.sliders",
+      "required": true,
+      "ask": "How common is graduate school after a sociology degree, and which jobs are open with a bachelor’s alone?"
+    },
+    {
+      "id": "q9",
+      "field": "whatItsLike.sliders",
+      "required": true,
+      "ask": "How much of the work in these jobs is with people who are going through hard times, compared with data and reports?"
+    },
+    {
+      "id": "q10",
+      "field": "whoItFits.interestScores",
+      "required": true,
+      "ask": "Which daily tasks and interest ratings does O*NET list for sociologists, child and family social workers, social science research assistants, market research analysts and probation officers, and what do they show about each of the six interest types?"
+    },
+    {
+      "id": "q11",
+      "field": "whatItsLike.dayInTheLife",
+      "required": false,
+      "ask": "What does a day look like for a sociology student with a seminar, a survey project and a part-time job?"
+    },
+    {
+      "id": "q12",
+      "field": "getReady.howYouGetIn",
+      "required": true,
+      "ask": "Can students usually declare sociology without a separate application, and when do they have to choose it?"
+    },
+    {
+      "id": "q13",
+      "field": "getReady.whereToCheck",
+      "required": true,
+      "ask": "Where can a student check whether a college offers sociology and which focus areas it has?"
+    },
+    {
+      "id": "q14",
+      "field": "getReady.collegesLookFor.everyone",
+      "required": true,
+      "ask": "What do colleges look for in first-year applicants in general, since sociology usually has no separate admission?"
+    },
+    {
+      "id": "q15",
+      "field": "getReady.collegesLookFor.transfer",
+      "required": false,
+      "ask": "Which courses and grades do colleges look for in transfer students who plan to major in sociology?"
+    },
+    {
+      "id": "q16",
+      "field": "getReady.whatToDo.communityCollege",
+      "required": true,
+      "ask": "Which sociology courses do community colleges usually offer, and do they count toward the major after transfer?"
+    },
+    {
+      "id": "q17",
+      "field": "getReady.pathway.communityCollege",
+      "required": true,
+      "ask": "Is there a two-year sociology transfer degree, and where should a student take statistics and research methods?"
+    },
+    {
+      "id": "q18",
+      "field": "getReady.pathway.highSchool",
+      "required": true,
+      "ask": "Which high school classes and activities prepare students for sociology, such as statistics, history, psychology or community service?"
+    },
+    {
+      "id": "q19",
+      "field": "careers.beforeFirstJob",
+      "required": true,
+      "ask": "What does the American Sociological Association suggest sociology students do before a first job, such as internships or learning statistics software?"
+    },
+    {
+      "id": "q20",
+      "field": "careers.jobs.line",
+      "required": false,
+      "ask": "What jobs does the American Sociological Association say sociology graduates get with a bachelor’s?"
+    },
+    {
+      "id": "q21",
+      "field": "careers.jobs.line",
+      "required": false,
+      "ask": "When can a sociology graduate work as a social worker, and when is a social work degree or license required?"
+    },
+    {
+      "id": "q22",
+      "field": "careers.jobs.line",
+      "required": false,
+      "ask": "Do research groups and companies hire sociology graduates to run surveys or study customers, and what skills do they ask for?"
+    },
+    {
+      "id": "q23",
+      "field": "careers.jobs.line",
+      "required": false,
+      "ask": "What do probation agencies require, such as training, tests and a background check?"
+    },
+    {
+      "id": "q24",
+      "field": "careers.whatAiChanges",
+      "required": true,
+      "ask": "Which parts of sociologists’, social workers’, research assistants’, market research analysts’ and probation officers’ work do BLS or other official sources say AI may change, and which parts still depend on a person?"
+    },
+    {
+      "id": "q25",
+      "field": "getReady.tips",
+      "required": true,
+      "ask": "What free ways can a high school student explore sociology if their school doesn’t teach it?"
+    },
+    {
+      "id": "q26",
+      "field": "getReady.tips",
+      "required": true,
+      "ask": "What can a community college student do if their college has no research methods or social statistics course?"
+    }
+  ],
+  "flags": [
+    "BLS counts very few sociologists and lists a master’s as the typical start, so most graduates won’t work in that job. The guide should say so early.",
+    "The BLS field-of-degree data covers all social science degrees together, not this major alone. Lawyer is the most common job in it. I left it out because it fits Political Science better. That’s my judgment.",
+    "Child, family or school social worker may need a social work degree or a license in some states. Question 21 checks this.",
+    "I left out survey researcher, because BLS expects the number of jobs to shrink and lists a master’s as the typical start.",
+    "If Richard turns down all four other jobs, the guide has fewer than two jobs and the plan has to be revised.",
+    "Topics such as race, gender and poverty can affect readers directly. The drafter should describe them plainly and without judging any group."
+  ]
+}

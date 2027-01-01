@@ -1,0 +1,186 @@
+{
+  "major": "fisheries-and-wildlife",
+  "date": "2026-12-31",
+  "jobs": [
+    {
+      "id": "zoologist-or-wildlife-biologist",
+      "need": "must-have",
+      "why": "BLS says this job typically starts with a bachelor’s in wildlife biology, zoology or a related field. The guide would mislead students without it."
+    },
+    {
+      "id": "biological-technician",
+      "need": "nice-to-have",
+      "why": "BLS gives wildlife technician and marine fisheries technician as examples of this job, and it’s a common kind of first job in the field. Choosing it is my judgment."
+    },
+    {
+      "id": "fish-or-game-warden",
+      "need": "nice-to-have",
+      "why": "BLS names wildlife science as a useful degree for this job, and it enforces the hunting and fishing rules students learn about. It’s a small job."
+    },
+    {
+      "id": "conservation-scientist",
+      "need": "nice-to-have",
+      "why": "BLS names natural resources as a typical degree for this job, and it improves land that wildlife needs. Choosing it is my judgment."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "field": "tagline",
+      "required": true,
+      "ask": "What do fisheries and wildlife students study and do that biology or conservation biology students usually don’t?"
+    },
+    {
+      "id": "q2",
+      "field": "whatItsLike.overview",
+      "required": true,
+      "ask": "What do bachelor’s programs in fisheries and wildlife cover, and do students choose between fish and land animals?"
+    },
+    {
+      "id": "q3",
+      "field": "whatItsLike.firstYearCourses.courses",
+      "required": true,
+      "ask": "Which biology, chemistry, math and natural resources courses do students usually take in the first year, at a four-year college and at a community college?"
+    },
+    {
+      "id": "q4",
+      "field": "whatItsLike.inCollege.tags",
+      "required": true,
+      "ask": "How much field work do programs require, such as catching, tagging and counting animals, and is a summer field course part of the degree?"
+    },
+    {
+      "id": "q5",
+      "field": "whatItsLike.atWork.tags",
+      "required": true,
+      "ask": "How do wildlife biologists, technicians and game wardens split their time between the field, the truck, the lab and the office?"
+    },
+    {
+      "id": "q6",
+      "field": "whatItsLike.sliders",
+      "required": true,
+      "ask": "Which statistics, calculus and chemistry courses do fisheries and wildlife programs require?"
+    },
+    {
+      "id": "q7",
+      "field": "whatItsLike.sliders",
+      "required": true,
+      "ask": "How much of the major and the work is outdoors, in what weather, and how physical is it?"
+    },
+    {
+      "id": "q8",
+      "field": "whatItsLike.sliders",
+      "required": true,
+      "ask": "Which wildlife and fisheries jobs are open with a bachelor’s alone, and when is a master’s expected?"
+    },
+    {
+      "id": "q9",
+      "field": "whatItsLike.sliders",
+      "required": true,
+      "ask": "How often do wildlife jobs involve nights, weekends, travel or seasonal work?"
+    },
+    {
+      "id": "q10",
+      "field": "whatItsLike.sliders",
+      "required": true,
+      "ask": "How much of the work is dealing with hunters, anglers, landowners and the public, compared with animals?"
+    },
+    {
+      "id": "q11",
+      "field": "whoItFits.interestScores",
+      "required": true,
+      "ask": "Which daily tasks and interest ratings does O*NET list for wildlife biologists, biological technicians, fish and game wardens and conservation scientists, and what do they show about each of the six interest types?"
+    },
+    {
+      "id": "q12",
+      "field": "whatItsLike.dayInTheLife",
+      "required": false,
+      "ask": "What does a day look like for a fisheries and wildlife student with an early field lab, a class and a job or a commute?"
+    },
+    {
+      "id": "q13",
+      "field": "getReady.howYouGetIn",
+      "required": true,
+      "ask": "Do colleges admit students straight into fisheries and wildlife, and do any require certain grades or a field course before students can continue?"
+    },
+    {
+      "id": "q14",
+      "field": "getReady.whereToCheck",
+      "required": true,
+      "ask": "Where can a student check whether a college offers fisheries, wildlife or both, and whether its courses meet certification or federal job rules?"
+    },
+    {
+      "id": "q15",
+      "field": "getReady.collegesLookFor.everyone",
+      "required": true,
+      "ask": "Which high school classes, grades or other factors do colleges say they use to admit first-year students to fisheries and wildlife or natural resources programs?"
+    },
+    {
+      "id": "q16",
+      "field": "getReady.collegesLookFor.transfer",
+      "required": false,
+      "ask": "Which biology, chemistry, statistics and math courses, and what grades, do colleges ask of students transferring into fisheries and wildlife?"
+    },
+    {
+      "id": "q17",
+      "field": "getReady.whatToDo.communityCollege",
+      "required": true,
+      "ask": "Which biology, chemistry, math and natural resources courses for the major can a student finish at a community college?"
+    },
+    {
+      "id": "q18",
+      "field": "getReady.pathway.communityCollege",
+      "required": true,
+      "ask": "Is there a two-year wildlife or natural resources degree that transfers, how does it differ from a technician degree, and what should students ask about credits?"
+    },
+    {
+      "id": "q19",
+      "field": "getReady.pathway.highSchool",
+      "required": true,
+      "ask": "Which high school classes and activities, such as biology, statistics, hunter education or wildlife volunteering, do colleges or official sources recommend, and are there age limits?"
+    },
+    {
+      "id": "q20",
+      "field": "careers.beforeFirstJob",
+      "required": true,
+      "ask": "What do The Wildlife Society, NOAA Fisheries or other official sources suggest students do before a first job, such as seasonal technician work?"
+    },
+    {
+      "id": "q21",
+      "field": "careers.jobs.line",
+      "required": false,
+      "ask": "Which college courses do The Wildlife Society’s certification and federal wildlife and fishery biologist jobs require?"
+    },
+    {
+      "id": "q22",
+      "field": "careers.jobs.line",
+      "required": false,
+      "ask": "What do state agencies require of game wardens, including age, fitness tests, police training and a degree?"
+    },
+    {
+      "id": "q23",
+      "field": "careers.whatAiChanges",
+      "required": true,
+      "ask": "Which parts of wildlife biologists’, technicians’ and game wardens’ work do BLS or other official sources say AI may change, such as sorting camera photos, and which parts stay in the field?"
+    },
+    {
+      "id": "q24",
+      "field": "getReady.tips",
+      "required": true,
+      "ask": "What free options can a high school student use to get wildlife experience if they live in a city or their school has no such class?"
+    },
+    {
+      "id": "q25",
+      "field": "getReady.tips",
+      "required": true,
+      "ask": "What can a community college student do if their college has no wildlife or natural resources courses?"
+    }
+  ],
+  "flags": [
+    "Fish or game warden is law enforcement work, and BLS puts it with police jobs. The guide should say so plainly. BLS counts about 6,200 of these jobs and expects the number to shrink.",
+    "Only Zoologist or wildlife biologist is a must-have. If Richard turns down all three other jobs, the guide has fewer than two jobs and the plan has to be revised.",
+    "BLS counts wildlife biologists together with marine biologists and zoologists, so the figures cover all of them.",
+    "The BLS field-of-degree data names natural resources management but not fisheries or wildlife.",
+    "The major covers hunting and fishing as ways to manage animals. Some students won’t expect that, so the drafter should be clear and neutral.",
+    "One of the major’s three federal codes is for wildlife biology, which sits with biology degrees. The figures on the page include it."
+  ]
+}

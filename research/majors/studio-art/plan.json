@@ -1,0 +1,214 @@
+{
+  "major": "studio-art",
+  "date": "2026-12-31",
+  "jobs": [
+    {
+      "id": "fine-artist",
+      "need": "must-have",
+      "why": "It’s the job students picture when they choose this major, and BLS names studio art as a common degree for it. The guide would mislead students without it."
+    },
+    {
+      "id": "graphic-designer",
+      "need": "nice-to-have",
+      "why": "Listed second, after elementary school teacher, among the most common jobs for people with an arts degree in the BLS field-of-degree data for fine and performing arts (2024), and BLS names fine arts as a related degree for it."
+    },
+    {
+      "id": "art-director",
+      "need": "nice-to-have",
+      "why": "One of the ten most common jobs for people with an arts degree in the same BLS data, and BLS names fine arts as a typical degree for it. BLS lists five or more years of experience first, so it’s a later step."
+    },
+    {
+      "id": "high-school-teacher",
+      "need": "nice-to-have",
+      "why": "One of the ten most common jobs for people with an arts degree in the same BLS data. Teaching art in a public school also needs a license."
+    },
+    {
+      "id": "art-drama-or-music-professor",
+      "need": "nice-to-have",
+      "why": "The BLS definition includes teaching fine art, design and crafts at a college. BLS lists a master’s as the typical start. Choosing it is my judgment."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "field": "tagline",
+      "required": true,
+      "ask": "What do studio art students do that graphic design, art history and animation students do less of?"
+    },
+    {
+      "id": "q2",
+      "field": "whatItsLike.overview",
+      "required": true,
+      "ask": "What does a studio art degree cover, such as drawing, painting, sculpture, ceramics, printmaking, photography and art history?"
+    },
+    {
+      "id": "q3",
+      "field": "whatItsLike.firstYearCourses.courses",
+      "required": true,
+      "ask": "Which drawing, design, art history and general courses do studio art students usually take in the first year, at a four-year college and at a community college?"
+    },
+    {
+      "id": "q4",
+      "field": "whatItsLike.inCollege.tags",
+      "required": true,
+      "ask": "How many studio hours and critiques does each term involve, and is a final show or portfolio required?"
+    },
+    {
+      "id": "q5",
+      "field": "whatItsLike.atWork.tags",
+      "required": true,
+      "ask": "What do fine artists, graphic designers, art directors, high school art teachers and college art teachers do in a normal week?"
+    },
+    {
+      "id": "q6",
+      "field": "whatItsLike.sliders",
+      "required": true,
+      "ask": "How much time do students spend alone in the studio, compared with group critique and class?"
+    },
+    {
+      "id": "q7",
+      "field": "whatItsLike.sliders",
+      "required": true,
+      "ask": "How much freedom do students have to choose their own subjects and materials?"
+    },
+    {
+      "id": "q8",
+      "field": "whatItsLike.sliders",
+      "required": true,
+      "ask": "How common is it for artists to have another job or sell work from project to project?"
+    },
+    {
+      "id": "q9",
+      "field": "whatItsLike.sliders",
+      "required": true,
+      "ask": "Which math courses, if any, do studio art programs require?"
+    },
+    {
+      "id": "q10",
+      "field": "whatItsLike.sliders",
+      "required": true,
+      "ask": "What’s the difference between a Bachelor of Arts and a Bachelor of Fine Arts in studio time, and when is a master’s needed?"
+    },
+    {
+      "id": "q11",
+      "field": "whoItFits.interestScores",
+      "required": true,
+      "ask": "Which daily tasks and interest ratings does O*NET list for fine artists, graphic designers, art directors, high school teachers and college art teachers, and what do they show about each of the six interest types?"
+    },
+    {
+      "id": "q12",
+      "field": "whatItsLike.dayInTheLife",
+      "required": false,
+      "ask": "What does a day look like for a studio art student with a long studio class, a critique, art history and a part-time job?"
+    },
+    {
+      "id": "q13",
+      "field": "getReady.howYouGetIn",
+      "required": true,
+      "ask": "Do studio art programs ask for a portfolio, and does it depend on whether the degree is a Bachelor of Arts or a Bachelor of Fine Arts?"
+    },
+    {
+      "id": "q14",
+      "field": "getReady.whereToCheck",
+      "required": true,
+      "ask": "Where can a student find a program’s portfolio rules and deadline, and check whether there’s a review after the first year?"
+    },
+    {
+      "id": "q15",
+      "field": "getReady.collegesLookFor.everyone",
+      "required": true,
+      "ask": "What do colleges look for in a studio art portfolio, such as how many pieces, drawing from life and personal work?"
+    },
+    {
+      "id": "q16",
+      "field": "getReady.collegesLookFor.transfer",
+      "required": false,
+      "ask": "Do transfer students need a portfolio, and how do studio credits from another college count?"
+    },
+    {
+      "id": "q17",
+      "field": "getReady.whatToDo.highSchool",
+      "required": true,
+      "ask": "Which classes and projects can a high school student use to build a portfolio, including AP Art and Design where it’s offered?"
+    },
+    {
+      "id": "q18",
+      "field": "getReady.whatToDo.communityCollege",
+      "required": true,
+      "ask": "Which drawing, design, studio and art history courses can a student finish at a community college, and which transfer?"
+    },
+    {
+      "id": "q19",
+      "field": "getReady.pathway.communityCollege",
+      "required": true,
+      "ask": "Is there a two-year studio art degree that transfers, and how should a student photograph and choose work for a portfolio before moving?"
+    },
+    {
+      "id": "q20",
+      "field": "getReady.pathway.highSchool",
+      "required": true,
+      "ask": "What should a high school student do by grade to get ready for studio art, such as keeping a sketchbook or attending a portfolio day?"
+    },
+    {
+      "id": "q21",
+      "field": "careers.beforeFirstJob",
+      "required": true,
+      "ask": "What do official or association sources suggest art students do before a first job, such as shows, internships, selling work or building a website?"
+    },
+    {
+      "id": "q22",
+      "field": "careers.jobs.line",
+      "required": false,
+      "ask": "How do fine artists usually earn a living, and how common is it to live on art sales alone?"
+    },
+    {
+      "id": "q23",
+      "field": "careers.jobs.line",
+      "required": false,
+      "ask": "What would a studio art graduate need to learn or add to a portfolio to get a graphic design job?"
+    },
+    {
+      "id": "q24",
+      "field": "careers.jobs.line",
+      "required": false,
+      "ask": "Which jobs do art directors usually hold first?"
+    },
+    {
+      "id": "q25",
+      "field": "careers.jobs.line",
+      "required": false,
+      "ask": "What does a studio art graduate need to teach art in a public high school, including a license?"
+    },
+    {
+      "id": "q26",
+      "field": "careers.jobs.line",
+      "required": false,
+      "ask": "Which degree do colleges ask for to teach studio art, and how common is part-time teaching?"
+    },
+    {
+      "id": "q27",
+      "field": "careers.whatAiChanges",
+      "required": true,
+      "ask": "Which parts of artists’, designers’, art directors’ and art teachers’ work do BLS or other official sources say AI may change, and which parts stay hands-on?"
+    },
+    {
+      "id": "q28",
+      "field": "getReady.tips",
+      "required": true,
+      "ask": "What free or low-cost ways can a student make art if their school has no art class or supplies?"
+    },
+    {
+      "id": "q29",
+      "field": "getReady.tips",
+      "required": true,
+      "ask": "What can a community college student do if their college has no kiln, print shop or other studio they need?"
+    }
+  ],
+  "flags": [
+    "BLS says most fine artists work for themselves, and expects the number of jobs to shrink slightly. The guide should say early that few people live on art sales alone, if a source supports it.",
+    "Elementary school teacher is the most common job in the BLS data for arts degrees. I left it out because it needs its own preparation and license, and Elementary Education has its own guide.",
+    "BLS has no separate job for high school art teachers. The figures cover teachers of every subject.",
+    "BLS counts craft artists, such as potters and glassblowers, apart from fine artists. I left that job out because it’s small and BLS lists no degree as needed, so question 2 covers those materials in words.",
+    "The BLS field-of-degree data covers all arts degrees together. Fine arts is 21% of them."
+  ]
+}

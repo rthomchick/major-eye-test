@@ -1,0 +1,176 @@
+{
+  "major": "food-science",
+  "date": "2026-12-31",
+  "jobs": [
+    {
+      "id": "food-scientist",
+      "need": "must-have",
+      "why": "BLS names food science as a typical degree for this job, and it’s the job the major is named for. The guide would mislead students without it."
+    },
+    {
+      "id": "food-science-technician",
+      "need": "nice-to-have",
+      "why": "It tests food for quality and safety in the same labs, and BLS counts more of these jobs than food scientists. It usually needs only a two-year degree. Choosing it is my judgment."
+    },
+    {
+      "id": "agricultural-or-food-inspector",
+      "need": "nice-to-have",
+      "why": "It checks that food and the places that make it are safe, and BLS lists a bachelor’s as the typical start. Choosing it is my judgment."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "field": "tagline",
+      "required": true,
+      "ask": "What do food science students study and do that nutrition, chemistry or culinary students usually don’t?"
+    },
+    {
+      "id": "q2",
+      "field": "whatItsLike.overview",
+      "required": true,
+      "ask": "What do bachelor’s programs in food science cover, from food chemistry and microbiology to processing and taste testing?"
+    },
+    {
+      "id": "q3",
+      "field": "whatItsLike.firstYearCourses.courses",
+      "required": true,
+      "ask": "Which chemistry, biology, math and food science courses do students usually take in the first year, at a four-year college and at a community college?"
+    },
+    {
+      "id": "q4",
+      "field": "whatItsLike.inCollege.tags",
+      "required": true,
+      "ask": "How much time do students spend in chemistry labs, test kitchens and small food plants, and do programs include contests to create a product?"
+    },
+    {
+      "id": "q5",
+      "field": "whatItsLike.atWork.tags",
+      "required": true,
+      "ask": "How do food scientists, food science technicians and inspectors split their time between the lab, the factory floor and the computer?"
+    },
+    {
+      "id": "q6",
+      "field": "whatItsLike.sliders",
+      "required": true,
+      "ask": "Which calculus, statistics, organic chemistry and physics courses do food science programs require?"
+    },
+    {
+      "id": "q7",
+      "field": "whatItsLike.sliders",
+      "required": true,
+      "ask": "How much of food science is creating new foods, compared with testing and following safety rules?"
+    },
+    {
+      "id": "q8",
+      "field": "whatItsLike.sliders",
+      "required": true,
+      "ask": "Which food science jobs are open with a bachelor’s alone, and when do employers want a master’s?"
+    },
+    {
+      "id": "q9",
+      "field": "whatItsLike.sliders",
+      "required": true,
+      "ask": "How often do food scientists work in teams with marketing, engineering and factory staff?"
+    },
+    {
+      "id": "q10",
+      "field": "whoItFits.interestScores",
+      "required": true,
+      "ask": "Which daily tasks and interest ratings does O*NET list for food scientists, food science technicians and agricultural inspectors, and what do they show about each of the six interest types?"
+    },
+    {
+      "id": "q11",
+      "field": "whatItsLike.dayInTheLife",
+      "required": false,
+      "ask": "What does a day look like for a food science student with a chemistry class, a taste-test lab and a job or a commute?"
+    },
+    {
+      "id": "q12",
+      "field": "getReady.howYouGetIn",
+      "required": true,
+      "ask": "Do colleges admit students straight into food science, or is it a small major that students often find after starting in another science?"
+    },
+    {
+      "id": "q13",
+      "field": "getReady.whereToCheck",
+      "required": true,
+      "ask": "Where can a student check which colleges offer food science, and whether the Institute of Food Technologists recognizes the program?"
+    },
+    {
+      "id": "q14",
+      "field": "getReady.collegesLookFor.everyone",
+      "required": true,
+      "ask": "Which high school classes, grades or other factors do colleges say they use to admit first-year students to food science or to science majors?"
+    },
+    {
+      "id": "q15",
+      "field": "getReady.collegesLookFor.transfer",
+      "required": false,
+      "ask": "Which chemistry, biology, calculus and physics courses, and what grades, do colleges ask of students transferring into food science?"
+    },
+    {
+      "id": "q16",
+      "field": "getReady.whatToDo.communityCollege",
+      "required": true,
+      "ask": "Which chemistry, biology, math and physics courses for the major can a student finish at a community college, and is organic chemistry one of them?"
+    },
+    {
+      "id": "q17",
+      "field": "getReady.pathway.communityCollege",
+      "required": true,
+      "ask": "Which two-year transfer degree fits food science, how is it different from a culinary or nutrition degree, and what should students ask about lab credits?"
+    },
+    {
+      "id": "q18",
+      "field": "getReady.pathway.highSchool",
+      "required": true,
+      "ask": "Which high school classes and activities, such as chemistry, biology or a food science class, do colleges or official sources recommend?"
+    },
+    {
+      "id": "q19",
+      "field": "careers.beforeFirstJob",
+      "required": true,
+      "ask": "What does the Institute of Food Technologists or another official source suggest students do before a first job, such as internships, food safety training or product contests?"
+    },
+    {
+      "id": "q20",
+      "field": "careers.jobs.line",
+      "required": false,
+      "ask": "Do food companies hire bachelor’s graduates as food science technicians, and how do people move from that job to food scientist?"
+    },
+    {
+      "id": "q21",
+      "field": "careers.jobs.line",
+      "required": false,
+      "ask": "What do federal and state agencies require for food inspector jobs, and can a food science degree replace experience?"
+    },
+    {
+      "id": "q22",
+      "field": "careers.whatAiChanges",
+      "required": true,
+      "ask": "Which parts of food scientists’, technicians’ and inspectors’ work do BLS or other official sources say AI may change, and which parts still need tasting, testing and site visits?"
+    },
+    {
+      "id": "q23",
+      "field": "getReady.tips",
+      "required": true,
+      "ask": "What free options can a high school student use to explore food science if their school has no such class?"
+    },
+    {
+      "id": "q24",
+      "field": "getReady.tips",
+      "required": true,
+      "ask": "What can a community college student do if their college has no food science courses?"
+    }
+  ],
+  "flags": [
+    "Food scientist and Food science technician have similar names. The guide should make the difference in school and pay clear.",
+    "If Richard turns down both other jobs, the guide has fewer than two jobs and the plan has to be revised.",
+    "BLS lists a bachelor’s as the typical start for agricultural inspectors, but O*NET says these jobs usually need only a high school diploma. The page would show the BLS answer. Question 21 checks it.",
+    "BLS hides part of the employer data for food science technicians, so that job would show only one employer.",
+    "The BLS field-of-degree data covers all agriculture degrees together. Food science is 6% of them, and food scientist isn’t in the top ten.",
+    "Nutrition & Dietetics also uses Food scientist. The two guides should agree on how the majors differ.",
+    "I left out chemist and industrial production manager. Food scientist covers the chemistry more directly, and the second needs years of experience. That’s my judgment."
+  ]
+}

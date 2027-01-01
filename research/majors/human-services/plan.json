@@ -1,0 +1,206 @@
+{
+  "major": "human-services",
+  "date": "2026-12-31",
+  "jobs": [
+    {
+      "id": "social-and-human-service-assistant",
+      "need": "must-have",
+      "why": "BLS names human services as a degree some employers want for this job, and it’s one of the ten most common jobs for people with a public policy or social services degree in the BLS field-of-degree data (2024). The guide would mislead students without it."
+    },
+    {
+      "id": "social-or-community-service-manager",
+      "need": "nice-to-have",
+      "why": "One of the ten most common jobs in the same BLS data, and it usually needs a bachelor’s. BLS says experience comes first."
+    },
+    {
+      "id": "community-health-worker",
+      "need": "nice-to-have",
+      "why": "It’s the same kind of work, connecting people with help, in a health setting. Choosing it is my judgment."
+    },
+    {
+      "id": "mental-health-or-substance-abuse-counselor",
+      "need": "nice-to-have",
+      "why": "One of the ten most common jobs in the same BLS data. It often needs a master’s, though BLS says some substance abuse counseling jobs take less."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "field": "tagline",
+      "required": true,
+      "ask": "What makes human services different from social work, psychology and sociology in what students learn to do?"
+    },
+    {
+      "id": "q2",
+      "field": "whatItsLike.overview",
+      "required": true,
+      "ask": "What do accredited human services programs cover, and how is time split between classes, interviewing skills and fieldwork?"
+    },
+    {
+      "id": "q3",
+      "field": "whatItsLike.firstYearCourses.courses",
+      "required": true,
+      "ask": "Which courses do human services students usually take in the first year, at a four-year college and at a community college?"
+    },
+    {
+      "id": "q4",
+      "field": "whatItsLike.inCollege.tags",
+      "required": true,
+      "ask": "How many hours of fieldwork do human services programs require, where does it happen, and can it be at a student’s current job?"
+    },
+    {
+      "id": "q5",
+      "field": "whatItsLike.atWork.tags",
+      "required": true,
+      "ask": "What do human service assistants, community service managers, community health workers and counselors do in a normal week, including visits, forms and phone calls?"
+    },
+    {
+      "id": "q6",
+      "field": "whatItsLike.sliders",
+      "required": true,
+      "ask": "Which statistics, research or other math courses do human services programs require?"
+    },
+    {
+      "id": "q7",
+      "field": "whatItsLike.sliders",
+      "required": true,
+      "ask": "How much of the work is with clients, compared with records, forms and rules?"
+    },
+    {
+      "id": "q8",
+      "field": "whatItsLike.sliders",
+      "required": true,
+      "ask": "What do official sources say about the emotional strain, caseloads and hours of these jobs?"
+    },
+    {
+      "id": "q9",
+      "field": "whatItsLike.sliders",
+      "required": true,
+      "ask": "Which human services careers start without a degree, which ask for a bachelor’s, and which need graduate school?"
+    },
+    {
+      "id": "q10",
+      "field": "whoItFits.interestScores",
+      "required": true,
+      "ask": "Which daily tasks and interest ratings does O*NET list for human service assistants, community service managers, community health workers and counselors, and what do they show about each of the six interest types?"
+    },
+    {
+      "id": "q11",
+      "field": "whatItsLike.dayInTheLife",
+      "required": false,
+      "ask": "What does a day look like for a human services student with classes, fieldwork and a job or family to care for?"
+    },
+    {
+      "id": "q12",
+      "field": "getReady.howYouGetIn",
+      "required": true,
+      "ask": "Is human services usually open to any admitted student, and does fieldwork need a background check, a driver’s license or health records?"
+    },
+    {
+      "id": "q13",
+      "field": "getReady.whereToCheck",
+      "required": true,
+      "ask": "Where can a student check whether a human services program is accredited, and whether it counts toward a counseling or social work license in their state?"
+    },
+    {
+      "id": "q14",
+      "field": "getReady.collegesLookFor.everyone",
+      "required": true,
+      "ask": "What do colleges look for in first-year applicants in general, since human services usually has no separate admission?"
+    },
+    {
+      "id": "q15",
+      "field": "getReady.collegesLookFor.transfer",
+      "required": false,
+      "ask": "Which courses and grades do colleges look for in transfer students who plan to major in human services?"
+    },
+    {
+      "id": "q16",
+      "field": "getReady.whatToDo.highSchool",
+      "required": true,
+      "ask": "What can a high school student do to try out this work, such as volunteering at a food bank, a shelter or a crisis text line, and what are the age limits?"
+    },
+    {
+      "id": "q17",
+      "field": "getReady.whatToDo.communityCollege",
+      "required": true,
+      "ask": "What jobs can someone get with a two-year human services degree, and does it count in full toward a bachelor’s?"
+    },
+    {
+      "id": "q18",
+      "field": "getReady.pathway.communityCollege",
+      "required": true,
+      "ask": "Do community college fieldwork hours and job-focused human services courses transfer, and what should a student ask?"
+    },
+    {
+      "id": "q19",
+      "field": "getReady.pathway.highSchool",
+      "required": true,
+      "ask": "Which high school classes prepare students for human services, such as psychology, sociology, health, writing or another language?"
+    },
+    {
+      "id": "q20",
+      "field": "careers.beforeFirstJob",
+      "required": true,
+      "ask": "What do official or association sources suggest human services students do before a first job, such as fieldwork, a background check or a credential?"
+    },
+    {
+      "id": "q21",
+      "field": "careers.jobs.line",
+      "required": false,
+      "ask": "Do employers pay more or offer better jobs to human service assistants who have a bachelor’s?"
+    },
+    {
+      "id": "q22",
+      "field": "careers.jobs.line",
+      "required": false,
+      "ask": "How many years of experience do people usually have before they manage a community program?"
+    },
+    {
+      "id": "q23",
+      "field": "careers.jobs.line",
+      "required": false,
+      "ask": "Which states certify community health workers, and what training does it take?"
+    },
+    {
+      "id": "q24",
+      "field": "careers.jobs.line",
+      "required": false,
+      "ask": "What can a human services graduate do in substance abuse counseling without a master’s, and how does it vary by state?"
+    },
+    {
+      "id": "q25",
+      "field": "careers.jobs.line",
+      "required": false,
+      "ask": "Can a human services graduate be called a social worker, and what would they need to become one?"
+    },
+    {
+      "id": "q26",
+      "field": "careers.whatAiChanges",
+      "required": true,
+      "ask": "Which parts of human service assistants’, community service managers’, community health workers’ and counselors’ work do BLS or other official sources say AI may change, and which parts still depend on a person?"
+    },
+    {
+      "id": "q27",
+      "field": "getReady.tips",
+      "required": true,
+      "ask": "What free ways can a high school student learn about local services or helping skills if their school has no related class?"
+    },
+    {
+      "id": "q28",
+      "field": "getReady.tips",
+      "required": true,
+      "ask": "What can a community college student do if their college has no human services program or fieldwork?"
+    }
+  ],
+  "flags": [
+    "BLS lists a high school diploma as the typical start for human service assistants and community health workers. The guide should be open about it and explain what the degree adds.",
+    "Human Services and Social Work are easy to mix up. BLS says a social work degree is the most common requirement for starting social work jobs, so the guide should say early that this major usually isn’t the path to being a licensed social worker. Question 25 checks this.",
+    "I left out social worker jobs for that reason, even though “Social workers, all other” is the most common job in the BLS group.",
+    "The BLS group covers social work, human services, public administration and public policy together. Most of those degrees are in social work.",
+    "The major’s New York Fed group, Social Services, is the same one Social Work uses, so those figures won’t describe human services alone.",
+    "BLS publishes pay for mental health and substance abuse counselors only as one group, so that job would show no pay range and no employers.",
+    "If Richard turns down all three other jobs, the guide has fewer than two jobs and the plan has to be revised.",
+    "Some readers use these services themselves. The drafter should describe clients with respect and never as problems."
+  ]
+}

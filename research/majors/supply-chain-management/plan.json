@@ -1,0 +1,182 @@
+{
+  "major": "supply-chain-management",
+  "date": "2026-12-31",
+  "jobs": [
+    {
+      "id": "logistician",
+      "need": "must-have",
+      "why": "BLS names logistics and supply chain management as typical degrees for this job and lists no experience as typical first. The guide would mislead students without it."
+    },
+    {
+      "id": "buyer-or-purchasing-agent",
+      "need": "nice-to-have",
+      "why": "BLS names supply management and business among the typical degrees for this job, and it shows the buying side of the major. Choosing it is my judgment."
+    },
+    {
+      "id": "transportation-or-warehouse-manager",
+      "need": "nice-to-have",
+      "why": "BLS says some people prepare for this job in supply chain management and logistics programs. It lists five or more years of experience first, so it’s a later step."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "field": "tagline",
+      "required": true,
+      "ask": "What do supply chain management students learn about moving and buying goods that business administration and industrial engineering students learn less?"
+    },
+    {
+      "id": "q2",
+      "field": "whatItsLike.overview",
+      "required": true,
+      "ask": "What do bachelor’s programs in supply chain management cover, such as buying, shipping, warehouses and planning, and what do accredited business programs have to include?"
+    },
+    {
+      "id": "q3",
+      "field": "whatItsLike.firstYearCourses.courses",
+      "required": true,
+      "ask": "Which courses do supply chain management students usually take in the first year, at a four-year college and at a community college?"
+    },
+    {
+      "id": "q4",
+      "field": "whatItsLike.inCollege.tags",
+      "required": true,
+      "ask": "How much of the work is data and spreadsheets, group projects and case studies, and do students visit warehouses, ports or factories?"
+    },
+    {
+      "id": "q5",
+      "field": "whatItsLike.atWork.tags",
+      "required": true,
+      "ask": "What do logisticians, buyers and warehouse managers do in a normal week, and how much time do they spend at a desk, on a warehouse floor or traveling?"
+    },
+    {
+      "id": "q6",
+      "field": "whatItsLike.sliders",
+      "required": true,
+      "ask": "Which math, statistics and data courses do supply chain management programs require?"
+    },
+    {
+      "id": "q7",
+      "field": "whatItsLike.sliders",
+      "required": true,
+      "ask": "How often do logisticians handle sudden problems such as late shipments, and do they work nights, weekends or on call?"
+    },
+    {
+      "id": "q8",
+      "field": "whatItsLike.sliders",
+      "required": true,
+      "ask": "How much of the work is with data and software, compared with suppliers, drivers and coworkers?"
+    },
+    {
+      "id": "q9",
+      "field": "whatItsLike.sliders",
+      "required": true,
+      "ask": "Do most graduates start work after the bachelor’s, and when do people add a certification or a master’s?"
+    },
+    {
+      "id": "q10",
+      "field": "whoItFits.interestScores",
+      "required": true,
+      "ask": "Which daily tasks and interest ratings does O*NET list for logisticians, buyers and purchasing agents, and transportation, storage and distribution managers, and what do they show about each of the six interest types?"
+    },
+    {
+      "id": "q11",
+      "field": "whatItsLike.dayInTheLife",
+      "required": false,
+      "ask": "What does a day look like for a supply chain management student with classes, a spreadsheet project and a part-time job, such as one in a store or warehouse?"
+    },
+    {
+      "id": "q12",
+      "field": "getReady.howYouGetIn",
+      "required": true,
+      "ask": "Is supply chain management usually inside the business school, and do students have to apply to that school or reach certain grades first?"
+    },
+    {
+      "id": "q13",
+      "field": "getReady.whereToCheck",
+      "required": true,
+      "ask": "Where can a student check whether a college offers supply chain management as a full major, which school runs it, and whether that school is accredited?"
+    },
+    {
+      "id": "q14",
+      "field": "getReady.collegesLookFor.everyone",
+      "required": true,
+      "ask": "Which high school classes, grades or other factors do colleges say they use to admit first-year students to supply chain management or business?"
+    },
+    {
+      "id": "q15",
+      "field": "getReady.collegesLookFor.transfer",
+      "required": false,
+      "ask": "Which accounting, economics, calculus and statistics courses, and what grades, do colleges ask of students transferring into supply chain management?"
+    },
+    {
+      "id": "q16",
+      "field": "getReady.whatToDo.communityCollege",
+      "required": true,
+      "ask": "Which courses for this major can a student finish at a community college, and is there a two-year business degree made for transfer?"
+    },
+    {
+      "id": "q17",
+      "field": "getReady.pathway.communityCollege",
+      "required": true,
+      "ask": "How does a business transfer degree differ from a logistics degree or certificate, and do the logistics credits transfer?"
+    },
+    {
+      "id": "q18",
+      "field": "getReady.pathway.highSchool",
+      "required": true,
+      "ask": "Which high school classes and activities, such as math, statistics, spreadsheets or a stockroom job, do colleges or official sources recommend, and what warehouse work are people under 18 not allowed to do?"
+    },
+    {
+      "id": "q19",
+      "field": "careers.beforeFirstJob",
+      "required": true,
+      "ask": "Which first jobs do supply chain graduates usually get, and what do official or association sources suggest doing before then, such as internships or certificates?"
+    },
+    {
+      "id": "q20",
+      "field": "careers.jobs.line",
+      "required": false,
+      "ask": "What do employers look for when they hire new logisticians, including for military and government jobs?"
+    },
+    {
+      "id": "q21",
+      "field": "careers.jobs.line",
+      "required": false,
+      "ask": "How do buyers for stores, factories and farms differ, and which of those jobs hire new graduates?"
+    },
+    {
+      "id": "q22",
+      "field": "careers.jobs.line",
+      "required": false,
+      "ask": "How do people move up to managing a warehouse or trucking operation, and when do employers want a degree?"
+    },
+    {
+      "id": "q23",
+      "field": "careers.whatAiChanges",
+      "required": true,
+      "ask": "Which parts of logisticians’, buyers’ and transportation and warehouse managers’ work do BLS or other official sources say AI may change, and which parts stay hands-on?"
+    },
+    {
+      "id": "q24",
+      "field": "getReady.tips",
+      "required": true,
+      "ask": "What free ways can a high school student learn about supply chains, spreadsheets or data if their school has no business class?"
+    },
+    {
+      "id": "q25",
+      "field": "getReady.tips",
+      "required": true,
+      "ask": "What can a community college student do if their college has no supply chain or logistics courses?"
+    }
+  ],
+  "flags": [
+    "If Richard turns down both other jobs, the guide has fewer than two jobs and the plan has to be revised.",
+    "Transportation or warehouse manager usually needs five or more years of experience first, and BLS lists a high school diploma as the typical start. The guide should be open about both.",
+    "BLS publishes figures for buyers and purchasing agents only as one group, so that job would show no pay range and no employers, and the page would say so.",
+    "I left out purchasing manager (11-3061), because it’s nearly the same as buyer and needs years of experience first.",
+    "The BLS field-of-degree data covers all business degrees together and doesn’t name supply chain management.",
+    "The major’s College Scorecard group is the same one Business Administration uses, so its earnings won’t describe supply chain management alone.",
+    "The official source list has no supply chain association. The researcher should look for one."
+  ]
+}

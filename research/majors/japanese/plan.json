@@ -1,0 +1,207 @@
+{
+  "major": "japanese",
+  "date": "2026-12-31",
+  "jobs": [
+    {
+      "id": "interpreter-or-translator",
+      "need": "must-have",
+      "why": "It’s the job that uses the language most directly, and BLS names foreign language as a common degree for it. The guide would mislead students without it."
+    },
+    {
+      "id": "high-school-teacher",
+      "need": "nice-to-have",
+      "why": "One of the ten most common jobs for people with a foreign language degree in the BLS field-of-degree data (2024). BLS lists a French teacher as an example, so language teachers are counted here."
+    },
+    {
+      "id": "management-analyst",
+      "need": "nice-to-have",
+      "why": "One of the ten most common jobs for people with a foreign language degree in the same BLS data. It shows a path into business, where Japanese may be an extra skill."
+    },
+    {
+      "id": "foreign-language-professor",
+      "need": "nice-to-have",
+      "why": "BLS counts college teachers of languages other than English here. Choosing it is my judgment, because it isn’t in the BLS top ten."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "field": "tagline",
+      "required": true,
+      "ask": "What makes learning Japanese different from learning Spanish or French, such as three writing systems and levels of politeness?"
+    },
+    {
+      "id": "q2",
+      "field": "whatItsLike.overview",
+      "required": true,
+      "ask": "What does a Japanese degree cover, and how is time split between language, literature, film, history and culture?"
+    },
+    {
+      "id": "q3",
+      "field": "whatItsLike.firstYearCourses.courses",
+      "required": true,
+      "ask": "Which Japanese and general courses do students usually take in the first year, at a four-year college and at a community college?"
+    },
+    {
+      "id": "q4",
+      "field": "whatItsLike.inCollege.tags",
+      "required": true,
+      "ask": "How many hours a week do Japanese classes meet, how many characters do students learn, and is study abroad required or expected?"
+    },
+    {
+      "id": "q5",
+      "field": "whatItsLike.atWork.tags",
+      "required": true,
+      "ask": "What do translators, language teachers and management analysts who use Japanese do in a normal week?"
+    },
+    {
+      "id": "q6",
+      "field": "whatItsLike.sliders",
+      "required": true,
+      "ask": "How much of the major is speaking and listening in class, compared with memorizing characters and reading?"
+    },
+    {
+      "id": "q7",
+      "field": "whatItsLike.sliders",
+      "required": true,
+      "ask": "How long does it usually take an English speaker to reach a working level of Japanese, according to an official source?"
+    },
+    {
+      "id": "q8",
+      "field": "whatItsLike.sliders",
+      "required": true,
+      "ask": "Which math courses, if any, do Japanese programs require?"
+    },
+    {
+      "id": "q9",
+      "field": "whatItsLike.sliders",
+      "required": true,
+      "ask": "How much travel or living in Japan do students and graduates do, and is it needed for any of these jobs?"
+    },
+    {
+      "id": "q10",
+      "field": "whatItsLike.sliders",
+      "required": true,
+      "ask": "How often do translators work for themselves, and which jobs need a graduate degree or license?"
+    },
+    {
+      "id": "q11",
+      "field": "whoItFits.interestScores",
+      "required": true,
+      "ask": "Which daily tasks and interest ratings does O*NET list for interpreters and translators, high school teachers, management analysts and language professors, and what do they show about each of the six interest types?"
+    },
+    {
+      "id": "q12",
+      "field": "whatItsLike.dayInTheLife",
+      "required": false,
+      "ask": "What does a day look like for a Japanese student with a daily language class, character practice and a culture class?"
+    },
+    {
+      "id": "q13",
+      "field": "getReady.howYouGetIn",
+      "required": true,
+      "ask": "Can students declare Japanese freely, and do they need any Japanese before they start?"
+    },
+    {
+      "id": "q14",
+      "field": "getReady.whereToCheck",
+      "required": true,
+      "ask": "Where can a student check whether a college offers a full Japanese major or only a minor or a track inside East Asian or Asian studies?"
+    },
+    {
+      "id": "q15",
+      "field": "getReady.collegesLookFor.everyone",
+      "required": true,
+      "ask": "What do colleges look for in first-year applicants in general, and do years of any language help?"
+    },
+    {
+      "id": "q16",
+      "field": "getReady.collegesLookFor.transfer",
+      "required": false,
+      "ask": "Do transfer students take a Japanese placement test, and how does it affect how long the degree takes?"
+    },
+    {
+      "id": "q17",
+      "field": "getReady.whatToDo.communityCollege",
+      "required": true,
+      "ask": "Which levels of Japanese can a student finish at a community college, and do four-year programs accept them?"
+    },
+    {
+      "id": "q18",
+      "field": "getReady.pathway.communityCollege",
+      "required": true,
+      "ask": "What can a community college student do to keep up Japanese before transfer, and how many terms of the language should they finish?"
+    },
+    {
+      "id": "q19",
+      "field": "getReady.pathway.highSchool",
+      "required": true,
+      "ask": "Which high school classes and activities prepare students for Japanese, including for students whose school doesn’t teach it?"
+    },
+    {
+      "id": "q20",
+      "field": "careers.beforeFirstJob",
+      "required": true,
+      "ask": "What do official sources suggest students do before a first job, such as study abroad, a language test or teaching programs in Japan?"
+    },
+    {
+      "id": "q21",
+      "field": "careers.jobs.line",
+      "required": false,
+      "ask": "What language level, tests or subject knowledge do employers and translation groups ask for from Japanese translators?"
+    },
+    {
+      "id": "q22",
+      "field": "careers.jobs.line",
+      "required": false,
+      "ask": "What does it take to teach Japanese in a public high school, and how many schools offer it?"
+    },
+    {
+      "id": "q23",
+      "field": "careers.jobs.line",
+      "required": false,
+      "ask": "Which kinds of companies or agencies hire people who speak Japanese, and do they want a second skill such as business?"
+    },
+    {
+      "id": "q24",
+      "field": "careers.jobs.line",
+      "required": false,
+      "ask": "What is the Japan Exchange and Teaching program, who can apply, and what degree does it need?"
+    },
+    {
+      "id": "q25",
+      "field": "careers.jobs.line",
+      "required": false,
+      "ask": "Which degree do colleges require to teach Japanese, and is it different at community colleges?"
+    },
+    {
+      "id": "q26",
+      "field": "careers.whatAiChanges",
+      "required": true,
+      "ask": "Which parts of translators’, language teachers’ and management analysts’ work do BLS or other official sources say AI may change, and which parts still depend on a person, such as understanding tone, politeness and culture?"
+    },
+    {
+      "id": "q27",
+      "field": "getReady.tips",
+      "required": true,
+      "ask": "What free ways are there to start learning Japanese scripts and speech without a class?"
+    },
+    {
+      "id": "q28",
+      "field": "getReady.tips",
+      "required": true,
+      "ask": "What can a student do if they can’t afford to study in Japan or can’t leave work or family?"
+    }
+  ],
+  "flags": [
+    "BLS counts every language together for translators, teachers and professors. None of the figures is about Japanese alone, and each job’s line should say so.",
+    "BLS rates interpreter or translator “Very high” for AI. The guide should be open about it and say what still needs a person.",
+    "Many students come to Japanese through manga, anime and games. I left out jobs in those industries because I have no source showing that graduates go into them.",
+    "Teaching English in Japan is a well-known first step, but I didn’t find a BLS job that counts it. Question 24 covers it in words.",
+    "The BLS field-of-degree data covers all foreign language degrees together, not Japanese alone.",
+    "Elementary school teacher is the most common job in that data. I left it out because it needs its own preparation and license, and Elementary Education has its own guide.",
+    "BLS lists less than five years of related experience as typical for management analysts, so it may not be a first job.",
+    "If Richard turns down all three other jobs, the guide has fewer than two jobs and the plan has to be revised.",
+    "This guide and Spanish share three jobs. The jobs’ lines and question 1 need to show what’s different."
+  ]
+}
