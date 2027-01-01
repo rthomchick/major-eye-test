@@ -26,6 +26,8 @@ Don't go online in any way, including from the command line. If the evidence doe
 
 - **Every fact comes from `evidence.json`.** Give it that entry's source and passage, copied exactly. If a sentence says more than its passage, cut it back.
 - **Keep each fact's limits.** Read `covers` before you write. If a fact applies only to some students, say so or use another fact. Match the source's strength too: "particularly" isn't "mainly".
+- **When space is short, cut a whole fact** and add a reviewer note. Don't cut who a rule applies to, or what it's for.
+- **One college's rule isn't every college's,** even in a tag. Name the college, or use a source that covers many.
 - **If a fact has no evidence, cut it** and add a reviewer note.
 - **Never type a figure.** Use a marked spot that names the job, such as `{job-id: median pay}`. The spots allowed are in `schema/shared.ts`.
 - **For a number with no marked spot,** state the requirement without the number and say where to check it. Add a reviewer note with the exact figure from `figureLeftOut`.
@@ -40,7 +42,7 @@ If a required field has no evidence, leave it out, add a reviewer note, finish t
 - **Sliders and interest scores are estimates.** Give each one a reason a reviewer could disagree with. Name the evidence behind it when there is some.
 - **Jobs:** use the job's own record. Put anything true only for this major in the guide's line about that job.
 - **Get ready:** write both routes with equal care. Write each one for that student instead of adapting the other.
-- **Fields with no place for a source,** such as a day in the life, "think twice" and slider notes: the same rule applies. Every detail has to be in `evidence.json`. Don't add a step or a reason to make it read better. For a day in the life, add a reviewer note that lists the fact ID behind each stop.
+- **Fields with no place for a source,** such as a day in the life, "think twice" and slider notes: the same rule applies. Every detail has to be in `evidence.json`. Don't add a step or a reason to make it read better. For a day in the life, add a reviewer note that lists the fact ID behind each stop. Use the times in the evidence. If there are none, choose likely ones and say so in the note.
 - **Related majors:** these are advice, so they don't need evidence. Choose them from `data/majors.json`, and base each reason on the descriptions there.
 - **Leave out** the video, because the reviewer picks it, and the Ask questions, because Ask is off.
 
