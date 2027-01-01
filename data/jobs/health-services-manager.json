@@ -1,0 +1,61 @@
+{
+  "blsCode": "11-9111",
+  "name": "Health services manager",
+  "description": {
+    "text": "Manages budgets,[a] hiring[b] and staff schedules[c] in health care.[d] Injury and illness rates are among the highest of all jobs.[e]",
+    "proof": {
+      "a": {
+        "source": "onet-medical-and-health-services-managers",
+        "passage": "Conduct and administer fiscal operations, including accounting, planning budgets, authorizing expenditures, establishing rates for services, and coordinating financial reporting."
+      },
+      "b": {
+        "source": "bls-medical-and-health-services-managers",
+        "passage": "Recruit, train, and supervise staff members"
+      },
+      "c": {
+        "source": "onet-medical-and-health-services-managers",
+        "passage": "Establish work schedules and assignments for staff, according to workload, space, and equipment availability."
+      },
+      "d": {
+        "source": "bls-medical-and-health-services-managers",
+        "passage": "Medical and health services managers plan, direct, and coordinate the business activities of healthcare providers."
+      },
+      "e": {
+        "source": "bls-medical-and-health-services-managers",
+        "passage": "Medical and health services managers have one of the highest rates of injuries and illnesses of all occupations."
+      }
+    }
+  },
+  "howToStart": {
+    "text": "You usually need health care experience first.[a] The degree needed varies by employer.[b]",
+    "proof": {
+      "a": {
+        "source": "bls-medical-and-health-services-managers",
+        "passage": "Prospective managers also typically need work experience in an administrative or clinical role in a hospital or other healthcare facility."
+      },
+      "b": {
+        "source": "bls-medical-and-health-services-managers",
+        "passage": "For example, some employers hire candidates with an associate’s degree; others prefer to hire those with a master’s degree."
+      }
+    }
+  },
+  "license": {
+    "text": "Some jobs need a state license,[a] such as running a nursing home.[b] Rules vary by state.[c]",
+    "proof": {
+      "a": {
+        "source": "bls-medical-and-health-services-managers",
+        "passage": "Some medical and health services managers need a state-issued license."
+      },
+      "b": {
+        "source": "bls-medical-and-health-services-managers",
+        "passage": "For example, all states require licensure for nursing home administrators; requirements vary by state."
+      },
+      "c": {
+        "source": "nab-state-licensure-requirements",
+        "passage": "Each state has its own requirements for obtaining an NHA, RCAL, or HCBS license, as well as different requirements for being an AIT or for continuing education once a license is granted."
+      }
+    }
+  },
+  "mostlySelfEmployed": false,
+  "artOrDesign": false
+}

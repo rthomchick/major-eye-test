@@ -1,0 +1,53 @@
+{
+  "blsCode": "29-1141",
+  "name": "Registered nurse",
+  "description": {
+    "text": "Checks patients, gives medicine, notes changes and works with doctors.[a][b] Often lifts patients, which can injure the back.[c]",
+    "proof": {
+      "a": {
+        "source": "onet-registered-nurses",
+        "passage": "Record patients' medical information and vital signs. / Administer medications to patients and monitor patients for reactions or side effects. / Maintain accurate, detailed reports and records. / Monitor, record, and report symptoms or changes in patients' conditions."
+      },
+      "b": {
+        "source": "bls-registered-nurses",
+        "passage": "Consult and collaborate with doctors and other healthcare professionals"
+      },
+      "c": {
+        "source": "bls-registered-nurses",
+        "passage": "They are vulnerable to back injuries because they often must lift and move patients."
+      }
+    }
+  },
+  "howToStart": {
+    "text": "A nursing diploma or associate (community college) degree usually works, but not always.[a][b]",
+    "proof": {
+      "a": {
+        "source": "bls-registered-nurses",
+        "passage": "Generally, licensed graduates of any of the three types of education programs (bachelor’s, associate’s, or diploma) qualify for entry-level positions as a staff nurse. However, employers—particularly those in hospitals—may require a bachelor’s degree."
+      },
+      "b": {
+        "source": "onet-registered-nurses",
+        "passage": "How much education does a new hire need to perform a job in this occupation? Respondents said: Bachelor’s degree required for some jobs / Post-secondary certificate required for some jobs / Associate’s degree or other 2-year degree required for some jobs"
+      }
+    }
+  },
+  "license": {
+    "text": "Required.[a] You finish an approved nursing program and pass an exam.[b] Rules vary by state.[c]",
+    "proof": {
+      "a": {
+        "source": "bls-registered-nurses",
+        "passage": "Registered nurses must have a nursing license issued by the state in which they work."
+      },
+      "b": {
+        "source": "bls-registered-nurses",
+        "passage": "To become licensed, nurses must graduate from an approved nursing program and pass a qualifying exam."
+      },
+      "c": {
+        "source": "ncsbn-nurse-licensure-guidance",
+        "passage": "In the U.S. you need to be authorized to practice by a board of nursing. Practice is where the patient is, and it includes the direct care of patients, telehealth, care via telephone, and distance education of nursing students. Licensure requirements can vary by state."
+      }
+    }
+  },
+  "mostlySelfEmployed": false,
+  "artOrDesign": false
+}

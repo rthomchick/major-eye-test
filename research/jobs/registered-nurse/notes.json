@@ -1,0 +1,30 @@
+[
+  {
+    "about": "passages to compare",
+    "note": "The researcher couldn’t see these passages in the page’s own text, because bls.gov blocked a direct download. Compare each with https://www.bls.gov/ooh/healthcare/registered-nurses.htm before signing: description b and c, howToStart a, and license a and b. Take extra care with howToStart a. It joins two sentences, and one of the researcher’s three readings skipped the second one."
+  },
+  {
+    "about": "howToStart",
+    "note": "The 90-character limit left no room to say that some employers, hospitals in particular, may require a bachelor’s degree (fact f18). “But not always” stands for that. The nursing guide’s own line about this job is a good place for the hospital detail."
+  },
+  {
+    "about": "howToStart",
+    "note": "“Usually works” is narrower in the source: it covers graduates who have their license, and entry-level staff nurse jobs (fact f18). There was no room to say so. The license line says that a license is required."
+  },
+  {
+    "about": "howToStart",
+    "note": "“(community college)” explains “associate degree” the way the style guide does. The source says “associate’s degree” and doesn’t mention community colleges. Some colleges of other kinds offer the degree too. Say so if you’d rather drop the explanation."
+  },
+  {
+    "about": "howToStart",
+    "note": "How long an associate degree in nursing takes is left out, because the researcher got two different answers from the same page."
+  },
+  {
+    "about": "description",
+    "note": "Night, weekend and holiday shifts (fact f6) are left out for space, and because the source says it only of hospitals and nursing care facilities. The guide should say it."
+  },
+  {
+    "about": "license",
+    "note": "Left out for space: a criminal background check is one example of a rule that varies by state (fact f13), and nurses who live in some states may be able to get one license that works in several states (fact f16)."
+  }
+]

@@ -6,6 +6,7 @@ What changed in Major Eye Test, newest first.
 
 ### Added
 
+- The Nursing guide, ready for review, with its photo, and the text and figures for three jobs: Registered nurse, Nurse practitioner and Health services manager. Nobody has signed them yet, so students still see “under construction”. `research/review-times.md` records how long each review takes.
 - Plans for 89 guides, in `research/majors/`: the jobs each guide shows and the questions to research. `research/guide-majors.json` lists the majors. `research/new-jobs.json` has 154 proposed jobs with Richard’s answers from Dec 31, 2026: 151 approved and 3 turned down. Job figures aren’t saved yet, because the check needs each job’s text first.
 - `npm run figures`, which fills in the outcome figures, and job figures once jobs are approved, from the yearly files. A figure that isn’t published is left out and listed. It can show a job’s figures with the file and row each came from, without saving anything.
 - A note for jobs that the Bureau of Labor Statistics publishes only as part of a wider group. It sits under the pay and says that pay, growth and the AI rating are for the group, and that no pay range or employers are published. `npm run figures` marks these jobs with `wideGroup`, and the build stops if one has a pay range or employers. The documents have the new rules, as Richard approved them on Dec 31, 2026.

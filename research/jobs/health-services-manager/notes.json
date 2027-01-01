@@ -1,0 +1,34 @@
+[
+  {
+    "about": "description",
+    "note": "Look at this one on the page before signing. The description says that injury and illness rates are among the highest of all jobs (description e, fact f13). That’s surprising for this kind of work. The checker found the same sentence again, but also through a page-reading tool, so nobody has compared it with the page itself. It’s under “Injuries and Illnesses” at https://www.bls.gov/ooh/management/medical-and-health-services-managers.htm. If the page doesn’t say it, the sentence has to come out."
+  },
+  {
+    "about": "passages to compare",
+    "note": "The researcher read the Bureau of Labor Statistics page only through a page-reading tool, because bls.gov had refused a plain download earlier. Compare these with https://www.bls.gov/ooh/management/medical-and-health-services-managers.htm before signing: description b, d and e, howToStart a and b, and license a and b. The researcher marked the other passages, description a and c and license c, as exact text."
+  },
+  {
+    "about": "description",
+    "note": "Left out to fit 120 characters: these managers may need to be on call for emergencies (fact f11), evening or weekend work may be required in places that never close, such as hospitals and nursing homes (fact f10), and some work more than 40 hours per week (fact f12). Being on call was in the first draft. It came out to make room for the injury and illness rates. A guide’s line about this job could mention these hours."
+  },
+  {
+    "about": "howToStart",
+    "note": "“Health care experience” is short for work in an office or patient care role at a hospital or other healthcare facility (fact f15). There wasn’t room for the detail. A guide’s line about this job is a good place for it, because it means new graduates usually start in another job."
+  },
+  {
+    "about": "howToStart",
+    "note": "“The degree needed varies by employer” stands for this: some employers hire people with an associate degree, and others prefer a master’s (fact f16). Naming only one would mislead, and both didn’t fit in 90 characters beside the experience. The figures for this job aren’t in yet. The source gives a bachelor’s as the typical degree, so this line needs another look if the figures show a different one."
+  },
+  {
+    "about": "howToStart",
+    "note": "Exact figures left out of the text (fact f19): when O*NET asked what a new hire needs, 46% said a bachelor’s degree, 21% a master’s and 11% an associate or other two-year degree."
+  },
+  {
+    "about": "license",
+    "note": "Left out to fit 90 characters: some jobs may require a license as a registered nurse or social worker (fact f22). The nursing guide’s line about this job could say so."
+  },
+  {
+    "about": "license",
+    "note": "The source says “some” of these managers need a license. It doesn’t say that most don’t, so the line doesn’t either. “Rules vary by state” is about licenses to run nursing homes, and assisted living or home care where a state licenses those. The line doesn’t say where to check, because there wasn’t room. The page behind license c is the place to start: https://www.nabweb.org/nabsite/seeking-licensure/state-licensure-requirements"
+  }
+]

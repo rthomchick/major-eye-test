@@ -14,5 +14,20 @@
     "downloaded": "2026-12-27",
     "license": "Unsplash License",
     "approved": "2026-12-20"
+  },
+  {
+    "id": "LbUOh89q4Es",
+    "subject": "major-nursing",
+    "page": "https://unsplash.com/photos/a-woman-with-a-stethoscope-listening-to-a-patient-LbUOh89q4Es",
+    "photographer": {
+      "name": "CDC",
+      "profile": "https://unsplash.com/@cdc"
+    },
+    "cropCenter": {
+      "x": 50,
+      "y": 50
+    },
+    "downloaded": "2027-01-01",
+    "license": "Unsplash License"
   }
 ]

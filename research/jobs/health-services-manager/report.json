@@ -1,0 +1,146 @@
+{
+  "id": "health-services-manager",
+  "version": "5df14a909560",
+  "rounds": [
+    {
+      "round": 1,
+      "date": "2027-01-01",
+      "results": [
+        {
+          "where": "description a",
+          "claim": "Runs the business side of health care providers:",
+          "source": "bls-medical-and-health-services-managers",
+          "result": "supported",
+          "why": "The page-reading tool quoted the BLS sentence exactly as saved. 'Plan, direct, and coordinate the business activities' is what 'runs the business side' says. The record's title, organization and date (August 27, 2026) match the page.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "description b",
+          "claim": "budgets,",
+          "source": "onet-medical-and-health-services-managers",
+          "result": "supported",
+          "why": "Read in the page's own text, and the passage matches word for word. It names 'planning budgets'. The record's title, organization and year (2026) match the page.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "description c",
+          "claim": "hiring",
+          "source": "bls-medical-and-health-services-managers",
+          "result": "supported",
+          "why": "The page-reading tool quoted the BLS duty exactly as saved: 'Recruit, train, and supervise staff members'. O*NET's own task list also says 'recruitment, hiring, and training of personnel'.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "description d",
+          "claim": "and staff schedules.",
+          "source": "onet-medical-and-health-services-managers",
+          "result": "supported",
+          "why": "Read in the page's own text, and the passage matches word for word. BLS also lists 'Create work schedules' as a duty.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "description e",
+          "claim": "May be on call for emergencies.",
+          "source": "bls-medical-and-health-services-managers",
+          "result": "supported",
+          "why": "The page-reading tool quoted the BLS sentence exactly as saved, in two readings. The text keeps the source's 'may', and the sentences before it add no limit.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "description",
+          "claim": "Left out: this job has one of the highest rates of injuries and illnesses of all occupations (fact f13).",
+          "source": "bls-medical-and-health-services-managers",
+          "result": "writing-problem",
+          "why": "This is a hard fact in the evidence, and the description leaves it out. The page-reading tool found it again under 'Injuries and Illnesses', worded exactly as saved. The next sentence says that injuries may come from 'slips, falls, and overexertion', so it's about the managers' own injuries. Add it in plain words without a figure. If something has to go to make room, being on call is the milder fact. It's still a surprising claim, so the reviewer should see it on the page before signing.",
+          "sendTo": "drafter"
+        },
+        {
+          "where": "howToStart a",
+          "claim": "You usually need health care experience first.",
+          "source": "bls-medical-and-health-services-managers",
+          "result": "supported",
+          "why": "The page-reading tool gave the BLS sentence as saved, in pieces that join up. 'Typically need' became 'usually need', which fits. Lower on the page BLS says only that employers 'may require' this experience, but its summary and its Quick Facts ('Less than 5 years') back 'usually'. Office work at a health care facility counts too, and the line doesn't say so.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "howToStart b",
+          "claim": "The degree needed varies by employer.",
+          "source": "bls-medical-and-health-services-managers",
+          "result": "supported",
+          "why": "The page-reading tool quoted the BLS sentence as saved, in two pieces that join up. Some employers hire people with an associate's degree and others prefer a master's, so it does vary by employer. BLS gives a bachelor's as the typical degree, which the job's 'Degree to start' figure is meant to show.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "license a",
+          "claim": "Some jobs need a state license,",
+          "source": "bls-medical-and-health-services-managers",
+          "result": "supported",
+          "why": "The page-reading tool quoted the BLS sentence exactly as saved. The text keeps the source's 'some'.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "license b",
+          "claim": "such as running a nursing home.",
+          "source": "bls-medical-and-health-services-managers",
+          "result": "supported",
+          "why": "The page-reading tool quoted the BLS sentence exactly as saved. It gives nursing home administrators as its example, and says that all states require the license.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "license c",
+          "claim": "Rules vary by state.",
+          "source": "nab-state-licensure-requirements",
+          "result": "supported",
+          "why": "Read in the page's own text, and the passage matches word for word. It covers licenses for nursing homes, assisted living and home care, which fits the example before it. BLS also says 'requirements vary by state'. The record's title is the page's heading, and the page shows no publication date, as the record says.",
+          "sendTo": "nobody"
+        }
+      ]
+    },
+    {
+      "round": 2,
+      "date": "2027-01-01",
+      "results": [
+        {
+          "where": "description a",
+          "claim": "Manages budgets,",
+          "source": "onet-medical-and-health-services-managers",
+          "result": "supported",
+          "why": "Read again in the page's own text, and the passage matches word for word. It names 'planning budgets' and 'authorizing expenditures'.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "description b",
+          "claim": "hiring",
+          "source": "bls-medical-and-health-services-managers",
+          "result": "supported",
+          "why": "The page-reading tool quoted the BLS duty exactly as saved: 'Recruit, train, and supervise staff members'. O*NET's own text also lists 'recruitment, hiring, and training of personnel'.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "description c",
+          "claim": "and staff schedules",
+          "source": "onet-medical-and-health-services-managers",
+          "result": "supported",
+          "why": "Read again in the page's own text, and the passage matches word for word. BLS also lists 'Create work schedules' as a duty.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "description d",
+          "claim": "in health care.",
+          "source": "bls-medical-and-health-services-managers",
+          "result": "supported",
+          "why": "The page-reading tool quoted the BLS sentence exactly as saved. It places the work with 'healthcare providers'.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "description e",
+          "claim": "Injury and illness rates are among the highest of all jobs.",
+          "source": "bls-medical-and-health-services-managers",
+          "result": "supported",
+          "why": "This fixes the one problem from round 1, where this fact was left out. 'Among the highest of all jobs' says the same as 'one of the highest rates of injuries and illnesses of all occupations', with no figure typed. Two new readings through the page-reading tool gave the sentence exactly as saved, under 'Injuries and Illnesses', and the page gives no rate. The next sentence lists 'slips, falls, and overexertion', so it's about the managers themselves. The claim is surprising and was never read in the page's own text, so the reviewer should look at the page before signing.",
+          "sendTo": "nobody"
+        }
+      ]
+    }
+  ]
+}

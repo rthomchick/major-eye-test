@@ -1,0 +1,12 @@
+{
+  "title": "About",
+  "organization": "Khan Academy",
+  "link": "https://www.khanacademy.org/about",
+  "kind": "own-program",
+  "covers": {
+    "area": "other",
+    "name": "Khan Academy"
+  },
+  "date": "none",
+  "lastChecked": "2027-01-01"
+}
