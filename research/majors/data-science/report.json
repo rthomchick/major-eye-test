@@ -1,6 +1,6 @@
 {
   "id": "data-science",
-  "version": "aad6863fce64",
+  "version": "e616117d5918",
   "rounds": [
     {
       "round": 1,
@@ -835,6 +835,37 @@
           "result": "writing-problem",
           "why": "Partly fixed. It’s clear now that this is only for California. But the same passage says your college has to be “part of the CVC Exchange”, and the guide doesn’t. The exchange says “more than 100” colleges take part, out of 116. Its eligibility page (https://www.cvc.edu/students/student-eligibility/) also says you must be at least 18 and have taken, or be taking, a class at your own college. Say “you may be able to take one at another, online”, and name California Virtual Campus if it fits, so students can check.",
           "sendTo": "drafter"
+        }
+      ],
+      "quotes": []
+    },
+    {
+      "round": 3,
+      "date": "2027-01-02",
+      "results": [
+        {
+          "where": "getReady.pathway.communityCollege",
+          "claim": "Ask if you can apply to the major, if you haven’t.",
+          "source": "uc-san-diego-data-science-selective-major",
+          "result": "supported",
+          "why": "Fixed. The step no longer sounds as if there’s always a second chance. What’s at stake is now in “What to do” for community college, with its source, and the step before transfer still says to choose the major when you apply. The page says that as of fall 2025, transfer students “are no longer eligible to apply” to the major.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "getReady.whatToDo.communityCollege a",
+          "claim": "UC San Diego transfer students can’t switch into it later.",
+          "source": "uc-san-diego-data-science-selective-major",
+          "result": "supported",
+          "why": "New text. The saved passage is exact, and it covers this one college, which the guide names. The same page and the current catalog say the limit is for transfer students admitted in fall 2025 or later. The page also says that switching in is for students first admitted as first-years.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "getReady.tips 5",
+          "claim": "If your college is in California Virtual Campus, look for one online at another.",
+          "source": "california-virtual-campus-students",
+          "result": "supported",
+          "why": "Fixed. The tip now gives the limit in the passage, that your college has to be “part of the CVC Exchange”, and names the program so students can check. Both parts of the passage are exact. “Look for one” doesn’t promise a class. The eligibility page (https://www.cvc.edu/students/student-eligibility/) still sets other limits, such as being at least 18. The tip doesn’t give those, but the reviewer note does.",
+          "sendTo": "nobody"
         }
       ],
       "quotes": []

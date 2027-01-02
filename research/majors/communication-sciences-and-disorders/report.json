@@ -1,6 +1,6 @@
 {
   "id": "communication-sciences-and-disorders",
-  "version": "57defdee65ed",
+  "version": "e9262dff0e54",
   "rounds": [
     {
       "round": 1,
@@ -1034,6 +1034,77 @@
           "source": "florida-state-communication-sciences-program-guide",
           "result": "supported",
           "why": "Fixed from round 1. Found word for word in the downloaded page. It covers every applicant to the major. “Science” stands for two courses, one in biology and one in physics or chemistry, and students without them won’t be considered. The line doesn’t say that, but the reviewer note does.",
+          "sendTo": "nobody"
+        }
+      ],
+      "quotes": []
+    },
+    {
+      "round": 3,
+      "date": "2027-01-02",
+      "results": [
+        {
+          "where": "careers.beforeFirstJob 3 a",
+          "claim": "Speech jobs typically add an exam.",
+          "source": "bls-speech-language-pathologists",
+          "result": "supported",
+          "why": "Fixed from round 2. bls.gov refused a plain download (error 403), so this was read through the page-reading tool, which gave the same words. The source says a license “typically requires” passing an exam, and the line now says “typically” too.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "careers.beforeFirstJob 3 a",
+          "claim": "Expect an accredited (reviewed) degree and supervised practice.",
+          "source": "bls-speech-language-pathologists",
+          "result": "supported",
+          "why": "bls.gov refused a plain download (error 403), so this was read through the page-reading tool, which gave the same words. The sentence didn’t change, but it’s in the step that did. The source lists both, and “Expect” leaves room for “typically”.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "careers.beforeFirstJob 3 b",
+          "claim": "Expect an accredited (reviewed) degree and supervised practice.",
+          "source": "bls-audiologists",
+          "result": "supported",
+          "why": "bls.gov refused a plain download (error 403), so this was read through the page-reading tool, which gave the same words. The sentence didn’t change, but it’s in the step that did. This source is marked on the degree: requirements vary by state but “typically include” one from an accredited program.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "careers.beforeFirstJob 3 c",
+          "claim": "Expect an accredited (reviewed) degree and supervised practice.",
+          "source": "bls-audiologists",
+          "result": "supported",
+          "why": "bls.gov refused a plain download (error 403), so this was read through the page-reading tool, which gave the same words. The sentence didn’t change, but it’s in the step that did. This source is marked on the supervised practice: “Students also complete supervised clinical practice.”",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "careers.beforeFirstJob 3 d",
+          "claim": "Audiology may too.",
+          "source": "asha-california-state-information",
+          "result": "supported",
+          "why": "Found word for word in the downloaded page. “National exam” is under “Both” in California’s state license requirements. It covers one state, and “may” doesn’t claim more.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "careers.beforeFirstJob 3 e",
+          "claim": "Audiology may too.",
+          "source": "asha-new-jersey-state-information",
+          "result": "supported",
+          "why": "Found word for word in the downloaded page. New Jersey’s state license list for both jobs includes “National exam”. It covers one state, and “may” doesn’t claim more.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "careers.beforeFirstJob 3 title",
+          "claim": "Train for a state license",
+          "source": "bls-speech-language-pathologists",
+          "result": "supported",
+          "why": "bls.gov refused a plain download (error 403), so this was read through the page-reading tool. The title is new. The page says “All states require speech-language pathologists to be licensed.”",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "careers.beforeFirstJob 3 title",
+          "claim": "Train for a state license",
+          "source": "bls-audiologists",
+          "result": "supported",
+          "why": "bls.gov refused a plain download (error 403), so this was read through the page-reading tool. The title is new. The page says “Audiologists must be licensed in all states.”",
           "sendTo": "nobody"
         }
       ],

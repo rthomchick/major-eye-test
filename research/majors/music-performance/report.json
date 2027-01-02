@@ -1,6 +1,6 @@
 {
   "id": "music-performance",
-  "version": "acfdaf4fbd53",
+  "version": "15f1a7a1b9fd",
   "rounds": [
     {
       "round": 1,
@@ -1329,6 +1329,68 @@
           "result": "source-problem",
           "why": "The sentence is true and fixes round 1’s problem, but the saved passage doesn’t prove it. Add the page’s next sentence to the passage for f148 and in the guide: “The most important aspect is that the sound quality of your recording is excellent, so find a good microphone and play your recording for multiple people before you submit it.”",
           "sendTo": "researcher"
+        }
+      ]
+    },
+    {
+      "round": 3,
+      "date": "2027-01-02",
+      "results": [
+        {
+          "where": "whatItsLike.overview e",
+          "claim": "By main job, far more music graduates teach or work in other fields than work as artists.",
+          "source": "nea-what-artists-study-2026",
+          "result": "supported",
+          "why": "Fixed. The report says 14% of workers who majored in music were artists, so the rest, teachers included, are the far larger group. Its note 13 counts people who mainly teach, “including arts-related subjects”, with education jobs, and the sentence now matches that. It covers workers with a bachelor’s or higher in any music major, not performance alone, and the reviewer note says so.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "getReady.whatToDo.communityCollege a",
+          "claim": "Keep up lessons and music groups.",
+          "source": "usc-thornton-transfer",
+          "result": "supported",
+          "why": "Fixed. The warning is back, right after this advice. The page encourages both for all performance majors, and says “it is important for students to continue investing in their musical development in these ways”.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "getReady.whatToDo.communityCollege a",
+          "claim": "They may not count toward the degree,",
+          "source": "usc-thornton-transfer",
+          "result": "supported",
+          "why": "The same passage says these courses “may not directly transfer for credit in their programs at USC”. The page adds that lessons may count as units but not in place of a required course, and that some music groups may meet a requirement, so “may not” is right. It’s one college, and the University of Washington’s page says much the same.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "getReady.whatToDo.communityCollege b",
+          "claim": "which can take years after transfer.",
+          "source": "university-of-washington-music-transfer",
+          "result": "supported",
+          "why": "The page says most programs take “at least 3, but more typically, 4 years” after transfer, even with an associate degree. “Can” is fair without the college’s name, and USC’s page also says “3 or more years”. It’s less pointed than round 2’s line, because it no longer says “most” or names the college. The reviewer note gives the figures and the reason.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "getReady.pathway.communityCollege.beforeTransfer 2",
+          "claim": "Ask how many more years the degree will take",
+          "source": "university-of-washington-music-transfer",
+          "result": "supported",
+          "why": "The step hasn’t changed, but it relies on the advice at the top of this route, which did. That advice still says the degree can take years after transfer, so the step still has the fact behind it.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "getReady.tips 3",
+          "claim": "Northwestern doesn’t require a professional studio",
+          "source": "northwestern-music-auditions",
+          "result": "supported",
+          "why": "Word for word on the page, for both prescreening and final audition recordings. The page also asks students to audition on campus if their program requires an audition, and considers virtual auditions case by case. The tip tells students to ask each college what it accepts, and the reviewer note covers the rest.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "getReady.tips 3",
+          "claim": "but the sound has to be excellent.",
+          "source": "northwestern-music-auditions",
+          "result": "supported",
+          "why": "Fixed. The saved passage now includes the next sentence, in both the evidence (f148) and the guide. It matches the page word for word: “The most important aspect is that the sound quality of your recording is excellent”.",
+          "sendTo": "nobody"
         }
       ]
     }

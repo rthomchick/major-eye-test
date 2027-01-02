@@ -3,12 +3,12 @@
   "lastChecked": "2027-01-01",
   "reviewerNotes": [
     {
-      "about": "Not solved: switching into the major after you transfer",
-      "note": "The guide tells transfer students “Choose the major when you apply, if you can”, but not what’s at stake. At UC San Diego, transfer students have to name the major on their application and can’t apply to it after they arrive (f133, f134). UC Berkeley says there may be a later chance (f135). Minnesota and Virginia have students apply after they enroll. The step after transfer, “Ask if you still have to apply to the major”, may sound as if there’s always a second chance. Steps have no room for a source. The checker suggests adding this to the community college line in “What to do”: “At UC San Diego, transfer students can’t switch into this major later.” That line is nearly full, so another sentence would have to go. Please decide whether to make that swap."
+      "about": "Switching into the major after you transfer",
+      "note": "The community college line in “What to do” now says that UC San Diego transfer students can’t switch into the major later (f134). Colleges differ: UC Berkeley says there may be a later chance (f135), and Minnesota and Virginia have students apply after they enroll. So the line says to ask when to choose the major. To make room, I cut “The full series can take several terms” (f88) and “Ask which classes count toward the major.” The steps still say to start calculus early and ask which classes count. The first step after transfer no longer sounds as if there’s always a second chance."
     },
     {
-      "about": "Not solved: the tip “No data science class?”",
-      "note": "The tip says “If yours is in California, try another online.” It leaves out a limit: the student’s own college has to be part of the California Virtual Campus exchange (f123). The checker found that more than 100 of the 116 colleges take part. It also found that students have to be at least 18 and have taken, or be taking, a class at their own college: https://www.cvc.edu/students/student-eligibility/. That page isn’t in the saved evidence. The checker suggests “you may be able to take one at another, online”, and naming California Virtual Campus if it fits. The exchange’s page doesn’t promise a data science class or a free one. Please decide whether to change the tip."
+      "about": "The tip “No data science class?”",
+      "note": "The tip now names California Virtual Campus, because a student’s own college has to be part of its exchange (f123). The exchange’s page doesn’t promise a data science class or a free one, so the tip says to look for one. The checker also found that students have to be at least 18 and have taken, or be taking, a class at their own college: https://www.cvc.edu/students/student-eligibility/. That page isn’t in the saved evidence, so the tip leaves it out."
     },
     {
       "about": "Day in the life",
@@ -32,7 +32,7 @@
     },
     {
       "about": "What colleges look for",
-      "note": "Figures left out. The University of California requires three years of math and recommends a fourth (f70). Minnesota guarantees a place with a 3.2 technical GPA and considers a 2.0 if there’s room. It adds that lately everyone above 2.0 who passed the required classes got in (f59). UNC Charlotte’s minimum GPA for transfer students is 2.0 (f79)."
+      "note": "Figures left out. The University of California requires three years of math and recommends a fourth (f70). Minnesota guarantees a place with a 3.2 technical GPA and considers a 2.0 if there’s room. It adds that lately everyone above 2.0 who passed the required classes got in (f59). UNC Charlotte’s minimum GPA for transfer students is 2.0 (f79). In the Minnesota line, “technical grades” means grades in math, statistics and computer science classes (f59). The guide doesn’t explain that."
     },
     {
       "about": "Data scientist line",
@@ -52,7 +52,7 @@
     },
     {
       "about": "Community colleges",
-      "note": "The evidence has no national count of two-year data science degrees, so the guide doesn’t say how common they are. “Not all community colleges have one” rests on a paper last revised in January 2023, which says data science classes at many two-year colleges lag behind (f83)."
+      "note": "The evidence has no national count of two-year data science degrees, so the guide doesn’t say how common they are. To make room in the tip “No data science class?”, I cut “Not all community colleges have one.” A paper last revised in January 2023 says data science classes at many two-year colleges lag behind (f83)."
     },
     {
       "about": "Career outlook",
@@ -444,11 +444,11 @@
         }
       },
       "communityCollege": {
-        "text": "Start calculus early. The full series can take several terms.[a] Ask which classes count toward the major.",
+        "text": "Start calculus early. Ask when to choose the major. UC San Diego transfer students can’t switch into it later.[a]",
         "proof": {
           "a": {
-            "source": "uc-data-science-transfer-pathway",
-            "passage": "Full sequences can take two to four terms to complete (depending on whether your institution is on semesters or quarters), so you'll want to start them early."
+            "source": "uc-san-diego-data-science-selective-major",
+            "passage": "Note: As of Fall 2025, transfer students are no longer eligible to apply to the Data Science (DSC-BS-001) or Business Data Science Major (DSC-BS-002) majors."
           }
         }
       }
@@ -592,7 +592,7 @@
         "afterTransfer": {
           "title": "Move into the major",
           "items": [
-            "Ask if you still have to apply to the major.",
+            "Ask if you can apply to the major, if you haven’t.",
             "Finish any math you couldn’t take before.",
             "Ask about internships and project classes."
           ]
@@ -650,13 +650,9 @@
       },
       {
         "question": "No data science class?",
-        "answer": "Ask your next college what to take. Not all community colleges have one. If yours is in California, try another online.",
+        "answer": "Ask your next college what to take. If your college is in California Virtual Campus, look for one online at another.",
         "for": "community-college",
         "proof": [
-          {
-            "source": "baumer-horton-data-science-transfer-pathways",
-            "passage": "While the number of four-year colleges offering bachelor's degrees in data science continues to increase, data science instruction at many two-year colleges lags behind."
-          },
           {
             "source": "california-virtual-campus-students",
             "passage": "Search for online courses offered at other California Community Colleges when you can't find what you need at your own college. / To enroll in a course offered through the CVC, you must currently be enrolled at a California community college that is part of the CVC Exchange."

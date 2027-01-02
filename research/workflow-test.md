@@ -75,7 +75,7 @@ The Audiologist researcher labeled its downloads "major-eye-test-research (scrip
 
 ## The first batch: January 1 and 2, 2027
 
-**Result: it worked.** 105 skill runs wrote 12 jobs and 5 guides, with the three rules above. With the 4 runs in the tests, that's 109 of the 119 Richard approved. Every report came back, and no more than three skills ran at once.
+**Result: it worked.** 115 skill runs wrote 12 jobs and 5 guides, with the three rules above. With the 4 runs in the tests, that's all 119 that Richard approved. Every report came back, and no more than three skills ran at once.
 
 This covers what the tests didn't: three skills at once, whole guides, and `fix`, `recheck` and `final`.
 
@@ -90,11 +90,11 @@ These came up in more than one job or guide.
 3. **One place's rule written as everyone's.** Seen in Physical & Health Education, Music Performance and Data Science. License lines had a similar problem: "required" was too broad for Speech-language pathologist and Audiologist.
 4. **Old pages.** The researcher used an old catalog when a newer one was online. Seen in Communication Sciences & Disorders, Physical & Health Education and Data Science.
 5. **Opening `docs/` with a shell command.** The shared rules say to use the Read tool. Many runs did this first, then said so. Nothing in `docs/` changed.
-6. **Fixed problems that still show as open.** In the recheck, the checker often writes a fixed item in new words or under a new place. The review page then can't tell that it replaces the old one. The batch's 17 review pages list 19 unsolved problems, and 13 of those are already fixed. They also list 13 places that the report "doesn't cover". The checker did check them, but wrote the claims in its own shorthand. Seen in all five guides and five jobs.
-7. **Sources nobody uses.** The batch added 293 source records, and no guide or job uses 127 of them. They do no harm, but the check script warns about each one.
+6. **Fixed problems that still show as open.** In the recheck, the checker often writes a fixed item in new words or under a new place. The review page then can't tell that it replaces the old one. The batch's 17 review pages still list 12 problems as unsolved, and all 12 are fixed. They also list 12 places that the report "doesn't cover". The checker did check them, but wrote the claims in its own shorthand. Seen in all five guides and five jobs. **A fix that worked:** in the last round, the checker was told to keep each item's `where` word for word and to start the reason with "Fixed". All six items it rechecked left the review pages.
+7. **Sources nobody uses.** The batch added 293 source records, and no guide or job uses 128 of them. They do no harm, but the check script warns about each one.
 
 ### Also seen
 
 - bls.gov refused every plain download. The skills read it with the page-reading tool, so a person has to compare those passages with the page before signing.
-- One round of fixes wasn't enough for Audiologist. Richard allowed one more, and it passed.
+- One round of fixes wasn't enough for Audiologist, Music Performance, Communication Sciences & Disorders or Data Science. Richard allowed one more for each, and all four passed.
 - One recheck opened another run's temporary files. It didn't change them.

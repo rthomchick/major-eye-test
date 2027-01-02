@@ -3,10 +3,6 @@
   "lastChecked": "2027-01-01",
   "reviewerNotes": [
     {
-      "about": "careers.beforeFirstJob",
-      "note": "Not solved after the recheck: the graduate school step says flatly that speech jobs “add an exam”. The source says that a license “typically requires” one (f57). “Expect” is in the sentence before, so it doesn’t cover this one. The checker asks for “typically” here. One way that fits the limit is to end the step with “Speech jobs typically add an exam. Audiology may too.”"
-    },
-    {
       "about": "whatItsLike.dayInTheLife",
       "note": "Facts behind each stop: 9 am is f47, 10:30 am is f48, 2 pm is f49, and 7 pm with the tutoring job is f50. All of them come from one University of Colorado Boulder undergraduate’s post in Her Campus, a student magazine, from 2022. No college page or community college student’s day was found. The post gives “10:30(ish)”. The internship used horses in therapy, so the guide doesn’t describe it. The student calls these internships “few and far between”, and the guide says “rare”."
     },
@@ -64,7 +60,7 @@
     },
     {
       "about": "careers.beforeFirstJob",
-      "note": "License step: in its first sentence, “Expect” stands for the source’s “typically” (f57, f58). For speech jobs, supervised practice comes both during and after the degree (f57). For audiologists, it’s part of the degree (f99). “Some states” for the audiology exam rests on California (f101) and New Jersey (f102). No source that opened counts the states that require it (f100). Graduate school step: the minimum is a 3.00 GPA, and the source says the average for admission “may be much higher” (f79). Not every program may ask for the GRE, so the title says to ask each one."
+      "note": "License step: in its first sentence, “Expect” stands for the source’s “typically” (f57, f58). For speech jobs, supervised practice comes both during and after the degree (f57). For audiologists, it’s part of the degree (f99). “Audiology may too” rests on California (f101) and New Jersey (f102), which both require an exam. No source that opened counts the states that do (f100). “In some states” didn’t fit the limit, so the title now says “state license”. Graduate school step: the minimum is a 3.00 GPA, and the source says the average for admission “may be much higher” (f79). Not every program may ask for the GRE, so the title says to ask each one."
     },
     {
       "about": "sources",
@@ -433,8 +429,8 @@
       },
       {
         "when": "Graduate school",
-        "title": "Train for your license",
-        "text": "Expect an accredited (reviewed) degree[a][b] and supervised practice.[a][c] Speech jobs,[a] and audiology in some states,[d][e] add an exam.",
+        "title": "Train for a state license",
+        "text": "Expect an accredited (reviewed) degree[a][b] and supervised practice.[a][c] Speech jobs typically add an exam.[a] Audiology may too.[d][e]",
         "proof": {
           "a": {
             "source": "bls-speech-language-pathologists",

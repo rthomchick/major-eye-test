@@ -1,6 +1,6 @@
 {
   "id": "music-performance",
-  "date": "2027-01-01",
+  "date": "2027-01-02",
   "facts": [
     {
       "id": "f1",
@@ -1526,9 +1526,9 @@
       "field": "getReady.tips",
       "fact": "You don’t need a professional studio for audition recordings at Northwestern. The sound has to be excellent.",
       "source": "northwestern-music-auditions",
-      "passage": "It is not necessary to produce prescreening recordings and final audition recordings in a professional studio.",
+      "passage": "It is not necessary to produce prescreening recordings and final audition recordings in a professional studio. The most important aspect is that the sound quality of your recording is excellent, so find a good microphone and play your recording for multiple people before you submit it.",
       "exactText": true,
-      "covers": "Northwestern University only, page read January 1, 2027, no date shown. Other colleges may differ"
+      "covers": "Undergraduate music applicants at Northwestern University only, page read January 2, 2027, no date shown. The same page asks students whose program requires an audition to audition on campus, and considers virtual auditions case by case. Other colleges may differ"
     },
     {
       "id": "f149",
@@ -1745,11 +1745,6 @@
     "Also tried for instrument loans, and not used: the Free Library of Philadelphia and the Sweetwater school district in California refused both the download and the page-reading tool (error 403). Cypress Creek FACE in Texas refused the download. The search results said these lend to students under 18, but the pages couldn’t be opened to confirm it."
   ],
   "changed": [
-    "f152",
-    "f153",
-    "f158",
-    "f159",
-    "f160",
-    "f161"
+    "f148"
   ]
 }

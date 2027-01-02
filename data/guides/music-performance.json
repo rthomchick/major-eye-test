@@ -3,18 +3,6 @@
   "lastChecked": "2027-01-01",
   "reviewerNotes": [
     {
-      "about": "whatItsLike.overview",
-      "note": "Not solved after the recheck: the last sentence says far more music graduates work “outside the arts”, but that isn’t what the report counted. The checker found that it puts people whose main job is teaching, arts subjects included, with education jobs and not with artists. So music teachers are in the larger group. The figures are right (f37). The checker suggests “By main job, far more music graduates teach or work in other fields than work as artists.”"
-    },
-    {
-      "about": "getReady.whatToDo.communityCollege",
-      "note": "Not solved after the recheck: the advice to keep up lessons and music groups no longer warns that they may not count toward the degree. USC says they “may not directly transfer for credit” (f157). The University of Washington says they “don’t typically transfer” (f87). A student could pay for classes that don’t count. The checker suggests “Keep up lessons and music groups. At some colleges they may not count, and the degree can still take years.”"
-    },
-    {
-      "about": "getReady.tips",
-      "note": "Not solved after the recheck: the recording tip says the sound has to be excellent. The checker read that on Northwestern’s page, but the saved passage (f148) stops one sentence too early to prove it. The next sentence needs adding to the evidence and the guide: “The most important aspect is that the sound quality of your recording is excellent, so find a good microphone and play your recording for multiple people before you submit it.”"
-    },
-    {
       "about": "sources",
       "note": "The bls.gov passages came from a page-reading tool, because the site refused a plain download. The checker got the same words, but through the same kind of tool. Compare them with the pages before signing: f29, f31, f33, f34, f35, f44, f45, f121, f125, f126, f127, f129, f131 and f133."
     },
@@ -36,11 +24,11 @@
     },
     {
       "about": "getReady.whatToDo.communityCollege and getReady.pathway.communityCollege.beforeTransfer",
-      "note": "The University of Washington says most of its music programs take at least 3, but more typically 4, years after transfer, even with an associate degree (f87). The guide says “years” without the figure, because there’s no marked spot for it. A pathway step has room for only 50 characters and no source, so the fact is in the advice at the top of the community college route. The step tells students to ask how many more years it will take."
+      "note": "The University of Washington says most of its music programs take at least 3, but more typically 4, years after transfer, even with an associate degree (f87). The guide says “years” without the figure, because there’s no marked spot for it. A pathway step has room for only 50 characters and no source, so the fact is in the advice at the top of the community college route. That advice used to name the college. It now says “can”, because the warning that lessons and music groups may not count wouldn’t fit beside the name. The warning rests on USC (f157) and the University of Washington (f87). The “years” part rests on the University of Washington alone. The step tells students to ask how many more years it will take."
     },
     {
       "about": "whatItsLike.overview",
-      "note": "These figures were left out because there’s no marked spot for them. The degree is normally 25–35% performing, 25–35% other music courses and 25–35% general studies (f5). By main job in 2024, 23% of workers who majored in music were in education and library jobs, 14% were artists and 3% were in other cultural jobs (f37). That covers all music majors with a bachelor’s or higher, not performance alone. Someone who teaches and performs on weekends counts as a teacher. The guide says “far more” because the style guide allows “most” for a figure only when it’s filled in from data."
+      "note": "These figures were left out because there’s no marked spot for them. The degree is normally 25–35% performing, 25–35% other music courses and 25–35% general studies (f5). By main job in 2024, 23% of workers who majored in music were in education and library jobs, 14% were artists and 3% were in other cultural jobs (f37). That covers all music majors with a bachelor’s or higher, not performance alone. Someone who teaches and performs on weekends counts as a teacher. The checker found that the report’s note 13 puts people who mainly teach, arts subjects included, with education jobs and not with artists. So the guide says “teach or work in other fields”, not “outside the arts”. The guide says “far more” because the style guide allows “most” for a figure only when it’s filled in from data."
     },
     {
       "about": "tagline and whatItsLike.overview",
@@ -83,6 +71,10 @@
       "note": "The instrument tip names Vermont Folklife, which lends at no cost to people 25 and under, for up to a year at a time (f158, f159). For anyone 18 or younger, a parent or main caregiver signs, and agrees to pay if the instrument is damaged, lost or not returned. The page doesn’t say whether borrowers have to live in Vermont. ARTreach, near Lafayette, Indiana, also lends at no cost (f160, f161). It was left out for space, because it’s only for students in band or orchestra class at certain schools who qualify for free or reduced lunch."
     },
     {
+      "about": "getReady.tips",
+      "note": "The recording tip rests on one college, Northwestern (f148), and its page is for undergraduate music applicants. The same page asks students whose program requires an audition to audition on campus, and considers virtual auditions case by case. There wasn’t room for that in the tip, so it tells students to ask each college what it accepts."
+    },
+    {
       "about": "getReady.whatToDo.communityCollege",
       "note": "Colleges differ on which music credits they accept. USC encourages lessons and music groups even though they may not count there (f157). It doesn’t count lessons or music theory from another college in place of its own courses (f99). The University of Washington may accept up to two years of lessons and ensembles, after an audition (f98). General courses almost always transfer there. At Bowling Green, theory and ear training usually don’t count, except a full series from an Ohio college covered by the state’s rules (f100). At Appalachian State, a finished Associate in Fine Arts in Music from a North Carolina community college brings credit for music courses (f101)."
     },
@@ -110,7 +102,7 @@
   },
   "whatItsLike": {
     "overview": {
-      "text": "At music programs that meet national standards, this degree is normally split about evenly: performing, other music courses and general courses.[a] Their last year includes a recital, a concert you give.[b] Performers usually don’t need a degree to start,[c] and many find only part-time or on-and-off work.[d] By main job, far more music graduates work outside the arts than in them.[e]",
+      "text": "At music programs that meet national standards, this degree is normally split about evenly: performing, other music courses and general courses.[a] Their last year includes a recital, a concert you give.[b] Performers usually don’t need a degree to start,[c] and many find only part-time or on-and-off work.[d] By main job, far more music graduates teach or work in other fields than work as artists.[e]",
       "proof": {
         "a": {
           "source": "nasm-handbook-2025-26",
@@ -509,7 +501,7 @@
         }
       },
       "communityCollege": {
-        "text": "Keep up lessons and music groups.[a] Most University of Washington music degrees still take years after transfer.[b]",
+        "text": "Keep up lessons and music groups.[a] They may not count toward the degree,[a] which can take years after transfer.[b]",
         "proof": {
           "a": {
             "source": "usc-thornton-transfer",
@@ -691,7 +683,7 @@
         "proof": [
           {
             "source": "northwestern-music-auditions",
-            "passage": "It is not necessary to produce prescreening recordings and final audition recordings in a professional studio."
+            "passage": "It is not necessary to produce prescreening recordings and final audition recordings in a professional studio. The most important aspect is that the sound quality of your recording is excellent, so find a good microphone and play your recording for multiple people before you submit it."
           }
         ]
       },
