@@ -83,7 +83,7 @@ Page 1 explains the Mark column. Curly brackets are filled from data.
 | **atWork** | At work | Always |  |
 | **sliderNote** | These positions are our estimates, not survey data. | Always | Changed |
 | **dayTitle** | A day in the life | Always |  |
-| **dayNote** | An example day, not one student’s real schedule. | Always | Changed |
+| **dayNote** | An example day. Real days vary. | Always | Changed |
 
 ### Who it fits
 
@@ -146,7 +146,7 @@ Growth is a whole percent everywhere on the page.
 | **employeesOnly** | Pay covers employees only, not people who work for themselves. | Mostly self-employed job | New |
 | **groupNote** | Pay, growth and the AI rating are for a wider group of jobs that includes this one. No pay range or employers are published for this job alone. | Job has figures only as part of a wider group | New |
 | **otherJobs** | A degree in {major} can lead to other jobs too. | Always | Changed |
-| **payNote** | Pay is from {year} and covers everyone in each job, at all ages and experience levels. Growth and openings are for {years}. | Always | Changed |
+| **payNote** | Pay is from {year} and covers employees in each job, at all ages and experience levels. Growth and openings are for {years}. | Always | Changed |
 | **photoCredits** | Photos on Unsplash: {names} | Job photos exist (after testers) |  |
 
 ### Careers: AI, getting hired and sharing
