@@ -91,8 +91,8 @@ What changed in Major Eye Test, newest first.
 ### Changed
 
 - How it works now says that Claude, an AI tool, researches, drafts and checks each guide, and that a person reviews it before students see it. Richard approved the sentence on January 1, 2027. `research/README.md` shows the steps that make it true.
-- The note on “A day in the life” in every guide now says “An example day. Real days vary.” Richard approved it on January 1, 2027. `docs/page-models/major.md` still has the old words.
-- The pay note on every guide now says pay “covers employees in each job”, instead of “everyone”. Government pay figures leave out people who work for themselves. Richard approved it on January 1, 2027. `docs/page-models/major.md` still has the old words.
+- The note on “A day in the life” in every guide now says “An example day. Real days vary.” Richard approved it on January 1, 2027.
+- The pay note on every guide now says pay “covers employees in each job”, instead of “everyone”. Government pay figures leave out people who work for themselves. Richard approved it on January 1, 2027.
 - The approved picture of the Major page with JavaScript off, on a phone, is new, because a day in the life has more room for its times. Richard approved it on Dec 31, 2026.
 - On small tablets, up to 860px wide, a day in the life and the pathway run down the page, as they do on phones. Up to 1040px, so do the AI table and the steps before your first job. The notes in `character-limits.json` say so, and no limit changed. (Carotte)
 - The spec, content models and content schema say that every character limit is decided, and that the AI table's third heading has its own line up to 1040px.
