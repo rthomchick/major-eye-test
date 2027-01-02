@@ -1,0 +1,57 @@
+{
+  "blsCode": "29-1127",
+  "name": "Speech-language pathologist",
+  "description": {
+    "text": "Tests and treats children and adults who have trouble speaking, using language or swallowing.[a] Often faces time pressure.[b]",
+    "proof": {
+      "a": {
+        "source": "asha-speech-language-pathologist-careers",
+        "passage": "Speech-language pathologists (SLPs) work to prevent, assess, diagnose, and treat speech, language, social communication, cognitive-communication, and swallowing disorders in children and adults."
+      },
+      "b": {
+        "source": "onet-speech-language-pathologists",
+        "passage": "Time Pressure — 59% responded “Every day.”"
+      }
+    }
+  },
+  "howToStart": {
+    "text": "Getting into graduate school is highly competitive.[a] Ask programs which courses you need.[b][c]",
+    "proof": {
+      "a": {
+        "source": "asha-planning-your-education",
+        "passage": "Be aware that admission to graduate school in both audiology and speech-language pathology is highly competitive."
+      },
+      "b": {
+        "source": "bls-speech-language-pathologists",
+        "passage": "Although master’s degree programs may not require a particular bachelor’s degree for admission, they frequently require applicants to have completed coursework in biology, social science, or certain healthcare and related fields."
+      },
+      "c": {
+        "source": "asha-planning-your-education",
+        "passage": "A bachelor’s degree is required for admission to graduate programs in either audiology or speech-language pathology. However, each graduate program determines whether applicants must have a bachelor’s degree in CSD—and, if not, whether prerequisite undergraduate courses are required, either before admission or as part of the graduate program."
+      }
+    }
+  },
+  "license": {
+    "text": "Usually required,[a] but some states don’t require it for school jobs.[b][c] Rules vary by state.[d]",
+    "proof": {
+      "a": {
+        "source": "bls-speech-language-pathologists",
+        "passage": "All states require that speech-language pathologists be licensed."
+      },
+      "b": {
+        "source": "nysed-speech-language-pathology-law",
+        "passage": "This article shall not be construed as prohibiting: / Any person employed by the federal, state or a local government or by a public or non-public elementary or secondary school or an institution of higher learning from performing the duties of a speech-language pathologist, an audiologist, a teacher of the speech and hearing handicapped, or a teacher of the deaf in the course of such employment."
+      },
+      "c": {
+        "source": "pennsylvania-speech-language-pathology-law",
+        "passage": "Exclusions.--Nothing in this act shall be construed as preventing or restricting: / A person who holds a valid credential issued by the Department of Education in the area of speech or hearing and who is employed in public or private elementary and secondary schools or institutions chartered by the Commonwealth, or a person who is employed by the Commonwealth or the Federal Government as a speech-language pathologist or audiologist from engaging in his profession or occupation, or using his professional title if the person performs his services solely within the scope of his employment, or a person performing hearing testing under section 1402 of the act of March 10, 1949 (P.L.30, No.14), known as the Public School Code of 1949."
+      },
+      "d": {
+        "source": "bls-speech-language-pathologists",
+        "passage": "Requirements for licensure vary by state."
+      }
+    }
+  },
+  "mostlySelfEmployed": false,
+  "artOrDesign": false
+}

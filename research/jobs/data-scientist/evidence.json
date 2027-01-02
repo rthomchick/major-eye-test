@@ -1,0 +1,240 @@
+{
+  "id": "data-scientist",
+  "date": "2027-01-01",
+  "facts": [
+    {
+      "id": "f1",
+      "question": "description",
+      "field": "description",
+      "fact": "Data scientists use analytical tools and methods to find useful meaning in data.",
+      "source": "bls-data-scientists",
+      "passage": "Data scientists use analytical tools and techniques to extract meaningful insights from data.",
+      "exactText": false,
+      "covers": "Data scientists, whole U.S. Page last changed November 30, 2026."
+    },
+    {
+      "id": "f2",
+      "question": "description",
+      "field": "description",
+      "fact": "Typical work includes working out which data to use, collecting and studying it, building and testing models, showing the findings visually, and making business recommendations.",
+      "source": "bls-data-scientists",
+      "passage": "Data scientists typically do the following: / Determine which data are available and useful for the project / Collect, categorize, and analyze data / Create, validate, test, and update algorithms and models / Use data visualization software to present findings / Make business recommendations to stakeholders based on data analysis",
+      "exactText": false,
+      "covers": "Data scientists, whole U.S. Page last changed November 30, 2026. The slashes separate items in the page’s list."
+    },
+    {
+      "id": "f3",
+      "question": "description",
+      "field": "description",
+      "fact": "They study large sets of data with statistical software.",
+      "source": "onet-data-scientists",
+      "passage": "Analyze, manipulate, or process large sets of data using statistical software.",
+      "exactText": true,
+      "covers": "Data scientists, whole U.S. O*NET record updated 2026."
+    },
+    {
+      "id": "f4",
+      "question": "description",
+      "field": "description",
+      "fact": "They clean up raw data before using it.",
+      "source": "onet-data-scientists",
+      "passage": "Clean and manipulate raw data using statistical software.",
+      "exactText": true,
+      "covers": "Data scientists, whole U.S. O*NET record updated 2026."
+    },
+    {
+      "id": "f5",
+      "question": "description",
+      "field": "description",
+      "fact": "To study data properly, they have to “clean” it first, which means organizing it so software can read it.",
+      "source": "bls-data-scientists",
+      "passage": "To properly analyze the data, these scientists must “clean” the raw data, a process by which they structure the data to make them readable by software programs.",
+      "exactText": false,
+      "covers": "Data scientists, whole U.S. Page last changed November 30, 2026. “Raw data” is the page’s name for the large, unstructured sets of data that a project may start with."
+    },
+    {
+      "id": "f6",
+      "question": "description",
+      "field": "description",
+      "fact": "They test models and rework them so that their predictions are accurate.",
+      "source": "onet-data-scientists",
+      "passage": "Test, validate, and reformulate models to ensure accurate prediction of outcomes of interest.",
+      "exactText": true,
+      "covers": "Data scientists, whole U.S. O*NET record updated 2026."
+    },
+    {
+      "id": "f7",
+      "question": "description",
+      "field": "description",
+      "fact": "They use machine learning to sort data into groups or make predictions.",
+      "source": "bls-data-scientists",
+      "passage": "They use machine learning to classify or categorize data or to make predictions related to the models.",
+      "exactText": false,
+      "covers": "Data scientists, whole U.S. Page last changed November 30, 2026."
+    },
+    {
+      "id": "f8",
+      "question": "description",
+      "field": "description",
+      "fact": "They make graphs, charts and other visuals to show what the data says.",
+      "source": "onet-data-scientists",
+      "passage": "Create graphs, charts, or other visualizations to convey the results of data analysis using specialized software.",
+      "exactText": true,
+      "covers": "Data scientists, whole U.S. O*NET record updated 2026."
+    },
+    {
+      "id": "f9",
+      "question": "description",
+      "field": "description",
+      "fact": "They explain their results to managers or other people who will use them, in talks or in writing.",
+      "source": "onet-data-scientists",
+      "passage": "Deliver oral or written presentations of the results of mathematical modeling and data analysis to management or other end users.",
+      "exactText": true,
+      "covers": "Data scientists, whole U.S. O*NET record updated 2026."
+    },
+    {
+      "id": "f10",
+      "question": "description",
+      "field": "description",
+      "fact": "They write new computer functions or programs to study data.",
+      "source": "onet-data-scientists",
+      "passage": "Write new functions or applications in programming languages to conduct analyses.",
+      "exactText": true,
+      "covers": "Data scientists, whole U.S. O*NET record updated 2026."
+    },
+    {
+      "id": "f11",
+      "question": "description",
+      "field": "description",
+      "fact": "They spend much of their time in an office.",
+      "source": "bls-data-scientists",
+      "passage": "Data scientists spend much of their time in an office setting.",
+      "exactText": false,
+      "covers": "Data scientists, whole U.S. Page last changed November 30, 2026."
+    },
+    {
+      "id": "f12",
+      "question": "description",
+      "field": "description",
+      "fact": "Most work full time.",
+      "source": "bls-data-scientists",
+      "passage": "Most data scientists work full time.",
+      "exactText": false,
+      "covers": "Data scientists, whole U.S. Page last changed November 30, 2026."
+    },
+    {
+      "id": "f13",
+      "question": "description",
+      "field": "description",
+      "fact": "Strict deadlines are a regular part of the job. “Once a week or more but not every day” was the most common answer when O*NET asked how often they come up.",
+      "source": "onet-data-scientists",
+      "passage": "Time Pressure — 52% responded “Once a week or more but not every day.”",
+      "exactText": true,
+      "covers": "Data scientists, whole U.S. O*NET record updated 2026. From O*NET’s survey about this job. O*NET’s details page words the question as “How often does this job require the worker to meet strict deadlines?”",
+      "figureLeftOut": "52%"
+    },
+    {
+      "id": "f14",
+      "question": "howToStart",
+      "field": "howToStart",
+      "fact": "They typically need at least a bachelor’s degree, but some jobs require a master’s or doctoral degree.",
+      "source": "bls-data-scientists",
+      "passage": "Data scientists typically need at least a bachelor’s degree, but some jobs require a master’s or doctoral degree.",
+      "exactText": false,
+      "covers": "Data scientists, whole U.S. Page last changed November 30, 2026. It says “typically” and “some jobs”."
+    },
+    {
+      "id": "f15",
+      "question": "howToStart",
+      "field": "howToStart",
+      "fact": "Some employers require or prefer a master’s or doctoral degree.",
+      "source": "bls-data-scientists",
+      "passage": "However, some employers require or prefer that candidates have a master’s or doctoral degree.",
+      "exactText": false,
+      "covers": "Data scientists, whole U.S. Page last changed November 30, 2026. It says “some employers”."
+    },
+    {
+      "id": "f16",
+      "question": "howToStart",
+      "field": "howToStart",
+      "fact": "Common majors include mathematics, statistics, computer science, business and engineering.",
+      "source": "bls-data-scientists",
+      "passage": "Common fields of degree include mathematics, statistics, computer science, business, and engineering.",
+      "exactText": false,
+      "covers": "Data scientists, whole U.S. Page last changed November 30, 2026. Data science and cognitive science aren’t on this list. It says “include”, so the list isn’t complete."
+    },
+    {
+      "id": "f17",
+      "question": "howToStart",
+      "field": "howToStart",
+      "fact": "Some employers require experience or classes related to their industry.",
+      "source": "bls-data-scientists",
+      "passage": "Some employers require industry-related experience or education.",
+      "exactText": false,
+      "covers": "Data scientists, whole U.S. Page last changed November 30, 2026. It says “some employers”, and “or”: education can count in place of experience."
+    },
+    {
+      "id": "f18",
+      "question": "howToStart",
+      "field": "howToStart",
+      "fact": "For example, a company that manages investments may want experience in finance, or finished classes on investments, banking or something related.",
+      "source": "bls-data-scientists",
+      "passage": "For example, data scientists seeking work in an asset management company may need to have experience in the finance industry or to have completed coursework that demonstrates an understanding of investments, banking, or related subjects.",
+      "exactText": false,
+      "covers": "Data scientists, whole U.S. Page last changed November 30, 2026. One example. It says “may”."
+    },
+    {
+      "id": "f19",
+      "question": "howToStart",
+      "field": "howToStart",
+      "fact": "When O*NET asked what a new hire needs, a bachelor’s degree was the most common answer, with a master’s close behind.",
+      "source": "onet-data-scientists",
+      "passage": "How much education does a new hire need to perform a job in this occupation? Respondents said: / 48% / responded: / Bachelor’s degree required / 44% / responded: / Master’s degree required / 4% / responded: / Associate’s degree or other 2-year degree required",
+      "exactText": true,
+      "covers": "New hires in this job, whole U.S., from O*NET’s survey. The slashes separate lines on the page.",
+      "figureLeftOut": "48% bachelor’s, 44% master’s, 4% associate’s or other 2-year degree"
+    },
+    {
+      "id": "f20",
+      "question": "howToStart",
+      "field": "howToStart",
+      "fact": "“Data Scientist” is an approved title for registered apprenticeships in the U.S.",
+      "source": "onet-data-scientists",
+      "passage": "Example apprenticeship titles for this occupation: / Data Scientist / Machine Learning Data Curator / Specific title(s) listed above are vetted by industry and approved by the U.S. Department of Labor for use in a Registered Apprenticeship Program.",
+      "exactText": true,
+      "covers": "Data scientists, whole U.S. O*NET record updated 2026. The slashes separate lines on the page. It shows that the title is approved, not that openings exist, how common they are, or that an apprenticeship replaces a degree."
+    },
+    {
+      "id": "f21",
+      "question": "license",
+      "field": "license",
+      "fact": "O*NET’s license lookup finds no nationwide license for this job.",
+      "source": "onet-data-scientist-licenses",
+      "passage": "No licenses were found nationwide.",
+      "exactText": true,
+      "covers": "Nationwide licenses for data scientists. The page has no date. It doesn’t cover licenses from single states, which have their own pages in the same lookup."
+    },
+    {
+      "id": "f22",
+      "question": "license",
+      "field": "license",
+      "fact": "O*NET’s license lookup finds no license for this job in California.",
+      "source": "onet-data-scientist-licenses-california",
+      "passage": "No licenses were found in California.",
+      "exactText": true,
+      "covers": "California only, as an example. The page has no date. The same lookup, opened for all 50 states, D.C. and five U.S. territories on January 1, 2027, gave the same answer every time.",
+      "figureLeftOut": "0 of 51 (50 states and D.C.)"
+    }
+  ],
+  "gaps": [],
+  "flags": [
+    "This job has no plan, so “question” holds the field’s name.",
+    "bls.gov refused a plain download (error 403), so its page was read with the page-reading tool, which gives long sentences in short pieces. They’re joined here. None was seen in the page’s own text, so every BLS passage is marked “exactText”: false. Each was asked for at least twice and matched, except f16, which was read once in these words and once as a summary. A person should compare them with the page.",
+    "Many jobs want more than a bachelor’s degree (f14, f15, f19). Keep that in how to start.",
+    "No source says in one sentence that this job needs no license. O*NET’s lookup shows none nationwide (f21) and none in any state, D.C. or the five territories (f22). When asked, the page-reading tool found no mention of a license or certification for this job on the BLS page. The text can say that a license isn’t usually needed.",
+    "The content models ask the license line to say that rules vary by state, but no source shows that they do for this job. The reviewer should look at how that line is worded.",
+    "f22 saves one state page as an example. A reviewer can repeat the count from the state menu on the f21 page.",
+    "careeronestop.org refused the download and the page-reading tool (error 403 both times). It’s the official list’s source for licenses by state. The official list names O*NET for daily tasks, not licenses, so O*NET’s lookup is used for licenses only because CareerOneStop wouldn’t open. The lookup says its license data comes from the Analyst Resource Center.",
+    "The hard parts found are cleaning data (f4, f5), regular deadlines (f13) and the extra degree some jobs need (f14, f15, f19). The page-reading tool found no mention of stress, overtime or deadlines on the BLS page, so the text shouldn’t say that BLS reports them."
+  ]
+}

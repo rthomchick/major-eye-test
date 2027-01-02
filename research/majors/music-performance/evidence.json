@@ -1,0 +1,1755 @@
+{
+  "id": "music-performance",
+  "date": "2027-01-01",
+  "facts": [
+    {
+      "id": "f1",
+      "question": "q1",
+      "field": "tagline",
+      "fact": "A performance degree aims at playing or singing at a very high level, and at getting music ready on your own.",
+      "source": "nasm-handbook-2025-26",
+      "passage": "Comprehensive capabilities in the major performing medium including the ability to work independently to prepare performances at the highest possible level; knowledge of applicable solo and ensemble literature; and orientation to and experience with the fundamentals of pedagogy.",
+      "exactText": true,
+      "covers": "Bachelor of Music in Performance degrees at accredited colleges, United States, 2025-26 edition"
+    },
+    {
+      "id": "f2",
+      "question": "q1",
+      "field": "tagline",
+      "fact": "Performance majors play or sing alone and in groups. They have to give a recital in their last year, and one the year before is recommended.",
+      "source": "nasm-handbook-2025-26",
+      "passage": "Solo and ensemble performance in a variety of formal and informal settings. A senior recital is essential, and a junior recital is recommended.",
+      "exactText": true,
+      "covers": "Bachelor of Music in Performance degrees at accredited colleges, United States, 2025-26 edition"
+    },
+    {
+      "id": "f3",
+      "question": "q1",
+      "field": "tagline",
+      "fact": "At Western Connecticut, performance majors are expected to practice more for their lesson each week than music education or general music students.",
+      "source": "western-connecticut-applied-lessons",
+      "passage": "Students enrolled in the Bachelor of Arts in Music degree program receive weekly half-hour lessons per semester, plus an additional 6 hours of classroom instruction as a part of MUS 113 Convocation, Concert and Recital Repertoire. Students are expected to spend a minimum of three (3) additional hours of practice time per week in preparation for their applied lesson. / Bachelor of Science in Music Education (MUS 180, 390) 2 SH Credit: Students enrolled in these degree programs receive weekly one-hour lessons per semester, plus an additional 6 hours of classroom instruction as a part of MUS 113 Convocation, Concert and Recital Repertoire. Students are expected to spend a minimum of six (6) additional hours of practice time per week in preparation for their applied lesson. / Bachelor of Music in Performance (MUS 186, 392) 3 SH Credit: Students enrolled in this program receive weekly one-hour lessons per semester, plus an additional 6 hours of classroom instruction as a part of MUS 113 Convocation, Concert and Recital Repertoire. Students are expected to spend a minimum of nine (9) additional hours of practice time per week in preparation for their applied lesson.",
+      "exactText": true,
+      "covers": "Western Connecticut State University only, page read January 1, 2027, no date shown. Other colleges may differ",
+      "figureLeftOut": "At least 9 hours a week for performance, 6 for music education and 3 for the general music degree"
+    },
+    {
+      "id": "f4",
+      "question": "q1",
+      "field": "tagline",
+      "fact": "Music education students add teaching skills to the shared music core. That’s the main difference from a performance degree.",
+      "source": "nasm-handbook-2025-26",
+      "passage": "In addition to the common core of musicianship and general studies, the musician electing a career in school-based teaching must develop competencies in professional education and in specific areas of musicianship.",
+      "exactText": true,
+      "covers": "Music education degrees at accredited colleges, United States, 2025-26 edition"
+    },
+    {
+      "id": "f5",
+      "question": "q2",
+      "field": "whatItsLike.overview",
+      "fact": "A performance degree is normally split about evenly into three: performing (lessons, ensembles and recitals), other music courses, and general courses.",
+      "source": "nasm-handbook-2025-26",
+      "passage": "Curricula to accomplish this purpose that meet the standards just indicated normally adhere to the following structural guidelines: study in the major area of performance, including ensemble participation, pedagogy courses, independent study, and recitals, should comprise 25–35% of the total program; supportive courses in music, 25–35%; general studies, 25–35%.",
+      "exactText": true,
+      "covers": "Bachelor of Music in Performance degrees at accredited colleges, United States, 2025-26 edition. It’s a guideline, and doesn’t count hours of practice",
+      "figureLeftOut": "25–35% each"
+    },
+    {
+      "id": "f6",
+      "question": "q2",
+      "field": "whatItsLike.overview",
+      "fact": "Lessons and ensembles normally run through the whole degree.",
+      "source": "nasm-handbook-2025-26",
+      "passage": "Growth in artistry, technical skills, collaborative competence and knowledge of repertory through regular ensemble experiences. Ensembles should be varied both in size and nature. / Normally, performance study and ensemble experience continue throughout the baccalaureate program.",
+      "exactText": true,
+      "covers": "All professional bachelor’s degrees in music at accredited colleges, United States, 2025-26 edition"
+    },
+    {
+      "id": "f7",
+      "question": "q2",
+      "field": "whatItsLike.overview",
+      "fact": "At Wisconsin, performance majors study their instrument or voice, play in small and large groups, and take music theory, music history and a course on teaching music.",
+      "source": "wisconsin-music-performance-degree",
+      "passage": "The Music faculty have designed the curricula to include extensive coursework (90 credits) in performance study, chamber and larger ensembles, music theory, music history, repertoire, and pedagogy.",
+      "exactText": true,
+      "covers": "Music performance majors at the University of Wisconsin–Madison only, 2026-2027. Other colleges may differ",
+      "figureLeftOut": "90 credits"
+    },
+    {
+      "id": "f8",
+      "question": "q2",
+      "field": "whatItsLike.overview",
+      "fact": "Wisconsin says the program can be demanding, and that courses have to be taken in order.",
+      "source": "wisconsin-music-performance-degree",
+      "passage": "A Bachelor of Music: Performance program can be demanding and requires care in taking courses in the proper sequence.",
+      "exactText": true,
+      "covers": "Music performance majors at the University of Wisconsin–Madison only, 2026-2027. Other colleges may differ"
+    },
+    {
+      "id": "f9",
+      "question": "q2",
+      "field": "whatItsLike.overview",
+      "fact": "At Wisconsin, performance majors have to pass a playing exam in front of a panel (a jury) at least once a year.",
+      "source": "wisconsin-music-performance-degree",
+      "passage": "At least once a year, students must pass a performance jury with their major instrument. / Students who do not pass will receive guidance about making improvements and a warning letter and will have a semester to work with their professor to make improvements needed to remain in the program.",
+      "exactText": true,
+      "covers": "Music performance majors at the University of Wisconsin–Madison only, 2026-2027. Other colleges may differ"
+    },
+    {
+      "id": "f10",
+      "question": "q2",
+      "field": "whatItsLike.overview",
+      "fact": "At Florida State, performance majors take private lessons every fall and spring. A student who doesn’t move up a level in time has to leave the music school for another major.",
+      "source": "florida-state-music-performance-winds-plan",
+      "passage": "Applied music lessons (private lessons) with a professor or graduate student on the student’s primary instrument must be taken every fall and spring until degree requirements are satisfied. / A student may stay in one applied level for no more than 3 semesters. If after 3 semesters of study a student does not progress to the next level, the student must change to a major outside the College of Music.",
+      "exactText": true,
+      "covers": "Woodwind, brass and percussion performance majors at Florida State University only, starting fall 2026. Other colleges may differ",
+      "figureLeftOut": "3 semesters"
+    },
+    {
+      "id": "f11",
+      "question": "q3",
+      "field": "whatItsLike.firstYearCourses.courses",
+      "fact": "At Florida State, wind, brass and percussion majors start with private lessons, Music Theory I and II, sight singing and ear training, and Music in World Cultures.",
+      "source": "florida-state-music-performance-winds-plan",
+      "passage": "MUT 1111 Music Theory I / MUT 1241L Sight Singing & Ear Training I / MUT 1112 Music Theory II / MUT 1242L Sight Singing & Ear Training II / MUH 2512 Music in World Cultures",
+      "exactText": true,
+      "covers": "Woodwind, brass and percussion performance majors at Florida State University only, starting fall 2026. Other colleges may differ"
+    },
+    {
+      "id": "f12",
+      "question": "q3",
+      "field": "whatItsLike.firstYearCourses.courses",
+      "fact": "Those students also take beginning class piano, unless they test out.",
+      "source": "florida-state-music-performance-winds-plan",
+      "passage": "Students must complete MVK 2122 (Class Piano IIB) or exempt the requirement through testing. Please see the following sequence for Class Piano: / MVK 1111 (fall) ➜ MVK 1112 (spring) ➜ MVK 2121 (fall) ➜ MVK 2122 (spring)",
+      "exactText": true,
+      "covers": "Woodwind, brass and percussion performance majors at Florida State University only, starting fall 2026. Other colleges may differ"
+    },
+    {
+      "id": "f13",
+      "question": "q3",
+      "field": "whatItsLike.firstYearCourses.courses",
+      "fact": "Florida State’s wind, brass and percussion majors have to earn a set number of credits in ensembles.",
+      "source": "florida-state-music-performance-winds-plan",
+      "passage": "Students must earn a minimum of 12 ensemble credits.",
+      "exactText": true,
+      "covers": "Woodwind, brass and percussion performance majors at Florida State University only, starting fall 2026. Other colleges may differ",
+      "figureLeftOut": "12 ensemble credits"
+    },
+    {
+      "id": "f14",
+      "question": "q3",
+      "field": "whatItsLike.firstYearCourses.courses",
+      "fact": "At Florida State, voice majors also take diction classes, on how to sing words clearly in other languages, in the first year.",
+      "source": "florida-state-music-performance-voice-plan",
+      "passage": "MUS 2211 Intro to Lyric Diction / MUS 4243 Italian Diction",
+      "exactText": true,
+      "covers": "Voice performance majors at Florida State University only, starting fall 2026. Other colleges may differ"
+    },
+    {
+      "id": "f15",
+      "question": "q3",
+      "field": "whatItsLike.firstYearCourses.courses",
+      "fact": "At Alaska Anchorage, first-year piano performance majors take music theory, ear training (aural skills), private lessons, chamber music and accompanying, a master class and writing.",
+      "source": "alaska-anchorage-piano-performance-plan",
+      "passage": "Year 1: / FALL / MUS A131 – Music Theory I (3 cr) / MUS A133 – Aural Skills I (2 cr) / MUS A156† – Functional Piano (1 cr) / MUS A161P – Private Lessons Piano (2 cr) / MUS A302B – Chamber Music & Accompanying (2 cr) / MUS A467 – Piano Master Class (1 cr) / GER/WRTG A111 – Writing (3 cr)",
+      "exactText": true,
+      "covers": "Piano performance majors at the University of Alaska Anchorage only, page read January 1, 2027, no date shown. Other colleges may differ"
+    },
+    {
+      "id": "f16",
+      "question": "q4",
+      "field": "whatItsLike.inCollege.tags",
+      "fact": "North Greenville recommends that performance majors practice more hours a week than other music students.",
+      "source": "north-greenville-music-practice",
+      "passage": "These are the recommended practice times in the applied area: / Performance majors practice 18 hours per week. / Principal majors practice 12 hours per week. / Minors and electives practice 6 hours per week. / Individual teachers may establish practice requirements.",
+      "exactText": true,
+      "covers": "North Greenville University only, 2025-2026 handbook. These are recommended times, and each teacher may set others",
+      "figureLeftOut": "18 hours a week. Western Connecticut’s minimum is 9 (f3), so colleges differ"
+    },
+    {
+      "id": "f17",
+      "question": "q4",
+      "field": "whatItsLike.inCollege.tags",
+      "fact": "Florida State’s wind, brass and percussion majors give a junior recital and a senior recital.",
+      "source": "florida-state-music-performance-winds-plan",
+      "passage": "MV_ 3970 Junior Recital / MV_ 4971 Senior Recital",
+      "exactText": true,
+      "covers": "Woodwind, brass and percussion performance majors at Florida State University only, starting fall 2026. Other colleges may differ"
+    },
+    {
+      "id": "f18",
+      "question": "q4",
+      "field": "whatItsLike.inCollege.tags",
+      "fact": "Florida State’s performance majors also have to go to other people’s recitals and concerts for several terms.",
+      "source": "florida-state-music-performance-winds-plan",
+      "passage": "Students must complete 6 semesters of Student Recital Attendance (MUS 1010). To earn a grade of “Satisfactory”, students must earn 15 recital credits by attending college-approved events.",
+      "exactText": true,
+      "covers": "Woodwind, brass and percussion performance majors at Florida State University only, starting fall 2026. Other colleges may differ",
+      "figureLeftOut": "15 recital credits a term, for 6 semesters"
+    },
+    {
+      "id": "f19",
+      "question": "q4",
+      "field": "whatItsLike.inCollege.tags",
+      "fact": "At West Florida, music majors go to a weekly recital hour and perform in it at least once a term.",
+      "source": "west-florida-music-degrees",
+      "passage": "All majors must attend the weekly Student Recital Hour and perform as recommended by their applied professor. Majors are required to perform at least once during the semester.",
+      "exactText": true,
+      "covers": "Music performance majors at the University of West Florida only, 2026-2027. Other colleges may differ",
+      "figureLeftOut": "At least once a semester"
+    },
+    {
+      "id": "f20",
+      "question": "q5",
+      "field": "whatItsLike.atWork.tags",
+      "fact": "Musicians and singers perform for live audiences.",
+      "source": "onet-musician-interests",
+      "passage": "Perform before live audiences in concerts, recitals, educational presentations, and other social gatherings.",
+      "exactText": true,
+      "covers": "Musicians and singers, United States, O*NET 2026. It’s about the job, not the major"
+    },
+    {
+      "id": "f21",
+      "question": "q5",
+      "field": "whatItsLike.atWork.tags",
+      "fact": "They practice alone and rehearse with others.",
+      "source": "onet-musician-interests",
+      "passage": "Practice performances, individually or in rehearsal with other musicians, to master individual pieces of music or to maintain and improve skills.",
+      "exactText": true,
+      "covers": "Musicians and singers, United States, O*NET 2026. It’s about the job, not the major"
+    },
+    {
+      "id": "f22",
+      "question": "q5",
+      "field": "whatItsLike.atWork.tags",
+      "fact": "They learn new music, read music on sight and make recordings.",
+      "source": "onet-musician-interests",
+      "passage": "Sight-read musical parts during rehearsals. / Seek out and learn new music suitable for live performance or recording. / Make or participate in recordings.",
+      "exactText": true,
+      "covers": "Musicians and singers, United States, O*NET 2026. It’s about the job, not the major"
+    },
+    {
+      "id": "f23",
+      "question": "q5",
+      "field": "whatItsLike.atWork.tags",
+      "fact": "Music directors lead rehearsals and performances, study scores and hold auditions.",
+      "source": "onet-music-director-interests",
+      "passage": "Direct groups at rehearsals and live or recorded performances to achieve desired effects such as tonal and harmonic balance dynamics, rhythm, and tempo. / Study scores to learn the music in detail, and to develop interpretations. / Audition and select performers for musical presentations.",
+      "exactText": true,
+      "covers": "Music directors and composers, United States, O*NET 2026. It’s about the job, not the major"
+    },
+    {
+      "id": "f24",
+      "question": "q5",
+      "field": "whatItsLike.atWork.tags",
+      "fact": "Composers write music for groups and single performers.",
+      "source": "onet-music-director-interests",
+      "passage": "Write musical scores for orchestras, bands, choral groups, or individual instrumentalists or vocalists, using knowledge of music theory and of instrumental and vocal capabilities.",
+      "exactText": true,
+      "covers": "Music directors and composers, United States, O*NET 2026. It’s about the job, not the major"
+    },
+    {
+      "id": "f25",
+      "question": "q5",
+      "field": "whatItsLike.atWork.tags",
+      "fact": "College teachers of music show techniques, grade work and get students ready to perform.",
+      "source": "onet-art-drama-and-music-teacher-interests",
+      "passage": "Explain and demonstrate artistic techniques. / Evaluate and grade students' class work, performances, projects, assignments, and papers. / Prepare students for performances, exams, or assessments.",
+      "exactText": true,
+      "covers": "College teachers of art, drama and music together, United States, O*NET 2026. It’s about the job, not the major"
+    },
+    {
+      "id": "f26",
+      "question": "q6",
+      "field": "whatItsLike.sliders",
+      "fact": "North Greenville recommends many hours of practice a week for performance majors.",
+      "source": "north-greenville-music-practice",
+      "passage": "Performance majors practice 18 hours per week.",
+      "exactText": true,
+      "covers": "North Greenville University only, 2025-2026 handbook. These are recommended times, and each teacher may set others",
+      "figureLeftOut": "18 hours a week, recommended"
+    },
+    {
+      "id": "f27",
+      "question": "q6",
+      "field": "whatItsLike.sliders",
+      "fact": "One Cedarville student’s Tuesday had two group rehearsals, an octet and the orchestra, with solo practice before and after them.",
+      "source": "cedarville-violin-performance-day",
+      "passage": "At 2 p.m., I had a rehearsal for the octet I’m in this semester. / I had a short break after octet rehearsal before orchestra rehearsal began at 3:15. / I ended my day with a little more practice before heading back to my dorm early since I have an early start on Wednesdays.",
+      "exactText": true,
+      "covers": "One first-year violin performance major at Cedarville University, a Christian college, who lives on campus. A Tuesday in spring 2025"
+    },
+    {
+      "id": "f28",
+      "question": "q6",
+      "field": "whatItsLike.sliders",
+      "fact": "At work, most musicians and singers say working with a group or team is extremely important.",
+      "source": "onet-musician-interests",
+      "passage": "Work With or Contribute to a Work Group or Team — How important is it to work with or contribute to a work group or team in this job? / 77% / responded: / Extremely important",
+      "exactText": true,
+      "covers": "Musicians and singers, United States, O*NET 2026. It’s about the job, not the major",
+      "figureLeftOut": "77%"
+    },
+    {
+      "id": "f29",
+      "question": "q7",
+      "field": "whatItsLike.sliders",
+      "fact": "Musicians and singers often work irregular hours, including nights and weekends.",
+      "source": "bls-musicians-and-singers",
+      "passage": "Musicians and singers often have irregular work schedules. This includes rehearsing and performing during the day or night on weekdays and weekends.",
+      "exactText": false,
+      "covers": "Musicians and singers, United States, page updated August 27, 2026"
+    },
+    {
+      "id": "f30",
+      "question": "q7",
+      "field": "whatItsLike.sliders",
+      "fact": "They travel often to perform, nearby or far away.",
+      "source": "bls-musicians-and-singers",
+      "passage": "Musicians and singers travel frequently for performances, either locally, nationally, or internationally.",
+      "exactText": false,
+      "covers": "Musicians and singers, United States, page updated August 27, 2026"
+    },
+    {
+      "id": "f31",
+      "question": "q7",
+      "field": "whatItsLike.sliders",
+      "fact": "Music directors’ performances are often in the evening and on weekends.",
+      "source": "bls-music-directors-and-composers",
+      "passage": "Rehearsals and recording sessions may be held during standard business hours, but performances often take place in the evenings and on weekends.",
+      "exactText": false,
+      "covers": "Music directors and composers, United States, page updated August 27, 2026"
+    },
+    {
+      "id": "f32",
+      "question": "q7",
+      "field": "whatItsLike.sliders",
+      "fact": "Schedules differ among musicians. In one survey, half had a regular schedule, and the rest had seasonal or irregular ones.",
+      "source": "onet-musician-interests",
+      "passage": "Work Schedules — How regular are the work schedules for this job? / 27% / responded: / Seasonal (only during certain times of the year) / 23% / responded: / Irregular (changes with weather conditions, production demands, or contract duration) / 50% / responded: / Regular (established routine, set schedule)",
+      "exactText": true,
+      "covers": "Musicians and singers, United States, O*NET 2026. It’s about the job, not the major",
+      "figureLeftOut": "50% regular, 27% seasonal, 23% irregular"
+    },
+    {
+      "id": "f33",
+      "question": "q8",
+      "field": "whatItsLike.sliders",
+      "fact": "Many musicians and singers find only part-time or on-and-off work, and may go a long time between jobs.",
+      "source": "bls-musicians-and-singers",
+      "passage": "Many musicians and singers find only part-time or intermittent work and may have long periods of unemployment between jobs.",
+      "exactText": false,
+      "covers": "Musicians and singers, United States, page updated August 27, 2026"
+    },
+    {
+      "id": "f34",
+      "question": "q8",
+      "field": "whatItsLike.sliders",
+      "fact": "Some may need a full-time job in another field while they perform part-time.",
+      "source": "bls-musicians-and-singers",
+      "passage": "The stress of constantly looking for work may require them to accept full-time jobs in other occupations while working part time as a musician or singer.",
+      "exactText": false,
+      "covers": "Musicians and singers, United States, page updated August 27, 2026"
+    },
+    {
+      "id": "f35",
+      "question": "q8",
+      "field": "whatItsLike.sliders",
+      "fact": "Nearly half of musicians and singers work for themselves.",
+      "source": "bls-musicians-and-singers",
+      "passage": "Self-employed workers | 48%",
+      "exactText": false,
+      "covers": "Musicians and singers, United States, page updated August 27, 2026",
+      "figureLeftOut": "48%"
+    },
+    {
+      "id": "f36",
+      "question": "q8",
+      "field": "whatItsLike.sliders",
+      "fact": "Part-time work is more common among people who majored in music than among college graduates overall.",
+      "source": "nea-what-artists-study-2026",
+      "passage": "In 2024, about 21 percent of visual and performing arts degreeholders worked part time, compared with 15 percent of all workers with a bachelor’s degree or higher. Rates of part-time employment were higher across all detailed visual and performing arts fields, with the highest rates observed among workers with degrees in other visual and performing arts (29 percent) and music (26 percent).",
+      "exactText": true,
+      "covers": "U.S. workers with a bachelor’s degree or higher, 2024 census survey. It covers all music majors, not performance alone, and only each person’s main job",
+      "figureLeftOut": "26% for music, 15% for all workers with a bachelor’s degree or higher"
+    },
+    {
+      "id": "f37",
+      "question": "q8",
+      "field": "whatItsLike.sliders",
+      "fact": "Most people who majored in music have a main job outside the arts. Education is a common one.",
+      "source": "nea-what-artists-study-2026",
+      "passage": "Among those who majored in music, 14 percent worked as artists and 3 percent worked in non-artist cultural occupations, while 23 percent worked in educational instruction and library occupations and 12 percent in management.",
+      "exactText": true,
+      "covers": "U.S. workers with a bachelor’s degree or higher, 2024 census survey. It covers all music majors, not performance alone, and only each person’s main job",
+      "figureLeftOut": "14% artists, 3% other cultural jobs, 23% education and library jobs, 12% management"
+    },
+    {
+      "id": "f38",
+      "question": "q9",
+      "field": "whatItsLike.sliders",
+      "fact": "Florida State’s performance majors take two math courses as part of general studies.",
+      "source": "florida-state-music-performance-winds-plan",
+      "passage": "MGF/MAC/STA 1st Math (State Core) / MGF/MAC/STA 2nd Math",
+      "exactText": true,
+      "covers": "Woodwind, brass and percussion performance majors at Florida State University only, starting fall 2026. Other colleges may differ",
+      "figureLeftOut": "2 courses"
+    },
+    {
+      "id": "f39",
+      "question": "q9",
+      "field": "whatItsLike.sliders",
+      "fact": "Wisconsin asks students for some math or quantitative reasoning. A placement test can cover part of it.",
+      "source": "wisconsin-music-performance-degree",
+      "passage": "6 credits of Mathematics & Quantitative Reasoning coursework. This requirement may be partially satisfied by a qualifying placement test score.",
+      "exactText": true,
+      "covers": "All undergraduates at the University of Wisconsin–Madison, 2026-2027. It isn’t special to music",
+      "figureLeftOut": "6 credits"
+    },
+    {
+      "id": "f40",
+      "question": "q9",
+      "field": "whatItsLike.sliders",
+      "fact": "West Florida suggests general math courses for performance majors, such as Mathematical Thinking.",
+      "source": "west-florida-music-degrees",
+      "passage": "Students are advised to complete the following courses to fulfill the mathematics pathway that aligns with the mathematics skills needed for success in their program and their career goals. / MGF 1130 | Mathematical Thinking | 3 / MGF 1131 | Mathematics in Context | 3",
+      "exactText": true,
+      "covers": "Music performance majors at the University of West Florida only, 2026-2027. Other colleges may differ"
+    },
+    {
+      "id": "f41",
+      "question": "q10",
+      "field": "whatItsLike.sliders",
+      "fact": "USC’s music school says an orchestral musician will most likely need a master’s in performance.",
+      "source": "usc-thornton-career-planning",
+      "passage": "For example, if you want to be an orchestral musician, you’ll most likely need to get a Master’s Degree in Performance, align yourself with the right professors, and audition as much as possible.",
+      "exactText": true,
+      "covers": "Career advice from the University of Southern California’s music school, 2017, updated March 2025. It’s advice, not a count of graduates"
+    },
+    {
+      "id": "f42",
+      "question": "q10",
+      "field": "whatItsLike.sliders",
+      "fact": "West Florida says its performance degree gets students ready for graduate school, on the way to concert performance.",
+      "source": "west-florida-music-degrees",
+      "passage": "Music Performance prepares students for further studies at the graduate level in preparation for a career in concert performance.",
+      "exactText": true,
+      "covers": "Music performance majors at the University of West Florida only, 2026-2027. Other colleges may differ"
+    },
+    {
+      "id": "f43",
+      "question": "q10",
+      "field": "whatItsLike.sliders",
+      "fact": "There’s no single path to opera. Degrees, private study and training with a company can all work.",
+      "source": "nasm-handbook-2025-26",
+      "passage": "Individuals with career aspirations in opera or musical theatre face a wide variety of choices concerning the structure of training that will prepare them for careers as performing professionals. These include degree programs, private study, and apprentice programs in professional companies.",
+      "exactText": true,
+      "covers": "Opera and musical theatre, United States, 2025-26 edition"
+    },
+    {
+      "id": "f44",
+      "question": "q10",
+      "field": "whatItsLike.sliders",
+      "fact": "Performers usually don’t need a degree to start.",
+      "source": "bls-musicians-and-singers",
+      "passage": "Musicians and singers typically do not need formal postsecondary education to enter the occupation.",
+      "exactText": false,
+      "covers": "Musicians and singers, United States, page updated August 27, 2026"
+    },
+    {
+      "id": "f45",
+      "question": "q10",
+      "field": "whatItsLike.sliders",
+      "fact": "College teachers usually need a doctorate. A master’s may be enough at some community colleges.",
+      "source": "bls-postsecondary-teachers",
+      "passage": "Typically, postsecondary teachers must have a Ph.D. or other doctoral degree in their field. However, a master’s degree may be enough for some postsecondary teachers at community colleges.",
+      "exactText": false,
+      "covers": "College teachers of all subjects, United States, page updated August 27, 2026. It isn’t only about music"
+    },
+    {
+      "id": "f46",
+      "question": "q11",
+      "field": "whoItFits.interestScores",
+      "fact": "O*NET rates musicians and singers highest on Artistic, out of six types.",
+      "source": "onet-musician-interests",
+      "passage": "94 / Artistic — Work involves creating original visual artwork, performances, written works, food, or music for a variety of media, or applying artistic principles to the design of various objects and materials.",
+      "exactText": true,
+      "covers": "Musicians and singers, United States, O*NET 2026. It’s about the job, not the major",
+      "figureLeftOut": "94 of 100"
+    },
+    {
+      "id": "f47",
+      "question": "q11",
+      "field": "whoItFits.interestScores",
+      "fact": "O*NET rates musicians and singers second on Enterprising (Enterprising and Social are tied), out of six types.",
+      "source": "onet-musician-interests",
+      "passage": "40 / Enterprising — Work involves managing, negotiating, marketing, or selling, typically in a business setting, or leading or advising people in political and legal situations.",
+      "exactText": true,
+      "covers": "Musicians and singers, United States, O*NET 2026. It’s about the job, not the major",
+      "figureLeftOut": "40 of 100"
+    },
+    {
+      "id": "f48",
+      "question": "q11",
+      "field": "whoItFits.interestScores",
+      "fact": "O*NET rates musicians and singers second on Social (Enterprising and Social are tied), out of six types.",
+      "source": "onet-musician-interests",
+      "passage": "40 / Social — Work involves helping, teaching, advising, assisting, or providing service to others.",
+      "exactText": true,
+      "covers": "Musicians and singers, United States, O*NET 2026. It’s about the job, not the major",
+      "figureLeftOut": "40 of 100"
+    },
+    {
+      "id": "f49",
+      "question": "q11",
+      "field": "whoItFits.interestScores",
+      "fact": "O*NET rates musicians and singers fourth on Realistic, out of six types.",
+      "source": "onet-musician-interests",
+      "passage": "31 / Realistic — Work involves designing, building, or repairing of equipment, materials, or structures, engaging in physical activity, or working outdoors.",
+      "exactText": true,
+      "covers": "Musicians and singers, United States, O*NET 2026. It’s about the job, not the major",
+      "figureLeftOut": "31 of 100"
+    },
+    {
+      "id": "f50",
+      "question": "q11",
+      "field": "whoItFits.interestScores",
+      "fact": "O*NET rates musicians and singers fifth on Conventional, out of six types.",
+      "source": "onet-musician-interests",
+      "passage": "20 / Conventional — Work involves following procedures and regulations to organize information or data, typically in a business setting.",
+      "exactText": true,
+      "covers": "Musicians and singers, United States, O*NET 2026. It’s about the job, not the major",
+      "figureLeftOut": "20 of 100"
+    },
+    {
+      "id": "f51",
+      "question": "q11",
+      "field": "whoItFits.interestScores",
+      "fact": "O*NET rates musicians and singers lowest on Investigative, out of six types.",
+      "source": "onet-musician-interests",
+      "passage": "9 / Investigative — Work involves studying and researching non-living objects, living organisms, disease or other forms of impairment, or human behavior.",
+      "exactText": true,
+      "covers": "Musicians and singers, United States, O*NET 2026. It’s about the job, not the major",
+      "figureLeftOut": "9 of 100"
+    },
+    {
+      "id": "f52",
+      "question": "q11",
+      "field": "whoItFits.interestScores",
+      "fact": "O*NET rates music directors and composers highest on Artistic, out of six types.",
+      "source": "onet-music-director-interests",
+      "passage": "100 / Artistic — Work involves creating original visual artwork, performances, written works, food, or music for a variety of media, or applying artistic principles to the design of various objects and materials.",
+      "exactText": true,
+      "covers": "Music directors and composers, United States, O*NET 2026. It’s about the job, not the major",
+      "figureLeftOut": "100 of 100"
+    },
+    {
+      "id": "f53",
+      "question": "q11",
+      "field": "whoItFits.interestScores",
+      "fact": "O*NET rates music directors and composers second on Enterprising, out of six types.",
+      "source": "onet-music-director-interests",
+      "passage": "64 / Enterprising — Work involves managing, negotiating, marketing, or selling, typically in a business setting, or leading or advising people in political and legal situations.",
+      "exactText": true,
+      "covers": "Music directors and composers, United States, O*NET 2026. It’s about the job, not the major",
+      "figureLeftOut": "64 of 100"
+    },
+    {
+      "id": "f54",
+      "question": "q11",
+      "field": "whoItFits.interestScores",
+      "fact": "O*NET rates music directors and composers third on Social, out of six types.",
+      "source": "onet-music-director-interests",
+      "passage": "34 / Social — Work involves helping, teaching, advising, assisting, or providing service to others.",
+      "exactText": true,
+      "covers": "Music directors and composers, United States, O*NET 2026. It’s about the job, not the major",
+      "figureLeftOut": "34 of 100"
+    },
+    {
+      "id": "f55",
+      "question": "q11",
+      "field": "whoItFits.interestScores",
+      "fact": "O*NET rates music directors and composers fourth on Conventional, out of six types.",
+      "source": "onet-music-director-interests",
+      "passage": "27 / Conventional — Work involves following procedures and regulations to organize information or data, typically in a business setting.",
+      "exactText": true,
+      "covers": "Music directors and composers, United States, O*NET 2026. It’s about the job, not the major",
+      "figureLeftOut": "27 of 100"
+    },
+    {
+      "id": "f56",
+      "question": "q11",
+      "field": "whoItFits.interestScores",
+      "fact": "O*NET rates music directors and composers fifth on Investigative, out of six types.",
+      "source": "onet-music-director-interests",
+      "passage": "21 / Investigative — Work involves studying and researching non-living objects, living organisms, disease or other forms of impairment, or human behavior.",
+      "exactText": true,
+      "covers": "Music directors and composers, United States, O*NET 2026. It’s about the job, not the major",
+      "figureLeftOut": "21 of 100"
+    },
+    {
+      "id": "f57",
+      "question": "q11",
+      "field": "whoItFits.interestScores",
+      "fact": "O*NET rates music directors and composers lowest on Realistic, out of six types.",
+      "source": "onet-music-director-interests",
+      "passage": "18 / Realistic — Work involves designing, building, or repairing of equipment, materials, or structures, engaging in physical activity, or working outdoors.",
+      "exactText": true,
+      "covers": "Music directors and composers, United States, O*NET 2026. It’s about the job, not the major",
+      "figureLeftOut": "18 of 100"
+    },
+    {
+      "id": "f58",
+      "question": "q11",
+      "field": "whoItFits.interestScores",
+      "fact": "O*NET rates college teachers of art, drama and music highest on Social, out of six types.",
+      "source": "onet-art-drama-and-music-teacher-interests",
+      "passage": "100 / Social — Work involves helping, teaching, advising, assisting, or providing service to others.",
+      "exactText": true,
+      "covers": "College teachers of art, drama and music together, United States, O*NET 2026. It’s about the job, not the major",
+      "figureLeftOut": "100 of 100"
+    },
+    {
+      "id": "f59",
+      "question": "q11",
+      "field": "whoItFits.interestScores",
+      "fact": "O*NET rates college teachers of art, drama and music second on Artistic, out of six types.",
+      "source": "onet-art-drama-and-music-teacher-interests",
+      "passage": "79 / Artistic — Work involves creating original visual artwork, performances, written works, food, or music for a variety of media, or applying artistic principles to the design of various objects and materials.",
+      "exactText": true,
+      "covers": "College teachers of art, drama and music together, United States, O*NET 2026. It’s about the job, not the major",
+      "figureLeftOut": "79 of 100"
+    },
+    {
+      "id": "f60",
+      "question": "q11",
+      "field": "whoItFits.interestScores",
+      "fact": "O*NET rates college teachers of art, drama and music third on Investigative, out of six types.",
+      "source": "onet-art-drama-and-music-teacher-interests",
+      "passage": "52 / Investigative — Work involves studying and researching non-living objects, living organisms, disease or other forms of impairment, or human behavior.",
+      "exactText": true,
+      "covers": "College teachers of art, drama and music together, United States, O*NET 2026. It’s about the job, not the major",
+      "figureLeftOut": "52 of 100"
+    },
+    {
+      "id": "f61",
+      "question": "q11",
+      "field": "whoItFits.interestScores",
+      "fact": "O*NET rates college teachers of art, drama and music fourth on Realistic, out of six types.",
+      "source": "onet-art-drama-and-music-teacher-interests",
+      "passage": "34 / Realistic — Work involves designing, building, or repairing of equipment, materials, or structures, engaging in physical activity, or working outdoors.",
+      "exactText": true,
+      "covers": "College teachers of art, drama and music together, United States, O*NET 2026. It’s about the job, not the major",
+      "figureLeftOut": "34 of 100"
+    },
+    {
+      "id": "f62",
+      "question": "q11",
+      "field": "whoItFits.interestScores",
+      "fact": "O*NET rates college teachers of art, drama and music fifth on Conventional, out of six types.",
+      "source": "onet-art-drama-and-music-teacher-interests",
+      "passage": "27 / Conventional — Work involves following procedures and regulations to organize information or data, typically in a business setting.",
+      "exactText": true,
+      "covers": "College teachers of art, drama and music together, United States, O*NET 2026. It’s about the job, not the major",
+      "figureLeftOut": "27 of 100"
+    },
+    {
+      "id": "f63",
+      "question": "q11",
+      "field": "whoItFits.interestScores",
+      "fact": "O*NET rates college teachers of art, drama and music lowest on Enterprising, out of six types.",
+      "source": "onet-art-drama-and-music-teacher-interests",
+      "passage": "19 / Enterprising — Work involves managing, negotiating, marketing, or selling, typically in a business setting, or leading or advising people in political and legal situations.",
+      "exactText": true,
+      "covers": "College teachers of art, drama and music together, United States, O*NET 2026. It’s about the job, not the major",
+      "figureLeftOut": "19 of 100"
+    },
+    {
+      "id": "f64",
+      "question": "q11",
+      "field": "whoItFits.interestScores",
+      "fact": "Musicians’ tasks include working with an agent who finds them jobs, and promoting their own music.",
+      "source": "onet-musician-interests",
+      "passage": "Collaborate with a manager or agent who handles administrative details, finds work, and negotiates contracts. / Promote their own or their group's music by participating in media interviews and other activities.",
+      "exactText": true,
+      "covers": "Musicians and singers, United States, O*NET 2026. It’s about the job, not the major"
+    },
+    {
+      "id": "f65",
+      "question": "q12",
+      "field": "whatItsLike.dayInTheLife",
+      "fact": "One Eastman student’s Wednesday: practice, a campus job, a humanities class, piano class, orchestra, then dinner, homework and more practice.",
+      "source": "eastman-student-two-days",
+      "passage": "9:00am Practice / 10:00am Report to the Admissions Office for my part-time work/study job. / 12:00pm Quick Lunch / 12:30pm Humanities Class – History of American Education / 1:30pm Piano Class / 3:45pm Eastman Philharmonia rehearsal / 5:30pm Dinner/Homework/Practice time.",
+      "exactText": true,
+      "covers": "One sophomore at the Eastman School of Music, November 2013, with two majors, violin performance and music education",
+      "figureLeftOut": "9 am, 10 am, 12 pm, 12:30 pm, 1:30 pm, 3:45 pm, 5:30 pm"
+    },
+    {
+      "id": "f66",
+      "question": "q12",
+      "field": "whatItsLike.dayInTheLife",
+      "fact": "The same student’s Thursday: theory, ear training, practice, a private lesson, homework, practice and studio class.",
+      "source": "eastman-student-two-days",
+      "passage": "8:30am Theory / 11:30am Aural Skills / 12:30pm Practice and Warm-up for my lesson / 3:30pm Homework / 6:00pm Practice / 8:00-11:00pm Studio Class",
+      "exactText": true,
+      "covers": "One sophomore at the Eastman School of Music, November 2013, with two majors. The day also had two music education classes and a 1:30 pm lesson, left out of the passage",
+      "figureLeftOut": "8:30 am, 11:30 am, 12:30 pm, lesson at 1:30 pm, 3:30 pm, 6 pm, 8 to 11 pm"
+    },
+    {
+      "id": "f67",
+      "question": "q12",
+      "field": "whatItsLike.dayInTheLife",
+      "fact": "In studio class, each teacher’s students play for each other and give comments.",
+      "source": "eastman-student-two-days",
+      "passage": "For string majors, studio class is a weekly class that is a mix between a master class and a recital. After each student performs, our teacher chooses other students to comment before adding his own thoughts.",
+      "exactText": true,
+      "covers": "One sophomore at the Eastman School of Music, November 2013, with two majors, violin performance and music education"
+    },
+    {
+      "id": "f68",
+      "question": "q12",
+      "field": "whatItsLike.dayInTheLife",
+      "fact": "A first-year Cedarville student found it easier to practice in short sessions through the day.",
+      "source": "cedarville-violin-performance-day",
+      "passage": "As a music major, it’s important that I get as much practice in as possible, but it’s often hard to find long periods of time where I’m free. I’ve learned that it’s a lot easier to practice for shorter periods of time more often in a day than trying to do it all at once.",
+      "exactText": true,
+      "covers": "One first-year violin performance major at Cedarville University, a Christian college, who lives on campus. A Tuesday in spring 2025"
+    },
+    {
+      "id": "f69",
+      "question": "q13",
+      "field": "getReady.howYouGetIn",
+      "fact": "Most music programs ask for an audition, to get in or to be placed.",
+      "source": "nasm-students-and-parents",
+      "passage": "Most music programs require auditions for entrance or placement.",
+      "exactText": true,
+      "covers": "Music programs, United States, from the group that accredits them. Page read January 1, 2027, no date shown"
+    },
+    {
+      "id": "f70",
+      "question": "q13",
+      "field": "getReady.howYouGetIn",
+      "fact": "At accredited colleges, how well you perform has to count toward getting into a professional music degree, and counts a lot for performance.",
+      "source": "nasm-handbook-2025-26",
+      "passage": "A level of achievement in musical performance is normally a factor in determining eligibility for entrance to all undergraduate degree programs. It must be a factor for entrance into professional degree programs and a significant factor for students seeking professional degree study in performance.",
+      "exactText": true,
+      "covers": "Accredited music programs, United States, 2025-26 edition, the newest on January 1, 2027"
+    },
+    {
+      "id": "f71",
+      "question": "q13",
+      "field": "getReady.howYouGetIn",
+      "fact": "Programs differ. Some have a hard audition first. Others let anyone start, then test students later.",
+      "source": "nasm-students-and-parents",
+      "passage": "For example, some have stringent audition requirements prior to admission while others have open admission policies followed by thorough examinations at some point in the program to determine whether the student may continue as a music major.",
+      "exactText": true,
+      "covers": "Advice to students from the group that accredits music programs, United States, page read January 1, 2027, no date shown"
+    },
+    {
+      "id": "f72",
+      "question": "q13",
+      "field": "getReady.howYouGetIn",
+      "fact": "Applicants to music degree programs usually send recordings or audition in person, and sometimes do both.",
+      "source": "bls-musicians-and-singers",
+      "passage": "To be accepted into one of these programs, applicants typically are required to submit recordings or to audition in person and sometimes must do both.",
+      "exactText": false,
+      "covers": "Music degree programs, United States, page updated August 27, 2026"
+    },
+    {
+      "id": "f73",
+      "question": "q13",
+      "field": "getReady.howYouGetIn",
+      "fact": "At Wisconsin, students have to get into both the university and the music school.",
+      "source": "wisconsin-music-performance-degree",
+      "passage": "To be admitted to the Mead Witter School of Music a student needs to apply to and be admitted by both UW-Madison and the Mead Witter School of Music: / All students must also complete an application and pass an audition.",
+      "exactText": true,
+      "covers": "Music performance majors at the University of Wisconsin–Madison only, 2026-2027. Other colleges may differ"
+    },
+    {
+      "id": "f74",
+      "question": "q13",
+      "field": "getReady.howYouGetIn",
+      "fact": "At Carnegie Mellon, music applicants send two applications. Some instruments and voice also need a first recording (a prescreen).",
+      "source": "carnegie-mellon-music-admission",
+      "passage": "Please note that undergraduate applicants must apply to CMU via the Common App and the School of Music via the Acceptd Application. / Pre-screening recording areas: Flute, Piano, Tuba, Violin, Voice",
+      "exactText": true,
+      "covers": "Carnegie Mellon University only, page read January 1, 2027, no date shown. Other colleges may differ"
+    },
+    {
+      "id": "f75",
+      "question": "q13",
+      "field": "getReady.howYouGetIn",
+      "fact": "At SMU, only singers send a first recording.",
+      "source": "smu-music-audition-faqs",
+      "passage": "Voice is the only area that requires a pre-screening video.",
+      "exactText": true,
+      "covers": "Southern Methodist University only, page read January 1, 2027, no date shown. Other colleges may differ"
+    },
+    {
+      "id": "f76",
+      "question": "q14",
+      "field": "getReady.whereToCheck",
+      "fact": "Each school’s audition requirements are probably on its website. Look for how many pieces, which styles, scales, sight-reading, memorizing and a pianist.",
+      "source": "ohio-state-music-audition-tips",
+      "passage": "Reference the Audition Requirements of the school you are auditioning for. Probably on their website. / Look for things like: how many pieces are required, styles required, scales, sight-reading, memorization, piano accompaniment?",
+      "exactText": true,
+      "covers": "Advice from The Ohio State University to students getting ready for any college’s audition, page read January 1, 2027, no date shown"
+    },
+    {
+      "id": "f77",
+      "question": "q14",
+      "field": "getReady.whereToCheck",
+      "fact": "SMU’s page lists its audition music by instrument.",
+      "source": "smu-music-audition-requirements",
+      "passage": "Instruments arranged alphabetically",
+      "exactText": true,
+      "covers": "Southern Methodist University only, page read January 1, 2027, no date shown. Other colleges may differ"
+    },
+    {
+      "id": "f78",
+      "question": "q14",
+      "field": "getReady.whereToCheck",
+      "fact": "The accrediting group has a list of accredited colleges that students can search.",
+      "source": "nasm-students-and-parents",
+      "passage": "A searchable listing of accredited institutional members may be found under Directory Lists: Accredited Institutional Members.",
+      "exactText": true,
+      "covers": "Advice to students from the group that accredits music programs, United States, page read January 1, 2027, no date shown"
+    },
+    {
+      "id": "f79",
+      "question": "q15",
+      "field": "getReady.collegesLookFor.everyone",
+      "fact": "Judges care more about how well you play than how hard the music is.",
+      "source": "ohio-state-music-audition-tips",
+      "passage": "While the difficulty of material is measured, it is the quality of how you play that counts.",
+      "exactText": true,
+      "covers": "Advice from The Ohio State University to students getting ready for any college’s audition, page read January 1, 2027, no date shown"
+    },
+    {
+      "id": "f80",
+      "question": "q15",
+      "field": "getReady.collegesLookFor.everyone",
+      "fact": "Pepperdine looks for good players who have room to grow.",
+      "source": "pepperdine-music-audition-tips",
+      "passage": "At Pepperdine music auditions, faculty members look for students who are good players with potential to grow as professionals.",
+      "exactText": true,
+      "covers": "Advice from Pepperdine University, page read January 1, 2027, no date shown. Other colleges may differ"
+    },
+    {
+      "id": "f81",
+      "question": "q15",
+      "field": "getReady.collegesLookFor.everyone",
+      "fact": "An audition may include scales, reading music on sight and matching pitches by singing.",
+      "source": "ohio-state-music-audition-tips",
+      "passage": "Be prepared to play scales. You may be asked to sight-read, match pitches and other singing activities.",
+      "exactText": true,
+      "covers": "Advice from The Ohio State University to students getting ready for any college’s audition, page read January 1, 2027, no date shown"
+    },
+    {
+      "id": "f82",
+      "question": "q15",
+      "field": "getReady.collegesLookFor.everyone",
+      "fact": "At SMU, piano performance applicants prepare a longer memorized program than other piano applicants.",
+      "source": "smu-music-audition-requirements",
+      "passage": "Undergraduate applicants auditioning for the B.M. in Piano Performance should prepare a program of at least 25 minutes of memorized music from which the piano faculty may choose to hear at the live audition. / Undergraduate applicants auditioning for the B.M. in Music Education, Music Therapy, Composition, the B.A. in Music, or the Minor in Music should have at least 15 minutes of repertoire prepared for the live audition or recorded for submission (memory preferred).",
+      "exactText": true,
+      "covers": "Southern Methodist University only, page read January 1, 2027, no date shown. Other colleges may differ",
+      "figureLeftOut": "At least 25 minutes, compared with 15"
+    },
+    {
+      "id": "f83",
+      "question": "q15",
+      "field": "getReady.collegesLookFor.everyone",
+      "fact": "Bowling Green gives applicants a music theory test that decides which theory class they start in.",
+      "source": "bowling-green-music-placement",
+      "passage": "Students auditioning to BGSU and the College of Musical Arts will take a timed Music Theory Placement Exam. / Determines placement regarding the appropriate theory class for the student’s level of knowledge.",
+      "exactText": true,
+      "covers": "Bowling Green State University only, page read January 1, 2027, no date shown. Other colleges may differ"
+    },
+    {
+      "id": "f84",
+      "question": "q15",
+      "field": "getReady.collegesLookFor.everyone",
+      "fact": "For the college itself, grades in high school courses and how hard the courses were matter most.",
+      "source": "nacac-admission-factors",
+      "passage": "For the Fall 2023 admission cycle, NACAC member four-year colleges reported that the most important factors in admission decisions were grades in high school courses and strength of the high school curriculum.",
+      "exactText": true,
+      "covers": "First-year applicants to NACAC member four-year colleges, fall 2023. It’s about the college, not the music program"
+    },
+    {
+      "id": "f85",
+      "question": "q15",
+      "field": "getReady.collegesLookFor.everyone",
+      "fact": "Carnegie Mellon also asks for a letter from a private teacher or ensemble leader.",
+      "source": "carnegie-mellon-music-admission",
+      "passage": "One letter of recommendation from a private teacher or ensemble instructor via Acceptd.",
+      "exactText": true,
+      "covers": "Carnegie Mellon University only, page read January 1, 2027, no date shown. Other colleges may differ"
+    },
+    {
+      "id": "f86",
+      "question": "q16",
+      "field": "getReady.collegesLookFor.transfer",
+      "fact": "At Central Washington, transfer students have to audition even if they were music majors before.",
+      "source": "central-washington-music-transfer",
+      "passage": "Even though you may have been a music major at your previous institution, whether 4-year university or 2-year college, in order to be accepted into the department as a music major you must first be accepted by audition in a primary area.",
+      "exactText": true,
+      "covers": "Central Washington University only, page read January 1, 2027, no date shown. Other colleges may differ"
+    },
+    {
+      "id": "f87",
+      "question": "q16",
+      "field": "getReady.collegesLookFor.transfer",
+      "fact": "At the University of Washington, most music programs still take several years after transfer, even with an associate degree.",
+      "source": "university-of-washington-music-transfer",
+      "passage": "Most of our programs take at least 3, but more typically, 4 years to complete once you start classes at UW, even with a completed AA degree or 90+ credits of prior coursework. This is because many music courses, such as lessons and ensembles, don’t typically transfer, and many of our degrees require 4 years of these courses for graduation!",
+      "exactText": true,
+      "covers": "University of Washington only, page read January 1, 2027, no date shown. Other colleges may differ",
+      "figureLeftOut": "At least 3 years, more typically 4"
+    },
+    {
+      "id": "f88",
+      "question": "q16",
+      "field": "getReady.collegesLookFor.transfer",
+      "fact": "At USC, transfer students take placement exams, and often have to repeat theory or ear training.",
+      "source": "usc-thornton-transfer",
+      "passage": "New transfer students in the Thornton School who have completed music courses at a previous institution must take placement exams in the appropriate subject areas (e.g. orchestration, music theory). / Because the core music requirements at the Thornton School are quite rigorous, transfer students often need to repeat one or more semesters of coursework in these subject areas.",
+      "exactText": true,
+      "covers": "University of Southern California (a private college in Los Angeles) only, page read January 1, 2027, updated September 4, 2026. Other colleges may differ"
+    },
+    {
+      "id": "f89",
+      "question": "q16",
+      "field": "getReady.collegesLookFor.transfer",
+      "fact": "At USC, the audition also decides which level of lessons a transfer student starts in.",
+      "source": "usc-thornton-transfer",
+      "passage": "Placement in individual instruction at USC (i.e., freshman, sophomore, junior,) is evaluated through the performance audition process.",
+      "exactText": true,
+      "covers": "University of Southern California (a private college in Los Angeles) only, page read January 1, 2027, updated September 4, 2026. Other colleges may differ"
+    },
+    {
+      "id": "f90",
+      "question": "q16",
+      "field": "getReady.collegesLookFor.transfer",
+      "fact": "At Southern Miss, transfer students can lose a lot of time if they aren’t ready for the sophomore playing exam.",
+      "source": "southern-mississippi-music-transfer",
+      "passage": "Transfer students can lose quite a bit of time at Southern Miss if they are not already on track to take this jury",
+      "exactText": true,
+      "covers": "Transfer students in Bachelor of Music degrees at the University of Southern Mississippi only. Other colleges may differ"
+    },
+    {
+      "id": "f91",
+      "question": "q17",
+      "field": "getReady.whatToDo.highSchool",
+      "fact": "Start years ahead: take lessons, go to concerts and listen to recordings.",
+      "source": "ohio-state-music-audition-tips",
+      "passage": "Prepare to be a music student — start years in advance / Take lessons. Attend live concerts. Listen to recordings.",
+      "exactText": true,
+      "covers": "Advice from The Ohio State University to students getting ready for any college’s audition, page read January 1, 2027, no date shown"
+    },
+    {
+      "id": "f92",
+      "question": "q17",
+      "field": "getReady.whatToDo.highSchool",
+      "fact": "Take your school’s music theory course, or find other resources.",
+      "source": "ohio-state-music-audition-tips",
+      "passage": "Study music theory — take the theory course your school offers, or find other resources. Ask your music teacher(s).",
+      "exactText": true,
+      "covers": "Advice from The Ohio State University to students getting ready for any college’s audition, page read January 1, 2027, no date shown"
+    },
+    {
+      "id": "f93",
+      "question": "q17",
+      "field": "getReady.whatToDo.highSchool",
+      "fact": "Play in recitals, contests, honor groups and small groups.",
+      "source": "ohio-state-music-audition-tips",
+      "passage": "Participate in recitals, contests, honor ensembles, chamber experiences, and more.",
+      "exactText": true,
+      "covers": "Advice from The Ohio State University to students getting ready for any college’s audition, page read January 1, 2027, no date shown"
+    },
+    {
+      "id": "f94",
+      "question": "q17",
+      "field": "getReady.whatToDo.highSchool",
+      "fact": "Play alone and in groups of different sizes, and learn some piano.",
+      "source": "nasm-students-and-parents",
+      "passage": "Performance ability is essential for all musicians. You should be a competent performer on at least one instrument or with your voice whether or not you intend to have a performance career. Keyboard ability is important for the life work of most musicians. Students with keyboard skills have a head start as music majors. Ensemble experiences of all kinds should be sought.",
+      "exactText": true,
+      "covers": "Advice to students from the group that accredits music programs, United States, page read January 1, 2027, no date shown"
+    },
+    {
+      "id": "f95",
+      "question": "q17",
+      "field": "getReady.whatToDo.highSchool",
+      "fact": "Take an AP music course if your high school has one, or classes at a community music school.",
+      "source": "nasm-students-and-parents",
+      "passage": "Work with your music teachers, enroll in an AP music course if it is available in your high school, take classes at your community music school, and otherwise explore opportunities to gain initial acquaintance with this material.",
+      "exactText": true,
+      "covers": "Advice to students from the group that accredits music programs, United States, page read January 1, 2027, no date shown"
+    },
+    {
+      "id": "f96",
+      "question": "q18",
+      "field": "getReady.whatToDo.communityCollege",
+      "fact": "At Cerritos College, the program for music students who plan to transfer has an ensemble, a recital and a playing exam every term, plus two years of music theory.",
+      "source": "cerritos-college-applied-music",
+      "passage": "The Cerritos College Applied Music program is designed to prepare committed music students for transfer to a four-year institution as a music major. / Students will be required to perform a recital and a jury examination in front of music faculty each semester. / Students must enroll in an ensemble each semester they are here. / Applied Music students must complete four semesters of Music Theory while in the Applied Music program.",
+      "exactText": true,
+      "covers": "Cerritos College only, a community college in California, page read January 1, 2027, no date shown. Students audition to get into this program",
+      "figureLeftOut": "4 semesters of theory"
+    },
+    {
+      "id": "f97",
+      "question": "q18",
+      "field": "getReady.whatToDo.communityCollege",
+      "fact": "At accredited community colleges, the music transfer program covers performance study and an ensemble every term for two years.",
+      "source": "nasm-handbook-2025-26",
+      "passage": "Students shall be required to study performance privately or in classes throughout the two-year period. / Students shall be required to participate in at least one chamber or large ensemble each semester throughout the two-year period.",
+      "exactText": true,
+      "covers": "Music transfer programs at accredited two-year colleges, United States, 2025-26 edition. Many community colleges aren’t accredited by this group"
+    },
+    {
+      "id": "f98",
+      "question": "q18",
+      "field": "getReady.whatToDo.communityCollege",
+      "fact": "At the University of Washington, general courses almost always transfer. Lessons and ensembles may not.",
+      "source": "university-of-washington-music-transfer",
+      "passage": "General education courses almost always transfer. / Up to two years of applied lessons and ensembles MAY transfer. The exact number of years that will be accepted and considered transferrable will be at faculty discretion following your entrance audition.",
+      "exactText": true,
+      "covers": "University of Washington only, page read January 1, 2027, no date shown. Other colleges may differ",
+      "figureLeftOut": "Up to two years"
+    },
+    {
+      "id": "f99",
+      "question": "q18",
+      "field": "getReady.whatToDo.communityCollege",
+      "fact": "At USC, lessons and theory from another college can count as units, but not in place of USC’s own courses.",
+      "source": "usc-thornton-transfer",
+      "passage": "For example, the Thornton School does not grant subject credit for private lessons or music theory courses, while USC may (and often does) grant unit credit for these courses.",
+      "exactText": true,
+      "covers": "University of Southern California (a private college in Los Angeles) only, page read January 1, 2027, updated September 4, 2026. Other colleges may differ"
+    },
+    {
+      "id": "f100",
+      "question": "q18",
+      "field": "getReady.whatToDo.communityCollege",
+      "fact": "At Bowling Green, theory and ear training from another college usually don’t meet its requirements. Finishing the whole series at an Ohio college covered by the state’s rules does.",
+      "source": "bowling-green-music-placement",
+      "passage": "Music Theory and Aural Skills credits taken at other institutions typically transfer to BGSU as generic music credits and will not fulfill the music theory and aural skills credits required of the degree plans at BGSU. / One exception is if you have taken the entire Theory and Aural Skills 1-4 class sequence at an Ohio school covered by the state’s transfer assurance policies.",
+      "exactText": true,
+      "covers": "Bowling Green State University only, page read January 1, 2027, no date shown. Other colleges may differ"
+    },
+    {
+      "id": "f101",
+      "question": "q18",
+      "field": "getReady.whatToDo.communityCollege",
+      "fact": "In North Carolina, a finished Associate in Fine Arts in Music brings credit for music courses at Appalachian State.",
+      "source": "appalachian-state-music-transfer",
+      "passage": "the Hayes School of Music awards transfer credit for all music coursework completed with a grade of C or better for students who have graduated with a GPA of at least 2.0 from a North Carolina Community College AFA in Music program.",
+      "exactText": true,
+      "covers": "Appalachian State University only, for students with an Associate in Fine Arts in Music from a North Carolina community college, spring 2019 or later",
+      "figureLeftOut": "Grades of C or better and a GPA of at least 2.0"
+    },
+    {
+      "id": "f102",
+      "question": "q19",
+      "field": "getReady.pathway.communityCollege",
+      "fact": "UC Santa Barbara suggests that Bachelor of Music transfers have a year of theory, musicianship, piano and music history, plus lessons and ensembles.",
+      "source": "uc-santa-barbara-music-transfer",
+      "passage": "Prospective Bachelor of Music students ideally will start at UCSB prepared with: a year of Music Theory, Musicianship and Piano to prepare for the placement tests at UCSB, one year of Music History (equivalent to MUS 10), participate in BM degree appropriate lessons and ensembles and, in some cases, fulfill a language or two (e.g. Voice majors are required level 3 proficiency in Italian, and German or French).",
+      "exactText": true,
+      "covers": "University of California, Santa Barbara only, page read January 1, 2027, no date shown. Other colleges may differ",
+      "figureLeftOut": "One year of each"
+    },
+    {
+      "id": "f103",
+      "question": "q19",
+      "field": "getReady.pathway.communityCollege",
+      "fact": "Get the college’s list of transfer agreements, or ask about transfer rules, at the start of your first year.",
+      "source": "nasm-students-and-parents",
+      "passage": "Students at community colleges intending to transfer to four year institutions should get a list of articulation (transfer) agreements the community colleges maintain with other institutions, or inquire at the beginning of the freshman year regarding the transfer requirements and policies of institutions to which the student may transfer.",
+      "exactText": true,
+      "covers": "Advice to students from the group that accredits music programs, United States, page read January 1, 2027, no date shown"
+    },
+    {
+      "id": "f104",
+      "question": "q19",
+      "field": "getReady.pathway.communityCollege",
+      "fact": "Save your syllabi, final exams and textbooks, because the music faculty may ask for them.",
+      "source": "university-of-washington-music-transfer",
+      "passage": "Please save materials such as syllabi, final exams, textbooks, etc, for your evaluation.",
+      "exactText": true,
+      "covers": "University of Washington only, page read January 1, 2027, no date shown. Other colleges may differ"
+    },
+    {
+      "id": "f105",
+      "question": "q19",
+      "field": "getReady.pathway.communityCollege",
+      "fact": "Apply early, so you don’t miss an audition date.",
+      "source": "university-of-washington-music-transfer",
+      "passage": "the School of Music encourages to you apply as early as possible so that you don’t miss any audition dates.",
+      "exactText": true,
+      "covers": "University of Washington only, page read January 1, 2027, no date shown. Other colleges may differ"
+    },
+    {
+      "id": "f106",
+      "question": "q19",
+      "field": "getReady.pathway.communityCollege",
+      "fact": "The University of Washington’s music school says to transfer as soon as you can.",
+      "source": "university-of-washington-music-transfer",
+      "passage": "When it comes to music, the sooner you can transfer to the UW, the better!",
+      "exactText": true,
+      "covers": "University of Washington only, page read January 1, 2027, no date shown. Other colleges may differ"
+    },
+    {
+      "id": "f107",
+      "question": "q19",
+      "field": "getReady.pathway.communityCollege",
+      "fact": "After transfer, take the theory and piano tests and check that your courses were counted.",
+      "source": "southern-mississippi-music-transfer",
+      "passage": "The theory department gives you the opportunity to take a validation test based on the transferrable credit that you have earned at another institution of higher learning. / Therefore, during your first semester at Southern Miss you should be sure that everything looks correct.",
+      "exactText": true,
+      "covers": "Transfer students in Bachelor of Music degrees at the University of Southern Mississippi only. Other colleges may differ"
+    },
+    {
+      "id": "f108",
+      "question": "q20",
+      "field": "getReady.pathway.highSchool",
+      "fact": "Choose audition music about a year ahead, and finish learning it a few months before the first audition.",
+      "source": "pepperdine-music-audition-tips",
+      "passage": "Ideally, you should decide on your repertoire about a year ahead. / Aim to finish learning the pieces about three months before your first audition.",
+      "exactText": true,
+      "covers": "Advice from Pepperdine University, page read January 1, 2027, no date shown. Other colleges may differ",
+      "figureLeftOut": "About a year, and about three months"
+    },
+    {
+      "id": "f109",
+      "question": "q20",
+      "field": "getReady.pathway.highSchool",
+      "fact": "In the spring of grade 11, start thinking about music for auditions and first recordings.",
+      "source": "eastman-junior-checklist",
+      "passage": "Start thinking about your audition and pre-screening repertoire.",
+      "exactText": true,
+      "covers": "Advice from the Eastman School of Music’s admissions office to high school juniors, May 2013"
+    },
+    {
+      "id": "f110",
+      "question": "q20",
+      "field": "getReady.pathway.highSchool",
+      "fact": "Look for pieces that more than one school will accept.",
+      "source": "eastman-junior-checklist",
+      "passage": "To keep your repertoire list manageable, look for pieces that meet repertoire requirements at more than one school where you will audition.",
+      "exactText": true,
+      "covers": "Advice from the Eastman School of Music’s admissions office to high school juniors, May 2013"
+    },
+    {
+      "id": "f111",
+      "question": "q20",
+      "field": "getReady.pathway.highSchool",
+      "fact": "Study music theory the summer after grade 11 and in grade 12, in a class or on your own.",
+      "source": "eastman-junior-checklist",
+      "passage": "Look for opportunities to study music theory during the summer and in your senior year. AP music theory courses are a great way to do this if your high school offers them. Otherwise summer programs and/or study on your own are also time well-spent.",
+      "exactText": true,
+      "covers": "Advice from the Eastman School of Music’s admissions office to high school juniors, May 2013"
+    },
+    {
+      "id": "f112",
+      "question": "q20",
+      "field": "getReady.pathway.highSchool",
+      "fact": "In the fall of grade 12, contact the music program about auditions. West Florida holds its auditions before the term you start.",
+      "source": "west-florida-music-degrees",
+      "passage": "To be admitted into the program, students must audition for the faculty at least one semester prior to enrollment into the program. Entering freshmen are advised to contact the Williams School of Music in the fall semester of their senior year in high school in order to secure information regarding scholarship auditions and general information about the degree plan of their choice.",
+      "exactText": true,
+      "covers": "Music performance majors at the University of West Florida only, 2026-2027. Other colleges may differ"
+    },
+    {
+      "id": "f113",
+      "question": "q20",
+      "field": "getReady.pathway.highSchool",
+      "fact": "Florida State wants first recordings, for the instruments that need them, by early December.",
+      "source": "florida-state-music-admissions",
+      "passage": "Prescreening submissions are due by December 1 and results will be released by December 15.",
+      "exactText": true,
+      "covers": "Florida State University only, page read January 1, 2027, updated July 10, 2026. Other colleges may differ",
+      "figureLeftOut": "December 1"
+    },
+    {
+      "id": "f114",
+      "question": "q20",
+      "field": "getReady.pathway.highSchool",
+      "fact": "Carnegie Mellon wants all music materials by early December too.",
+      "source": "carnegie-mellon-music-admission",
+      "passage": "DECEMBER 1: CMU Common App and Acceptd applications close for School of Music applicants. All music materials due.",
+      "exactText": true,
+      "covers": "Carnegie Mellon University only, page read January 1, 2027, no date shown. Other colleges may differ",
+      "figureLeftOut": "December 1"
+    },
+    {
+      "id": "f115",
+      "question": "q20",
+      "field": "getReady.pathway.highSchool",
+      "fact": "Apply to and audition at more than two schools.",
+      "source": "ohio-state-music-audition-tips",
+      "passage": "Apply to and audition at more than two schools so you will have a choice.",
+      "exactText": true,
+      "covers": "Advice from The Ohio State University to students getting ready for any college’s audition, page read January 1, 2027, no date shown",
+      "figureLeftOut": "More than two schools"
+    },
+    {
+      "id": "f116",
+      "question": "q21",
+      "field": "careers.beforeFirstJob",
+      "fact": "Start while you’re in college. Form a band, or work with local artists.",
+      "source": "usc-thornton-career-planning",
+      "passage": "It’s never too early to start pursuing your career in music, especially if you’re an undergraduate in college. / Start a band, write album and concert reviews, work with local artists, promote for a promising performer, or do whatever sparks your interest as an artist or entrepreneur.",
+      "exactText": true,
+      "covers": "Career advice from the University of Southern California’s music school, 2017, updated March 2025. It’s advice, not a count of graduates"
+    },
+    {
+      "id": "f117",
+      "question": "q21",
+      "field": "careers.beforeFirstJob",
+      "fact": "Make an online portfolio that shows your work.",
+      "source": "moorhead-music-performance-career-map",
+      "passage": "Develop on online portfolio to showcase your work.",
+      "exactText": true,
+      "covers": "Advice to music performance majors at Minnesota State University Moorhead, page read January 1, 2027, no date shown"
+    },
+    {
+      "id": "f118",
+      "question": "q21",
+      "field": "careers.beforeFirstJob",
+      "fact": "Volunteer with local arts groups.",
+      "source": "moorhead-music-performance-career-map",
+      "passage": "Volunteer on or off-campus with different community organizations such as Blustem Center for the Arts, Straw Hat Players, the Fargo-Moorhead Opera, or the Fargo-Moorhead Symphony Orchestra.",
+      "exactText": true,
+      "covers": "Advice to music performance majors at Minnesota State University Moorhead, page read January 1, 2027, no date shown"
+    },
+    {
+      "id": "f119",
+      "question": "q21",
+      "field": "careers.beforeFirstJob",
+      "fact": "Look for paid chances to perform and teach.",
+      "source": "south-carolina-music-career-plan",
+      "passage": "Start looking for a summer internship or co-op in the fall, or consider study abroad or gig opportunities to perform and teach",
+      "exactText": true,
+      "covers": "Advice to music majors at the University of South Carolina, June 2026"
+    },
+    {
+      "id": "f120",
+      "question": "q21",
+      "field": "careers.beforeFirstJob",
+      "fact": "In the arts, auditions and a record of past work count more than degrees for getting work.",
+      "source": "nasm-students-and-parents",
+      "passage": "Most of the time, work is obtained and sustained through demonstration of capability. While this is true in all professions, the arts rely more on auditions, portfolio reviews, articles, and management track records than certificates, licenses, degrees, or other indicators.",
+      "exactText": true,
+      "covers": "Advice to students from the group that accredits music programs, United States, page read January 1, 2027, no date shown"
+    },
+    {
+      "id": "f121",
+      "question": "q21",
+      "field": "careers.beforeFirstJob",
+      "fact": "It may take many auditions to get hired.",
+      "source": "bls-musicians-and-singers",
+      "passage": "Auditioning for jobs can be a frustrating process because it may take many different auditions to get hired.",
+      "exactText": false,
+      "covers": "Musicians and singers, United States, page updated August 27, 2026"
+    },
+    {
+      "id": "f122",
+      "question": "q22",
+      "field": "careers.jobs.line",
+      "fact": "Usually only orchestras with bigger budgets can offer full-time jobs. Musicians in smaller ones may play for several orchestras.",
+      "source": "league-of-american-orchestras-2023-methodology",
+      "passage": "We recognize that smaller-to-medium budget orchestras employ fewer staff than larger budget orchestras, and the musicians they employ may work for multiple orchestras; only larger budget orchestras are typically able to provide full-time musician employment.",
+      "exactText": true,
+      "covers": "U.S. orchestras, 2023 report. It gives no count of full-time jobs"
+    },
+    {
+      "id": "f123",
+      "question": "q22",
+      "field": "careers.jobs.line",
+      "fact": "USC’s music school calls performing the hardest music career to break into.",
+      "source": "usc-thornton-career-planning",
+      "passage": "This is the most popular career path among aspiring musicians. It’s also the hardest to break into.",
+      "exactText": true,
+      "covers": "Career advice from the University of Southern California’s music school, 2017, updated March 2025. It’s advice, not a count of graduates"
+    },
+    {
+      "id": "f124",
+      "question": "q22",
+      "field": "careers.jobs.line",
+      "fact": "Many ways to add income go with performing, such as teaching lessons or writing music.",
+      "source": "usc-thornton-career-planning",
+      "passage": "Branching out to explore other ways to supplement a performance career might include teaching music lessons, performing in the community, getting involved in the music industry, composing and arranging music, or entrepreneurial work.",
+      "exactText": true,
+      "covers": "Career advice from the University of Southern California’s music school, 2017, updated March 2025. It’s advice, not a count of graduates"
+    },
+    {
+      "id": "f125",
+      "question": "q22",
+      "field": "careers.jobs.line",
+      "fact": "A bachelor’s in performance is one kind of training that classical and opera performers may choose.",
+      "source": "bls-musicians-and-singers",
+      "passage": "Musicians and singers of some genres, such as classical music and opera, may pursue training that leads to a bachelor’s degree in a field such as music theory or performance.",
+      "exactText": false,
+      "covers": "Musicians and singers, United States, page updated August 27, 2026"
+    },
+    {
+      "id": "f126",
+      "question": "q23",
+      "field": "careers.jobs.line",
+      "fact": "Many people perform in a group before they lead one.",
+      "source": "bls-music-directors-and-composers",
+      "passage": "Music directors and composers may work as musicians and singers in a group, a choir, or an orchestra before they take on a leadership role.",
+      "exactText": false,
+      "covers": "Music directors and composers, United States, page updated August 27, 2026"
+    },
+    {
+      "id": "f127",
+      "question": "q23",
+      "field": "careers.jobs.line",
+      "fact": "For some jobs, employers may prefer a master’s in theory, composition or conducting.",
+      "source": "bls-music-directors-and-composers",
+      "passage": "For some positions, employers may prefer to hire candidates who have a master’s degree in a field such as music theory, music composition, or conducting.",
+      "exactText": false,
+      "covers": "Music directors and composers, United States, page updated August 27, 2026"
+    },
+    {
+      "id": "f128",
+      "question": "q23",
+      "field": "careers.jobs.line",
+      "fact": "Music directors may lead church choirs, youth orchestras, and school or college groups.",
+      "source": "bls-music-directors-and-composers",
+      "passage": "Music directors may work with a variety of musical groups, including church choirs, youth orchestras, and high school or college bands, choirs, or orchestras.",
+      "exactText": false,
+      "covers": "Music directors and composers, United States, page updated August 27, 2026"
+    },
+    {
+      "id": "f129",
+      "question": "q24",
+      "field": "careers.jobs.line",
+      "fact": "Doctoral programs usually take several years.",
+      "source": "bls-postsecondary-teachers",
+      "passage": "Doctoral programs usually take several years to complete",
+      "exactText": false,
+      "covers": "College teachers of all subjects, United States, page updated August 27, 2026. It isn’t only about music"
+    },
+    {
+      "id": "f130",
+      "question": "q24",
+      "field": "careers.jobs.line",
+      "fact": "In a survey about college teaching in art, drama and music, a master’s was the most common answer for what a new hire needs. About a third said a doctorate.",
+      "source": "onet-art-drama-and-music-teacher-interests",
+      "passage": "How much education does a new hire need to perform a job in this occupation? Respondents said: / 51% / responded: / Master’s degree required / 32% / responded: / Doctoral degree required / 14% / responded: / Bachelor’s degree required",
+      "exactText": true,
+      "covers": "College teachers of art, drama and music together, United States, O*NET 2026. It’s about the job, not the major",
+      "figureLeftOut": "51% master’s, 32% doctorate, 14% bachelor’s"
+    },
+    {
+      "id": "f131",
+      "question": "q24",
+      "field": "careers.jobs.line",
+      "fact": "Part-time college teaching is common, and some people teach at several colleges.",
+      "source": "bls-postsecondary-teachers",
+      "passage": "Most postsecondary teachers work full time, although part-time work is common. / Postsecondary teachers who work part time may offer instruction at several colleges or universities.",
+      "exactText": false,
+      "covers": "College teachers of all subjects, United States, page updated August 27, 2026. It isn’t only about music"
+    },
+    {
+      "id": "f132",
+      "question": "q24",
+      "field": "careers.jobs.line",
+      "fact": "Full-time college teaching jobs are expected to be limited.",
+      "source": "bls-postsecondary-teachers",
+      "passage": "In all disciplines, there is expected to be a limited number of full-time nontenure and full-time tenure positions.",
+      "exactText": false,
+      "covers": "College teachers of all subjects, United States, page updated August 27, 2026. It isn’t only about music"
+    },
+    {
+      "id": "f133",
+      "question": "q25",
+      "field": "careers.jobs.line",
+      "fact": "Some performers give private lessons to children and adults.",
+      "source": "bls-musicians-and-singers",
+      "passage": "Some musicians and singers give private music lessons to children and adults.",
+      "exactText": false,
+      "covers": "Musicians and singers, United States, page updated August 27, 2026"
+    },
+    {
+      "id": "f134",
+      "question": "q25",
+      "field": "careers.jobs.line",
+      "fact": "Teaching music in a school usually takes a bachelor’s degree and a teaching license.",
+      "source": "bls-musicians-and-singers",
+      "passage": "Others with a background in music may teach music in elementary, middle, and high schools, which typically requires a bachelor’s degree and a teaching license.",
+      "exactText": false,
+      "covers": "Musicians and singers, United States, page updated August 27, 2026"
+    },
+    {
+      "id": "f135",
+      "question": "q25",
+      "field": "careers.jobs.line",
+      "fact": "Private teachers can earn a national certificate from the Music Teachers National Association.",
+      "source": "mtna-professional-certification",
+      "passage": "The MTNA Professional Certification program exists for teachers who teach music to students of any age level in private or group settings.",
+      "exactText": true,
+      "covers": "Private and group music teachers, United States, page read January 1, 2027, no date shown"
+    },
+    {
+      "id": "f136",
+      "question": "q25",
+      "field": "careers.jobs.line",
+      "fact": "O*NET lists no nationwide license for the group of jobs that includes private music teachers.",
+      "source": "onet-self-enrichment-teacher-licenses",
+      "passage": "No licenses were found nationwide.",
+      "exactText": true,
+      "covers": "Nationwide licenses only, for teachers of all kinds of hobby and personal classes, not just music. State licenses weren’t checked"
+    },
+    {
+      "id": "f137",
+      "question": "q26",
+      "field": "careers.whatAiChanges",
+      "fact": "The U.S. Copyright Office reports worries that AI in recordings could replace some musicians’ work.",
+      "source": "copyright-office-ai-digital-replicas",
+      "passage": "Within the music industry, concerns have been raised that the use of AI in sound recordings could lead to the “loss of authenticity and creativity” and displacement of human labor.",
+      "exactText": true,
+      "covers": "U.S. music and other creative work, July 2024. It reports concerns that people raised, not a count of lost jobs"
+    },
+    {
+      "id": "f138",
+      "question": "q26",
+      "field": "careers.whatAiChanges",
+      "fact": "The Copyright Office says AI makes so much content, so fast, that it could crowd human work in the market.",
+      "source": "copyright-office-ai-training",
+      "passage": "The speed and scale at which AI systems generate content pose a serious risk of diluting markets for works of the same kind as in their training data.",
+      "exactText": true,
+      "covers": "All kinds of creative work in the United States, pre-publication version, May 2025. The sentence isn’t only about music"
+    },
+    {
+      "id": "f139",
+      "question": "q26",
+      "field": "careers.whatAiChanges",
+      "fact": "Work made entirely by AI can’t be copyrighted in the United States.",
+      "source": "copyright-office-ai-copyrightability",
+      "passage": "Copyright does not extend to purely AI-generated material, or material where there is insufficient human control over the expressive elements.",
+      "exactText": true,
+      "covers": "U.S. copyright law, all kinds of creative work, January 2025"
+    },
+    {
+      "id": "f140",
+      "question": "q26",
+      "field": "careers.whatAiChanges",
+      "fact": "Composers already use computers to try out ideas and write music down.",
+      "source": "onet-music-director-interests",
+      "passage": "Experiment with different sounds, and types and pieces of music, using synthesizers and computers as necessary to test and evaluate ideas. / Transcribe ideas for musical compositions into musical notation, using instruments, pen and paper, or computers.",
+      "exactText": true,
+      "covers": "Music directors and composers, United States, O*NET 2026. It’s about the job, not the major"
+    },
+    {
+      "id": "f141",
+      "question": "q26",
+      "field": "careers.whatAiChanges",
+      "fact": "Playing for a live audience is the most important task O*NET lists for musicians.",
+      "source": "onet-musician-interests",
+      "passage": "97 | Core | Perform before live audiences in concerts, recitals, educational presentations, and other social gatherings.",
+      "exactText": true,
+      "covers": "Musicians and singers, United States, O*NET 2026. It’s about the job, not the major",
+      "figureLeftOut": "97 of 100 for importance"
+    },
+    {
+      "id": "f142",
+      "question": "q26",
+      "field": "careers.whatAiChanges",
+      "fact": "Interest in live music is expected to keep up demand for performers.",
+      "source": "bls-musicians-and-singers",
+      "passage": "Interest in live music is expected to support demand across the performing arts.",
+      "exactText": false,
+      "covers": "Musicians and singers, United States, page updated August 27, 2026"
+    },
+    {
+      "id": "f143",
+      "question": "q26",
+      "field": "careers.whatAiChanges",
+      "fact": "BLS expects fewer people at classical concerts and in church activities, which may slow job growth.",
+      "source": "bls-musicians-and-singers",
+      "passage": "However, the expected decline in public attendance of classical music performances and reduced participation in church activities may slow overall employment growth for musicians and singers.",
+      "exactText": false,
+      "covers": "Musicians and singers, United States, page updated August 27, 2026"
+    },
+    {
+      "id": "f144",
+      "question": "q26",
+      "field": "careers.whatAiChanges",
+      "fact": "College teachers show techniques and lead groups’ rehearsals.",
+      "source": "onet-art-drama-and-music-teacher-interests",
+      "passage": "Explain and demonstrate artistic techniques. / Organize performance groups and direct their rehearsals.",
+      "exactText": true,
+      "covers": "College teachers of art, drama and music together, United States, O*NET 2026. The page doesn’t mention AI, and doesn’t say the work is in person"
+    },
+    {
+      "id": "f145",
+      "question": "q27",
+      "field": "getReady.tips",
+      "fact": "musictheory.net has free music theory lessons and exercises, with no ads.",
+      "source": "musictheory-net-faq",
+      "passage": "Yes, all content on the site is available free of charge and without ads.",
+      "exactText": true,
+      "covers": "musictheory.net, page read January 1, 2027, no date shown"
+    },
+    {
+      "id": "f146",
+      "question": "q27",
+      "field": "getReady.tips",
+      "fact": "Open Music Theory is a free online textbook.",
+      "source": "open-music-theory-introduction",
+      "passage": "Unlike textbooks from big name publishers which cost hundreds of dollars, OMT is completely free to use.",
+      "exactText": true,
+      "covers": "Open Music Theory, a free online textbook, page read January 1, 2027"
+    },
+    {
+      "id": "f147",
+      "question": "q27",
+      "field": "getReady.tips",
+      "fact": "Bowling Green lists musictheory.net as one way to get ready for its theory test.",
+      "source": "bowling-green-music-placement",
+      "passage": "Materials listed below are suggestions to help assist you with preparation for the exam. / MusicTheory.Net by Ricci Adams (www.musictheory.net)",
+      "exactText": true,
+      "covers": "Bowling Green State University only, page read January 1, 2027, no date shown. Other colleges may differ"
+    },
+    {
+      "id": "f148",
+      "question": "q27",
+      "field": "getReady.tips",
+      "fact": "You don’t need a professional studio for audition recordings at Northwestern. The sound has to be excellent.",
+      "source": "northwestern-music-auditions",
+      "passage": "It is not necessary to produce prescreening recordings and final audition recordings in a professional studio.",
+      "exactText": true,
+      "covers": "Northwestern University only, page read January 1, 2027, no date shown. Other colleges may differ"
+    },
+    {
+      "id": "f149",
+      "question": "q27",
+      "field": "getReady.tips",
+      "fact": "Florida State provides a pianist at no cost for voice auditions on campus.",
+      "source": "florida-state-music-admissions",
+      "passage": "An accompanist is provided, free of charge, for all voice and music theatre auditions on campus.",
+      "exactText": true,
+      "covers": "Florida State University only, page read January 1, 2027, updated July 10, 2026. Other colleges may differ"
+    },
+    {
+      "id": "f150",
+      "question": "q27",
+      "field": "getReady.tips",
+      "fact": "Pepperdine offers some free half-hour trial lessons, decided one student at a time.",
+      "source": "pepperdine-music-audition-tips",
+      "passage": "If possible, schedule a trial lesson far in advance. On a case-by-case basis, Pepperdine offers free, half-hour trial lessons for you and our professors.",
+      "exactText": true,
+      "covers": "Advice from Pepperdine University, page read January 1, 2027, no date shown. Other colleges may differ"
+    },
+    {
+      "id": "f151",
+      "question": "q27",
+      "field": "getReady.tips",
+      "fact": "In the Boston area, students who get into Berklee’s City Music academies attend at no cost.",
+      "source": "berklee-city-music-boston-faqs",
+      "passage": "Students accepted to the City Music Preparatory Academy and High School Academy attend the program at no cost.",
+      "exactText": true,
+      "covers": "Students in grades 4 to 12 in the Boston area only, who audition and have a year of experience and an instrument. Page read January 1, 2027, no date shown"
+    },
+    {
+      "id": "f152",
+      "question": "q28",
+      "field": "getReady.tips",
+      "fact": "Nashville’s public library lends guitars, keyboards, ukuleles and other instruments for free, to cardholders 18 and older.",
+      "source": "nashville-library-of-things",
+      "passage": "The Library of Things features an array of useful items—including activities and games, health and fitness equipment, tools and electronics, food and party items, crafts and hobbies, and musical instruments—that you can borrow for free for up to 3 weeks. / Borrow guitars, keyboards, ukuleles, and other instruments. / Patrons must be at least 18 years of age and have a valid NPL library card in good standing (library card is not blocked due to unpaid fees).",
+      "exactText": true,
+      "covers": "Nashville, Tennessee, only, page read January 1, 2027, no date shown. Borrowers have to be 18 or older with a library card. Not for a high school tip, because most high school students are under 18",
+      "figureLeftOut": "Up to 3 weeks"
+    },
+    {
+      "id": "f153",
+      "question": "q28",
+      "field": "getReady.tips",
+      "fact": "Brooklyn’s public library lends instruments to cardholders 18 and older.",
+      "source": "brooklyn-library-instrument-lending",
+      "passage": "You may now borrow select instruments from the library for three weeks. / Any adult patron (18+) with a current BPL library card account and less than $15 in billed charges can check out an instrument.",
+      "exactText": true,
+      "covers": "Brooklyn, New York, only, page read January 1, 2027, no date shown. Borrowers have to be 18 or older with a library card. Not for a high school tip, because most high school students are under 18",
+      "figureLeftOut": "Three weeks"
+    },
+    {
+      "id": "f158",
+      "question": "q28",
+      "field": "getReady.tips",
+      "fact": "Vermont Folklife lends instruments, mostly stringed ones, to people 25 and younger at no cost.",
+      "source": "vermont-folklife-instrument-loans",
+      "passage": "Vermont Folklife has a variety of acoustic, mostly stringed, instruments available for loan, at no cost, for youth (those 25 and under).",
+      "exactText": true,
+      "covers": "Vermont Folklife, a nonprofit in Vermont, only. Mostly stringed instruments. The page doesn’t say whether borrowers have to live in Vermont. Whoever signs agrees to pay if the instrument is damaged, lost or not returned. Page read January 1, 2027, no date shown",
+      "figureLeftOut": "25 and under"
+    },
+    {
+      "id": "f159",
+      "question": "q28",
+      "field": "getReady.tips",
+      "fact": "At Vermont Folklife, a parent or main caregiver signs the loan agreement for a younger student. A loan can last up to a year, and can be renewed.",
+      "source": "vermont-folklife-instrument-loans",
+      "passage": "Users sign an agreement with Vermont Folklife (if 18 years or younger, the parent or primary caregiver of the user signs). The instrument can be kept for up to one year at no cost. After 1 year, the instrument is returned to Vermont Folklife or the agreement is renewed for an additional year. If the instrument is damaged or destroyed, lost or stolen, or otherwise not returned, the signer agrees to pay repair and/or replacement costs.",
+      "exactText": true,
+      "covers": "Vermont Folklife, a nonprofit in Vermont, only. Mostly stringed instruments. The page doesn’t say whether borrowers have to live in Vermont. Whoever signs agrees to pay if the instrument is damaged, lost or not returned. Page read January 1, 2027, no date shown",
+      "figureLeftOut": "18 or younger for the parent’s signature. Up to one year for a loan"
+    },
+    {
+      "id": "f160",
+      "question": "q28",
+      "field": "getReady.tips",
+      "fact": "In and near Lafayette, Indiana, the ARTreach program lends instruments at no cost to students in band or orchestra class who qualify for free or reduced lunch. There’s no age limit.",
+      "source": "arts-federation-artreach-instrument-lending",
+      "passage": "Students can register for and continue to participate in the ARTreach program so long as they meet these criteria: / 1. Enrolled in a band and/or orchestra class at a participating school / 2. Qualifies for the free and reduced lunch/textbook program / Most students join the program when they begin band or orchestra in 6th grade, but there is no age restriction so long as the above criteria are met. / There is no cost to rent an instrument from the ARTreach program!",
+      "exactText": true,
+      "covers": "Students in band or orchestra classes at the schools the page lists, in and near Lafayette, Indiana, who qualify for free or reduced lunch. Students and their families pay for supplies such as reeds, and for repairs beyond normal wear. Page read January 1, 2027. Its code says it was last changed January 15, 2026"
+    },
+    {
+      "id": "f161",
+      "question": "q28",
+      "field": "getReady.tips",
+      "fact": "ARTreach tells families to ask the student’s music teacher how to request an instrument.",
+      "source": "arts-federation-artreach-instrument-lending",
+      "passage": "Contact your student's music teacher for more information on requesting an instrument, which will be delivered directly to the school upon completion of the registration form.",
+      "exactText": true,
+      "covers": "Students in band or orchestra classes at the schools the page lists, in and near Lafayette, Indiana, who qualify for free or reduced lunch. Students and their families pay for supplies such as reeds, and for repairs beyond normal wear. Page read January 1, 2027. Its code says it was last changed January 15, 2026"
+    },
+    {
+      "id": "f154",
+      "question": "q28",
+      "field": "getReady.tips",
+      "fact": "At Santa Rosa Junior College, anyone in a music course can use the practice rooms.",
+      "source": "santa-rosa-junior-college-music-resources",
+      "passage": "Any student enrolled in a Music course may use the practice rooms in Forsyth Hall. Most rooms contain pianos and are accessible whenever the building is open.",
+      "exactText": true,
+      "covers": "Santa Rosa Junior College only, a community college in California, page read January 1, 2027. A key needs a deposit that’s paid back",
+      "figureLeftOut": "A $20 key deposit"
+    },
+    {
+      "id": "f155",
+      "question": "q28",
+      "field": "getReady.tips",
+      "fact": "The same college lends some band and orchestra instruments to students in its ensembles.",
+      "source": "santa-rosa-junior-college-music-resources",
+      "passage": "The Music Department has some band and orchestra instruments available for loan to students enrolled in an approved SRJC performance ensemble.",
+      "exactText": true,
+      "covers": "Santa Rosa Junior College only, a community college in California, page read January 1, 2027, no date shown"
+    },
+    {
+      "id": "f156",
+      "question": "q29",
+      "field": "getReady.tips",
+      "fact": "A community band is one way to keep playing. The Association of Concert Bands has a directory you can search by city, state or distance.",
+      "source": "concert-bands-find-a-band",
+      "passage": "The directory is searchable by Band Name, City, State, or you can enter your location and it will sort the bands by distance. / The purpose of the directory is to provide a little more information than just a website for musicians looking to find bands to play with or to easily compare multiple bands in the same area to find the band that is right for them.",
+      "exactText": true,
+      "covers": "Bands that belong to the Association of Concert Bands and chose to be listed. Bands only, not choirs or orchestras"
+    },
+    {
+      "id": "f157",
+      "question": "q29",
+      "field": "getReady.tips",
+      "fact": "USC encourages future performance transfers to keep up lessons and ensembles, even if the credit may not count.",
+      "source": "usc-thornton-transfer",
+      "passage": "Ensemble participation and individual instruction (or applied lessons) are encouraged for all performance majors. While these courses may not directly transfer for credit in their programs at USC, it is important for students to continue investing in their musical development in these ways.",
+      "exactText": true,
+      "covers": "University of Southern California (a private college in Los Angeles) only, page read January 1, 2027, updated September 4, 2026. Other colleges may differ"
+    }
+  ],
+  "gaps": [
+    {
+      "question": "q20",
+      "field": "getReady.pathway.highSchool",
+      "required": true,
+      "tried": [
+        "National Association of Schools of Music, advice for students",
+        "Ohio State and Pepperdine audition tips",
+        "Eastman’s checklist for high school juniors",
+        "Florida State, Carnegie Mellon and West Florida admission pages"
+      ],
+      "needs": "No source found sets out every grade. Spring of grade 11 and fall of grade 12 have sourced steps. For grades 9 and 10, use the high school advice in q17 and don’t say a source ties a step to those grades."
+    },
+    {
+      "question": "q25",
+      "field": "careers.jobs.line",
+      "required": false,
+      "tried": [
+        "BLS, musicians and singers",
+        "Music Teachers National Association, certification",
+        "O*NET, license search"
+      ],
+      "needs": "A source that says what a performance graduate in particular needs to teach private lessons. The facts cover a national certificate that exists and no nationwide license found. State licenses weren’t checked, so don’t write “no license needed”."
+    },
+    {
+      "question": "q26",
+      "field": "careers.whatAiChanges",
+      "required": true,
+      "tried": [
+        "BLS pages for all three jobs (none mentions AI)",
+        "National Association for Music Education’s AI principles (site refused the download)",
+        "U.S. Copyright Office reports, Parts 1 to 3"
+      ],
+      "needs": "No source says how AI will change the number of jobs for musicians. The Copyright Office reports concerns and risks. Write them as concerns."
+    },
+    {
+      "question": "q29",
+      "field": "getReady.tips",
+      "required": true,
+      "tried": [
+        "Association of Concert Bands",
+        "American Choral Directors Association and Barbershop Harmony Society (pages not found)",
+        "Community college catalogs"
+      ],
+      "needs": "A source for taking lessons or joining an ensemble at another college, and a directory of community choirs or orchestras. Only the band directory was found, so it doesn’t help singers, pianists or most string players."
+    },
+    {
+      "question": "q22",
+      "field": "careers.jobs.line",
+      "required": false,
+      "tried": [
+        "League of American Orchestras",
+        "Strategic National Arts Alumni Project",
+        "National Endowment for the Arts, June 2026"
+      ],
+      "needs": "A count of full-time orchestra jobs, or of performance graduates who hold several jobs. Nothing usable was found, so the facts say it without a number."
+    }
+  ],
+  "flags": [
+    "AI answer: “probablyNot”. The guide’s text on what AI changes has to match it: “Probably not. AI will change some of the work, but these jobs are expected to hold steady or grow.”",
+    "The text for all three jobs is still waiting for Richard’s sign-off, so the check script says it “isn’t approved yet”. That doesn’t stop the draft.",
+    "Hard facts the guide should say plainly: many musicians find only part-time or on-and-off work, a degree isn’t required to perform, practice takes many hours, few orchestras offer full-time jobs, it can take many auditions to get hired, and most music majors’ main job isn’t in the arts.",
+    "For Richard: these sources aren’t on the official source list: National Endowment for the Arts, U.S. Copyright Office, League of American Orchestras, Music Teachers National Association, Association of Concert Bands, musictheory.net, Open Music Theory, Nashville and Brooklyn public libraries, Vermont Folklife, The Arts Federation, Berklee City Music, and the colleges’ own pages.",
+    "Most facts on courses, practice, auditions and transfer come from one college each. Name the college or say it varies. Don’t write “most programs” from them.",
+    "For Richard: O*NET’s ratings are for jobs, not the major. Artistic is highest for musicians and for music directors. Enterprising is second for directors and tied with Social for musicians. College teachers rate Social highest. The major’s approved types are Artistic, then Enterprising. The guide’s six scores are a judgment from these.",
+    "The National Endowment for the Arts figures cover all music majors, not performance alone, and only each person’s main job. A music teacher who performs on weekends counts as a teacher.",
+    "Sources differ on college teaching. BLS says a doctorate is typical and a master’s may be enough at some community colleges. In O*NET’s survey, a master’s was the most common answer. That survey mixes art, drama and music.",
+    "BLS publishes only hourly pay for musicians and singers, so the page shows pay by the hour.",
+    "The two Eastman pages are from 2013. The day in the life is the closest match found, but that student had two majors, performance and music education. The Cedarville page is from 2025, but that day had one class that wasn’t music, and chapel. Both pages name the student. The guide shouldn’t.",
+    "Borrowing an instrument: for the high school tip, use f158 to f161 in place of the two libraries (f152, f153), which lend only to people 18 and older. Both new programs are local, so name them as examples and tell students to ask for one near them. Vermont Folklife needs a parent or caregiver to sign, and has mostly stringed instruments. ARTreach is only for students in band or orchestra class who qualify for free or reduced lunch.",
+    "The Copyright Office’s Part 3 is a pre-publication version, and its sentence is about all creative work, not only music.",
+    "bls.gov refused the download (error 403). Its passages were read with the page-reading tool and are marked as not exact text. The checker should compare them word for word.",
+    "These sites also refused a download, and nothing from them is used: National Association for Music Education, Carnegie Hall, Juilliard, Oklahoma State, Dartmouth, University of Michigan’s news site and Vanderbilt. The catalogs of Kansas, Florida Gulf Coast and Valencia sent back empty pages.",
+    "Photo: not downloaded. A second choice is “Orchestra performing in grand concert hall” by Manuel Nägeli, https://unsplash.com/photos/music-group-performing-on-stage-with-empty-audience-seats-NsgsQjHA1mM. It shows a whole orchestra, but the people are very small.",
+    "Quotes: Leonard Bernstein is also suggested for Music Education, with other words. Richard may not want the same person twice.",
+    "Videos: neither was watched. The Berkeley one lists only automatic captions. Someone has to watch them before they’re used.",
+    "Also tried for instrument loans, and not used: the Free Library of Philadelphia and the Sweetwater school district in California refused both the download and the page-reading tool (error 403). Cypress Creek FACE in Texas refused the download. The search results said these lend to students under 18, but the pages couldn’t be opened to confirm it."
+  ],
+  "changed": [
+    "f152",
+    "f153",
+    "f158",
+    "f159",
+    "f160",
+    "f161"
+  ]
+}

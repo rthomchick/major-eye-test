@@ -1,0 +1,752 @@
+{
+  "status": "ready-for-review",
+  "lastChecked": "2027-01-01",
+  "reviewerNotes": [
+    {
+      "about": "whatItsLike.overview",
+      "note": "Not solved after the recheck: the last sentence says far more music graduates work “outside the arts”, but that isn’t what the report counted. The checker found that it puts people whose main job is teaching, arts subjects included, with education jobs and not with artists. So music teachers are in the larger group. The figures are right (f37). The checker suggests “By main job, far more music graduates teach or work in other fields than work as artists.”"
+    },
+    {
+      "about": "getReady.whatToDo.communityCollege",
+      "note": "Not solved after the recheck: the advice to keep up lessons and music groups no longer warns that they may not count toward the degree. USC says they “may not directly transfer for credit” (f157). The University of Washington says they “don’t typically transfer” (f87). A student could pay for classes that don’t count. The checker suggests “Keep up lessons and music groups. At some colleges they may not count, and the degree can still take years.”"
+    },
+    {
+      "about": "getReady.tips",
+      "note": "Not solved after the recheck: the recording tip says the sound has to be excellent. The checker read that on Northwestern’s page, but the saved passage (f148) stops one sentence too early to prove it. The next sentence needs adding to the evidence and the guide: “The most important aspect is that the sound quality of your recording is excellent, so find a good microphone and play your recording for multiple people before you submit it.”"
+    },
+    {
+      "about": "sources",
+      "note": "The bls.gov passages came from a page-reading tool, because the site refused a plain download. The checker got the same words, but through the same kind of tool. Compare them with the pages before signing: f29, f31, f33, f34, f35, f44, f45, f121, f125, f126, f127, f129, f131 and f133."
+    },
+    {
+      "about": "sources",
+      "note": "These sources aren’t on the official source list: National Endowment for the Arts, U.S. Copyright Office, League of American Orchestras, Association of Concert Bands, musictheory.net, Open Music Theory, Vermont Folklife and the colleges’ own pages."
+    },
+    {
+      "about": "whatItsLike.dayInTheLife",
+      "note": "Facts behind each stop. 9 am: f65 and f68. 10 am: f65. 1:30 pm: f65 and f10 (main instrument). 3:45 pm: f65 and f6. 5:30 pm: f65. Every time is from f65, one Wednesday in November 2013. That student had two majors, violin performance and music education. The 12 pm lunch and 12:30 pm humanities class are left out to stay within five stops."
+    },
+    {
+      "about": "getReady.pathway.highSchool",
+      "note": "No source sets out steps for every grade. The steps for 9th and 10th grade use general advice for high school students (f91, f93, f94), which no source ties to those grades. 11th grade uses f76, f110 and f111. 12th grade uses f112 to f115. First year of college uses f9, f10, f68 and f71."
+    },
+    {
+      "about": "getReady.pathway.communityCollege",
+      "note": "Facts behind these steps: f97, f99, f100, f102 and f103 at community college; f86, f87, f104 and f105 before transfer; f89, f102 and f107 after transfer. Most come from one college each, so they’re written as things to do or ask, not as rules."
+    },
+    {
+      "about": "getReady.whatToDo.communityCollege and getReady.pathway.communityCollege.beforeTransfer",
+      "note": "The University of Washington says most of its music programs take at least 3, but more typically 4, years after transfer, even with an associate degree (f87). The guide says “years” without the figure, because there’s no marked spot for it. A pathway step has room for only 50 characters and no source, so the fact is in the advice at the top of the community college route. The step tells students to ask how many more years it will take."
+    },
+    {
+      "about": "whatItsLike.overview",
+      "note": "These figures were left out because there’s no marked spot for them. The degree is normally 25–35% performing, 25–35% other music courses and 25–35% general studies (f5). By main job in 2024, 23% of workers who majored in music were in education and library jobs, 14% were artists and 3% were in other cultural jobs (f37). That covers all music majors with a bachelor’s or higher, not performance alone. Someone who teaches and performs on weekends counts as a teacher. The guide says “far more” because the style guide allows “most” for a figure only when it’s filled in from data."
+    },
+    {
+      "about": "tagline and whatItsLike.overview",
+      "note": "The standards behind the tagline and the first two sentences of the overview are for accredited music programs (f1, f2, f5). Other colleges may set up the degree differently. The overview says so. The tagline has no room to."
+    },
+    {
+      "about": "whatItsLike.inCollege.tags",
+      "note": "“Hours of practice” rests on two colleges. Western Connecticut expects at least 9 hours a week (f3), and North Greenville recommends 18 (f16). Colleges differ, so the tag gives no number."
+    },
+    {
+      "about": "whatItsLike.firstYearCourses",
+      "note": "These courses come from plans at two colleges, Florida State and Alaska Anchorage, plus the accreditation standards for ensembles. The page already says that they’re typical and may differ. Singers may also take diction, which is how to sing words clearly in other languages (f14, Florida State). It was left out because it’s one college’s plan for voice only."
+    },
+    {
+      "about": "whoItFits.interestScores",
+      "note": "Social and Enterprising both score 3. O*NET ties them for musicians and singers (40 each). Enterprising is higher for music directors and composers (64 and 34), and Social is higher for college teachers (100 and 19). The major’s approved types are Artistic, then Enterprising, so Social can’t score above Enterprising."
+    },
+    {
+      "about": "whoItFits.thinkTwice",
+      "note": "The line about keeping your place in the major rests on Wisconsin (f9), Florida State (f10) and the accrediting group, which says some programs test students later to decide who may continue (f71). At Florida State, a wind, brass or percussion student who doesn’t move up a level within 3 semesters has to leave the music school."
+    },
+    {
+      "about": "careers.whatAiChanges",
+      "note": "No source says how AI will change the number of these jobs, or which parts will stay hands-on. The Copyright Office reports concerns that people raised, so the guide calls it a worry. O*NET lists live performing as a core task but doesn’t mention AI, so the guide says only that it’s a core part of the job. The line about interest in live music (f142) was cut, because there wasn’t room for the other half of what BLS says (f143)."
+    },
+    {
+      "about": "careers.jobs",
+      "note": "BLS expects interest in live music to support demand across the performing arts (f142). It also expects fewer people at classical concerts and in church activities, which may slow job growth for musicians and singers (f143). Neither is in the guide, because both don’t fit and one alone would mislead. The page shows the job’s growth figure."
+    },
+    {
+      "about": "getReady.collegesLookFor.transfer",
+      "note": "UC Santa Barbara’s page says one year of each subject (f102). The guide leaves the length out. USC also gives transfer students placement exams, and says they often have to repeat theory or ear training (f88). That’s placement and not admission, so it isn’t in this list."
+    },
+    {
+      "about": "getReady.collegesLookFor.everyone",
+      "note": "The line on grades comes from a survey of NACAC member colleges about first-year applicants for fall 2023 (f84). It’s about getting into the college, not the music program."
+    },
+    {
+      "about": "getReady.tips",
+      "note": "The instrument tip names Vermont Folklife, which lends at no cost to people 25 and under, for up to a year at a time (f158, f159). For anyone 18 or younger, a parent or main caregiver signs, and agrees to pay if the instrument is damaged, lost or not returned. The page doesn’t say whether borrowers have to live in Vermont. ARTreach, near Lafayette, Indiana, also lends at no cost (f160, f161). It was left out for space, because it’s only for students in band or orchestra class at certain schools who qualify for free or reduced lunch."
+    },
+    {
+      "about": "getReady.whatToDo.communityCollege",
+      "note": "Colleges differ on which music credits they accept. USC encourages lessons and music groups even though they may not count there (f157). It doesn’t count lessons or music theory from another college in place of its own courses (f99). The University of Washington may accept up to two years of lessons and ensembles, after an audition (f98). General courses almost always transfer there. At Bowling Green, theory and ear training usually don’t count, except a full series from an Ohio college covered by the state’s rules (f100). At Appalachian State, a finished Associate in Fine Arts in Music from a North Carolina community college brings credit for music courses (f101)."
+    },
+    {
+      "about": "getReady.tips",
+      "note": "The band directory doesn’t help singers, pianists or most string players. No directory of community choirs or orchestras was found. The tip is marked for community college only, because the source doesn’t say what ages these bands accept."
+    },
+    {
+      "about": "getReady.whereToCheck",
+      "note": "“Some” rests on two colleges. Carnegie Mellon music applicants send two applications (f74), and Wisconsin students have to be admitted by both the university and the music school (f73). This line shows on both routes. It used to say that some colleges want recordings first (f72, f74, f75). That’s now part of “audition rules”, and the 12th grade step still covers recordings."
+    }
+  ],
+  "tagline": {
+    "text": "Get music ready at a very high level, then perform it alone and in groups.",
+    "proof": [
+      {
+        "source": "nasm-handbook-2025-26",
+        "passage": "Comprehensive capabilities in the major performing medium including the ability to work independently to prepare performances at the highest possible level; knowledge of applicable solo and ensemble literature; and orientation to and experience with the fundamentals of pedagogy."
+      },
+      {
+        "source": "nasm-handbook-2025-26",
+        "passage": "Solo and ensemble performance in a variety of formal and informal settings. A senior recital is essential, and a junior recital is recommended."
+      }
+    ]
+  },
+  "whatItsLike": {
+    "overview": {
+      "text": "At music programs that meet national standards, this degree is normally split about evenly: performing, other music courses and general courses.[a] Their last year includes a recital, a concert you give.[b] Performers usually don’t need a degree to start,[c] and many find only part-time or on-and-off work.[d] By main job, far more music graduates work outside the arts than in them.[e]",
+      "proof": {
+        "a": {
+          "source": "nasm-handbook-2025-26",
+          "passage": "Curricula to accomplish this purpose that meet the standards just indicated normally adhere to the following structural guidelines: study in the major area of performance, including ensemble participation, pedagogy courses, independent study, and recitals, should comprise 25–35% of the total program; supportive courses in music, 25–35%; general studies, 25–35%."
+        },
+        "b": {
+          "source": "nasm-handbook-2025-26",
+          "passage": "Solo and ensemble performance in a variety of formal and informal settings. A senior recital is essential, and a junior recital is recommended."
+        },
+        "c": {
+          "source": "bls-musicians-and-singers",
+          "passage": "Musicians and singers typically do not need formal postsecondary education to enter the occupation."
+        },
+        "d": {
+          "source": "bls-musicians-and-singers",
+          "passage": "Many musicians and singers find only part-time or intermittent work and may have long periods of unemployment between jobs."
+        },
+        "e": {
+          "source": "nea-what-artists-study-2026",
+          "passage": "Among those who majored in music, 14 percent worked as artists and 3 percent worked in non-artist cultural occupations, while 23 percent worked in educational instruction and library occupations and 12 percent in management."
+        }
+      }
+    },
+    "firstYearCourses": {
+      "courses": [
+        "Private lessons",
+        "Music Theory I",
+        "Ear training",
+        "Class piano",
+        "Ensemble (a music group)"
+      ],
+      "proof": [
+        {
+          "source": "florida-state-music-performance-winds-plan",
+          "passage": "Applied music lessons (private lessons) with a professor or graduate student on the student’s primary instrument must be taken every fall and spring until degree requirements are satisfied. / A student may stay in one applied level for no more than 3 semesters. If after 3 semesters of study a student does not progress to the next level, the student must change to a major outside the College of Music."
+        },
+        {
+          "source": "florida-state-music-performance-winds-plan",
+          "passage": "MUT 1111 Music Theory I / MUT 1241L Sight Singing & Ear Training I / MUT 1112 Music Theory II / MUT 1242L Sight Singing & Ear Training II / MUH 2512 Music in World Cultures"
+        },
+        {
+          "source": "florida-state-music-performance-winds-plan",
+          "passage": "Students must complete MVK 2122 (Class Piano IIB) or exempt the requirement through testing. Please see the following sequence for Class Piano: / MVK 1111 (fall) ➜ MVK 1112 (spring) ➜ MVK 2121 (fall) ➜ MVK 2122 (spring)"
+        },
+        {
+          "source": "alaska-anchorage-piano-performance-plan",
+          "passage": "Year 1: / FALL / MUS A131 – Music Theory I (3 cr) / MUS A133 – Aural Skills I (2 cr) / MUS A156† – Functional Piano (1 cr) / MUS A161P – Private Lessons Piano (2 cr) / MUS A302B – Chamber Music & Accompanying (2 cr) / MUS A467 – Piano Master Class (1 cr) / GER/WRTG A111 – Writing (3 cr)"
+        },
+        {
+          "source": "nasm-handbook-2025-26",
+          "passage": "Growth in artistry, technical skills, collaborative competence and knowledge of repertory through regular ensemble experiences. Ensembles should be varied both in size and nature. / Normally, performance study and ensemble experience continue throughout the baccalaureate program."
+        }
+      ]
+    },
+    "inCollege": {
+      "tags": [
+        "Private lessons",
+        "Hours of practice",
+        "Group rehearsals",
+        "Music theory",
+        "Final-year recital"
+      ],
+      "proof": [
+        {
+          "source": "florida-state-music-performance-winds-plan",
+          "passage": "Applied music lessons (private lessons) with a professor or graduate student on the student’s primary instrument must be taken every fall and spring until degree requirements are satisfied. / A student may stay in one applied level for no more than 3 semesters. If after 3 semesters of study a student does not progress to the next level, the student must change to a major outside the College of Music."
+        },
+        {
+          "source": "alaska-anchorage-piano-performance-plan",
+          "passage": "Year 1: / FALL / MUS A131 – Music Theory I (3 cr) / MUS A133 – Aural Skills I (2 cr) / MUS A156† – Functional Piano (1 cr) / MUS A161P – Private Lessons Piano (2 cr) / MUS A302B – Chamber Music & Accompanying (2 cr) / MUS A467 – Piano Master Class (1 cr) / GER/WRTG A111 – Writing (3 cr)"
+        },
+        {
+          "source": "western-connecticut-applied-lessons",
+          "passage": "Students enrolled in the Bachelor of Arts in Music degree program receive weekly half-hour lessons per semester, plus an additional 6 hours of classroom instruction as a part of MUS 113 Convocation, Concert and Recital Repertoire. Students are expected to spend a minimum of three (3) additional hours of practice time per week in preparation for their applied lesson. / Bachelor of Science in Music Education (MUS 180, 390) 2 SH Credit: Students enrolled in these degree programs receive weekly one-hour lessons per semester, plus an additional 6 hours of classroom instruction as a part of MUS 113 Convocation, Concert and Recital Repertoire. Students are expected to spend a minimum of six (6) additional hours of practice time per week in preparation for their applied lesson. / Bachelor of Music in Performance (MUS 186, 392) 3 SH Credit: Students enrolled in this program receive weekly one-hour lessons per semester, plus an additional 6 hours of classroom instruction as a part of MUS 113 Convocation, Concert and Recital Repertoire. Students are expected to spend a minimum of nine (9) additional hours of practice time per week in preparation for their applied lesson."
+        },
+        {
+          "source": "north-greenville-music-practice",
+          "passage": "These are the recommended practice times in the applied area: / Performance majors practice 18 hours per week. / Principal majors practice 12 hours per week. / Minors and electives practice 6 hours per week. / Individual teachers may establish practice requirements."
+        },
+        {
+          "source": "nasm-handbook-2025-26",
+          "passage": "Growth in artistry, technical skills, collaborative competence and knowledge of repertory through regular ensemble experiences. Ensembles should be varied both in size and nature. / Normally, performance study and ensemble experience continue throughout the baccalaureate program."
+        },
+        {
+          "source": "cedarville-violin-performance-day",
+          "passage": "At 2 p.m., I had a rehearsal for the octet I’m in this semester. / I had a short break after octet rehearsal before orchestra rehearsal began at 3:15. / I ended my day with a little more practice before heading back to my dorm early since I have an early start on Wednesdays."
+        },
+        {
+          "source": "wisconsin-music-performance-degree",
+          "passage": "The Music faculty have designed the curricula to include extensive coursework (90 credits) in performance study, chamber and larger ensembles, music theory, music history, repertoire, and pedagogy."
+        },
+        {
+          "source": "florida-state-music-performance-winds-plan",
+          "passage": "MUT 1111 Music Theory I / MUT 1241L Sight Singing & Ear Training I / MUT 1112 Music Theory II / MUT 1242L Sight Singing & Ear Training II / MUH 2512 Music in World Cultures"
+        },
+        {
+          "source": "nasm-handbook-2025-26",
+          "passage": "Solo and ensemble performance in a variety of formal and informal settings. A senior recital is essential, and a junior recital is recommended."
+        }
+      ]
+    },
+    "atWork": {
+      "tags": [
+        "Performing live",
+        "Practice and rehearsals",
+        "Learning new music",
+        "Evening and weekend shows",
+        "On-and-off work for many",
+        "Teaching others"
+      ],
+      "proof": [
+        {
+          "source": "onet-musician-interests",
+          "passage": "Perform before live audiences in concerts, recitals, educational presentations, and other social gatherings."
+        },
+        {
+          "source": "onet-musician-interests",
+          "passage": "Practice performances, individually or in rehearsal with other musicians, to master individual pieces of music or to maintain and improve skills."
+        },
+        {
+          "source": "onet-musician-interests",
+          "passage": "Sight-read musical parts during rehearsals. / Seek out and learn new music suitable for live performance or recording. / Make or participate in recordings."
+        },
+        {
+          "source": "bls-musicians-and-singers",
+          "passage": "Musicians and singers often have irregular work schedules. This includes rehearsing and performing during the day or night on weekdays and weekends."
+        },
+        {
+          "source": "bls-music-directors-and-composers",
+          "passage": "Rehearsals and recording sessions may be held during standard business hours, but performances often take place in the evenings and on weekends."
+        },
+        {
+          "source": "bls-musicians-and-singers",
+          "passage": "Many musicians and singers find only part-time or intermittent work and may have long periods of unemployment between jobs."
+        },
+        {
+          "source": "bls-musicians-and-singers",
+          "passage": "Some musicians and singers give private music lessons to children and adults."
+        },
+        {
+          "source": "onet-art-drama-and-music-teacher-interests",
+          "passage": "Explain and demonstrate artistic techniques. / Evaluate and grade students' class work, performances, projects, assignments, and papers. / Prepare students for performances, exams, or assessments."
+        }
+      ]
+    },
+    "sliders": [
+      {
+        "pair": "solo-work-to-team-work",
+        "step": 3,
+        "note": "You practice alone for hours each week, and you also rehearse with groups.",
+        "reason": "Practice is a big part of the week: at least 9 hours at Western Connecticut (f3) and 18 recommended at North Greenville (f16). But group playing normally runs through the whole degree (f6), and 77% of musicians in O*NET’s survey call teamwork extremely important (f28). You could argue for 2, because most practice is alone."
+      },
+      {
+        "pair": "regular-hours-to-nights-and-weekends",
+        "step": 4,
+        "note": "Rehearsals and shows can be on any day or night, weekends included.",
+        "reason": "BLS says musicians rehearse and perform day or night, on weekdays and weekends (f29), and music directors often perform in the evening and on weekends (f31). It isn’t 5, because half of musicians in O*NET’s survey have a regular schedule (f32)."
+      },
+      {
+        "pair": "steady-paycheck-to-mix-of-gigs",
+        "step": 4,
+        "note": "Many performers find only part-time or on-and-off work.",
+        "reason": "BLS says many find only part-time or on-and-off work (f33), nearly half work for themselves (f35), and some need a full-time job in another field (f34). It isn’t 5, because most college teachers work full time (f131). For performing alone, 5 would be fair."
+      },
+      {
+        "pair": "job-after-a-bachelors-to-graduate-school",
+        "step": 3,
+        "note": "Usually, performing takes no degree and college teaching takes graduate school.",
+        "reason": "Performers usually don’t need a degree (f44), but college teachers usually need a doctorate or a master’s (f45, f130). USC’s music school says an orchestral musician will most likely need a master’s (f41). You could argue for 4 for students who want an orchestra job."
+      },
+      {
+        "pair": "light-math-to-math-heavy",
+        "step": 1,
+        "note": "At some colleges, you take general math classes outside your music courses.",
+        "reason": "The major’s math level is Light. Florida State (f38) and Wisconsin (f39) ask for math as part of general studies, and West Florida suggests courses such as Mathematical Thinking (f40). None of the music courses in the evidence is a math course."
+      }
+    ],
+    "dayInTheLife": {
+      "title": "Practice, a part-time job and orchestra",
+      "stops": [
+        {
+          "time": "9 am",
+          "activity": "Practice",
+          "detail": "Short sessions can be easier to fit in than one long one."
+        },
+        {
+          "time": "10 am",
+          "activity": "Part-time campus job",
+          "detail": "A shift in the college’s admissions office."
+        },
+        {
+          "time": "1:30 pm",
+          "activity": "Piano class",
+          "detail": "You learn piano along with your main instrument."
+        },
+        {
+          "time": "3:45 pm",
+          "activity": "Orchestra rehearsal",
+          "detail": "Playing in groups usually lasts through the whole degree."
+        },
+        {
+          "time": "5:30 pm",
+          "activity": "Dinner and homework",
+          "detail": "There’s time for more practice too."
+        }
+      ]
+    }
+  },
+  "whoItFits": {
+    "interestScores": {
+      "R": {
+        "score": 2,
+        "sentence": "You use your hands or voice as you practice and perform.",
+        "reason": "O*NET rates Realistic 31 of 100 for musicians (f49), 18 for music directors (f57) and 34 for college teachers (f61). Playing takes physical skill, so you could argue for 3."
+      },
+      "I": {
+        "score": 2,
+        "sentence": "You study how music works in theory and history classes.",
+        "reason": "O*NET rates Investigative only 9 of 100 for musicians (f51) and 21 for music directors (f56), but 52 for college teachers (f60). The degree also includes theory and history (f7). You could argue for 1 from the musician rating alone."
+      },
+      "A": {
+        "score": 5,
+        "sentence": "You learn new music, decide how it should sound and perform it live.",
+        "reason": "O*NET rates Artistic highest for musicians (94 of 100, f46) and for music directors (100, f52), and second for college teachers (79, f59). It’s also the major’s first type."
+      },
+      "S": {
+        "score": 3,
+        "sentence": "You rehearse with others, and you may teach lessons too.",
+        "reason": "O*NET rates Social 40 of 100 for musicians (f48), 34 for music directors (f54) and 100 for college teachers (f58). You could argue for 4 if you weigh teaching more."
+      },
+      "E": {
+        "score": 3,
+        "sentence": "You audition, promote your own music and may work for yourself.",
+        "reason": "O*NET rates Enterprising 40 of 100 for musicians (f47), 64 for music directors (f53) and 19 for college teachers (f63). Nearly half of musicians work for themselves (f35). You could argue for 4, because it’s the major’s second type."
+      },
+      "C": {
+        "score": 1,
+        "sentence": "Little of this work is organizing records or data.",
+        "reason": "O*NET rates Conventional 20 of 100 for musicians (f50) and 27 for both music directors (f55) and college teachers (f62). On average, it’s the lowest of the six. You could argue for 2, because it’s close to Realistic and Investigative."
+      }
+    },
+    "loveIt": [
+      "You like performing for a live audience, alone and with groups.",
+      "You like working on a piece again and again until you’ve mastered it.",
+      "You like getting comments on your playing or singing from teachers and other students.",
+      "You like playing or singing in groups of different sizes."
+    ],
+    "thinkTwice": [
+      "You want a steady paycheck. Many performers find only part-time or on-and-off work.",
+      "You want regular hours. Performers often work nights and weekends.",
+      "You don’t want to practice for hours each week on top of your classes.",
+      "You don’t want your place in the major to depend on how well you perform.",
+      "You don’t want to keep auditioning. It may take many auditions to get hired."
+    ]
+  },
+  "careers": {
+    "jobs": [
+      {
+        "job": "musician-or-singer",
+        "line": {
+          "text": "For classical music or opera, this degree is one way to train.[a] Usually only big-budget orchestras hire full time.[b]",
+          "proof": {
+            "a": {
+              "source": "bls-musicians-and-singers",
+              "passage": "Musicians and singers of some genres, such as classical music and opera, may pursue training that leads to a bachelor’s degree in a field such as music theory or performance."
+            },
+            "b": {
+              "source": "league-of-american-orchestras-2023-methodology",
+              "passage": "We recognize that smaller-to-medium budget orchestras employ fewer staff than larger budget orchestras, and the musicians they employ may work for multiple orchestras; only larger budget orchestras are typically able to provide full-time musician employment."
+            }
+          }
+        }
+      },
+      {
+        "job": "music-director-or-composer",
+        "line": {
+          "text": "Directors may perform in a group before leading one.[a] Some employers may prefer a master’s, a degree after a bachelor’s.[b]",
+          "proof": {
+            "a": {
+              "source": "bls-music-directors-and-composers",
+              "passage": "Music directors and composers may work as musicians and singers in a group, a choir, or an orchestra before they take on a leadership role."
+            },
+            "b": {
+              "source": "bls-music-directors-and-composers",
+              "passage": "For some positions, employers may prefer to hire candidates who have a master’s degree in a field such as music theory, music composition, or conducting."
+            }
+          }
+        }
+      },
+      {
+        "job": "art-drama-or-music-professor",
+        "line": {
+          "text": "After this major, this path usually takes graduate school.[a] Doctoral programs usually take several years.[b]",
+          "proof": {
+            "a": {
+              "source": "onet-art-drama-and-music-teacher-interests",
+              "passage": "How much education does a new hire need to perform a job in this occupation? Respondents said: / 51% / responded: / Master’s degree required / 32% / responded: / Doctoral degree required / 14% / responded: / Bachelor’s degree required"
+            },
+            "b": {
+              "source": "bls-postsecondary-teachers",
+              "passage": "Doctoral programs usually take several years to complete"
+            }
+          }
+        }
+      }
+    ],
+    "whatAiChanges": {
+      "writtenFor": "probablyNot",
+      "text": "Some worry that AI in recordings could replace people’s work.[a] Performing live is a core part of a musician’s job.[b]",
+      "proof": {
+        "a": {
+          "source": "copyright-office-ai-digital-replicas",
+          "passage": "Within the music industry, concerns have been raised that the use of AI in sound recordings could lead to the “loss of authenticity and creativity” and displacement of human labor."
+        },
+        "b": {
+          "source": "onet-musician-interests",
+          "passage": "97 | Core | Perform before live audiences in concerts, recitals, educational presentations, and other social gatherings."
+        }
+      }
+    },
+    "beforeFirstJob": [
+      {
+        "when": "Now",
+        "title": "Perform with other people",
+        "text": "Start a band, work with local artists[a] or volunteer with a local arts group.[b]",
+        "proof": {
+          "a": {
+            "source": "usc-thornton-career-planning",
+            "passage": "It’s never too early to start pursuing your career in music, especially if you’re an undergraduate in college. / Start a band, write album and concert reviews, work with local artists, promote for a promising performer, or do whatever sparks your interest as an artist or entrepreneur."
+          },
+          "b": {
+            "source": "moorhead-music-performance-career-map",
+            "passage": "Volunteer on or off-campus with different community organizations such as Blustem Center for the Arts, Straw Hat Players, the Fargo-Moorhead Opera, or the Fargo-Moorhead Symphony Orchestra."
+          }
+        }
+      },
+      {
+        "when": "Before you finish",
+        "title": "Make an online portfolio",
+        "text": "Use it to show your work.[a] In the arts, getting work depends more on auditions and portfolios than on degrees.[b]",
+        "proof": {
+          "a": {
+            "source": "moorhead-music-performance-career-map",
+            "passage": "Develop on online portfolio to showcase your work."
+          },
+          "b": {
+            "source": "nasm-students-and-parents",
+            "passage": "Most of the time, work is obtained and sustained through demonstration of capability. While this is true in all professions, the arts rely more on auditions, portfolio reviews, articles, and management track records than certificates, licenses, degrees, or other indicators."
+          }
+        }
+      },
+      {
+        "when": "As you look for work",
+        "title": "Plan for auditions and other income",
+        "text": "It may take many auditions to get hired.[a] Teaching lessons or writing music can add income.[b]",
+        "proof": {
+          "a": {
+            "source": "bls-musicians-and-singers",
+            "passage": "Auditioning for jobs can be a frustrating process because it may take many different auditions to get hired."
+          },
+          "b": {
+            "source": "usc-thornton-career-planning",
+            "passage": "Branching out to explore other ways to supplement a performance career might include teaching music lessons, performing in the community, getting involved in the music industry, composing and arranging music, or entrepreneurial work."
+          }
+        }
+      }
+    ]
+  },
+  "getReady": {
+    "howYouGetIn": {
+      "text": "Most music programs require an audition, to get in or to set your level.[a]",
+      "proof": {
+        "a": {
+          "source": "nasm-students-and-parents",
+          "passage": "Most music programs require auditions for entrance or placement."
+        }
+      }
+    },
+    "whereToCheck": "Check each college’s site for audition rules. Some have a separate music application.",
+    "whatToDo": {
+      "highSchool": {
+        "text": "Take lessons if you can,[a] perform often[b] and take music theory if your high school offers it.[c]",
+        "proof": {
+          "a": {
+            "source": "ohio-state-music-audition-tips",
+            "passage": "Prepare to be a music student — start years in advance / Take lessons. Attend live concerts. Listen to recordings."
+          },
+          "b": {
+            "source": "ohio-state-music-audition-tips",
+            "passage": "Participate in recitals, contests, honor ensembles, chamber experiences, and more."
+          },
+          "c": {
+            "source": "ohio-state-music-audition-tips",
+            "passage": "Study music theory — take the theory course your school offers, or find other resources. Ask your music teacher(s)."
+          }
+        }
+      },
+      "communityCollege": {
+        "text": "Keep up lessons and music groups.[a] Most University of Washington music degrees still take years after transfer.[b]",
+        "proof": {
+          "a": {
+            "source": "usc-thornton-transfer",
+            "passage": "Ensemble participation and individual instruction (or applied lessons) are encouraged for all performance majors. While these courses may not directly transfer for credit in their programs at USC, it is important for students to continue investing in their musical development in these ways."
+          },
+          "b": {
+            "source": "university-of-washington-music-transfer",
+            "passage": "Most of our programs take at least 3, but more typically, 4 years to complete once you start classes at UW, even with a completed AA degree or 90+ credits of prior coursework. This is because many music courses, such as lessons and ensembles, don’t typically transfer, and many of our degrees require 4 years of these courses for graduation!"
+          }
+        }
+      }
+    },
+    "collegesLookFor": {
+      "everyone": [
+        {
+          "title": "How well you perform",
+          "text": "Quality counts more than how hard the piece is, Ohio State says.",
+          "proof": [
+            {
+              "source": "ohio-state-music-audition-tips",
+              "passage": "While the difficulty of material is measured, it is the quality of how you play that counts."
+            },
+            {
+              "source": "nasm-handbook-2025-26",
+              "passage": "A level of achievement in musical performance is normally a factor in determining eligibility for entrance to all undergraduate degree programs. It must be a factor for entrance into professional degree programs and a significant factor for students seeking professional degree study in performance."
+            }
+          ]
+        },
+        {
+          "title": "Room to grow",
+          "text": "Pepperdine looks for good players who can grow as professionals.",
+          "proof": [
+            {
+              "source": "pepperdine-music-audition-tips",
+              "passage": "At Pepperdine music auditions, faculty members look for students who are good players with potential to grow as professionals."
+            }
+          ]
+        },
+        {
+          "title": "Basic music skills",
+          "text": "Ohio State says to be ready for scales and reading music on sight.",
+          "proof": [
+            {
+              "source": "ohio-state-music-audition-tips",
+              "passage": "Be prepared to play scales. You may be asked to sight-read, match pitches and other singing activities."
+            }
+          ]
+        },
+        {
+          "title": "Grades, for the college",
+          "text": "In one survey, colleges said grades and hard courses matter most.",
+          "proof": [
+            {
+              "source": "nacac-admission-factors",
+              "passage": "For the Fall 2023 admission cycle, NACAC member four-year colleges reported that the most important factors in admission decisions were grades in high school courses and strength of the high school curriculum."
+            }
+          ]
+        }
+      ],
+      "transfer": [
+        {
+          "title": "Your audition",
+          "text": "Central Washington requires one, even from former music majors.",
+          "proof": [
+            {
+              "source": "central-washington-music-transfer",
+              "passage": "Even though you may have been a music major at your previous institution, whether 4-year university or 2-year college, in order to be accepted into the department as a music major you must first be accepted by audition in a primary area."
+            }
+          ]
+        },
+        {
+          "title": "Past music classes",
+          "text": "UC Santa Barbara suggests theory, piano, music history and lessons.",
+          "proof": [
+            {
+              "source": "uc-santa-barbara-music-transfer",
+              "passage": "Prospective Bachelor of Music students ideally will start at UCSB prepared with: a year of Music Theory, Musicianship and Piano to prepare for the placement tests at UCSB, one year of Music History (equivalent to MUS 10), participate in BM degree appropriate lessons and ensembles and, in some cases, fulfill a language or two (e.g. Voice majors are required level 3 proficiency in Italian, and German or French)."
+            }
+          ]
+        }
+      ]
+    },
+    "pathway": {
+      "highSchool": {
+        "grades9And10": {
+          "title": "Take lessons and perform with others",
+          "items": [
+            "Join a band, choir, orchestra or small group",
+            "Learn some piano if you can",
+            "Listen to recordings and go to live concerts"
+          ]
+        },
+        "grade11": {
+          "title": "Choose music for your auditions",
+          "items": [
+            "Read the audition rules for each college",
+            "Find pieces that more than one college accepts",
+            "Study music theory in a class or on your own"
+          ]
+        },
+        "grade12": {
+          "title": "Apply and audition",
+          "items": [
+            "In the fall, ask each program about auditions",
+            "Check when audition recordings are due",
+            "Apply to several colleges so you have a choice"
+          ]
+        },
+        "firstYearOfCollege": {
+          "title": "Learn how your program works",
+          "items": [
+            "Ask what you have to pass to stay in the major",
+            "Try short practice sessions through the day"
+          ]
+        }
+      },
+      "communityCollege": {
+        "atCommunityCollege": {
+          "title": "Start your music classes early",
+          "items": [
+            "Ask about transfer rules in your first term",
+            "Take theory, piano, lessons and a music group",
+            "Ask if lessons and theory count toward the major"
+          ]
+        },
+        "beforeTransfer": {
+          "title": "Prepare your audition and your records",
+          "items": [
+            "Apply early so you don’t miss an audition date",
+            "Ask how many more years the degree will take",
+            "Save each class plan (syllabus) and final exam"
+          ]
+        },
+        "afterTransfer": {
+          "title": "Check where you’ve been placed",
+          "items": [
+            "Take any theory and piano placement tests",
+            "Check that your credits were counted correctly",
+            "Ask which level of lessons you start in"
+          ]
+        }
+      }
+    },
+    "tips": [
+      {
+        "question": "No music theory class?",
+        "answer": "Use the free lessons at musictheory.net, or the free online textbook Open Music Theory.",
+        "for": "both",
+        "proof": [
+          {
+            "source": "musictheory-net-faq",
+            "passage": "Yes, all content on the site is available free of charge and without ads."
+          },
+          {
+            "source": "open-music-theory-introduction",
+            "passage": "Unlike textbooks from big name publishers which cost hundreds of dollars, OMT is completely free to use."
+          }
+        ]
+      },
+      {
+        "question": "No instrument of your own?",
+        "answer": "Ask a music teacher who lends them. Vermont Folklife lends stringed ones free. A parent or caregiver pays for damage.",
+        "for": "high-school",
+        "proof": [
+          {
+            "source": "vermont-folklife-instrument-loans",
+            "passage": "Vermont Folklife has a variety of acoustic, mostly stringed, instruments available for loan, at no cost, for youth (those 25 and under)."
+          },
+          {
+            "source": "vermont-folklife-instrument-loans",
+            "passage": "Users sign an agreement with Vermont Folklife (if 18 years or younger, the parent or primary caregiver of the user signs). The instrument can be kept for up to one year at no cost. After 1 year, the instrument is returned to Vermont Folklife or the agreement is renewed for an additional year. If the instrument is damaged or destroyed, lost or stolen, or otherwise not returned, the signer agrees to pay repair and/or replacement costs."
+          }
+        ]
+      },
+      {
+        "question": "No studio for your audition recording?",
+        "answer": "Northwestern doesn’t require a professional studio, but the sound has to be excellent. Ask each college what it accepts.",
+        "for": "high-school",
+        "proof": [
+          {
+            "source": "northwestern-music-auditions",
+            "passage": "It is not necessary to produce prescreening recordings and final audition recordings in a professional studio."
+          }
+        ]
+      },
+      {
+        "question": "No instrument or place to practice?",
+        "answer": "Ask yours. Santa Rosa Junior College has practice rooms for music students and lends some instruments to its groups.",
+        "for": "community-college",
+        "proof": [
+          {
+            "source": "santa-rosa-junior-college-music-resources",
+            "passage": "Any student enrolled in a Music course may use the practice rooms in Forsyth Hall. Most rooms contain pianos and are accessible whenever the building is open."
+          },
+          {
+            "source": "santa-rosa-junior-college-music-resources",
+            "passage": "The Music Department has some band and orchestra instruments available for loan to students enrolled in an approved SRJC performance ensemble."
+          }
+        ]
+      },
+      {
+        "question": "No music group to play in?",
+        "answer": "Look for a community band. The Association of Concert Bands has a list you can search by city or distance.",
+        "for": "community-college",
+        "proof": [
+          {
+            "source": "concert-bands-find-a-band",
+            "passage": "The directory is searchable by Band Name, City, State, or you can enter your location and it will sort the bands by distance. / The purpose of the directory is to provide a little more information than just a website for musicians looking to find bands to play with or to easily compare multiple bands in the same area to find the band that is right for them."
+          }
+        ]
+      }
+    ]
+  },
+  "relatedMajors": [
+    {
+      "major": "music-general",
+      "reason": "Take lessons, and learn music theory, history and ear training."
+    },
+    {
+      "major": "music-education",
+      "reason": "Learn to conduct a group and plan lessons, if you’d like to teach."
+    },
+    {
+      "major": "music-composition",
+      "reason": "Write pieces and hear other students play them."
+    },
+    {
+      "major": "musical-theatre",
+      "reason": "Train your voice, and add dance and acting classes."
+    },
+    {
+      "major": "music-production-and-audio-engineering",
+      "reason": "Set up microphones and mix tracks in a studio."
+    },
+    {
+      "major": "music-business",
+      "reason": "Learn how songs earn money and how tours are booked."
+    }
+  ]
+}

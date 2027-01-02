@@ -1,0 +1,39 @@
+{
+  "photo": {
+    "page": "https://unsplash.com/photos/team-collaborating-around-a-table-with-charts-3-gj1U72tiQ",
+    "id": "3-gj1U72tiQ",
+    "photographer": "Vitaly Gariev",
+    "profile": "https://unsplash.com/@silverkblack",
+    "cropCenter": {
+      "x": 45,
+      "y": 50
+    },
+    "why": "It shows four people from above, working out charts together, which fits a major built on group projects and explaining data. They’re looking down, so no face is a close-up, and no logo shows. It’s landscape and free under the Unsplash License, and it still reads at 3:2. One problem: the charts have small printed titles. Backup: https://unsplash.com/photos/three-men-facing-computer-monitors-LXx1hwmp67E by @alvarordesign, three people working at computers. It shows faces from the side and writing on a whiteboard."
+  },
+  "quotes": [
+    {
+      "words": "The best data scientists have one thing in common: unbelievable curiosity.",
+      "name": "DJ Patil",
+      "whoTheyAre": "First U.S. chief data scientist",
+      "said": "2016",
+      "setup": "From a 2016 Science Friday interview about data science",
+      "link": "https://www.sciencefriday.com/articles/10-questions-for-the-nations-first-chief-data-scientist/",
+      "passage": "The best data scientists have one thing in common: unbelievable curiosity.",
+      "why": "It tells students that curiosity matters, not just math. The page’s own data says it was published April 19, 2016. In the same interview, Patil talks about struggling with math in high school and starting at a community college."
+    }
+  ],
+  "videos": [
+    {
+      "link": "https://www.youtube.com/watch?v=YYpqUFqZAVg",
+      "title": "What It’s like to be a data science major at Clemson University",
+      "madeBy": "Clemson University College of Science",
+      "why": "Under two minutes, October 2025. The description says students talk about finding their place in the major. It promotes one college. English captions are listed. I read the page but didn’t watch the video."
+    },
+    {
+      "link": "https://www.youtube.com/watch?v=JalXaL2550s",
+      "title": "Get to know the Data Science Major",
+      "madeBy": "Seattle Pacific University",
+      "why": "Under two minutes, July 2025. The description says a professor and a student talk about the major. It promotes one college. English captions are listed. I read the page but didn’t watch the video."
+    }
+  ]
+}

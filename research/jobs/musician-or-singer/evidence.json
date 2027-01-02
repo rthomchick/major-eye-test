@@ -1,0 +1,384 @@
+{
+  "id": "musician-or-singer",
+  "date": "2027-01-01",
+  "facts": [
+    {
+      "id": "f1",
+      "question": "description",
+      "field": "description",
+      "fact": "They play instruments or sing for live audiences and in recording studios.",
+      "source": "bls-musicians-and-singers",
+      "passage": "Musicians and singers play instruments or sing for live audiences and in recording studios.",
+      "exactText": false,
+      "covers": "Musicians and singers, whole U.S. Page last changed August 27, 2026."
+    },
+    {
+      "id": "f2",
+      "question": "description",
+      "field": "description",
+      "fact": "They perform many kinds of music, such as classical, jazz and rock.",
+      "source": "bls-musicians-and-singers",
+      "passage": "They perform a variety of genres, such as classical, jazz, and rock.",
+      "exactText": false,
+      "covers": "Musicians and singers, whole U.S. “They” is musicians and singers. Page last changed August 27, 2026."
+    },
+    {
+      "id": "f3",
+      "question": "description",
+      "field": "description",
+      "fact": "They practice to improve their technique.",
+      "source": "bls-musicians-and-singers",
+      "passage": "Practice playing instruments or singing to improve their technique",
+      "exactText": false,
+      "covers": "Musicians and singers, whole U.S. An item in the list headed “Musicians and singers typically do the following:”. Page last changed August 27, 2026."
+    },
+    {
+      "id": "f4",
+      "question": "description",
+      "field": "description",
+      "fact": "They rehearse to prepare for performances.",
+      "source": "bls-musicians-and-singers",
+      "passage": "Rehearse music and parts to prepare for performances",
+      "exactText": false,
+      "covers": "Musicians and singers, whole U.S. An item in the list headed “Musicians and singers typically do the following:”. Page last changed August 27, 2026."
+    },
+    {
+      "id": "f5",
+      "question": "description",
+      "field": "description",
+      "fact": "They audition for places in orchestras, choirs, bands and other groups.",
+      "source": "bls-musicians-and-singers",
+      "passage": "Audition for positions in orchestras, choirs, bands, and other types of music groups",
+      "exactText": false,
+      "covers": "Musicians and singers, whole U.S. An item in the list headed “Musicians and singers typically do the following:”. Page last changed August 27, 2026."
+    },
+    {
+      "id": "f6",
+      "question": "description",
+      "field": "description",
+      "fact": "They find and book places to perform.",
+      "source": "bls-musicians-and-singers",
+      "passage": "Find and book locations for performances or concerts",
+      "exactText": false,
+      "covers": "Musicians and singers, whole U.S. An item in the list headed “Musicians and singers typically do the following:”. Page last changed August 27, 2026."
+    },
+    {
+      "id": "f7",
+      "question": "description",
+      "field": "description",
+      "fact": "They promote their careers online, or through photo shoots and interviews.",
+      "source": "bls-musicians-and-singers",
+      "passage": "Promote their careers by maintaining a website or social media presence or by doing photo shoots and interviews",
+      "exactText": false,
+      "covers": "Musicians and singers, whole U.S. An item in the list headed “Musicians and singers typically do the following:”. Page last changed August 27, 2026."
+    },
+    {
+      "id": "f8",
+      "question": "description",
+      "field": "description",
+      "fact": "They perform for live audiences, such as at concerts and recitals.",
+      "source": "onet-musicians-and-singers",
+      "passage": "Perform before live audiences in concerts, recitals, educational presentations, and other social gatherings.",
+      "exactText": true,
+      "covers": "Musicians and singers, whole U.S. O*NET lists tasks for the whole job, so not everyone does each one."
+    },
+    {
+      "id": "f9",
+      "question": "description",
+      "field": "description",
+      "fact": "They practice alone or rehearse with other musicians.",
+      "source": "onet-musicians-and-singers",
+      "passage": "Practice performances, individually or in rehearsal with other musicians, to master individual pieces of music or to maintain and improve skills.",
+      "exactText": true,
+      "covers": "Musicians and singers, whole U.S. O*NET lists tasks for the whole job, so not everyone does each one."
+    },
+    {
+      "id": "f10",
+      "question": "description",
+      "field": "description",
+      "fact": "They play from memory or from written music.",
+      "source": "onet-musicians-and-singers",
+      "passage": "Play from memory or by following scores.",
+      "exactText": true,
+      "covers": "Musicians and singers, whole U.S. O*NET lists tasks for the whole job, so not everyone does each one."
+    },
+    {
+      "id": "f11",
+      "question": "description",
+      "field": "description",
+      "fact": "They make recordings or take part in them.",
+      "source": "onet-musicians-and-singers",
+      "passage": "Make or participate in recordings.",
+      "exactText": true,
+      "covers": "Musicians and singers, whole U.S. O*NET lists tasks for the whole job, so not everyone does each one."
+    },
+    {
+      "id": "f12",
+      "question": "description",
+      "field": "description",
+      "fact": "They audition for orchestras, bands and other groups.",
+      "source": "onet-musicians-and-singers",
+      "passage": "Audition for orchestras, bands, or other musical groups.",
+      "exactText": true,
+      "covers": "Musicians and singers, whole U.S. O*NET lists tasks for the whole job, so not everyone does each one."
+    },
+    {
+      "id": "f13",
+      "question": "description",
+      "field": "description",
+      "fact": "Some give private music lessons to children and adults.",
+      "source": "bls-musicians-and-singers",
+      "passage": "Some musicians and singers give private music lessons to children and adults.",
+      "exactText": false,
+      "covers": "Some musicians and singers, whole U.S. Page last changed August 27, 2026."
+    },
+    {
+      "id": "f14",
+      "question": "description",
+      "field": "description",
+      "fact": "Sometimes they write the music that they record and perform.",
+      "source": "bls-musicians-and-singers",
+      "passage": "Sometimes, musicians and singers write their own music to record and perform.",
+      "exactText": false,
+      "covers": "Musicians and singers, whole U.S. Sometimes, not always. Page last changed August 27, 2026."
+    },
+    {
+      "id": "f15",
+      "question": "description",
+      "field": "description",
+      "fact": "They perform in places such as concert halls, churches and clubs.",
+      "source": "bls-musicians-and-singers",
+      "passage": "Musicians and singers perform in settings such as concert halls, churches, and clubs.",
+      "exactText": false,
+      "covers": "Musicians and singers, whole U.S. Page last changed August 27, 2026."
+    },
+    {
+      "id": "f16",
+      "question": "description",
+      "field": "description",
+      "fact": "They travel often to perform, close to home or far away.",
+      "source": "bls-musicians-and-singers",
+      "passage": "Musicians and singers travel frequently for performances, either locally, nationally, or internationally.",
+      "exactText": false,
+      "covers": "Musicians and singers, whole U.S. Page last changed August 27, 2026."
+    },
+    {
+      "id": "f17",
+      "question": "description",
+      "field": "description",
+      "fact": "Their schedules are often irregular.",
+      "source": "bls-musicians-and-singers",
+      "passage": "Musicians and singers often have irregular work schedules.",
+      "exactText": false,
+      "covers": "Musicians and singers, whole U.S. Often, not always. Page last changed August 27, 2026."
+    },
+    {
+      "id": "f18",
+      "question": "description",
+      "field": "description",
+      "fact": "They may rehearse and perform by day or night, on weekdays and weekends.",
+      "source": "bls-musicians-and-singers",
+      "passage": "This includes rehearsing and performing during the day or night on weekdays and weekends.",
+      "exactText": false,
+      "covers": "Musicians and singers, whole U.S. “This” is the irregular schedule in f17. Page last changed August 27, 2026."
+    },
+    {
+      "id": "f19",
+      "question": "description",
+      "field": "description",
+      "fact": "Many find only part-time or on-and-off work, and may go a long time without work between jobs.",
+      "source": "bls-musicians-and-singers",
+      "passage": "Many musicians and singers find only part-time or intermittent work and may have long periods of unemployment between jobs.",
+      "exactText": false,
+      "covers": "Many musicians and singers, not all, whole U.S. Page last changed August 27, 2026."
+    },
+    {
+      "id": "f20",
+      "question": "description",
+      "field": "description",
+      "fact": "They may need to take a full-time job in another field and perform part time.",
+      "source": "bls-musicians-and-singers",
+      "passage": "The stress of constantly looking for work may require them to accept full-time jobs in other occupations while working part time as a musician or singer.",
+      "exactText": false,
+      "covers": "Musicians and singers, whole U.S. “May”, not “will”. “Them” is musicians and singers. Page last changed August 27, 2026."
+    },
+    {
+      "id": "f21",
+      "question": "description",
+      "field": "description",
+      "fact": "Smaller audiences for classical music and less church activity may slow job growth.",
+      "source": "bls-musicians-and-singers",
+      "passage": "However, the expected decline in public attendance of classical music performances and reduced participation in church activities may slow overall employment growth for musicians and singers.",
+      "exactText": false,
+      "covers": "Musicians and singers, whole U.S. From the job outlook section, which covers 2025 to 2035. The sentence before it says that interest in live music is expected to support demand. Page last changed August 27, 2026."
+    },
+    {
+      "id": "f22",
+      "question": "howToStart",
+      "field": "howToStart",
+      "fact": "They typically don’t need college or other formal education after high school to start.",
+      "source": "bls-musicians-and-singers",
+      "passage": "Musicians and singers typically do not need formal postsecondary education to enter the occupation.",
+      "exactText": false,
+      "covers": "Musicians and singers, whole U.S. Typically, not always. Classical and opera can differ (f23). Page last changed August 27, 2026."
+    },
+    {
+      "id": "f23",
+      "question": "howToStart",
+      "field": "howToStart",
+      "fact": "People who want a career in classical music or opera may choose to earn a bachelor’s or higher degree.",
+      "source": "bls-musicians-and-singers",
+      "passage": "However, those pursuing careers in some genres, such as classical or opera, may choose to earn a bachelor’s or higher degree.",
+      "exactText": false,
+      "covers": "People going into some kinds of music, such as classical or opera, whole U.S. “May choose to”, so it isn’t a requirement. Page last changed August 27, 2026."
+    },
+    {
+      "id": "f24",
+      "question": "howToStart",
+      "field": "howToStart",
+      "fact": "For classical music and opera, that degree can be in a field such as music theory or performance.",
+      "source": "bls-musicians-and-singers",
+      "passage": "Musicians and singers of some genres, such as classical music and opera, may pursue training that leads to a bachelor’s degree in a field such as music theory or performance.",
+      "exactText": false,
+      "covers": "Some kinds of music, such as classical and opera, whole U.S. Page last changed August 27, 2026."
+    },
+    {
+      "id": "f25",
+      "question": "howToStart",
+      "field": "howToStart",
+      "fact": "They need a lot of training and regular practice.",
+      "source": "bls-musicians-and-singers",
+      "passage": "Musicians and singers need extensive training and regular practice to acquire the skills and knowledge necessary to perform music professionally.",
+      "exactText": false,
+      "covers": "Musicians and singers, whole U.S. Page last changed August 27, 2026."
+    },
+    {
+      "id": "f26",
+      "question": "howToStart",
+      "field": "howToStart",
+      "fact": "They typically start singing or playing when they’re young, through private lessons and school classes.",
+      "source": "bls-musicians-and-singers",
+      "passage": "They typically begin singing or learning to play an instrument at a young age by taking private lessons and school classes.",
+      "exactText": false,
+      "covers": "Musicians and singers, whole U.S. Typically, not always. “They” is musicians and singers. Page last changed August 27, 2026."
+    },
+    {
+      "id": "f27",
+      "question": "howToStart",
+      "field": "howToStart",
+      "fact": "It may take many auditions to get hired.",
+      "source": "bls-musicians-and-singers",
+      "passage": "Auditioning for jobs can be a frustrating process because it may take many different auditions to get hired.",
+      "exactText": false,
+      "covers": "Musicians and singers, whole U.S. “May”, not “will”. From the list of important qualities, under “Dedication”. Page last changed August 27, 2026."
+    },
+    {
+      "id": "f28",
+      "question": "howToStart",
+      "field": "howToStart",
+      "fact": "For most, talent alone isn’t enough to find work.",
+      "source": "bls-musicians-and-singers",
+      "passage": "Talent is not enough for most musicians and singers to find employment in this field.",
+      "exactText": false,
+      "covers": "Most musicians and singers, whole U.S. From the list of important qualities, under “Discipline”. The next sentence says they must practice and rehearse consistently. Page last changed August 27, 2026."
+    },
+    {
+      "id": "f29",
+      "question": "howToStart",
+      "field": "howToStart",
+      "fact": "What a new hire needs differs by job. Some jobs need a bachelor’s degree, and some need less than a high school diploma.",
+      "source": "onet-musicians-and-singers",
+      "passage": "How much education does a new hire need to perform a job in this occupation? Respondents said: / Bachelor’s degree required for some jobs / Less than high school diploma required for some jobs / Post-baccalaureate certificate required for some jobs",
+      "exactText": true,
+      "covers": "New hires in this job, whole U.S., from O*NET’s survey. The page gives no percentages for this job. The slashes separate items in its list."
+    },
+    {
+      "id": "f30",
+      "question": "license",
+      "field": "license",
+      "fact": "O*NET’s license lookup shows no nationwide license for this job.",
+      "source": "onet-musician-licenses",
+      "passage": "No licenses were found nationwide.",
+      "exactText": true,
+      "covers": "Musicians and singers, whole U.S. It shows what the lookup found, which isn’t a statement that none exists."
+    },
+    {
+      "id": "f31",
+      "question": "license",
+      "field": "license",
+      "fact": "The lookup shows no state license for this job in California. The pages for the other 49 states and D.C. say the same.",
+      "source": "onet-musician-licenses-california",
+      "passage": "No licenses were found in California.",
+      "exactText": true,
+      "covers": "California, as the example. All 51 pages were opened on January 1, 2027, and each says “No licenses were found in” that state. It covers state licenses, not city permits.",
+      "figureLeftOut": "51 of 51 (50 states and D.C.) show none"
+    },
+    {
+      "id": "f32",
+      "question": "license",
+      "field": "license",
+      "fact": "People with a music background who teach in schools typically need a bachelor’s degree and a teaching license.",
+      "source": "bls-musicians-and-singers",
+      "passage": "Others with a background in music may teach music in elementary, middle, and high schools, which typically requires a bachelor’s degree and a teaching license.",
+      "exactText": false,
+      "covers": "People with a music background who teach in schools, whole U.S. That’s a teaching job, not performing. Typically, not always. Page last changed August 27, 2026."
+    },
+    {
+      "id": "f33",
+      "question": "license",
+      "field": "license",
+      "fact": "The rules for getting a teaching license vary by state.",
+      "source": "bls-high-school-teachers",
+      "passage": "Requirements for certification or licensure vary by state but generally involve the following:",
+      "exactText": false,
+      "covers": "Teaching licenses for public high schools, whole U.S. Not about performing. Page last changed August 27, 2026."
+    },
+    {
+      "id": "f34",
+      "question": "license",
+      "field": "license",
+      "fact": "Cambridge, Massachusetts, requires street performers to get a permit.",
+      "source": "cambridge-street-performers",
+      "passage": "Individual performers as well as each member of groups must obtain permits.",
+      "exactText": true,
+      "covers": "Street performers in Cambridge, Massachusetts, only. The sentence is under a January 2023 notice about applying online. It’s a city permit, not a license to work as a musician."
+    },
+    {
+      "id": "f35",
+      "question": "license",
+      "field": "license",
+      "fact": "Boston doesn’t require a permit to perform on the street.",
+      "source": "boston-street-performers",
+      "passage": "The City does not require or issue permits for street performers in public areas.",
+      "exactText": true,
+      "covers": "Street performers in public areas of Boston only. They still have to follow city laws, such as the noise rules. Page last updated December 15, 2026."
+    }
+  ],
+  "gaps": [
+    {
+      "question": "license",
+      "field": "license",
+      "required": false,
+      "tried": [
+        "BLS page for this job, searched for license, certification, union, permit and state",
+        "O*NET page for this job",
+        "O*NET’s license lookup, nationwide and for every state and D.C.",
+        "A web search"
+      ],
+      "needs": "A source that says in one sentence that musicians and singers don’t need a license. The license field itself is covered by f30 and f31."
+    }
+  ],
+  "flags": [
+    "This job has no plan, so “question” holds the field’s name.",
+    "License: “Usually not needed” can rest on f30 and f31, the way it does for the philosophy or religion professor job. Don’t write that rules vary by state for performers, because the lookup shows no state with a license. f33 is only about teaching licenses.",
+    "License: cities can have their own rules for performing on the street. Cambridge requires a permit (f34) and Boston, next to it, doesn’t (f35). They’re two examples, so don’t write “many cities” or “most cities”. Neither city is on the official source list, because nothing on the list covers this.",
+    "The starting degree that scripts fill in will be “No formal educational credential” (BLS). howToStart should add what that leaves out: training and practice (f25), and the degree that classical and opera performers may choose (f23). For Music Performance students it matters that BLS says “may choose to”, not “need”.",
+    "f16 to f21, f27 and f28 are the hard parts of the job. f19 is the strongest: many find only part-time or on-and-off work. Keep “many” and “may”.",
+    "mostlySelfEmployed is approved as yes, and the data fits Richard’s rule that 20% or more counts. In downloads/occupation.xlsx and downloads/matrix.xlsx, 47.8% of people in this job were self-employed in 2025, and the BLS page lists 48%. That’s the largest group, but it’s just under half, so don’t write “most are self-employed”. BLS pay leaves them out.",
+    "For whoever adds the figures: BLS gives pay for this job by the hour only ($47.80 median in May 2025), with no yearly figure. Hourly pay can mislead here, because many people in the job don’t work full-time all year (f19).",
+    "f32 and f33 are about teaching, which is a different job. They’re there in case a guide needs them. The job’s text has to be true for performers.",
+    "bls.gov refused a plain download (error 403). Its pages opened in the page-reading tool, which often gives long sentences in pieces. All BLS passages are “exactText”: false, and a person should compare them with the page. Each came back with the same words in at least two readings. For f33, one of those was the high school teacher researcher’s. The page’s summary has its own version of f15 that says “often perform”.",
+    "These BLS passages came back in pieces in at least one reading: f19 to f21, f23 to f26, and f32. Where no reading gave the whole sentence, the pieces were joined here (f20, f21, f24, f25 and f32). Take extra care with those. Apostrophes were straight in the tool and are curly here.",
+    "The source record for f33 already existed. It wasn’t changed."
+  ]
+}

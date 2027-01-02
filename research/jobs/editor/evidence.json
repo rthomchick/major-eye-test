@@ -1,0 +1,261 @@
+{
+  "id": "editor",
+  "date": "2027-01-01",
+  "facts": [
+    {
+      "id": "f1",
+      "question": "description",
+      "field": "description",
+      "fact": "Editors plan, check and change content before it’s published.",
+      "source": "bls-editors",
+      "passage": "Editors plan, review, and revise content for publication.",
+      "exactText": false,
+      "covers": "Editors, whole U.S. Page last changed October 29, 2026. This is the page’s summary line."
+    },
+    {
+      "id": "f2",
+      "question": "description",
+      "field": "description",
+      "fact": "They work on books, newspapers, periodicals (such as magazines) and websites.",
+      "source": "bls-editors",
+      "passage": "Editors plan, coordinate, and revise material for publication in books, newspapers, or periodicals or on websites.",
+      "exactText": false,
+      "covers": "Editors, whole U.S. Page last changed October 29, 2026."
+    },
+    {
+      "id": "f3",
+      "question": "description",
+      "field": "description",
+      "fact": "Typical work includes fixing spelling, punctuation and grammar, rewriting text so it’s easier to understand, checking facts, deciding which submissions to publish, helping writers, developing story ideas, making room for text and pictures, and approving final versions.",
+      "source": "bls-editors",
+      "passage": "Editors typically do the following: / Read content and correct spelling, punctuation, and grammatical errors / Rewrite text to make it easier for readers to understand / Verify facts cited in material for publication / Evaluate submissions from writers to decide what to publish / Work with writers to help their ideas and stories succeed / Develop story and content ideas according to the publication’s style and editorial policy / Allocate space for the text, photos, and illustrations that make up a story or content / Approve final versions submitted by staff",
+      "exactText": false,
+      "covers": "Editors, whole U.S. Page last changed October 29, 2026. It says “typically”. The slashes separate items in the page’s list."
+    },
+    {
+      "id": "f4",
+      "question": "description",
+      "field": "description",
+      "fact": "Editors go over story ideas and decide what readers will like most.",
+      "source": "bls-editors",
+      "passage": "Editors review story ideas and decide what material will appeal most to readers.",
+      "exactText": false,
+      "covers": "Editors, whole U.S. Page last changed October 29, 2026."
+    },
+    {
+      "id": "f5",
+      "question": "description",
+      "field": "description",
+      "fact": "Copy editors check text for mistakes in grammar, punctuation and spelling, and for how easy it is to read, its style and whether it follows the publication’s rules.",
+      "source": "bls-editors",
+      "passage": "Copy editors proofread text for errors in grammar, punctuation, and spelling and check for readability, style, and agreement with editorial policy.",
+      "exactText": false,
+      "covers": "Editors, whole U.S. Page last changed October 29, 2026. Copy editors only, which is one kind of editor."
+    },
+    {
+      "id": "f6",
+      "question": "description",
+      "field": "description",
+      "fact": "They check facts, dates and statistics against standard reference sources.",
+      "source": "onet-editors",
+      "passage": "Verify facts, dates, and statistics, using standard reference sources.",
+      "exactText": true,
+      "covers": "Editors, whole U.S. O*NET record updated 2026."
+    },
+    {
+      "id": "f7",
+      "question": "description",
+      "field": "description",
+      "fact": "They read text to find and fix mistakes in spelling, punctuation and sentence structure.",
+      "source": "onet-editors",
+      "passage": "Read copy or proof to detect and correct errors in spelling, punctuation, and syntax.",
+      "exactText": true,
+      "covers": "Editors, whole U.S. O*NET record updated 2026."
+    },
+    {
+      "id": "f8",
+      "question": "description",
+      "field": "description",
+      "fact": "They rewrite and edit text so it’s easier to read, or supervise people who do.",
+      "source": "onet-editors",
+      "passage": "Prepare, rewrite and edit copy to improve readability, or supervise others who do this work.",
+      "exactText": true,
+      "covers": "Editors, whole U.S. O*NET record updated 2026."
+    },
+    {
+      "id": "f9",
+      "question": "description",
+      "field": "description",
+      "fact": "They read and edit work that writers send in, and talk with authors about changes.",
+      "source": "onet-editors",
+      "passage": "Read, evaluate and edit manuscripts or other materials submitted for publication, and confer with authors regarding changes in content, style or organization, or publication.",
+      "exactText": true,
+      "covers": "Editors, whole U.S. O*NET record updated 2026."
+    },
+    {
+      "id": "f10",
+      "question": "description",
+      "field": "description",
+      "fact": "The work can be stressful, because editors often have tight deadlines.",
+      "source": "bls-editors",
+      "passage": "The work can be stressful because editors often have tight deadlines.",
+      "exactText": false,
+      "covers": "Editors, whole U.S. Page last changed October 29, 2026. It says “can be” and “often”. This is from the page’s summary."
+    },
+    {
+      "id": "f11",
+      "question": "description",
+      "field": "description",
+      "fact": "Editors often work many hours, especially just before a publication deadline.",
+      "source": "bls-editors",
+      "passage": "As a result, editors often work many hours, especially at those times leading up to a publication deadline.",
+      "exactText": false,
+      "covers": "Editors, whole U.S. Page last changed October 29, 2026. “As a result” points to the sentence before it on the page, about deadline pressure and the stress of making sure that what they publish is correct."
+    },
+    {
+      "id": "f12",
+      "question": "description",
+      "field": "description",
+      "fact": "Many editors handle several writing projects at once, which may lead to stress or fatigue.",
+      "source": "bls-editors",
+      "passage": "Overseeing and coordinating multiple writing projects simultaneously is common among editors and may lead to stress or fatigue.",
+      "exactText": false,
+      "covers": "Editors, whole U.S. Page last changed October 29, 2026. It says “common” and “may”."
+    },
+    {
+      "id": "f13",
+      "question": "description",
+      "field": "description",
+      "fact": "Self-employed editors also have to keep finding work and adjusting to new places to work.",
+      "source": "bls-editors",
+      "passage": "Self-employed editors face the added pressures of finding work on an ongoing basis and continually adjusting to new work environments.",
+      "exactText": false,
+      "covers": "Editors, whole U.S. Page last changed October 29, 2026. Self-employed editors only. The page’s employer list shows they’re a small share.",
+      "figureLeftOut": "9% of editors are self-employed, from the employer list on the same page"
+    },
+    {
+      "id": "f14",
+      "question": "description",
+      "field": "description",
+      "fact": "When O*NET asked how often editors face time pressure, “every day” was the top answer.",
+      "source": "onet-editors",
+      "passage": "Time Pressure / — 57% responded “Every day.”",
+      "exactText": true,
+      "covers": "Editors, whole U.S. O*NET record updated 2026. From O*NET’s survey of people in this job. The slash separates lines on the page.",
+      "figureLeftOut": "57%"
+    },
+    {
+      "id": "f15",
+      "question": "description",
+      "field": "description",
+      "fact": "Most editors work in an office, either at their employer’s or from somewhere else.",
+      "source": "bls-editors",
+      "passage": "Most editors work in offices, whether onsite with their employer or from a remote location.",
+      "exactText": false,
+      "covers": "Editors, whole U.S. Page last changed October 29, 2026. It says “most”."
+    },
+    {
+      "id": "f16",
+      "question": "howToStart",
+      "field": "howToStart",
+      "fact": "Editors typically need a bachelor’s degree in English or a related field, such as communications or journalism.",
+      "source": "bls-editors",
+      "passage": "Editors typically need a bachelor’s degree in English or a related field, such as communications or journalism.",
+      "exactText": false,
+      "covers": "Editors, whole U.S. Page last changed October 29, 2026. It says “typically”. Creative writing isn’t named."
+    },
+    {
+      "id": "f17",
+      "question": "howToStart",
+      "field": "howToStart",
+      "fact": "Experience in writing and proofreading is typically needed along with the degree.",
+      "source": "bls-editors",
+      "passage": "Editors typically need a bachelor’s degree in communications, journalism, or English, along with writing and proofreading experience.",
+      "exactText": false,
+      "covers": "Editors, whole U.S. Page last changed October 29, 2026. It says “typically”. This is from the page’s summary. Its How to Become One section has its own version, which says the degree, “combined with previous writing and proofreading experience, is typically required to be an editor.”"
+    },
+    {
+      "id": "f18",
+      "question": "howToStart",
+      "field": "howToStart",
+      "fact": "People with other backgrounds may also find jobs as editors if they can show strong writing skills.",
+      "source": "bls-editors",
+      "passage": "Candidates with other backgrounds who can show strong writing skills also may find jobs as editors.",
+      "exactText": false,
+      "covers": "Editors, whole U.S. Page last changed October 29, 2026. It says “may”. “Other backgrounds” follows the sentence about the degree in f16. The page doesn’t say whether it means another major or no degree."
+    },
+    {
+      "id": "f19",
+      "question": "howToStart",
+      "field": "howToStart",
+      "fact": "Many editors start in another job, as an editorial assistant, writer or reporter.",
+      "source": "bls-editors",
+      "passage": "Many editors start off as editorial assistants, writers, or reporters.",
+      "exactText": false,
+      "covers": "Editors, whole U.S. Page last changed October 29, 2026. It says “many”, not all."
+    },
+    {
+      "id": "f20",
+      "question": "howToStart",
+      "field": "howToStart",
+      "fact": "Working on a high school or college newspaper is one way to get experience. Magazines, radio and TV stations, and advertising and publishing companies are others.",
+      "source": "bls-editors",
+      "passage": "Editors can gain experience by working on high school and college newspapers and for magazines, radio and television stations, advertising and publishing companies.",
+      "exactText": false,
+      "covers": "Editors, whole U.S. Page last changed October 29, 2026. It says “can”."
+    },
+    {
+      "id": "f21",
+      "question": "howToStart",
+      "field": "howToStart",
+      "fact": "Editors who cover one subject may need work experience related to it.",
+      "source": "bls-editors",
+      "passage": "Editors who deal with specific subject matter may need related work experience.",
+      "exactText": false,
+      "covers": "Editors, whole U.S. Page last changed October 29, 2026. Editors who cover a specific subject only. It says “may”. The page’s example is fashion editors."
+    },
+    {
+      "id": "f22",
+      "question": "howToStart",
+      "field": "howToStart",
+      "fact": "When O*NET asked what a new hire needs, a bachelor’s degree was the most common answer. Some said that some college, or a two-year degree, is enough.",
+      "source": "onet-editors",
+      "passage": "How much education does a new hire need to perform a job in this occupation? Respondents said: / 69% / responded: / Bachelor’s degree required / 16% / responded: / Some college, no degree required / 12% / responded: / Associate’s degree or other 2-year degree required",
+      "exactText": true,
+      "covers": "New hires in this job, whole U.S., from O*NET’s survey. The slashes separate lines on the page.",
+      "figureLeftOut": "69% bachelor’s, 16% some college but no degree, 12% associate’s"
+    },
+    {
+      "id": "f23",
+      "question": "license",
+      "field": "license",
+      "fact": "O*NET’s license lookup shows no nationwide license for this job.",
+      "source": "onet-editor-licenses",
+      "passage": "No licenses were found nationwide.",
+      "exactText": true,
+      "covers": "Editors, whole U.S. The page has no date. It shows what the lookup found, which isn’t a statement that none exists."
+    },
+    {
+      "id": "f24",
+      "question": "license",
+      "field": "license",
+      "fact": "The lookup shows no state license for this job in California. The pages for the other 49 states and D.C. say the same.",
+      "source": "onet-editor-licenses-california",
+      "passage": "No licenses were found in California.",
+      "exactText": true,
+      "covers": "California, as the example. The page has no date. All 51 pages were opened on January 1, 2027, and each says “No licenses were found in” that state.",
+      "figureLeftOut": "51 of 51 (50 states and D.C.) show none"
+    }
+  ],
+  "gaps": [],
+  "flags": [
+    "This job has no plan, so “question” holds the field’s name.",
+    "License: “Usually not needed” can rest on f23 and f24, the way it does for other jobs with no license. The content models ask the text to say that rules vary by state, but no source shows that for editors: the lookup found no license in any state. Don’t write that rules vary by state. Puerto Rico, Guam, the Virgin Islands, American Samoa and the Northern Mariana Islands also showed none.",
+    "The BLS page has no license section. The page-reading tool reported that it mentions licensing and certification only in the general description of its tabs, not about editors.",
+    "bls.gov refused a plain download (error 403), so its page was read with the page-reading tool. That tool gives long sentences in short pieces, and they’re joined here. None was seen in the page’s own text, so every BLS passage is marked “exactText”: false. Each came back with the same words in at least two readings. A person should compare them with the page. Apostrophes were straight in some readings and are curly here.",
+    "careeronestop.org refused the download and the page-reading tool (error 403 both times). It’s the official list’s source for licenses by state. O*NET’s lookup is used because CareerOneStop wouldn’t open, and it says its license data comes from the Analyst Resource Center. The official list names O*NET for daily tasks, not licenses.",
+    "The hard parts are f10 to f14, so that the description isn’t only good news. f19 matters too: many editors start in another job first.",
+    "f16 and f17 word the degree differently, because one is the page’s Education section and the other is its summary. They agree on the three fields of study.",
+    "Not a field the drafter writes, but useful for guides: the BLS page’s job outlook section projects a drop for editors at print newspapers and magazines, and says that demand for reading for pleasure “may support” demand for book editors. That was read twice, but only once word for word. Scripts fill in the growth figure."
+  ]
+}

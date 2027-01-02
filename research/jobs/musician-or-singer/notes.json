@@ -1,0 +1,70 @@
+[
+  {
+    "about": "passages to compare",
+    "note": "The researcher couldn’t see the Bureau of Labor Statistics (BLS) passages in the page’s own text, because bls.gov blocked a direct download. Before signing, compare description b, c and d, and howToStart a, with https://www.bls.gov/ooh/entertainment-and-sports/musicians-and-singers.htm. Take extra care with howToStart a, which was joined from pieces, and with description d, which came back in pieces in at least one reading. Description a, howToStart b and all four license passages were seen in the page’s own text."
+  },
+  {
+    "about": "description",
+    "note": "The text says “performs” without “plays or sings”, because the job’s name shows above it. “Studios” is short for recording studios, to fit the limit of 120 characters (fact f1)."
+  },
+  {
+    "about": "description a",
+    "note": "This comes from O*NET, which lists tasks for the whole job, so not everyone does each one (fact f9). BLS lists practicing and rehearsing as typical too (facts f3 and f4)."
+  },
+  {
+    "about": "description c",
+    "note": "“Travels often” is BLS’s “travel frequently”. It includes local trips, as well as trips around the country and abroad (fact f16)."
+  },
+  {
+    "about": "description d",
+    "note": "The same BLS sentence says that musicians and singers may have long periods of unemployment between jobs (fact f19). There was no room for it. The Music Performance guide should say it in its own text, because it matters to a student."
+  },
+  {
+    "about": "description",
+    "note": "Other hard parts left out for space: irregular hours, by day or night, on weekdays and weekends (facts f17 and f18). Performers may need a full-time job in another field (fact f20). Smaller audiences for classical music and less church activity may slow job growth (fact f21)."
+  },
+  {
+    "about": "description",
+    "note": "Work left out for space: auditioning (facts f5 and f12), booking places to perform (fact f6), promoting their careers (fact f7), giving private lessons (fact f13) and writing their own music (fact f14)."
+  },
+  {
+    "about": "howToStart",
+    "note": "The page shows the starting degree just before this line. This job’s figures aren’t in yet. BLS says that musicians and singers typically don’t need formal education after high school to start (fact f22). If the figures show something else, this line needs another look."
+  },
+  {
+    "about": "howToStart a",
+    "note": "BLS says “extensive training and regular practice” (fact f25). “Regular practice” was left out for space, and the description already says that they practice."
+  },
+  {
+    "about": "howToStart b",
+    "note": "This comes from O*NET’s survey, which gives no percentages for this job and doesn’t say which jobs. It also says that some jobs require less than a high school diploma, and some a post-baccalaureate certificate (fact f29). There was no room for those. The page shows the usual starting education just before this line, so “some jobs” reads as the exception. This line replaced one about classical and opera performers after the checker’s first round."
+  },
+  {
+    "about": "howToStart",
+    "note": "Left out for space: people going into some kinds of music, such as classical or opera, may choose to earn a bachelor’s or higher degree (fact f23), in a field such as music theory or performance (fact f24). BLS doesn’t say that they need one. The Music Performance guide should say this in its own line about this job. Also left out: they typically start at a young age, with private lessons and school classes (fact f26), it may take many auditions to get hired (fact f27), and talent alone isn’t enough for most to find work (fact f28)."
+  },
+  {
+    "about": "license",
+    "note": "No source says in one sentence that this job needs no license, so “usually” rests on O*NET’s license lookup. It shows no nationwide license (fact f30). The researcher opened it for every state and D.C. on January 1, 2027, and each showed none: 51 of 51 (fact f31). The passages cover only the nationwide page and California, as an example. To repeat the check, use the state menu at https://www.onetonline.org/link/locallicenses/27-2042.00"
+  },
+  {
+    "about": "license",
+    "note": "The content models say a license line should say that rules vary by state. This one doesn’t, because the lookup shows no state with a license for this job."
+  },
+  {
+    "about": "license c and d",
+    "note": "“Vary by city” rests on two examples. Cambridge, Massachusetts, requires street performers to have a permit (fact f34, from a January 2023 notice on the city’s page), and Boston doesn’t (fact f35). These are permits to perform in public places, not licenses to work as a musician. Neither city is on the official source list, because nothing on the list covers this. If you’d rather keep only “Usually not needed”, cut the second sentence and its two proofs."
+  },
+  {
+    "about": "license",
+    "note": "Left out because it’s a different job: teaching music in schools typically requires a bachelor’s degree and a teaching license, and the rules vary by state (facts f32 and f33)."
+  },
+  {
+    "about": "mostlySelfEmployed",
+    "note": "This is yes, as Richard approved. His rule is that 20% or more counts as yes, and BLS shows that 47.8% of people in this job worked for themselves in 2025 (48% on the BLS page). That’s just under half, so nothing in the text says “most”. The yes adds the line that pay covers employees only."
+  },
+  {
+    "about": "pay",
+    "note": "For whoever adds the figures: BLS gives this job’s pay by the hour only, with a median of $47.80 in May 2025 and no yearly figure. Hourly pay can mislead here, because many people in this job find only part-time or on-and-off work (fact f19)."
+  }
+]

@@ -1,0 +1,843 @@
+{
+  "id": "data-science",
+  "version": "aad6863fce64",
+  "rounds": [
+    {
+      "round": 1,
+      "date": "2027-01-02",
+      "results": [
+        {
+          "where": "tagline",
+          "claim": "Combine coding, statistics and math to learn from data, then explain what you found.",
+          "source": "abet-data-science-accreditation",
+          "result": "supported",
+          "why": "The quote is exact. ABET names computing, statistics and math.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "tagline",
+          "claim": "Combine coding, statistics and math to learn from data, then explain what you found.",
+          "source": "abet-computing-criteria-2026-2027",
+          "result": "supported",
+          "why": "The quote is exact, in the 2026–2027 rules. They list data analysis, and “communication of the knowledge obtained from the data”.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "tagline",
+          "claim": "Combine coding, statistics and math to learn from data, then explain what you found.",
+          "source": "bls-data-scientists",
+          "result": "supported",
+          "why": "Both sentences are on the page, last changed November 30, 2026. bls.gov refused the download, so I read it with the page-reading tool, which gave these exact words.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "whatItsLike.overview a",
+          "claim": "Data science mixes computing, statistics and math.",
+          "source": "abet-data-science-accreditation",
+          "result": "supported",
+          "why": "The quote is exact, and it’s about data science programs in general.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "whatItsLike.overview b",
+          "claim": "In accredited programs, which an outside group has checked, you get data, prepare it, study it and explain what it shows.",
+          "source": "abet-computing-criteria-2026-2027",
+          "result": "supported",
+          "why": "All four steps are required topics, and the sentence limits itself to accredited programs.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "whatItsLike.overview c",
+          "claim": "At UC San Diego, you take calculus and linear algebra",
+          "source": "uc-san-diego-data-science-catalog",
+          "result": "source-problem",
+          "why": "The claim is still true, but this catalog page is an old copy. The server says it last changed June 16, 2021, and its footer says 2021. The current catalog is https://catalog.ucsd.edu/curric/DSC-ug.html, changed November 4, 2026. It lists MATH 18 and MATH 20A, 20B and 20C for every data science major. Replace the source record, and recheck every fact that uses it (f8, f16, f29, f62, f78).",
+          "sendTo": "researcher"
+        },
+        {
+          "where": "whatItsLike.overview d",
+          "claim": "At Michigan Tech, you take calculus and linear algebra",
+          "source": "michigan-tech-data-science-four-year-outline",
+          "result": "supported",
+          "why": "Both are in the first year of the 2026–2027 outline, revised June 10, 2026.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "whatItsLike.overview",
+          "claim": "linear algebra, which is math with grids of numbers",
+          "source": "none",
+          "result": "source-problem",
+          "why": "Nothing saved proves this explanation, and the reviewer note says no source words it that way. f28 states it, but its passage only names linear algebra. MIT’s course page, already a source here, calls it “a basic subject on matrix theory and linear algebra”. Save that, or find a page that explains a matrix, so the explanation has something behind it.",
+          "sendTo": "researcher"
+        },
+        {
+          "where": "whatItsLike.firstYearCourses",
+          "claim": "Calculus I; Introduction to programming",
+          "source": "minnesota-data-science-four-year-plan",
+          "result": "supported",
+          "why": "The first year has Calculus I and an introduction to computing and programming. It’s the college’s sample plan.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "whatItsLike.firstYearCourses",
+          "claim": "Calculus I; Introduction to programming; Introduction to statistics; Introduction to data science",
+          "source": "michigan-tech-data-science-four-year-outline",
+          "result": "supported",
+          "why": "The first year has all four. “Explorations in Data Science” is the data science class.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "whatItsLike.firstYearCourses",
+          "claim": "Calculus I; Introduction to programming; Introduction to statistics",
+          "source": "bowie-state-data-science-four-year-plan",
+          "result": "supported",
+          "why": "The first year has all three. The passage cuts off two names that run onto a second line: “Fundamentals of Computer Science & Data Concepts” and “Programming for Data Science”. The file is from April 2024.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "whatItsLike.firstYearCourses",
+          "claim": "Calculus I; Introduction to statistics; Introduction to data science",
+          "source": "montgomery-college-data-science-degree",
+          "result": "supported",
+          "why": "All three are in the first two semesters. Students can take Biostatistics in place of Elements of Statistics.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "whatItsLike.inCollege.tags",
+          "claim": "Writing code",
+          "source": "bls-data-scientists",
+          "result": "supported",
+          "why": "The page says students must learn programming languages made for data. bls.gov refused the download, so I read it with the page-reading tool, which gave these exact words.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "whatItsLike.inCollege.tags",
+          "claim": "Applied statistics; Linear algebra",
+          "source": "abet-computing-criteria-2026-2027",
+          "result": "supported",
+          "why": "The quote is exact. Both are required topics in accredited programs.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "whatItsLike.inCollege.tags",
+          "claim": "Getting data ready",
+          "source": "abet-computing-criteria-2026-2027",
+          "result": "supported",
+          "why": "“Data preparation and integration” is a required topic in accredited programs.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "whatItsLike.inCollege.tags",
+          "claim": "Data ethics and privacy",
+          "source": "abet-computing-criteria-2026-2027",
+          "result": "supported",
+          "why": "The quote is exact. Both are required topics in accredited programs.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "whatItsLike.inCollege.tags",
+          "claim": "A big project",
+          "source": "abet-computing-criteria-2026-2027",
+          "result": "supported",
+          "why": "The quote is exact. A major project is required in accredited programs.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "whatItsLike.atWork.tags",
+          "claim": "Cleaning up data",
+          "source": "onet-data-scientists",
+          "result": "supported",
+          "why": "“Clean and manipulate raw data” is a listed task.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "whatItsLike.atWork.tags",
+          "claim": "Building math models",
+          "source": "onet-operations-research-analysts",
+          "result": "supported",
+          "why": "The first listed task is to formulate mathematical models of problems.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "whatItsLike.atWork.tags",
+          "claim": "Presenting results",
+          "source": "onet-data-scientists",
+          "result": "supported",
+          "why": "The quote is exact. It’s a listed task.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "whatItsLike.atWork.tags",
+          "claim": "Fixing software",
+          "source": "onet-software-developers",
+          "result": "supported",
+          "why": "“Modify existing software to correct errors” is a listed task.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "whatItsLike.atWork.tags",
+          "claim": "Time pressure; Mostly sitting",
+          "source": "onet-data-scientists",
+          "result": "supported",
+          "why": "The figures are right: 52% face time pressure once a week or more but not every day, and 76% sit continually or almost continually.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "whatItsLike.sliders light-math-to-math-heavy",
+          "claim": "Classes can include calculus, linear algebra and probability.",
+          "source": "abet-computing-criteria-2026-2027",
+          "result": "supported",
+          "why": "Linear algebra and probability are required in accredited programs. Calculus is in every college plan cited. UConn does say that its majors “aren’t pure math programs”, which fits a 4.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "whatItsLike.sliders light-coding-to-coding-heavy",
+          "claim": "Students learn coding languages for data, and data scientists write code.",
+          "source": "bls-data-scientists",
+          "result": "supported",
+          "why": "Both halves are on the page. Michigan Tech’s first year has three coding classes, which supports a 4.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "whatItsLike.sliders data-and-things-to-people",
+          "claim": "You work mostly with data, then explain the results to other people.",
+          "source": "onet-data-scientists",
+          "result": "supported",
+          "why": "The tasks are mainly about data and models, and Social is the lowest interest rating (11). Presenting results is also a listed task.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "whatItsLike.sliders solo-work-to-team-work",
+          "claim": "Teamwork matters in software and operations research jobs.",
+          "source": "onet-software-developers",
+          "result": "supported",
+          "why": "71% called working in a team “Extremely important”. BLS also says operations research analysts “typically work on teams”.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "whatItsLike.sliders solo-work-to-team-work",
+          "claim": "The evidence has nothing like this for data scientists, so a 3 is possible.",
+          "source": "onet-data-scientists",
+          "result": "source-problem",
+          "why": "This part of the reason is a gap in the research, not in the sources. The O*NET page already in use rates “Work With or Contribute to a Work Group or Team” for data scientists, and the top answer is “Very important” (35%). Minnesota’s FAQ page, also in use, says an entry-level data scientist “works as part of a team”. Save both. The 4 then has support for all three jobs, and the note no longer has to leave out the main one.",
+          "sendTo": "researcher"
+        },
+        {
+          "where": "whatItsLike.sliders job-after-a-bachelors-to-graduate-school",
+          "claim": "A bachelor’s (four-year) degree can be enough. Some jobs require more school.",
+          "source": "bls-data-scientists",
+          "result": "supported",
+          "why": "The page says data scientists typically need at least a bachelor’s, and some jobs require a master’s or doctoral degree.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "whatItsLike.sliders job-after-a-bachelors-to-graduate-school",
+          "claim": "A master’s leads for operations research analysts, and a bachelor’s leads by far for software developers.",
+          "source": "onet-operations-research-analysts",
+          "result": "supported",
+          "why": "The figures are right: 43% master’s and 33% bachelor’s here, and 85% bachelor’s on the software developer page. A 3 fits.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "whatItsLike.dayInTheLife 9:30 am",
+          "claim": "The first of back-to-back data science classes",
+          "source": "virginia-data-science-student-week-2025",
+          "result": "supported",
+          "why": "The page says “two data science classes back to back at 9:30 a.m. and 11 a.m.”",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "whatItsLike.dayInTheLife 11 am",
+          "claim": "A math class made for data science",
+          "source": "virginia-data-science-student-week-2025",
+          "result": "supported",
+          "why": "The class is called Mathematics for Data Science.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "whatItsLike.dayInTheLife 2 pm",
+          "claim": "Back to class after a quick lunch at home",
+          "source": "virginia-data-science-student-week-2025",
+          "result": "supported",
+          "why": "The student runs home for a quick lunch before a 2 p.m. class.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "whatItsLike.dayInTheLife 3:15 pm",
+          "claim": "A walk, more work or a nap",
+          "source": "virginia-data-science-student-week-2025",
+          "result": "supported",
+          "why": "Class ends “around 3:15 p.m.”, and the page lists all three.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "whatItsLike.dayInTheLife 7 pm",
+          "claim": "A chapter meeting of a data science student group",
+          "source": "virginia-data-science-student-week-2025",
+          "result": "supported",
+          "why": "It’s a chapter meeting of a data science fraternity at 7 p.m. “Busy” fits too, because the student calls Tuesday the busiest day.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "whoItFits.interestScores R",
+          "claim": "You work with software more than with tools or machines.",
+          "source": "onet-software-developer-interests",
+          "result": "supported",
+          "why": "The ratings are right: 20, 15 and 44 for the three jobs. They support a 2.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "whoItFits.interestScores I",
+          "claim": "You look for patterns in data and test whether your predictions are right.",
+          "source": "onet-data-scientist-interests",
+          "result": "supported",
+          "why": "The ratings are right: 100, 88 and 84, the highest for every job. Testing models for accurate prediction is a listed data scientist task.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "whoItFits.interestScores A",
+          "claim": "You make charts to show results, but artistic work is a small part.",
+          "source": "onet-data-scientist-interests",
+          "result": "supported",
+          "why": "The ratings are right: 27, 20 and 23. Making charts is a listed task.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "whoItFits.interestScores S",
+          "claim": "You explain results to people, but helping or teaching isn’t the focus.",
+          "source": "onet-data-scientist-interests",
+          "result": "supported",
+          "why": "The ratings are right: 11, 17 and 14, at or near the bottom for every job.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "whoItFits.interestScores E",
+          "claim": "Some jobs involve persuading managers to act on what you found.",
+          "source": "bls-operations-research-analysts",
+          "result": "supported",
+          "why": "The page says analysts “need to be able to persuade managers and executives to accept their recommendations”. The O*NET ratings are right too: 12, 36 and 15.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "whoItFits.interestScores C",
+          "claim": "You clean up data, keep it organized and check that models are accurate.",
+          "source": "onet-data-scientist-interests",
+          "result": "supported",
+          "why": "The ratings are right: 73, 79 and 77, second for every job. Cleaning data and checking models are listed tasks.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "whoItFits.loveIt 1-4",
+          "claim": "Finding patterns and testing them; math and code; cleaning up information; making charts",
+          "source": "onet-data-scientists",
+          "result": "supported",
+          "why": "Each matches a listed task or a required class topic.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "whoItFits.thinkTwice 1",
+          "claim": "advanced math, such as calculus and linear algebra",
+          "source": "michigan-tech-data-science-four-year-outline",
+          "result": "supported",
+          "why": "Both are required in the first year there. Current pages for UC San Diego, UConn and UC Berkeley also require calculus.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "whoItFits.thinkTwice 2",
+          "claim": "write code in class and at work",
+          "source": "bls-data-scientists",
+          "result": "supported",
+          "why": "The page says data scientists must write code, and students must learn programming languages.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "whoItFits.thinkTwice 3",
+          "claim": "sit for almost all of the workday",
+          "source": "onet-data-scientists",
+          "result": "supported",
+          "why": "The top answer was “Continually or almost continually”: 76% here, 71% for operations research analysts and 95% for software developers.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "whoItFits.thinkTwice 4",
+          "claim": "Some data scientist jobs require one.",
+          "source": "bls-data-scientists",
+          "result": "supported",
+          "why": "The page says “some jobs require a master’s or doctoral degree”.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "careers.jobs data-scientist a",
+          "claim": "New hires most often need a bachelor’s, with a master’s close behind.",
+          "source": "onet-data-scientists",
+          "result": "supported",
+          "why": "The survey answers are right: 48% and 44%.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "careers.jobs data-scientist b",
+          "claim": "Some data analyst jobs want this major too.",
+          "source": "portland-state-data-science-careers",
+          "result": "supported",
+          "why": "The page says the listed jobs “either require or prefer” this degree, and several are data analyst jobs. “Some” fits a list of examples. The record gives no date, but the page’s own data says June 7, 2025.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "careers.jobs operations-research-analyst a",
+          "claim": "For federal jobs, enough math and statistics classes, including calculus, can replace an operations research degree.",
+          "source": "opm-operations-research-series-1515",
+          "result": "supported",
+          "why": "The page says a degree in the field “or” 24 semester hours in math, statistics and similar subjects, with 3 in calculus. opm.gov refused the download, so I read it with the page-reading tool, which gave these exact words. The page has no date.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "careers.jobs software-developer a",
+          "claim": "The University of Minnesota points students who want this job to computer science.",
+          "source": "minnesota-data-science-faqs",
+          "result": "supported",
+          "why": "Both quotes are exact. The page tells students to choose between software engineer and data scientist.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "careers.whatAiChanges a",
+          "claim": "Software developers can use AI to write, test and explain code.",
+          "source": "bls-ai-case-studies",
+          "result": "supported",
+          "why": "The page says developers can use it to “develop, test, and document code”. bls.gov refused the download, so I read it with the page-reading tool, which gave these exact words. See the next item for what follows it.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "careers.whatAiChanges b",
+          "claim": "Statistics experts warn not to trust it blindly,",
+          "source": "asa-ethical-ai-statement",
+          "result": "supported",
+          "why": "The quote is exact, from October 8, 2024.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "careers.whatAiChanges c",
+          "claim": "and data scientists still explain results.",
+          "source": "bls-data-scientists",
+          "result": "supported",
+          "why": "The page says they “must be able to convey the results of their analysis”. bls.gov refused the download, so I read it with the page-reading tool, which gave these exact words.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "careers.whatAiChanges",
+          "claim": "Left out: the effect of AI on these jobs is very uncertain.",
+          "source": "bls-ai-impacts-factsheet",
+          "result": "writing-problem",
+          "why": "The text fits “probablyNot”, but it leaves out a hard fact. BLS says “the uncertainty about potential impacts remains very high” (f116, confirmed, November 30, 2026), and names computer and math jobs among those most affected. In the article cited for a, the very next sentence calls the effects on software developers “highly uncertain”. All three jobs have a “Very high” AI rating. Nothing here or in the reviewer notes says so. Add a short line, such as “No one knows yet how big the change will be”, with f116 as proof.",
+          "sendTo": "drafter"
+        },
+        {
+          "where": "careers.beforeFirstJob 1 a",
+          "claim": "Look through free U.S. government data on Data.gov,",
+          "source": "data-gov-home",
+          "result": "supported",
+          "why": "The quote is exact. The page calls itself the home of the U.S. government’s open data.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "careers.beforeFirstJob 1 b",
+          "claim": "or make charts with CODAP, a free website.",
+          "source": "codap-home",
+          "result": "source-problem",
+          "why": "The claim is right, but the saved passage doesn’t mention charts. Add this line from the same page to f118 and the guide: “Easily transform data, create graphs, and generate maps through simple drag-and-drop actions.” The step “Make charts from real data with CODAP” in the high school route relies on the same fact.",
+          "sendTo": "researcher"
+        },
+        {
+          "where": "careers.beforeFirstJob 2 a",
+          "claim": "At DataFest, teams of college students work around the clock on a large set of data.",
+          "source": "asa-datafest",
+          "result": "supported",
+          "why": "The quote is exact. The page looks old, but f96 shows that Duke held one in 2026.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "careers.beforeFirstJob 3 a",
+          "claim": "Portland State says you may need an internship or related part-time job to find work.",
+          "source": "portland-state-data-science-careers",
+          "result": "supported",
+          "why": "The quote is exact, and the guide keeps “may”.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "getReady.howYouGetIn a",
+          "claim": "Some colleges limit spots",
+          "source": "uc-san-diego-data-science-catalog",
+          "result": "source-problem",
+          "why": "The claim is still true, but the quote is out of date. This page last changed in June 2021. The current catalog, https://catalog.ucsd.edu/curric/DSC-ug.html, says the university has declared the major “selective”, not “capped”. Use the current page and its words.",
+          "sendTo": "researcher"
+        },
+        {
+          "where": "getReady.howYouGetIn b",
+          "claim": "Some colleges limit spots",
+          "source": "uc-davis-data-science-catalog",
+          "result": "supported",
+          "why": "The quote is exact, in the 2026–2027 catalog.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "getReady.howYouGetIn c",
+          "claim": "or make you apply to the major after you enroll.",
+          "source": "minnesota-data-science-admissions",
+          "result": "supported",
+          "why": "The quote is exact.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "getReady.howYouGetIn d",
+          "claim": "or make you apply to the major after you enroll.",
+          "source": "virginia-data-science-admissions",
+          "result": "supported",
+          "why": "The quote is exact. The page also describes a newer early choice, called Assured Enrollment, for students already in their first year there.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "getReady.whatToDo.highSchool a",
+          "claim": "Take math every year, through precalculus if you can.",
+          "source": "california-math-competencies-2025",
+          "result": "supported",
+          "why": "The quote is exact, and precalculus is its fourth-year choice for data science. It covers California only. No national source for high school classes is approved yet. BLS, already a source here, tells future data scientists to take calculus, linear algebra, and probability and statistics (f90), which could back this up.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "getReady.whatToDo.highSchool b",
+          "claim": "Take math every year, through precalculus if you can.",
+          "source": "connecticut-data-science-preparation",
+          "result": "supported",
+          "why": "The quote is exact. UConn goes further and says calculus too, which the grade 12 step covers.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "getReady.whatToDo.communityCollege a",
+          "claim": "Start calculus early. The full series can take several terms.",
+          "source": "uc-data-science-transfer-pathway",
+          "result": "supported",
+          "why": "The page says two to four terms, and tells students to start early.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "getReady.collegesLookFor.everyone 1",
+          "claim": "Colleges in a national survey put these first for first-year students.",
+          "source": "nacac-admission-factors",
+          "result": "supported",
+          "why": "The quote is exact. It covers four-year colleges that belong to the association, fall 2023.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "getReady.collegesLookFor.everyone 2",
+          "claim": "The University of California requires several years of it.",
+          "source": "uc-first-year-subject-requirements",
+          "result": "supported",
+          "why": "The quote is exact: three years required, and a fourth strongly recommended.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "getReady.collegesLookFor.everyone 3",
+          "claim": "For the major, the University of Minnesota looks at technical grades.",
+          "source": "minnesota-data-science-admissions",
+          "result": "supported",
+          "why": "The quote is exact. Only grades from classes taken at Minnesota count.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "getReady.collegesLookFor.everyone 4",
+          "claim": "UC Berkeley weighs this when enrolled students apply to the major.",
+          "source": "uc-berkeley-data-science-declaring",
+          "result": "supported",
+          "why": "The page says it evaluates “both academic and non-academic achievements”, for students not admitted to the major at first.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "getReady.collegesLookFor.transfer 1",
+          "claim": "UC Berkeley requires both before you transfer.",
+          "source": "uc-berkeley-data-science-transfer",
+          "result": "supported",
+          "why": "The quote is exact. The star points to a note about checking assist.org.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "getReady.collegesLookFor.transfer 2",
+          "claim": "UC San Diego asks for a class in Java, C, C++ or Python.",
+          "source": "uc-san-diego-data-science-catalog",
+          "result": "source-problem",
+          "why": "The claim is still true, but it’s the same 2021 page, and its list is headed “Effective Fall 2021”. The current catalog, https://catalog.ucsd.edu/curric/DSC-ug.html, has the same sentence.",
+          "sendTo": "researcher"
+        },
+        {
+          "where": "getReady.collegesLookFor.transfer 3",
+          "claim": "It’s on the University of California’s list of transfer classes.",
+          "source": "uc-data-science-transfer-pathway",
+          "result": "supported",
+          "why": "The quote is exact.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "getReady.collegesLookFor.transfer 4",
+          "claim": "UNC Charlotte sets a minimum GPA.",
+          "source": "charlotte-data-science-transfer",
+          "result": "supported",
+          "why": "The quote is exact: 2.0 to get into the School of Data Science. The page is about graduates of two partner community colleges.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "getReady.collegesLookFor.transfer 4",
+          "claim": "At UC campuses, it can vary.",
+          "source": "uc-data-science-transfer-pathway",
+          "result": "supported",
+          "why": "The quote is exact.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "getReady.pathway.communityCollege.beforeTransfer",
+          "claim": "Left out: you may have to choose data science when you apply to transfer, because you may not get another chance.",
+          "source": "uc-san-diego-data-science-catalog",
+          "result": "source-problem",
+          "why": "The evidence misses this hard fact. UC San Diego’s current catalog (https://catalog.ucsd.edu/curric/DSC-ug.html) says transfer students “must indicate on the UC application” that they want the major, and those admitted in fall 2025 or later “will no longer be allowed to apply to selective majors” after their first year. Its department page says they’re “no longer eligible to apply”: https://datascience.ucsd.edu/prospective-students/selective-major-application/. UC Berkeley, already a source, says “You must choose Data Science on your UC Berkeley application.” The route only says, after transfer, “Ask if you still have to apply to the major”, which could be too late. Save the fact, so the drafter can add a step before transfer.",
+          "sendTo": "researcher"
+        },
+        {
+          "where": "getReady.tips 1",
+          "claim": "It’s a free weekly activity that uses New York Times graphs.",
+          "source": "asa-k12-statistics-resources",
+          "result": "supported",
+          "why": "The quote is exact. New graphs come out on most Wednesdays from September to April.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "getReady.tips 2",
+          "claim": "Ask a counselor if you can take it free at a community college. In California, state university programs may help.",
+          "source": "california-math-competencies-2025",
+          "result": "writing-problem",
+          "why": "The passage is exact, and the California programs are right. But the guide leaves out the limit in the same passage: precalculus at California community colleges “is more limited now”. A California student could be sent to a class that isn’t there. Say that fewer California community colleges offer it now, or put the state university programs first for California.",
+          "sendTo": "drafter"
+        },
+        {
+          "where": "getReady.tips 3",
+          "claim": "Harvard’s free online class teaches Python, a coding language.",
+          "source": "harvard-cs50-python",
+          "result": "supported",
+          "why": "The quote is exact. Turning in work needs an edX account, so the advice to check age rules fits.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "getReady.tips 4",
+          "claim": "Study with MIT’s free online class.",
+          "source": "mit-opencourseware-linear-algebra",
+          "result": "supported",
+          "why": "The page is a full linear algebra class from spring 2010.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "getReady.tips 4",
+          "claim": "It gives no credit",
+          "source": "mit-opencourseware-about",
+          "result": "supported",
+          "why": "The quotes are exact. The page also says it’s free and needs no account.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "getReady.tips 5",
+          "claim": "Many community colleges are behind on this.",
+          "source": "baumer-horton-data-science-transfer-pathways",
+          "result": "writing-problem",
+          "why": "The passage is exact, but it’s from January 2023, and the guide says “are” with no date. Colleges have added data science degrees since, and I found no newer national count. Students don’t see the reviewer note that gives the date. Use words that stay true, such as “Not every community college teaches it”. The paper also came out in Harvard Data Science Review in January 2023 (https://doi.org/10.1162/99608f92.e2720e81), but that site refused both the download and the page-reading tool.",
+          "sendTo": "drafter"
+        },
+        {
+          "where": "getReady.tips 5",
+          "claim": "Some in California share online classes.",
+          "source": "california-virtual-campus-students",
+          "result": "writing-problem",
+          "why": "Source says you “must currently be enrolled at a California community college” in the exchange. The guide drops that limit, so a student in another state could think these classes are open to them. Say that they share them with each other’s students.",
+          "sendTo": "drafter"
+        }
+      ],
+      "quotes": [
+        {
+          "words": "The best data scientists have one thing in common: unbelievable curiosity.",
+          "link": "https://www.sciencefriday.com/articles/10-questions-for-the-nations-first-chief-data-scientist/",
+          "result": "supported",
+          "why": "The words are exact, and DJ Patil says them in the interview published April 19, 2016. The title calls Patil the nation’s first chief data scientist, which matches the description. Nothing around the quote changes its meaning. The page says the interview was edited for space and clarity."
+        }
+      ]
+    },
+    {
+      "round": 2,
+      "date": "2027-01-02",
+      "results": [
+        {
+          "where": "whatItsLike.overview c",
+          "claim": "At UC San Diego, you take calculus and linear algebra",
+          "source": "uc-san-diego-data-science-undergraduate-catalog",
+          "result": "supported",
+          "why": "Fixed. The current catalog, last changed November 4, 2026, has the exact passage. Every data science major takes linear algebra (MATH 18 or its honors version) and three calculus classes.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "whatItsLike.overview e",
+          "claim": "linear algebra, which is math with grids of numbers",
+          "source": "mit-opencourseware-linear-algebra",
+          "result": "supported",
+          "why": "Fixed. MIT’s page has the exact words, “a basic subject on matrix theory and linear algebra”. This ties linear algebra to matrices, and the next source says what a matrix is. It takes both to prove the explanation.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "whatItsLike.overview f",
+          "claim": "linear algebra, which is math with grids of numbers",
+          "source": "openstax-college-algebra-matrices",
+          "result": "supported",
+          "why": "Fixed. The passage is exact: a matrix is “a rectangular array of numbers” in rows and columns, which “grid” says in plain words. The page gives the book’s publication date as December 21, 2021, as the record does.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "whatItsLike.sliders light-math-to-math-heavy",
+          "claim": "UC San Diego adds a series of calculus classes.",
+          "source": "uc-san-diego-data-science-undergraduate-catalog",
+          "result": "supported",
+          "why": "This is part of the reason for the 4, and it relies on the replaced source. The current catalog lists MATH 20A, 20B and 20C, and names all three as calculus.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "whatItsLike.sliders solo-work-to-team-work",
+          "claim": "Working on a team matters in all of these jobs.",
+          "source": "onet-data-scientists",
+          "result": "supported",
+          "why": "Fixed. The passage is exact: 35% said “Very important”. O*NET’s details page adds 30% “Extremely important” and 22% “Important”, so it was the most common answer, but not a majority, as the reason says.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "whatItsLike.sliders solo-work-to-team-work",
+          "claim": "Working on a team matters in all of these jobs.",
+          "source": "minnesota-data-science-faqs",
+          "result": "supported",
+          "why": "The passage is exact: an entry-level data scientist “works as part of a team to build models from data”. It’s one college’s description, and the reason names the college.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "whatItsLike.sliders solo-work-to-team-work",
+          "claim": "Working on a team matters in all of these jobs.",
+          "source": "onet-software-developers",
+          "result": "supported",
+          "why": "The passage is exact: 71% said that working with a team is “Extremely important”.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "whatItsLike.sliders solo-work-to-team-work",
+          "claim": "Working on a team matters in all of these jobs.",
+          "source": "bls-operations-research-analysts",
+          "result": "supported",
+          "why": "BLS says “Operations research analysts typically work on teams.” The page was last changed October 29, 2026. BLS refused the download, so I used the page-reading tool.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "careers.whatAiChanges a",
+          "claim": "Software developers can use AI to write and test code.",
+          "source": "bls-ai-case-studies",
+          "result": "supported",
+          "why": "The sentence is shorter now and still matches: developers “can use GenAI to develop, test, and document code”. The article is from February 2025. BLS refused the download, so I used the page-reading tool.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "careers.whatAiChanges b",
+          "claim": "Data scientists still have to explain their results to people.",
+          "source": "bls-data-scientists",
+          "result": "supported",
+          "why": "The new wording matches. BLS says they “must be able to convey the results of their analysis to technical and nontechnical audiences”. The page was last changed November 30, 2026. BLS refused the download, so I used the page-reading tool.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "careers.whatAiChanges c",
+          "claim": "AI’s effect on jobs is very uncertain.",
+          "source": "bls-ai-impacts-factsheet",
+          "result": "supported",
+          "why": "Fixed. The hard fact is in the text now, and it fits “probablyNot”. BLS says “the uncertainty about potential impacts remains very high”, November 30, 2026. The page writes “SI” and says that it’s also known as AI. BLS refused the download, so I used the page-reading tool.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "careers.beforeFirstJob 1 b",
+          "claim": "or make charts with CODAP, a free website.",
+          "source": "codap-home",
+          "result": "supported",
+          "why": "Fixed. The saved passage now has “create graphs”, and both parts are exact. It also backs the high school step “Make charts from real data with CODAP, for free.”",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "getReady.howYouGetIn a",
+          "claim": "Some colleges limit spots",
+          "source": "uc-san-diego-data-science-selective-major",
+          "result": "supported",
+          "why": "Fixed. The department’s page has the exact words: space in the major “is limited, and admission is not guaranteed”. It’s written for UC San Diego students who want to switch in. The current catalog says the same about the whole major, calling it “selective” because of “limited resources”.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "getReady.collegesLookFor.transfer 2",
+          "claim": "UC San Diego asks for a class in Java, C, C++ or Python.",
+          "source": "uc-san-diego-data-science-undergraduate-catalog",
+          "result": "supported",
+          "why": "Fixed. The current catalog lists “Minimum of one programming course in Java, C, C++, or Python” under “Required” for transfer students.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "getReady.pathway.communityCollege.beforeTransfer 3",
+          "claim": "Choose the major when you apply, if you can.",
+          "source": "uc-san-diego-data-science-undergraduate-catalog",
+          "result": "supported",
+          "why": "New step. The passage is exact: transfer students “must indicate on the UC application” that they want the major.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "getReady.pathway.communityCollege.beforeTransfer 3",
+          "claim": "Choose the major when you apply, if you can.",
+          "source": "uc-san-diego-data-science-selective-major",
+          "result": "supported",
+          "why": "New step. The passage is exact: as of fall 2025, transfer students “are no longer eligible to apply” to the major. The same page says that switching in is for students who started there as first-years.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "getReady.pathway.communityCollege.beforeTransfer 3",
+          "claim": "Choose the major when you apply, if you can.",
+          "source": "uc-berkeley-data-science-transfer",
+          "result": "supported",
+          "why": "New step. Both parts of the passage are exact: “You must choose Data Science on your UC Berkeley application”, and those who don’t “may have the opportunity” to apply later.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "getReady.pathway.communityCollege",
+          "claim": "Left out: at some colleges, transfer students who don’t choose data science when they apply can’t switch into it later.",
+          "source": "uc-san-diego-data-science-selective-major",
+          "result": "writing-problem",
+          "why": "Partly fixed. The new step says what to do but not what’s at stake, and the step after transfer, “Ask if you still have to apply to the major”, sounds as if there’s always a second chance. UC San Diego says transfer students “are no longer eligible to apply” (f134). Steps can’t carry a source, but “What to do” for community college can. A line there could say “At UC San Diego, transfer students can’t switch into this major later.” That part holds 110 characters and is nearly full, so another line would have to go. The reviewer note already asks about this.",
+          "sendTo": "drafter"
+        },
+        {
+          "where": "getReady.tips 2",
+          "claim": "Ask about a free community college class. These are limited in California, but state university programs may help.",
+          "source": "california-math-competencies-2025",
+          "result": "supported",
+          "why": "Fixed. The limit is in the text now, and the passage is exact: precalculus at California community colleges “is more limited now”, and programs from the two state university systems “can provide opportunities”. The source doesn’t mention cost, so “free” is only something to ask about.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "getReady.tips 5",
+          "claim": "Not all community colleges have one.",
+          "source": "baumer-horton-data-science-transfer-pathways",
+          "result": "supported",
+          "why": "Fixed. The new words don’t sound like a count from today. The saved passage is exact, and the full paper is more direct about a first data science class: “Most two-year colleges do not yet offer this course” (January 2023). UC Berkeley’s page also says its matching class is at “a limited number” of California community colleges (f126).",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "getReady.tips 5",
+          "claim": "If yours is in California, try another online.",
+          "source": "california-virtual-campus-students",
+          "result": "writing-problem",
+          "why": "Partly fixed. It’s clear now that this is only for California. But the same passage says your college has to be “part of the CVC Exchange”, and the guide doesn’t. The exchange says “more than 100” colleges take part, out of 116. Its eligibility page (https://www.cvc.edu/students/student-eligibility/) also says you must be at least 18 and have taken, or be taking, a class at your own college. Say “you may be able to take one at another, online”, and name California Virtual Campus if it fits, so students can check.",
+          "sendTo": "drafter"
+        }
+      ],
+      "quotes": []
+    }
+  ]
+}

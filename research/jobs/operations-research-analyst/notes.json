@@ -1,0 +1,38 @@
+[
+  {
+    "about": "license",
+    "note": "The content models ask this line to say that rules vary by state. No source shows that they do for this job, so it says to check with your state instead. O*NET’s license lookup found no license nationwide, or in any of the 50 states, D.C. and five U.S. territories (56 of 56), on January 1, 2027. The stored state passage is California’s, as the example. A lookup that finds nothing doesn’t prove that no license exists, so the line says “usually”."
+  },
+  {
+    "about": "license",
+    "note": "CareerOneStop, the official list’s source for licenses by state, refused to open for the researcher. O*NET’s lookup was used instead. Try CareerOneStop before signing."
+  },
+  {
+    "about": "license",
+    "note": "Left out because of the limit: certain jobs may require a background check for a security clearance (Bureau of Labor Statistics). A clearance isn’t a license."
+  },
+  {
+    "about": "howToStart",
+    "note": "Sources differ on the degree. The Bureau of Labor Statistics says at least a bachelor’s is typical, and some jobs require a master’s. In O*NET’s survey, 43% said a new hire needs a master’s, 33% a bachelor’s and 14% a doctoral degree. O*NET also puts the job in a group where most jobs require graduate school. The line now says a master’s is “often required, but not always”. “Often” rests on O*NET’s survey, where a master’s was the top answer but under half. “Not always” rests on both sources. The page’s starting degree comes from the Bureau of Labor Statistics, so it may show a bachelor’s beside this line. Decide whether the line reads fairly."
+  },
+  {
+    "about": "howToStart",
+    "note": "Left out because of the limit: some employers prefer a master’s without requiring one (Bureau of Labor Statistics). Degree subjects may include operations research, business, math, engineering or computer science, and computer science classes matter too. Federal jobs in this line of work need a degree in operations research, or at least 24 semester hours in math, statistics, science and similar subjects, with at least 3 in calculus. A guide could use these in its own line."
+  },
+  {
+    "about": "description",
+    "note": "The Bureau of Labor Statistics gives scheduling an airline’s flights as one example of the work. The line uses it to show what the job is, since students may not know the name “operations research”."
+  },
+  {
+    "about": "description",
+    "note": "Left out because of the limit: that the reports explain findings and recommendations, building and testing math models, and possible travel. Also left out are O*NET’s survey answers on sitting and deadlines. 71% said they sit continually or almost continually. On strict deadlines, 38% said once a week or more but not every day, which tied with once a month or more but not every week. A guide could use these in its own text."
+  },
+  {
+    "about": "description",
+    "note": "“Often works long weeks” rests on O*NET’s survey, where 57% said a typical week is more than 40 hours. “Long” here means only more than 40 hours. The Bureau of Labor Statistics page doesn’t mention overtime. Decide whether the line reads fairly."
+  },
+  {
+    "about": "description and howToStart",
+    "note": "The passages from the Bureau of Labor Statistics page are marked “exactText”: false. The site refused a plain download, so they came through a page-reading tool. Compare each one with the page before signing: https://www.bls.gov/ooh/math/operations-research-analysts.htm"
+  }
+]

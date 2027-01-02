@@ -1,0 +1,761 @@
+{
+  "status": "ready-for-review",
+  "lastChecked": "2027-01-01",
+  "reviewerNotes": [
+    {
+      "about": "whatItsLike.dayInTheLife",
+      "note": "The only PE teaching students found with times were in England, at the University of Brighton. The title says so. The stops come from different days in one student’s week, in July 2024. 9 am class on teaching PE: f55 (Monday). 11 am games class: f57 (Tuesday, “around 11am”). Science of movement: f58 (Thursday, after an 11 am class and a break). Library: f57 (Tuesday, after class). 9 am and 11 am are in the evidence. I chose 1 pm and 3 pm as likely times. A U.S. student’s day would be better if you find one."
+    },
+    {
+      "about": "careers.jobs figures",
+      "note": "BLS has no separate figures for PE or health teachers. The pay, growth and AI rating for the teacher jobs cover teachers of every subject, so their lines say so. That sentence describes our own figures and has no source marker."
+    },
+    {
+      "about": "careers.jobs elementary-school-teacher",
+      "note": "Two sources disagree. A CDC journal study of state laws through December 2024 found that 48 states (96%) require a licensed PE teacher for elementary PE. The guide uses it because it’s newer. A 2016 report found that 31 of 47 states let classroom teachers teach it (f106). The two counted differently."
+    },
+    {
+      "about": "careers.jobs middle-school-teacher",
+      "note": "The BLS page for middle school teachers mentions neither PE nor health (from the plan), so the line covers license grades instead. It rests on two state rules together: Iowa splits PE into K-8 and 5-12 (f101), and Minnesota’s license covers prekindergarten through 12th grade (f104)."
+    },
+    {
+      "about": "careers.jobs health-education-specialist",
+      "note": "The certificate is the CHES. It takes a health education major, or at least 25 semester credits or 37 quarter hours of health education courses (f121). That a PE-only degree may not qualify is a reading of that rule, not a sentence on the page. The other majors that BLS says employers may accept include business, social science, and healthcare and related fields (f120). BLS doesn’t name PE."
+    },
+    {
+      "about": "careers.jobs coach-or-scout",
+      "note": "The required coaching is one district, Judson in Texas, from a May 2025 job posting. No national count of PE teachers who coach was found."
+    },
+    {
+      "about": "whatItsLike.overview",
+      "note": "“Most states require little or no PE time in elementary schools” stands for 37 states (74%) that require zero to less than 60 minutes a week, in laws collected through December 2024 (f8). Schools can give more time than the law requires. The program goals are from 2017, and SHAPE America is revising them."
+    },
+    {
+      "about": "whatItsLike.firstYearCourses",
+      "note": "The courses come from first-year plans at Grand Valley State, Tennessee at Chattanooga and Rhode Island. Anatomy and physiology was cut: of the five plans checked, only Northern Iowa’s puts it in the first year (f138). Not every college starts with PE courses: at Wisconsin-Madison, students begin with general education and science (f12)."
+    },
+    {
+      "about": "whatItsLike.sliders",
+      "note": "The standing and walking note comes from two districts. Blue Valley, Kansas says 20% sitting, 30% walking and 50% standing, in an undated file from 2017. Austin, Texas says prolonged standing and frequent walking. “Most school teachers” speaking to a group every day stands for O*NET’s 72% of high school, 85% of elementary and 70% of middle school teachers, all subjects. For coaches it’s 50%."
+    },
+    {
+      "about": "whoItFits.interestScores",
+      "note": "O*NET doesn’t rate PE teachers on their own. It rates Realistic low for teachers of all subjects (27 to 29 out of 100). I scored it 4 because its definition includes physical activity, and the major is listed as SR. If you think that’s too high, the major’s interest types are the thing to look at."
+    },
+    {
+      "about": "whoItFits.thinkTwice",
+      "note": "The line on large classes comes from a 2020 statement by Alabama’s PE teachers’ group, which was asking for smaller classes. It says “75 students or more” (f42). The fitness line is a 2017 national goal for PE programs, not an entry rule (f76)."
+    },
+    {
+      "about": "getReady GPAs and hours",
+      "note": "Exact figures left out. George Mason: 45 credits and a 2.50 GPA for upper-level classes. Wisconsin-Madison: 2.75 GPA and second-year standing. Grand Valley State: 2.7 GPA. Northern Iowa: 2.5 GPA. James Madison: 50 hours of work with children."
+    },
+    {
+      "about": "getReady.howYouGetIn",
+      "note": "Colleges differ. George Mason takes first-year and transfer students straight into the major, with requirements before upper-level classes (f61, f62, f78). The line says “some colleges” for the ones with a later application."
+    },
+    {
+      "about": "getReady.collegesLookFor",
+      "note": "No source says whether applicants need to have played a sport. No program page that the researcher read asks for it, but that doesn’t prove that none do. The guide says nothing about it. Kent State says most of its students arrive with strong sports backgrounds (f75)."
+    },
+    {
+      "about": "getReady.collegesLookFor.everyone",
+      "note": "Please look at “by junior year” in the line on James Madison University. It means the third year of college, but a high school student could read it as 11th grade. The college’s page says “by the end of fall semester of junior year” (f65, f73)."
+    },
+    {
+      "about": "getReady.collegesLookFor.transfer",
+      "note": "James Madison’s advice was cut because its limits don’t fit in the space. It covers only Virginia community college and Richard Bland College students who aren’t planning a transferable associate degree. To be “competitive”, they should have a 3.0 GPA and finished courses in English, math, social science and lab science (f77). Northern Iowa’s GPA rule replaces it (f90), from a plan for students at one Iowa community college. No source was found on whether old science credits expire. George Mason makes students retake one movement course after five years, which is behind “Ask if any older classes must be retaken”."
+    },
+    {
+      "about": "getReady.pathway",
+      "note": "“An extra year” comes from two programs. Grand Valley State puts the teaching internship in Year Five (f95), and James Madison’s program leads to a fifth-year master’s degree (f65). At George Mason, student teaching is in the final semester (f94). “Ask when you apply to the teaching program” was cut from 12th grade to make room, because “where to check” already says it. “Take both parts of anatomy at the same college” comes from the University of Alabama at Birmingham, which can’t match the two courses one at a time (f85). Northern Iowa also matches both parts together to its one course (f88). Other colleges may differ."
+    },
+    {
+      "about": "getReady.tips",
+      "note": "The Austin YMCA page shows no minimum age, and it requires a background screening. Federal rules also make colleges change requirements that discriminate because of a disability, unless a requirement is essential (f132). That was left out for space. James Madison’s advice to see a transfer advisor is on its page for students earning a different transferable associate degree (f137)."
+    },
+    {
+      "about": "careers.whatAiChanges",
+      "note": "What AI can’t replace comes from the authors of slides for a 2026 Colorado health and PE teachers’ meeting. It’s their own view, not the state’s or CDC’s, and it’s the only PE source found. Nothing found says how AI changes the health education specialist’s work."
+    },
+    {
+      "about": "careers.beforeFirstJob",
+      "note": "The list of license steps is from the BLS page on high school teachers, for public schools, as the step’s title says. “Practice teaching” stands for student teaching. That page also says the rules vary by state, which was left out of this step for space. Each teacher job’s license line says it. The CPR and health examples are Iowa only. “Approves health teachers separately” stands for an endorsement, which is added to a teaching license (f102). “The check may block a degree” is Wisconsin-Madison’s rule: someone whose background check rules them out of field experiences may not be able to complete the degree or certification (f67)."
+    },
+    {
+      "about": "photo",
+      "note": "The suggested photo shows runners from high above, with no face visible. Its page says they’re the photographer’s school track team, so some may be minors. It shows running, not teaching."
+    },
+    {
+      "about": "older sources",
+      "note": "The advice on working with children, camps and coaching comes from Hofstra University’s careers page (f82). It has no date and looks old. Blue Valley’s job description is from 2017."
+    },
+    {
+      "about": "check script warning",
+      "note": "The script flags a number word in “Four-year colleges in one survey”. It’s the name of a kind of college, not a count. The survey is of NACAC member colleges, fall 2023, and is about getting into the college, not the major."
+    },
+    {
+      "about": "getReady.whatToDo.highSchool",
+      "note": "The link for Bemidji State’s recommended high school courses opens its first 2026–27 catalog. The college has since updated that catalog. The researcher found the same list in the updated one (f93)."
+    },
+    {
+      "about": "sources read another way",
+      "note": "The BLS pages and the page on health education certification (NCHEC) refused downloads. The researcher and the checker both read them with a page-reading tool, and the checker confirmed the words that way."
+    }
+  ],
+  "tagline": {
+    "text": "Learn the science of movement and how to teach it, from preschool to high school.",
+    "proof": [
+      {
+        "source": "shape-america-physical-education-teacher-standards",
+        "passage": "Physical education candidates demonstrate an understanding of common and specialized content, and scientific and theoretical foundations for the delivery of an effective preK-12 physical education program."
+      },
+      {
+        "source": "northern-iowa-physical-education-catalog",
+        "passage": "KINES 2050 | Anatomy and Physiology of Human Movement | 3 / KINES 3151 | Biomechanics | 3 / KINES 3153 | Exercise Physiology | 3"
+      }
+    ]
+  },
+  "whatItsLike": {
+    "overview": {
+      "text": "This major prepares you to teach physical education (PE), and at some colleges, health too.[a][b][c] Programs aim to build your skill in areas such as sports and dance, and to teach you to plan lessons for all students.[d][e] Most states require little or no PE time in elementary schools.[f]",
+      "proof": {
+        "a": {
+          "source": "shape-america-physical-education-teacher-standards",
+          "passage": "Physical education candidates demonstrate an understanding of common and specialized content, and scientific and theoretical foundations for the delivery of an effective preK-12 physical education program."
+        },
+        "b": {
+          "source": "grand-valley-state-physical-education",
+          "passage": "Students majoring in Health and Physical Education Teacher Education PK-12 may obtain Michigan certification to teach health and physical education."
+        },
+        "c": {
+          "source": "george-mason-physical-education",
+          "passage": "Completing this degree fulfills requirements for licensure in Health and Physical Education (PK-12) in Virginia. Students complete a student teaching experience in their final semester."
+        },
+        "d": {
+          "source": "shape-america-physical-education-teacher-standards",
+          "passage": "Demonstrate competency in all fundamental motor skills, as well as skillful performance in a minimum of four physical education content areas (e.g., games and sports, aquatics, dance and rhythmic activities, fitness activities, outdoor pursuits, individual-performance activities)."
+        },
+        "e": {
+          "source": "shape-america-physical-education-teacher-standards",
+          "passage": "Plan and implement progressive and sequential content that aligns with short- and longterm plan objectives and that addresses the diverse needs of all students."
+        },
+        "f": {
+          "source": "cdc-states-and-youth-fitness-test",
+          "passage": "However, only 5 states (10%) mandated the US Department of Health and Human Services recommended 150 minutes per week of elementary PE time, and most (n = 37 [74%]) required zero to less than 60 weekly minutes."
+        }
+      }
+    },
+    "firstYearCourses": {
+      "courses": [
+        "Personal health",
+        "Individual and team sports",
+        "Introduction to education",
+        "Teaching dance"
+      ],
+      "proof": [
+        {
+          "source": "rhode-island-physical-education-plan",
+          "passage": "Year One / URI 101 (1) Plan for Acad. Success / EDC 102 (3) Intro to Amer. Ed (C3)(B4) / Gen Ed / Gen Ed / Gen Ed / EDC 230 (3) Individual & Team Sports / Gen Ed / Gen Ed / Gen Ed / Professional Elective / Year Two / EDC 220 (3) Lifetime Fitness Activities / KIN 122 (4) Human Anat & Phys"
+        },
+        {
+          "source": "grand-valley-state-physical-education",
+          "passage": "Year One / FIT 150 - Swimming: Strokes and Drills (1 credit) OR FIT 151 - Fitness Swimming (1 credit) / HPE 195 - Introduction to Teaching Health and Physical Education (3 credits) / HPE 200 - Methods of Teaching Dance (2 credits) / HPE 207 - Personal Health and Wellness (3 credits) / HPE 264 - Methods of Teaching Early Childhood Movement and Health (2 credits) / PSY 101 - Introductory Psychology (3 credits)* / EDF 115 - Introduction to Education: An Exploration of Schooling in America (3 credits)*"
+        },
+        {
+          "source": "chattanooga-physical-education-plan",
+          "passage": "HHP 0021: Concepts of Wellness / Writing and Communication / Quantitative Reasoning (Math 1130 or higher) / Natural Science (BIOL 1110/1110L: Principles of Biology 1/Lab recommended) / HHP Activity Course / HHP 1000: Personal Health / Natural Science (CHEM 1050/1050L: Principles of Chemistry/Lab or CHEM 1110/1110L: General Chemistry 1/Lab recommended)"
+        }
+      ]
+    },
+    "inCollege": {
+      "tags": [
+        "Sports and dance",
+        "How bodies move",
+        "Planning lessons",
+        "First aid training",
+        "Practice teaching"
+      ],
+      "proof": [
+        {
+          "source": "shape-america-physical-education-teacher-standards",
+          "passage": "Demonstrate competency in all fundamental motor skills, as well as skillful performance in a minimum of four physical education content areas (e.g., games and sports, aquatics, dance and rhythmic activities, fitness activities, outdoor pursuits, individual-performance activities)."
+        },
+        {
+          "source": "northern-iowa-physical-education-catalog",
+          "passage": "KINES 2050 | Anatomy and Physiology of Human Movement | 3 / KINES 3151 | Biomechanics | 3 / KINES 3153 | Exercise Physiology | 3"
+        },
+        {
+          "source": "bemidji-state-physical-education",
+          "passage": "Select 1 of the following courses: / BIOL 1110 Human Biology (4 credits) / BIOL 1400 Cellular Principles (4 credits) / Complete the following courses: / BIOL 1111 Anatomy and Physiology for Allied Health I (4 credits) / PHED 3200 Introduction to Sport Biomechanics (3 credits) / PHED 3300 Physiology of Exercise (3 credits)"
+        },
+        {
+          "source": "shape-america-physical-education-teacher-standards",
+          "passage": "Plan and implement progressive and sequential content that aligns with short- and longterm plan objectives and that addresses the diverse needs of all students."
+        },
+        {
+          "source": "bemidji-state-physical-education",
+          "passage": "HLTH 2100 First Aid and CPR/AED (1 credit)"
+        },
+        {
+          "source": "northern-iowa-physical-education-catalog",
+          "passage": "Current certifications in First Aid & Community CPR are required for assignment to student teach."
+        },
+        {
+          "source": "bls-high-school-teachers",
+          "passage": "Requirements for certification or licensure vary by state but generally involve the following: / A bachelor's degree with a minimum grade point average / Completion of a student-teaching program / Passing a background check / Passing a general teaching certification test, as well as a test that demonstrates their knowledge in the subject they will teach."
+        }
+      ]
+    },
+    "atWork": {
+      "tags": [
+        "Leading games",
+        "Speaking to groups",
+        "Keeping order",
+        "Planning and records",
+        "Running team practices",
+        "Health workshops"
+      ],
+      "proof": [
+        {
+          "source": "onet-middle-school-teachers",
+          "passage": "Organize and supervise games and other recreational activities to promote physical, mental, and social development."
+        },
+        {
+          "source": "onet-secondary-school-teachers",
+          "passage": "Public Speaking — 72% responded “Every day.”"
+        },
+        {
+          "source": "onet-secondary-school-teachers",
+          "passage": "Establish and enforce rules for behavior and procedures for maintaining order among students."
+        },
+        {
+          "source": "onet-secondary-school-teachers",
+          "passage": "Maintain accurate and complete student records as required by laws, district policies, and administrative regulations. / Prepare objectives and outlines for courses of study, following curriculum guidelines or requirements of states and schools."
+        },
+        {
+          "source": "onet-coaches-and-scouts",
+          "passage": "Plan, organize, and conduct practice sessions."
+        },
+        {
+          "source": "onet-health-education-specialists",
+          "passage": "Develop and present health education and promotion programs, such as training workshops, conferences, and school or community presentations."
+        }
+      ]
+    },
+    "sliders": [
+      {
+        "pair": "at-a-desk-to-on-your-feet",
+        "step": 4,
+        "note": "PE job descriptions in Kansas and Texas list a lot of standing and walking.",
+        "reason": "Two districts describe PE teaching as mostly standing and walking (f29, f30). Not a 5, because teachers also plan and keep records (f32) and health education specialists mostly work in offices (f31)."
+      },
+      {
+        "pair": "behind-the-scenes-to-out-front",
+        "step": 5,
+        "note": "Most school teachers say they speak in front of a group every day.",
+        "reason": "O*NET: 72% of high school, 85% of elementary and 70% of middle school teachers speak in public every day (f38, f39, f40). Coaches are at 50% (f41), so a 4 is arguable."
+      },
+      {
+        "pair": "regular-hours-to-nights-and-weekends",
+        "step": 4,
+        "note": "Teachers often plan on evenings and weekends. Coaches may work them too.",
+        "reason": "BLS says high school teachers often use evenings and weekends, and coaches’ hours may include both (f33, f35). Many teachers get a summer break (f36), so a 3 is arguable."
+      },
+      {
+        "pair": "light-science-to-science-heavy",
+        "step": 3,
+        "note": "Some colleges require anatomy (how the body is built) and how it moves.",
+        "reason": "Bemidji State and Northern Iowa require anatomy, biomechanics and exercise physiology (f17, f26). That’s more science than most teaching majors would suggest, but teaching courses fill much of the degree (f5)."
+      },
+      {
+        "pair": "light-math-to-math-heavy",
+        "step": 2,
+        "note": "One college requires statistics. Another requires a general math course.",
+        "reason": "The major’s math level is Light. Grand Valley State requires a statistics course (f28) and George Mason requires a general math course (f27), so it’s a 2 and not a 1."
+      }
+    ],
+    "dayInTheLife": {
+      "title": "Classes from one student’s week in England",
+      "stops": [
+        {
+          "time": "9 am",
+          "activity": "Class on teaching PE",
+          "detail": "Learn how physical education is taught in schools."
+        },
+        {
+          "time": "11 am",
+          "activity": "Games class",
+          "detail": "Learn ideas by playing games and trying other activities."
+        },
+        {
+          "time": "1 pm",
+          "activity": "Science of movement",
+          "detail": "Study how the body is built, works and moves in sports."
+        },
+        {
+          "time": "3 pm",
+          "activity": "Library time",
+          "detail": "Do the reading for class and work on assignments."
+        }
+      ]
+    }
+  },
+  "whoItFits": {
+    "interestScores": {
+      "R": {
+        "score": 4,
+        "sentence": "You learn sports and dance. Coaches show people how to move.",
+        "reason": "The program goals include skill in several kinds of activity (f4), and O*NET’s definition of Realistic includes physical activity. O*NET rates coaches 54, but teachers of all subjects only 27 to 29 (f45 to f48), so a 3 is arguable."
+      },
+      "I": {
+        "score": 3,
+        "sentence": "You study how bodies move. Health jobs look into what a community needs.",
+        "reason": "Anatomy, biomechanics and exercise physiology are required at some colleges (f17, f26). O*NET rates health education specialists 72, but teachers 37 to 39 and coaches 19."
+      },
+      "A": {
+        "score": 2,
+        "sentence": "You may learn to teach dance. Teachers also adapt lessons to fit students.",
+        "reason": "Dance is a small part of the major (f4, f13). O*NET rates teachers 46 to 52, which could support a 3, but those ratings cover art and music teachers too. Coaches are 24 and health education specialists 26."
+      },
+      "S": {
+        "score": 5,
+        "sentence": "Teachers help students learn, adapt lessons and watch how each one does.",
+        "reason": "O*NET rates Social highest for every job in this guide: 100 for teachers, 72 for coaches and 86 for health education specialists (f45 to f49)."
+      },
+      "E": {
+        "score": 3,
+        "sentence": "Teachers set rules and keep order. Coaches pick teams and plan strategy.",
+        "reason": "O*NET rates coaches 69, but teachers 26 to 32 and health education specialists 37. A 2 is arguable for someone who won’t coach."
+      },
+      "C": {
+        "score": 3,
+        "sentence": "Teachers keep accurate records and follow state and school guidelines.",
+        "reason": "O*NET rates every job in this guide between 41 and 49 (f45 to f49), and record keeping is a listed task (f54)."
+      }
+    },
+    "loveIt": [
+      "You like learning new ways to move, from team sports to dance.",
+      "You like showing people how to do something, then finding another way to explain it.",
+      "You want to know how the body is built and how it moves.",
+      "You’d like to work with children of different ages, from preschool to high school."
+    ],
+    "thinkTwice": [
+      "You like sports more than teaching. Learning to teach is the center of this major.",
+      "You want small groups. A group of Alabama PE teachers says classes are often very large.",
+      "You want free evenings and weekends. Coaching and lesson planning can take some of them.",
+      "You want low-stress work. Teaching may be stressful, and keeping order is part of it.",
+      "You don’t want fitness to be part of your degree. Programs aim for you to keep it up."
+    ]
+  },
+  "careers": {
+    "jobs": [
+      {
+        "job": "high-school-teacher",
+        "line": {
+          "text": "Some high school teachers specialize in PE.[a] The pay and growth here cover teachers of every subject.",
+          "proof": {
+            "a": {
+              "source": "bls-high-school-teachers",
+              "passage": "Others specialize in elective courses, such as art, music, or physical education."
+            }
+          }
+        }
+      },
+      {
+        "job": "elementary-school-teacher",
+        "line": {
+          "text": "Nearly all states require a licensed PE teacher for elementary PE.[a] Pay and growth cover teachers of every subject.",
+          "proof": {
+            "a": {
+              "source": "cdc-states-and-youth-fitness-test",
+              "passage": "All states explicitly identified health-related fitness within PE standards or curriculum framework, and nearly all (n = 48 [96%]) required PE licensed instructors to teach elementary PE (Figure, Table)."
+            }
+          }
+        }
+      },
+      {
+        "job": "middle-school-teacher",
+        "line": {
+          "text": "The grades that a PE license covers vary by state.[a][b] The pay and growth here cover teachers of every subject.",
+          "proof": {
+            "a": {
+              "source": "iowa-teacher-endorsement-rule",
+              "passage": "13.10(23) Physical education. / a. K-8. Completion of 24 semester hours in physical education to include coursework in human anatomy, human physiology, movement education, adaptive physical education, personal wellness, human growth and development of children related to physical education, and first aid and emergency care. / b. 5-12. Completion of 24 semester hours in physical education to include coursework in human anatomy, kinesiology, human physiology, human growth and development related to maturational and motor learning, adaptive physical education, curriculum and administration of physical education, personal wellness, and first aid and emergency care."
+            },
+            "b": {
+              "source": "minnesota-physical-education-teacher-rule",
+              "passage": "A teacher of physical education is authorized to provide to students in prekindergarten through grade 12 instruction that is designed to enhance physical growth and development through learning to move and learning through movement."
+            }
+          }
+        }
+      },
+      {
+        "job": "coach-or-scout",
+        "line": {
+          "text": "High schools typically hire their own staff to coach.[a] In one Texas district, high school PE teachers must coach.[b]",
+          "proof": {
+            "a": {
+              "source": "bls-coaches-and-scouts",
+              "passage": "High schools typically hire teachers or administrators at the school for most coaching jobs."
+            },
+            "b": {
+              "source": "judson-schools-physical-education-teacher",
+              "passage": "Along with teaching Physical Education during the school day, P.E. teachers at the high school level are required to coach throughout the school year."
+            }
+          }
+        }
+      },
+      {
+        "job": "health-education-specialist",
+        "line": {
+          "text": "Usually takes a health education or promotion degree.[a] Employers may accept others.[b] PE alone may not earn certification.[c]",
+          "proof": {
+            "a": {
+              "source": "bls-health-education-specialists",
+              "passage": "Health education specialists typically need at least a bachelor’s degree in health education or health promotion."
+            },
+            "b": {
+              "source": "bls-health-education-specialists",
+              "passage": "Employers may accept a variety of other majors, including business, social science, and healthcare and related fields."
+            },
+            "c": {
+              "source": "nchec-ches-exam-eligibility",
+              "passage": "Applicants must possess a bachelor’s, master’s or doctoral degree from an accredited institution of higher education AND one of the following: / an official transcript (including course titles) that clearly shows a major in health education / an official transcript that reflects at least 25 semester credits or 37 quarter hours of course work (with a grade “c” or better) with specific preparation addressing the Nine Areas of Responsibility and Competency for Health Education Specialists."
+            }
+          }
+        }
+      }
+    ],
+    "whatAiChanges": {
+      "writtenFor": "probablyNot",
+      "text": "AI can help with lesson plans, tests and emails to parents.[a][b] Speakers at a Colorado PE meeting say it can’t replace movement or relationships with students.[c]",
+      "proof": {
+        "a": {
+          "source": "colorado-physical-education-ai-presentation",
+          "passage": "How AI Can Support Teachers / Annual plans / Unit plans / Lesson plans / Assessments"
+        },
+        "b": {
+          "source": "nfhs-ai-in-athletic-departments",
+          "passage": "AI can also assist with tasks such as drafting emails to parents, planning events or creating social media posts."
+        },
+        "c": {
+          "source": "colorado-physical-education-ai-presentation",
+          "passage": "What AI Cannot Replace / Your professional judgment / Relationships with students / Real- time teaching decisions / Movement and engagement"
+        }
+      }
+    },
+    "beforeFirstJob": [
+      {
+        "when": "Now",
+        "title": "Work with children",
+        "text": "Help at a camp, coach a youth team or babysit.[a] James Madison University asks for proof of work like this.[b]",
+        "proof": {
+          "a": {
+            "source": "hofstra-physical-education-careers",
+            "passage": "It is suggested that young people interested in the field obtain work experience that involves working with children, sport, and movement activities. / Some suggested related work experiences might include babysitting, playground directors, sport instructors, youth coaches and umpires, and camp leaders."
+          },
+          "b": {
+            "source": "james-madison-physical-education-admission",
+            "passage": "The following must be obtained or completed by the end of fall semester of junior year: / Documentation of at least 50 hours of current work experience in a position with children or young adults i.e. service learning activity, school or youth group, recreation department, summer youth camp. / Professional Resume / Personal Statement"
+          }
+        }
+      },
+      {
+        "when": "During college",
+        "title": "Plan for public school license rules",
+        "text": "States usually require tests, practice teaching and a background check.[a] At one college, the check may block a degree.[b]",
+        "proof": {
+          "a": {
+            "source": "bls-high-school-teachers",
+            "passage": "Requirements for certification or licensure vary by state but generally involve the following: / A bachelor's degree with a minimum grade point average / Completion of a student-teaching program / Passing a background check / Passing a general teaching certification test, as well as a test that demonstrates their knowledge in the subject they will teach."
+          },
+          "b": {
+            "source": "wisconsin-physical-education-admission",
+            "passage": "An individual who has been deemed ineligible to participate in field or clinical experiences based on the results of their background check may not be able to complete the requirements for their degree or certification."
+          }
+        }
+      },
+      {
+        "when": "As you finish",
+        "title": "Ask what else your state wants",
+        "text": "Iowa asks PE teachers for a certificate in CPR, care for a stopped heart.[a] Iowa approves health teachers separately.[b]",
+        "proof": {
+          "a": {
+            "source": "iowa-teacher-endorsement-rule",
+            "passage": "A current certificate of CPR training is required in addition to the coursework requirements."
+          },
+          "b": {
+            "source": "iowa-teacher-endorsement-rule",
+            "passage": "13.10(13) Health. K-8 and 5-12. Completion of 24 semester hours, or 18 semester hours if the applicant holds a physical education or family and consumer science endorsement, in health to include coursework in public or community health, personal wellness, substance abuse, family life education, mental/emotional health, and human nutrition."
+          }
+        }
+      }
+    ]
+  },
+  "getReady": {
+    "howYouGetIn": {
+      "text": "At some colleges, you apply to the teaching program after you start college.[a][b]",
+      "proof": {
+        "a": {
+          "source": "northern-iowa-physical-education-transfer-plan",
+          "passage": "Have a cumulative GPA of 2.5 (or higher) / Earned credit for TEACHING 2020 or equivalent / Have completed an acceptable Application to the Teacher Education Program"
+        },
+        "b": {
+          "source": "grand-valley-state-physical-education",
+          "passage": "Secondary admission to the College of Education requires at least a 2.7 GPA overall and in the major."
+        }
+      }
+    },
+    "whereToCheck": "On the program’s page, check when you apply and which states’ license rules it meets.",
+    "whatToDo": {
+      "highSchool": {
+        "text": "Take biology, health and PE if you can.[a] Help with a camp, youth team or other group of children.[b]",
+        "proof": {
+          "a": {
+            "source": "bemidji-state-physical-education-high-school-courses",
+            "passage": "Recommended High School Courses / Biology / Chemistry / Coaching / Exercise Science / Health / Life Sciences / Physical Education / Sports / Wellness"
+          },
+          "b": {
+            "source": "hofstra-physical-education-careers",
+            "passage": "It is suggested that young people interested in the field obtain work experience that involves working with children, sport, and movement activities. / Some suggested related work experiences might include babysitting, playground directors, sport instructors, youth coaches and umpires, and camp leaders."
+          }
+        }
+      },
+      "communityCollege": {
+        "text": "Ask which anatomy, health and teaching classes count toward the major, not only which ones transfer.[a]",
+        "proof": {
+          "a": {
+            "source": "northern-iowa-physical-education-transfer-plan",
+            "passage": "KINES 2050 / Anatomy & Physiology of Human / Human Anatomy & Physiology I AND / Human Anatomy & Physiology II / Intro to Teaching: Exploring Options / Observation in Teaching / Child Growth & Development OR"
+          }
+        }
+      }
+    },
+    "collegesLookFor": {
+      "everyone": [
+        {
+          "title": "High school grades",
+          "text": "Four-year colleges in one survey ranked grades and hard classes first.",
+          "proof": [
+            {
+              "source": "nacac-admission-factors",
+              "passage": "For the Fall 2023 admission cycle, NACAC member four-year colleges reported that the most important factors in admission decisions were grades in high school courses and strength of the high school curriculum."
+            }
+          ]
+        },
+        {
+          "title": "A minimum college GPA",
+          "text": "Some teaching programs set one. Check it before you apply.",
+          "proof": [
+            {
+              "source": "wisconsin-physical-education-admission",
+              "passage": "On-campus students may declare the Bachelor of Science in Physical Education degree at any time, provided they have met the following requirements: / Have second-year academic standing. / Earned a minimum 2.75 cumulative GPA (4.00 scale) on all college work attempted, or a 2.75 on the last 60 credits"
+            },
+            {
+              "source": "grand-valley-state-physical-education",
+              "passage": "Secondary admission to the College of Education requires at least a 2.7 GPA overall and in the major."
+            }
+          ]
+        },
+        {
+          "title": "Work with children",
+          "text": "James Madison University asks for proof of it by junior year.",
+          "proof": [
+            {
+              "source": "james-madison-physical-education-admission",
+              "passage": "Documentation of at least 50 hours of current work experience in a position with children or young adults i.e. service learning activity, school or youth group, recreation department, summer youth camp."
+            }
+          ]
+        },
+        {
+          "title": "Checks and tests",
+          "text": "One Alabama college checks your background, fitness and basic skills.",
+          "proof": [
+            {
+              "source": "alabama-huntsville-physical-education-steps",
+              "passage": "5. Fingerprint and background check / 3. Satisfactory ratings on Admission Interview, Dispositions Ratings (completed by ED faculty members, field experience cooperating teacher), and Application Essay. / 6. Passing Scores on AL Educator Cert Prog Basic Skills Test / 7. Satisfactory completion of fitness assessment."
+            }
+          ]
+        }
+      ],
+      "transfer": [
+        {
+          "title": "A minimum college GPA",
+          "text": "One Iowa college sets one for its teaching program.",
+          "proof": [
+            {
+              "source": "northern-iowa-physical-education-transfer-plan",
+              "passage": "Have a cumulative GPA of 2.5 (or higher) / Earned credit for TEACHING 2020 or equivalent / Have completed an acceptable Application to the Teacher Education Program"
+            }
+          ]
+        },
+        {
+          "title": "Enough credits",
+          "text": "With too few, one Wisconsin college may make you wait for the major.",
+          "proof": [
+            {
+              "source": "wisconsin-physical-education-admission",
+              "passage": "Transfer students who do not meet the declaration eligibility requirements may be admitted to UW-Madison with the Pre-Physical Education classification."
+            },
+            {
+              "source": "wisconsin-physical-education-admission",
+              "passage": "On-campus students may declare the Bachelor of Science in Physical Education degree at any time, provided they have met the following requirements: / Have second-year academic standing. / Earned a minimum 2.75 cumulative GPA (4.00 scale) on all college work attempted, or a 2.75 on the last 60 credits"
+            }
+          ]
+        },
+        {
+          "title": "A teaching application",
+          "text": "One Iowa college asks for one, plus an introductory teaching class.",
+          "proof": [
+            {
+              "source": "northern-iowa-physical-education-transfer-plan",
+              "passage": "Have a cumulative GPA of 2.5 (or higher) / Earned credit for TEACHING 2020 or equivalent / Have completed an acceptable Application to the Teacher Education Program"
+            }
+          ]
+        }
+      ]
+    },
+    "pathway": {
+      "highSchool": {
+        "grades9And10": {
+          "title": "Try activities and help children",
+          "items": [
+            "Take biology, health and PE if offered",
+            "Try an activity that’s new to you, such as dance",
+            "Babysit or help at a camp"
+          ]
+        },
+        "grade11": {
+          "title": "Add science and try coaching",
+          "items": [
+            "Take anatomy or chemistry if offered",
+            "Ask about helping to coach a youth team",
+            "See which colleges teach PE, health or both"
+          ]
+        },
+        "grade12": {
+          "title": "Compare programs and apply",
+          "items": [
+            "Ask if the teaching program takes an extra year",
+            "Ask which grades and states the license covers",
+            "Ask about fitness or swimming requirements"
+          ]
+        },
+        "firstYearOfCollege": {
+          "title": "Start classes and visit schools",
+          "items": [
+            "Ask when you’ll start observing in schools",
+            "Check the GPA that the teaching program requires"
+          ]
+        }
+      },
+      "communityCollege": {
+        "atCommunityCollege": {
+          "title": "Take classes that count",
+          "items": [
+            "Ask if there’s a transfer path for PE teaching",
+            "Take both parts of anatomy at the same college",
+            "Take an introductory teaching class"
+          ]
+        },
+        "beforeTransfer": {
+          "title": "Check credits and requirements",
+          "items": [
+            "Ask which activity classes count toward the major",
+            "Ask if finishing a degree first would help",
+            "Check GPA and class rules, and any extra year"
+          ]
+        },
+        "afterTransfer": {
+          "title": "Join the teaching program",
+          "items": [
+            "Ask if you need to apply to the teaching program",
+            "Ask if any older classes must be retaken",
+            "Ask if practice teaching is full-time"
+          ]
+        }
+      }
+    },
+    "tips": [
+      {
+        "question": "What if my high school has few sports?",
+        "answer": "Ask a local group about coaching. An Austin, Texas YMCA trains volunteers with no experience. Ask about age rules.",
+        "for": "high-school",
+        "proof": [
+          {
+            "source": "austin-ymca-volunteer-coaches",
+            "passage": "No previous coaching experience is required. We provide everything you need to get started. / Step 2: Complete your required background screening. / Step 3: Finish YMCA volunteer coach training."
+          }
+        ]
+      },
+      {
+        "question": "What if my college has no PE teaching path?",
+        "answer": "Find the transfer guide at the college you want. Ask its transfer advisor which classes to take where you are.",
+        "for": "community-college",
+        "proof": [
+          {
+            "source": "james-madison-physical-education-transfer",
+            "passage": "If you are earning a different degree, we encourage you to review the following guidance for equivalent courses in this major and make an appointment with a JMU Next transfer advisor."
+          }
+        ]
+      },
+      {
+        "question": "What if I can’t take anatomy?",
+        "answer": "OpenStax has a free anatomy textbook online. It’s for college classes. Ask a counselor how to get credit.",
+        "for": "both",
+        "proof": [
+          {
+            "source": "openstax-anatomy-and-physiology",
+            "passage": "You can access this textbook for free in web view or PDF through OpenStax.org, and for a low-cost in print."
+          }
+        ]
+      },
+      {
+        "question": "What if I have a disability?",
+        "answer": "Ask what the program can change. U.S. goals for PE programs encourage other ways to show skill and fitness.",
+        "for": "both",
+        "proof": [
+          {
+            "source": "shape-america-physical-education-teacher-standards",
+            "passage": "2 To assist individuals with special needs achieve the intent of Standard 2, physical education teacher education programs are allowed and encouraged to use a variety of accommodations and/or modifications to help candidates demonstrate skillful performance (e.g., modified or adapted equipment, augmented communication devices, multimedia devices) and fitness (e.g., weight programs, exercise logs)."
+          }
+        ]
+      }
+    ]
+  },
+  "relatedMajors": [
+    {
+      "major": "kinesiology-and-exercise-science",
+      "reason": "Also studies how bodies move, but measures training instead of teaching it."
+    },
+    {
+      "major": "recreational-therapy",
+      "reason": "Also uses games and sports, but to help patients recover."
+    },
+    {
+      "major": "health-promotion-and-wellness",
+      "reason": "Also teaches healthy habits, through fitness programs and campaigns."
+    },
+    {
+      "major": "elementary-education",
+      "reason": "Also prepares you to teach children, but in reading, math and science."
+    },
+    {
+      "major": "secondary-education",
+      "reason": "Also prepares you to teach teenagers, in a subject such as history or math."
+    },
+    {
+      "major": "special-education",
+      "reason": "Also adapts lessons, for students with disabilities."
+    },
+    {
+      "major": "sport-management",
+      "reason": "Also about sports, but running teams and game days instead of teaching."
+    },
+    {
+      "major": "outdoor-recreation-leadership",
+      "reason": "Also teaches active skills, such as climbing and paddling."
+    }
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "blsCode": "27-2042",
+  "name": "Musician or singer",
+  "description": {
+    "text": "Practices, rehearses and performs, live or in studios.[a][b] Travels often.[c] Many find only part-time or on-and-off work.[d]",
+    "proof": {
+      "a": {
+        "source": "onet-musicians-and-singers",
+        "passage": "Practice performances, individually or in rehearsal with other musicians, to master individual pieces of music or to maintain and improve skills."
+      },
+      "b": {
+        "source": "bls-musicians-and-singers",
+        "passage": "Musicians and singers play instruments or sing for live audiences and in recording studios."
+      },
+      "c": {
+        "source": "bls-musicians-and-singers",
+        "passage": "Musicians and singers travel frequently for performances, either locally, nationally, or internationally."
+      },
+      "d": {
+        "source": "bls-musicians-and-singers",
+        "passage": "Many musicians and singers find only part-time or intermittent work and may have long periods of unemployment between jobs."
+      }
+    }
+  },
+  "howToStart": {
+    "text": "It takes a lot of training.[a] Some jobs require a bachelor’s (four-year) degree.[b]",
+    "proof": {
+      "a": {
+        "source": "bls-musicians-and-singers",
+        "passage": "Musicians and singers need extensive training and regular practice to acquire the skills and knowledge necessary to perform music professionally."
+      },
+      "b": {
+        "source": "onet-musicians-and-singers",
+        "passage": "How much education does a new hire need to perform a job in this occupation? Respondents said: / Bachelor’s degree required for some jobs / Less than high school diploma required for some jobs / Post-baccalaureate certificate required for some jobs"
+      }
+    }
+  },
+  "license": {
+    "text": "Usually not needed.[a][b] Permit rules for street performers vary by city.[c][d]",
+    "proof": {
+      "a": {
+        "source": "onet-musician-licenses",
+        "passage": "No licenses were found nationwide."
+      },
+      "b": {
+        "source": "onet-musician-licenses-california",
+        "passage": "No licenses were found in California."
+      },
+      "c": {
+        "source": "cambridge-street-performers",
+        "passage": "Individual performers as well as each member of groups must obtain permits."
+      },
+      "d": {
+        "source": "boston-street-performers",
+        "passage": "The City does not require or issue permits for street performers in public areas."
+      }
+    }
+  },
+  "mostlySelfEmployed": true,
+  "artOrDesign": false
+}

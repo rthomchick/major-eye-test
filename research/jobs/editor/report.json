@@ -1,0 +1,76 @@
+{
+  "id": "editor",
+  "version": "5bea9b6e0f7e",
+  "rounds": [
+    {
+      "round": 1,
+      "date": "2027-01-01",
+      "results": [
+        {
+          "where": "description a",
+          "claim": "Fixes and rewrites text,",
+          "source": "onet-editors",
+          "result": "supported",
+          "why": "Found word for word in the downloaded page's text, in the list of tasks. 'Fixes' also matches the task just above it, 'Read copy or proof to detect and correct errors in spelling, punctuation, and syntax.' The page is for 27-3041.00, this job's code, and says 'Updated 2026'. The title and organization match the record.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "description b",
+          "claim": "checks facts",
+          "source": "onet-editors",
+          "result": "supported",
+          "why": "Found word for word in the downloaded page's text. It's the first task on the list.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "description c",
+          "claim": "and decides what to publish.",
+          "source": "bls-editors",
+          "result": "supported",
+          "why": "bls.gov refused a plain download (error 403), so this was read through the page-reading tool. It gave the lead-in line and all eight bullets as saved, in the same order. The third one is 'Evaluate submissions from writers to decide what to publish'. The page says editors 'typically' do these, and notes.json says that one editor may not do them all. The title, organization and date (October 29, 2026) match the record.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "description d",
+          "claim": "Often has tight deadlines, which can be stressful.",
+          "source": "bls-editors",
+          "result": "supported",
+          "why": "Read through the page-reading tool, because bls.gov refused a plain download (error 403). It gave the sentence as saved, from the page's summary of the work environment. The text keeps both limits: 'often' for the deadlines and 'can be' for the stress.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "howToStart a",
+          "claim": "Usually takes writing and proofreading experience.",
+          "source": "bls-editors",
+          "result": "supported",
+          "why": "Read through the page-reading tool, because bls.gov refused a plain download (error 403). It gave the sentence as saved, in two pieces, from the page's summary. 'Usually' matches 'typically'. The same sentence says a bachelor's degree is typically needed too. This line leaves that out because the page shows the starting degree just before it, and the page's own quick facts also give 'Bachelor's degree'.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "howToStart b",
+          "claim": "Many start in another job, like writer.",
+          "source": "bls-editors",
+          "result": "supported",
+          "why": "Read through the page-reading tool, because bls.gov refused a plain download (error 403). It gave the sentence as saved, under 'Work Experience in a Related Occupation'. 'Many' matches, and 'like' shows that writer is one example of the three jobs it names.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "license a",
+          "claim": "Usually not needed.",
+          "source": "onet-editor-licenses",
+          "result": "supported",
+          "why": "Found word for word in the downloaded page's text, and the title, with 'National', and the organization match the record. The page has no date, as the record says. It covers only nationwide licenses and shows what the lookup found, not that no license exists, so 'usually' also rests on the state pages.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "license b",
+          "claim": "Usually not needed.",
+          "source": "onet-editor-licenses-california",
+          "result": "supported",
+          "why": "Found word for word in the downloaded page's text, and the title and organization match the record. California alone can't prove 'usually', so I downloaded the same lookup for all 50 states, D.C. and the five territories on January 1, 2027. All 56 showed no license, as the evidence says. That's also why the line is right not to say that rules vary by state.",
+          "sendTo": "nobody"
+        }
+      ]
+    }
+  ]
+}

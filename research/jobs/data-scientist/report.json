@@ -1,0 +1,76 @@
+{
+  "id": "data-scientist",
+  "version": "074ae9f9953e",
+  "rounds": [
+    {
+      "round": 1,
+      "date": "2027-01-01",
+      "results": [
+        {
+          "where": "description a",
+          "claim": "Sorts and studies data,",
+          "source": "bls-data-scientists",
+          "result": "supported",
+          "why": "bls.gov refused a plain download (error 403), so this was read through the page-reading tool. It gave all five items in the duties list as saved, in the same order. 'Sorts' and 'studies' are plain words for 'categorize' and 'analyze'. The title, organization and date (November 30, 2026) match the record.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "description b",
+          "claim": "makes predictions with math models",
+          "source": "bls-data-scientists",
+          "result": "supported",
+          "why": "bls.gov refused a plain download (error 403), so this was read through the page-reading tool. It gave the sentence as saved. The sentence says 'models', not 'math models', but the same page says data scientists 'design and develop statistical models', and O*NET's page for this job lists 'Develop scientific or mathematical models', so 'math' fits. O*NET also says they test models 'to ensure accurate prediction'.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "description c",
+          "claim": "and explains the results.",
+          "source": "onet-data-scientists",
+          "result": "supported",
+          "why": "Found word for word in the downloaded page's text, in the list of tasks. The page is for 15-2051.00, this job's code, and says 'Updated 2026'. The title and organization match the record. BLS also says that data scientists must be able to convey their results to technical and nontechnical audiences.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "description d",
+          "claim": "Often faces time pressure.",
+          "source": "onet-data-scientists",
+          "result": "supported",
+          "why": "Found in the downloaded page's text. O*NET's details page words the question as 'How often does this job require the worker to meet strict deadlines?' It shows 52% for once a week or more but not every day, and another 36% for once a month or more but not every week. So 'often' fits. BLS's page doesn't mention deadlines, pressure or stress, so this rests on O*NET alone.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "howToStart a",
+          "claim": "Some jobs require a master’s or higher.",
+          "source": "bls-data-scientists",
+          "result": "supported",
+          "why": "bls.gov refused a plain download (error 403), so this was read through the page-reading tool. It gave the sentence as saved, under Education. 'Some jobs' and 'require' both match, and 'or higher' covers the doctoral degree. The line leaves out the bachelor's degree because the page shows the starting degree just before it, and BLS's quick facts give 'Bachelor's degree'. O*NET's survey does show 44% saying a new hire needs a master's, close to the 48% for a bachelor's. 'Some' is BLS's own word, and notes.json tells the reviewer about those figures.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "howToStart b",
+          "claim": "Some require industry experience or classes.",
+          "source": "bls-data-scientists",
+          "result": "supported",
+          "why": "bls.gov refused a plain download (error 403), so this was read through the page-reading tool. It gave the sentence as saved, under Other Experience. 'Some' and 'require' match, and the text keeps the 'or'. 'Classes' fits 'education', because the page's own example is completed coursework.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "license a",
+          "claim": "Usually not needed.",
+          "source": "onet-data-scientist-licenses",
+          "result": "supported",
+          "why": "Found word for word in the downloaded page's text, and the title and organization match the record. The page has no date for its license data, as the record says. It covers only nationwide licenses, so 'usually' also rests on the state pages (see license b). CareerOneStop comes first on the official list for state licenses, but it refused a download again (error 403).",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "license b",
+          "claim": "Usually not needed.",
+          "source": "onet-data-scientist-licenses-california",
+          "result": "supported",
+          "why": "Found word for word in the downloaded page's text, and the title and organization match the record. California alone can't prove 'usually', so I downloaded the same lookup for all 50 states, D.C. and the five territories on January 1, 2027. All 56 showed no licenses, as notes.json says. BLS's page doesn't mention a license for this job either. Leaving out 'rules vary by state' is right, because the lookup shows no difference between states.",
+          "sendTo": "nobody"
+        }
+      ]
+    }
+  ]
+}

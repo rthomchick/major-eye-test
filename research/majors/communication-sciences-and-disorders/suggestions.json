@@ -1,0 +1,39 @@
+{
+  "photo": {
+    "page": "https://unsplash.com/photos/a-woman-wearing-headphones-pointing-to-the-side-uyT0lsfimjI",
+    "id": "uyT0lsfimjI",
+    "photographer": "Mark Paton",
+    "profile": "https://unsplash.com/@mark0polo",
+    "cropCenter": {
+      "x": 50,
+      "y": 50
+    },
+    "why": "It shows someone taking a hearing test, raising a finger to say they heard the sound. The photographer’s caption says so. They’re seen from behind, so no face shows, and there’s no logo or text. It’s landscape, already close to 3:2, and under the free Unsplash License."
+  },
+  "quotes": [
+    {
+      "words": "True, they were broken and stammering syllables; but they were human speech.",
+      "name": "Helen Keller",
+      "whoTheyAre": "Author of The Story of My Life, who was deaf and blind",
+      "said": "1903",
+      "setup": "From her 1903 book The Story of My Life, on the first full sentence she spoke after learning to talk, “It is warm.”",
+      "link": "https://www.gutenberg.org/cache/epub/2397/pg2397.txt",
+      "passage": "I shall never forget the surprise and delight I felt when I uttered my first connected sentence, \"It is warm.\" True, they were broken and stammering syllables; but they were human speech.",
+      "why": "It’s a first-person account of learning to speak with a teacher’s help, which is close to what this major studies. The editor’s preface is dated February 1, 1903. See the flag about the sentences that follow it."
+    }
+  ],
+  "videos": [
+    {
+      "link": "https://www.youtube.com/watch?v=Hru6oEX3_eI",
+      "title": "Undergraduate Program in Communication Sciences and Disorders",
+      "madeBy": "Penn State College of Health and Human Development",
+      "why": "A two-minute look at a bachelor’s program in this major, February 2025. English captions are listed."
+    },
+    {
+      "link": "https://www.youtube.com/watch?v=eMCR-0bt_JE",
+      "title": "UMD Communication Sciences & Disorders",
+      "madeBy": "UMNDuluth",
+      "why": "A one-minute look at students training in a campus speech clinic at the University of Minnesota Duluth, February 2024. English captions are listed."
+    }
+  ]
+}

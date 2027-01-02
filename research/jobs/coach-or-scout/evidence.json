@@ -1,0 +1,406 @@
+{
+  "id": "coach-or-scout",
+  "date": "2027-01-01",
+  "facts": [
+    {
+      "id": "f1",
+      "question": "description",
+      "field": "description",
+      "fact": "Coaches teach amateur and professional athletes the skills they need in their sport.",
+      "source": "bls-coaches-and-scouts",
+      "passage": "Coaches teach amateur and professional athletes the skills they need to succeed at their sport.",
+      "exactText": false,
+      "covers": "Coaches and scouts, whole U.S. Page last changed August 27, 2026. Coaches only."
+    },
+    {
+      "id": "f2",
+      "question": "description",
+      "field": "description",
+      "fact": "Scouts look for new players and judge their skills and how likely they are to succeed.",
+      "source": "bls-coaches-and-scouts",
+      "passage": "Scouts look for new players, evaluating their skills and likelihood for success at the amateur, college, or professional level.",
+      "exactText": false,
+      "covers": "Coaches and scouts, whole U.S. Page last changed August 27, 2026. Scouts only."
+    },
+    {
+      "id": "f3",
+      "question": "description",
+      "field": "description",
+      "fact": "Coaches’ work includes running practices, studying their own athletes and the other team, planning strategy, choosing who plays, and calling plays during games.",
+      "source": "bls-coaches-and-scouts",
+      "passage": "Coaches typically do the following: / Plan, organize, and conduct practice sessions / Analyze the strengths and weaknesses of individual athletes and opposing teams / Plan strategies and choose team members for each competition / Direct, encourage, and motivate athletes to prepare them for competitions / Call plays and make decisions about strategy and athlete substitutions during competitions",
+      "exactText": false,
+      "covers": "Coaches and scouts, whole U.S. Page last changed August 27, 2026. Coaches only. These are the first five items in a list of ten. The slashes separate items in the page’s list."
+    },
+    {
+      "id": "f4",
+      "question": "description",
+      "field": "description",
+      "fact": "Scouts’ work includes going to games, watching video and studying data about athletes, talking with athletes and coaches, and reporting to the team.",
+      "source": "bls-coaches-and-scouts",
+      "passage": "Scouts typically do the following: / Research news media and other sources to find athletes to consider / Attend competitions, view videos of the athletes’ performances, and study data about the athletes to determine their talent and potential / Talk to the athlete and the coaches to gauge whether the athlete is likely to be successful / Report to the coach, manager, or owner of the team for which he or she is scouting",
+      "exactText": false,
+      "covers": "Coaches and scouts, whole U.S. Page last changed August 27, 2026. Scouts only. These are the first four items in a list of five. The slashes separate items in the page’s list."
+    },
+    {
+      "id": "f5",
+      "question": "description",
+      "field": "description",
+      "fact": "Many coaches also scout athletes for their own team.",
+      "source": "bls-coaches-and-scouts",
+      "passage": "Many coaches also are involved in scouting potential athletes for their team.",
+      "exactText": false,
+      "covers": "Coaches and scouts, whole U.S. Page last changed August 27, 2026. Many coaches, not all."
+    },
+    {
+      "id": "f6",
+      "question": "description",
+      "field": "description",
+      "fact": "Coaches run practices. Some of the work is off the field, such as checking that student athletes meet academic rules, and helping them with academic, athletic and personal issues.",
+      "source": "onet-coaches-and-scouts",
+      "passage": "Plan, organize, and conduct practice sessions. / Monitor the academic eligibility of student athletes. / Counsel student athletes on academic, athletic, and personal issues.",
+      "exactText": true,
+      "covers": "Coaches and scouts, whole U.S. O*NET record updated 2026. The last two are about student athletes, so they fit school and college coaches. The slash separates items from the page’s task list. The first isn’t next to the others."
+    },
+    {
+      "id": "f7",
+      "question": "description",
+      "field": "description",
+      "fact": "Coaches arrange travel and go with the team to away games.",
+      "source": "onet-coaches-and-scouts",
+      "passage": "Coordinate travel arrangements and travel with team to away contests.",
+      "exactText": true,
+      "covers": "Coaches and scouts, whole U.S. O*NET record updated 2026."
+    },
+    {
+      "id": "f8",
+      "question": "description",
+      "field": "description",
+      "fact": "Hours can be irregular, and may include evenings, weekends and holidays.",
+      "source": "bls-coaches-and-scouts",
+      "passage": "Their work schedules vary and may involve irregular hours, including evenings, weekends, and holidays.",
+      "exactText": false,
+      "covers": "Coaches and scouts, whole U.S. Page last changed August 27, 2026. It says “may”."
+    },
+    {
+      "id": "f9",
+      "question": "description",
+      "field": "description",
+      "fact": "Part-time work is common.",
+      "source": "bls-coaches-and-scouts",
+      "passage": "Part-time work is common for coaches and scouts.",
+      "exactText": false,
+      "covers": "Coaches and scouts, whole U.S. Page last changed August 27, 2026."
+    },
+    {
+      "id": "f10",
+      "question": "description",
+      "field": "description",
+      "fact": "High school coaches may work part time and have another job too.",
+      "source": "bls-coaches-and-scouts",
+      "passage": "High school coaches may work part time and have other jobs aside from coaching.",
+      "exactText": false,
+      "covers": "Coaches and scouts, whole U.S. Page last changed August 27, 2026. High school coaches only, and it says “may”."
+    },
+    {
+      "id": "f11",
+      "question": "description",
+      "field": "description",
+      "fact": "Full-time coaches may work long weeks for several months during the season.",
+      "source": "bls-coaches-and-scouts",
+      "passage": "Full-time coaches may work more than 40 hours a week for several months during the sports season.",
+      "exactText": false,
+      "covers": "Coaches and scouts, whole U.S. Page last changed August 27, 2026. Full-time coaches only, and it says “may”.",
+      "figureLeftOut": "more than 40 hours a week"
+    },
+    {
+      "id": "f12",
+      "question": "description",
+      "field": "description",
+      "fact": "People who coach or scout outdoor sports may work in any weather the season brings. They also travel often to events.",
+      "source": "bls-coaches-and-scouts",
+      "passage": "Those who coach and scout for outdoor sports may be exposed to all weather conditions of the season. In addition, they travel often to attend sporting events. This is particularly true for those in professional sports.",
+      "exactText": false,
+      "covers": "Coaches and scouts, whole U.S. Page last changed August 27, 2026. The weather line covers outdoor sports only. “They” in the travel line comes right after it, so it’s unclear whether it means everyone in the job. Travel is most true in professional sports."
+    },
+    {
+      "id": "f13",
+      "question": "description",
+      "field": "description",
+      "fact": "Conflict is part of the job. The most common survey answer was that it comes up every week, but not every day.",
+      "source": "onet-coaches-and-scouts",
+      "passage": "Conflict Situations — 47% responded “Once a week or more but not every day.”",
+      "exactText": true,
+      "covers": "People in this job who answered O*NET’s survey, whole U.S. O*NET record updated 2026. The page shows only the most common answer.",
+      "figureLeftOut": "47% said once a week or more but not every day"
+    },
+    {
+      "id": "f14",
+      "question": "howToStart",
+      "field": "howToStart",
+      "fact": "People in this job typically need a bachelor’s degree, but the schooling needed varies. Some jobs need no formal credential.",
+      "source": "bls-coaches-and-scouts",
+      "passage": "Coaches and scouts typically need a bachelor’s degree. However, educational requirements for coaches and scouts may vary from no formal educational credential to a bachelor’s or higher degree.",
+      "exactText": false,
+      "covers": "Coaches and scouts, whole U.S. Page last changed August 27, 2026. It says “typically” and “may vary”."
+    },
+    {
+      "id": "f15",
+      "question": "howToStart",
+      "field": "howToStart",
+      "fact": "Part-time jobs, smaller facilities and youth leagues may be less likely to need formal schooling.",
+      "source": "bls-coaches-and-scouts",
+      "passage": "Part-time workers and those in smaller facilities or youth leagues may be less likely to need formal education.",
+      "exactText": false,
+      "covers": "Coaches and scouts, whole U.S. Page last changed August 27, 2026. It says “may be less likely”."
+    },
+    {
+      "id": "f16",
+      "question": "howToStart",
+      "field": "howToStart",
+      "fact": "High schools usually hire their own teachers or administrators to coach. If none is suitable, they hire someone qualified from outside.",
+      "source": "bls-coaches-and-scouts",
+      "passage": "High schools typically hire teachers or administrators at the school for most coaching jobs. If no suitable teacher is found, schools hire a qualified candidate from outside the school.",
+      "exactText": false,
+      "covers": "Coaches and scouts, whole U.S. Page last changed August 27, 2026. High schools only. It says “typically” and “most”."
+    },
+    {
+      "id": "f17",
+      "question": "howToStart",
+      "field": "howToStart",
+      "fact": "College and professional coaching jobs typically require having played the sport.",
+      "source": "bls-coaches-and-scouts",
+      "passage": "College and professional coaching jobs typically require experience playing the sport at some level.",
+      "exactText": false,
+      "covers": "Coaches and scouts, whole U.S. Page last changed August 27, 2026. College and professional coaching only. “At some level” means that it doesn’t have to be professional."
+    },
+    {
+      "id": "f18",
+      "question": "howToStart",
+      "field": "howToStart",
+      "fact": "Most scouting jobs don’t require having played the sport, though it may help.",
+      "source": "bls-coaches-and-scouts",
+      "passage": "Although previous playing experience may be beneficial, it is not required for most scouting jobs.",
+      "exactText": false,
+      "covers": "Coaches and scouts, whole U.S. Page last changed August 27, 2026. Most scouting jobs, not all. The page’s summary says “typically not required”."
+    },
+    {
+      "id": "f19",
+      "question": "howToStart",
+      "field": "howToStart",
+      "fact": "Some college coaches start as graduate assistants or assistant coaches, and learn what a head coach needs to know.",
+      "source": "bls-coaches-and-scouts",
+      "passage": "Some college coaches begin their careers as graduate assistants or assistant coaches to gain the experience and knowledge needed to become a head coach.",
+      "exactText": false,
+      "covers": "Coaches and scouts, whole U.S. Page last changed August 27, 2026. Some college coaches only."
+    },
+    {
+      "id": "f20",
+      "question": "howToStart",
+      "field": "howToStart",
+      "fact": "Large schools, and colleges at the highest level of competition, want head coaches with a lot of experience.",
+      "source": "bls-coaches-and-scouts",
+      "passage": "Large schools and colleges that compete at the highest levels require a head coach who has had substantial experience at another school or as an assistant coach.",
+      "exactText": false,
+      "covers": "Coaches and scouts, whole U.S. Page last changed August 27, 2026. Head coaches at large schools and at colleges that compete at the highest levels only."
+    },
+    {
+      "id": "f21",
+      "question": "howToStart",
+      "field": "howToStart",
+      "fact": "Scouts may start by spotting talent in one area.",
+      "source": "bls-coaches-and-scouts",
+      "passage": "Scouts may begin working as talent spotters in a particular area or region.",
+      "exactText": false,
+      "covers": "Coaches and scouts, whole U.S. Page last changed August 27, 2026. Scouts only, and it says “may”."
+    },
+    {
+      "id": "f22",
+      "question": "howToStart",
+      "field": "howToStart",
+      "fact": "In O*NET’s survey about what a new hire needs, a bachelor’s degree was the most common answer. Others said a master’s or an associate’s.",
+      "source": "onet-coaches-and-scouts",
+      "passage": "How much education does a new hire need to perform a job in this occupation? Respondents said: / 49% / responded: / Bachelor’s degree required / 19% / responded: / Master’s degree required / 17% / responded: / Associate’s degree or other 2-year degree required",
+      "exactText": true,
+      "covers": "New hires in this job, whole U.S., from O*NET’s survey. O*NET record updated 2026. The page shows only the three most common answers. The slashes separate lines on the page.",
+      "figureLeftOut": "49% bachelor’s, 19% master’s, 17% associate’s"
+    },
+    {
+      "id": "f23",
+      "question": "license",
+      "field": "license",
+      "fact": "Public high school coaches may need a certification or required classes.",
+      "source": "bls-coaches-and-scouts",
+      "passage": "Public high school coaches may need to be certified or complete mandatory education courses.",
+      "exactText": false,
+      "covers": "Coaches and scouts, whole U.S. Page last changed August 27, 2026. Public high school coaches only, and it says “may”."
+    },
+    {
+      "id": "f24",
+      "question": "license",
+      "field": "license",
+      "fact": "Coaches who also teach must meet their state’s teacher licensing rules, including a background check.",
+      "source": "bls-coaches-and-scouts",
+      "passage": "Coaches who are also teachers must meet state licensing requirements, including a background check.",
+      "exactText": false,
+      "covers": "Coaches and scouts, whole U.S. Page last changed August 27, 2026. Only coaches who are also teachers."
+    },
+    {
+      "id": "f25",
+      "question": "license",
+      "field": "license",
+      "fact": "The state’s high school athletic association has its exact rules.",
+      "source": "bls-coaches-and-scouts",
+      "passage": "For information about specific requirements, contact the state’s high school athletic association.",
+      "exactText": false,
+      "covers": "Coaches and scouts, whole U.S. Page last changed August 27, 2026. It follows the lines about public high school coaches and coaches who teach (f23, f24)."
+    },
+    {
+      "id": "f26",
+      "question": "license",
+      "field": "license",
+      "fact": "College coaches may need certification or training that college athletic associations set.",
+      "source": "bls-coaches-and-scouts",
+      "passage": "College and university coaches may need to meet certification or training requirements as outlined by college athletic associations.",
+      "exactText": false,
+      "covers": "Coaches and scouts, whole U.S. Page last changed August 27, 2026. College and university coaches only, and it says “may”."
+    },
+    {
+      "id": "f27",
+      "question": "license",
+      "field": "license",
+      "fact": "Certification often requires a minimum age and training in CPR and first aid.",
+      "source": "bls-coaches-and-scouts",
+      "passage": "Certification often requires that coaches be at least 18 years old and be trained in cardiopulmonary resuscitation (CPR) and first aid.",
+      "exactText": false,
+      "covers": "Coaches and scouts, whole U.S. Page last changed August 27, 2026. It says “often”. It’s about certification, not a state license.",
+      "figureLeftOut": "at least 18 years old"
+    },
+    {
+      "id": "f28",
+      "question": "license",
+      "field": "license",
+      "fact": "Groups for some sports, such as golf or tennis, may offer their own certification for coaches.",
+      "source": "bls-coaches-and-scouts",
+      "passage": "Organizations specific to various sports, such as golf or tennis, may offer certification for coaches.",
+      "exactText": false,
+      "covers": "Coaches and scouts, whole U.S. Page last changed August 27, 2026. It says “may offer”, not that it’s required."
+    },
+    {
+      "id": "f29",
+      "question": "license",
+      "field": "license",
+      "fact": "Training rules for school coaches differ by state. Some states require a yearly training on sport rules for coaches, and others require it only for head coaches. Some require a test of sport knowledge, and others only recommend one.",
+      "source": "lifesports-school-coach-education-requirements",
+      "passage": "An annual sport rules training is required for coaches in 30 states (59%) but in two states (4%) only head coaches must complete this training. Fifteen states (29%) require coaches to complete a sport knowledge test while five states (10%) recommend this training.",
+      "exactText": true,
+      "covers": "Public school coaching rules in the 50 states and D.C., from a 2021 report. Its data came from state websites, and 49 of 51 states confirmed it. Rules may have changed since. School coaches only, not clubs, colleges or professional teams. These are the report’s own results, on page 6.",
+      "figureLeftOut": "Sport rules training: required in 30 states (59%), and only for head coaches in 2 (4%). Sport knowledge test: required in 15 states (29%) and recommended in 5 (10%)"
+    },
+    {
+      "id": "f30",
+      "question": "license",
+      "field": "license",
+      "fact": "Almost every state required training for school coaches. No state required all coaches to be teachers, but some limited what people who aren’t teachers could coach.",
+      "source": "lifesports-school-coach-education-requirements",
+      "passage": "Almost all states (n = 49, 96%) require trainings for coaches. Currently, no states require coaches to be teachers, however there are restrictions placed on those who are not teachers in some states.",
+      "exactText": true,
+      "covers": "Public school coaching rules in the 50 states and D.C., from a 2021 report. Its data came from state websites, and 49 of 51 states confirmed it. Rules may have changed since. School coaches only, not clubs, colleges or professional teams. “Currently” means 2021.",
+      "figureLeftOut": "49 of 51, or 96%"
+    },
+    {
+      "id": "f37",
+      "question": "license",
+      "field": "license",
+      "fact": "Who oversees the training rules for school coaches differs by state. In most states it’s the state activities association. In others it’s the state’s education department, another association or the local school district.",
+      "source": "lifesports-school-coach-education-requirements",
+      "passage": "The governance of training requirements differs, with the SAA (n = 40, 78%) governing in most states, with the DoE (n = 4, 8%), other associations (n = 4, 8%), and the local school district (n = 3, 6%) enforcing the policies less often.",
+      "exactText": true,
+      "covers": "Public school coaching rules in the 50 states and D.C., from a 2021 report. Its data came from state websites, and 49 of 51 states confirmed it. Rules may have changed since. School coaches only, not clubs, colleges or professional teams. These are the report’s own results, on page 4. Its table note says that SAA means State Activities Association and DoE means Department of Education. It’s about who oversees the rules, not what they ask for.",
+      "figureLeftOut": "State activities associations in 40 (78%), education departments in 4 (8%), other associations in 4 (8%), local school districts in 3 (6%), counting D.C."
+    },
+    {
+      "id": "f31",
+      "question": "license",
+      "field": "license",
+      "fact": "In New York, people with a state teacher, school leader or student support certificate can coach in public schools without a coaching license.",
+      "source": "nysed-coaching",
+      "passage": "If you hold a valid New York State Classroom Teacher, School Leader, or Pupil Personnel Services certificate, you are eligible to be hired to coach by a public school district without holding a coaching license.",
+      "exactText": true,
+      "covers": "Public school districts in New York only. The page has no date."
+    },
+    {
+      "id": "f32",
+      "question": "license",
+      "field": "license",
+      "fact": "New York has a state coaching license. People who have never held one start with a temporary license.",
+      "source": "nysed-coaching",
+      "passage": "An individual who has never held a New York State coaching license must apply and meet the requirements for a Temporary Coaching License.",
+      "exactText": true,
+      "covers": "New York only. It’s for people without one of the certificates in f31, who are told not to apply. The page has no date."
+    },
+    {
+      "id": "f33",
+      "question": "license",
+      "field": "license",
+      "fact": "New York’s temporary coaching license takes first aid and CPR certification, a concussion course, workshops, fingerprint clearance and a school district’s recommendation.",
+      "source": "nysed-temporary-coaching-license",
+      "passage": "Requirements as of November 25, 2026 / Paid application on file / Valid First Aid and CPR certification / Completion of the Mild Traumatic Brain Injury/Concussion course / All workshops are required for certification / Fingerprint clearance / School district recommendation",
+      "exactText": true,
+      "covers": "New York only, as of November 25, 2026. The slashes separate the page’s headings, and the details under each one are left out."
+    },
+    {
+      "id": "f34",
+      "question": "license",
+      "field": "license",
+      "fact": "New Jersey school districts may hire coaches who have a teaching certificate or a substitute teaching credential.",
+      "source": "new-jersey-educator-certification-code",
+      "passage": "School districts may employ any holder of either a New Jersey teaching certificate or a substitute credential, pursuant to N.J.A.C. 6A:9B-7, to work in the interscholastic athletic program, provided the position has been advertised.",
+      "exactText": true,
+      "covers": "School sports in New Jersey school districts only. Section 6A:9B-5.16(b). The document prints no date. The file was made September 8, 2026."
+    },
+    {
+      "id": "f35",
+      "question": "license",
+      "field": "license",
+      "fact": "New Jersey’s substitute credential takes some college credits.",
+      "source": "new-jersey-educator-certification-code",
+      "passage": "A candidate for a substitute credential shall present documentation of a minimum of 30 semester-hour credits completed at an accredited college or university, unless the candidate qualifies for the career and technical education substitute credential, pursuant to N.J.A.C. 6A:9B-7.4.",
+      "exactText": true,
+      "covers": "New Jersey only. Section 6A:9B-7.2(b). There’s an exception for career and technical education. The passage runs over a page break, and the page number in the middle is left out. The document prints no date. The file was made September 8, 2026.",
+      "figureLeftOut": "30 semester-hour credits"
+    },
+    {
+      "id": "f36",
+      "question": "license",
+      "field": "license",
+      "fact": "Connecticut lists a coaching permit from its Department of Education.",
+      "source": "onet-coach-licenses-connecticut",
+      "passage": "2 licenses found in Connecticut / Education: 5-Year Renewable Coaching Permit / Department of Education / Education: Coaching Permit (Temporary Emergency) / Department of Education",
+      "exactText": true,
+      "covers": "Connecticut only. The page lists the permits but doesn’t say who needs one. It has no date. The slashes separate lines on the page, and the table’s headings and the word “Connecticut” after each agency are left out."
+    }
+  ],
+  "gaps": [],
+  "changed": [
+    "f29",
+    "f37"
+  ],
+  "flags": [
+    "This job has no plan, so “question” holds the field’s name.",
+    "The license answer depends on where someone coaches. Public high school coaches may need certification or classes (f23), and coaches who also teach need to meet state licensing rules (f24). New York has a coaching license (f32), and New Jersey asks for a teaching or substitute credential (f34). College coaches follow college athletic associations (f26).",
+    "No source found says that scouts, club, youth-league or professional coaches don’t need a license. So don’t write “not required” or “usually not needed” for them. Say only what the sources cover.",
+    "For “rules vary by state”, use f29, with f32 and f34 as examples. f29 now quotes the 2021 report’s own results, not its background section, which repeated older studies. f37 is a second result from the same report, about who oversees the rules. BLS doesn’t say it directly. It only says to ask the state’s high school athletic association (f25).",
+    "O*NET’s state license pages are incomplete. They say “No licenses were found” for New York, although New York’s Education Department describes a coaching license (f32). They say the same for California, New Jersey, Iowa, Texas and Ohio. Don’t use that as proof that a state has no rule.",
+    "The 2021 report (f29, f30, f37) isn’t on the official source list. It’s published research, and the newest nationwide count that would open. It disagrees with itself: it says that 49 states require trainings, and later that every state and D.C. requires concussion training. Keep to “almost every state”, and give the year. Its passages were joined across line breaks in the PDF.",
+    "The same team published a newer version in 2023: “Mapping School-Based Coach Education Requirements in the United States”, International Sport Coaching Journal, volume 10, issue 2, pages 276–288, DOI 10.1123/iscj.2022-0032. The journal’s page (https://journals.humankinetics.com/view/journals/iscj/10/2/article-p276.xml) refused the download and the page-reading tool (error 403), so it isn’t used. Its abstract, seen only in library databases, agrees: it says that governing bodies, training topics and coach-specific training “varied significantly by state”.",
+    "The saved link for the 2021 report still opens, but it forwards to a copy of the same file under /2025/08/ on the same site. The source record wasn’t changed.",
+    "The New York State Education Department and the New Jersey Department of Education aren’t on the official source list. They’re the states’ own agencies, so they rank with government data.",
+    "bls.gov refused a plain download (error 403). Its page opened in the page-reading tool, and the BLS passages were asked for more than once. The tool gave long sentences in pieces, and they’re joined here. None was seen in the page’s own text, so all are marked “exactText”: false. A person should compare them with the page. Straight and curly apostrophes may differ.",
+    "careeronestop.org refused the download and the page-reading tool (error 403), so its license list wasn’t checked.",
+    "California’s law on coach training (Education Code 49032) and its high school sports federation’s page refused both the download and the page-reading tool (error 403), so California isn’t covered.",
+    "f8 to f13 are the hard parts: irregular hours, part-time work, long weeks in season, weather, travel and conflict. They’re there so that the text isn’t only good news, if they fit.",
+    "Coaches and scouts do different work, and BLS puts them in one job. Keep them apart in the description: f1 and f3 are about coaches, f2 and f4 about scouts.",
+    "BLS and O*NET both point to a bachelor’s degree most often, but BLS says that some jobs need no formal credential (f14, f15)."
+  ]
+}

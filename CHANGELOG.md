@@ -6,6 +6,7 @@ What changed in Major Eye Test, newest first.
 
 ### Added
 
+- Five guides, ready for review, each with its photo: Communication Sciences & Disorders, Physical & Health Education, Music Performance, English Literature, and Data Science. Also the text and figures for 12 jobs: Speech-language pathologist, Audiologist, Coach or scout, Health education specialist, Musician or singer, Art, drama or music professor, Editor, Writer or author, Librarian, Data scientist, Operations research analyst, and Software developer. Nobody has signed them yet, so students still see “under construction”. `research/workflow-test.md` records how the guide skills did when a workflow ran them.
 - The Philosophy guide, ready for review, with its photo, and the text and figures for four jobs: Lawyer, Management analyst, Paralegal, and Philosophy or religion professor. Nobody has signed them yet, so students still see “under construction”.
 - The Music Education guide, ready for review, with its photo, and the text and figures for four jobs: High school teacher, Elementary school teacher, Middle school teacher, and Music director or composer. Nobody has signed them yet, so students still see “under construction”.
 - The Nursing guide, ready for review, with its photo, and the text and figures for three jobs: Registered nurse, Nurse practitioner and Health services manager. Nobody has signed them yet, so students still see “under construction”. `research/review-times.md` records how long each review takes.

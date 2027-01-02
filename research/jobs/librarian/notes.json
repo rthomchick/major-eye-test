@@ -1,0 +1,54 @@
+[
+  {
+    "about": "sources",
+    "note": "Every fact in this job’s text comes from the BLS page for librarians. The researcher read it through a page-reading tool, because the site refused a plain download (error 403). The checker had to read it the same way, and got the same words. So the passages haven’t been matched against the page’s own text. Please open the page and compare them before signing: https://www.bls.gov/ooh/education-training-and-library/librarians.htm"
+  },
+  {
+    "about": "description",
+    "note": "The evening and weekend work names public and college librarians, because BLS says it only about them (fact f9). School librarians usually have the same schedule as teachers, with summers off (fact f10). That is left out for space."
+  },
+  {
+    "about": "description",
+    "note": "“Helps with research” means helping the people who use the library do their own research. “Chooses books” also covers videos and other materials, and “teaches classes” means classes about information resources. BLS says librarians “typically” do all of these (fact f2)."
+  },
+  {
+    "about": "description",
+    "note": "Left out for space: the work may change with the kind of library (fact f3), and librarians in small libraries often handle many or all parts of running it (fact f4). Also left out: most work full time, but part-time work is common (fact f11), and public and college librarians may work holidays (fact f9)."
+  },
+  {
+    "about": "description",
+    "note": "Left out for space: dealing with unpleasant, angry or rude people. In O*NET’s survey, the top answer for how often was “once a month or more but not every week”, from 44% of those who answered (fact f12)."
+  },
+  {
+    "about": "howToStart",
+    "note": "School librarians can be an exception, and there was no room to say so. BLS says they typically need a bachelor’s or master’s degree in a related field, plus a teaching certificate (fact f16). For public schools, most states require a master’s in library science, or a bachelor’s or master’s in education (fact f17). The guides that use this job should say this."
+  },
+  {
+    "about": "howToStart",
+    "note": "The length of the master’s program is left out, because figures can’t be typed. BLS says it usually takes 1 to 2 years (fact f15), after the bachelor’s degree. There was no room to say where to check it. It’s on the BLS page for librarians."
+  },
+  {
+    "about": "howToStart",
+    "note": "“Four-year degree” stands for the bachelor’s degree in the source (fact f14). It explains the term in the space there is. The check script warns about the number word, but it names a kind of degree and isn’t a figure. “Library science” isn’t explained, for the same reason of space, so the guides that use this job should explain it."
+  },
+  {
+    "about": "howToStart",
+    "note": "Left out for space: some employers want librarians in special libraries, such as law or medical ones, to have an advanced degree in that subject too. A law librarian may need a law degree (fact f18)."
+  },
+  {
+    "about": "license",
+    "note": "In public schools, the license is a teacher’s certification (fact f20). There was no room to name it. “Usually” matches BLS’s “typically”."
+  },
+  {
+    "about": "license",
+    "note": "“Sometimes in public libraries” stands for BLS’s “some states” (fact f21). Kentucky (fact f25) and Pennsylvania (fact f26) are two of them. Pennsylvania’s rule covers only public libraries that get state aid. The passage for “Rules vary by state” is about school librarians (fact f16). For public libraries, the “some states” passage shows the same thing."
+  },
+  {
+    "about": "license",
+    "note": "The text says nothing about college, law, medical or company librarians, because BLS doesn’t say whether they need a license. O*NET’s lookup found no nationwide license for this job (fact f23). Its state lookup is incomplete, so it isn’t used."
+  },
+  {
+    "about": "license",
+    "note": "Left out for space: some states make school librarians pass a standardized test (fact f22), and California requires a credential to work as a school librarian (fact f24)."
+  }
+]

@@ -1,0 +1,178 @@
+{
+  "id": "operations-research-analyst",
+  "version": "e9e5ea42f2cb",
+  "rounds": [
+    {
+      "round": 1,
+      "date": "2027-01-01",
+      "results": [
+        {
+          "where": "description a, first sentence",
+          "claim": "Collects data and uses math to help managers solve problems, such as scheduling flights.",
+          "source": "bls-operations-research-analysts",
+          "result": "supported",
+          "why": "bls.gov refused a plain download (error 403), so this was read through the page-reading tool, which can’t show the page’s own text. It gave all six duties as saved. This mark covers “collects data”: “Collect and organize information from a variety of sources” and “Analyze collected data”. The record’s title, organization and date (October 29, 2026) match the page. A person should still compare the passage with the page.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "description b",
+          "claim": "Collects data and uses math to help managers solve problems, such as scheduling flights.",
+          "source": "bls-operations-research-analysts",
+          "result": "supported",
+          "why": "bls.gov refused a plain download (error 403), so this was read through the page-reading tool, which can’t show the page’s own text. It gave the summary sentence exactly as saved. This mark covers “uses math” and “solve problems”. BLS says “mathematics and logic” and “help solve complex issues”, and the short form keeps “help”.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "description c",
+          "claim": "Collects data and uses math to help managers solve problems, such as scheduling flights.",
+          "source": "bls-operations-research-analysts",
+          "result": "supported",
+          "why": "bls.gov refused a plain download (error 403), so this was read through the page-reading tool, which can’t show the page’s own text. It gave the sentence exactly as saved. This mark covers “help managers”. BLS says that they “advise managers and other decision makers”, and leaving out the others doesn’t change the meaning.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "description d",
+          "claim": "Collects data and uses math to help managers solve problems, such as scheduling flights.",
+          "source": "bls-operations-research-analysts",
+          "result": "supported",
+          "why": "bls.gov refused a plain download (error 403), so this was read through the page-reading tool, which can’t show the page’s own text. It gave the sentence in pieces that join up as saved. This mark covers “such as scheduling flights”. BLS offers it as an example (“to help an airline schedule flights and set ticket prices”), and “such as” keeps it one. The sentences around it add no limit.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "description a, second sentence",
+          "claim": "Writes reports on what to do.",
+          "source": "bls-operations-research-analysts",
+          "result": "supported",
+          "why": "bls.gov refused a plain download (error 403), so this was read through the page-reading tool, which can’t show the page’s own text. It gave the duty as saved, in two pieces: “Write memos, reports, and other documents explaining their findings and recommendations” and “for managers, executives, and other officials”. “On what to do” is a fair plain version of “recommendations”.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "description (left out)",
+          "claim": "Left out: in O*NET’s survey, most people said a typical week in this job is more than 40 hours (fact f13).",
+          "source": "onet-operations-research-analysts",
+          "result": "writing-problem",
+          "why": "This is a hard fact in the evidence, and the description mentions no hard part of the work. Read in the downloaded page’s own text: “Duration of Typical Work Week — 57% responded “More than 40 hours.”” O*NET’s details page shows that the other 43% said 40 hours. BLS says only that most work full time, which doesn’t contradict it. Add that the weeks are often long, with f13 as its source and no typed figure. The limit is 120 characters, so something has to be shortened, such as “Collects data and uses math” or the sentence about reports. notes.json tells the reviewer that this was left out, but students don’t see that.",
+          "sendTo": "drafter"
+        },
+        {
+          "where": "howToStart a",
+          "claim": "Some employers require or prefer a master’s (graduate) degree.",
+          "source": "bls-operations-research-analysts",
+          "result": "supported",
+          "why": "bls.gov refused a plain download (error 403), so this was read through the page-reading tool, which can’t show the page’s own text. It gave the sentence exactly as saved, and found nothing on the page that limits it. “Some” and “require or prefer” both match. The line leaves out the bachelor’s degree because the page shows the starting degree separately. This job’s figures aren’t in yet, but BLS’s quick facts give “Bachelor’s degree”. The next result covers what this sentence leaves out.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "howToStart (softened)",
+          "claim": "Some employers require or prefer a master’s (graduate) degree.",
+          "source": "onet-operations-research-analysts",
+          "result": "writing-problem",
+          "why": "The sentence matches BLS, but the evidence has a harder fact that it softens (f21). Read in the downloaded page’s own text, on what a new hire needs: 43% said a master’s is required, 33% a bachelor’s and 14% a doctoral degree. So more than half said a graduate degree, and a master’s was the top answer. Beside a starting degree of “Bachelor’s degree”, “some employers” makes it sound less common than that. Both sources are official and current, and the gap could change a student’s plans for time and money. In that case the style guide says to tell the student that sources differ, and not to pick the friendlier one. Say that a master’s is often required, or that sources differ, and add f21 as a source. Don’t type the figures. The limit is 90 characters.",
+          "sendTo": "drafter"
+        },
+        {
+          "where": "howToStart b",
+          "claim": "Take a lot of math classes.",
+          "source": "bls-operations-research-analysts",
+          "result": "supported",
+          "why": "bls.gov refused a plain download (error 403), so this was read through the page-reading tool, which can’t show the page’s own text. It gave the sentence exactly as saved. “A lot of math classes” is a fair plain version of “extensive coursework in mathematics”. BLS says that students need it, so the advice isn’t too strong.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "license a",
+          "claim": "You don’t usually need a license.",
+          "source": "onet-operations-research-analyst-licenses",
+          "result": "supported",
+          "why": "Found word for word in the downloaded page’s own text, and the title, with “National”, matches the record. It covers only nationwide licenses, so “usually” also rests on the state pages. It shows what the lookup found, not that no license exists. CareerOneStop, the official list’s source for licenses by state, refused both the download and the page-reading tool (error 403), so a person should try it before signing.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "license b",
+          "claim": "You don’t usually need a license.",
+          "source": "onet-operations-research-analyst-licenses-california",
+          "result": "supported",
+          "why": "Found word for word in the downloaded page’s own text, and the title matches the record. California alone can’t prove “usually”, so I downloaded the same lookup for all 50 states, D.C. and the five territories on January 1, 2027. All 56 showed no license, as the evidence says. The page-reading tool found no license on the BLS page either, only a background check for a security clearance in certain jobs. The next sentence, “Check with your state to be sure”, is advice and needs no source. The line rightly doesn’t say that rules vary by state, because nothing found shows that they do for this job.",
+          "sendTo": "nobody"
+        }
+      ]
+    },
+    {
+      "round": 2,
+      "date": "2027-01-01",
+      "results": [
+        {
+          "where": "description a, first sentence",
+          "claim": "Uses data and math to help managers solve problems, such as scheduling flights.",
+          "source": "bls-operations-research-analysts",
+          "result": "supported",
+          "why": "bls.gov refused a plain download again (error 403), so this was read through the page-reading tool, which can’t show the page’s own text. It gave all six duties as saved. This mark covers “uses data”, the new wording: “Collect and organize information from a variety of sources” and “Analyze collected data”. The record’s title, organization and date (October 29, 2026) match the page. A person should still compare the passage with the page.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "description b",
+          "claim": "Uses data and math to help managers solve problems, such as scheduling flights.",
+          "source": "bls-operations-research-analysts",
+          "result": "supported",
+          "why": "bls.gov refused a plain download again (error 403), so this was read through the page-reading tool, which can’t show the page’s own text. It gave the sentence exactly as saved. This mark covers “math” and “solve problems”. BLS says “mathematics and logic” and “help solve complex issues”.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "description c",
+          "claim": "Uses data and math to help managers solve problems, such as scheduling flights.",
+          "source": "bls-operations-research-analysts",
+          "result": "supported",
+          "why": "bls.gov refused a plain download again (error 403), so this was read through the page-reading tool, which can’t show the page’s own text. It gave the sentence as saved, in two pieces. This mark covers “help managers”. BLS says “advise managers and other decision makers”, and leaving out the others doesn’t change the meaning.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "description d",
+          "claim": "Uses data and math to help managers solve problems, such as scheduling flights.",
+          "source": "bls-operations-research-analysts",
+          "result": "supported",
+          "why": "bls.gov refused a plain download again (error 403), so this was read through the page-reading tool, which can’t show the page’s own text. It gave the sentence as saved, in two pieces. This mark covers “such as scheduling flights”. BLS gives it as an example, and “such as” keeps it one. The sentences before and after add no limit.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "description a, second sentence",
+          "claim": "Writes reports.",
+          "source": "bls-operations-research-analysts",
+          "result": "supported",
+          "why": "bls.gov refused a plain download again (error 403), so this was read through the page-reading tool, which can’t show the page’s own text. It gave the duty as saved, in two pieces: “Write memos, reports, and other documents explaining their findings and recommendations for managers,” and “executives, and other officials”. The shorter sentence claims less than the source.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "description e",
+          "claim": "Often works long weeks.",
+          "source": "onet-operations-research-analysts",
+          "result": "supported",
+          "why": "This fixes the hard fact left out in round 1. Found word for word in the downloaded page’s own text: 57% said a typical week is “More than 40 hours”. O*NET’s details page shows that the other 43% said 40 hours. “Often” fits a little over half, and “long” has to be read as more than 40 hours, because the source doesn’t say how many more. BLS says that most work full time, which doesn’t contradict it. The record’s title and date (2026) match the page.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "howToStart a",
+          "claim": "A master’s (graduate) degree is often required, but not always.",
+          "source": "onet-operations-research-analysts",
+          "result": "supported",
+          "why": "This fixes the softened line from round 1. Found word for word in the downloaded page’s own text: for a new hire, 43% said a master’s is required, 33% a bachelor’s and 14% a doctoral degree. A master’s was the top answer but under half, so “often” fits and “usually” wouldn’t. The 33% also supports “not always”. The record’s title and date (2026) match the page.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "howToStart b",
+          "claim": "A master’s (graduate) degree is often required, but not always.",
+          "source": "bls-operations-research-analysts",
+          "result": "supported",
+          "why": "bls.gov refused a plain download again (error 403), so this was read through the page-reading tool, which can’t show the page’s own text. It gave the sentence exactly as saved. This mark covers “but not always”: “typically need at least a bachelor’s degree, but some jobs require a master’s degree”. BLS’s “some jobs” is weaker than “often”, which rests on O*NET alone. The line tells students that a master’s may be needed without hiding that a bachelor’s can be enough, and notes.json tells the reviewer that the sources differ.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "howToStart c",
+          "claim": "Take many math classes.",
+          "source": "bls-operations-research-analysts",
+          "result": "supported",
+          "why": "bls.gov refused a plain download again (error 403), so this was read through the page-reading tool, which can’t show the page’s own text. It gave the sentence exactly as saved. “Many math classes” is a fair plain version of “extensive coursework in mathematics”, and BLS says that students need it.",
+          "sendTo": "nobody"
+        }
+      ]
+    }
+  ]
+}

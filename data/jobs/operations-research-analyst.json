@@ -1,0 +1,61 @@
+{
+  "blsCode": "15-2031",
+  "name": "Operations research analyst",
+  "description": {
+    "text": "Uses data and math to help managers solve problems, such as scheduling flights.[a][b][c][d] Writes reports.[a] Often works long weeks.[e]",
+    "proof": {
+      "a": {
+        "source": "bls-operations-research-analysts",
+        "passage": "Operations research analysts typically do the following: / Identify problems in areas such as business, logistics, healthcare, or other fields / Collect and organize information from a variety of sources, such as databases, sales histories, and customer feedback / Gather input from workers or subject-matter experts / Analyze collected data and extract information relevant to the problem being addressed / Develop and test quantitative models, support software, and analytical tools / Write memos, reports, and other documents explaining their findings and recommendations for managers, executives, and other officials"
+      },
+      "b": {
+        "source": "bls-operations-research-analysts",
+        "passage": "Operations research analysts use mathematics and logic to help solve complex issues."
+      },
+      "c": {
+        "source": "bls-operations-research-analysts",
+        "passage": "Operations research analysts advise managers and other decision makers on the appropriate course of action to solve a problem."
+      },
+      "d": {
+        "source": "bls-operations-research-analysts",
+        "passage": "For example, to help an airline schedule flights and set ticket prices, analysts may take into account the cities involved, the amount and cost of fuel required, the expected number of passengers, the pilots’ schedules, and the maintenance costs."
+      },
+      "e": {
+        "source": "onet-operations-research-analysts",
+        "passage": "Duration of Typical Work Week — 57% responded “More than 40 hours.”"
+      }
+    }
+  },
+  "howToStart": {
+    "text": "A master’s (graduate) degree is often required, but not always.[a][b] Take many math classes.[c]",
+    "proof": {
+      "a": {
+        "source": "onet-operations-research-analysts",
+        "passage": "How much education does a new hire need to perform a job in this occupation? Respondents said: / 43% / responded: / Master’s degree required / 33% / responded: / Bachelor’s degree required / 14% / responded: / Doctoral degree required"
+      },
+      "b": {
+        "source": "bls-operations-research-analysts",
+        "passage": "Operations research analysts typically need at least a bachelor’s degree, but some jobs require a master’s degree."
+      },
+      "c": {
+        "source": "bls-operations-research-analysts",
+        "passage": "Because operations research is based on quantitative analysis, students need extensive coursework in mathematics."
+      }
+    }
+  },
+  "license": {
+    "text": "You don’t usually need a license.[a][b] Check with your state to be sure.",
+    "proof": {
+      "a": {
+        "source": "onet-operations-research-analyst-licenses",
+        "passage": "No licenses were found nationwide."
+      },
+      "b": {
+        "source": "onet-operations-research-analyst-licenses-california",
+        "passage": "No licenses were found in California."
+      }
+    }
+  },
+  "mostlySelfEmployed": false,
+  "artOrDesign": false
+}

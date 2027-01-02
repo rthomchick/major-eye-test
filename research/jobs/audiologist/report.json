@@ -1,0 +1,168 @@
+{
+  "id": "audiologist",
+  "version": "e73d750f0501",
+  "rounds": [
+    {
+      "round": 1,
+      "date": "2027-01-01",
+      "results": [
+        {
+          "where": "description a",
+          "claim": "Tests hearing",
+          "source": "onet-audiologists",
+          "result": "supported",
+          "why": "Found word for word in the downloaded page's text. The page is for 29-1181.00, this job's code, and says 'Updated 2026'. The title and organization match the record.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "description b",
+          "claim": "and fits hearing aids.",
+          "source": "bls-audiologists",
+          "result": "supported",
+          "why": "bls.gov refused a plain download (error 403), so this was read through the page-reading tool, which gave every item in the list as saved, including 'Fit and dispense hearing aids and other assistive listening devices'. The page's title, organization and date (August 27, 2026) match the record.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "description c",
+          "claim": "Finds and treats hearing and balance problems,",
+          "source": "bls-audiologists",
+          "result": "supported",
+          "why": "bls.gov refused a plain download (error 403), so this was read through the page-reading tool, which gave the same words as the saved passage. 'Finds' is a fair plain word for 'diagnose'. Leaving out 'related problems' doesn't change the meaning.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "description d",
+          "claim": "which may frustrate patients.",
+          "source": "bls-audiologists",
+          "result": "supported",
+          "why": "bls.gov refused a plain download (error 403), so this was read through the page-reading tool, which gave the sentence in two pieces that join up as saved. The text keeps the source's 'may', and the source gives the same cause: 'their hearing or balance problems'.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "howToStart a",
+          "claim": "A four-year bachelor’s comes first.",
+          "source": "bls-audiologists",
+          "result": "supported",
+          "why": "bls.gov refused a plain download (error 403), so this was read through the page-reading tool, which gave the same words as the saved passage, and ASHA's page also says that a bachelor's is required for admission. 'Four-year' isn't in the source. It explains the term, and notes.json tells the reviewer so. The wording Richard approved for nursing puts it in brackets, 'bachelor’s (four-year) degree', which reads less like a claim about how long it takes.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "howToStart b",
+          "claim": "Getting into graduate school is highly competitive.",
+          "source": "asha-planning-your-education",
+          "result": "source-problem",
+          "why": "The sentence is word for word on the page, but it's an undated general statement with no figures, and ASHA's own newer survey doesn't clearly back it for audiology. ASHA's 'Data At-A-Glance for Audiology Entry-Level Clinical Doctoral Programs for Academic Year 2024–2025' (https://www.asha.org/siteassets/surveys/csd-data-at-a-glance-audiology.pdf) says that 51.1% of applications were offered admission: 2,388 of 4,671, from 77 of 81 programs. It counts applications, not people, and one person can get several offers, so it isn't anyone's chance of getting in. ASHA's 2023–2024 report (https://www.asha.org/siteassets/surveys/csd-education-survey-national-aggregate-data-report.pdf) says that these programs filled 86.5% of their first-year places. Read as they stand, these don't show 'highly competitive', and the line could put students off. Save a fact from the survey, so the line can say something it supports, or use the saved fact that each program sets its own rules on the bachelor's major and courses (f16).",
+          "sendTo": "researcher"
+        },
+        {
+          "where": "license a",
+          "claim": "Required.",
+          "source": "bls-audiologists",
+          "result": "source-problem",
+          "why": "The BLS sentence is quoted correctly ('Audiologists must be licensed in all states'), but state law shows that one word is too broad for some school and government jobs. New York's Education Law, section 8207 (https://www.op.nysed.gov/title8/education-law/article-159), lets people employed by a government, 'a public or non-public elementary or secondary school' or a college do an audiologist's duties in that job without the license. Pennsylvania's licensure act (https://www.pa.gov/content/dam/copapwp-pagov/en/dos/department-and-offices/bpoa/speech/SLHM%20-%20Law%20-%20Act.pdf) excludes state and federal employees, and school employees with a Department of Education credential in speech or hearing. Maine's law, title 32, section 17104 (https://www.legislature.maine.gov/statutes/32/title32sec17104.html), has a similar exemption. All three were read in the pages' own text. This affects fewer people than it does for speech-language pathologists: BLS lists 10% of audiologists in educational services. Save a fact from these laws, so the line can say that a license is usually required and that some states exempt certain school or government jobs.",
+          "sendTo": "researcher"
+        },
+        {
+          "where": "license b",
+          "claim": "Rules vary by state but typically call for a doctor of audiology degree.",
+          "source": "bls-audiologists",
+          "result": "supported",
+          "why": "bls.gov refused a plain download (error 403), so this was read through the page-reading tool, which gave the same words as the saved passage. The text keeps 'vary by state' and 'typically'. It leaves out that the program must be accredited, which notes.json already tells the reviewer.",
+          "sendTo": "nobody"
+        }
+      ]
+    },
+    {
+      "round": 2,
+      "date": "2027-01-01",
+      "results": [
+        {
+          "where": "howToStart b",
+          "claim": "Ask graduate programs what major and courses you need.",
+          "source": "asha-planning-your-education",
+          "result": "supported",
+          "why": "This replaces “Getting into graduate school is highly competitive”, so that problem is solved. The passage is word for word in the downloaded page's text: each graduate program decides whether the bachelor's must be in communication sciences and disorders (CSD), and whether other students need earlier courses. The title and organization match the record, and the page shows no date.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "howToStart c",
+          "claim": "Ask graduate programs what major and courses you need.",
+          "source": "asha-csd-education-survey-2024-2025",
+          "result": "supported",
+          "why": "Found word for word in the downloaded report, and its Table 1 agrees: 37 of the 68 audiology programs that answered (54.4%) had required courses for students from other majors. It backs the 'courses' half of the line, and ASHA's page backs 'major'. The record's date, 2025, fits the survey's own name ('2025 CSD Education Survey'), but the report's suggested citation gives 2026 as its publication year.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "license a",
+          "claim": "Usually required,",
+          "source": "bls-audiologists",
+          "result": "supported",
+          "why": "bls.gov refused a plain download again (error 403), so this was read through the page-reading tool, which gave the same words as the saved passage and the same date (August 27, 2026). BLS says 'must be licensed in all states', and 'usually' allows for the exceptions in state law that made 'Required' too broad last time.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "license b",
+          "claim": "Usually required, but not for some government jobs in some states.",
+          "source": "nysed-speech-language-pathology-law",
+          "result": "writing-problem",
+          "why": "The passage is word for word in the downloaded law (section 8207), but it proves only that New York's license law doesn't apply to government employees. The line says that the jobs don't need a license, and an employer can still ask for one. One example: the audiologist listing on Monroe County's civil service site, for work with students, gives 'Possession of a license and registration issued by the New York State Education Department' as its minimum qualification (https://www.monroecounty.gov/hr-apply/view/45). No New York job outside schools was found to compare. Say what the law does instead, such as 'Usually required. Some states exempt some government jobs.' The evidence flag saying that the government exception has no conflict is also wrong.",
+          "sendTo": "drafter"
+        },
+        {
+          "where": "license c",
+          "claim": "Usually required, but not for some government jobs in some states.",
+          "source": "pennsylvania-speech-language-pathology-law",
+          "result": "writing-problem",
+          "why": "The passage is word for word in the downloaded law (section 6(b)(2)), but it proves only that Pennsylvania's license law doesn't apply to state and federal employees. Federal hiring rules ask for a license anyway. The federal standard for this job series calls for 'a full, current, and unrestricted license' from a state, D.C., Puerto Rico or a territory (https://www.opm.gov/policy-data-oversight/classification-qualifications/general-schedule-qualification-standards/0600/speech-pathology-and-audiology-series-0665/, read through the page-reading tool after error 403). The Department of Veterans Affairs asks for one too, with narrow exceptions such as temporary supervised jobs for new graduates (https://department.va.gov/employees/wp-content/uploads/sites/63/2025/09/0665-Audiologist.pdf, read in its own text). No Pennsylvania state job posting was found to compare. Say what the law does instead, such as 'Usually required. Some states exempt some government jobs.' On whether the 2014 copy is out of date: FindLaw's copy, marked current as of January 1, 2026, still names these employees in the exclusion. It was read through the page-reading tool, which quoted only part of it.",
+          "sendTo": "drafter"
+        },
+        {
+          "where": "license d",
+          "claim": "Rules vary by state.",
+          "source": "bls-audiologists",
+          "result": "supported",
+          "why": "bls.gov refused a plain download again (error 403), so this was read through the page-reading tool, which gave the same words as the saved passage: 'Requirements vary by state but typically include having earned an Au.D. from an accredited program.' The line leaves out the degree for space, which notes.json tells the reviewer.",
+          "sendTo": "nobody"
+        }
+      ]
+    },
+    {
+      "round": 3,
+      "date": "2027-01-02",
+      "results": [
+        {
+          "where": "license a",
+          "claim": "Usually required.",
+          "source": "bls-audiologists",
+          "result": "supported",
+          "why": "bls.gov refused a plain download again (error 403), so this was read through the page-reading tool, which gave the same words as the saved passage and the same date (August 27, 2026). BLS says 'must be licensed in all states', and 'usually' allows for the exceptions in the next sentence.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "license b",
+          "claim": "Some license laws don’t cover some government jobs.",
+          "source": "nysed-speech-language-pathology-law",
+          "result": "supported",
+          "why": "This replaces 'but not for some government jobs in some states', so last round's problem is solved. The line now says what the law covers, not that the jobs need no license. The passage is word for word in the newly downloaded law: section 8207, 'Exempt persons', covers people employed by 'the federal, state or a local government' as audiologists. It proves this for New York only, and license c adds a second state. An employer can still ask for a license, which notes.json tells the reviewer.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "license c",
+          "claim": "Some license laws don’t cover some government jobs.",
+          "source": "pennsylvania-speech-language-pathology-law",
+          "result": "supported",
+          "why": "This replaces 'but not for some government jobs in some states', so last round's problem is solved. The passage is word for word in the newly downloaded law: section 6(b)(2) leaves out audiologists employed by the state or federal government, for work within that job. It proves this for Pennsylvania only. This copy was last amended July 2, 2014, but FindLaw's copy, marked current as of January 1, 2026, has the same exclusion for these employees. That copy was read through the page-reading tool. Federal hiring rules still ask for a license, which notes.json tells the reviewer.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "license d",
+          "claim": "Rules vary by state.",
+          "source": "bls-audiologists",
+          "result": "supported",
+          "why": "bls.gov refused a plain download again (error 403), so this was read through the page-reading tool, which gave the same words as the saved passage: 'Requirements vary by state but typically include having earned an Au.D. from an accredited program.' The line leaves out the degree for space, which notes.json tells the reviewer.",
+          "sendTo": "nobody"
+        }
+      ]
+    }
+  ]
+}

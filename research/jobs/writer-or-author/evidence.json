@@ -1,0 +1,447 @@
+{
+  "id": "writer-or-author",
+  "date": "2027-01-01",
+  "facts": [
+    {
+      "id": "f1",
+      "question": "description",
+      "field": "description",
+      "fact": "They write content for many kinds of media.",
+      "source": "bls-writers-and-authors",
+      "passage": "Writers and authors develop written content for various types of media.",
+      "exactText": false,
+      "covers": "Writers and authors, whole U.S. From the page’s summary. Page last changed November 30, 2026."
+    },
+    {
+      "id": "f2",
+      "question": "description",
+      "field": "description",
+      "fact": "They choose subjects that interest readers.",
+      "source": "bls-writers-and-authors",
+      "passage": "Choose subjects that interests readers",
+      "exactText": false,
+      "covers": "Writers and authors, whole U.S. An item in the list headed “Writers and authors typically do the following:”. “Interests” is the page’s own typo. Page last changed November 30, 2026."
+    },
+    {
+      "id": "f3",
+      "question": "description",
+      "field": "description",
+      "fact": "They write scripts, biographies and other kinds of fiction and nonfiction.",
+      "source": "bls-writers-and-authors",
+      "passage": "Write fiction or nonfiction scripts, biographies, and other formats",
+      "exactText": false,
+      "covers": "Writers and authors, whole U.S. An item in the list headed “Writers and authors typically do the following:”. Page last changed November 30, 2026."
+    },
+    {
+      "id": "f4",
+      "question": "description",
+      "field": "description",
+      "fact": "They do research to get facts and real-life detail.",
+      "source": "bls-writers-and-authors",
+      "passage": "Conduct research to get factual information and authentic detail",
+      "exactText": false,
+      "covers": "Writers and authors, whole U.S. An item in the list headed “Writers and authors typically do the following:”. Page last changed November 30, 2026."
+    },
+    {
+      "id": "f5",
+      "question": "description",
+      "field": "description",
+      "fact": "They write ads for newspapers, magazines, broadcasts and the internet.",
+      "source": "bls-writers-and-authors",
+      "passage": "Write advertising copy for newspapers, magazines, broadcasts, and the Internet",
+      "exactText": false,
+      "covers": "Writers and authors, whole U.S. An item in the list headed “Writers and authors typically do the following:”. Page last changed November 30, 2026."
+    },
+    {
+      "id": "f6",
+      "question": "description",
+      "field": "description",
+      "fact": "They show drafts to editors and clients for feedback.",
+      "source": "bls-writers-and-authors",
+      "passage": "Present drafts to editors and clients for feedback",
+      "exactText": false,
+      "covers": "Writers and authors, whole U.S. An item in the list headed “Writers and authors typically do the following:”. Page last changed November 30, 2026."
+    },
+    {
+      "id": "f7",
+      "question": "description",
+      "field": "description",
+      "fact": "They work with editors and clients to get a piece ready to publish.",
+      "source": "bls-writers-and-authors",
+      "passage": "Work with editors and clients to shape material for publishing",
+      "exactText": false,
+      "covers": "Writers and authors, whole U.S. An item in the list headed “Writers and authors typically do the following:”. Page last changed November 30, 2026."
+    },
+    {
+      "id": "f8",
+      "question": "description",
+      "field": "description",
+      "fact": "They may rewrite parts with an editor’s help, looking for the clearest words.",
+      "source": "bls-writers-and-authors",
+      "passage": "With help from editors, they may revise or rewrite sections, searching for the clearest language and phrasing.",
+      "exactText": false,
+      "covers": "Writers and authors, whole U.S. “May”, not “will”. “They” is writers and authors. Page last changed November 30, 2026."
+    },
+    {
+      "id": "f9",
+      "question": "description",
+      "field": "description",
+      "fact": "They write stories, novels, biographies, articles and essays.",
+      "source": "onet-writers-and-authors",
+      "passage": "Write fiction or nonfiction prose, such as short stories, novels, biographies, articles, descriptive or critical analyses, and essays.",
+      "exactText": true,
+      "covers": "Writers and authors, whole U.S. O*NET lists tasks for the whole job, so not everyone does each one."
+    },
+    {
+      "id": "f10",
+      "question": "description",
+      "field": "description",
+      "fact": "They rewrite until the work meets their own standards and the needs of clients or publishers.",
+      "source": "onet-writers-and-authors",
+      "passage": "Revise written material to meet personal standards and to satisfy needs of clients, publishers, directors, or producers.",
+      "exactText": true,
+      "covers": "Writers and authors, whole U.S. O*NET lists tasks for the whole job, so not everyone does each one."
+    },
+    {
+      "id": "f11",
+      "question": "description",
+      "field": "description",
+      "fact": "They do research, using sources such as news stories, diaries and interviews.",
+      "source": "onet-writers-and-authors",
+      "passage": "Conduct research to obtain factual information and authentic detail, using sources such as newspaper accounts, diaries, and interviews.",
+      "exactText": true,
+      "covers": "Writers and authors, whole U.S. O*NET lists tasks for the whole job, so not everyone does each one."
+    },
+    {
+      "id": "f12",
+      "question": "description",
+      "field": "description",
+      "fact": "They write ads for publications, broadcasts or the internet.",
+      "source": "onet-writers-and-authors",
+      "passage": "Write advertising material for use by publication, broadcast, or internet media to promote the sale of goods and services.",
+      "exactText": true,
+      "covers": "Writers and authors, whole U.S. O*NET lists tasks for the whole job, so not everyone does each one."
+    },
+    {
+      "id": "f13",
+      "question": "description",
+      "field": "description",
+      "fact": "Creative writers work out themes, plots, characters and dialogue.",
+      "source": "onet-poets-lyricists-and-creative-writers",
+      "passage": "Develop factors such as themes, plots, characterizations, psychological analyses, historical environments, action, and dialogue to create material.",
+      "exactText": true,
+      "covers": "Poets, lyricists and creative writers only, whole U.S. They’re one part of this BLS job. O*NET lists tasks for the whole job, so not everyone does each one."
+    },
+    {
+      "id": "f14",
+      "question": "description",
+      "field": "description",
+      "fact": "Creative writers go to book launches and publicity events, or read their work in public.",
+      "source": "onet-poets-lyricists-and-creative-writers",
+      "passage": "Attend book launches and publicity events, or conduct public readings.",
+      "exactText": true,
+      "covers": "Poets, lyricists and creative writers only, whole U.S. They’re one part of this BLS job. O*NET lists tasks for the whole job, so not everyone does each one."
+    },
+    {
+      "id": "f15",
+      "question": "description",
+      "field": "description",
+      "fact": "Most writers and authors are self-employed.",
+      "source": "bls-writers-and-authors",
+      "passage": "Some of the largest employers of writers and authors were as follows: / Self-employed workers / 65%",
+      "exactText": false,
+      "covers": "Writers and authors, whole U.S. 2025 jobs. The slashes separate the line above the table from the row’s name and its share. Page last changed November 30, 2026.",
+      "figureLeftOut": "65% on the page; 64.8% in the BLS data file (downloads/matrix.xlsx), 2025"
+    },
+    {
+      "id": "f16",
+      "question": "description",
+      "field": "description",
+      "fact": "Some work for themselves or as freelancers. They sell their writing to publishers, news organizations, ad agencies, and movie, theater and TV producers.",
+      "source": "bls-writers-and-authors",
+      "passage": "Some writers and authors are self-employed or freelancers. They sell their written content to book and magazine publishers; news organizations; advertising agencies; and movie, theater, and television producers.",
+      "exactText": false,
+      "covers": "Writers and authors, whole U.S. “They” is the self-employed and freelancers. Page last changed November 30, 2026."
+    },
+    {
+      "id": "f17",
+      "question": "description",
+      "field": "description",
+      "fact": "Self-employed and freelance writers may have to juggle several projects or keep looking for new work.",
+      "source": "bls-writers-and-authors",
+      "passage": "Self-employed or freelance writers and authors may face the pressures of juggling multiple projects or continually looking for new work.",
+      "exactText": false,
+      "covers": "Self-employed or freelance writers and authors, whole U.S. “May”, not “will”. Page last changed November 30, 2026."
+    },
+    {
+      "id": "f18",
+      "question": "description",
+      "field": "description",
+      "fact": "Some work part time.",
+      "source": "bls-writers-and-authors",
+      "passage": "Some writers and authors work part time.",
+      "exactText": false,
+      "covers": "Writers and authors, whole U.S. “Some”, not “many”. Page last changed November 30, 2026."
+    },
+    {
+      "id": "f19",
+      "question": "description",
+      "field": "description",
+      "fact": "Most keep regular office hours, but many set their own.",
+      "source": "bls-writers-and-authors",
+      "passage": "Most keep regular office hours, either to stay in contact with sources and editors or to set up a writing routine, but many set their own hours.",
+      "exactText": false,
+      "covers": "Writers and authors, whole U.S. “Most” is writers and authors. Page last changed November 30, 2026."
+    },
+    {
+      "id": "f20",
+      "question": "description",
+      "field": "description",
+      "fact": "Some may need to work evenings and weekends to finish something an editor or client will accept.",
+      "source": "bls-writers-and-authors",
+      "passage": "Others may need to work evenings and weekends to produce something acceptable for an editor or client.",
+      "exactText": false,
+      "covers": "Writers and authors, whole U.S. “Others” is some writers and authors. “May”, not “will”. Page last changed November 30, 2026."
+    },
+    {
+      "id": "f21",
+      "question": "description",
+      "field": "description",
+      "fact": "They can work in an office or anywhere they have a computer.",
+      "source": "bls-writers-and-authors",
+      "passage": "Writers and authors may work in an office or wherever they have access to a computer.",
+      "exactText": false,
+      "covers": "Writers and authors, whole U.S. Page last changed November 30, 2026."
+    },
+    {
+      "id": "f22",
+      "question": "description",
+      "field": "description",
+      "fact": "Most of the people in this job who answered O*NET’s survey face strict deadlines every day.",
+      "source": "onet-writers-and-authors",
+      "passage": "Time Pressure — 63% responded “Every day.”",
+      "exactText": true,
+      "covers": "Writers and authors, whole U.S. From O*NET’s survey of people in the job. The details page words the question as “How often does this job require the worker to meet strict deadlines?” It’s less often for creative writers: 18% said every day.",
+      "figureLeftOut": "63% said every day"
+    },
+    {
+      "id": "f23",
+      "question": "description",
+      "field": "description",
+      "fact": "More than half of the creative writers who answered O*NET’s survey call the job extremely competitive.",
+      "source": "onet-poets-lyricists-and-creative-writers",
+      "passage": "Level of Competition — 59% responded “Extremely competitive.”",
+      "exactText": true,
+      "covers": "Poets, lyricists and creative writers only, whole U.S. They’re one part of this BLS job. From O*NET’s survey. For writers and authors as a whole, 47% said “Highly competitive” and 37% “Extremely competitive”.",
+      "figureLeftOut": "59% said extremely competitive"
+    },
+    {
+      "id": "f24",
+      "question": "description",
+      "field": "description",
+      "fact": "For full-time authors, typical income from books was half of typical income from all their author-related work.",
+      "source": "authors-guild-2023-author-income-survey",
+      "passage": "The median author income for full-time authors from their books was $10,000 in 2022, and their total median earnings from their book and other author-related income combined was $20,000.",
+      "exactText": true,
+      "covers": "Published full-time authors in the U.S. who answered the Authors Guild’s survey. Income in 2022. It covers authors, not copywriters or other staff writers.",
+      "figureLeftOut": "$10,000 from books and $20,000 from all author-related work, medians for 2022"
+    },
+    {
+      "id": "f25",
+      "question": "description",
+      "field": "description",
+      "fact": "Authors also earn from work such as editing, teaching, speaking and journalism.",
+      "source": "authors-guild-2023-author-income-survey",
+      "passage": "Other author-related income includes work such as editing, blogging, teaching, speaking, book coaching, copy writing and journalism.",
+      "exactText": true,
+      "covers": "Authors who answered the Authors Guild’s survey. Income in 2022. The passage explains what the survey counted as other author-related income. It doesn’t say how many do each."
+    },
+    {
+      "id": "f26",
+      "question": "description",
+      "field": "description",
+      "fact": "Growing use of AI for writing is expected to lower demand for these workers.",
+      "source": "bls-writers-and-authors",
+      "passage": "Increasing use of Super Intelligence or SI (also known as artificial intelligence or AI) for writing is projected to dampen demand for these workers.",
+      "exactText": false,
+      "covers": "Writers and authors, whole U.S. From the job outlook section, which covers 2025 to 2035. The next sentence is f27. Page last changed November 30, 2026."
+    },
+    {
+      "id": "f27",
+      "question": "description",
+      "field": "description",
+      "fact": "They’ll still be needed for online media and advertising.",
+      "source": "bls-writers-and-authors",
+      "passage": "However, these workers will continue to be needed for online media and advertising.",
+      "exactText": false,
+      "covers": "Writers and authors, whole U.S. A projection for 2025 to 2035. It follows f26, so don’t use it alone. Page last changed November 30, 2026."
+    },
+    {
+      "id": "f28",
+      "question": "howToStart",
+      "field": "howToStart",
+      "fact": "They typically need a bachelor’s degree in English or a related field, such as communications or journalism.",
+      "source": "bls-writers-and-authors",
+      "passage": "Writers and authors typically need a bachelor’s degree in English or a related field, such as communications or journalism.",
+      "exactText": false,
+      "covers": "Writers and authors, whole U.S. Typically, not always. Page last changed November 30, 2026."
+    },
+    {
+      "id": "f29",
+      "question": "howToStart",
+      "field": "howToStart",
+      "fact": "A full-time job as a writer generally requires a degree in English, communications or journalism.",
+      "source": "bls-writers-and-authors",
+      "passage": "A college degree in English, communications, or journalism is generally required for a full-time position as a writer or author.",
+      "exactText": false,
+      "covers": "Full-time positions as a writer or author, whole U.S. Generally, not always. From the page’s summary. Page last changed November 30, 2026."
+    },
+    {
+      "id": "f30",
+      "question": "howToStart",
+      "field": "howToStart",
+      "fact": "Internships, or any writing that builds skill, such as a blog, help.",
+      "source": "bls-writers-and-authors",
+      "passage": "Experience gained through internships or any writing that improves skill, such as blogging, is beneficial.",
+      "exactText": false,
+      "covers": "Writers and authors, whole U.S. From the page’s summary. Page last changed November 30, 2026."
+    },
+    {
+      "id": "f31",
+      "question": "howToStart",
+      "field": "howToStart",
+      "fact": "They can get experience at school newspapers, magazines, radio and TV stations, ad and publishing companies, or nonprofits.",
+      "source": "bls-writers-and-authors",
+      "passage": "Writers and authors can get job experience by working for high school and college newspapers, magazines, radio and television stations, advertising and publishing companies, or nonprofit organizations.",
+      "exactText": false,
+      "covers": "Writers and authors, whole U.S. Page last changed November 30, 2026."
+    },
+    {
+      "id": "f32",
+      "question": "howToStart",
+      "field": "howToStart",
+      "fact": "Many magazines and newspapers have internships for students.",
+      "source": "bls-writers-and-authors",
+      "passage": "Many magazines and newspapers also have internships for students.",
+      "exactText": false,
+      "covers": "Magazines and newspapers, whole U.S. Many, not all. The page doesn’t say whether they’re paid. Page last changed November 30, 2026."
+    },
+    {
+      "id": "f33",
+      "question": "howToStart",
+      "field": "howToStart",
+      "fact": "Anyone with internet access can start a blog to get writing experience.",
+      "source": "bls-writers-and-authors",
+      "passage": "In addition, anyone with Internet access can start a blog and gain writing experience.",
+      "exactText": false,
+      "covers": "Writers and authors, whole U.S. Page last changed November 30, 2026."
+    },
+    {
+      "id": "f34",
+      "question": "howToStart",
+      "field": "howToStart",
+      "fact": "Some of that writing may lead to paid work, whatever your education.",
+      "source": "bls-writers-and-authors",
+      "passage": "Some of this writing may lead to paid assignments regardless of education.",
+      "exactText": false,
+      "covers": "Writers and authors, whole U.S. It follows f33, so “this writing” includes blogging. “Some” and “may”. Page last changed November 30, 2026."
+    },
+    {
+      "id": "f35",
+      "question": "howToStart",
+      "field": "howToStart",
+      "fact": "They typically learn by writing on the job.",
+      "source": "bls-writers-and-authors",
+      "passage": "Writers and authors typically gain writing experience through on-the-job training.",
+      "exactText": false,
+      "covers": "Writers and authors, whole U.S. Typically, not always. Page last changed November 30, 2026."
+    },
+    {
+      "id": "f36",
+      "question": "howToStart",
+      "field": "howToStart",
+      "fact": "They may work with more experienced writers and editors before their writing is ready to publish.",
+      "source": "bls-writers-and-authors",
+      "passage": "They may practice and work with more experienced writers and editors before their writing is ready for publication.",
+      "exactText": false,
+      "covers": "Writers and authors, whole U.S. It follows f35. “May”, not “will”. Page last changed November 30, 2026."
+    },
+    {
+      "id": "f37",
+      "question": "howToStart",
+      "field": "howToStart",
+      "fact": "They may need training or experience in the topic they want to write about.",
+      "source": "bls-writers-and-authors",
+      "passage": "Writers may need formal training or experience related to a particular topic that they want to write about.",
+      "exactText": false,
+      "covers": "Writers and authors, whole U.S. “May”, not “will”. Page last changed November 30, 2026."
+    },
+    {
+      "id": "f38",
+      "question": "howToStart",
+      "field": "howToStart",
+      "fact": "Most of the people O*NET asked said that a new hire needs a bachelor’s degree.",
+      "source": "onet-writers-and-authors",
+      "passage": "How much education does a new hire need to perform a job in this occupation? Respondents said: / 74% / responded: / Bachelor’s degree required / 5% / responded: / Less than high school diploma required / 5% / responded: / High school diploma or equivalent required",
+      "exactText": true,
+      "covers": "New hires in this job, whole U.S., from O*NET’s survey. The slashes separate lines on the page.",
+      "figureLeftOut": "74% said a bachelor’s degree"
+    },
+    {
+      "id": "f39",
+      "question": "howToStart",
+      "field": "howToStart",
+      "fact": "For creative writers, answers were split. Some said that a new hire needs a bachelor’s degree, and others said some college or less than a high school diploma.",
+      "source": "onet-poets-lyricists-and-creative-writers",
+      "passage": "How much education does a new hire need to perform a job in this occupation? Respondents said: / 32% / responded: / Bachelor’s degree required / 27% / responded: / Some college, no degree required / 14% / responded: / Less than high school diploma required",
+      "exactText": true,
+      "covers": "New hires. Poets, lyricists and creative writers only, whole U.S. They’re one part of this BLS job. From O*NET’s survey. The slashes separate lines on the page.",
+      "figureLeftOut": "32% bachelor’s, 27% some college, 14% less than high school"
+    },
+    {
+      "id": "f40",
+      "question": "license",
+      "field": "license",
+      "fact": "O*NET’s license lookup shows no nationwide license for this job.",
+      "source": "onet-writer-licenses",
+      "passage": "No licenses were found nationwide.",
+      "exactText": true,
+      "covers": "Writers and authors, whole U.S. It shows what the lookup found, which isn’t a statement that none exists. The lookup for poets, lyricists and creative writers (27-3043.05) says the same."
+    },
+    {
+      "id": "f41",
+      "question": "license",
+      "field": "license",
+      "fact": "The lookup shows no state license for this job in California. The pages for the other 49 states and D.C. say the same.",
+      "source": "onet-writer-licenses-california",
+      "passage": "No licenses were found in California.",
+      "exactText": true,
+      "covers": "California, as the example. All 51 pages were opened on January 1, 2027, and each says “No licenses were found in” that state. So do all 51 for poets, lyricists and creative writers (27-3043.05).",
+      "figureLeftOut": "51 of 51 (50 states and D.C.) show none"
+    }
+  ],
+  "gaps": [
+    {
+      "question": "license",
+      "field": "license",
+      "required": false,
+      "tried": [
+        "BLS page for this job, searched for license, certification and certificate",
+        "O*NET pages for writers and authors, and for poets, lyricists and creative writers",
+        "O*NET’s license lookup for both, nationwide and for every state and D.C."
+      ],
+      "needs": "A source that says in one sentence that writers and authors don’t need a license. The license field itself is covered by f40 and f41."
+    }
+  ],
+  "flags": [
+    "This job has no plan, so “question” holds the field’s name.",
+    "License: “Usually not needed” can rest on f40 and f41, the way it does for the musician or singer job. Don’t write that rules vary by state, because the lookup shows no state with a license. As a test, the same lookup does show a license for lawyers in California.",
+    "The description has to be true for every kind of writer in this BLS job, including novelists, copywriters, screenwriters and bloggers. f13, f14, f23 and f39 are about creative writers only, and f24 and f25 about authors only. The Creative Writing guide can use them in its own text.",
+    "Hard parts of the job: f15, f17, f20 and f22 to f26. f17 is the one most useful in the description. Keep “may”.",
+    "Self-employed: the BLS page says “many” in its summary, “some” in its text (f16) and 65% in its table (f15). The table and the BLS data file agree, so “most” is supported. mostlySelfEmployed is approved as yes, which fits.",
+    "howToStart: scripts fill in the bachelor’s degree, so this line should add what that leaves out, such as internships and blogging (f30), or that some writing may lead to paid work whatever your education (f34). Don’t drop that a full-time job generally requires a degree (f29).",
+    "f26: BLS calls AI “Super Intelligence or SI (also known as artificial intelligence or AI)” on this page. The tool gave it the same way three times, and the BLS data file uses it too. Use “AI” in the text, as the style guide’s word list says. Growth and the AI rating come from scripts, so the job’s text doesn’t need f26 or f27.",
+    "The Authors Guild (f24 and f25) isn’t on the official source list, because nothing on the list covers what authors earn from books. It’s a professional association that speaks for authors, and its survey counts only the authors who answered. Its figures can’t be shown, because scripts don’t fill them in. BLS pay leaves out the self-employed, so f24 matters for Creative Writing students.",
+    "bls.gov refused a plain download (error 403). Its page opened in the page-reading tool, which gives long sentences in pieces. All BLS passages are “exactText”: false, and a person should compare them with the page. Each came back with the same words in at least two readings. In some of those, the tool only confirmed a passage it was shown. The longer ones were joined from pieces, so take extra care with f8, f16, f17, f19, f26 and f31. Apostrophes were straight in the tool and are curly here."
+  ]
+}

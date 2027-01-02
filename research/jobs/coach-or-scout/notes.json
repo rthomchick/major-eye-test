@@ -1,0 +1,62 @@
+[
+  {
+    "about": "passages to compare",
+    "note": "The researcher couldn’t see the Bureau of Labor Statistics passages in the page’s own text, because the site refused a plain download. They came through a page-reading tool, which gave long sentences in pieces. Before signing, compare description a to d, howToStart a and b, and license a with https://www.bls.gov/ooh/entertainment-and-sports/coaches-and-scouts.htm"
+  },
+  {
+    "about": "description",
+    "note": "The text keeps coaches and scouts apart, because the Bureau of Labor Statistics describes them as different work. Many coaches also scout for their own team (f5), but not all of them do."
+  },
+  {
+    "about": "description d",
+    "note": "The source says that hours “may” be irregular, “including evenings, weekends, and holidays” (f8). Only weekends fit in 120 characters. Evenings and holidays are left out."
+  },
+  {
+    "about": "description",
+    "note": "Hard parts left out because of the limit of 120 characters: full-time coaches may work more than 40 hours a week for several months in season (f11), outdoor sports in any weather and frequent travel (f7, f12), and conflict, which 47% of the people who answered O*NET’s survey said comes up once a week or more but not every day (f13). High school coaches may also work part time and have another job (f10). A guide could say any of these in its own text."
+  },
+  {
+    "about": "description",
+    "note": "Work left out for space: studying the other team and choosing who plays (the rest of f3), watching video and studying data about athletes (f4), and checking that student athletes meet academic rules, and helping them with academic, athletic and personal issues (f6)."
+  },
+  {
+    "about": "howToStart",
+    "note": "The page shows the starting degree just before this line, so the line doesn’t repeat it. This job’s figures aren’t in yet. The Bureau of Labor Statistics page says that people in this job typically need a bachelor’s (f14). If the figures show something else, this line needs another look."
+  },
+  {
+    "about": "howToStart a",
+    "note": "The source says that requirements “may vary from no formal educational credential to a bachelor’s or higher degree”, so the text says “may”. Part-time jobs, smaller facilities and youth leagues may be less likely to need formal schooling (f15). There was no room to say which jobs. In O*NET’s survey about what a new hire needs, 49% said a bachelor’s, 19% a master’s and 17% an associate’s (f22)."
+  },
+  {
+    "about": "howToStart b",
+    "note": "“Pro” is short for professional, to fit the limit of 90 characters. The source says “at some level”, so playing professionally isn’t required. This covers coaches only: most scouting jobs don’t require having played, though it may help (f18)."
+  },
+  {
+    "about": "howToStart",
+    "note": "Left out because of the limit: high schools usually hire their own teachers or administrators to coach, and look outside if none is suitable (f16). That fits the Physical & Health Education guide’s own line about this job. Also left out: some college coaches start as graduate assistants or assistant coaches (f19), large schools and colleges at the highest levels want head coaches with a lot of experience (f20), and scouts may start by spotting talent in one area (f21)."
+  },
+  {
+    "about": "license",
+    "note": "No source found says that scouts, or club, youth-league or professional coaches, don’t need a license. So the text doesn’t say “not required” or “usually not needed”. It covers only public high school coaches, and keeps the source’s “may” (f23)."
+  },
+  {
+    "about": "license b, c and d",
+    "note": "“Rules vary by state” is about school coaches. The Bureau of Labor Statistics page doesn’t say it directly, so the source is a 2021 report from Ohio State University. The passage is from the report’s own results on page 6 (f29): a yearly training on sport rules was required for coaches in 30 states (59%), and only for head coaches in 2 (4%). A sport knowledge test was required in 15 states (29%) and recommended in 5 (10%). The states’ rules may have changed since 2021. The passage’s words were joined across line breaks in the PDF. New York and New Jersey are the examples: New York has a coaching license for people without certain state education certificates (f31, f32), and New Jersey districts may hire coaches with a teaching certificate or a substitute credential (f34)."
+  },
+  {
+    "about": "license b",
+    "note": "The same team published a newer version in 2023, in the International Sport Coaching Journal (DOI 10.1123/iscj.2022-0032). The journal’s page refused to open for the researcher, so it isn’t used. Its abstract, seen only in library databases, also says that governing bodies, training topics and coach-specific training “varied significantly by state”."
+  },
+  {
+    "about": "license",
+    "note": "Left out because of the limit of 90 characters: coaches who also teach must meet their state’s teacher licensing rules, including a background check (f24). College coaches may need certification or training set by college athletic associations (f26). Certification often requires CPR and first aid training, and being at least 18 years old (f27). The Physical & Health Education guide should say f24 in its own text, because its graduates may do both jobs."
+  },
+  {
+    "about": "license",
+    "note": "The line doesn’t say where to check, because there wasn’t room. The Bureau of Labor Statistics page says to contact the state’s high school athletic association (f25)."
+  },
+  {
+    "about": "license",
+    "note": "The 2021 report says that 49 of 51 states, counting D.C., required training for coaches (f30). The text doesn’t use it, because the report is older and disagrees with itself about the count. California’s rules weren’t checked, because both of its pages refused to open for the researcher."
+  }
+]

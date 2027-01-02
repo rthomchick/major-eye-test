@@ -1,0 +1,61 @@
+{
+  "blsCode": "27-3043",
+  "name": "Writer or author",
+  "description": {
+    "text": "Researches,[a] writes and revises[b] novels, articles,[c] ads[d] or scripts.[e] May have to keep looking for new work if self-employed.[f]",
+    "proof": {
+      "a": {
+        "source": "onet-writers-and-authors",
+        "passage": "Conduct research to obtain factual information and authentic detail, using sources such as newspaper accounts, diaries, and interviews."
+      },
+      "b": {
+        "source": "onet-writers-and-authors",
+        "passage": "Revise written material to meet personal standards and to satisfy needs of clients, publishers, directors, or producers."
+      },
+      "c": {
+        "source": "onet-writers-and-authors",
+        "passage": "Write fiction or nonfiction prose, such as short stories, novels, biographies, articles, descriptive or critical analyses, and essays."
+      },
+      "d": {
+        "source": "onet-writers-and-authors",
+        "passage": "Write advertising material for use by publication, broadcast, or internet media to promote the sale of goods and services."
+      },
+      "e": {
+        "source": "bls-writers-and-authors",
+        "passage": "Write fiction or nonfiction scripts, biographies, and other formats"
+      },
+      "f": {
+        "source": "bls-writers-and-authors",
+        "passage": "Self-employed or freelance writers and authors may face the pressures of juggling multiple projects or continually looking for new work."
+      }
+    }
+  },
+  "howToStart": {
+    "text": "Full-time jobs generally require a college degree.[a] Internships and blogging help.[b]",
+    "proof": {
+      "a": {
+        "source": "bls-writers-and-authors",
+        "passage": "A college degree in English, communications, or journalism is generally required for a full-time position as a writer or author."
+      },
+      "b": {
+        "source": "bls-writers-and-authors",
+        "passage": "Experience gained through internships or any writing that improves skill, such as blogging, is beneficial."
+      }
+    }
+  },
+  "license": {
+    "text": "Usually not needed.[a][b]",
+    "proof": {
+      "a": {
+        "source": "onet-writer-licenses",
+        "passage": "No licenses were found nationwide."
+      },
+      "b": {
+        "source": "onet-writer-licenses-california",
+        "passage": "No licenses were found in California."
+      }
+    }
+  },
+  "mostlySelfEmployed": true,
+  "artOrDesign": false
+}

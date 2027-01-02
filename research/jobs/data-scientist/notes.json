@@ -1,0 +1,50 @@
+[
+  {
+    "about": "passages to compare",
+    "note": "The researcher couldn’t see the Bureau of Labor Statistics (BLS) passages in the page’s own text, because bls.gov refused a plain download. They came through a page-reading tool, which gave long sentences in pieces. The checker got the same refusal and used a page-reading tool too. It read the same words, but that isn’t the same as seeing the page itself. Before signing, compare description a and b, and howToStart a and b, with https://www.bls.gov/ooh/math/data-scientists.htm. Description c and d, and both license passages, were seen in the pages’ own text."
+  },
+  {
+    "about": "description a",
+    "note": "“Sorts” and “studies” are plain words for BLS’s “categorize” and “analyze” (fact f2). BLS says data scientists “typically” do the tasks on this list, so one person may not do all of them."
+  },
+  {
+    "about": "description b",
+    "note": "“Math models” joins two facts. BLS says they use machine learning to make predictions related to their models (fact f7). O*NET calls the work “mathematical modeling” in the passage for description c (fact f9). O*NET also says that they test and rework models so the predictions are accurate (fact f6)."
+  },
+  {
+    "about": "description c",
+    "note": "O*NET says they explain results to managers or other people who will use them, in talks or in writing (fact f9). There was no room for who or how. O*NET lists tasks for the whole job, so one person may not do all of them."
+  },
+  {
+    "about": "description d",
+    "note": "“Often” rests on O*NET’s survey of this job. When asked how often they have to meet strict deadlines, 52% said “once a week or more but not every day” (fact f13, on https://www.onetonline.org/link/summary/15-2051.00). “Time pressure” is O*NET’s name for that question. The BLS page doesn’t mention deadlines, as far as the page-reading tool could find."
+  },
+  {
+    "about": "description",
+    "note": "Left out for space: “cleaning” data, which means organizing it so that software can read it (facts f4 and f5), building and testing models (facts f2 and f6), making charts (fact f8), writing computer programs (fact f10), making business recommendations (fact f2), working mostly in an office (fact f11) and working full time (fact f12). Programming matters to a student choosing a major, so a guide’s line about this job could mention it."
+  },
+  {
+    "about": "howToStart",
+    "note": "The page shows the starting degree just before this line. This job’s figures aren’t in yet. BLS says that data scientists typically need at least a bachelor’s degree (fact f14). If the figures show a different degree, this line needs another look."
+  },
+  {
+    "about": "howToStart a",
+    "note": "“Or higher” stands for a doctoral degree (fact f14). BLS says “some jobs”, and also that some employers require or prefer one of these degrees (fact f15). The exact figures left out: when O*NET asked what a new hire needs, 48% said a bachelor’s degree, 44% a master’s and 4% an associate’s or other 2-year degree (fact f19, on https://www.onetonline.org/link/summary/15-2051.00). So a master’s is nearly as common an answer as a bachelor’s, and “some” may sound smaller than that."
+  },
+  {
+    "about": "howToStart b",
+    "note": "“Industry” means the employer’s kind of business. For example, a company that manages investments may want experience in finance, or finished classes on investments or banking (fact f18). BLS says “education”, and its example is coursework, so the text says “classes”. Classes can count in place of experience (fact f17)."
+  },
+  {
+    "about": "howToStart",
+    "note": "Left out for space: common majors include math, statistics, computer science, business and engineering (fact f16). That list doesn’t name data science or cognitive science, but it isn’t complete. Also left out: “Data Scientist” is an approved title for registered apprenticeships (fact f20). The source doesn’t show that openings exist, or that an apprenticeship replaces a degree."
+  },
+  {
+    "about": "license",
+    "note": "No source says in one sentence that this job needs no license, so “usually” rests on O*NET’s license lookup. It shows no nationwide license (fact f21). The researcher opened it for every state and D.C. on January 1, 2027, and each showed none: 0 of 51 have one (fact f22). The five U.S. territories in the lookup showed none either. The passages cover only the nationwide page and California, as an example. To repeat the check, use the state menu at https://www.onetonline.org/link/locallicenses/15-2051.00"
+  },
+  {
+    "about": "license",
+    "note": "The content models say a license line should say that rules vary by state. This one doesn’t, because the lookup shows no state with a license for this job."
+  }
+]

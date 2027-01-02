@@ -1,0 +1,1043 @@
+{
+  "id": "communication-sciences-and-disorders",
+  "version": "57defdee65ed",
+  "rounds": [
+    {
+      "round": 1,
+      "date": "2027-01-01",
+      "results": [
+        {
+          "where": "tagline",
+          "claim": "Learn how speech, language, hearing and swallowing work, and what can go wrong.",
+          "source": "penn-state-harrisburg-communication-sciences",
+          "result": "supported",
+          "why": "Found word for word in the downloaded page. It names speech, language, swallowing and hearing, both typical and disordered. Swallowing rests on this source alone.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "tagline",
+          "claim": "Learn how speech, language, hearing and swallowing work, and what can go wrong.",
+          "source": "boulder-speech-language-hearing-major",
+          "result": "supported",
+          "why": "Found word for word in the downloaded page. It covers speech, language and hearing, how they work and their disorders. It doesn’t name swallowing, which Penn State Harrisburg covers.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "whatItsLike.overview a",
+          "claim": "Working as a speech-language pathologist or audiologist typically takes graduate school, which is more study after a bachelor’s (four-year) degree.",
+          "source": "bls-speech-language-pathologists",
+          "result": "supported",
+          "why": "bls.gov refused a plain download (error 403), so this was read through the page-reading tool, which gave the same words. “Typically need at least a master’s degree” fits “typically takes”.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "whatItsLike.overview b",
+          "claim": "Working as a speech-language pathologist or audiologist typically takes graduate school, which is more study after a bachelor’s (four-year) degree.",
+          "source": "bls-audiologists",
+          "result": "supported",
+          "why": "bls.gov refused a plain download (error 403), so this was read through the page-reading tool, which gave the same words. It gives the doctor of audiology degree and says a bachelor’s comes first.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "whatItsLike.overview c",
+          "claim": "Speech-language pathologists treat speech, language and swallowing problems.",
+          "source": "onet-speech-language-pathologists",
+          "result": "supported",
+          "why": "Found word for word in the downloaded page. The first task on the list names all three.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "whatItsLike.overview d",
+          "claim": "Audiologists test hearing and fit hearing aids.",
+          "source": "onet-audiologists",
+          "result": "supported",
+          "why": "Found word for word in the downloaded page. Both are listed tasks.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "whatItsLike.overview e",
+          "claim": "Programs at some colleges cover how speech, language and hearing usually work, and what can go wrong.",
+          "source": "penn-state-harrisburg-communication-sciences",
+          "result": "supported",
+          "why": "Found word for word in the downloaded page. “Typical, delayed and disordered” covers both halves.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "whatItsLike.overview f",
+          "claim": "Programs at some colleges cover how speech, language and hearing usually work, and what can go wrong.",
+          "source": "boulder-speech-language-hearing-major",
+          "result": "supported",
+          "why": "Found word for word in the downloaded page. The page’s three areas of study cover both halves.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "whatItsLike.firstYearCourses",
+          "claim": "First-year courses: communication disorders, psychology, biology or anatomy, math or statistics",
+          "source": "grand-valley-state-communication-sciences",
+          "result": "supported",
+          "why": "Found word for word in the downloaded page. Year One lists biology, communication disorders, math and psychology. 2026–27 catalog.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "whatItsLike.firstYearCourses",
+          "claim": "First-year courses: communication disorders, psychology, biology or anatomy, math or statistics",
+          "source": "new-hampshire-communication-sciences-major",
+          "result": "supported",
+          "why": "Found word for word in the downloaded page. The first year lists communication disorders, psychology, human anatomy and finite math. 2026–27 catalog.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "whatItsLike.firstYearCourses",
+          "claim": "First-year courses: communication disorders, psychology, biology or anatomy, math or statistics",
+          "source": "umass-speech-language-hearing-major",
+          "result": "source-problem",
+          "why": "The passage is word for word, but it’s from the 2024–25 guide and a 2026–27 one is online: https://catalog.umass.edu/undergradguide/2026-2027/Page26080.html. There, SLHS 100 is now “Introduction to Speech, Language, and Hearing Sciences”, not “Introduction to Communication Disorders”. Developmental psychology, statistics, and biology or kinesiology are still in the first year. Move the source to the new page and save the new passage. “Communication disorders” then rests on Grand Valley State and New Hampshire, so the reviewer note about “the three colleges’ lists” changes too.",
+          "sendTo": "researcher"
+        },
+        {
+          "where": "whatItsLike.firstYearCourses",
+          "claim": "First-year courses: psychology, biology, statistics",
+          "source": "appalachian-state-communication-sciences-transfer",
+          "result": "supported",
+          "why": "Found word for word in the downloaded page. It lists statistics, chemistry, biology and psychology for the associate degree, not for one year, as the reviewer note says. 2026–27 guide, revised May 2026.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "whatItsLike.inCollege",
+          "claim": "Biology and psychology",
+          "source": "asha-planning-your-education",
+          "result": "supported",
+          "why": "Found word for word in the downloaded page. It says most programs include biological and social or behavioral sciences. Psychology is named in the college lists.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "whatItsLike.inCollege",
+          "claim": "Chemistry or physics",
+          "source": "asha-planning-your-education",
+          "result": "supported",
+          "why": "Found word for word in the downloaded page. It says most programs include biological, social or behavioral, and physical sciences, and statistics.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "whatItsLike.inCollege",
+          "claim": "Statistics",
+          "source": "asha-planning-your-education",
+          "result": "supported",
+          "why": "Found word for word in the downloaded page. It says most programs include biological, social or behavioral, and physical sciences, and statistics.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "whatItsLike.inCollege",
+          "claim": "Biology and psychology; chemistry or physics; statistics; anatomy of speech",
+          "source": "grand-valley-state-communication-sciences",
+          "result": "supported",
+          "why": "Found word for word in the downloaded page. The required courses include biology, psychology, physics, statistics, and anatomy of the speech and hearing mechanism.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "whatItsLike.inCollege",
+          "claim": "Biology and psychology; chemistry or physics; statistics; anatomy of speech; some clinic observation",
+          "source": "new-hampshire-communication-sciences-major",
+          "result": "supported",
+          "why": "Found word for word in the downloaded page. The required courses include all five. The observation course is COMM 723.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "whatItsLike.inCollege",
+          "claim": "Biology and psychology; statistics; some clinic observation",
+          "source": "umass-speech-language-hearing-major",
+          "result": "source-problem",
+          "why": "True on the cited page, which is the 2024–25 guide. The 2026–27 page (https://catalog.umass.edu/undergradguide/2026-2027/Page26080.html) still has statistics, child development or developmental psychology, and Clinical Observations as an elective, but no longer lists SLHS 416 Clinical Procedures, which the saved passage quotes. Save the new passage.",
+          "sendTo": "researcher"
+        },
+        {
+          "where": "whatItsLike.inCollege",
+          "claim": "Biology and psychology; chemistry or physics; statistics",
+          "source": "appalachian-state-communication-sciences-transfer",
+          "result": "supported",
+          "why": "Found word for word in the downloaded page. All are recommended before transfer.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "whatItsLike.inCollege",
+          "claim": "Anatomy of speech",
+          "source": "minnesota-state-moorhead-assistant-transfer",
+          "result": "supported",
+          "why": "Found word for word in the downloaded page. SLPA 1250 replaces SLHS 202, Anatomy & Physiology of Normal Speech & Hearing.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "whatItsLike.inCollege",
+          "claim": "Some clinic observation",
+          "source": "boulder-speech-language-hearing-major",
+          "result": "supported",
+          "why": "Found word for word in the downloaded page. Students “may participate” in clinical observation late in the program, which fits “some”.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "whatItsLike.atWork",
+          "claim": "Schools and health care",
+          "source": "asha-speech-language-pathologist-settings",
+          "result": "supported",
+          "why": "Found word for word in the downloaded page. 56% work in education and 39% in health care.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "whatItsLike.atWork",
+          "claim": "Schools and health care",
+          "source": "asha-audiologist-settings",
+          "result": "supported",
+          "why": "Found word for word in the downloaded page. 73.5% work in health care and 15.6% in education.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "whatItsLike.atWork",
+          "claim": "Records and reports",
+          "source": "onet-speech-language-pathologists",
+          "result": "supported",
+          "why": "Found word for word in the downloaded page. It’s the second task listed.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "whatItsLike.atWork",
+          "claim": "Records and reports",
+          "source": "onet-audiologists",
+          "result": "supported",
+          "why": "Found word for word in the downloaded page. It’s the first task listed.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "whatItsLike.atWork",
+          "claim": "Counseling families",
+          "source": "asha-counseling",
+          "result": "supported",
+          "why": "Found word for word in the downloaded page. It covers both jobs, and “care partners” includes families.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "whatItsLike.atWork",
+          "claim": "Mostly full-time work",
+          "source": "bls-speech-language-pathologists",
+          "result": "supported",
+          "why": "bls.gov refused a plain download (error 403), so this was read through the page-reading tool, which gave the same words. It adds that part-time work is common, which “mostly” leaves room for.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "whatItsLike.atWork",
+          "claim": "Mostly full-time work; Audiology: some weekends",
+          "source": "bls-audiologists",
+          "result": "supported",
+          "why": "bls.gov refused a plain download (error 403), so this was read through the page-reading tool, which gave the same words. It says “some work weekends and evenings”. The note explains why evenings were left out.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "whatItsLike.sliders graduate school",
+          "claim": "Speech-language pathologists and audiologists typically need graduate school.",
+          "source": "bls-speech-language-pathologists",
+          "result": "supported",
+          "why": "bls.gov refused a plain download (error 403), so this was read through the page-reading tool, which gave the same words. A master’s is typical.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "whatItsLike.sliders graduate school",
+          "claim": "Speech-language pathologists and audiologists typically need graduate school.",
+          "source": "bls-audiologists",
+          "result": "supported",
+          "why": "bls.gov refused a plain download (error 403), so this was read through the page-reading tool, which gave the same words. A doctorate is typical.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "whatItsLike.sliders math",
+          "claim": "Statistics is usual.",
+          "source": "asha-planning-your-education",
+          "result": "supported",
+          "why": "Found word for word in the downloaded page. It says most programs include statistics.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "whatItsLike.sliders math",
+          "claim": "Some colleges add another math course.",
+          "source": "new-hampshire-communication-sciences-major",
+          "result": "supported",
+          "why": "Found word for word in the downloaded page. It requires Finite Mathematics as well as statistics.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "whatItsLike.sliders math",
+          "claim": "Some colleges add another math course.",
+          "source": "grand-valley-state-communication-sciences",
+          "result": "supported",
+          "why": "Found word for word in the downloaded page. Year One asks for MTH 108 and 109, or MTH 110, or placement, and Year Two has statistics.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "whatItsLike.sliders science",
+          "claim": "Most programs include biology, plus chemistry or physics.",
+          "source": "asha-planning-your-education",
+          "result": "supported",
+          "why": "Found word for word in the downloaded page. It says “most”.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "whatItsLike.sliders science",
+          "claim": "Some cover the brain.",
+          "source": "new-hampshire-communication-sciences-major",
+          "result": "supported",
+          "why": "Found word for word in the downloaded page. It requires neurology and a course on the neurological foundations of communication disorders.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "whatItsLike.sliders science",
+          "claim": "Some cover the brain.",
+          "source": "grand-valley-state-communication-sciences",
+          "result": "supported",
+          "why": "Found word for word in the downloaded page. It requires Neurological Foundations of Communication Disorders.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "whatItsLike.sliders people",
+          "claim": "In full-time speech jobs at schools, work with students takes the most time.",
+          "source": "asha-2026-schools-survey-caseload",
+          "result": "supported",
+          "why": "Found in the report’s text, where a side heading breaks up the lines. Direct intervention takes 21.3 of 37.5 hours, more than any other activity, for full-time clinical service providers in schools.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "whatItsLike.sliders emotional load",
+          "claim": "You may support parents in shock or grief after a child’s diagnosis.",
+          "source": "asha-counseling",
+          "result": "supported",
+          "why": "Found word for word in the downloaded page. It says parents “may experience shock and grief” after a diagnosis about their infant or child, and covers both jobs.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "whatItsLike.dayInTheLife 9 am",
+          "claim": "Spanish class, for a minor",
+          "source": "her-campus-speech-language-hearing-day",
+          "result": "supported",
+          "why": "Found word for word in the downloaded page. The page gives 9:00 AM and a Spanish minor. It’s one Boulder undergraduate’s “average Tuesday” from November 2022.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "whatItsLike.dayInTheLife 10:30 am",
+          "claim": "Internship: watch and help at therapy sessions. Such spots are rare.",
+          "source": "her-campus-speech-language-hearing-day",
+          "result": "supported",
+          "why": "Found word for word in the downloaded page. The page gives “10:30(ish) AM”, describes the student both watching and working with the children, and calls these internships “few and far between”. That’s the student’s own view. It’s one Boulder undergraduate’s “average Tuesday” from November 2022.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "whatItsLike.dayInTheLife 2 pm",
+          "claim": "Speech anatomy class. There’s a lot to memorize about how people make speech.",
+          "source": "her-campus-speech-language-hearing-day",
+          "result": "supported",
+          "why": "Found word for word in the downloaded page. The page gives 2:00 PM and “There is so much to memorize”. It’s one Boulder undergraduate’s “average Tuesday” from November 2022.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "whatItsLike.dayInTheLife 7 pm",
+          "claim": "Home after work. A tutoring job comes between class and home.",
+          "source": "her-campus-speech-language-hearing-day",
+          "result": "supported",
+          "why": "Found word for word in the downloaded page. It’s one Boulder undergraduate’s “average Tuesday” from November 2022.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "whoItFits.interestScores R",
+          "claim": "Audiologists fit and repair hearing aids and use equipment to test hearing.",
+          "source": "onet-audiologists",
+          "result": "supported",
+          "why": "Found word for word in the downloaded page. Both tasks are listed.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "whoItFits.interestScores I",
+          "claim": "You’d use test results to work out what kind of problem someone has.",
+          "source": "onet-speech-language-pathologists",
+          "result": "supported",
+          "why": "Found word for word in the downloaded page. The task is to evaluate test results “to diagnose and plan treatment”.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "whoItFits.interestScores I",
+          "claim": "You’d use test results to work out what kind of problem someone has.",
+          "source": "onet-audiologists",
+          "result": "supported",
+          "why": "Found word for word in the downloaded page. The page also lists evaluating hearing and balance disorders “to determine diagnoses”.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "whoItFits.interestScores A",
+          "claim": "Speech-language pathologists may design other ways for people to communicate.",
+          "source": "onet-speech-language-pathologists",
+          "result": "supported",
+          "why": "Found word for word in the downloaded page. “Design, develop, or employ” communication devices or strategies fits “may design”.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "whoItFits.interestScores S",
+          "claim": "You’d teach people ways to communicate, such as sign language or lip reading.",
+          "source": "onet-speech-language-pathologists",
+          "result": "supported",
+          "why": "Found word for word in the downloaded page. Sign language and lip reading are the page’s own examples.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "whoItFits.interestScores E",
+          "claim": "Business tasks, such as marketing a practice, rank low for audiologists.",
+          "source": "onet-audiologists",
+          "result": "supported",
+          "why": "Found word for word in the downloaded page. On a list of 22 tasks, office management is 18th and marketing is 20th.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "whoItFits.interestScores C",
+          "claim": "Both jobs keep careful records, from the first test through treatment.",
+          "source": "onet-speech-language-pathologists",
+          "result": "supported",
+          "why": "Found word for word in the downloaded page. The task covers the first evaluation through discharge.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "whoItFits.interestScores C",
+          "claim": "Both jobs keep careful records, from the first test through treatment.",
+          "source": "onet-audiologists",
+          "result": "supported",
+          "why": "Found word for word in the downloaded page. The task covers records “at all stages”.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "whoItFits.interestScores reasons",
+          "claim": "O*NET scores for speech-language pathologists: Social 85, Investigative 76, Conventional 51, Artistic 33, Realistic 27, Enterprising 7",
+          "source": "onet-speech-language-pathologists",
+          "result": "source-problem",
+          "why": "This is fact f40, which all six score reasons use. The linked summary page doesn’t show any scores. It lists only the top interest types. The scores are right, but they’re on a different page, the details report: https://www.onetonline.org/link/details/29-1127.00. Point f40 at a source record for that page. No score needs to change.",
+          "sendTo": "researcher"
+        },
+        {
+          "where": "whoItFits.interestScores reasons",
+          "claim": "O*NET scores for audiologists: Investigative 82, Social 82, Conventional 50, Realistic 50, Artistic 20, Enterprising 14",
+          "source": "onet-audiologists",
+          "result": "source-problem",
+          "why": "This is fact f41, which all six score reasons use. The linked summary page doesn’t show any scores. It lists only the top interest types. The scores are right, but they’re on a different page, the details report: https://www.onetonline.org/link/details/29-1181.00. Point f41 at a source record for that page. No score needs to change.",
+          "sendTo": "researcher"
+        },
+        {
+          "where": "whoItFits.loveIt 1",
+          "claim": "You’d enjoy classes that mix biology, psychology and language.",
+          "source": "asha-planning-your-education",
+          "result": "supported",
+          "why": "Found word for word in the downloaded page. It names biological and social or behavioral sciences.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "whoItFits.loveIt 1",
+          "claim": "You’d enjoy classes that mix biology, psychology and language.",
+          "source": "boulder-speech-language-hearing-major",
+          "result": "supported",
+          "why": "Found word for word in the downloaded page. It names biology and language.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "whoItFits.loveIt 1",
+          "claim": "You’d enjoy classes that mix biology, psychology and language.",
+          "source": "new-hampshire-communication-sciences-major",
+          "result": "supported",
+          "why": "Found word for word in the downloaded page. The first year has anatomy, psychology and linguistics.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "whoItFits.loveIt 2",
+          "claim": "You’d like teaching someone to control the muscles they use to speak.",
+          "source": "onet-speech-language-pathologists",
+          "result": "supported",
+          "why": "Found word for word in the downloaded page. It’s a listed task.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "whoItFits.loveIt 3",
+          "claim": "You like studying test results to work out what’s wrong.",
+          "source": "onet-speech-language-pathologists",
+          "result": "supported",
+          "why": "Found word for word in the downloaded page. It’s the first task listed.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "whoItFits.loveIt 4",
+          "claim": "You’d like working with children one at a time or in small groups.",
+          "source": "asha-speech-language-pathologist-settings",
+          "result": "supported",
+          "why": "Found word for word in the downloaded page. School services are “on an individual, small-group, or classroom basis”.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "whoItFits.thinkTwice 1",
+          "claim": "You don’t want to go to graduate school. Speech and hearing careers typically need it.",
+          "source": "bls-speech-language-pathologists",
+          "result": "supported",
+          "why": "bls.gov refused a plain download (error 403), so this was read through the page-reading tool, which gave the same words. A master’s is typical.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "whoItFits.thinkTwice 1",
+          "claim": "You don’t want to go to graduate school. Speech and hearing careers typically need it.",
+          "source": "bls-audiologists",
+          "result": "supported",
+          "why": "bls.gov refused a plain download (error 403), so this was read through the page-reading tool, which gave the same words. A doctorate is typical.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "whoItFits.thinkTwice 2",
+          "claim": "You don’t want a job with a lot of paperwork, such as reports and treatment records.",
+          "source": "asha-2026-schools-survey-work-conditions",
+          "result": "supported",
+          "why": "Found in the report’s text. “Large amount of paperwork” ranked as the greatest challenge overall. It covers speech-language pathologists in schools.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "whoItFits.thinkTwice 2",
+          "claim": "You don’t want a job with a lot of paperwork, such as reports and treatment records.",
+          "source": "onet-speech-language-pathologists",
+          "result": "supported",
+          "why": "Found word for word in the downloaded page. Reports and treatment records are in the second task listed.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "whoItFits.thinkTwice 3",
+          "claim": "You don’t want to work with families who may be shocked, grieving or frustrated.",
+          "source": "asha-counseling",
+          "result": "supported",
+          "why": "Found word for word in the downloaded page. It supports families in shock or grief. It doesn’t cover “frustrated” (see the next item).",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "whoItFits.thinkTwice 3",
+          "claim": "You don’t want to work with families who may be shocked, grieving or frustrated.",
+          "source": "bls-speech-language-pathologists",
+          "result": "writing-problem",
+          "why": "BLS says the clients are frustrated, not their families: “people who are frustrated by their communication difficulties”. It says to be supportive of “these clients and their families”. Say that the people treated may be frustrated, and keep shock and grief for parents. bls.gov refused a plain download (error 403), so this was read through the page-reading tool, which gave the same words.",
+          "sendTo": "drafter"
+        },
+        {
+          "where": "whoItFits.thinkTwice 4",
+          "claim": "You don’t want work where caring for others can leave you worn out.",
+          "source": "asha-counseling",
+          "result": "supported",
+          "why": "Found word for word in the downloaded page. It says the work “can result in” compassion fatigue, which it calls deep exhaustion. “Can leave you worn out” fits.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "whoItFits.thinkTwice 5",
+          "claim": "You don’t want to take biology, statistics and either chemistry or physics.",
+          "source": "asha-planning-your-education",
+          "result": "supported",
+          "why": "Found word for word in the downloaded page. It says most programs include all three.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "careers.jobs speech-language-pathologist line a",
+          "claim": "Students in other majors may need more courses before a master’s.",
+          "source": "asha-planning-your-education",
+          "result": "supported",
+          "why": "Found word for word in the downloaded page. It says more time “may be necessary to complete prerequisites”.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "careers.jobs speech-language-pathologist line b",
+          "claim": "Students in other majors may need more courses before a master’s.",
+          "source": "asha-csd-education-survey-2024-2025",
+          "result": "supported",
+          "why": "Found word for word in the downloaded page. 86.7% of the master’s programs that answered had prerequisites for students from other majors.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "careers.jobs speech-language-pathologist line c",
+          "claim": "Some states let you be an assistant with a bachelor’s.",
+          "source": "asha-become-speech-language-pathology-assistant",
+          "result": "supported",
+          "why": "Found word for word in the downloaded page. A bachelor’s is one of four levels that a state may ask for. Others may ask for less or more.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "careers.jobs speech-language-pathologist line d",
+          "claim": "Some states let you be an assistant with a bachelor’s.",
+          "source": "washington-speech-language-pathology-assistant-certification",
+          "result": "supported",
+          "why": "Found word for word in the downloaded page. Washington accepts a board-approved bachelor’s, and also an associate degree or certificate.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "careers.jobs audiologist line a",
+          "claim": "Students from other majors may have to take certain courses before a doctor of audiology program.",
+          "source": "asha-csd-education-survey-2024-2025",
+          "result": "supported",
+          "why": "Found word for word in the downloaded page. 54.4% of the audiology programs that answered had prerequisites for these students, which fits “may”.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "careers.whatAiChanges a",
+          "claim": "AI may cut time on notes.",
+          "source": "asha-ethical-use-of-ai",
+          "result": "supported",
+          "why": "Found word for word in the downloaded page. It says professionals “may use AI scribes to reduce the time”. The next sentence says to protect patients’ information first. Published 2026.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "careers.whatAiChanges b",
+          "claim": "AI may help make therapy materials.",
+          "source": "asha-ai-considerations",
+          "result": "supported",
+          "why": "Found word for word in the downloaded page. It says “may help you create therapy materials”.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "careers.whatAiChanges c",
+          "claim": "People must check it.",
+          "source": "asha-ethical-use-of-ai",
+          "result": "supported",
+          "why": "Found word for word in the downloaded page. It says it’s “necessary” to critically evaluate and adjust the output.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "careers.whatAiChanges d",
+          "claim": "Hands-on work includes training speech muscles.",
+          "source": "onet-speech-language-pathologists",
+          "result": "supported",
+          "why": "Found word for word in the downloaded page. It’s a listed task. The page doesn’t mention AI, and the sentence doesn’t say it does.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "careers.whatAiChanges e",
+          "claim": "Hands-on work includes fitting hearing aids.",
+          "source": "onet-audiologists",
+          "result": "supported",
+          "why": "Found word for word in the downloaded page. It’s a listed task.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "careers.beforeFirstJob 1 a",
+          "claim": "Watching a professional isn’t required by graduate schools, but it may help you decide.",
+          "source": "asha-planning-your-education",
+          "result": "supported",
+          "why": "Found word for word in the downloaded page. The same sentence adds to check how each program weighs shadowing.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "careers.beforeFirstJob 2 a",
+          "claim": "Programs typically ask for a minimum GPA, an essay, recommendation letters and the GRE.",
+          "source": "asha-planning-your-education",
+          "result": "supported",
+          "why": "Found word for word in the downloaded page. All four are on the list, under “typically requires”.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "careers.beforeFirstJob 2",
+          "claim": "Programs typically ask for a minimum GPA… Check each one.",
+          "source": "asha-planning-your-education",
+          "result": "writing-problem",
+          "why": "The step leaves out a hard fact from its own passage: “average GPA for admission may be much higher”. The same page calls admission to both kinds of program “highly competitive”. The speech job’s text says so, but nothing tells future audiologists. Add that many programs may expect more than the minimum, or that getting in is competitive, for both jobs.",
+          "sendTo": "drafter"
+        },
+        {
+          "where": "careers.beforeFirstJob 3 a",
+          "claim": "It typically takes a degree from an accredited (reviewed) program.",
+          "source": "bls-speech-language-pathologists",
+          "result": "supported",
+          "why": "bls.gov refused a plain download (error 403), so this was read through the page-reading tool, which gave the same words. It says “at least a master’s degree from an accredited program”.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "careers.beforeFirstJob 3 b",
+          "claim": "It typically takes a degree from an accredited (reviewed) program.",
+          "source": "bls-audiologists",
+          "result": "supported",
+          "why": "bls.gov refused a plain download (error 403), so this was read through the page-reading tool, which gave the same words. It says requirements vary by state but “typically include” a degree from an accredited program.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "careers.beforeFirstJob 3 a",
+          "claim": "For speech jobs, add supervised practice and an exam.",
+          "source": "bls-speech-language-pathologists",
+          "result": "supported",
+          "why": "bls.gov refused a plain download (error 403), so this was read through the page-reading tool, which gave the same words. The sentence lists both. See the next two items for what the line implies about audiology.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "careers.beforeFirstJob 3",
+          "claim": "For speech jobs, add supervised practice and an exam.",
+          "source": "bls-audiologists",
+          "result": "source-problem",
+          "why": "No fact in this guide’s evidence covers supervised practice or an exam for audiologists, though sources do. The same BLS page says doctor of audiology students “also complete supervised clinical practice”. ASHA’s pages for California (https://www.asha.org/advocacy/state/california-state-information/) and New Jersey (https://www.asha.org/advocacy/state/new-jersey-state-information/) list supervised clinical work and a national exam for audiologists too, and both already have source records. Save these, and look for one source that covers more states.",
+          "sendTo": "researcher"
+        },
+        {
+          "where": "careers.beforeFirstJob 3",
+          "claim": "For speech jobs, add supervised practice and an exam.",
+          "source": "bls-speech-language-pathologists",
+          "result": "writing-problem",
+          "why": "“For speech jobs, add…” tells a student that audiologists don’t need supervised practice or an exam. That’s wrong in at least California and New Jersey, and supervised practice is part of the audiology degree (see the item above). Say that both jobs take supervised practice, and that an exam is typical for speech jobs and required for audiologists in some states.",
+          "sendTo": "drafter"
+        },
+        {
+          "where": "getReady.howYouGetIn a",
+          "claim": "Some colleges make you apply to the major itself, and space can be limited.",
+          "source": "florida-state-communication-sciences-transfer",
+          "result": "supported",
+          "why": "Found word for word in the downloaded page. It lists a separate major application and limited enrollment. The file is from April 2024. Florida State’s current program page still calls it a limited access program with its own application.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "getReady.howYouGetIn b",
+          "claim": "Some colleges make you apply to the major itself.",
+          "source": "san-jose-state-communicative-disorders-admission",
+          "result": "supported",
+          "why": "Found word for word in the downloaded page. The page also says “you must apply to declare the major”.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "getReady.howYouGetIn c",
+          "claim": "Space can be limited.",
+          "source": "new-hampshire-communication-sciences-transfer",
+          "result": "supported",
+          "why": "Found word for word in the downloaded page. It covers students coming from other colleges.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "getReady.whereToCheck",
+          "claim": "Accredited graduate programs are at caa.asha.org.",
+          "source": "caa-accredited-programs",
+          "result": "supported",
+          "why": "Found word for word in the downloaded page. The council publishes a directory of the graduate programs it has reviewed, in both fields.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "getReady.whatToDo.highSchool a",
+          "claim": "Take biology and statistics if you can.",
+          "source": "asha-planning-your-education",
+          "result": "supported",
+          "why": "Found word for word in the downloaded page. It’s the page’s own advice to high school students.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "getReady.whatToDo.communityCollege a",
+          "claim": "Transfer colleges ask for different courses.",
+          "source": "illinois-state-communication-sciences-transfer",
+          "result": "supported",
+          "why": "Found word for word in the downloaded page. It requires no courses and recommends several.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "getReady.whatToDo.communityCollege b",
+          "claim": "Transfer colleges ask for different courses.",
+          "source": "florida-state-communication-sciences-transfer",
+          "result": "supported",
+          "why": "Found word for word in the downloaded page. It requires four kinds of course, so the two colleges do differ. The file is from April 2024. The current page still requires four, but accepts physics or chemistry.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "getReady.collegesLookFor.everyone 1",
+          "claim": "In a survey, four-year colleges put high school grades at the top.",
+          "source": "nacac-admission-factors",
+          "result": "supported",
+          "why": "Found word for word in the downloaded page. It covers NACAC member colleges, first-year applicants, fall 2023. No newer survey was found.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "getReady.collegesLookFor.everyone 2",
+          "claim": "The same colleges put challenging high school classes at the top too.",
+          "source": "nacac-admission-factors",
+          "result": "supported",
+          "why": "Found word for word in the downloaded page. “Strength of the high school curriculum” is the other top factor.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "getReady.collegesLookFor.everyone 3",
+          "claim": "Some colleges set a minimum GPA for getting into the major itself.",
+          "source": "penn-state-harrisburg-communication-sciences",
+          "result": "supported",
+          "why": "Found word for word in the downloaded page. It’s under “Entrance to Major”.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "getReady.collegesLookFor.everyone 3",
+          "claim": "Some colleges set a minimum GPA for getting into the major itself.",
+          "source": "san-jose-state-communicative-disorders-admission",
+          "result": "supported",
+          "why": "Found word for word in the downloaded page. A 2.7 is required to apply.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "getReady.collegesLookFor.everyone 3",
+          "claim": "Some colleges set a minimum GPA for getting into the major itself.",
+          "source": "appalachian-state-communication-sciences-transfer",
+          "result": "supported",
+          "why": "Found word for word in the downloaded page. The page also says a 3.2 is “required to declare the major”.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "getReady.collegesLookFor.transfer 1",
+          "claim": "Some colleges set a minimum GPA, and meeting it may not be enough.",
+          "source": "illinois-state-communication-sciences-transfer",
+          "result": "supported",
+          "why": "Found word for word in the downloaded page. The minimum is 2.50, and the middle half have 3.31 to 3.75.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "getReady.collegesLookFor.transfer 1",
+          "claim": "Some colleges set a minimum GPA, and meeting it may not be enough.",
+          "source": "appalachian-state-communication-sciences-transfer",
+          "result": "supported",
+          "why": "Found word for word in the downloaded page. It supports the minimum GPA. The other sources support the second half.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "getReady.collegesLookFor.transfer 1",
+          "claim": "Some colleges set a minimum GPA, and meeting it may not be enough.",
+          "source": "florida-state-communication-sciences-transfer",
+          "result": "supported",
+          "why": "Found word for word in the downloaded page. It says meeting the minimum “does not guarantee admission”. The file is from April 2024. Florida State’s current program page still calls it a limited access program with its own application.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "getReady.collegesLookFor.transfer 1",
+          "claim": "Some colleges set a minimum GPA, and meeting it may not be enough.",
+          "source": "new-hampshire-communication-sciences-transfer",
+          "result": "supported",
+          "why": "Found word for word in the downloaded page. It supports the second half: space and the academic record both count.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "getReady.collegesLookFor.transfer 2",
+          "claim": "Florida State requires both from some transfer students.",
+          "source": "florida-state-communication-sciences-transfer",
+          "result": "source-problem",
+          "why": "The passage is word for word, but it’s an April 2024 sheet for one community college. Florida State’s own pages are newer and cover every applicant: https://commdisorders.cci.fsu.edu/programs/undergrad-programs/communication-science-and-disorders/ (taking applications for spring 2027) and its Program Guide on academic-guide.fsu.edu. Both require biology, statistics, a social or behavioral science, and physics or chemistry, and say students without them won’t be considered. They also say admission is in fall and spring, not fall only. Use one of them, so the line can drop “some transfer students”. Florida’s Common Prerequisites Manual, on the official source list, may be better still. It wasn’t opened.",
+          "sendTo": "researcher"
+        },
+        {
+          "where": "getReady.collegesLookFor.transfer 3",
+          "claim": "New Hampshire takes transfer students only if the major has space.",
+          "source": "new-hampshire-communication-sciences-transfer",
+          "result": "supported",
+          "why": "Found word for word in the downloaded page. Acceptance is “dependent upon space and the applicant’s academic record”.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "getReady.tips 1",
+          "claim": "The National Institutes of Health has a video and pages online about voice and speech, plus free publications.",
+          "source": "nidcd-voice-speech-and-language",
+          "result": "supported",
+          "why": "Found word for word in the downloaded page. The page lists the video, the infographics and “Order free publications”.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "getReady.tips 2",
+          "claim": "OpenStax has a free online anatomy and physiology textbook, written for a college course.",
+          "source": "openstax-anatomy-and-physiology",
+          "result": "supported",
+          "why": "Found word for word in the downloaded page. It’s free in web view or PDF, and follows “most two-semester courses”.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "getReady.tips 3",
+          "claim": "Illinois State doesn’t require any classes in this major before you transfer.",
+          "source": "illinois-state-communication-sciences-transfer",
+          "result": "supported",
+          "why": "Found word for word in the downloaded page. “Required Courses for Admission: None.”",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "getReady.tips 4",
+          "claim": "In one Minnesota agreement, some credits count toward the major and some don’t.",
+          "source": "minnesota-state-moorhead-assistant-transfer",
+          "result": "supported",
+          "why": "Found word for word in the downloaded page. Four assistant courses replace major courses, and COMM 1439, ITEC 1440 and a technical elective are “not applicable”.",
+          "sendTo": "nobody"
+        }
+      ],
+      "quotes": [
+        {
+          "words": "True, they were broken and stammering syllables; but they were human speech.",
+          "link": "https://www.gutenberg.org/cache/epub/2397/pg2397.txt",
+          "result": "supported",
+          "why": "Word for word in Project Gutenberg’s text of The Story of My Life, in Helen Keller’s own account of her speech lessons. The sentence before it gives “It is warm” as her “first connected sentence”, and the editor’s preface is dated February 1, 1903. The next paragraph calls deafness a “prison of silence” and prizes speech over finger spelling, which may hurt Deaf readers. Richard should know that before he picks it."
+        }
+      ]
+    },
+    {
+      "round": 2,
+      "date": "2027-01-01",
+      "results": [
+        {
+          "where": "whatItsLike.overview b",
+          "claim": "Working as a speech-language pathologist or audiologist typically takes graduate school, which is more study after a bachelor’s (four-year) degree.",
+          "source": "bls-audiologists",
+          "result": "supported",
+          "why": "bls.gov refused a plain download (error 403), so this was read through the page-reading tool, which gave the same words. The text didn’t change, but its fact (f77) was edited. It gives the doctor of audiology degree and says a bachelor’s comes first.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "whatItsLike.firstYearCourses",
+          "claim": "First-year courses: psychology, biology or anatomy, math or statistics",
+          "source": "umass-speech-language-hearing-major-2026-27",
+          "result": "supported",
+          "why": "Fixed from round 1. Found word for word in the downloaded page. It’s now the 2026–27 guide. The first year lists developmental psychology or child development, statistics, and biology or kinesiology. “Communication disorders” rests on Grand Valley State and New Hampshire, and the reviewer note now says so.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "whatItsLike.inCollege",
+          "claim": "Biology and psychology; statistics; some clinic observation",
+          "source": "umass-speech-language-hearing-major-2026-27",
+          "result": "supported",
+          "why": "Fixed from round 1. Found word for word in the downloaded page. It’s now the 2026–27 guide. Clinical Observations is on the electives list, and the dropped course is no longer quoted.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "whatItsLike.sliders graduate school",
+          "claim": "Speech-language pathologists and audiologists typically need graduate school.",
+          "source": "bls-audiologists",
+          "result": "supported",
+          "why": "bls.gov refused a plain download (error 403), so this was read through the page-reading tool, which gave the same words. The text didn’t change, but its fact (f77) was edited. A doctorate is typical.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "whoItFits.interestScores reasons",
+          "claim": "O*NET scores for speech-language pathologists: Social 85, Investigative 76, Conventional 51, Artistic 33, Realistic 27, Enterprising 7",
+          "source": "onet-speech-language-pathologist-interests",
+          "result": "supported",
+          "why": "Fixed from round 1. All six scores are on the page it now links to, the details report, updated 2026. The score reasons give the same numbers.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "whoItFits.interestScores reasons",
+          "claim": "O*NET scores for audiologists: Investigative 82, Social 82, Conventional 50, Realistic 50, Artistic 20, Enterprising 14",
+          "source": "onet-audiologist-interests",
+          "result": "supported",
+          "why": "Fixed from round 1. All six scores are on the page it now links to, the details report, updated 2026. The score reasons give the same numbers.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "whoItFits.thinkTwice 1",
+          "claim": "You don’t want to go to graduate school. Speech and hearing careers typically need it.",
+          "source": "bls-audiologists",
+          "result": "supported",
+          "why": "bls.gov refused a plain download (error 403), so this was read through the page-reading tool, which gave the same words. The text didn’t change, but its fact (f77) was edited. A doctorate is typical.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "whoItFits.thinkTwice 3",
+          "claim": "You don’t want to work with people who may be frustrated, or parents in shock or grief.",
+          "source": "bls-speech-language-pathologists",
+          "result": "supported",
+          "why": "Fixed from round 1. bls.gov refused a plain download (error 403), so this was read through the page-reading tool, which gave the same words. The people who are frustrated are now the ones being treated, as the source says.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "whoItFits.thinkTwice 3",
+          "claim": "You don’t want to work with people who may be frustrated, or parents in shock or grief.",
+          "source": "asha-counseling",
+          "result": "supported",
+          "why": "Found word for word in the downloaded page. It says parents or caregivers “may experience shock and grief” after a diagnosis about their infant or child.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "careers.beforeFirstJob 2 a",
+          "claim": "It’s typically an essay, recommendation letters, the GRE (a test) and a minimum GPA. The average GPA may be much higher.",
+          "source": "asha-planning-your-education",
+          "result": "supported",
+          "why": "Fixed from round 1. Found word for word in the downloaded page. All four are under “typically requires”, and the line now includes “average GPA for admission may be much higher”. The list covers both jobs’ graduate programs.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "careers.beforeFirstJob 3 a",
+          "claim": "Expect an accredited (reviewed) degree and supervised practice.",
+          "source": "bls-speech-language-pathologists",
+          "result": "supported",
+          "why": "bls.gov refused a plain download (error 403), so this was read through the page-reading tool, which gave the same words. It lists both, and “Expect” leaves room for “typically”.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "careers.beforeFirstJob 3 b",
+          "claim": "Expect an accredited (reviewed) degree.",
+          "source": "bls-audiologists",
+          "result": "supported",
+          "why": "bls.gov refused a plain download (error 403), so this was read through the page-reading tool, which gave the same words. It says requirements “typically include” a degree from an accredited program.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "careers.beforeFirstJob 3 c",
+          "claim": "Expect supervised practice.",
+          "source": "bls-audiologists",
+          "result": "supported",
+          "why": "Fixed from round 1. bls.gov refused a plain download (error 403), so this was read through the page-reading tool, which gave the same words. It says doctor of audiology students “also complete supervised clinical practice”, so it’s part of the degree.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "careers.beforeFirstJob 3 a",
+          "claim": "Speech jobs add an exam.",
+          "source": "bls-speech-language-pathologists",
+          "result": "writing-problem",
+          "why": "Partly fixed from round 1. The line no longer suggests that audiologists skip supervised practice or an exam. But it says flatly that speech jobs add an exam, and the source says a license “typically requires” one. “Expect” is in the sentence before, so it doesn’t soften this one, and “in some states” is said only of audiology. Say that speech jobs typically add an exam. bls.gov refused a plain download (error 403), so this was read through the page-reading tool, which gave the same words.",
+          "sendTo": "drafter"
+        },
+        {
+          "where": "careers.beforeFirstJob 3 d",
+          "claim": "Audiology in some states adds an exam.",
+          "source": "asha-california-state-information",
+          "result": "supported",
+          "why": "Fixed from round 1. Found word for word in the downloaded page. “National exam” and “Supervised clinical practicum” are under “Both”, in the state license requirements. It covers California only.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "careers.beforeFirstJob 3 e",
+          "claim": "Audiology in some states adds an exam.",
+          "source": "asha-new-jersey-state-information",
+          "result": "supported",
+          "why": "Fixed from round 1. Found word for word in the downloaded page. The state license list for both jobs includes a national exam and a clinical internship. With California, that’s two states, which fits “some”.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "getReady.howYouGetIn a",
+          "claim": "Some colleges make you apply to the major, and a minimum GPA may not be enough.",
+          "source": "florida-state-communication-sciences-program-guide",
+          "result": "supported",
+          "why": "Found word for word in the downloaded page. Formal application is “required of all entering majors”, and the minimum GPA doesn’t ensure admission. The page has no date. It also says successful applicants “often have much higher GPAs”.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "getReady.howYouGetIn b",
+          "claim": "Some colleges make you apply to the major.",
+          "source": "san-jose-state-communicative-disorders-admission",
+          "result": "supported",
+          "why": "Found word for word in the downloaded page. A 2.7 is required to apply, and the page says “you must apply to declare the major”.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "getReady.whatToDo.communityCollege b",
+          "claim": "Transfer colleges ask for different courses.",
+          "source": "florida-state-communication-sciences-program-guide",
+          "result": "supported",
+          "why": "Found word for word in the downloaded page. Florida State requires four kinds of course, and Illinois State requires none, so the two colleges do differ.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "getReady.collegesLookFor.transfer 1",
+          "claim": "Some colleges set a minimum GPA, and meeting it may not be enough.",
+          "source": "florida-state-communication-sciences-program-guide",
+          "result": "supported",
+          "why": "Found word for word in the downloaded page. It supports both halves: an overall 3.0 is the minimum for review, and reaching the minimum doesn’t ensure admission.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "getReady.collegesLookFor.transfer 2",
+          "claim": "Florida State requires both (science and statistics), plus psychology or a social science.",
+          "source": "florida-state-communication-sciences-program-guide",
+          "result": "supported",
+          "why": "Fixed from round 1. Found word for word in the downloaded page. It covers every applicant to the major. “Science” stands for two courses, one in biology and one in physics or chemistry, and students without them won’t be considered. The line doesn’t say that, but the reviewer note does.",
+          "sendTo": "nobody"
+        }
+      ],
+      "quotes": []
+    }
+  ]
+}

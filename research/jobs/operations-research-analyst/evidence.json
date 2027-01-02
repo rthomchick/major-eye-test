@@ -1,0 +1,284 @@
+{
+  "id": "operations-research-analyst",
+  "date": "2027-01-01",
+  "facts": [
+    {
+      "id": "f1",
+      "question": "description",
+      "field": "description",
+      "fact": "They use math and logic to help solve complex problems.",
+      "source": "bls-operations-research-analysts",
+      "passage": "Operations research analysts use mathematics and logic to help solve complex issues.",
+      "exactText": false,
+      "covers": "Operations research analysts, whole U.S. Page last changed October 29, 2026. This is from the page’s summary."
+    },
+    {
+      "id": "f2",
+      "question": "description",
+      "field": "description",
+      "fact": "They advise managers and other decision makers on what to do to solve a problem.",
+      "source": "bls-operations-research-analysts",
+      "passage": "Operations research analysts advise managers and other decision makers on the appropriate course of action to solve a problem.",
+      "exactText": false,
+      "covers": "Operations research analysts, whole U.S. Page last changed October 29, 2026."
+    },
+    {
+      "id": "f3",
+      "question": "description",
+      "field": "description",
+      "fact": "Typical work includes finding problems, collecting and organizing information, asking workers or experts for input, analyzing data, building and testing models and software, and writing up findings and recommendations.",
+      "source": "bls-operations-research-analysts",
+      "passage": "Operations research analysts typically do the following: / Identify problems in areas such as business, logistics, healthcare, or other fields / Collect and organize information from a variety of sources, such as databases, sales histories, and customer feedback / Gather input from workers or subject-matter experts / Analyze collected data and extract information relevant to the problem being addressed / Develop and test quantitative models, support software, and analytical tools / Write memos, reports, and other documents explaining their findings and recommendations for managers, executives, and other officials",
+      "exactText": false,
+      "covers": "Operations research analysts, whole U.S. Page last changed October 29, 2026. It says “typically”. The slashes separate items in the page’s list."
+    },
+    {
+      "id": "f4",
+      "question": "description",
+      "field": "description",
+      "fact": "They may help managers decide how to share out resources, plan production, run the supply chain and set prices.",
+      "source": "bls-operations-research-analysts",
+      "passage": "For example, they may help managers decide how to allocate resources, develop production schedules, oversee the supply chain, and set prices.",
+      "exactText": false,
+      "covers": "Operations research analysts, whole U.S. Page last changed October 29, 2026. It says “may”, and these are examples."
+    },
+    {
+      "id": "f5",
+      "question": "description",
+      "field": "description",
+      "fact": "One example of the work is helping an airline schedule flights and set ticket prices. Analysts may weigh the cities, fuel, passengers, pilots’ schedules and maintenance costs.",
+      "source": "bls-operations-research-analysts",
+      "passage": "For example, to help an airline schedule flights and set ticket prices, analysts may take into account the cities involved, the amount and cost of fuel required, the expected number of passengers, the pilots’ schedules, and the maintenance costs.",
+      "exactText": false,
+      "covers": "Operations research analysts, whole U.S. Page last changed October 29, 2026. One example. It says “may”."
+    },
+    {
+      "id": "f6",
+      "question": "description",
+      "field": "description",
+      "fact": "They compare the costs and benefits of different solutions in what they recommend to managers.",
+      "source": "bls-operations-research-analysts",
+      "passage": "They weigh the costs and benefits of alternative solutions or approaches in their recommendations to managers.",
+      "exactText": false,
+      "covers": "Operations research analysts, whole U.S. Page last changed October 29, 2026."
+    },
+    {
+      "id": "f7",
+      "question": "description",
+      "field": "description",
+      "fact": "They present the results of their math models and data analysis to managers or other people who will use them.",
+      "source": "onet-operations-research-analysts",
+      "passage": "Present the results of mathematical modeling and data analysis to management or other end users.",
+      "exactText": true,
+      "covers": "Operations research analysts, whole U.S. O*NET record updated 2026."
+    },
+    {
+      "id": "f8",
+      "question": "description",
+      "field": "description",
+      "fact": "They build math models or simulations of problems.",
+      "source": "onet-operations-research-analysts",
+      "passage": "Formulate mathematical or simulation models of problems, relating constants and variables, restrictions, alternatives, conflicting objectives, and their numerical parameters.",
+      "exactText": true,
+      "covers": "Operations research analysts, whole U.S. O*NET record updated 2026."
+    },
+    {
+      "id": "f9",
+      "question": "description",
+      "field": "description",
+      "fact": "They compare possible plans to find the one with the best results.",
+      "source": "onet-operations-research-analysts",
+      "passage": "Study and analyze information about alternative courses of action to determine which plan will offer the best outcomes.",
+      "exactText": true,
+      "covers": "Operations research analysts, whole U.S. O*NET record updated 2026."
+    },
+    {
+      "id": "f10",
+      "question": "description",
+      "field": "description",
+      "fact": "They test their models to make sure they work well enough, and rework them when needed.",
+      "source": "onet-operations-research-analysts",
+      "passage": "Perform validation and testing of models to ensure adequacy, and reformulate models, as necessary.",
+      "exactText": true,
+      "covers": "Operations research analysts, whole U.S. O*NET record updated 2026."
+    },
+    {
+      "id": "f11",
+      "question": "description",
+      "field": "description",
+      "fact": "Much of their time is spent in an office.",
+      "source": "bls-operations-research-analysts",
+      "passage": "Operations research analysts spend much of their time in office settings.",
+      "exactText": false,
+      "covers": "Operations research analysts, whole U.S. Page last changed October 29, 2026."
+    },
+    {
+      "id": "f12",
+      "question": "description",
+      "field": "description",
+      "fact": "They may travel to gather information, watch how a business works, work with clients or go to conferences.",
+      "source": "bls-operations-research-analysts",
+      "passage": "They may travel to gather information, observe business processes, work with clients, or attend conferences.",
+      "exactText": false,
+      "covers": "Operations research analysts, whole U.S. Page last changed October 29, 2026. It says “may”."
+    },
+    {
+      "id": "f13",
+      "question": "description",
+      "field": "description",
+      "fact": "When O*NET asked how long a typical work week is, “more than 40 hours” was the top answer.",
+      "source": "onet-operations-research-analysts",
+      "passage": "Duration of Typical Work Week — 57% responded “More than 40 hours.”",
+      "exactText": true,
+      "covers": "Operations research analysts, whole U.S. O*NET record updated 2026. From O*NET’s survey about this job.",
+      "figureLeftOut": "57%"
+    },
+    {
+      "id": "f14",
+      "question": "description",
+      "field": "description",
+      "fact": "In O*NET’s survey, some people in this job said they have to meet strict deadlines once a week or more, but not every day.",
+      "source": "onet-operations-research-analysts",
+      "passage": "Time Pressure — 38% responded “Once a week or more but not every day.”",
+      "exactText": true,
+      "covers": "Operations research analysts, whole U.S. O*NET record updated 2026. From O*NET’s survey about this job. Don’t call this the top answer. O*NET’s details page (the same address with “details” in place of “summary”) shows a tie: another 38% said “Once a month or more but not every week.” That page also shows that the question is about strict deadlines.",
+      "figureLeftOut": "38%"
+    },
+    {
+      "id": "f15",
+      "question": "description",
+      "field": "description",
+      "fact": "When O*NET asked how much of the time people in this job sit, “continually or almost continually” was the top answer.",
+      "source": "onet-operations-research-analysts",
+      "passage": "Spend Time Sitting — 71% responded “Continually or almost continually.”",
+      "exactText": true,
+      "covers": "Operations research analysts, whole U.S. O*NET record updated 2026. From O*NET’s survey about this job.",
+      "figureLeftOut": "71%"
+    },
+    {
+      "id": "f16",
+      "question": "howToStart",
+      "field": "howToStart",
+      "fact": "They typically need at least a bachelor’s degree, but some jobs require a master’s.",
+      "source": "bls-operations-research-analysts",
+      "passage": "Operations research analysts typically need at least a bachelor’s degree, but some jobs require a master’s degree.",
+      "exactText": false,
+      "covers": "Operations research analysts, whole U.S. Page last changed October 29, 2026. It says “typically” and “some jobs”."
+    },
+    {
+      "id": "f17",
+      "question": "howToStart",
+      "field": "howToStart",
+      "fact": "Some employers require or prefer a master’s degree.",
+      "source": "bls-operations-research-analysts",
+      "passage": "Some employers require or prefer that applicants have a master’s degree.",
+      "exactText": false,
+      "covers": "Operations research analysts, whole U.S. Page last changed October 29, 2026. It says “some employers”. This is from the page’s summary."
+    },
+    {
+      "id": "f18",
+      "question": "howToStart",
+      "field": "howToStart",
+      "fact": "Fields of degree may include operations research, business, mathematics, engineering or computer science.",
+      "source": "bls-operations-research-analysts",
+      "passage": "Fields of degree may include operations research or a related field, such as business, mathematics, engineering, or computer science.",
+      "exactText": false,
+      "covers": "Operations research analysts, whole U.S. Page last changed October 29, 2026. It says “may” and “such as”, so the list isn’t complete. Data science and statistics aren’t named."
+    },
+    {
+      "id": "f19",
+      "question": "howToStart",
+      "field": "howToStart",
+      "fact": "Students need a lot of math classes.",
+      "source": "bls-operations-research-analysts",
+      "passage": "Because operations research is based on quantitative analysis, students need extensive coursework in mathematics.",
+      "exactText": false,
+      "covers": "Operations research analysts, whole U.S. Page last changed October 29, 2026."
+    },
+    {
+      "id": "f20",
+      "question": "howToStart",
+      "field": "howToStart",
+      "fact": "Computer science classes matter too, because analysts use statistics and database software.",
+      "source": "bls-operations-research-analysts",
+      "passage": "Coursework in computer science is important because analysts rely on statistical and database software to assess and model data.",
+      "exactText": false,
+      "covers": "Operations research analysts, whole U.S. Page last changed October 29, 2026."
+    },
+    {
+      "id": "f21",
+      "question": "howToStart",
+      "field": "howToStart",
+      "fact": "When O*NET asked what a new hire needs, a master’s degree was the most common answer, ahead of a bachelor’s. Some said a doctoral degree.",
+      "source": "onet-operations-research-analysts",
+      "passage": "How much education does a new hire need to perform a job in this occupation? Respondents said: / 43% / responded: / Master’s degree required / 33% / responded: / Bachelor’s degree required / 14% / responded: / Doctoral degree required",
+      "exactText": true,
+      "covers": "New hires in this job, whole U.S., from O*NET’s survey. O*NET record updated 2026. The slashes separate lines on the page.",
+      "figureLeftOut": "43% master’s, 33% bachelor’s, 14% doctoral"
+    },
+    {
+      "id": "f22",
+      "question": "howToStart",
+      "field": "howToStart",
+      "fact": "O*NET puts this job in its highest preparation group, where most jobs require graduate school.",
+      "source": "onet-operations-research-analysts",
+      "passage": "Job Zone Five: Extensive Preparation Needed / Education / Most of these occupations require graduate school.",
+      "exactText": true,
+      "covers": "Operations research analysts, whole U.S. O*NET record updated 2026. The sentence is about the whole group of jobs, not this job alone. The slashes separate lines on the page."
+    },
+    {
+      "id": "f23",
+      "question": "howToStart",
+      "field": "howToStart",
+      "fact": "Certain jobs may require a background check to get a security clearance.",
+      "source": "bls-operations-research-analysts",
+      "passage": "Certain positions may require applicants to undergo a background check in order to obtain a security clearance.",
+      "exactText": false,
+      "covers": "Operations research analysts, whole U.S. Page last changed October 29, 2026. It says “certain positions” and “may”. The page doesn’t say which ones in this sentence."
+    },
+    {
+      "id": "f24",
+      "question": "howToStart",
+      "field": "howToStart",
+      "fact": "Federal operations research jobs require a degree in operations research, or a set amount of college classes in math, statistics, science and similar subjects, including some calculus.",
+      "source": "opm-operations-research-series-1515",
+      "passage": "Degree: in operations research; or at least 24 semester hours in a combination of operations research, mathematics, probability, statistics, mathematical logic, science, or subject-matter courses requiring substantial competence in college-level mathematics or statistics. At least 3 of the 24 semester hours must have been in calculus.",
+      "exactText": false,
+      "covers": "Federal government jobs in the Operations Research series (1515) only, not other employers. The page has no date.",
+      "figureLeftOut": "At least 24 semester hours, with at least 3 in calculus"
+    },
+    {
+      "id": "f25",
+      "question": "license",
+      "field": "license",
+      "fact": "O*NET’s license lookup finds no nationwide license for this job.",
+      "source": "onet-operations-research-analyst-licenses",
+      "passage": "No licenses were found nationwide.",
+      "exactText": true,
+      "covers": "Nationwide licenses for operations research analysts. The page has no date. It shows what the lookup found, which isn’t a statement that none exists."
+    },
+    {
+      "id": "f26",
+      "question": "license",
+      "field": "license",
+      "fact": "O*NET’s license lookup finds no license for this job in California.",
+      "source": "onet-operations-research-analyst-licenses-california",
+      "passage": "No licenses were found in California.",
+      "exactText": true,
+      "covers": "California only, as the example. The page has no date. The same lookup, opened for all 50 states, D.C. and five U.S. territories on January 1, 2027, gave the same answer every time.",
+      "figureLeftOut": "56 of 56 (50 states, D.C. and five territories) show none"
+    }
+  ],
+  "gaps": [],
+  "flags": [
+    "This job has no plan, so “question” holds the field’s name.",
+    "Sources disagree on the degree. BLS says at least a bachelor’s is typical and some jobs require a master’s (f16, f17). In O*NET’s survey, a master’s was the most common answer for new hires (f21), and O*NET’s job group mostly needs graduate school (f22). BLS’s typical starting degree is what scripts show, so how to start should say that some employers require or prefer a master’s. research/new-jobs.json says the job “usually starts with a bachelor’s”, which leaves that part out.",
+    "License: the text can say that one isn’t usually needed (f25, f26). The content models also ask it to say that rules vary by state, but no source shows that they do for this job. Don’t write that they do. The reviewer should look at how that line is worded. A security clearance (f23) isn’t a license.",
+    "The page-reading tool found no occupation-specific mention of a license or certification on the BLS page, only the general description of its tabs. It also found no mention of stress, deadlines, overtime or AI there, so the text shouldn’t say that BLS reports them.",
+    "bls.gov refused a plain download (error 403), so its page was read with the page-reading tool, which gives long sentences in short pieces. They’re joined here. None was seen in the page’s own text, so every BLS passage is marked “exactText”: false. Each came back with the same words in at least two readings. A person should compare them all with the page.",
+    "opm.gov refused the download too (error 403), so f24 was read with the page-reading tool. Two readings gave the same words. The page’s title is its main heading, because the tool couldn’t see the HTML title.",
+    "careeronestop.org refused the download and the page-reading tool (error 403 both times). It’s the official list’s source for licenses by state. The official list names O*NET for daily tasks, not licenses, so O*NET’s lookup is used for licenses only because CareerOneStop wouldn’t open.",
+    "The hard parts are f13 (long weeks), f14 (deadlines, which is the weakest because the answers tie), f15 (sitting), and the extra degree some jobs need (f16, f17, f21, f22). Keep at least one, so the text isn’t only good news.",
+    "The note in research/new-jobs.json says that students may not know what operations research is. f2, f4 and f5 explain it most plainly."
+  ]
+}

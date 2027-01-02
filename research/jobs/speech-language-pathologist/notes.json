@@ -1,0 +1,50 @@
+[
+  {
+    "about": "license a and d, and howToStart b",
+    "note": "The passages from the Bureau of Labor Statistics page are marked “exactText”: false. They came through a page-reading tool, because the site refused a plain download. Compare each one with the page before signing: https://www.bls.gov/ooh/healthcare/speech-language-pathologists.htm"
+  },
+  {
+    "about": "description a",
+    "note": "The source is the American Speech-Language-Hearing Association, the profession’s own association. It’s used because its passage names both children and adults. The Bureau of Labor Statistics page describes the same work (facts f1 and f2), but the saved passages don’t mention ages. “Using language” is our plain wording for language disorders. Left out to fit 120 characters: voice and fluency disorders, social communication, and the thinking skills used in communication."
+  },
+  {
+    "about": "description b",
+    "note": "“Often faces time pressure” stands for 59% of the people who answered O*NET’s survey saying that they face time pressure every day. The figure isn’t shown, because no marked spot holds it."
+  },
+  {
+    "about": "description",
+    "note": "Left out because of the limit of 120 characters: writing reports and keeping records (f4), working in a team and traveling between schools or facilities (f5), clients who may be frustrated by how hard it is to communicate (f6), full-time and part-time hours (f8), and school breaks (f9). Frustrated clients are a hard part of the job, so a guide could say so in its own text."
+  },
+  {
+    "about": "howToStart",
+    "note": "The page shows the starting degree just before this line, so the line doesn’t repeat it. This job’s figures aren’t in yet. If the degree they show isn’t a master’s, this line needs another look, because the source says that people typically need at least a master’s in speech-language pathology."
+  },
+  {
+    "about": "howToStart a",
+    "note": "“Highly competitive” is the association’s own statement about graduate programs in audiology and speech-language pathology. Its page gives no figures beside it and has no date."
+  },
+  {
+    "about": "howToStart b and c",
+    "note": "Left out because of the limit of 90 characters: a bachelor’s in communication sciences and disorders is the most common way in (f14), and students with another major may need more time to finish, because they may have courses to take first (f15). The source says that the master’s generally takes 2 years of full-time study for students who have that bachelor’s. A guide for another major, such as linguistics, should say this in its own line about the job."
+  },
+  {
+    "about": "license a, b and c",
+    "note": "The Bureau of Labor Statistics says that all states require a license (f18). The line says “usually” because two state laws leave out some school employees. New York’s law doesn’t stop people employed by a public or private elementary or secondary school from doing this job there without the license (f26). Pennsylvania’s does the same, but only for people who hold its Department of Education’s credential in speech or hearing (f27). Both laws also leave out some government employees, and New York’s leaves out college employees."
+  },
+  {
+    "about": "license b and c",
+    "note": "“Some states” stands for New York and Pennsylvania, the two laws in the evidence. We didn’t count the others. Michigan requires the state license in its schools (f28), so this isn’t true everywhere. Not needing the license doesn’t mean that a school job has no requirements."
+  },
+  {
+    "about": "license",
+    "note": "Left out because of the limit of 90 characters: the license typically takes at least a master’s from an accredited program, supervised clinical work during and after the program, and an exam (f19). The earlier draft had a shorter version of this. It was cut so that the line could say who the rule doesn’t cover. A guide should say it in its own text, because the supervised work and the exam come on top of the degree."
+  },
+  {
+    "about": "license",
+    "note": "Also left out because of the limit: people who work in schools may need a teaching certification (f22), and New Jersey has its own school certificate (f25). The evidence doesn’t say whether a school job in New Jersey also needs the state license."
+  },
+  {
+    "about": "license",
+    "note": "The line doesn’t say where to check, because there wasn’t room. The Bureau of Labor Statistics page says to contact your state’s medical or health licensing board (f21). For school jobs, it says to contact the state’s department of education, the school district or the private school (f29). The association’s own certification is voluntary and separate from the state license (f23), so the line leaves it out."
+  }
+]

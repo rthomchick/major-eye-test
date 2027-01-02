@@ -1,0 +1,114 @@
+{
+  "id": "speech-language-pathologist",
+  "version": "f75a4a32338e",
+  "rounds": [
+    {
+      "round": 1,
+      "date": "2027-01-01",
+      "results": [
+        {
+          "where": "description a",
+          "claim": "Tests and treats children and adults who have trouble speaking, using language or swallowing.",
+          "source": "asha-speech-language-pathologist-careers",
+          "result": "supported",
+          "why": "Found word for word in the downloaded page's text. 'Assess' and 'diagnose' cover 'tests', and the sentence names speech, language and swallowing disorders 'in children and adults'. The record's title and organization match, and the page has no date. BLS ranks higher and describes the same work, but it names ages only when it says that some specialize in age groups 'such as children or older adults', so ASHA is the better fit for 'children and adults'.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "description b",
+          "claim": "Often faces time pressure.",
+          "source": "onet-speech-language-pathologists",
+          "result": "supported",
+          "why": "Found word for word in the downloaded page's text: 'Time Pressure — 59% responded “Every day.”' The page is for 29-1127.00, this job's code, and says 'Updated 2026'. 'Often' fits an answer of 'every day' from more than half of those who answered.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "howToStart a",
+          "claim": "Getting into graduate school is highly competitive.",
+          "source": "asha-planning-your-education",
+          "result": "supported",
+          "why": "Found word for word in the downloaded page's text. It covers audiology and speech-language pathology programs, so it fits this job. It's the association's own statement, with no figures beside it and no date on the page.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "howToStart b",
+          "claim": "Ask programs which courses you need.",
+          "source": "bls-speech-language-pathologists",
+          "result": "supported",
+          "why": "bls.gov refused a plain download (error 403), so this was read through the page-reading tool, which gave the sentence back in short pieces that match the saved passage. It says that programs 'frequently require' courses in biology, social science, or certain healthcare and related fields, which supports asking.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "howToStart c",
+          "claim": "Ask programs which courses you need.",
+          "source": "asha-planning-your-education",
+          "result": "supported",
+          "why": "Found word for word in the downloaded page's text: 'each graduate program determines' whether prerequisite courses are required. The page also tells students to 'check with the graduate program about requirements before applying', which is the same advice.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "license a",
+          "claim": "Required.",
+          "source": "bls-speech-language-pathologists",
+          "result": "source-problem",
+          "why": "The BLS sentence is quoted correctly ('All states require that speech-language pathologists be licensed'), but state law shows that one word is too broad for school jobs, and BLS says that most people in this job work in schools or healthcare facilities. New York's Education Law, section 8207 (https://www.op.nysed.gov/title8/education-law/article-159), exempts people employed by 'a public or non-public elementary or secondary school'. Pennsylvania's licensure act (https://www.pa.gov/content/dam/copapwp-pagov/en/dos/department-and-offices/bpoa/speech/SLHM%20-%20Law%20-%20Act.pdf) exempts people who hold a Department of Education credential in speech or hearing and work in elementary and secondary schools. Both were read in the pages' own text. ASHA's state pages say that Michigan and Virginia do require the state license in schools, so it varies. Save a fact from these laws, so the line can say that the license is usually required and that school rules differ in some states. This also answers the evidence flag about f25, for those two states only.",
+          "sendTo": "researcher"
+        },
+        {
+          "where": "license b",
+          "claim": "It typically takes a master’s, supervised work and an exam.",
+          "source": "bls-speech-language-pathologists",
+          "result": "supported",
+          "why": "bls.gov refused a plain download (error 403), so this was read through the page-reading tool, which gave the sentence back in short pieces that match the saved passage. The text keeps the source's 'typically' and names all three parts. It leaves out that the program must be accredited and that some supervised work comes after the degree, which notes.json already tells the reviewer.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "license c",
+          "claim": "Rules vary by state.",
+          "source": "bls-speech-language-pathologists",
+          "result": "supported",
+          "why": "bls.gov refused a plain download (error 403), so this was read through the page-reading tool, which gave the sentence back in short pieces that match the saved passage. The sentence says the same thing, and the page's date (August 27, 2026), title and organization match the record.",
+          "sendTo": "nobody"
+        }
+      ]
+    },
+    {
+      "round": 2,
+      "date": "2027-01-01",
+      "results": [
+        {
+          "where": "license a",
+          "claim": "Usually required.",
+          "source": "bls-speech-language-pathologists",
+          "result": "supported",
+          "why": "This is the item sent back in round 1, and it's fixed. bls.gov refused a plain download again (error 403), so this was read through the page-reading tool, which gave back the saved sentence: 'All states require that speech-language pathologists be licensed.' 'Usually' is more careful than that sentence, and the New York and Pennsylvania laws show why it has to be.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "license b",
+          "claim": "Usually required, but some states don’t require it for school jobs.",
+          "source": "nysed-speech-language-pathology-law",
+          "result": "supported",
+          "why": "Both parts of the passage were found word for word in the downloaded page's text, in section 8207, 'Exempt persons'. It covers people employed by a public or non-public elementary or secondary school, and not contractors. The same department's page on who may provide speech services (https://www.op.nysed.gov/professions/speech-language-pathology/practice-settings-credentials/sample-who-may-lawfully-provide-speech-services) agrees: a school employee with its speech teaching certificate may do this work, and someone on contract needs the license. So a New York school job still needs a certificate, which the line has no room to say. The record's title and organization match, and the law's page has no date.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "license c",
+          "claim": "Usually required, but some states don’t require it for school jobs.",
+          "source": "pennsylvania-speech-language-pathology-law",
+          "result": "supported",
+          "why": "Both parts of the passage were found word for word in the downloaded file's text, in section 6(b)(2). It covers only school employees who hold a Department of Education credential in speech or hearing. That department's own questions page (https://www.pa.gov/agencies/education/programs-and-services/educators/certification/help/certification-faqs/speech-and-language.html) says that people without the state license can apply for its certificate. With New York, that makes two states, which is enough for 'some states'. The record's title matches, and its date is the last amendment printed in the sections read.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "license d",
+          "claim": "Rules vary by state.",
+          "source": "bls-speech-language-pathologists",
+          "result": "supported",
+          "why": "The sentence hasn't changed, but its mark has moved from c to d. bls.gov refused a plain download (error 403), so this was read through the page-reading tool, which gave back the saved sentence: 'Requirements for licensure vary by state.' The page's date (August 27, 2026) matches the record.",
+          "sendTo": "nobody"
+        }
+      ]
+    }
+  ]
+}

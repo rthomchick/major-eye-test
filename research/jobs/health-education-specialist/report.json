@@ -1,0 +1,186 @@
+{
+  "id": "health-education-specialist",
+  "version": "3cf2d56639de",
+  "rounds": [
+    {
+      "round": 1,
+      "date": "2027-01-01",
+      "results": [
+        {
+          "where": "description a",
+          "claim": "Creates programs that teach people about health topics.",
+          "source": "bls-health-education-specialists",
+          "result": "supported",
+          "why": "bls.gov refused a plain download (error 403), so this was read through the page-reading tool, which gave all eight list items as saved, including 'Develop programs, materials, and events to teach people about health topics, such as managing existing conditions'. The page's organization and date (August 27, 2026) match the record, and its title matches too.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "description b",
+          "claim": "Helps them find health services.",
+          "source": "bls-health-education-specialists",
+          "result": "supported",
+          "why": "bls.gov refused a plain download (error 403), so this was read through the page-reading tool, which gave the list item as saved: 'Help people find health services or information'.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "description c",
+          "claim": "May work nights and weekends.",
+          "source": "bls-health-education-specialists",
+          "result": "supported",
+          "why": "bls.gov refused a plain download (error 403), so this was read through the page-reading tool, which gave both sentences as saved, in two separate readings. The text keeps the source's 'may'. The source gives the reason, 'to attend programs or meetings', and leaving it out doesn't change the meaning.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "howToStart a",
+          "claim": "Employers may accept majors other than health education.",
+          "source": "bls-health-education-specialists",
+          "result": "supported",
+          "why": "bls.gov refused a plain download (error 403), so this was read through the page-reading tool, which gave the sentence as saved. It shows that health education is a usual degree, which is what 'other than' needs. The source names health promotion beside it, and notes.json tells the reviewer.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "howToStart b",
+          "claim": "Employers may accept majors other than health education.",
+          "source": "bls-health-education-specialists",
+          "result": "supported",
+          "why": "bls.gov refused a plain download (error 403), so this was read through the page-reading tool, which gave the sentence as saved, in two separate readings. The text keeps the source's 'may'. It comes right after the sentence about needing at least a bachelor's degree, which the page shows as the degree to start, so the line doesn't suggest that no degree is needed.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "howToStart c",
+          "claim": "Some jobs need a graduate degree.",
+          "source": "bls-health-education-specialists",
+          "result": "supported",
+          "why": "bls.gov refused a plain download (error 403), so this was read through the page-reading tool, which gave the sentence as saved, in two separate readings. 'Graduate degree' is a fair short form of 'a master's or doctoral degree', and 'some' matches.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "license a",
+          "claim": "Usually not needed.",
+          "source": "onet-health-education-specialist-licenses",
+          "result": "supported",
+          "why": "Found word for word in the downloaded page's text. The sentence alone only rules out a national license, so 'usually' rests on the state results, which open from the menu on this same page. I opened all of them: 47 of the 50 states and D.C. show no license. Kentucky lists diabetes educators, New Mexico and Rhode Island list lactation care, and Maryland lists 'HEALTH EDUCATOR' as a registry of its State Department of Education, which I couldn't explain further. BLS's license section mentions only certification. CareerOneStop, the official list's source for state licenses, refused the page-reading tool (error 403). Puerto Rico is an exception, covered in its own result.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "license b",
+          "claim": "Usually not needed.",
+          "source": "onet-health-education-specialist-licenses-california",
+          "result": "supported",
+          "why": "Found word for word in the downloaded page's text, and the title matches the record. It's one state's example and can't prove 'usually' by itself. Together with the other state results from the same lookup, described under license a, it does.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "license c",
+          "claim": "Rules vary by state.",
+          "source": "new-jersey-public-health-staffing-rule",
+          "result": "source-problem",
+          "why": "The passage is word for word in the downloaded page and is still in force (the state lists the chapter as expiring June 13, 2029, and I found no newer proposal). But it doesn't prove this sentence. Right after 'Usually not needed', 'rules' means license rules, and this is a hiring requirement for local boards of health, not a license. O*NET's lookup shows no license in New Jersey. Kentucky's law (license d) already proves the sentence. Either drop this source from the sentence or replace it with a real license rule. Keep the New Jersey fact in the evidence and notes, because it shows a state rule that requires the certification.",
+          "sendTo": "researcher"
+        },
+        {
+          "where": "license d",
+          "claim": "Rules vary by state.",
+          "source": "kentucky-diabetes-educator-law",
+          "result": "supported",
+          "why": "Found word for word in the downloaded PDF, in subsection (1). With the states that have no license, it shows that license rules differ. It covers diabetes education only, and subsection (2) leaves out people licensed in other health jobs, such as nurses and dietitians. Notes.json tells the reviewer both. The title, organization and date (effective July 1, 2014) match the record.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "license e",
+          "claim": "Some employers require or prefer certification.",
+          "source": "bls-health-education-specialists",
+          "result": "supported",
+          "why": "bls.gov refused a plain download (error 403), so this was read through the page-reading tool, which gave the sentence as saved, in two separate readings. 'Some' and 'require or prefer' both match.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "license, missing fact",
+          "claim": "Usually not needed. Rules vary by state.",
+          "source": "onet-health-education-specialist-licenses",
+          "result": "source-problem",
+          "why": "The evidence misses the one place found where the whole job needs a license: Puerto Rico. Its flags say that territories weren't checked. O*NET's lookup (https://www.onetonline.org/link/locallicenses/21-1091.00?st=PR) lists 'Health Educator' and 'Community Health Educator' licenses there. Puerto Rico's Law 148 of 1975 (https://www.salud.pr.gov/menuInst/download/839, a copy revised April 26, 2021), Article 9, lets only people licensed by its board do the job, and Article 11 sets a fine or jail for doing it without one. 'Usually' stays true, but a student there would be misled, and the app lists Puerto Rico colleges. Add this as evidence, and check for a newer copy of the law. Then the drafter can decide whether the line has room for 'Puerto Rico requires one'. At the least, it belongs in the notes.",
+          "sendTo": "researcher"
+        }
+      ]
+    },
+    {
+      "round": 2,
+      "date": "2027-01-01",
+      "results": [
+        {
+          "where": "license a",
+          "claim": "Usually not needed.",
+          "source": "onet-health-education-specialist-licenses",
+          "result": "supported",
+          "why": "Rechecked because the state evidence behind it changed (f23). The passage is word for word in the downloaded page. It only rules out a national license, so 'usually' rests on the state pages in the same lookup. I opened all 50 states, D.C. and the five territories again: 47 of the 51 show no license. Kentucky, Maryland, New Mexico and Rhode Island list something, and so does Puerto Rico.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "license b",
+          "claim": "Usually not needed.",
+          "source": "onet-health-education-specialist-licenses-california",
+          "result": "supported",
+          "why": "Rechecked because f23 changed. The passage is word for word in the downloaded page, and the title matches the record. It's one state's example, and the other state pages in the same lookup back up 'usually'. f23's new count of 47 of 51, and its statement that Puerto Rico is the only one of five territories with a listing, both match what I found.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "license c",
+          "claim": "Rules vary by state.",
+          "source": "kentucky-diabetes-educator-law",
+          "result": "supported",
+          "why": "Fixed. New Jersey's hiring rule is gone, and this sentence now rests on Kentucky's law alone (license d in round 1). The passage is word for word in subsection (1) of the downloaded PDF, which took effect July 1, 2014. Next to the states with no license, it shows that license rules differ. It covers diabetes education only and leaves out people licensed in other health jobs. Notes.json says both.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "license d",
+          "claim": "Some employers require or prefer certification.",
+          "source": "bls-health-education-specialists",
+          "result": "supported",
+          "why": "Rechecked because its letter changed (license e in round 1). The sentence and source are the same. bls.gov refused a plain download (error 403), so I used the page-reading tool, which gave the sentence as saved: 'Some employers require or prefer that health education specialists be certified.'",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "license, New Jersey in the evidence",
+          "claim": "New Jersey's rule is a hiring rule, not a license (f26, not used in the text).",
+          "source": "new-jersey-public-health-staffing-rule",
+          "result": "supported",
+          "why": "Fixed. f26 now says that it's a hiring rule for local boards of health and can't prove that license rules vary. The passage is word for word in the downloaded page, and the state's readoption notice confirms the dates of June 13, 2022 and June 13, 2029. O*NET's lookup shows no license in New Jersey.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "license, missing fact (f28)",
+          "claim": "O*NET lists two licenses for this job in Puerto Rico (in the evidence, not in the text).",
+          "source": "onet-health-education-specialist-licenses-puerto-rico",
+          "result": "supported",
+          "why": "Fixed. The evidence now has the missing fact. The downloaded page says '2 licenses found in Puerto Rico' and lists Community Health Educator and Health Educator, both from the Puerto Rico Department of Health. The title matches the record. The lookup shows none for the other four territories.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "license, missing fact (f29, f30)",
+          "claim": "Puerto Rico requires a license for the whole job (in the evidence, not in the text).",
+          "source": "puerto-rico-health-educator-law",
+          "result": "supported",
+          "why": "Fixed in the evidence and notes. Articles 8 and 9 are word for word in the downloaded PDF, and the English summaries match, as do the penalties in Article 11. The copy is dated April 26, 2021. I found no newer one, and the health department's page for this board, dated September 3, 2026, still has the license application. The student text still doesn't mention Puerto Rico. 'Usually not needed' stays true, and notes.json asks the reviewer to decide this before signing, with wording that fits.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "howToStart a",
+          "claim": "Employers may accept majors other than health education.",
+          "source": "bls-health-education-specialists",
+          "result": "supported",
+          "why": "Rechecked because f30 is new. The page-reading tool gave the sentence about a bachelor's in health education or health promotion as saved (bls.gov refused a plain download, error 403). The line describes the country as a whole.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "howToStart b",
+          "claim": "Employers may accept majors other than health education.",
+          "source": "bls-health-education-specialists",
+          "result": "supported",
+          "why": "Rechecked because f30 is new. The page-reading tool gave the sentence as saved (bls.gov refused a plain download, error 403). The text keeps the source's 'may'. It doesn't hold in Puerto Rico, where the license takes a degree in health education, and notes.json tells the reviewer.",
+          "sendTo": "nobody"
+        }
+      ]
+    }
+  ]
+}

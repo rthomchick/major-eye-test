@@ -1,0 +1,745 @@
+{
+  "status": "ready-for-review",
+  "lastChecked": "2027-01-01",
+  "reviewerNotes": [
+    {
+      "about": "day in the life",
+      "note": "Facts behind each stop: 8:30 am, f51. 10 am, f52. 11 am, f53. 3 pm, f54. 7:30 pm, f55. All the times are in the evidence, and all come from one student’s day at a university in England (July 2024). No U.S. account with times was found. In England, students mostly take classes in their own major. The source says a sibling and driving. The text says “a family member” and “head in”, so it fits parents and people without a car too."
+    },
+    {
+      "about": "tagline",
+      "note": "No source compares English literature with history, so the tagline says what students do without saying that other majors do less of it. “Other writers’ work” comes from one college (f1), which contrasts it with creative writing. “What it means” comes from one college’s writing advice (f4)."
+    },
+    {
+      "about": "overview",
+      "note": "The explanation of close reading comes from one college’s writing guide, Caltech’s (f134). The New York University line comes from a student’s article on its admissions site (April 2023)."
+    },
+    {
+      "about": "first-year courses",
+      "note": "These come from four colleges’ plans, and no plan has all of them. World Literature is in Colorado Boulder’s transfer plan only (f9), and American Literature is a survey course in Fitchburg State’s only (f10). At New Paltz and Wisconsin–Madison, English major courses start in the second year (f11, f12). The New Paltz plan is from 2019."
+    },
+    {
+      "about": "sliders and interest scores",
+      "note": "These are estimates, and each has a reason. The government’s job ratings fit the approved types, Artistic and Investigative, only in part. Artistic is highest for editors and writers but low for lawyers and librarians, and Investigative isn’t first or second for any of these jobs. The scores describe the major, not the jobs."
+    },
+    {
+      "about": "think twice, pay",
+      "note": "The median for workers with an English degree is $65,000, compared with $73,000 for all fields (f42). It covers workers of every age in 2024 and every kind of English degree. There’s no marked spot for it, and it isn’t the same data as the pay figure in Career outlook."
+    },
+    {
+      "about": "think twice, reading",
+      "note": "Northwestern uses at least 5 novels and 15 pages of critical writing per course as its rule of thumb for advanced courses (f17). One MIT course from 2009 had 8 novels on its list and two essays of 7 to 10 pages (f15)."
+    },
+    {
+      "about": "figures left out",
+      "note": "47% of workers with an English degree also have a graduate degree, compared with 39% for all fields (f40). 62% work in jobs that need at least a bachelor’s, so more than a third don’t (f41). Neither has a marked spot. Career outlook shows similar figures from its own data."
+    },
+    {
+      "about": "careers, job lines",
+      "note": "The “common job” lines come from the government’s list of the ten jobs that employ the most workers with an English degree in 2024: lawyers 5% (f106), high school teachers 4% (f98), writers 2% (f104) and librarians 2% (f111). Elementary school teacher is first, at 6%, and isn’t in this guide. The data can’t be split by kind of English degree, and the teacher figures cover every subject."
+    },
+    {
+      "about": "careers, lawyer",
+      "note": "The government’s examples of common majors before law school are legal studies, history and social science, not English (f105). The line gives examples so it doesn’t suggest that English is the usual path."
+    },
+    {
+      "about": "careers, editor",
+      "note": "No U.S. publisher or editors’ group was found that says what first publishing jobs ask for. The line uses the government’s page only (f44, f99)."
+    },
+    {
+      "about": "careers, what AI changes",
+      "note": "Written for “Probably not”. The government expects AI to “dampen demand” for writers (f112), but still expects writer jobs to hold steady by our rule. It’s a hard fact, so it stays. Nothing official says how AI changes editing. Left out for space: most K–12 educators in a survey used AI for work (f117), and library guidance says judgment shouldn’t be handed to AI (f121). The lines about lawyers come from a February 2025 article."
+    },
+    {
+      "about": "how you get in",
+      "note": "The rules come from single colleges. Wisconsin–Madison has no application (f58), and at UMass Amherst you stop by the English office (f59). Appalachian State asks for 30 credit hours and a 2.0 GPA (f60), on a page last changed in 2020. No source counts how many colleges do each."
+    },
+    {
+      "about": "what colleges look for",
+      "note": "The first list is about getting into the college, from a fall 2023 survey of four-year colleges that belong to one association. It isn’t about English. Essays had “considerable importance” at 18.9% of them and “moderate importance” at 37.3% (f71). The transfer list covers only the University of California: its English page for eight campuses, not Merced (f73, f137), and UCLA’s own page. UCLA is one of the eight, but the two pages differ on a second language. The University of California expects one to two years of it (f137). UCLA lists two years as “strongly recommended”, not required, and also accepts a mix of language classes and foreign literature in translation (f136). Left out for space: UCLA doesn’t count high school language classes toward this (f75). “Limited space at UCLA” isn’t something a college looks for, but it’s a hard fact about getting in, and “How you get in” has no room for it. The page says demand “significantly exceeds space available” (f63)."
+    },
+    {
+      "about": "pathway",
+      "note": "The steps are advice. The high school ones draw on one college’s page, Andrews University (f85, f86, f87), which is religious and has no date. UMass Amherst counts 4 transfer courses toward the 10 in its major (f78), which is why one step says to ask about a limit. Oregon tells students to finish the language requirement before they transfer (f82)."
+    },
+    {
+      "about": "tips",
+      "note": "No source was found for a free reading group, so “ask if your library has a book group” is general advice. The Yale passage doesn’t say the recordings are free or give credit (f126), so the tip doesn’t either. For the Library of Congress service, someone such as a librarian, teacher or doctor has to confirm that you qualify, and minors need a parent or guardian to sign (f129). Left out for space: Purdue’s help for multilingual writers (f132) and Brooklyn Public Library’s free card for ages 13 to 21 (f125)."
+    },
+    {
+      "about": "math slider",
+      "note": "The line says “a single math course”. That’s a number in words, and the style guide says writers never type a figure (section 10). It matches both plans (f34, f35), though Colorado Boulder’s covers only the community college part. If you’d like it gone, “a math course” works too."
+    },
+    {
+      "about": "passages to compare",
+      "note": "bls.gov and UNC’s writing center refused a plain download, so their passages were read through a page-reading tool. The English degree table was rebuilt from that tool’s layout. The checker found the same facts, but it used the same kind of tool. Compare these facts with their pages before signing: f40, f41, f42, f44, f95, f98, f99, f103, f104, f105, f106, f107, f110, f111, f112, f114 and f115. UNC’s (f37, f38) support a slider and a “think twice” line, which don’t show a source. The lawyer half of the graduate school slider (f107) doesn’t show one either."
+    }
+  ],
+  "tagline": {
+    "text": "Read other writers’ work closely, then make a case for what it means.",
+    "proof": [
+      {
+        "source": "nyu-guide-to-writing-majors",
+        "passage": "Then, English and American Literature majors choose between two tracks: creative writing and literary studies. While creative writing students focus primarily on their own writing, literary studies students analyze the work of other writers."
+      },
+      {
+        "source": "mla-changing-english-major-2018",
+        "passage": "English departments of every type advertise their programs to prospective students as training in critical analysis, writing, and close reading, skills that allow their graduates to thrive in a variety of professions."
+      },
+      {
+        "source": "caltech-writing-about-literature",
+        "passage": "Accurate descriptions of a text help establish an argument, but the argument itself should interpret the text. This means that it makes a claim about the text’s meaning that reasonable readers could conceivably debate."
+      }
+    ]
+  },
+  "whatItsLike": {
+    "overview": {
+      "text": "The major usually starts with close reading: studying in detail how a text’s words, structure and context create meaning.[a][b] Then come literary history, classes you choose and a final seminar (discussion class) or project.[c] At the University of Colorado Boulder, readings run from Chaucer and Shakespeare to comic books.[d] At New York University, most English classes discuss what you read for homework.[e]",
+      "proof": {
+        "a": {
+          "source": "mla-changing-english-major-2018",
+          "passage": "The typical structure of the English major involves an introductory course or courses in literary study emphasizing close reading and critical methods; a foundational set of requirements in literary history, formed by required surveys, distribution requirements, or both; a set of electives allowing for divergent student interests, sometimes organized as concentrations or tracks; and a senior seminar, research seminar, or other capstone experience or project."
+        },
+        "b": {
+          "source": "caltech-writing-about-literature",
+          "passage": "The practice of close reading allows you to examine in detail how a text’s language, structure, and context come together to produce meaning."
+        },
+        "c": {
+          "source": "mla-changing-english-major-2018",
+          "passage": "The typical structure of the English major involves an introductory course or courses in literary study emphasizing close reading and critical methods; a foundational set of requirements in literary history, formed by required surveys, distribution requirements, or both; a set of electives allowing for divergent student interests, sometimes organized as concentrations or tracks; and a senior seminar, research seminar, or other capstone experience or project."
+        },
+        "d": {
+          "source": "boulder-english-course-map",
+          "passage": "The Literature and Cultural Studies track emphasizes the history and analysis of literature from Chaucer and Shakespeare through comic books and other contemporary literature while the Creative Writing Track teaches the skills of fiction and poetry through small workshop-based studio courses."
+        },
+        "e": {
+          "source": "nyu-guide-to-writing-majors",
+          "passage": "Most courses are seminar style, which means they are discussion based. So students will read and examine texts for homework. Then they’ll have an open discussion during class time."
+        }
+      }
+    },
+    "firstYearCourses": {
+      "courses": [
+        "English Composition",
+        "World Literature",
+        "American Literature",
+        "Foreign Language",
+        "Math"
+      ],
+      "proof": [
+        {
+          "source": "boulder-english-course-map",
+          "passage": "Community College (first two years) / Fall Semester 1 / English Composition I (GT-CO1) / World Literature to 1600 (GT-AH2) / Mathematics for the Liberal Arts (GT-MA1) / One Guaranteed Transfer Social & Behavioral Science course (GT-SS1, GT-SS2, or GT- SS3) / Spring Semester 1 / English Composition II (GT-CO2) / Survey of African American Literature (GT-AH2) / One Guaranteed Transfer History Course (GT-HI1)"
+        },
+        {
+          "source": "fitchburg-state-literature-plan",
+          "passage": "First Year / Fall / First Year Experience (R and IL) / Writing I (W) / Math in Society (QR) / Speech (WS) / Spring / Writing II (W and IL) / Literature - American Survey"
+        },
+        {
+          "source": "new-paltz-english-plan",
+          "passage": "Year 1 / Gen Ed: Composition / Gen Ed: Mathematical / Gen Ed: Social Sciences / Gen Ed: Foreign Languages / Gen Ed: Natural Sciences (NSCI) / Gen Ed: Humanities (HUM) / Year 2 / ENG300 - Seminar in / ENG303 Introduction to"
+        },
+        {
+          "source": "wisconsin-english-major",
+          "passage": "First Year / Communication A (complete during your first year) / Quantitative Reasoning A (complete during your first year) / Foreign Language / Social Science Breadth / Physical Science Breadth / Second Year / ENGL 241 / ENGL 242"
+        }
+      ]
+    },
+    "inCollege": {
+      "tags": [
+        "Close reading",
+        "Class discussions",
+        "Analytical papers",
+        "Literary history",
+        "Final seminar or project"
+      ],
+      "proof": [
+        {
+          "source": "mla-changing-english-major-2018",
+          "passage": "The typical structure of the English major involves an introductory course or courses in literary study emphasizing close reading and critical methods; a foundational set of requirements in literary history, formed by required surveys, distribution requirements, or both; a set of electives allowing for divergent student interests, sometimes organized as concentrations or tracks; and a senior seminar, research seminar, or other capstone experience or project."
+        },
+        {
+          "source": "nyu-guide-to-writing-majors",
+          "passage": "Most courses are seminar style, which means they are discussion based. So students will read and examine texts for homework. Then they’ll have an open discussion during class time."
+        },
+        {
+          "source": "mit-opencourseware-introduction-to-fiction",
+          "passage": "Attendance and Participation (30 %) This is a discussion course where your active attendance and participation in class are vital to your success and that of the group. Bring your text to class and be prepared to read aloud, debate vigorously, listen, and enjoy. Contributions to the classroom discussion list figure in classroom participation, and students will be asked to lead discussions and classroom workshops as well."
+        },
+        {
+          "source": "open-yale-american-novel",
+          "passage": "1. Two graded papers: each a literary analysis of a single text, minimum 5 pages, maximum 8 pages. / 2. Final exam: will cover the whole semester; identifications, passage readings, and one essay."
+        },
+        {
+          "source": "northwestern-literature-major-faq",
+          "passage": "English 300 teaches you how to write the standard eight-page analytical paper required for most 300-level literature classes."
+        }
+      ]
+    },
+    "atWork": {
+      "tags": [
+        "Leading discussions",
+        "Fixing and editing text",
+        "Writing and revising",
+        "Building arguments",
+        "Helping with research"
+      ],
+      "proof": [
+        {
+          "source": "onet-secondary-school-teachers",
+          "passage": "Instruct through lectures, discussions, and demonstrations in one or more subjects, such as English, mathematics, or social studies. / Prepare, administer, and grade tests and assignments to evaluate students' progress."
+        },
+        {
+          "source": "onet-editors",
+          "passage": "Verify facts, dates, and statistics, using standard reference sources. / Read copy or proof to detect and correct errors in spelling, punctuation, and syntax. / Prepare, rewrite and edit copy to improve readability, or supervise others who do this work."
+        },
+        {
+          "source": "onet-writers-and-authors",
+          "passage": "Conduct research to obtain factual information and authentic detail, using sources such as newspaper accounts, diaries, and interviews. / Write fiction or nonfiction prose, such as short stories, novels, biographies, articles, descriptive or critical analyses, and essays. / Revise written material to meet personal standards and to satisfy needs of clients, publishers, directors, or producers."
+        },
+        {
+          "source": "onet-lawyers",
+          "passage": "Interpret laws, rulings and regulations for individuals and businesses. / Evaluate findings and develop strategies and arguments in preparation for presentation of cases. / Prepare, draft, and review legal documents, such as wills, deeds, patent applications, mortgages, leases, and contracts."
+        },
+        {
+          "source": "onet-librarians",
+          "passage": "Analyze patrons' requests to determine needed information and assist in furnishing or locating that information. / Plan and teach classes on topics such as information literacy, library instruction, and technology use. / Review and evaluate materials, using book reviews, catalogs, faculty recommendations, and current holdings to select and order print, audio-visual, and electronic resources."
+        }
+      ]
+    },
+    "sliders": [
+      {
+        "pair": "light-writing-to-writing-heavy",
+        "step": 5,
+        "note": "Most advanced literature classes at Northwestern University need a paper.",
+        "reason": "Papers count toward the grade in each course found. Essays were most of the grade in one MIT course (f39), a Yale course had two papers (f16), and most advanced classes at Northwestern need an analytical one (f18). Departments also describe the major as training in writing (f2)."
+      },
+      {
+        "pair": "clear-answers-to-open-questions",
+        "step": 5,
+        "note": "A text can have meanings people argue about, but not every answer holds up.",
+        "reason": "UNC’s writing center says the texts have arguable meanings (f37), though not every claim is valid (f38). Caltech wants a claim that readers could debate (f4). A reviewer could say 4, because some exams test facts about the books (f16)."
+      },
+      {
+        "pair": "on-your-own-to-with-people-all-day",
+        "step": 2,
+        "note": "Reading is homework. Class may be a discussion or a lecture.",
+        "reason": "Reading and papers are done alone, and advanced courses ask for more reading before class (f28). Discussion still matters: it’s how most NYU courses run (f7), and it was 30% of the grade in one MIT course (f26) but 5% in a Yale one (f27). A reviewer could say 3."
+      },
+      {
+        "pair": "light-math-to-math-heavy",
+        "step": 1,
+        "note": "Some colleges’ English plans have a single math course.",
+        "reason": "The plans from Fitchburg State (f34) and Colorado Boulder (f35) name one math course each. Wisconsin–Madison asks for two with math or statistics, as part of the degree and not the major (f36). The major’s math level is Light."
+      },
+      {
+        "pair": "job-after-a-bachelors-to-graduate-school",
+        "step": 3,
+        "note": "Editors typically need a college degree. Lawyers usually need law school too.",
+        "reason": "Close to half of workers with an English degree also have a graduate degree (f40). Editing and writing are typically open with a bachelor’s (f44, f103), but law (f107) and most librarian jobs (f108) take more. That puts it in the middle."
+      }
+    ],
+    "dayInTheLife": {
+      "title": "A lecture, the library and a discussion",
+      "stops": [
+        {
+          "time": "8:30 am",
+          "activity": "Head to campus",
+          "detail": "Drop a family member off at school, then head in."
+        },
+        {
+          "time": "10 am",
+          "activity": "Lecture",
+          "detail": "Take detailed notes to use in later classes and assignments."
+        },
+        {
+          "time": "11 am",
+          "activity": "Library and lunch",
+          "detail": "Work through the assigned reading, then eat."
+        },
+        {
+          "time": "3 pm",
+          "activity": "Discussion class",
+          "detail": "Try out ideas with classmates before writing an essay."
+        },
+        {
+          "time": "7:30 pm",
+          "activity": "Home",
+          "detail": "Have dinner with family and relax."
+        }
+      ]
+    }
+  },
+  "whoItFits": {
+    "interestScores": {
+      "R": {
+        "score": 1,
+        "sentence": "The work is reading, writing and talking, not building or fixing things.",
+        "reason": "Realistic is the lowest rating for all of these jobs (f46 to f50), and no course found has hands-on work."
+      },
+      "I": {
+        "score": 4,
+        "sentence": "You look closely at a text and work out what it could mean.",
+        "reason": "It’s one of the major’s approved types. Close reading and research papers are a kind of investigating (f5, f19). It isn’t 5, because the ratings for these jobs are only low to middling on it (f46 to f50)."
+      },
+      "A": {
+        "score": 5,
+        "sentence": "You study creative work and build your own case for what it means.",
+        "reason": "It’s the major’s first approved type, and it’s the top rating for writers (f48) and editors (f47). A reviewer could say 4, because literary studies is about other writers’ work, not your own (f1)."
+      },
+      "S": {
+        "score": 3,
+        "sentence": "Some classes are discussions, and teaching is one path after college.",
+        "reason": "Social is the top rating for high school teachers (f46) and second for librarians (f50), but it’s low for editors and writers (f47, f48). Class discussion is common (f7, f26)."
+      },
+      "E": {
+        "score": 2,
+        "sentence": "You make claims that others could debate, then defend them.",
+        "reason": "Students argue a point (f4), but mostly about texts and not to lead or sell. Enterprising is the top rating for lawyers (f49). A reviewer could say 3."
+      },
+      "C": {
+        "score": 3,
+        "sentence": "Jobs like editor and librarian involve organizing information.",
+        "reason": "Conventional is the top rating for librarians (f50) and second for editors and lawyers (f47, f49). The courses themselves show less of it."
+      }
+    },
+    "loveIt": [
+      "You like rereading a passage to notice what you missed.",
+      "You enjoy debating what a story means, even when people disagree.",
+      "You like reading on your own, then talking it over with a group.",
+      "You’re curious about writing from many periods and places."
+    ],
+    "thinkTwice": [
+      "You don’t like long reading or papers. Some courses assign several novels and essays.",
+      "You want to teach right after college. At some colleges, this major doesn’t license you.",
+      "Pay is your main goal. English graduates typically earn less than graduates overall.",
+      "You want one right answer. Meanings in literature are open to argument."
+    ]
+  },
+  "careers": {
+    "jobs": [
+      {
+        "job": "high-school-teacher",
+        "line": {
+          "text": "One of the more common jobs for English graduates.[a] Some English programs don’t include a teaching license.[b][c]",
+          "proof": {
+            "a": {
+              "source": "bls-english-degree",
+              "passage": "Top-employing occupations for workers with an English degree / Secondary school teachers, except special and career/technical education / Percent degree holders in this field, this occupation, 2024: 4"
+            },
+            "b": {
+              "source": "central-arkansas-english-licensure",
+              "passage": "An English major with licensure prepares you to become a teacher of English in grades 7–12 in Arkansas schools. An English major without licensure does not prepare or license you to teach English in schools."
+            },
+            "c": {
+              "source": "wisconsin-english-major",
+              "passage": "Those who wish to prepare for teaching careers at the secondary level should complete the undergraduate English major and then apply for a teaching certificate or graduate education program."
+            }
+          }
+        }
+      },
+      {
+        "job": "editor",
+        "line": {
+          "text": "English is one of the typical degrees for editors.[a] Working as an editorial assistant is one way to start.[b]",
+          "proof": {
+            "a": {
+              "source": "bls-editors",
+              "passage": "Editors typically need a bachelor’s degree in English or a related field, such as communications or journalism."
+            },
+            "b": {
+              "source": "bls-editors",
+              "passage": "Many editors start off as editorial assistants, writers, or reporters."
+            }
+          }
+        }
+      },
+      {
+        "job": "writer-or-author",
+        "line": {
+          "text": "English is a usual degree for full-time writers.[a] Still, more English graduates work as lawyers than as writers.[b][c]",
+          "proof": {
+            "a": {
+              "source": "bls-writers-and-authors",
+              "passage": "A college degree in English, communications, or journalism is generally required for a full-time position as a writer or author."
+            },
+            "b": {
+              "source": "bls-english-degree",
+              "passage": "Top-employing occupations for workers with an English degree / Lawyers / Percent degree holders in this field, this occupation, 2024: 5"
+            },
+            "c": {
+              "source": "bls-english-degree",
+              "passage": "Top-employing occupations for workers with an English degree / Writers and authors / Percent degree holders in this field, this occupation, 2024: 2"
+            }
+          }
+        }
+      },
+      {
+        "job": "lawyer",
+        "line": {
+          "text": "One of the most common jobs for English graduates.[a] Other majors, such as history, are common before law school.[b]",
+          "proof": {
+            "a": {
+              "source": "bls-english-degree",
+              "passage": "Top-employing occupations for workers with an English degree / Lawyers / Percent degree holders in this field, this occupation, 2024: 5"
+            },
+            "b": {
+              "source": "bls-lawyers",
+              "passage": "Although most law schools do not require a specific bachelor’s degree for entry, common undergraduate fields of study include law and legal studies, history, and social science."
+            }
+          }
+        }
+      },
+      {
+        "job": "librarian",
+        "line": {
+          "text": "One of the more common jobs for English graduates.[a] Public school librarians usually need a teaching certificate.[b]",
+          "proof": {
+            "a": {
+              "source": "bls-english-degree",
+              "passage": "Top-employing occupations for workers with an English degree / Librarians and media collections specialists / Percent degree holders in this field, this occupation, 2024: 2"
+            },
+            "b": {
+              "source": "bls-librarians",
+              "passage": "Public school librarians and library media specialists typically need a teacher’s certification."
+            }
+          }
+        }
+      }
+    ],
+    "whatAiChanges": {
+      "writtenFor": "probablyNot",
+      "text": "AI is expected to hold down demand for writers.[a] It can sort and summarize documents for lawyers,[b] but they still have to check its work for errors.[c]",
+      "proof": {
+        "a": {
+          "source": "bls-writers-and-authors",
+          "passage": "Increasing use of Super Intelligence or SI (also known as artificial intelligence or AI) for writing is projected to dampen demand for these workers."
+        },
+        "b": {
+          "source": "bls-ai-case-studies",
+          "passage": "This technology can sift through massive amounts of information and synthesize findings, thereby reducing the time lawyers and paralegals spend on various tasks related to document review."
+        },
+        "c": {
+          "source": "bls-ai-case-studies",
+          "passage": "Despite GenAI’s great potential for enhancing the efficiency of producing legal briefs and other documents, that output will still require detailed review by lawyers because it may contain errors or biases."
+        }
+      }
+    },
+    "beforeFirstJob": [
+      {
+        "when": "Now",
+        "title": "Write for other people",
+        "text": "Try a student paper, a club newsletter or a blog. Writing that builds your skill helps with writing jobs.[a]",
+        "proof": {
+          "a": {
+            "source": "bls-writers-and-authors",
+            "passage": "Experience gained through internships or any writing that improves skill, such as blogging, is beneficial."
+          }
+        }
+      },
+      {
+        "when": "During college",
+        "title": "Get some work experience",
+        "text": "Ohio State University says an internship (a short trial job) helps.[a] It also suggests part-time work or volunteering.[b]",
+        "proof": {
+          "a": {
+            "source": "ohio-state-english-careers",
+            "passage": "Internships are the gold standard of career preparation, and distinguish candidates on post-college job applications, and an internship is valuable even if it’s not in the exact field you imagine entering after graduation."
+          },
+          "b": {
+            "source": "ohio-state-english-careers",
+            "passage": "If you’re not able to pursue an internship, make sure to pursue other extracurricular professional opportunities, like leadership in student organizations, part-time work, or volunteering."
+          }
+        }
+      },
+      {
+        "when": "Before you graduate",
+        "title": "Talk to English graduates",
+        "text": "Ask your department how to reach them. They can be a way to find an internship or a first job.[a]",
+        "proof": {
+          "a": {
+            "source": "mla-english-majors-careers-2024",
+            "passage": "Strong alumni connections can also be a resource for networking that majors can use to find internships or even first jobs, continuing the cycle of employed alumni who might want to return to, share with, and support current students."
+          }
+        }
+      }
+    ]
+  },
+  "getReady": {
+    "howYouGetIn": {
+      "text": "Some colleges don’t make you apply to the major.[a][b] Ask if there’s a minimum GPA.[c]",
+      "proof": {
+        "a": {
+          "source": "wisconsin-english-major",
+          "passage": "No application required. All students who meet the requirements listed below are eligible to declare."
+        },
+        "b": {
+          "source": "umass-english-advising-faq",
+          "passage": "If a student is looking to declare English as a primary or secondary major, they simply need to stop by the English undergraduate office to declare the major and we can add them via Spire."
+        },
+        "c": {
+          "source": "appalachian-state-declare-english",
+          "passage": "A student may formally declare a major when she or he has earned 30 semester hours (including ENG (or RC) 1000 and UCO 1200) and has a cumulative GPA of 2.0 or higher."
+        }
+      }
+    },
+    "whereToCheck": "Look for literature in the college catalog. Ask if the major prepares you to teach.",
+    "whatToDo": {
+      "highSchool": {
+        "text": "Take challenging English classes, read many kinds of writing and practice explaining what a text means."
+      },
+      "communityCollege": {
+        "text": "Take college writing and literature classes, and ask which ones count toward the English major."
+      }
+    },
+    "collegesLookFor": {
+      "everyone": [
+        {
+          "title": "High school grades",
+          "text": "A top factor for getting into the college, in a survey of colleges.",
+          "proof": [
+            {
+              "source": "nacac-admission-factors",
+              "passage": "For the Fall 2023 admission cycle, NACAC member four-year colleges reported that the most important factors in admission decisions were grades in high school courses and strength of the high school curriculum."
+            },
+            {
+              "source": "nacac-admission-factors",
+              "passage": "Considerable Importance / High school grades in college prep courses / 76.8"
+            }
+          ]
+        },
+        {
+          "title": "Challenging classes",
+          "text": "Also a top factor. Some colleges don’t make you apply to English.",
+          "proof": [
+            {
+              "source": "nacac-admission-factors",
+              "passage": "For the Fall 2023 admission cycle, NACAC member four-year colleges reported that the most important factors in admission decisions were grades in high school courses and strength of the high school curriculum."
+            },
+            {
+              "source": "wisconsin-english-major",
+              "passage": "No application required. All students who meet the requirements listed below are eligible to declare."
+            },
+            {
+              "source": "umass-english-advising-faq",
+              "passage": "If a student is looking to declare English as a primary or secondary major, they simply need to stop by the English undergraduate office to declare the major and we can add them via Spire."
+            }
+          ]
+        },
+        {
+          "title": "An essay",
+          "text": "Some colleges in the survey gave essays a lot of weight.",
+          "proof": [
+            {
+              "source": "nacac-admission-factors",
+              "passage": "Considerable Importance / Moderate Importance / Essay or writing sample / 18.9 / 37.3"
+            }
+          ]
+        }
+      ],
+      "transfer": [
+        {
+          "title": "Writing classes",
+          "text": "UCLA requires composition, plus critical reading and writing.",
+          "proof": [
+            {
+              "source": "ucla-english-transfer-preparation",
+              "passage": "Required courses / One course in English composition (expository writing) / One course in critical reading and writing (composition and literature) / One year of survey of literature in English / British literature to 1850 / Either British literature from 1850 to the present or survey of American literature"
+            }
+          ]
+        },
+        {
+          "title": "Literature surveys",
+          "text": "Some University of California campuses ask for these overview classes.",
+          "proof": [
+            {
+              "source": "uc-english-transfer-pathway",
+              "passage": "Taking the following courses will meet all of the transfer admission course requirements for the participating majors listed below. / Course expectations / Survey of British literature to 1850 / Survey of British and/or American literature 1860–present / 2 additional UC-transferable English courses. Examples include courses covering: / Major authors (Shakespeare, etc.) / Chicano/Asian-American/African-American/Native American literature / A genre (poetry, drama, novel) / A historical period / Introduction to literature / Language other than English (1–2 years)"
+            },
+            {
+              "source": "ucla-english-transfer-preparation",
+              "passage": "Required courses / One course in English composition (expository writing) / One course in critical reading and writing (composition and literature) / One year of survey of literature in English / British literature to 1850 / Either British literature from 1850 to the present or survey of American literature"
+            }
+          ]
+        },
+        {
+          "title": "A second language",
+          "text": "The University of California expects it. UCLA strongly recommends it.",
+          "proof": [
+            {
+              "source": "uc-english-transfer-pathway",
+              "passage": "The difference between what UC expects and what some ADTs require is completion of 1–2 years of a language other than English."
+            },
+            {
+              "source": "ucla-english-transfer-preparation",
+              "passage": "Strongly recommended courses / Two years of one foreign language or a combination of courses in foreign language and foreign literature in translation"
+            }
+          ]
+        },
+        {
+          "title": "Limited space at UCLA",
+          "text": "Far more transfer students want English than the college has room for.",
+          "proof": [
+            {
+              "source": "ucla-english-transfer-preparation",
+              "passage": "* Demand for this major significantly exceeds space available."
+            }
+          ]
+        }
+      ]
+    },
+    "pathway": {
+      "highSchool": {
+        "grades9And10": {
+          "title": "Read and write often",
+          "items": [
+            "Read fiction, nonfiction, poetry and plays",
+            "Visit your public library often",
+            "Keep a journal or write for a school paper"
+          ]
+        },
+        "grade11": {
+          "title": "Practice making a case",
+          "items": [
+            "Take a literature class if there is one",
+            "Write about what a text means, and say why",
+            "Practice speaking in a club or in class"
+          ]
+        },
+        "grade12": {
+          "title": "Compare English programs",
+          "items": [
+            "Check catalogs for a literature option",
+            "Ask if the major prepares you to teach",
+            "Ask if you need a second language"
+          ]
+        },
+        "firstYearOfCollege": {
+          "title": "Try it, then declare it",
+          "items": [
+            "Take a writing class and a literature class",
+            "Ask how to declare (officially choose) English"
+          ]
+        }
+      },
+      "communityCollege": {
+        "atCommunityCollege": {
+          "title": "Start with writing and literature",
+          "items": [
+            "Take composition (college writing) first",
+            "Ask if there’s an English degree made to transfer",
+            "Start a second language early if you need one"
+          ]
+        },
+        "beforeTransfer": {
+          "title": "Check what counts",
+          "items": [
+            "Ask which credits count toward the English major",
+            "Ask if there’s a limit on how many count",
+            "Finish any language classes you need"
+          ]
+        },
+        "afterTransfer": {
+          "title": "Plan the rest of the major",
+          "items": [
+            "Meet with an English advisor early",
+            "Ask if you need a final seminar or project",
+            "If you want to teach, ask about a license"
+          ]
+        }
+      }
+    },
+    "tips": [
+      {
+        "question": "Not many literature classes?",
+        "answer": "Try free ebooks from Project Gutenberg or free audiobooks from LibriVox. Some audiobooks may have offensive language.",
+        "for": "both",
+        "proof": [
+          {
+            "source": "gutenberg-about",
+            "passage": "Project Gutenberg is an online library of more than 75,000 free eBooks. / All Project Gutenberg eBooks are completely free and always will be."
+          },
+          {
+            "source": "librivox-about",
+            "passage": "LibriVox volunteers record chapters of books in the public domain, and then we release the audio files back onto the net for free. / Because the books we read are in the public domain, our readers and listeners should be aware that many of them are very old, and may contain language or express notions that are antiquated at best, offending at worst."
+          }
+        ]
+      },
+      {
+        "question": "Is regular print hard for you to read?",
+        "answer": "The Library of Congress has a free library service for people with conditions such as dyslexia. You have to qualify.",
+        "for": "both",
+        "proof": [
+          {
+            "source": "library-of-congress-print-disabilities",
+            "passage": "Who We Serve: Free Library Services for People with Print Disabilities / It is any condition that makes it difficult for you to use regular print, whether that’s low vision, a reading disability like dyslexia or a physical disability like arthritis."
+          },
+          {
+            "source": "library-of-congress-print-disabilities",
+            "passage": "During the application process, your eligibility must be certified by a qualified professional, such as a librarian, teacher, doctor, nurse, social worker or other professional. / Minors also need a parent or guardian to sign off on their application."
+          }
+        ]
+      },
+      {
+        "question": "Want to do more with poetry?",
+        "answer": "Poetry Out Loud is a contest where you recite poems. If your high school isn’t in it, ask your state’s coordinator.",
+        "for": "high-school",
+        "proof": [
+          {
+            "source": "poetry-out-loud-faq",
+            "passage": "Through this program, high school students across the country participate in a dynamic poetry recitation competition that is designed to improve their public speaking skills, help build confidence, and teach them about literary history and contemporary life."
+          },
+          {
+            "source": "poetry-out-loud-rules",
+            "passage": "Grade Level: Only currently enrolled students in grades 9-12 are eligible, with an exception made for 8th-grade students participating in a 9th- through 12th-grade class. / School Not Participating? Students unable to participate at a local school should contact their state Poetry Out Loud coordinator to discuss other opportunities for inclusion in the state’s official competition. / Homeschooled Students: Homeschooled students may participate by competing in a competition at a local school (at the school’s discretion) or with other local homeschooled students."
+          }
+        ]
+      },
+      {
+        "question": "No one to talk about books with?",
+        "answer": "Ask if your library has a book group. Open Yale Courses also has a recorded class on American novels.",
+        "for": "community-college",
+        "proof": [
+          {
+            "source": "open-yale-american-novel",
+            "passage": "This Yale College course, taught on campus twice per week for 50 minutes, was recorded for Open Yale Courses in Spring 2008."
+          }
+        ]
+      }
+    ]
+  },
+  "relatedMajors": [
+    {
+      "major": "creative-writing",
+      "reason": "Write your own stories and poems instead of studying other writers’ work."
+    },
+    {
+      "major": "comparative-literature",
+      "reason": "Compare books, poems and films from many countries."
+    },
+    {
+      "major": "rhetoric-and-writing",
+      "reason": "Study how speeches, ads and essays persuade people, then write your own."
+    },
+    {
+      "major": "film-and-media-studies",
+      "reason": "Study movies and shows as closely as this major studies books."
+    },
+    {
+      "major": "history",
+      "reason": "Use old letters and records to work out what happened and why."
+    },
+    {
+      "major": "journalism",
+      "reason": "Interview people, check facts and write news stories on a deadline."
+    },
+    {
+      "major": "secondary-education",
+      "reason": "Study a subject, then practice teaching it in a high school."
+    },
+    {
+      "major": "library-and-information-science",
+      "reason": "Help people find books, and teach them to judge what they read."
+    }
+  ]
+}

@@ -1,0 +1,84 @@
+{
+  "id": "librarian",
+  "version": "469f1d067f89",
+  "rounds": [
+    {
+      "round": 1,
+      "date": "2027-01-01",
+      "results": [
+        {
+          "where": "description a",
+          "claim": "Helps with research.",
+          "source": "bls-librarians",
+          "result": "supported",
+          "why": "bls.gov refused the plain download (error 403), so this was read with the page-reading tool, which gave the same words when asked an open question. The duties list says 'Help library patrons to conduct research to evaluate search results and reference materials', under 'typically do the following'. The record's organization and date (August 27, 2026) match the page, and its title matches apart from spacing and the added agency name.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "description a",
+          "claim": "Chooses books.",
+          "source": "bls-librarians",
+          "result": "supported",
+          "why": "bls.gov refused the plain download (error 403), so this was read with the page-reading tool, which gave the same words when asked an open question. The duties list says 'Maintain existing collections and choose new books, videos, and other materials for purchase'. Books are one of the things chosen, and the notes say so.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "description a",
+          "claim": "Teaches classes.",
+          "source": "bls-librarians",
+          "result": "supported",
+          "why": "bls.gov refused the plain download (error 403), so this was read with the page-reading tool, which gave the same words when asked an open question. The duties list says 'Teach classes about information resources', under 'typically do the following'. The text doesn't say what the classes are about, and the notes do.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "description b",
+          "claim": "Public and college librarians often work evenings and weekends.",
+          "source": "bls-librarians",
+          "result": "supported",
+          "why": "bls.gov refused the plain download (error 403), so this was read with the page-reading tool, which gave the same words when asked an open question. The Work Schedules section says 'Public and academic librarians often work on weekends and evenings and may work holidays.' The text keeps 'often' and names only the two groups the source names. 'College' is a fair plain word for 'academic'.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "howToStart a",
+          "claim": "Usually takes a four-year degree in any major.",
+          "source": "bls-librarians",
+          "result": "supported",
+          "why": "bls.gov refused the plain download (error 403), so this was read with the page-reading tool, which gave the same words when asked an open question. The Education section says 'Students need a bachelor’s degree in any major to enter MLS or similar programs.' 'Four-year degree' stands for the bachelor's degree.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "howToStart b",
+          "claim": "Then a master’s in library science.",
+          "source": "bls-librarians",
+          "result": "supported",
+          "why": "bls.gov refused the plain download (error 403), so this was read with the page-reading tool, which gave the same words when asked an open question. The page says 'Librarians typically need a master’s degree in library science (MLS).' 'Usually' fits 'typically'. The next sentence on the page gives school librarians a different route: a bachelor's or master's in a related field, plus a teaching certificate. The text doesn't mention that, but 'usually' leaves room for it and the notes tell the reviewer.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "license a",
+          "claim": "Usually needed in public schools.",
+          "source": "bls-librarians",
+          "result": "supported",
+          "why": "bls.gov refused the plain download (error 403), so this was read with the page-reading tool, which gave the same words when asked an open question. The licenses section says 'Public school librarians and library media specialists typically need a teacher’s certification.' 'Usually' fits 'typically', and the text keeps the limit to public schools.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "license b",
+          "claim": "Sometimes in public libraries.",
+          "source": "bls-librarians",
+          "result": "supported",
+          "why": "bls.gov refused the plain download (error 403), so this was read with the page-reading tool, which gave the same words when asked an open question. The licenses section says 'Some states also require certification for librarians in public libraries.' 'Sometimes' fits 'some states'. Kentucky's rule, opened in its own text, is one example.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "license c",
+          "claim": "Rules vary by state.",
+          "source": "bls-librarians",
+          "result": "supported",
+          "why": "bls.gov refused the plain download (error 403), so this was read with the page-reading tool, which gave the same words when asked an open question. The page says 'requirements vary by state' about school librarians. For public libraries, it says 'some states' require certification and sends readers to their state's licensing board, so the sentence holds for both groups it follows.",
+          "sendTo": "nobody"
+        }
+      ]
+    }
+  ]
+}

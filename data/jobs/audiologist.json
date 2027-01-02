@@ -1,0 +1,65 @@
+{
+  "blsCode": "29-1181",
+  "name": "Audiologist",
+  "description": {
+    "text": "Tests hearing[a] and fits hearing aids.[b] Finds and treats hearing and balance problems,[c] which may frustrate patients.[d]",
+    "proof": {
+      "a": {
+        "source": "onet-audiologists",
+        "passage": "Administer hearing tests and examine patients to collect information on type and degree of impairment, using specialized instruments and electronic equipment."
+      },
+      "b": {
+        "source": "bls-audiologists",
+        "passage": "Audiologists typically do the following: / Examine patients who have conditions related to the outer, middle, or inner ear / Assess the results of the examination and diagnose problems / Create treatment plans to meet patients’ goals / Provide care for routine procedures, such as testing / Fit and dispense hearing aids and other assistive listening devices / Counsel patients and their families on ways to listen and communicate, such as by lip reading or through technology / Evaluate patients regularly to monitor their condition and modify treatment plans, as needed / Record patient progress / Research the causes and treatment of hearing and balance disorders / Educate patients on ways to prevent hearing loss"
+      },
+      "c": {
+        "source": "bls-audiologists",
+        "passage": "Audiologists diagnose, manage, and treat patients who have hearing, balance, or related problems."
+      },
+      "d": {
+        "source": "bls-audiologists",
+        "passage": "Audiologists should be empathetic and supportive of their patients, who may be frustrated because of their hearing or balance problems."
+      }
+    }
+  },
+  "howToStart": {
+    "text": "A four-year bachelor’s comes first.[a] Ask graduate programs what major and courses you need.[b][c]",
+    "proof": {
+      "a": {
+        "source": "bls-audiologists",
+        "passage": "To enter an Au.D. program, students need a bachelor’s degree."
+      },
+      "b": {
+        "source": "asha-planning-your-education",
+        "passage": "A bachelor’s degree is required for admission to graduate programs in either audiology or speech-language pathology. However, each graduate program determines whether applicants must have a bachelor’s degree in CSD—and, if not, whether prerequisite undergraduate courses are required, either before admission or as part of the graduate program."
+      },
+      "c": {
+        "source": "asha-csd-education-survey-2024-2025",
+        "passage": "More than half (54.4%) of audiology clinical doctoral entry-level programs had prerequisite requirements for non-CSD undergraduates, as did 86.7% of speech-language pathology master’s programs (see Table 1)."
+      }
+    }
+  },
+  "license": {
+    "text": "Usually required.[a] Some license laws don’t cover some government jobs.[b][c] Rules vary by state.[d]",
+    "proof": {
+      "a": {
+        "source": "bls-audiologists",
+        "passage": "Audiologists must be licensed in all states."
+      },
+      "b": {
+        "source": "nysed-speech-language-pathology-law",
+        "passage": "This article shall not be construed as prohibiting: / Any person employed by the federal, state or a local government or by a public or non-public elementary or secondary school or an institution of higher learning from performing the duties of a speech-language pathologist, an audiologist, a teacher of the speech and hearing handicapped, or a teacher of the deaf in the course of such employment."
+      },
+      "c": {
+        "source": "pennsylvania-speech-language-pathology-law",
+        "passage": "Exclusions.--Nothing in this act shall be construed as preventing or restricting: / A person who holds a valid credential issued by the Department of Education in the area of speech or hearing and who is employed in public or private elementary and secondary schools or institutions chartered by the Commonwealth, or a person who is employed by the Commonwealth or the Federal Government as a speech-language pathologist or audiologist from engaging in his profession or occupation, or using his professional title if the person performs his services solely within the scope of his employment, or a person performing hearing testing under section 1402 of the act of March 10, 1949 (P.L.30, No.14), known as the Public School Code of 1949."
+      },
+      "d": {
+        "source": "bls-audiologists",
+        "passage": "Requirements vary by state but typically include having earned an Au.D. from an accredited program."
+      }
+    }
+  },
+  "mostlySelfEmployed": false,
+  "artOrDesign": false
+}

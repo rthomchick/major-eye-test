@@ -1,0 +1,70 @@
+[
+  {
+    "about": "description b, c and d, howToStart a, and license a and d",
+    "note": "The passages from the Bureau of Labor Statistics page are marked “exactText”: false. They came through a page-reading tool, because the site refused a plain download. The checker got the same words, but through the same kind of tool, so nobody has compared them with the page itself. Compare each one with the page before signing: https://www.bls.gov/ooh/healthcare/audiologists.htm"
+  },
+  {
+    "about": "description",
+    "note": "“Finds” is our plain word for “diagnose”. The source also says “related problems” (fact f1), which is left out to fit 120 characters. “May frustrate” keeps the source’s “may be frustrated because of their hearing or balance problems” (fact f6)."
+  },
+  {
+    "about": "description",
+    "note": "Left out because of the limit of 120 characters: making treatment plans, keeping records and teaching patients and families ways to communicate (facts f2 and f4), patients of all ages (f5), working closely with other health workers (f7), travel between places for some (f8), and weekend and evening work for some (f9)."
+  },
+  {
+    "about": "description",
+    "note": "Also left out, and a hard part of the job: contact with illness. In O*NET’s survey, 43% of the people who answered said that they’re exposed to disease or infections every day (fact f10). There was room for only one hard part. Frustrated patients was chosen because it’s part of the work with patients that the line describes. A guide could mention the contact with illness in its own text."
+  },
+  {
+    "about": "howToStart",
+    "note": "The page shows the starting degree just before this line, so the line adds only what comes before it. That degree shows as “Doctoral or professional degree”, which fits the source: people typically need a doctor of audiology degree (fact f12)."
+  },
+  {
+    "about": "howToStart a",
+    "note": "“Four-year” explains what a bachelor’s is. It isn’t a fact from the source, which says only that students need a bachelor’s degree to enter a doctor of audiology program (fact f13). The check script warns about the number word. Other job and guide text already explains the term this way. The checker passed the line, but said that “bachelor’s (four-year) degree”, the wording approved for nursing, reads less like a claim about how long it takes."
+  },
+  {
+    "about": "howToStart",
+    "note": "The length of the doctor of audiology degree is left out, because figures can’t be typed and there wasn’t room to say where to check. The Bureau of Labor Statistics says that it typically takes 4 years (fact f14, https://www.bls.gov/ooh/healthcare/audiologists.htm). The American Speech-Language-Hearing Association says generally 3–4 years of full-time study (fact f15, https://www.asha.org/students/planning-your-education-in-csd/). Either way, it comes on top of the bachelor’s degree."
+  },
+  {
+    "about": "howToStart b and c",
+    "note": "This replaces “Getting into graduate school is highly competitive”. The American Speech-Language-Hearing Association’s page says that (fact f17), but its newer survey doesn’t clearly back it for audiology. Programs approved 2,388 of 4,671 applications for 2024–2025, or 51.1% (fact f28). They filled 78.6% of their first-year places, and 86.5% the year before (fact f29). The survey counts applications, not people, so it doesn’t show that getting in is easy either. The line says neither."
+  },
+  {
+    "about": "howToStart b and c",
+    "note": "Each graduate program decides whether the bachelor’s has to be in communication sciences and disorders, and whether other students need extra courses (fact f16). In the survey, 54.4% of the programs that answered, or 37 of 68, had required courses for students with another major (fact f30). The line says to ask because there wasn’t room to name the major, or to say that some programs let students take the courses after they start. A guide that uses this job could say so in its own line."
+  },
+  {
+    "about": "howToStart c",
+    "note": "The source record dates the survey 2025, which fits its name, “2025 CSD Education Survey”. The checker found that the report’s own suggested citation gives 2026 as the year it was published. This doesn’t change the line. If the record should show the publication year, the researcher can correct it."
+  },
+  {
+    "about": "license a, b and c",
+    "note": "“Required” is now “Usually required”. The Bureau of Labor Statistics says that audiologists must be licensed in all states (fact f19), but the license laws in New York and Pennsylvania leave out some government employees (facts f26 and f27). New York’s covers federal, state and local employees. Pennsylvania’s covers only state and federal ones. “Some license laws” rests on those two. Nobody counted how many states do this."
+  },
+  {
+    "about": "license b and c",
+    "note": "The line used to say that a license isn’t required for some government jobs. The checker found that the sources prove less. They show only that the license laws in New York and Pennsylvania don’t cover some government employees (facts f26 and f27), so the line now says that. An employer can still ask for a license. The checker found that the federal hiring standard for audiologists calls for one (https://www.opm.gov/policy-data-oversight/classification-qualifications/general-schedule-qualification-standards/0600/speech-pathology-and-audiology-series-0665/), and so does the Department of Veterans Affairs, with narrow exceptions (https://department.va.gov/employees/wp-content/uploads/sites/63/2025/09/0665-Audiologist.pdf). The line doesn’t say so, because there wasn’t room and those pages aren’t in the saved evidence."
+  },
+  {
+    "about": "license b and c",
+    "note": "The same two laws also leave out some school employees, and New York’s leaves out college employees. The line doesn’t mention schools, because the American Speech-Language-Hearing Association’s pages for both states still list a state license for school audiologists. Another state rule could require it."
+  },
+  {
+    "about": "license c",
+    "note": "The Pennsylvania law was read in the Department of State’s copy, last amended July 2, 2014. The legislature’s own site couldn’t be read. The checker found that FindLaw’s copy, marked current as of January 1, 2026, still names these employees, but saw only part of it through a page-reading tool. Check for a later change before signing. Neither state’s site is on the official source list, but both pages are the states’ own copies of their laws."
+  },
+  {
+    "about": "license",
+    "note": "Left out to make room for the government exception, because of the limit of 90 characters: state rules typically include a doctor of audiology degree from an accredited program (fact f20). The page shows the starting degree separately. The line also doesn’t say where to check. The Bureau of Labor Statistics page says to contact your state’s licensing board for audiologists (fact f21)."
+  },
+  {
+    "about": "license",
+    "note": "The line doesn’t mention an exam, because the Bureau of Labor Statistics page doesn’t. Only the California and New Jersey pages list a national exam (facts f22 and f23). State rules on hearing aids differ too: California requires a second license to provide them, and New Jersey doesn’t. There wasn’t room for that."
+  },
+  {
+    "about": "license",
+    "note": "The American Speech-Language-Hearing Association’s certification is voluntary and separate from the state license (fact f24), so the line leaves it out. Some employers may require or prefer certification, and in some states it can help meet the license rules (fact f25)."
+  }
+]

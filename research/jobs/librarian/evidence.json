@@ -1,0 +1,283 @@
+{
+  "id": "librarian",
+  "date": "2027-01-01",
+  "facts": [
+    {
+      "id": "f1",
+      "question": "description",
+      "field": "description",
+      "fact": "Librarians help people find information and do research, for personal and work reasons.",
+      "source": "bls-librarians",
+      "passage": "Librarians and library media specialists help people find information and conduct research for personal and professional use.",
+      "exactText": false,
+      "covers": "Librarians and library media specialists, whole U.S. Page last changed August 27, 2026."
+    },
+    {
+      "id": "f2",
+      "question": "description",
+      "field": "description",
+      "fact": "Typical work includes organizing materials so they’re easy to find, helping people do research, choosing new books, videos and other materials, planning programs, teaching classes about information resources, supervising staff and volunteers, and preparing budgets.",
+      "source": "bls-librarians",
+      "passage": "Librarians and library media specialists typically do the following: / Create and use databases of library materials / Organize library materials so they are easy to find / Help library patrons to conduct research to evaluate search results and reference materials / Research new books and materials by reading book reviews, publishers’ announcements, and catalogs / Maintain existing collections and choose new books, videos, and other materials for purchase / Plan programs for different audiences, such as story time for children / Teach classes about information resources / Research computers and other equipment for purchase, as needed / Train and supervise library technicians, assistants, other support staff, and volunteers / Prepare library budgets",
+      "exactText": false,
+      "covers": "Librarians and library media specialists, whole U.S. Page last changed August 27, 2026. It says “typically”. The slashes separate items in the page’s list."
+    },
+    {
+      "id": "f3",
+      "question": "description",
+      "field": "description",
+      "fact": "The work may change with the kind of library, such as a public, school or medical one.",
+      "source": "bls-librarians",
+      "passage": "Their job duties may change based on the type of setting they work in, such as public, school, or medical libraries.",
+      "exactText": false,
+      "covers": "Librarians and library media specialists, whole U.S. Page last changed August 27, 2026. It says “may”."
+    },
+    {
+      "id": "f4",
+      "question": "description",
+      "field": "description",
+      "fact": "In small libraries, librarians often handle many or all parts of running the library. In large ones, they usually focus on one part.",
+      "source": "bls-librarians",
+      "passage": "In small libraries, these workers are often responsible for many or all aspects of library operations. In large libraries, they usually focus on one aspect of the library, such as user services, technical services, or administrative services.",
+      "exactText": false,
+      "covers": "Librarians and library media specialists, whole U.S. Page last changed August 27, 2026. It says “often” and “usually”."
+    },
+    {
+      "id": "f5",
+      "question": "description",
+      "field": "description",
+      "fact": "School librarians teach students how to use the library, including its technology. They also help teachers plan lessons and find materials.",
+      "source": "bls-librarians",
+      "passage": "They teach students how to use library resources, including technology. They also help teachers develop lesson plans and find materials for classroom instruction.",
+      "exactText": false,
+      "covers": "School librarians only, whole U.S. Page last changed August 27, 2026. “They” means school librarians, from the sentence before it on the page."
+    },
+    {
+      "id": "f6",
+      "question": "description",
+      "field": "description",
+      "fact": "They search reference materials, online and off, to answer people’s questions.",
+      "source": "onet-librarians",
+      "passage": "Search standard reference materials, including online sources and the Internet, to answer patrons' reference questions.",
+      "exactText": true,
+      "covers": "Librarians and media collections specialists, whole U.S. O*NET record updated 2026. “Patrons” are the people who use the library."
+    },
+    {
+      "id": "f7",
+      "question": "description",
+      "field": "description",
+      "fact": "They sort and catalog books, films and other materials by subject or by a standard library system.",
+      "source": "onet-librarians",
+      "passage": "Code, classify, and catalog books, publications, films, audio-visual aids, and other library materials, based on subject matter or standard library classification systems.",
+      "exactText": true,
+      "covers": "Librarians and media collections specialists, whole U.S. O*NET record updated 2026."
+    },
+    {
+      "id": "f8",
+      "question": "description",
+      "field": "description",
+      "fact": "They plan and teach classes, such as how to find information, use the library and use technology.",
+      "source": "onet-librarians",
+      "passage": "Plan and teach classes on topics such as information literacy, library instruction, and technology use.",
+      "exactText": true,
+      "covers": "Librarians and media collections specialists, whole U.S. O*NET record updated 2026."
+    },
+    {
+      "id": "f9",
+      "question": "description",
+      "field": "description",
+      "fact": "Public and college librarians often work evenings and weekends, and may work holidays.",
+      "source": "bls-librarians",
+      "passage": "Public and academic librarians often work on weekends and evenings and may work holidays.",
+      "exactText": false,
+      "covers": "Public and academic (college) librarians only, whole U.S. Page last changed August 27, 2026. It says “often” for evenings and weekends, and “may” for holidays. It isn’t true of school librarians: see f10."
+    },
+    {
+      "id": "f10",
+      "question": "description",
+      "field": "description",
+      "fact": "School librarians usually have the same work and vacation schedule as teachers, with summers off.",
+      "source": "bls-librarians",
+      "passage": "School librarians and library media specialists usually have the same work and vacation schedules as teachers, including summers off.",
+      "exactText": false,
+      "covers": "School librarians only, whole U.S. Page last changed August 27, 2026. It says “usually”."
+    },
+    {
+      "id": "f11",
+      "question": "description",
+      "field": "description",
+      "fact": "Most librarians work full time, but part-time work is common.",
+      "source": "bls-librarians",
+      "passage": "Most librarians and library media specialists work full time, although part-time work is common.",
+      "exactText": false,
+      "covers": "Librarians and library media specialists, whole U.S. Page last changed August 27, 2026. It says “most”."
+    },
+    {
+      "id": "f12",
+      "question": "description",
+      "field": "description",
+      "fact": "When O*NET asked how often people in this job deal with unpleasant, angry or rude people, “once a month or more but not every week” was the top answer.",
+      "source": "onet-librarians",
+      "passage": "Dealing With Unpleasant, Angry, or Discourteous People / — 44% responded “Once a month or more but not every week.”",
+      "exactText": true,
+      "covers": "Librarians and media collections specialists, whole U.S. O*NET record updated 2026. From O*NET’s survey of people in this job. The slash separates lines on the page.",
+      "figureLeftOut": "44%"
+    },
+    {
+      "id": "f13",
+      "question": "howToStart",
+      "field": "howToStart",
+      "fact": "Librarians typically need a master’s degree in library science.",
+      "source": "bls-librarians",
+      "passage": "Librarians typically need a master’s degree in library science (MLS).",
+      "exactText": false,
+      "covers": "Librarians and library media specialists, whole U.S. Page last changed August 27, 2026. It says “typically”. This is from the page’s summary, and its Education section says the same. School librarians may differ: see f16 and f17."
+    },
+    {
+      "id": "f14",
+      "question": "howToStart",
+      "field": "howToStart",
+      "fact": "The bachelor’s degree can be in any major. Students need one to start a library science master’s program.",
+      "source": "bls-librarians",
+      "passage": "Students need a bachelor’s degree in any major to enter MLS or similar programs.",
+      "exactText": false,
+      "covers": "People applying to master’s programs in library science, whole U.S. Page last changed August 27, 2026. “MLS” is a master’s degree in library science."
+    },
+    {
+      "id": "f15",
+      "question": "howToStart",
+      "field": "howToStart",
+      "fact": "The master’s program usually takes one to two years.",
+      "source": "bls-librarians",
+      "passage": "MLS programs usually take 1 to 2 years to complete.",
+      "exactText": false,
+      "covers": "Master’s programs in library science, whole U.S. Page last changed August 27, 2026. It says “usually”. This time comes after the bachelor’s degree.",
+      "figureLeftOut": "1 to 2 years"
+    },
+    {
+      "id": "f16",
+      "question": "howToStart",
+      "field": "howToStart",
+      "fact": "School librarians typically need a bachelor’s or master’s degree in a related field, plus a teaching certificate. Requirements vary by state.",
+      "source": "bls-librarians",
+      "passage": "School librarians and library media specialists typically need a bachelor’s or master’s degree in a related field, along with a teaching certificate; requirements vary by state.",
+      "exactText": false,
+      "covers": "School librarians only, whole U.S. Page last changed August 27, 2026. It says “typically”. This is from the page’s summary."
+    },
+    {
+      "id": "f17",
+      "question": "howToStart",
+      "field": "howToStart",
+      "fact": "For public school librarians, most states require a master’s in library science, or a bachelor’s or master’s in education, often with a focus on library media.",
+      "source": "bls-librarians",
+      "passage": "Requirements for public school librarians and library media specialists vary by state. Most states require an MLS or a bachelor’s or master’s degree in education, often with a specialization related to library media.",
+      "exactText": false,
+      "covers": "Public school librarians only, whole U.S. Page last changed August 27, 2026. It says “most states”."
+    },
+    {
+      "id": "f18",
+      "question": "howToStart",
+      "field": "howToStart",
+      "fact": "Some employers want librarians in special libraries, such as law or medical ones, to have an advanced degree in that subject too. A law librarian may need a law degree.",
+      "source": "bls-librarians",
+      "passage": "Special librarians, such as those in a corporate, law, or medical library, usually supplement a master’s degree in library science with knowledge of their specialized field. Some employers require special librarians to have a master’s degree, a professional degree, or a Ph.D. in that subject. For example, a law librarian may be required to have a law degree.",
+      "exactText": false,
+      "covers": "Librarians in special libraries only, whole U.S. Page last changed August 27, 2026. It says “some employers” and “may”."
+    },
+    {
+      "id": "f19",
+      "question": "howToStart",
+      "field": "howToStart",
+      "fact": "When O*NET asked what a new hire needs, nearly everyone said a master’s degree.",
+      "source": "onet-librarians",
+      "passage": "How much education does a new hire need to perform a job in this occupation? Respondents said: / 96% / responded: / Master’s degree required / 4% / responded: / Bachelor’s degree required",
+      "exactText": true,
+      "covers": "New hires in this job, whole U.S., from O*NET’s survey. The slashes separate lines on the page.",
+      "figureLeftOut": "96% master’s, 4% bachelor’s"
+    },
+    {
+      "id": "f20",
+      "question": "license",
+      "field": "license",
+      "fact": "Public school librarians typically need a teacher’s certification.",
+      "source": "bls-librarians",
+      "passage": "Public school librarians and library media specialists typically need a teacher’s certification.",
+      "exactText": false,
+      "covers": "Public school librarians only, whole U.S. Page last changed August 27, 2026. It says “typically”."
+    },
+    {
+      "id": "f21",
+      "question": "license",
+      "field": "license",
+      "fact": "Some states also require certification for librarians in public libraries.",
+      "source": "bls-librarians",
+      "passage": "Some states also require certification for librarians in public libraries.",
+      "exactText": false,
+      "covers": "Public library librarians, whole U.S. Page last changed August 27, 2026. It says “some states”, and doesn’t name or count them."
+    },
+    {
+      "id": "f22",
+      "question": "license",
+      "field": "license",
+      "fact": "Some states make school librarians pass a standardized test.",
+      "source": "bls-librarians",
+      "passage": "Some states require school librarians to pass a standardized test, such as the PRAXIS II Library Media Specialist test.",
+      "exactText": false,
+      "covers": "School librarians only, whole U.S. Page last changed August 27, 2026. It says “some states”."
+    },
+    {
+      "id": "f23",
+      "question": "license",
+      "field": "license",
+      "fact": "O*NET’s license lookup shows no nationwide license for this job.",
+      "source": "onet-librarian-licenses",
+      "passage": "No licenses were found nationwide.",
+      "exactText": true,
+      "covers": "Librarians and media collections specialists, whole U.S. The page has no date. It shows what the lookup found, which isn’t a statement that none exists."
+    },
+    {
+      "id": "f24",
+      "question": "license",
+      "field": "license",
+      "fact": "In California, nobody can work as a teacher librarian in an elementary or secondary school without a credential that allows it.",
+      "source": "california-teacher-librarian-authorizations",
+      "passage": "Education Code §44868 states that no person may provide services as a teacher librarian in any elementary or secondary school unless he/she holds a valid credential of proper grade authorizing teacher librarian services:",
+      "exactText": true,
+      "covers": "California, school librarians only. The page has no date. The sentence introduces a list of the credentials that count."
+    },
+    {
+      "id": "f25",
+      "question": "license",
+      "field": "license",
+      "fact": "In Kentucky, public library directors have to hold or earn a state certificate. So do other full-time staff who provide library services.",
+      "source": "kentucky-public-librarian-certification-rule",
+      "passage": "Section 2. / Required Certification by Public Library Position. / (1) / A full-time or part-time library director serving a population of more than 15,000 shall hold or obtain a Professional I or II certificate. / (2) / A full-time or part-time library director serving a population of 15,000 or less shall hold or obtain at least the Professional III or IV certificate. / (3) / A full-time or part-time assistant director, branch head, department head, manager, supervisor, or bookmobile librarian, as determined by the library director or designee, shall hold or obtain at least the Paraprofessional I certificate. / (4) / Any other full-time position providing library services, as determined by the library director or designee using the Approved Guidelines for Determination of Paraprofessional Level of Certification, shall hold or obtain the Paraprofessional II or Paraprofessional III certificate.",
+      "exactText": true,
+      "covers": "Kentucky, public libraries only. In effect since January 5, 2021. The library director decides which other positions count. Part-time assistant directors, branch heads, managers and similar staff need one too. “Hold or obtain” means a person can be hired first: the rule also has a temporary certificate. The slashes separate lines on the page.",
+      "figureLeftOut": "Director rules split at a population of 15,000"
+    },
+    {
+      "id": "f26",
+      "question": "license",
+      "field": "license",
+      "fact": "In Pennsylvania, public libraries that get state aid must have staff certified at the levels the state sets.",
+      "source": "pennsylvania-librarian-certification",
+      "passage": "Local libraries, library systems, and district library centers that receive state aid must have staff certified at levels specified by the Commonwealth of Pennsylvania.",
+      "exactText": true,
+      "covers": "Pennsylvania, public libraries that receive state aid only. The page has no date. The top level, professional librarian, needs a bachelor’s degree and a master’s in library science."
+    }
+  ],
+  "gaps": [],
+  "flags": [
+    "This job has no plan, so “question” holds the field’s name.",
+    "License: don’t write “Usually not needed” for the whole job. BLS says public school librarians typically need a teacher’s certification (f20), and some states also certify public librarians (f21). Rules do vary by state (f16, f21).",
+    "Don’t use O*NET’s state-by-state lookup as proof that a state has no license. I opened all 50 states, D.C. and five territories on January 1, 2027, and it’s incomplete: it finds none in Kentucky or Pennsylvania, but both certify public librarians (f25, f26). For West Virginia it lists only engineer licenses. That’s why only its nationwide page is used, in f23.",
+    "BLS doesn’t say whether college, law, medical or company librarians need a license. Say nothing about them, or nothing beyond f23.",
+    "The BLS page opened this time, in the page-reading tool, though the planner couldn’t open it. bls.gov refused a plain download (error 403). The tool gives long sentences in pieces, and they’re joined here. None was seen in the page’s own text, so every BLS passage is marked “exactText”: false. Each came back with the same words in at least two readings, except the two school librarian sentences in f5, which were read word for word once. A person should compare them with the page. Apostrophes were straight in some readings and are curly here.",
+    "careeronestop.org refused the download (error 403). The page-reading tool got the same error. It’s the official list’s source for licenses by state.",
+    "The Kentucky, Pennsylvania and California pages aren’t on the official source list. They’re each state’s own rules or agency page, so they rank first in the style guide.",
+    "New York also certifies public librarians. Its overview page opened, but the page that says who needs the certificate refused the download (error 403) and the page-reading tool (a certificate error), so New York isn’t used.",
+    "The hard parts are f9, f11 and f12, and the extra schooling in f13 to f15. The BLS page doesn’t mention stress, competition for jobs or budget cuts, as far as the page-reading tool could tell.",
+    "The BLS code also counts people who manage media collections. Everything here is about librarians, or about both together."
+  ]
+}
