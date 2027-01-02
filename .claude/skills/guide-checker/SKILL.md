@@ -39,6 +39,8 @@ Go through all the student-facing text in order. Don't sample. For each fact:
 
 Use the web only to open sources and to see whether a better or newer one exists. Don't add a new source yourself. Mark a source problem and say what you found.
 
+Downloads say honestly what they are. Never set a browser's name or any other header to get past a refusal. If a site refuses, use the page-reading tool, and say so in `why`.
+
 If a page won't open, try once more later. If it still won't, mark it `couldnt-check` and carry on. Don't mark it `supported` because the saved passage looks right.
 
 ## 3. Check the rest
