@@ -100,7 +100,7 @@
           "paragraph": "**Browse majors** lists all {majors} majors by field, with a search box. If you’ve taken the test, **Recent picks** at the top shows the majors you picked most in your recent tests."
         },
         {
-          "paragraph": "Every guide is researched, fact-checked and sourced. It covers what the major is like, who it fits, the careers it leads to and how to get ready. If a guide isn’t finished, it’s marked “Under construction”."
+          "paragraph": "Every guide is researched, fact-checked and sourced. Claude, an AI tool, researches and drafts each guide and checks it against its sources, and a person reviews it before you see it. It covers what the major is like, who it fits, the careers it leads to and how to get ready. If a guide isn’t finished, it’s marked “Under construction”."
         }
       ],
       "order": 5,
