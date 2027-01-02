@@ -1,0 +1,46 @@
+[
+  {
+    "about": "passages to compare",
+    "note": "The researcher couldn’t see the BLS passages in the page’s own text, because bls.gov blocked a direct download. Before signing, compare description a, b and c, and howToStart a and b, with https://www.bls.gov/ooh/legal/paralegals-and-legal-assistants.htm. License a, b and d were seen in the page’s own text."
+  },
+  {
+    "about": "passages to compare",
+    "note": "License c, the California law, comes from california.public.law, a private site that republishes state law, because the state’s own site blocked the researcher. The researcher found the same words in the state’s 2006 bill that last changed this section: https://leginfo.ca.gov/pub/05-06/bill/asm/ab_2301-2350/ab_2303_bill_20060928_chaptered.html"
+  },
+  {
+    "about": "license",
+    "note": "No source says in one sentence that this job needs no license. “Usually” rests on O*NET’s license lookup. It shows no nationwide license (fact f20). The researcher opened the page for every state and D.C. on January 1, 2027, and 49 of the 51 showed none (fact f21). The passages shown cover only the nationwide page and California, as an example. To repeat the count, use the state menu at https://www.onetonline.org/link/locallicenses/23-2011.00"
+  },
+  {
+    "about": "license",
+    "note": "“California limits who can be a paralegal” is short for a state law (fact f22). A paralegal there needs at least one thing on a list: a certificate from a program approved by the American Bar Association; a certificate or degree from an accredited or state-approved college with at least 24 semester units of law-related courses; or a bachelor’s or higher degree in any subject, at least 1 year of law-related work under a qualified lawyer, and that lawyer’s written statement. A fourth way needed experience finished by December 31, 2003. It’s a rule about qualifications, not a license. The text has no room to say where to check it. The link is in license c."
+  },
+  {
+    "about": "license",
+    "note": "North Carolina is the second source for “Rules vary by state”, because its state bar certifies paralegals but doesn’t require it (fact f24). Left out for space: in Arizona, people who prepare legal documents without a lawyer supervising them must be certified (fact f25). That isn’t a rule for paralegals who work for a lawyer."
+  },
+  {
+    "about": "license",
+    "note": "Left out: certification isn’t required, but some employers prefer or require a paralegal certification program (fact f18), and getting certified typically means passing an exam (fact f19). Certification isn’t a license, and it’s easy to mix up with the paralegal certificate in howToStart. A guide’s line about this job is a better place to explain it. Also left out: in California, paralegals can’t give legal advice or represent a client in court (fact f23)."
+  },
+  {
+    "about": "howToStart",
+    "note": "This line follows the typical starting degree, which comes from data. This job’s figures aren’t in yet. BLS says an associate degree or a certificate in paralegal studies is typical (fact f12), so “too” works only if the figures show “Associate degree”. Look at this line again if they show something else."
+  },
+  {
+    "about": "howToStart",
+    "note": "“Want” stands for “prefer or require” (fact f14), to fit the 90-character limit. In O*NET’s survey about new hires, 37% said a bachelor’s degree is required, 20% an associate degree and 19% a high school diploma (fact f17). That makes the bachelor’s the most common answer there, while BLS calls an associate degree or certificate typical. The text follows BLS and adds the bachelor’s."
+  },
+  {
+    "about": "howToStart",
+    "note": "Left out for space: employers sometimes hire people with no legal experience or schooling and train them (fact f16), and some may take a high school diploma with experience (fact f13). Many people with a bachelor’s degree for this job majored in a subject such as social science or business, and also earned a paralegal certificate (fact f15). BLS doesn’t name philosophy, so a guide needs its own source for that."
+  },
+  {
+    "about": "description",
+    "note": "“It can be stressful” keeps BLS’s “may” (fact f8). “Legal papers” means documents such as confirmation letters and contracts (fact f2). BLS says paralegals “typically” do these tasks, and the work may depend on the kind of law (fact f5), so one paralegal may not do all of them."
+  },
+  {
+    "about": "description",
+    "note": "Hard parts left out for space: in O*NET’s survey, 80% said they sit continually or almost continually, and 79% said being exact is extremely important (fact f10). Also, 37% said their typical week is more than 40 hours (fact f11). Most work full time (fact f9). A guide’s line about this job could mention the sitting or the exactness."
+  }
+]

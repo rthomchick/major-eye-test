@@ -1,0 +1,237 @@
+{
+  "id": "management-analyst",
+  "date": "2027-01-01",
+  "facts": [
+    {
+      "id": "f1",
+      "question": "description",
+      "field": "description",
+      "fact": "Management analysts suggest ways for an organization to run more efficiently.",
+      "source": "bls-management-analysts",
+      "passage": "Management analysts recommend ways to improve an organization’s efficiency.",
+      "exactText": false,
+      "covers": "Management analysts, whole U.S. Page last changed August 27, 2026."
+    },
+    {
+      "id": "f2",
+      "question": "description",
+      "field": "description",
+      "fact": "Typical work includes gathering information about a problem, interviewing staff and watching how they work, studying financial and other data, working out solutions, presenting recommendations to managers, and checking that changes work.",
+      "source": "bls-management-analysts",
+      "passage": "Management analysts typically do the following: / Gather and organize information about the problems to be solved or the procedures to be improved / Interview personnel and conduct onsite observations to determine the methods, equipment, and personnel that will be needed / Analyze financial and other data, including revenue, expenditure, and employment reports / Develop solutions or alternative practices / Recommend new systems, procedures, or organizational changes / Make recommendations to management through presentations or written reports / Confer with managers to ensure changes are working",
+      "exactText": false,
+      "covers": "Management analysts, whole U.S. Page last changed August 27, 2026. The slashes separate items in the page’s list."
+    },
+    {
+      "id": "f3",
+      "question": "description",
+      "field": "description",
+      "fact": "They interview staff and watch them work to learn what each unit does and how.",
+      "source": "onet-management-analysts",
+      "passage": "Interview personnel and conduct on-site observation to ascertain unit functions, work performed, and methods, equipment, and personnel used.",
+      "exactText": true,
+      "covers": "Management analysts, whole U.S. O*NET record updated 2026."
+    },
+    {
+      "id": "f4",
+      "question": "description",
+      "field": "description",
+      "fact": "They study the information they gathered and work out solutions or other ways to do things.",
+      "source": "onet-management-analysts",
+      "passage": "Analyze data gathered and develop solutions or alternative methods of proceeding.",
+      "exactText": true,
+      "covers": "Management analysts, whole U.S. O*NET record updated 2026."
+    },
+    {
+      "id": "f5",
+      "question": "description",
+      "field": "description",
+      "fact": "They write up what they found and prepare recommendations for new systems, procedures or changes to the organization.",
+      "source": "onet-management-analysts",
+      "passage": "Document findings of study and prepare recommendations for implementation of new systems, procedures, or organizational changes.",
+      "exactText": true,
+      "covers": "Management analysts, whole U.S. O*NET record updated 2026."
+    },
+    {
+      "id": "f6",
+      "question": "description",
+      "field": "description",
+      "fact": "They talk with the staff involved to make sure new systems or procedures work.",
+      "source": "onet-management-analysts",
+      "passage": "Confer with personnel concerned to ensure successful functioning of newly implemented systems or procedures.",
+      "exactText": true,
+      "covers": "Management analysts, whole U.S. O*NET record updated 2026."
+    },
+    {
+      "id": "f7",
+      "question": "description",
+      "field": "description",
+      "fact": "Some work for the organization they study. Many are consultants working on contracts.",
+      "source": "bls-management-analysts",
+      "passage": "Although some management analysts work for the organization that they analyze, many work as consultants on a contractual basis.",
+      "exactText": false,
+      "covers": "Management analysts, whole U.S. Page last changed August 27, 2026. The main text says “many”, but a photo caption on the same page says “most”. Use “many”."
+    },
+    {
+      "id": "f8",
+      "question": "description",
+      "field": "description",
+      "fact": "They usually split their time between their own offices and the client’s site.",
+      "source": "bls-management-analysts",
+      "passage": "Management analysts usually divide their time between their offices and the client’s site.",
+      "exactText": false,
+      "covers": "Management analysts, whole U.S. Page last changed August 27, 2026. It says “usually”."
+    },
+    {
+      "id": "f9",
+      "question": "description",
+      "field": "description",
+      "fact": "They travel often, because they have to spend a lot of time with clients.",
+      "source": "bls-management-analysts",
+      "passage": "Because they must spend a significant amount of time with clients, analysts travel frequently.",
+      "exactText": false,
+      "covers": "Management analysts, whole U.S. Page last changed August 27, 2026. The page’s summary is softer: “Management analysts may travel frequently to meet with clients.” Analysts who work for the organization they study may not have clients elsewhere."
+    },
+    {
+      "id": "f10",
+      "question": "description",
+      "field": "description",
+      "fact": "The work may be stressful, especially when a client wants a lot on a tight schedule.",
+      "source": "bls-management-analysts",
+      "passage": "Analysts may experience stress, especially when trying to meet a client’s demands on a tight schedule.",
+      "exactText": false,
+      "covers": "Management analysts, whole U.S. Page last changed August 27, 2026. It says “may”."
+    },
+    {
+      "id": "f11",
+      "question": "description",
+      "field": "description",
+      "fact": "They often work many hours under tight deadlines, and some work longer than a standard full-time week.",
+      "source": "bls-management-analysts",
+      "passage": "Analysts often work many hours under tight deadlines. Some work more than 40 hours per week.",
+      "exactText": false,
+      "covers": "Management analysts, whole U.S. Page last changed August 27, 2026.",
+      "figureLeftOut": "more than 40 hours per week"
+    },
+    {
+      "id": "f12",
+      "question": "howToStart",
+      "field": "howToStart",
+      "fact": "They typically need at least a bachelor’s degree and several years of related work experience.",
+      "source": "bls-management-analysts",
+      "passage": "Management analysts typically need at least a bachelor’s degree and several years of related work experience.",
+      "exactText": false,
+      "covers": "Management analysts, whole U.S. Page last changed August 27, 2026. It says “typically”."
+    },
+    {
+      "id": "f13",
+      "question": "howToStart",
+      "field": "howToStart",
+      "fact": "Many analysts start this job after several years of work experience.",
+      "source": "bls-management-analysts",
+      "passage": "Many analysts enter the occupation with several years of work experience.",
+      "exactText": false,
+      "covers": "Management analysts, whole U.S. Page last changed August 27, 2026. It says “many”, not all."
+    },
+    {
+      "id": "f14",
+      "question": "howToStart",
+      "field": "howToStart",
+      "fact": "Some employers prefer a master’s degree in business, called an MBA.",
+      "source": "bls-management-analysts",
+      "passage": "However, some employers prefer to hire candidates who have a master’s degree in business administration (MBA).",
+      "exactText": false,
+      "covers": "Management analysts, whole U.S. Page last changed August 27, 2026. It says “some employers prefer”, not “require”."
+    },
+    {
+      "id": "f15",
+      "question": "howToStart",
+      "field": "howToStart",
+      "fact": "Many college majors can be good preparation.",
+      "source": "bls-management-analysts",
+      "passage": "Management analysts address a range of topics, and many fields of study provide a suitable educational background.",
+      "exactText": false,
+      "covers": "Management analysts, whole U.S. Page last changed August 27, 2026. The next sentence on the page names examples: “Fields of bachelor’s degree study may include business, social science, and engineering.” Philosophy isn’t among them."
+    },
+    {
+      "id": "f16",
+      "question": "howToStart",
+      "field": "howToStart",
+      "fact": "Organizations that focus on one field typically look for people with experience in it. Tax firms may prefer former accountants, and software companies may want former computer systems analysts.",
+      "source": "bls-management-analysts",
+      "passage": "Organizations that specialize in certain fields typically try to hire candidates who have experience in those areas. For example, tax preparation firms may prefer candidates who have worked as an accountant or auditor, and software companies might seek those with experience as a computer systems analyst.",
+      "exactText": false,
+      "covers": "Management analysts, whole U.S. Page last changed August 27, 2026. Specialized organizations only. The examples say “may” and “might”."
+    },
+    {
+      "id": "f17",
+      "question": "howToStart",
+      "field": "howToStart",
+      "fact": "When O*NET asked what a new hire needs, a bachelor’s degree was the most common answer, followed by a master’s.",
+      "source": "onet-management-analysts",
+      "passage": "How much education does a new hire need to perform a job in this occupation? Respondents said: / 57% / responded: / Bachelor’s degree required / 24% / responded: / Master’s degree required / 10% / responded: / Some college, no degree required",
+      "exactText": true,
+      "covers": "New hires in this job, whole U.S., from O*NET’s survey. The slashes separate lines on the page.",
+      "figureLeftOut": "57% bachelor’s, 24% master’s, 10% some college but no degree"
+    },
+    {
+      "id": "f18",
+      "question": "license",
+      "field": "license",
+      "fact": "Certification isn’t required, but it may help someone stand out when looking for a job.",
+      "source": "bls-management-analysts",
+      "passage": "Management analysts are not required to get certification, but having a credential may give jobseekers a competitive advantage.",
+      "exactText": false,
+      "covers": "Management analysts, whole U.S. Page last changed August 27, 2026. Certification isn’t the same as a state license. The sentence sits under “Licenses, Certifications, and Registrations”, and that section doesn’t mention a license."
+    },
+    {
+      "id": "f19",
+      "question": "license",
+      "field": "license",
+      "fact": "O*NET’s license lookup finds no nationwide license for this job.",
+      "source": "onet-management-analyst-licenses",
+      "passage": "No licenses were found nationwide.",
+      "exactText": true,
+      "covers": "Nationwide licenses for management analysts. The page has no date. It doesn’t cover licenses from single states, which have their own pages in the same lookup."
+    },
+    {
+      "id": "f20",
+      "question": "license",
+      "field": "license",
+      "fact": "O*NET’s license lookup finds no license for this job in California.",
+      "source": "onet-management-analyst-licenses-california",
+      "passage": "No licenses were found in California.",
+      "exactText": true,
+      "covers": "California only, as an example. The page has no date. The same lookup, opened for every state and D.C. on January 1, 2027, gave the same answer for 38 of the 51. The other 13 are described in the next fact.",
+      "figureLeftOut": "38 of 51 (50 states and D.C.)"
+    },
+    {
+      "id": "f21",
+      "question": "license",
+      "field": "license",
+      "fact": "In New Jersey, the one license O*NET’s lookup lists under this job is for key casino employees.",
+      "source": "onet-management-analyst-licenses-new-jersey",
+      "passage": "1 license found in New Jersey / License Title / Agency / State / CASINO KEY EMPLOYEE / New Jersey Division of Gaming Enforcement / New Jersey",
+      "exactText": true,
+      "covers": "New Jersey only, as an example. The page has no date. The slashes separate lines on the page. Colorado, Connecticut, Florida, Indiana, Kansas, Louisiana, Massachusetts, Michigan, Minnesota, New Hampshire, New Mexico and South Dakota also list something, and each one is for gambling or horse racing, going by its title or agency. New Hampshire’s title was unclear, so its own page was opened, and it’s for running games of chance. None is a general license for management analysts.",
+      "figureLeftOut": "13 of 51 (50 states and D.C.)"
+    }
+  ],
+  "gaps": [],
+  "changed": [
+    "f19"
+  ],
+  "flags": [
+    "This job has no plan, so “question” holds the field’s name.",
+    "bls.gov refused a plain download (error 403), so its page was read with the page-reading tool, which gives long sentences in short pieces. They’re joined here. None was seen in the page’s own text, so every BLS passage is marked “exactText”: false. Each was asked for at least twice and matched, except the line that introduces the list in f2 and the extra sentences quoted in “covers”, which were read once. A person should compare them with the page.",
+    "Experience usually comes first (f12, f13), so new graduates may start in another job. Richard approved the job with that noted. Keep it in how to start.",
+    "No source says in one sentence that this job needs no license. BLS’s license section mentions only certification (f18), and O*NET’s lookup shows none nationwide (f19), none in most states (f20), and only gambling or horse racing licenses in the rest (f21). The text can say that a license isn’t usually needed and that rules vary by state, but not that no state ever requires one.",
+    "f20 and f21 save one state page each as examples. The counts come from opening all 51 pages, and a reviewer can repeat that from the state menu on the f19 page. Puerto Rico, Guam, the Virgin Islands, American Samoa and the Northern Mariana Islands also showed none.",
+    "careeronestop.org refused the download and the page-reading tool (error 403 both times). It’s the official list’s source for licenses by state. O*NET’s lookup says its license data comes from the Analyst Resource Center.",
+    "The official list names O*NET for daily tasks, not licenses. It’s used for licenses here because CareerOneStop wouldn’t open.",
+    "opm.gov refused the download (error 403). Its federal job table was read once with the page-reading tool and seemed to leave the license column blank for this work, but a blank cell is weak proof, so it isn’t used.",
+    "Hard parts are f9 to f11, so that the description isn’t only good news.",
+    "The name: O*NET says this job “Includes program analysts and management consultants”, and lists “Management Consultant” among its job titles. Students may know that name better. Richard approved “Management analyst”.",
+    "Fix, January 1, 2027: f19 is in “changed” only because its source record’s title was wrong. It now reads “National Licenses: 13-1111.00 - Management Analysts”, as the page does. The fact and its passage were checked again in the page’s own text and didn’t change, so the license text doesn’t need to change for this."
+  ]
+}

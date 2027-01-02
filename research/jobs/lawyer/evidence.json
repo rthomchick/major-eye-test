@@ -1,0 +1,302 @@
+{
+  "id": "lawyer",
+  "date": "2027-01-01",
+  "facts": [
+    {
+      "id": "f1",
+      "question": "description",
+      "field": "description",
+      "fact": "Lawyers advise people or organizations and represent them in legal matters.",
+      "source": "bls-lawyers",
+      "passage": "Lawyers advise and represent clients on legal proceedings or transactions.",
+      "exactText": false,
+      "covers": "Lawyers, whole U.S. Page last changed August 27, 2026."
+    },
+    {
+      "id": "f2",
+      "question": "description",
+      "field": "description",
+      "fact": "Lawyers look into what laws and court decisions mean, and work out whether they apply to a client’s case.",
+      "source": "bls-lawyers",
+      "passage": "Lawyers, also called attorneys, research the intent of laws and judicial decisions and determine whether they apply to the specific circumstances of their client’s case.",
+      "exactText": false,
+      "covers": "Lawyers, whole U.S. Page last changed August 27, 2026."
+    },
+    {
+      "id": "f3",
+      "question": "description",
+      "field": "description",
+      "fact": "Typical work includes advising clients, talking with clients, colleagues and judges, researching legal issues, explaining laws, presenting facts, and preparing legal documents such as lawsuits, contracts and wills.",
+      "source": "bls-lawyers",
+      "passage": "Lawyers typically do the following: / Advise and represent clients in criminal or civil proceedings and in other legal matters / Communicate with clients, colleagues, judges, and others involved in a case / Conduct research and analysis of legal issues / Interpret laws, rulings, and regulations for individuals and businesses / Present facts and findings relevant to a case on behalf of their clients / Prepare and file legal documents, such as lawsuits, contracts, and wills",
+      "exactText": false,
+      "covers": "Lawyers, whole U.S. Page last changed August 27, 2026. The slashes separate items in the page’s list."
+    },
+    {
+      "id": "f4",
+      "question": "description",
+      "field": "description",
+      "fact": "A lawyer’s title and duties can depend on where they work.",
+      "source": "bls-lawyers",
+      "passage": "Lawyers may have different titles and duties, depending on where they work.",
+      "exactText": false,
+      "covers": "Lawyers, whole U.S. Page last changed August 27, 2026."
+    },
+    {
+      "id": "f5",
+      "question": "description",
+      "field": "description",
+      "fact": "Lawyers may argue for a client in court or in settlements outside court.",
+      "source": "bls-lawyers",
+      "passage": "As advocates, they may present evidence and argue in support of their client for settlements outside of court, such as through plea bargaining or arbitration, or during court appearances, such as in hearings and trials.",
+      "exactText": false,
+      "covers": "Lawyers, whole U.S. Page last changed August 27, 2026. It says “may”, so don’t write that every lawyer goes to court."
+    },
+    {
+      "id": "f6",
+      "question": "description",
+      "field": "description",
+      "fact": "Lawyers represent clients in court cases and other legal matters, write legal documents, or advise clients on legal deals. Some focus on one area of law and some work in many.",
+      "source": "onet-lawyers",
+      "passage": "Represent clients in criminal and civil litigation and other legal proceedings, draw up legal documents, or manage or advise clients on legal transactions. May specialize in a single area or may practice broadly in many areas of law.",
+      "exactText": true,
+      "covers": "Lawyers, whole U.S. O*NET record updated 2026. The page joins the first part with “or”, so one lawyer may not do all of it."
+    },
+    {
+      "id": "f7",
+      "question": "description",
+      "field": "description",
+      "fact": "Tasks include explaining laws to people and businesses, judging how a case is likely to turn out, gathering evidence by interviewing clients and witnesses, writing and checking legal documents, and negotiating settlements.",
+      "source": "onet-lawyers",
+      "passage": "Interpret laws, rulings and regulations for individuals and businesses. / Analyze the probable outcomes of cases, using knowledge of legal precedents. / Gather evidence to formulate defense or to initiate legal actions by such means as interviewing clients and witnesses to ascertain the facts of a case. / Prepare, draft, and review legal documents, such as wills, deeds, patent applications, mortgages, leases, and contracts. / Negotiate settlements of civil disputes.",
+      "exactText": true,
+      "covers": "Lawyers, whole U.S. O*NET record updated 2026. The slashes separate items in the page’s task list, and other items sit between some of them."
+    },
+    {
+      "id": "f8",
+      "question": "description",
+      "field": "description",
+      "fact": "Lawyers work mostly in offices.",
+      "source": "bls-lawyers",
+      "passage": "Lawyers work mostly in office settings.",
+      "exactText": false,
+      "covers": "Lawyers, whole U.S. Page last changed August 27, 2026."
+    },
+    {
+      "id": "f9",
+      "question": "description",
+      "field": "description",
+      "fact": "Lawyers may travel to meet clients, in places such as homes or prisons, and to go to court.",
+      "source": "bls-lawyers",
+      "passage": "They may travel to meet with current or prospective clients at various locations, such as homes or prisons, and to appear in court.",
+      "exactText": false,
+      "covers": "Lawyers, whole U.S. Page last changed August 27, 2026."
+    },
+    {
+      "id": "f10",
+      "question": "description",
+      "field": "description",
+      "fact": "The work may be stressful, such as during trials or when deadlines are close.",
+      "source": "bls-lawyers",
+      "passage": "Lawyers’ work may be stressful, such as during trials or when meeting deadlines.",
+      "exactText": false,
+      "covers": "Lawyers, whole U.S. Page last changed August 27, 2026. It says “may be”."
+    },
+    {
+      "id": "f11",
+      "question": "description",
+      "field": "description",
+      "fact": "Most lawyers work full time, and some work longer than a standard full-time week.",
+      "source": "bls-lawyers",
+      "passage": "Most lawyers work full time, and some work more than 40 hours per week.",
+      "exactText": false,
+      "covers": "Lawyers, whole U.S. Page last changed August 27, 2026. BLS says “some”. O*NET’s survey (the next fact) found a larger share, but it asks a different question.",
+      "figureLeftOut": "more than 40 hours per week"
+    },
+    {
+      "id": "f12",
+      "question": "description",
+      "field": "description",
+      "fact": "In O*NET’s survey, most lawyers said their typical work week is longer than a standard full-time week.",
+      "source": "onet-lawyers",
+      "passage": "Duration of Typical Work Week / — 66% responded “More than 40 hours.”",
+      "exactText": true,
+      "covers": "Lawyers who answered O*NET’s survey, whole U.S. O*NET record updated 2026. The slash separates lines on the page.",
+      "figureLeftOut": "66% responded “More than 40 hours”"
+    },
+    {
+      "id": "f13",
+      "question": "howToStart",
+      "field": "howToStart",
+      "fact": "Becoming a lawyer usually takes college and then law school, studying full time.",
+      "source": "bls-lawyers",
+      "passage": "Becoming a lawyer usually takes 7 years of full-time study after high school: 4 years of undergraduate study followed by 3 years of law school.",
+      "exactText": false,
+      "covers": "Lawyers, whole U.S. Page last changed August 27, 2026. It says “usually”.",
+      "figureLeftOut": "7 years after high school: 4 years of undergraduate study, then 3 years of law school"
+    },
+    {
+      "id": "f14",
+      "question": "howToStart",
+      "field": "howToStart",
+      "fact": "Most law schools don’t require a certain college major.",
+      "source": "bls-lawyers",
+      "passage": "Although most law schools do not require a specific bachelor’s degree for entry, common undergraduate fields of study include law and legal studies, history, and social science.",
+      "exactText": false,
+      "covers": "Lawyers, whole U.S. Page last changed August 27, 2026. It says “most law schools”. The fields it names are common ones, not required ones, and philosophy isn’t among them."
+    },
+    {
+      "id": "f15",
+      "question": "howToStart",
+      "field": "howToStart",
+      "fact": "Most states require a law degree, called a Juris Doctor (J.D.), from an accredited law school.",
+      "source": "bls-lawyers",
+      "passage": "Most states and jurisdictions require lawyers to earn a Juris Doctor (J.D.) degree from an accredited law school.",
+      "exactText": false,
+      "covers": "Lawyers, whole U.S. Page last changed August 27, 2026. It says “most”, not all."
+    },
+    {
+      "id": "f16",
+      "question": "howToStart",
+      "field": "howToStart",
+      "fact": "Law schools may look at an applicant’s score on a national exam.",
+      "source": "bls-lawyers",
+      "passage": "As part of their admissions process, law schools may consider an applicant’s score on the national exam.",
+      "exactText": false,
+      "covers": "Lawyers, whole U.S. Page last changed August 27, 2026. It says “may”. The page doesn’t name the exam in this sentence."
+    },
+    {
+      "id": "f17",
+      "question": "howToStart",
+      "field": "howToStart",
+      "fact": "New lawyers usually start as associates, on teams with more experienced lawyers.",
+      "source": "bls-lawyers",
+      "passage": "Newly hired attorneys usually start as associates and work on teams with more experienced lawyers.",
+      "exactText": false,
+      "covers": "Lawyers, whole U.S. Page last changed August 27, 2026."
+    },
+    {
+      "id": "f18",
+      "question": "howToStart",
+      "field": "howToStart",
+      "fact": "Some kinds of law ask for more. Patent lawyers typically need a science or engineering background or certain credits, and another exam.",
+      "source": "bls-lawyers",
+      "passage": "For example, patent lawyers typically need a degree, specific credits, or a background in science or engineering and must pass an exam administered by the U.S. Patent and Trademark Office (commonly known as the patent bar exam).",
+      "exactText": false,
+      "covers": "Patent lawyers only, whole U.S. Page last changed August 27, 2026. This sentence was read only once."
+    },
+    {
+      "id": "f19",
+      "question": "howToStart",
+      "field": "howToStart",
+      "fact": "Some states list law office study, which is learning law in a working lawyer’s office, among the ways to qualify for the bar exam. Those states are California, Maine, New York, Vermont, Virginia, Washington and West Virginia.",
+      "source": "ncbe-domestic-legal-education",
+      "passage": "If eligibility to take the bar exam is not limited to JD or LLB graduates of ABA-approved law schools, what other means of domestic legal study are permitted for bar exam applicants? / California / No / Non-ABA-approved in-state law school, non-ABA-approved out-of-state / law school, law office study, correspondence law school, online law school",
+      "exactText": true,
+      "covers": "California’s row is copied as the example. The rows for Maine, New York, Vermont, Virginia, Washington and West Virginia also say “law office study”. The notes add conditions: Maine also wants two-thirds of law school first, and West Virginia’s is only for some law graduates. So it doesn’t always replace law school. Page last changed December 2, 2026. The slashes separate lines on the page.",
+      "figureLeftOut": "7 of the 56 places in the chart"
+    },
+    {
+      "id": "f20",
+      "question": "license",
+      "field": "license",
+      "fact": "Lawyers typically need a law degree and a state license. Getting the license usually means passing a bar exam.",
+      "source": "bls-lawyers",
+      "passage": "Lawyers typically need a law degree and a state license, which usually requires passing a bar examination.",
+      "exactText": false,
+      "covers": "Lawyers, whole U.S. Page last changed August 27, 2026. It says “typically” and “usually”."
+    },
+    {
+      "id": "f21",
+      "question": "license",
+      "field": "license",
+      "fact": "Most states require three things: graduating from an accredited law school, passing the written bar exam, and being found to have good character.",
+      "source": "bls-lawyers",
+      "passage": "Most states require that applicants graduate from an accredited law school, pass the written bar exam, and be found by an admitting board to have the character to represent and advise others.",
+      "exactText": false,
+      "covers": "Lawyers, whole U.S. Page last changed August 27, 2026. It says “most states”, not all."
+    },
+    {
+      "id": "f22",
+      "question": "license",
+      "field": "license",
+      "fact": "The rules vary by state, and federal courts have their own.",
+      "source": "bls-lawyers",
+      "passage": "Rules for federal courts differ, and requirements vary by state and jurisdiction.",
+      "exactText": false,
+      "covers": "Lawyers, whole U.S. Page last changed August 27, 2026."
+    },
+    {
+      "id": "f23",
+      "question": "license",
+      "field": "license",
+      "fact": "Each state’s highest court sets its rules for becoming a lawyer there.",
+      "source": "bls-lawyers",
+      "passage": "Each state’s highest court establishes its rules for bar admission.",
+      "exactText": false,
+      "covers": "Lawyers, whole U.S. Page last changed August 27, 2026. Chart 1 of the bar examiners’ guide (reports.ncbex.org/charts/chart-1/) shows that in some states the legislature also sets rules."
+    },
+    {
+      "id": "f24",
+      "question": "license",
+      "field": "license",
+      "fact": "A lawyer who wants to work in more than one state usually has to meet each state’s license rules.",
+      "source": "bls-lawyers",
+      "passage": "Lawyers who want to practice in more than one state usually must meet licensing requirements for each state in which they wish to work.",
+      "exactText": false,
+      "covers": "Lawyers, whole U.S. Page last changed August 27, 2026. It says “usually”. The page also says that most states have agreements that make a second license simpler."
+    },
+    {
+      "id": "f25",
+      "question": "license",
+      "field": "license",
+      "fact": "A background check is part of getting a law license everywhere in the U.S.",
+      "source": "ncbe-character-and-fitness",
+      "passage": "Background investigations are a part of the admission process for all jurisdictions.",
+      "exactText": true,
+      "covers": "People applying to become lawyers, all U.S. states and other places that license lawyers. The page has no date."
+    },
+    {
+      "id": "f26",
+      "question": "license",
+      "field": "license",
+      "fact": "A past felony, cheating in school or a history of substance abuse may keep someone from getting a law license.",
+      "source": "bls-lawyers",
+      "passage": "Prior felony convictions, academic misconduct, and a history of substance abuse are examples of factors that may disqualify an applicant from being admitted to the bar.",
+      "exactText": false,
+      "covers": "Lawyers, whole U.S. Page last changed August 27, 2026. It says “may”."
+    },
+    {
+      "id": "f27",
+      "question": "license",
+      "field": "license",
+      "fact": "States may require lawyers to keep taking classes to keep their license.",
+      "source": "bls-lawyers",
+      "passage": "States may require lawyers to participate in continuing legal education to maintain licensure.",
+      "exactText": false,
+      "covers": "Lawyers, whole U.S. Page last changed August 27, 2026. It says “may”."
+    },
+    {
+      "id": "f28",
+      "question": "license",
+      "field": "license",
+      "fact": "Wisconsin is an exception to the bar exam. Graduates of its two law schools can be licensed when their school certifies their skills and the state board certifies their character.",
+      "source": "wisconsin-bar-admission",
+      "passage": "Under diploma privilege, graduates of the University of Wisconsin Law School and Marquette University Law School are admitted to the practice of law by complying with the terms of SCR 40.03 —their school certifies their legal competence and the Board of Bar Examiners certifies their character and fitness for the practice of law.",
+      "exactText": true,
+      "covers": "Graduates of those two law schools, Wisconsin only. The page has no date. It doesn’t use the words “without a bar exam” in this passage, but it lists this as a separate way in from the exam."
+    }
+  ],
+  "gaps": [],
+  "flags": [
+    "This job has no plan, so “question” holds the field’s name.",
+    "bls.gov refused a plain download (error 403), so its page was read with the page-reading tool, which gives long sentences in short pieces. They’re joined here. None was seen in the page’s own text, so every BLS passage is marked “exactText”: false. All but f18 were asked for at least twice and matched. A person should compare them with the page.",
+    "Don’t write that every lawyer needs the bar exam or a law degree. BLS says “typically”, “usually” and “most states” (f15, f20, f21), and f19 and f28 show real exceptions.",
+    "Don’t write that every lawyer goes to court. BLS and O*NET both say “may” or “or” (f5, f6).",
+    "The time it takes to become a lawyer (f13) is a number the guide can’t show. It matters to students, so “law school after college” should stay in the text.",
+    "Hard parts are f9 to f13 and f26, so that the description isn’t only good news.",
+    "The National Conference of Bar Examiners isn’t on the official source list. Its records are marked “association”. It makes the bar exam used in many states, and it says its guide is made with the American Bar Association. The Wisconsin Court System isn’t on the list either, and is that state’s own court.",
+    "americanbar.org refused the download and the page-reading tool, and careeronestop.org refused the page-reading tool (error 403 each time), so neither was used. CareerOneStop is the official list’s source for licenses by state. BLS and the bar examiners cover the rule without it.",
+    "BLS’s common college majors for lawyers (f14) don’t include philosophy. That line is about all lawyers, so the philosophy guide needs its own source for anything it says about philosophy majors and law school."
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "blsCode": "23-1011",
+  "name": "Lawyer",
+  "description": {
+    "text": "Advises clients, researches laws and writes legal papers.[a] May go to court.[b] Often works long weeks.[c] It can be stressful.[d]",
+    "proof": {
+      "a": {
+        "source": "bls-lawyers",
+        "passage": "Lawyers typically do the following: / Advise and represent clients in criminal or civil proceedings and in other legal matters / Communicate with clients, colleagues, judges, and others involved in a case / Conduct research and analysis of legal issues / Interpret laws, rulings, and regulations for individuals and businesses / Present facts and findings relevant to a case on behalf of their clients / Prepare and file legal documents, such as lawsuits, contracts, and wills"
+      },
+      "b": {
+        "source": "bls-lawyers",
+        "passage": "As advocates, they may present evidence and argue in support of their client for settlements outside of court, such as through plea bargaining or arbitration, or during court appearances, such as in hearings and trials."
+      },
+      "c": {
+        "source": "onet-lawyers",
+        "passage": "Duration of Typical Work Week / — 66% responded “More than 40 hours.”"
+      },
+      "d": {
+        "source": "bls-lawyers",
+        "passage": "Lawyers’ work may be stressful, such as during trials or when meeting deadlines."
+      }
+    }
+  },
+  "howToStart": {
+    "text": "Usually takes college, then law school.[a] Most law schools don’t require a specific major.[b]",
+    "proof": {
+      "a": {
+        "source": "bls-lawyers",
+        "passage": "Becoming a lawyer usually takes 7 years of full-time study after high school: 4 years of undergraduate study followed by 3 years of law school."
+      },
+      "b": {
+        "source": "bls-lawyers",
+        "passage": "Although most law schools do not require a specific bachelor’s degree for entry, common undergraduate fields of study include law and legal studies, history, and social science."
+      }
+    }
+  },
+  "license": {
+    "text": "Usually required.[a] It takes a background check[b] and usually a bar exam.[c] Rules vary by state.[d]",
+    "proof": {
+      "a": {
+        "source": "bls-lawyers",
+        "passage": "Lawyers typically need a law degree and a state license, which usually requires passing a bar examination."
+      },
+      "b": {
+        "source": "ncbe-character-and-fitness",
+        "passage": "Background investigations are a part of the admission process for all jurisdictions."
+      },
+      "c": {
+        "source": "bls-lawyers",
+        "passage": "Most states require that applicants graduate from an accredited law school, pass the written bar exam, and be found by an admitting board to have the character to represent and advise others."
+      },
+      "d": {
+        "source": "bls-lawyers",
+        "passage": "Rules for federal courts differ, and requirements vary by state and jurisdiction."
+      }
+    }
+  },
+  "mostlySelfEmployed": false,
+  "artOrDesign": false
+}

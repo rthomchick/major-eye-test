@@ -45,5 +45,20 @@
     "downloaded": "2027-01-01",
     "license": "Unsplash License",
     "approved": "2026-12-20"
+  },
+  {
+    "id": "w1FwDvIreZU",
+    "subject": "major-philosophy",
+    "page": "https://unsplash.com/photos/people-sitting-on-chair-w1FwDvIreZU",
+    "photographer": {
+      "name": "Sam Balye",
+      "profile": "https://unsplash.com/@sambalye"
+    },
+    "cropCenter": {
+      "x": 50,
+      "y": 50
+    },
+    "downloaded": "2027-01-01",
+    "license": "Unsplash License"
   }
 ]

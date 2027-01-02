@@ -1,0 +1,34 @@
+[
+  {
+    "about": "howToStart",
+    "note": "The length is left out, because figures can’t be typed. BLS says it usually takes 7 years of full-time study after high school: 4 years of undergraduate study, then 3 years of law school (fact f13). There was no room to say where to check it. It’s on the BLS page for lawyers. The guides that use this job should make clear that law school comes after a bachelor’s degree."
+  },
+  {
+    "about": "howToStart",
+    "note": "“Usually” matters here. In some states, studying law in a working lawyer’s office is one way to qualify for the bar exam, and some of those states set extra conditions (fact f19). Left out for space: law schools may look at a score on a national exam (fact f16), new lawyers usually start as associates on a team (fact f17), and patent lawyers typically need a science or engineering background and another exam (fact f18)."
+  },
+  {
+    "about": "howToStart",
+    "note": "BLS names law and legal studies, history and social science as common majors before law school (fact f14). It doesn’t name philosophy. The text says only that most law schools don’t require a specific major, which is true for every major that uses this job."
+  },
+  {
+    "about": "license",
+    "note": "The text says “usually” twice because BLS says “typically” and “usually” (fact f20), and “most states” (fact f21). Wisconsin is an exception to the exam: graduates of its two law schools can be licensed another way (fact f28). The background check has no “usually”, because the bar examiners say it’s part of the process everywhere that licenses lawyers (fact f25)."
+  },
+  {
+    "about": "license",
+    "note": "Left out for space: what can go wrong in the background check. A past felony, cheating in school or a history of substance abuse may keep someone from getting a license (fact f26). This is a hard fact a student may want early, so the guides that use this job are a good place for it. Also left out: working in more than one state usually means meeting each state’s rules (fact f24), and states may require classes to keep a license (fact f27)."
+  },
+  {
+    "about": "license",
+    "note": "“Bar exam” is the test of legal knowledge that BLS says most states require applicants to pass (fact f21). Adding the background check left no room within the 90-character limit to explain the term or to say “pass”. The guides that use this job should explain it."
+  },
+  {
+    "about": "description",
+    "note": "“Often works long weeks” comes from O*NET’s survey, where 66% of lawyers who answered said their typical week is more than 40 hours (fact f12). BLS says only that “some” work more than 40 hours (fact f11). The two ask different things. The text uses O*NET because it gives a share, and “some” would understate it. “Long” here means more than 40 hours. The checker asks the reviewer to decide whether “long” reads fairly."
+  },
+  {
+    "about": "description",
+    "note": "“May go to court” keeps BLS’s “may” (fact f5), because not every lawyer does. “Legal papers” means documents such as lawsuits, contracts and wills (fact f3). “It can be stressful” is about the work, such as during trials or when meeting deadlines (fact f10). Left out for space: travel to meet clients, in places such as homes or prisons (fact f9), and that some lawyers focus on one area of law (fact f6)."
+  }
+]

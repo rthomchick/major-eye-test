@@ -1,0 +1,1328 @@
+{
+  "id": "philosophy",
+  "date": "2027-01-01",
+  "facts": [
+    {
+      "id": "f1",
+      "question": "q1",
+      "field": "tagline",
+      "fact": "Wisconsin’s philosophy students learn to think critically about arguments and to give reasons about controversial topics respectfully.",
+      "source": "wisconsin-philosophy-major",
+      "passage": "Ability to think critically about arguments. / Ability to exchange reasons about controversial matters respectfully and with the aim of uncovering the truth.",
+      "exactText": true,
+      "covers": "One college, University of Wisconsin–Madison, 2026-2027 guide. These are goals for the program."
+    },
+    {
+      "id": "f2",
+      "question": "q1",
+      "field": "tagline",
+      "fact": "Trinity teaches students to tell a philosophical question apart from a scientific, historical or psychological one.",
+      "source": "trinity-philosophy-learning-goals",
+      "passage": "We expect our students to acquire not only a range of epistemological, moral, aesthetic, and socio-political issues from past and contemporary philosophical works, but also the conceptual means for identifying what makes a question a philosophical – as opposed to psychological, scientific, historical or sociological – question by means of close readings of philosophical works, as well as by means of class presentations and continuous writing exercises at different levels of difficulty and complexity.",
+      "exactText": true,
+      "covers": "One college, Trinity College in Connecticut. The page is from November 2019. It’s the closest source found to a comparison with history. It doesn’t compare how much students practice."
+    },
+    {
+      "id": "f3",
+      "question": "q1",
+      "field": "tagline",
+      "fact": "Colorado Boulder says philosophy, unlike most other subjects, deals directly with logic, the use of language and weighing evidence.",
+      "source": "boulder-philosophy-course-map",
+      "passage": "But philosophy, unlike most such areas, deals professionally with logic, the use of language, and the assessment of evidence.",
+      "exactText": true,
+      "covers": "One college’s own description of its major, University of Colorado Boulder. It’s a claim by the department, not a study. “Such areas” are other subjects that teach general thinking skills."
+    },
+    {
+      "id": "f4",
+      "question": "q2",
+      "field": "whatItsLike.overview",
+      "fact": "The main areas of philosophy are logic, ethics, metaphysics (what exists) and the theory of knowledge.",
+      "source": "umass-why-philosophy",
+      "passage": "The range of topics is broad, encompassing issues of values, knowledge, reality, religion, science, language, society, and more. The core fields in philosophy are logic, ethics, metaphysics, and the theory of knowledge.",
+      "exactText": true,
+      "covers": "One college, University of Massachusetts Amherst. The page has no date. The explanation of metaphysics is from the same page: “the study of what there is”."
+    },
+    {
+      "id": "f5",
+      "question": "q2",
+      "field": "whatItsLike.overview",
+      "fact": "Wisconsin’s major requires logic, the history of ancient philosophy and the history of modern philosophy.",
+      "source": "wisconsin-philosophy-major",
+      "passage": "Code / Title / Credits / Required Courses / PHILOS 211 / Elementary Logic / 3-4 / or PHILOS 511 / Symbolic Logic / PHILOS 430 / History of Ancient Philosophy / 3-4 / PHILOS 432 / History of Modern Philosophy / 3-4",
+      "exactText": true,
+      "covers": "One college, University of Wisconsin–Madison, 2026-2027 guide. Students take one of the two logic courses, because the table joins them with “or”. Both history courses are required. The page’s table also asks for more advanced philosophy courses."
+    },
+    {
+      "id": "f6",
+      "question": "q2",
+      "field": "whatItsLike.overview",
+      "fact": "An introductory textbook covers logic, metaphysics, knowledge, values and the history of philosophy.",
+      "source": "openstax-introduction-to-philosophy",
+      "passage": "It is organized thematically, following the principal categories of academic philosophy (logic, metaphysics, epistemology, theories of value, and history of philosophy).",
+      "exactText": true,
+      "covers": "OpenStax’s own textbook for a first- or second-year college course. The page has no date."
+    },
+    {
+      "id": "f7",
+      "question": "q2",
+      "field": "whatItsLike.overview",
+      "fact": "Duke says studying philosophy takes a lot of dialogue, so students practice forming and presenting opinions.",
+      "source": "duke-philosophy-undergraduate",
+      "passage": "The study of philosophy requires a great deal of dialogue so that students practice developing and presenting rational opinions; consequently, the philosophy department keeps class sizes small.",
+      "exactText": true,
+      "covers": "One college, Duke University. The page has no date."
+    },
+    {
+      "id": "f8",
+      "question": "q3",
+      "field": "whatItsLike.firstYearCourses.courses",
+      "fact": "At Ashland, the first year has two composition courses, introductory philosophy or ethics courses, and general requirements.",
+      "source": "ashland-philosophy-four-year-guide",
+      "passage": "Composition I (Core 1) / Composition II (Core 6) / PHIL 104 or 215 (Core 2) / PHIL 117 or 215 (Core 7) / or ETHICS / Institutional Requirement (Core 3)",
+      "exactText": true,
+      "covers": "One college, Ashland University, June 2026 guide. Each part is a cell in the Year 1 table. The row’s first column says “PHIL INTRO or ETHICS”. The guide says it’s “merely a guide”."
+    },
+    {
+      "id": "f9",
+      "question": "q3",
+      "field": "whatItsLike.firstYearCourses.courses",
+      "fact": "At Nevada, Las Vegas, the first year has two philosophy courses, English, math, social science, fine arts, and history or political science.",
+      "source": "unlv-philosophy-four-year-plan",
+      "passage": "First Semester (15 Credits) / Second Semester (16 Credits) / MATH 120 or 124 / PHIL 101 / PHIL 102 / HIST 100/D or PSC 101 / Social Science / Fine Arts / ENG 101 / ENG 102",
+      "exactText": true,
+      "covers": "One college, University of Nevada, Las Vegas, 2026-2027 plan. Each part is a cell in the first- and second-semester columns. The plan gives course numbers, not titles."
+    },
+    {
+      "id": "f10",
+      "question": "q3",
+      "field": "whatItsLike.firstYearCourses.courses",
+      "fact": "Wisconsin’s sample plan puts introductory philosophy in the first fall and logic in the first spring.",
+      "source": "wisconsin-philosophy-major",
+      "passage": "First Year / PHILOS 101 / PHILOS 241 / PHILOS 211 (Quantitative Reasoning B) / Elementary Logic",
+      "exactText": true,
+      "covers": "One college, University of Wisconsin–Madison, 2026-2027 guide. The plan is “only one way” to finish. PHILOS 211 is Elementary Logic in the page’s course table."
+    },
+    {
+      "id": "f11",
+      "question": "q3",
+      "field": "whatItsLike.firstYearCourses.courses",
+      "fact": "At a Colorado community college, the philosophy path to Boulder includes Introduction to Philosophy, Ethics, two English composition courses, a math course and history.",
+      "source": "boulder-philosophy-course-map",
+      "passage": "Introduction to Philosophy (GT-AH3) / English Composition I (GT-CO1) / Ethics (GT-AH3) / English Composition II (GT-CO2) / Math for the Liberal Arts (GT-MA1) or any other GT-MA1 Course / Guaranteed Transfer History Course (GT-HI1)",
+      "exactText": true,
+      "covers": "Colorado community college students transferring to the University of Colorado Boulder. These are the first two of four semesters. The page has no date."
+    },
+    {
+      "id": "f12",
+      "question": "q3",
+      "field": "whatItsLike.firstYearCourses.courses",
+      "fact": "Clark suggests that first-year students try any beginning philosophy course that interests them.",
+      "source": "clark-philosophy-advising",
+      "passage": "Students should explore philosophy by taking any 100-level courses that interests them (and perhaps that takes care of one of their Core requirements at the same time).",
+      "exactText": true,
+      "covers": "One college, Clark University, page last changed May 2026"
+    },
+    {
+      "id": "f13",
+      "question": "q4",
+      "field": "whatItsLike.inCollege.tags",
+      "fact": "Philosophy readings can be short but dense, so they take a while.",
+      "source": "william-and-mary-philosophy-courses",
+      "passage": "Per week, readings are perhaps 8,000-15,000 words in total. But philosophy readings tend to be dense, and so even if there aren’t many pages to read, it can still take a while to read them.",
+      "exactText": true,
+      "covers": "Introductory courses at one college, William & Mary. The page has no date.",
+      "figureLeftOut": "8,000 to 15,000 words a week"
+    },
+    {
+      "id": "f14",
+      "question": "q4",
+      "field": "whatItsLike.inCollege.tags",
+      "fact": "Beginning courses often have short regular writing assignments, plus papers or essay exams.",
+      "source": "william-and-mary-philosophy-courses",
+      "passage": "It varies. It is common to have some regular short writing assignments to facilitate understanding of the readings and/or lectures. Major assignments tend to be in-class essay exams or papers written outside of class (e.g., 800-1,500 words).",
+      "exactText": true,
+      "covers": "Introductory courses at one college, William & Mary. The page has no date. It says “it varies”.",
+      "figureLeftOut": "Papers of 800 to 1,500 words"
+    },
+    {
+      "id": "f15",
+      "question": "q4",
+      "field": "whatItsLike.inCollege.tags",
+      "fact": "Trinity’s philosophy majors write short and long papers in their writing courses.",
+      "source": "trinity-philosophy-learning-goals",
+      "passage": "In these courses, students have to write both short and long papers (up to 25-30 pages).",
+      "exactText": true,
+      "covers": "One college, Trinity College in Connecticut. The page is from November 2019.",
+      "figureLeftOut": "Up to 25 to 30 pages"
+    },
+    {
+      "id": "f16",
+      "question": "q4",
+      "field": "whatItsLike.inCollege.tags",
+      "fact": "Trinity’s philosophy majors also give talks in many courses.",
+      "source": "trinity-philosophy-learning-goals",
+      "passage": "Moreover, in many courses students are not only required to write weekly protocols (in addition to the short and long papers), but they also have to make oral presentations, in which they might summarize and critically discuss a set of readings or present original work.",
+      "exactText": true,
+      "covers": "One college, Trinity College in Connecticut. The page is from November 2019."
+    },
+    {
+      "id": "f17",
+      "question": "q4",
+      "field": "whatItsLike.inCollege.tags",
+      "fact": "At Trinity, every senior major presents an original philosophy paper and answers questions about it.",
+      "source": "trinity-philosophy-learning-goals",
+      "passage": "During the conference each senior major presents an original philosophical paper and responds to questions from faculty and fellow students.",
+      "exactText": true,
+      "covers": "One college, Trinity College in Connecticut. The page is from November 2019. A longer thesis is a choice there. No source shows that most colleges require a thesis."
+    },
+    {
+      "id": "f18",
+      "question": "q4",
+      "field": "whatItsLike.inCollege.tags",
+      "fact": "At Berkeley, a thesis is part of the honors program, and the department says it takes a huge amount of time.",
+      "source": "uc-berkeley-philosophy-faq",
+      "passage": "The honors program is a huge time commitment. / Second, you need to research and write an independent 35-45-page thesis by mid-April.",
+      "exactText": true,
+      "covers": "One college, University of California, Berkeley. Honors students only. The page has no date.",
+      "figureLeftOut": "35 to 45 pages"
+    },
+    {
+      "id": "f19",
+      "question": "q5",
+      "field": "whatItsLike.atWork.tags",
+      "fact": "Lawyers are the largest group among workers with a philosophy or religion degree.",
+      "source": "bls-philosophy-and-religion-degree",
+      "passage": "Occupation: Lawyers / Percent degree holders in this field, this occupation, 2024: 9 / Percent of this occupation with an advanced degree, 2024: 91",
+      "exactText": false,
+      "covers": "Workers whose bachelor’s degree is in philosophy or religion, whole U.S., 2024. The data combines the two and can’t be split. Lawyers are first in the page’s list of top occupations.",
+      "figureLeftOut": "9% of these workers are lawyers"
+    },
+    {
+      "id": "f20",
+      "question": "q5",
+      "field": "whatItsLike.atWork.tags",
+      "fact": "Workers with a philosophy or religion degree are spread across management, teaching, community service, law and business.",
+      "source": "bls-philosophy-and-religion-degree",
+      "passage": "Management: 16% / Educational instruction and library: 13% / Community and social service: 11% / Legal: 10% / Business and financial operations: 8% / All other: 41%",
+      "exactText": false,
+      "covers": "Workers whose bachelor’s degree is in philosophy or religion, whole U.S., 2024. The data combines the two and can’t be split. The reading tool gave this table in its own layout.",
+      "figureLeftOut": "16%, 13%, 11%, 10%, 8% and 41%"
+    },
+    {
+      "id": "f21",
+      "question": "q5",
+      "field": "whatItsLike.atWork.tags",
+      "fact": "Wisconsin says the major builds skills such as weighing arguments, solving problems and explaining complex ideas clearly.",
+      "source": "wisconsin-philosophy-careers",
+      "passage": "Thinking critically about arguments / Evaluating competing solutions to problems / Explaining complex ideas clearly and simply in speech and writing / Understanding conflicting viewpoints",
+      "exactText": true,
+      "covers": "One college’s own list, University of Wisconsin–Madison. The page has no date."
+    },
+    {
+      "id": "f22",
+      "question": "q5",
+      "field": "whatItsLike.atWork.tags",
+      "fact": "One Wisconsin graduate who works in consulting says they use philosophy almost all the time, to solve complex problems and ask the right questions.",
+      "source": "wisconsin-philosophy-careers",
+      "passage": "I can say that I think I use philosophy in my job almost 100% of the time. / To me, philosophy was all about being able to ask the right questions to get at the heart of matters so this is this translates very well.",
+      "exactText": true,
+      "covers": "One graduate, in their own words, chosen by the University of Wisconsin–Madison. The page names them. Don’t use the name."
+    },
+    {
+      "id": "f23",
+      "question": "q5",
+      "field": "whatItsLike.atWork.tags",
+      "fact": "One Wisconsin graduate who manages software projects says it helps to turn something complex into something other people can work with.",
+      "source": "wisconsin-philosophy-careers",
+      "passage": "The ability to simplify, to translate the complex into something manageable for the other people I work with is absolutely critical to being able to do my job.",
+      "exactText": true,
+      "covers": "One graduate, in their own words, chosen by the University of Wisconsin–Madison. The page names them. Don’t use the name."
+    },
+    {
+      "id": "f24",
+      "question": "q5",
+      "field": "whatItsLike.atWork.tags",
+      "fact": "Connecticut lists lawyer, paralegal, consultant, professor and grant writer among sample jobs for philosophy majors.",
+      "source": "uconn-philosophy-careers",
+      "passage": "Sample Job Titles: Attorney, legal analyst, mediator, paralegal / Sample Job Titles: Manager, human resources specialist, consultant, analyst / Sample Job Titles: Professor, lecturer, academic advisor, educational administrator / Sample Job Titles: Program coordinator, grant writer, community outreach specialist",
+      "exactText": true,
+      "covers": "One college, University of Connecticut. These are sample titles, not a count of graduates. The page has no date."
+    },
+    {
+      "id": "f25",
+      "question": "q6",
+      "field": "whatItsLike.sliders",
+      "fact": "Minnesota’s philosophy major requires a logic course.",
+      "source": "minnesota-philosophy-major",
+      "passage": "The Philosophy major does require a logic course and most students will take PHIL 1001, Introduction to Logic, to fulfill that requirement.",
+      "exactText": true,
+      "covers": "One college, University of Minnesota Twin Cities. The page has no date."
+    },
+    {
+      "id": "f26",
+      "question": "q6",
+      "field": "whatItsLike.sliders",
+      "fact": "Trinity’s philosophy majors also have to take logic.",
+      "source": "trinity-philosophy-learning-goals",
+      "passage": "Each student has to fulfill the logic requirement and must take 3 writing-intensive courses: PHIL 281, PHIL 283, and PHIL 288.",
+      "exactText": true,
+      "covers": "One college, Trinity College in Connecticut. The page is from November 2019."
+    },
+    {
+      "id": "f27",
+      "question": "q6",
+      "field": "whatItsLike.sliders",
+      "fact": "At Wisconsin, elementary logic also counts toward the college’s general math and reasoning requirement.",
+      "source": "wisconsin-philosophy-major",
+      "passage": "PHILOS 211 (Quantitative Reasoning B)",
+      "exactText": true,
+      "covers": "One college, University of Wisconsin–Madison, 2026-2027 guide. The plan marks logic this way. The major’s own course list has no math department course that everyone must take."
+    },
+    {
+      "id": "f28",
+      "question": "q6",
+      "field": "whatItsLike.sliders",
+      "fact": "At Nevada, Las Vegas, the philosophy plan has one math course, in the first semester.",
+      "source": "unlv-philosophy-four-year-plan",
+      "passage": "MATH 120 or 124",
+      "exactText": true,
+      "covers": "One college, University of Nevada, Las Vegas, 2026-2027 plan. No other math course appears in the plan’s eight semesters."
+    },
+    {
+      "id": "f29",
+      "question": "q6",
+      "field": "whatItsLike.sliders",
+      "fact": "Berkeley says logic takes steady practice with problem sets, like learning a language or an instrument.",
+      "source": "uc-berkeley-philosophy-faq",
+      "passage": "Learning logic is like learning a language or a musical instrument: a little each day is better than trying to cram all at once.",
+      "exactText": true,
+      "covers": "One college, University of California, Berkeley. Logic is required there. The page has no date."
+    },
+    {
+      "id": "f30",
+      "question": "q6",
+      "field": "whatItsLike.sliders",
+      "fact": "Berkeley says logic can be hard even for students who do well in other philosophy classes.",
+      "source": "uc-berkeley-philosophy-faq",
+      "passage": "Logic can be another challenge for many students, even students who excel in other philosophy courses.",
+      "exactText": true,
+      "covers": "Transfer students at one college, University of California, Berkeley. The page has no date."
+    },
+    {
+      "id": "f31",
+      "question": "q7",
+      "field": "whatItsLike.sliders",
+      "fact": "Trinity says all of its philosophy courses could be described as writing-heavy.",
+      "source": "trinity-philosophy-learning-goals",
+      "passage": "However, since a good philosopher must be able to express even the most abstract ideas with care and precision, all of our courses could be fairly described as writing-intensive, and we ensure that students receive ample feedback on their written work",
+      "exactText": true,
+      "covers": "One college, Trinity College in Connecticut. The page is from November 2019. The passage stops at a bracket in the middle of a longer sentence."
+    },
+    {
+      "id": "f32",
+      "question": "q7",
+      "field": "whatItsLike.sliders",
+      "fact": "Philosophy texts often end up raising more questions than they answer.",
+      "source": "trinity-philosophy-learning-goals",
+      "passage": "Additionally, students must learn the skill of constructively engaging with an author; that is, the student must develop the ability to conceptually access the point of view of the author, to identify and appreciate the philosophical pressures that led to the author’s adopting a certain position even when, as is commonly the case, the final position might raise more questions than it answers.",
+      "exactText": true,
+      "covers": "One college, Trinity College in Connecticut. The page is from November 2019. It says “commonly” and “might”."
+    },
+    {
+      "id": "f33",
+      "question": "q7",
+      "field": "whatItsLike.sliders",
+      "fact": "Berkeley’s logic course has regular problem sets.",
+      "source": "uc-berkeley-philosophy-faq",
+      "passage": "If you have trouble with logic, it is essential to be very, very good about keeping up with problem sets.",
+      "exactText": true,
+      "covers": "One college, University of California, Berkeley. The page has no date. It doesn’t compare logic with other philosophy courses."
+    },
+    {
+      "id": "f34",
+      "question": "q8",
+      "field": "whatItsLike.sliders",
+      "fact": "More than half of workers with a philosophy or religion degree also have a graduate or professional degree. That’s more than for all college graduates.",
+      "source": "bls-philosophy-and-religion-degree",
+      "passage": "Percent with an advanced degree: Philosophy and religion 57 / All fields 39",
+      "exactText": false,
+      "covers": "Workers whose bachelor’s degree is in philosophy or religion, whole U.S., 2024. The data combines the two and can’t be split.",
+      "figureLeftOut": "57%, compared with 39% for all fields"
+    },
+    {
+      "id": "f35",
+      "question": "q8",
+      "field": "whatItsLike.sliders",
+      "fact": "About two-thirds of workers with a philosophy or religion degree are in jobs that need at least a bachelor’s degree.",
+      "source": "bls-philosophy-and-religion-degree",
+      "passage": "Percent employed in occupations requiring at least a bachelor’s degree: Philosophy and religion 66 / All fields 61",
+      "exactText": false,
+      "covers": "Workers whose bachelor’s degree is in philosophy or religion, whole U.S., 2024. The data combines the two and can’t be split. So about a third work in jobs that don’t need one.",
+      "figureLeftOut": "66%, compared with 61% for all fields"
+    },
+    {
+      "id": "f36",
+      "question": "q8",
+      "field": "whatItsLike.sliders",
+      "fact": "Becoming a lawyer usually takes college and then law school.",
+      "source": "bls-lawyers",
+      "passage": "Becoming a lawyer usually takes 7 years of full-time study after high school: 4 years of undergraduate study followed by 3 years of law school.",
+      "exactText": false,
+      "covers": "Lawyers, whole U.S. Page last changed August 27, 2026. It says “usually”.",
+      "figureLeftOut": "7 years after high school"
+    },
+    {
+      "id": "f37",
+      "question": "q8",
+      "field": "whatItsLike.sliders",
+      "fact": "Management analyst is a job that typically starts with a bachelor’s degree, but it usually takes work experience too.",
+      "source": "bls-management-analysts",
+      "passage": "Management analysts typically need at least a bachelor’s degree and several years of related work experience.",
+      "exactText": false,
+      "covers": "Management analysts, whole U.S. Page last changed August 27, 2026. It says “typically”."
+    },
+    {
+      "id": "f38",
+      "question": "q9",
+      "field": "whoItFits.interestScores",
+      "fact": "Lawyers rate highest on Enterprising, then Conventional and Investigative. Artistic and Realistic are low.",
+      "source": "onet-lawyer-interests",
+      "passage": "75 / Enterprising — Work involves managing, negotiating, marketing, or selling, typically in a business setting, or leading or advising people in political and legal situations. / 60 / Conventional — Work involves following procedures and regulations to organize information or data, typically in a business setting. / 56 / Investigative — Work involves studying and researching non-living objects, living organisms, disease or other forms of impairment, or human behavior. / 41 / Social — Work involves helping, teaching, advising, assisting, or providing service to others. / 23 / Artistic — Work involves creating original visual artwork, performances, written works, food, or music for a variety of media, or applying artistic principles to the design of various objects and materials. / 2 / Realistic — Work involves designing, building, or repairing of equipment, materials, or structures, engaging in physical activity, or working outdoors.",
+      "exactText": true,
+      "covers": "From O*NET’s ratings of the job, from 0 to 100, whole U.S., 2026. It rates the job, not the major.",
+      "figureLeftOut": "E 75, C 60, I 56, S 41, A 23, R 2"
+    },
+    {
+      "id": "f39",
+      "question": "q9",
+      "field": "whoItFits.interestScores",
+      "fact": "Management analysts rate highest on Conventional, then Investigative and Enterprising.",
+      "source": "onet-management-analyst-interests",
+      "passage": "84 / Conventional — Work involves following procedures and regulations to organize information or data, typically in a business setting. / 74 / Investigative — Work involves studying and researching non-living objects, living organisms, disease or other forms of impairment, or human behavior. / 64 / Enterprising — Work involves managing, negotiating, marketing, or selling, typically in a business setting, or leading or advising people in political and legal situations. / 30 / 11 / 6",
+      "exactText": true,
+      "covers": "From O*NET’s ratings of the job, from 0 to 100, whole U.S., 2026. It rates the job, not the major.",
+      "figureLeftOut": "C 84, I 74, E 64, S 30, A 11, R 6"
+    },
+    {
+      "id": "f40",
+      "question": "q9",
+      "field": "whoItFits.interestScores",
+      "fact": "Paralegals rate highest on Conventional, then Investigative and Enterprising.",
+      "source": "onet-paralegal-interests",
+      "passage": "71 / Conventional — Work involves following procedures and regulations to organize information or data, typically in a business setting. / 67 / Investigative — Work involves studying and researching non-living objects, living organisms, disease or other forms of impairment, or human behavior. / 49 / Enterprising — Work involves managing, negotiating, marketing, or selling, typically in a business setting, or leading or advising people in political and legal situations. / 35 / 21 / 12",
+      "exactText": true,
+      "covers": "From O*NET’s ratings of the job, from 0 to 100, whole U.S., 2026. It rates the job, not the major.",
+      "figureLeftOut": "C 71, I 67, E 49, S 35, A 21, R 12"
+    },
+    {
+      "id": "f41",
+      "question": "q9",
+      "field": "whoItFits.interestScores",
+      "fact": "Philosophy and religion professors rate highest on Social, then Investigative and Artistic.",
+      "source": "onet-philosophy-professor-interests",
+      "passage": "100 / Social — Work involves helping, teaching, advising, assisting, or providing service to others. / 69 / Investigative — Work involves studying and researching non-living objects, living organisms, disease or other forms of impairment, or human behavior. / 46 / Artistic — Work involves creating original visual artwork, performances, written works, food, or music for a variety of media, or applying artistic principles to the design of various objects and materials. / 41 / 30 / 24",
+      "exactText": true,
+      "covers": "From O*NET’s ratings of the job, from 0 to 100, whole U.S., 2026. It rates the job, not the major.",
+      "figureLeftOut": "S 100, I 69, A 46, C 41, E 30, R 24"
+    },
+    {
+      "id": "f42",
+      "question": "q9",
+      "field": "whoItFits.interestScores",
+      "fact": "Lawyers study laws and build arguments before they present a case.",
+      "source": "onet-lawyers",
+      "passage": "Evaluate findings and develop strategies and arguments in preparation for presentation of cases. / Study Constitution, statutes, decisions, regulations, and ordinances of quasi-judicial bodies to determine ramifications for cases.",
+      "exactText": true,
+      "covers": "Lawyers, whole U.S., O*NET, 2026. Two of the tasks it lists."
+    },
+    {
+      "id": "f43",
+      "question": "q9",
+      "field": "whoItFits.interestScores",
+      "fact": "Management analysts gather information about a problem and work out solutions.",
+      "source": "onet-management-analysts",
+      "passage": "Gather and organize information on problems or procedures. / Analyze data gathered and develop solutions or alternative methods of proceeding.",
+      "exactText": true,
+      "covers": "Management analysts, whole U.S., O*NET, 2026. Two of the tasks it lists."
+    },
+    {
+      "id": "f44",
+      "question": "q9",
+      "field": "whoItFits.interestScores",
+      "fact": "Paralegals gather and study laws, court decisions and legal articles, and keep documents organized.",
+      "source": "onet-paralegals",
+      "passage": "Gather and analyze research data, such as statutes, decisions, and legal articles, codes, and documents. / Prepare affidavits or other documents, such as legal correspondence, and organize and maintain documents in paper or electronic filing system.",
+      "exactText": true,
+      "covers": "Paralegals, whole U.S., O*NET, 2026. Two of the tasks it lists."
+    },
+    {
+      "id": "f45",
+      "question": "q9",
+      "field": "whoItFits.interestScores",
+      "fact": "Philosophy and religion professors lead discussions, grade papers and write articles and books.",
+      "source": "onet-philosophy-and-religion-teachers",
+      "passage": "Initiate, facilitate, and moderate classroom discussions. / Evaluate and grade students’ class work, assignments, and papers. / Write articles and books.",
+      "exactText": true,
+      "covers": "Philosophy and religion professors, whole U.S., O*NET, 2026. Three of the tasks it lists."
+    },
+    {
+      "id": "f46",
+      "question": "q10",
+      "field": "whatItsLike.dayInTheLife",
+      "fact": "One student had a 9 am seminar where the group discussed free will.",
+      "source": "york-philosophy-student-day",
+      "passage": "Today I had a 9am seminar for my Philosophy of Psychology module. The seminar lasted an hour and a half. / We discussed whether we have free will and whether we are responsible for our involuntary actions.",
+      "exactText": true,
+      "covers": "One third-year student at the University of York, England, January 2019. The page names them. Don’t use the name."
+    },
+    {
+      "id": "f47",
+      "question": "q10",
+      "field": "whatItsLike.dayInTheLife",
+      "fact": "That student’s seminars are small groups for discussing ideas.",
+      "source": "york-philosophy-student-day",
+      "passage": "A seminar is like a small lesson, it has around 10-15 people in it and it is there for you to discuss ideas and help you understand the content.",
+      "exactText": true,
+      "covers": "One third-year student at the University of York, England, January 2019. The page names them. Don’t use the name.",
+      "figureLeftOut": "10 to 15 people"
+    },
+    {
+      "id": "f48",
+      "question": "q10",
+      "field": "whatItsLike.dayInTheLife",
+      "fact": "The student has to do the reading before each seminar, and the length changes from week to week.",
+      "source": "york-philosophy-student-day",
+      "passage": "You have to prepare for the seminar by reading the essential reading. The length of this changes from week to week! Sometimes it can be 20 pages or sometimes it can be up to 50 pages.",
+      "exactText": true,
+      "covers": "One third-year student at the University of York, England, January 2019. The page names them. Don’t use the name.",
+      "figureLeftOut": "20 to 50 pages"
+    },
+    {
+      "id": "f49",
+      "question": "q10",
+      "field": "whatItsLike.dayInTheLife",
+      "fact": "After a morning seminar, the student reads and prepares for the next ones until about 4 or 5 pm.",
+      "source": "york-philosophy-student-day",
+      "passage": "On a day where I have a seminar in the morning, I will normally spend the rest of the morning/afternoon working. This gives me a chance to get my reading done for another seminar or prepare for seminars in the upcoming week. / When it hits around 4’oclock or 5o’clock I normally will put my work away and head home, especially since I had a 9am start.",
+      "exactText": true,
+      "covers": "One third-year student at the University of York, England, January 2019. The page names them. Don’t use the name."
+    },
+    {
+      "id": "f50",
+      "question": "q10",
+      "field": "whatItsLike.dayInTheLife",
+      "fact": "The student visits the teacher’s office hours for one-on-one help with hard material.",
+      "source": "york-philosophy-student-day",
+      "passage": "Office hours are held once a week and are 1:1 sessions with your lecturer where you can ask for help and advice!",
+      "exactText": true,
+      "covers": "One third-year student at the University of York, England, January 2019. The page names them. Don’t use the name."
+    },
+    {
+      "id": "f51",
+      "question": "q10",
+      "field": "whatItsLike.dayInTheLife",
+      "fact": "The student has a club practice in the evening, from 6:30 to 8:30 pm.",
+      "source": "york-philosophy-student-day",
+      "passage": "We train twice a week and each session is usually 2 hours long. Today we train from 6:30-8:30pm.",
+      "exactText": true,
+      "covers": "One third-year student at the University of York, England, January 2019. The page names them. Don’t use the name."
+    },
+    {
+      "id": "f52",
+      "question": "q10",
+      "field": "whatItsLike.dayInTheLife",
+      "fact": "Another student’s day starts with a 9 am formal logic lecture, then studying at 11 am.",
+      "source": "manchester-philosophy-student-day",
+      "passage": "9am: Formal Logic lecture starts at the Kilburn Building. / 11am: Head to Milk and Honey for some chai, a little studying and eventually some soup with my friends.",
+      "exactText": true,
+      "covers": "One student at the University of Manchester, England, October 2023. The page names them. Don’t use the name."
+    },
+    {
+      "id": "f53",
+      "question": "q10",
+      "field": "whatItsLike.dayInTheLife",
+      "fact": "That student goes to a part-time tutoring job at 2 pm.",
+      "source": "manchester-philosophy-student-day",
+      "passage": "2pm: Commute to tutor secondary school pupils in English Literature and Language.",
+      "exactText": true,
+      "covers": "One student at the University of Manchester, England, October 2023. The page names them. Don’t use the name. It shows a student who works."
+    },
+    {
+      "id": "f54",
+      "question": "q10",
+      "field": "whatItsLike.dayInTheLife",
+      "fact": "At SUNY Geneseo, upper-level philosophy classes are small.",
+      "source": "geneseo-philosophy-program",
+      "passage": "Small class sizes. For the 2022-23 academic year, the average class size for all 300-400 level philosophy classes was 14.",
+      "exactText": true,
+      "covers": "One U.S. college, SUNY Geneseo, 2022-23. Upper-level philosophy classes only.",
+      "figureLeftOut": "An average of 14 students"
+    },
+    {
+      "id": "f55",
+      "question": "q10",
+      "field": "whatItsLike.dayInTheLife",
+      "fact": "Duke keeps its philosophy classes small, because the subject takes a lot of dialogue.",
+      "source": "duke-philosophy-undergraduate",
+      "passage": "The study of philosophy requires a great deal of dialogue so that students practice developing and presenting rational opinions; consequently, the philosophy department keeps class sizes small. / Most classes average around 20-25 students with the maximum generally at 35-40 students.",
+      "exactText": true,
+      "covers": "One U.S. college, Duke University. The page has no date.",
+      "figureLeftOut": "20 to 25 students on average, 35 to 40 at most"
+    },
+    {
+      "id": "f56",
+      "question": "q11",
+      "field": "getReady.howYouGetIn",
+      "fact": "Wisconsin has no application and no course or grade requirement for declaring philosophy.",
+      "source": "wisconsin-philosophy-major",
+      "passage": "No application required. All students who meet the requirements listed below are eligible to declare. / Courses required to get in / None / GPA requirements to get in",
+      "exactText": true,
+      "covers": "One college, University of Wisconsin–Madison, 2026-2027 guide. The same table also says “None” for credits. Students already have to be admitted to the college."
+    },
+    {
+      "id": "f57",
+      "question": "q11",
+      "field": "getReady.howYouGetIn",
+      "fact": "At Wisconsin–Milwaukee, students can declare philosophy without taking any course first.",
+      "source": "uw-milwaukee-declare-philosophy",
+      "passage": "Ideally, you should declare the major as soon as possible, in order to take advantage of departmental advising in planning the best sequence of upper-level courses. There are no prerequisites you need before declaring.",
+      "exactText": true,
+      "covers": "One college, University of Wisconsin–Milwaukee, page last changed November 2026"
+    },
+    {
+      "id": "f58",
+      "question": "q11",
+      "field": "getReady.howYouGetIn",
+      "fact": "At the University of Washington, students can declare philosophy at any time once they’ve finished some philosophy credits with a minimum GPA.",
+      "source": "university-of-washington-philosophy-majors",
+      "passage": "Students who have completed 10 credits of Philosophy and have a 2.00 cumulative GPA may declare the major at anytime.",
+      "exactText": true,
+      "covers": "One college, University of Washington. The page has no date.",
+      "figureLeftOut": "10 philosophy credits and a 2.00 GPA"
+    },
+    {
+      "id": "f59",
+      "question": "q11",
+      "field": "getReady.howYouGetIn",
+      "fact": "At Berkeley, students have to finish or be taking logic, ancient philosophy and modern philosophy before they declare.",
+      "source": "uc-berkeley-philosophy-faq",
+      "passage": "You you will need to complete or be actively enrolled in all three of these courses prior to declaring: Introduction to Logic (Philosophy 12A); Ancient Philosophy (Philosophy 25A); and Modern Philosophy (25B).",
+      "exactText": true,
+      "covers": "One college, University of California, Berkeley. The page has no date. “You you” is the page’s own typo."
+    },
+    {
+      "id": "f60",
+      "question": "q11",
+      "field": "getReady.howYouGetIn",
+      "fact": "At Clark, students have to choose a major by the second semester of their second year.",
+      "source": "clark-philosophy-advising",
+      "passage": "Please note that all Clark students must declare their major by the second semester of their Sophomore year.",
+      "exactText": true,
+      "covers": "One college, Clark University, page last changed May 2026. It’s the college’s rule for every major."
+    },
+    {
+      "id": "f61",
+      "question": "q12",
+      "field": "getReady.whereToCheck",
+      "fact": "College Navigator, a federal website, lets students search for colleges by program or major.",
+      "source": "national-center-college-navigator",
+      "passage": "Programs/Majors",
+      "exactText": true,
+      "covers": "Colleges across the U.S. The passage is the label of a search filter. It doesn’t show entry requirements."
+    },
+    {
+      "id": "f62",
+      "question": "q12",
+      "field": "getReady.whereToCheck",
+      "fact": "At Minnesota, the requirements to get into the college and to declare the major are different, so students should check both.",
+      "source": "minnesota-philosophy-major",
+      "passage": "Office of Admissions - Requirements for admission to CLA are not the same as the requirements to declare a major. Read through the CLA Transfer Admissions requirements to learn more, and contact the Office of Admissions with any questions.",
+      "exactText": true,
+      "covers": "One college, University of Minnesota Twin Cities. The page has no date. CLA is its College of Liberal Arts. The advice is for transfer students."
+    },
+    {
+      "id": "f63",
+      "question": "q13",
+      "field": "getReady.collegesLookFor.everyone",
+      "fact": "High school grades and how challenging the classes are matter most to four-year colleges.",
+      "source": "nacac-admission-factors",
+      "passage": "For the Fall 2023 admission cycle, NACAC member four-year colleges reported that the most important factors in admission decisions were grades in high school courses and strength of the high school curriculum.",
+      "exactText": true,
+      "covers": "Four-year colleges that belong to NACAC and answered its survey, first-year applicants, fall 2023"
+    },
+    {
+      "id": "f64",
+      "question": "q13",
+      "field": "getReady.collegesLookFor.everyone",
+      "fact": "Most of these colleges give considerable importance to grades in college prep courses.",
+      "source": "nacac-admission-factors",
+      "passage": "Considerable Importance / High school grades in college prep courses / 76.8",
+      "exactText": true,
+      "covers": "Four-year colleges that belong to NACAC and answered its survey, first-year applicants, fall 2023. The first number in the row after the count is “Considerable Importance”.",
+      "figureLeftOut": "76.8% of colleges"
+    },
+    {
+      "id": "f65",
+      "question": "q13",
+      "field": "getReady.collegesLookFor.everyone",
+      "fact": "Character matters a lot to some of these colleges.",
+      "source": "nacac-admission-factors",
+      "passage": "Positive character attributes / 28.3",
+      "exactText": true,
+      "covers": "Four-year colleges that belong to NACAC and answered its survey, first-year applicants, fall 2023. The number is “Considerable Importance”. Another 37.5% said “Moderate Importance”.",
+      "figureLeftOut": "28.3% of colleges"
+    },
+    {
+      "id": "f66",
+      "question": "q13",
+      "field": "getReady.collegesLookFor.everyone",
+      "fact": "Essays matter a lot to some of these colleges, and somewhat to more of them.",
+      "source": "nacac-admission-factors",
+      "passage": "Essay or writing sample / 18.9 / 37.3",
+      "exactText": true,
+      "covers": "Four-year colleges that belong to NACAC and answered its survey, first-year applicants, fall 2023. The numbers are “Considerable Importance” and “Moderate Importance”.",
+      "figureLeftOut": "18.9% considerable, 37.3% moderate"
+    },
+    {
+      "id": "f67",
+      "question": "q14",
+      "field": "getReady.collegesLookFor.transfer",
+      "fact": "Illinois State has a minimum GPA for philosophy transfer students and requires no specific courses, but recommends introductory philosophy and ethics.",
+      "source": "illinois-state-philosophy-transfer",
+      "passage": "Minimum GPA / 2.00 / Required Courses for Admission / None / Recommended Courses for Admission / Issues in Philosophy (PHI 101) / Introduction to Ethics (PHI 232)",
+      "exactText": true,
+      "covers": "One college, Illinois State University. The page has no date.",
+      "figureLeftOut": "A 2.00 minimum GPA. The middle half of students had 2.40 to 2.95"
+    },
+    {
+      "id": "f68",
+      "question": "q14",
+      "field": "getReady.collegesLookFor.transfer",
+      "fact": "The University of California’s GPA and grade requirements for transfer students can differ by campus and course.",
+      "source": "uc-philosophy-transfer-pathway",
+      "passage": "As a result, the minimum GPA and grade requirements for particular courses may vary from campus to campus.",
+      "exactText": true,
+      "covers": "University of California campuses. The page has no date. It says “may”."
+    },
+    {
+      "id": "f69",
+      "question": "q14",
+      "field": "getReady.collegesLookFor.transfer",
+      "fact": "The University of New Mexico asks transfer students for a C average in their transferable college work.",
+      "source": "new-mexico-philosophy-transfer",
+      "passage": "Send your official transcript(s) to the UNM Office of Admissions once you have completed 24 credit hours with at least a \"C\" average (2.0 on 4.0 GPA scale) in all transferable college work.",
+      "exactText": true,
+      "covers": "One college, University of New Mexico. The page has no date.",
+      "figureLeftOut": "24 credit hours and a 2.0 GPA"
+    },
+    {
+      "id": "f70",
+      "question": "q15",
+      "field": "getReady.whatToDo.communityCollege",
+      "fact": "The University of California expects philosophy transfer students to take symbolic logic, ancient philosophy, modern philosophy, ethics, and philosophy of mind or epistemology.",
+      "source": "uc-philosophy-transfer-pathway",
+      "passage": "Course expectations / Introduction to symbolic logic / Ancient philosophy / Modern philosophy / Ethical theory / Philosophy of mind or epistemology",
+      "exactText": true,
+      "covers": "Eight University of California campuses that offer the major in this pathway. The page has no date. Epistemology is the study of knowledge."
+    },
+    {
+      "id": "f71",
+      "question": "q15",
+      "field": "getReady.whatToDo.communityCollege",
+      "fact": "The University of New Mexico recommends Introduction to Philosophy and a logic course before transfer.",
+      "source": "new-mexico-philosophy-transfer",
+      "passage": "In preparation for transferring to UNM, it is highly recommended that students complete the following courses. / PHIL 1115: Introduction to Philosophy (3 Credits) / PHIL 1120: Logic, Reasoning, and Critical Thinking (3 Credits)",
+      "exactText": true,
+      "covers": "One college, University of New Mexico. The page has no date."
+    },
+    {
+      "id": "f72",
+      "question": "q15",
+      "field": "getReady.whatToDo.communityCollege",
+      "fact": "Minnesota doesn’t require a specific course before the major, but suggests a beginning philosophy course early and checking whether your logic course counts.",
+      "source": "minnesota-philosophy-major",
+      "passage": "There is no specific course that students are required to take to prepare for the Philosophy major. / Make sure to check Transferology to see if the logic course offered at your college has been evaluated as equivalent to our PHIL 1001.",
+      "exactText": true,
+      "covers": "One college, University of Minnesota Twin Cities. The page has no date. The advice is for transfer students. Transferology is a website that compares courses."
+    },
+    {
+      "id": "f73",
+      "question": "q15",
+      "field": "getReady.whatToDo.communityCollege",
+      "fact": "In Florida, public universities set no shared required courses for philosophy before transfer. Students are encouraged to finish an associate degree.",
+      "source": "west-florida-philosophy",
+      "passage": "There are no specified common prerequisites for this program. All Florida College System students are encouraged to complete the Associate’s degree.",
+      "exactText": true,
+      "covers": "State rule for philosophy in Florida, as shown in the University of West Florida catalog. The state manual itself wasn’t opened."
+    },
+    {
+      "id": "f74",
+      "question": "q16",
+      "field": "getReady.pathway.communityCollege",
+      "fact": "American River College in California offers a philosophy associate degree made for transfer to a California State University.",
+      "source": "american-river-college-philosophy",
+      "passage": "The Associate in Arts in Philosophy for Transfer (AA-T) provides students with a major that fulfills the general requirements for transfer to a California State University. / Students with this degree will receive priority admission with junior status to the California State University system.",
+      "exactText": true,
+      "covers": "One college, American River College in California, January 2027 catalog. It doesn’t promise a certain campus. Don’t say how many colleges offer it, because this is one college’s page."
+    },
+    {
+      "id": "f75",
+      "question": "q16",
+      "field": "getReady.pathway.communityCollege",
+      "fact": "That degree includes an introductory philosophy or ethics course and a logic course.",
+      "source": "american-river-college-philosophy",
+      "passage": "Required Core: / A minimum of 3 units from the following: / PHIL 300 / Introduction to Philosophy (3) / PHIL 310 / Introduction to Ethics (3) / A minimum of 3 units from the following: / PHIL 320 / Logic and Critical Reasoning (3) / PHIL 324 / Symbolic Logic (3) / or MATH 320 / Symbolic Logic (3)",
+      "exactText": true,
+      "covers": "One college, American River College in California, January 2027 catalog. The page has two separate lists, each with its own heading. Students take at least one course from the first list, introductory philosophy or ethics, and at least one from the second, logic. They then take more courses from other lists. Each course for the major needs a “C” or better, or a “P” if it’s taken Pass/No Pass."
+    },
+    {
+      "id": "f76",
+      "question": "q16",
+      "field": "getReady.pathway.communityCollege",
+      "fact": "Requirements differ by California State campus, and the degree may transfer only to certain ones, so students should see a counselor.",
+      "source": "american-river-college-philosophy",
+      "passage": "Students should work closely with their American River College counselor to ensure that they are taking the appropriate coursework to prepare for majoring in Philosophy at the institution they wish to transfer to because major and general education requirements may vary for each CSU and the degree may only transfer to specific institutions.",
+      "exactText": true,
+      "covers": "One college, American River College in California, January 2027 catalog"
+    },
+    {
+      "id": "f77",
+      "question": "q16",
+      "field": "getReady.pathway.communityCollege",
+      "fact": "To use Boulder’s philosophy transfer plan, a Colorado student’s community college has to offer a philosophy transfer degree. The plan covers four semesters there.",
+      "source": "boulder-philosophy-course-map",
+      "passage": "Your community college must offer an Associate of Arts degree with Designation (DwD) in Philosophy to use this transfer guide. / Completion of these four semesters of coursework fulfills the requirements for an Associate of Arts Degree with a Designation in Philosophy at your community college and fulfills the General Education requirements at CU Boulder.",
+      "exactText": true,
+      "covers": "Colorado community college students transferring to the University of Colorado Boulder. Not every college offers the degree. The page has no date."
+    },
+    {
+      "id": "f78",
+      "question": "q16",
+      "field": "getReady.pathway.communityCollege",
+      "fact": "Portland State limits how many beginning philosophy credits count toward its major.",
+      "source": "portland-state-philosophy-transfer",
+      "passage": "Up to 12 credits of lower division (100 or 200 level) Philosophy credits, including PHL 201, can count toward the Philosophy major.",
+      "exactText": true,
+      "covers": "One college, Portland State University. The page has no date.",
+      "figureLeftOut": "Up to 12 credits"
+    },
+    {
+      "id": "f79",
+      "question": "q16",
+      "field": "getReady.pathway.communityCollege",
+      "fact": "At Minnesota, every major requires some upper-level courses in its own department, and some departments limit how many beginning courses count.",
+      "source": "minnesota-philosophy-major",
+      "passage": "Every major has a requirement of a minimum number of upper level credits or courses that must be taken through their department. Some departments also have limits to the number of 1xxx or 2xxx level courses that can count towards major requirements.",
+      "exactText": true,
+      "covers": "One college, University of Minnesota Twin Cities. The page has no date. It doesn’t say whether philosophy is one of the departments with a limit."
+    },
+    {
+      "id": "f80",
+      "question": "q17",
+      "field": "getReady.pathway.highSchool",
+      "fact": "Students in grades 9 to 12 can join an ethics bowl team at their school.",
+      "source": "high-school-ethics-bowl-start-a-team",
+      "passage": "Students enrolled in grades 9-12 at accredited U.S. high school may join a team to participate in the National High School Ethics Bowl program.",
+      "exactText": true,
+      "covers": "Whole U.S., 2026-27 season. The school has to endorse the team, and the team needs an approved adult coach."
+    },
+    {
+      "id": "f81",
+      "question": "q17",
+      "field": "getReady.pathway.highSchool",
+      "fact": "Homeschooled students may be able to take part, if organizers agree.",
+      "source": "high-school-ethics-bowl-start-a-team",
+      "passage": "NHSEB Organizers may, at their discretion, allow a team or teams of home school students to participate.",
+      "exactText": true,
+      "covers": "Whole U.S., 2026-27 season. It’s the organizers’ choice."
+    },
+    {
+      "id": "f82",
+      "question": "q17",
+      "field": "getReady.pathway.highSchool",
+      "fact": "In an ethics bowl, students discuss real ethical issues and defend the position they think is right. Nobody is assigned a side.",
+      "source": "high-school-ethics-bowl-faq",
+      "passage": "An Ethics Bowl differs from a debate competition in that students are not assigned opposing views; rather, they defend whichever position they think is correct, provide each other with constructive criticism, and win by demonstrating that they have thought rigorously and systematically about the cases and engaged respectfully and supportively with all participants.",
+      "exactText": true,
+      "covers": "The National High School Ethics Bowl, describing its own program. The page has no date."
+    },
+    {
+      "id": "f83",
+      "question": "q17",
+      "field": "getReady.pathway.highSchool",
+      "fact": "Teams pay a yearly fee, and teams that qualify can get help with it.",
+      "source": "high-school-ethics-bowl-start-a-team",
+      "passage": "All teams participating in the NHSEB program must register with NHSEB HQ each season, and pay a yearly registration fee. / Therefore, financial assistance and/or fee waivers are available for teams who qualify.",
+      "exactText": true,
+      "covers": "Whole U.S., 2026-27 season. Regional events may charge their own fees.",
+      "figureLeftOut": "$175, or $250 from November 1, 2026"
+    },
+    {
+      "id": "f84",
+      "question": "q17",
+      "field": "getReady.pathway.highSchool",
+      "fact": "A beginning philosophy textbook is meant to build critical thinking, reading and writing skills.",
+      "source": "openstax-introduction-to-philosophy",
+      "passage": "Another goal of the text is to help students develop critical thinking, reading, and writing skills.",
+      "exactText": true,
+      "covers": "OpenStax’s own college textbook. It shows which skills philosophy uses. It doesn’t say which high school classes to take."
+    },
+    {
+      "id": "f85",
+      "question": "q18",
+      "field": "careers.beforeFirstJob",
+      "fact": "George Mason tells philosophy students to look for internships or part-time work in an area that interests them.",
+      "source": "george-mason-philosophy-careers",
+      "passage": "Seek related internships or part-time work in area(s) of interest.",
+      "exactText": true,
+      "covers": "One college, George Mason University. The page has no date."
+    },
+    {
+      "id": "f86",
+      "question": "q18",
+      "field": "careers.beforeFirstJob",
+      "fact": "George Mason suggests learning a second area, such as public health, the environment or business.",
+      "source": "george-mason-philosophy-careers",
+      "passage": "Supplement your knowledge and experience in a specialty area (e.g., public health, environment, business administration).",
+      "exactText": true,
+      "covers": "One college, George Mason University. The page has no date."
+    },
+    {
+      "id": "f87",
+      "question": "q18",
+      "field": "careers.beforeFirstJob",
+      "fact": "The University of Florida says a double major or a minor may help in the job market.",
+      "source": "university-of-florida-philosophy-planning",
+      "passage": "It may be advisable to pursue a double major, or an appropriate minor, to provide one with an advantage on the job market.",
+      "exactText": true,
+      "covers": "One college, University of Florida, page last changed March 2026. It says “may”."
+    },
+    {
+      "id": "f88",
+      "question": "q18",
+      "field": "careers.beforeFirstJob",
+      "fact": "The University of Florida says to start planning well before graduation, and to make a career center appointment first.",
+      "source": "university-of-florida-philosophy-planning",
+      "passage": "Students should begin post-graduate planning well before graduation. / As a first step toward rational career planning, the department recommends scheduling an appointment at the Career Connection Center",
+      "exactText": true,
+      "covers": "One college, University of Florida, page last changed March 2026. The Career Connection Center is its career office."
+    },
+    {
+      "id": "f89",
+      "question": "q18",
+      "field": "careers.beforeFirstJob",
+      "fact": "Connecticut’s career center helps philosophy majors with résumés, career advice, and job and internship searches.",
+      "source": "uconn-philosophy-careers",
+      "passage": "Please also visit our advising page to schedule an appointment with our academic advisor, and the Center for Career Readiness and Life Skills can help in countless ways including career counseling, resume critiques, job and internship searches, and more.",
+      "exactText": true,
+      "covers": "One college, University of Connecticut. The page has no date."
+    },
+    {
+      "id": "f90",
+      "question": "q19",
+      "field": "careers.jobs.line",
+      "fact": "There’s no required or preferred major for law school.",
+      "source": "lsac-is-law-school-the-right-fit",
+      "passage": "So, there is no required or preferred major for law school.",
+      "exactText": true,
+      "covers": "A Law School Admission Council webinar, September 2022. A former law school admissions employee is speaking. One exception they give: patent law needs a science background."
+    },
+    {
+      "id": "f91",
+      "question": "q19",
+      "field": "careers.jobs.line",
+      "fact": "Most law schools don’t require a specific major. BLS’s common examples are legal studies, history and social science, not philosophy.",
+      "source": "bls-lawyers",
+      "passage": "Although most law schools do not require a specific bachelor’s degree for entry, common undergraduate fields of study include law and legal studies, history, and social science.",
+      "exactText": false,
+      "covers": "Lawyers, whole U.S. Page last changed August 27, 2026. It says “most”."
+    },
+    {
+      "id": "f92",
+      "question": "q19",
+      "field": "careers.jobs.line",
+      "fact": "The University of Florida calls philosophy excellent preparation for law school.",
+      "source": "university-of-florida-philosophy-planning",
+      "passage": "The study of philosophy is excellent preparation for various professional programs, especially, but not only, law school.",
+      "exactText": true,
+      "covers": "One philosophy department speaking about its own major, University of Florida, page last changed March 2026. It isn’t a law school source."
+    },
+    {
+      "id": "f93",
+      "question": "q20",
+      "field": "careers.jobs.line",
+      "fact": "Paralegals typically need an associate degree or a certificate in paralegal studies.",
+      "source": "bls-paralegals-and-legal-assistants",
+      "passage": "Paralegals and legal assistants typically need an associate’s degree or certificate in paralegal studies to enter the occupation.",
+      "exactText": false,
+      "covers": "Paralegals and legal assistants, whole U.S. Page last changed November 30, 2026. It says “typically”."
+    },
+    {
+      "id": "f94",
+      "question": "q20",
+      "field": "careers.jobs.line",
+      "fact": "Some people with a bachelor’s degree in another subject add a paralegal certificate.",
+      "source": "bls-paralegals-and-legal-assistants",
+      "passage": "Many of these candidates major in a subject such as social science or business and earn a certificate in paralegal studies.",
+      "exactText": false,
+      "covers": "Paralegals and legal assistants, whole U.S. Page last changed November 30, 2026. “These candidates” have a bachelor’s degree. The examples don’t include philosophy."
+    },
+    {
+      "id": "f95",
+      "question": "q20",
+      "field": "careers.jobs.line",
+      "fact": "Employers sometimes train people who have no legal experience.",
+      "source": "bls-paralegals-and-legal-assistants",
+      "passage": "Employers sometimes hire candidates who have no legal experience or legal education and train them on the job.",
+      "exactText": false,
+      "covers": "Paralegals and legal assistants, whole U.S. Page last changed November 30, 2026. It says “sometimes”."
+    },
+    {
+      "id": "f96",
+      "question": "q20",
+      "field": "careers.jobs.line",
+      "fact": "Many management analysts start the job after several years of other work.",
+      "source": "bls-management-analysts",
+      "passage": "Many analysts enter the occupation with several years of work experience.",
+      "exactText": false,
+      "covers": "Management analysts, whole U.S. Page last changed August 27, 2026. It says “many”, not all. So it may not be a first job."
+    },
+    {
+      "id": "f97",
+      "question": "q21",
+      "field": "careers.jobs.line",
+      "fact": "People who earned a doctorate in philosophy or religious studies took about a decade after starting graduate school.",
+      "source": "ncses-humanities-doctorates-2024",
+      "passage": "From graduate school start",
+      "exactText": true,
+      "covers": "Doctorates in philosophy and religious studies, U.S. colleges, 2024. It’s the median. The passage is the row’s label, and the value is in the “Philosophy and religious studies” column.",
+      "figureLeftOut": "9.8 years from starting graduate school, and 11.3 years from the bachelor’s degree"
+    },
+    {
+      "id": "f98",
+      "question": "q21",
+      "field": "careers.jobs.line",
+      "fact": "A doctorate usually takes several years.",
+      "source": "bls-postsecondary-teachers",
+      "passage": "Doctoral programs usually take several years to complete, and students typically need a bachelor’s or master’s degree to enroll.",
+      "exactText": false,
+      "covers": "College teachers of every subject, whole U.S. Page last changed August 27, 2026. It says “usually”."
+    },
+    {
+      "id": "f99",
+      "question": "q21",
+      "field": "careers.jobs.line",
+      "fact": "Full-time college teaching jobs are expected to be limited in every subject.",
+      "source": "bls-postsecondary-teachers",
+      "passage": "In all disciplines, there is expected to be a limited number of full-time nontenure and full-time tenure positions.",
+      "exactText": false,
+      "covers": "College teachers of every subject, whole U.S. Page last changed August 27, 2026. It covers 2025 to 2035."
+    },
+    {
+      "id": "f100",
+      "question": "q21",
+      "field": "careers.jobs.line",
+      "fact": "Purdue tells its philosophy majors that becoming a philosophy professor isn’t likely for most, because there are so few of those jobs.",
+      "source": "purdue-philosophy-careers",
+      "passage": "Pursuing graduate studies in philosophy and becoming a philosophy professor is not a likely path for most, since the number of such positions is extremely limited.",
+      "exactText": true,
+      "covers": "One philosophy department, Purdue University, page last changed October 2025"
+    },
+    {
+      "id": "f101",
+      "question": "q21",
+      "field": "careers.jobs.line",
+      "fact": "Most college teachers have jobs that can’t lead to tenure, and nearly half work part time.",
+      "source": "aaup-tenure-and-contingency-fall-2023",
+      "passage": "About 68 percent of faculty members in US colleges and universities held contingent appointments in fall 2023, compared with about 47 percent in fall 1987. / Nearly half (49 percent) of faculty members were employed part time in US colleges and universities in fall 2023, compared with about 33 percent in fall 1987.",
+      "exactText": true,
+      "covers": "College teachers of every subject except medicine, whole U.S., fall 2023. “Contingent” means not on a path to tenure.",
+      "figureLeftOut": "68% and 49%"
+    },
+    {
+      "id": "f102",
+      "question": "q22",
+      "field": "careers.whatAiChanges",
+      "fact": "AI can sort through and summarize huge amounts of information, so lawyers and paralegals may spend less time reviewing documents.",
+      "source": "bls-ai-case-studies",
+      "passage": "This technology can sift through massive amounts of information and synthesize findings, thereby reducing the time lawyers and paralegals spend on various tasks related to document review.",
+      "exactText": false,
+      "covers": "Lawyers and paralegals, whole U.S. A BLS article from February 2025 about its 2023 to 2033 outlook."
+    },
+    {
+      "id": "f103",
+      "question": "q22",
+      "field": "careers.whatAiChanges",
+      "fact": "Lawyers will still have to check what AI writes, because it may have mistakes or bias.",
+      "source": "bls-ai-case-studies",
+      "passage": "Despite GenAI’s great potential for enhancing the efficiency of producing legal briefs and other documents, that output will still require detailed review by lawyers because it may contain errors or biases.",
+      "exactText": false,
+      "covers": "Lawyers and paralegals, whole U.S. A BLS article from February 2025 about its 2023 to 2033 outlook."
+    },
+    {
+      "id": "f104",
+      "question": "q22",
+      "field": "careers.whatAiChanges",
+      "fact": "People will still be needed to sort out unclear wording, catch AI’s mistakes and make sure a legal document says what was meant.",
+      "source": "bls-ai-case-studies",
+      "passage": "Given that accuracy is very important in legal settings and existing AI tools cannot provide the legal context a human can, there will continue to be a need for human reviewers to understand ambiguities, identify model hallucinations or other errors, and ensure that true intent is captured.",
+      "exactText": false,
+      "covers": "Lawyers and paralegals, whole U.S. A BLS article from February 2025 about its 2023 to 2033 outlook."
+    },
+    {
+      "id": "f105",
+      "question": "q22",
+      "field": "careers.whatAiChanges",
+      "fact": "Some routine legal work may be automated, but BLS doesn’t expect that to lower the overall need for lawyers. They may spend more time meeting clients and planning strategy.",
+      "source": "bls-lawyers",
+      "passage": "Some routine legal work may be automated. However, this increased efficiency is not expected to reduce overall demand for lawyers. Instead, automation is expected to allow lawyers to spend more time on other aspects of their work like meeting with clients and strategizing.",
+      "exactText": false,
+      "covers": "Lawyers, whole U.S. Page last changed August 27, 2026. It says “may” and “expected”."
+    },
+    {
+      "id": "f106",
+      "question": "q22",
+      "field": "careers.whatAiChanges",
+      "fact": "AI is expected to make paralegals faster at research and preparing documents, which may mean fewer are needed.",
+      "source": "bls-paralegals-and-legal-assistants",
+      "passage": "These technologies are expected to make paralegals and legal assistants more efficient at tasks such as conducting research and preparing documents, which may reduce demand for these workers.",
+      "exactText": false,
+      "covers": "Paralegals and legal assistants, whole U.S. Page last changed November 30, 2026. It says “may”."
+    },
+    {
+      "id": "f107",
+      "question": "q22",
+      "field": "careers.whatAiChanges",
+      "fact": "In a study of business consultants, AI helped with some tasks. On a task chosen to be beyond what it could do, people who used it did worse.",
+      "source": "mit-sloan-ai-consultants-study",
+      "passage": "A new study on the impact of generative AI on highly skilled workers finds that when artificial intelligence is used within the boundary of its capabilities, it can improve a worker’s performance by nearly 40% compared with workers who don’t use it. / But when AI is used outside that boundary to complete a task, worker performance drops by an average of 19 percentage points.",
+      "exactText": true,
+      "covers": "Consultants at one company, Boston Consulting Group, using GPT-4, reported in October 2023. Consulting is close to management analyst, but the study doesn’t use that job title. AI has changed since.",
+      "figureLeftOut": "Nearly 40% better on some tasks, 19 percentage points worse on the other"
+    },
+    {
+      "id": "f108",
+      "question": "q22",
+      "field": "careers.whatAiChanges",
+      "fact": "The same researchers say skilled workers need to keep checking AI’s work and use their own judgment.",
+      "source": "mit-sloan-ai-consultants-study",
+      "passage": "The quality improvement and decrease in performance indicates that, rather than blindly adopting AI outputs, highly skilled workers need to continue to validate AI and exert “cognitive effort and experts’ judgement when working with AI,” the researchers write.",
+      "exactText": true,
+      "covers": "Consultants at one company, Boston Consulting Group, using GPT-4, reported in October 2023"
+    },
+    {
+      "id": "f109",
+      "question": "q22",
+      "field": "careers.whatAiChanges",
+      "fact": "Some college teachers use AI for tasks such as emails, letters of recommendation and course materials.",
+      "source": "aaup-ai-and-academic-professions",
+      "passage": "A quarter of respondents (25 percent) reported using AI tools or platforms to perform service, admin­istrative duties, and teaching tasks that are often undervalued aspects of academic labor. / For example, some respondents said that they used generative AI to write email messages, letters of recommendation, and internal reports or memos and to review grant applica­tions and manuscripts.",
+      "exactText": true,
+      "covers": "Members of one professors’ group who answered its survey, all subjects, 2025. They don’t stand for all professors, and the group is critical of AI in colleges.",
+      "figureLeftOut": "25% of those who answered"
+    },
+    {
+      "id": "f110",
+      "question": "q22",
+      "field": "careers.whatAiChanges",
+      "fact": "Researchers who studied AI grading say teachers should stay involved and review the feedback AI gives.",
+      "source": "nevada-reno-ai-grading-study",
+      "passage": "Both researchers recommend that instructors should maintain personal involvement, review AI-generated feedback and ensure that students understand how their work is evaluated.",
+      "exactText": true,
+      "covers": "Two researchers at the University of Nevada, Reno, December 2026. Their study was about a made-up business writing course, not philosophy."
+    },
+    {
+      "id": "f111",
+      "question": "q23",
+      "field": "getReady.tips",
+      "fact": "OpenStax’s introductory philosophy textbook is free to read online or as a PDF.",
+      "source": "openstax-introduction-to-philosophy",
+      "passage": "You can access this textbook for free in web view or PDF through OpenStax.org, and for a low cost in print.",
+      "exactText": true,
+      "covers": "OpenStax’s own book, written for college. Open to anyone."
+    },
+    {
+      "id": "f112",
+      "question": "q23",
+      "field": "getReady.tips",
+      "fact": "MIT OpenCourseWare has a beginning philosophy course online.",
+      "source": "mit-opencourseware-problems-of-philosophy",
+      "passage": "Problems of Philosophy / Undergraduate / This course is an introduction to the problems of philosophy—in particular, to problems in ethics, metaphysics, theory of knowledge, and philosophy of logic, language, and science. / Learning Resource Types / Lecture Notes / Written Assignments",
+      "exactText": true,
+      "covers": "One MIT course from fall 2019, for college students. It lists lecture notes and written assignments, not videos."
+    },
+    {
+      "id": "f113",
+      "question": "q23",
+      "field": "getReady.tips",
+      "fact": "MIT OpenCourseWare is free, and nobody has to enroll. It doesn’t give college credit.",
+      "source": "mit-opencourseware-about",
+      "passage": "No enrollment and always available. Freely browse and use OCW materials at your own pace. / does not offer credit or certification to users of OCW.",
+      "exactText": true,
+      "covers": "All MIT OpenCourseWare courses, for anyone. The page has no date."
+    },
+    {
+      "id": "f114",
+      "question": "q23",
+      "field": "getReady.tips",
+      "fact": "The ethics bowl’s library has hundreds of past cases that anyone can use for free, with discussion questions.",
+      "source": "high-school-ethics-bowl-case-library",
+      "passage": "We excitedly invite you to browse, search, and explore our newly redesigned library of over 300 case studies which render some of the most complex and controversial moral and political issues of our time. / They are freely available for public use under Creative Commons licenses. / Each individual case entry contains the full text of the case and discussion questions as they originally appeared for competitive use, all references assembled in hyperlinked footnotes, and additional contextual resources curated by NHSEB HQ.",
+      "exactText": true,
+      "covers": "The National High School Ethics Bowl’s own library, for anyone. The page has no date.",
+      "figureLeftOut": "Over 300 cases"
+    },
+    {
+      "id": "f115",
+      "question": "q23",
+      "field": "getReady.tips",
+      "fact": "A student without an ethics bowl team can start by inviting friends to talk through a case after school.",
+      "source": "high-school-ethics-bowl-start-a-team",
+      "passage": "If you’re a student, bring your friends and classmates to an after school practice and talk through one of NHSEB’s cases to get a feel for the activity.",
+      "exactText": true,
+      "covers": "Whole U.S., 2026-27 season. Competing needs the school’s approval and an adult coach."
+    },
+    {
+      "id": "f116",
+      "question": "q24",
+      "field": "getReady.tips",
+      "fact": "Students at California community colleges in the exchange can take an online course from another community college when theirs doesn’t offer it.",
+      "source": "california-virtual-campus-students",
+      "passage": "Search for online courses offered at other California Community Colleges when you can’t find what you need at your own college. / To enroll in a course offered through the CVC, you must currently be enrolled at a California community college that is part of the CVC Exchange.",
+      "exactText": true,
+      "covers": "California community college students only, page last changed June 2024. The courses aren’t free: the page mentions paying for classes. It doesn’t promise that philosophy is offered."
+    },
+    {
+      "id": "f117",
+      "question": "q24",
+      "field": "getReady.tips",
+      "fact": "Minnesota suggests taking a beginning philosophy course early in college to explore the major.",
+      "source": "minnesota-philosophy-major",
+      "passage": "If you are considering a major in Philosophy, you are encouraged to take a 1xxx-level (lower division) Philosophy course early in your college career to explore your interest.",
+      "exactText": true,
+      "covers": "One college, University of Minnesota Twin Cities. The page has no date. The advice is in its transfer guide."
+    },
+    {
+      "id": "f118",
+      "question": "q24",
+      "field": "getReady.tips",
+      "fact": "Ashland says its philosophy major can be finished in many different orders.",
+      "source": "ashland-philosophy-four-year-guide",
+      "passage": "Our major does not have a “lock-step” curriculum, so students have significant flexibility with regard to arranging their classes in conjunction with other programs.",
+      "exactText": true,
+      "covers": "One college, Ashland University, June 2026 guide"
+    },
+    {
+      "id": "f119",
+      "question": "q24",
+      "field": "getReady.tips",
+      "fact": "A community college club can be a place to discuss philosophy. Queensborough’s is open to all its students, with no background needed.",
+      "source": "queensborough-philosophy-club",
+      "passage": "A welcoming space for all students-no prior philosophy knowledge needed",
+      "exactText": true,
+      "covers": "One college, Queensborough Community College in New York. The page has no date."
+    },
+    {
+      "id": "f120",
+      "question": "q24",
+      "field": "getReady.tips",
+      "fact": "The free OpenStax textbook is made for a first- or second-year college philosophy course.",
+      "source": "openstax-introduction-to-philosophy",
+      "passage": "Introduction to Philosophy provides an overview of a common range of philosophical topics for a first- or second-year general education philosophy course.",
+      "exactText": true,
+      "covers": "OpenStax’s own book. Reading it doesn’t give college credit. Using it to fill in topics is advice, not something the page says."
+    },
+    {
+      "id": "f121",
+      "question": "q20",
+      "field": "careers.jobs.line",
+      "fact": "Management analyst is one of the ten jobs that employ the most workers with a philosophy or religion degree.",
+      "source": "bls-philosophy-and-religion-degree",
+      "passage": "Top-employing occupations for workers with a philosophy and religion degree / Occupation: Management analysts / Percent degree holders in this field, this occupation, 2024: 2 / Percent of this occupation with an advanced degree, 2024: 35 / Percent growth, projected 2025–35: 10 / Typical entry-level education: Bachelor’s degree",
+      "exactText": false,
+      "covers": "Workers with a philosophy or religion degree, whole U.S., 2024. The data combines the two and can’t be split. The table lists ten jobs. Five have a higher share, and four others have the same share as management analysts. The reading tool gave the table in its own layout.",
+      "figureLeftOut": "2% of these workers are management analysts"
+    },
+    {
+      "id": "f122",
+      "question": "q20",
+      "field": "careers.jobs.line",
+      "fact": "Management analysts can come from many fields of study.",
+      "source": "bls-management-analysts",
+      "passage": "Management analysts address a range of topics, and many fields of study provide a suitable educational background.",
+      "exactText": false,
+      "covers": "Management analysts, whole U.S. Page last changed August 27, 2026. It’s about the field of study only. The same page says they typically need several years of related work experience (f37, f96), and the next sentence names business, social science and engineering as examples, not philosophy."
+    }
+  ],
+  "gaps": [
+    {
+      "question": "q1",
+      "field": "tagline",
+      "required": true,
+      "tried": [
+        "American Philosophical Association (refused)",
+        "Trinity, Wisconsin, Boulder and UMass philosophy pages",
+        "A web search for comparisons with history and English"
+      ],
+      "needs": "A source that compares how much students practice something in philosophy, history and English. None was found. f1 to f3 show what philosophy teaches, so write what makes it different without saying that other majors do less of it."
+    },
+    {
+      "question": "q7",
+      "field": "whatItsLike.sliders",
+      "required": true,
+      "tried": [
+        "William & Mary, Trinity and Berkeley philosophy pages",
+        "A web search for course workloads"
+      ],
+      "needs": "A source that gives the share of papers and debate compared with tests that have one right answer. None was found. The slider step is an estimate from f14, f15 and f29 to f33."
+    },
+    {
+      "question": "q17",
+      "field": "getReady.pathway.highSchool",
+      "required": true,
+      "tried": [
+        "National High School Ethics Bowl",
+        "Ohio University’s “Get Ready” link (it opens the department’s home page now)",
+        "Oberlin’s advising guide (not found)",
+        "Minnesota’s transfer guide",
+        "A web search, where the only direct answer was on a test-prep company’s site, which the style guide rules out"
+      ],
+      "needs": "A source that says which high school classes prepare students for philosophy. None was found. The ethics bowl, skills and admissions facts can back the steps. Write class choices as general advice, and don’t say that a source ties a class or a grade to philosophy."
+    },
+    {
+      "question": "q21",
+      "field": "careers.jobs.line",
+      "required": false,
+      "tried": [
+        "American Philosophical Association (refused the download and the page-reading tool)",
+        "A web search for its placement data"
+      ],
+      "needs": "What the American Philosophical Association says about how hard professor jobs are to get. BLS, Purdue and the professors’ association cover the point without it."
+    }
+  ],
+  "flags": [
+    "AI answer: “probablyNot”. The guide’s text on what AI changes has to match it: “Probably not. AI will change some of the work, but these jobs are expected to hold steady or grow.”",
+    "The text for all four jobs is still waiting for Richard’s sign-off, so the check script says each “isn’t approved yet”. That doesn’t stop the draft.",
+    "For Richard: apaonline.org, the American Philosophical Association, refused the download and the page-reading tool (error 403 both times) on every page tried. It’s the official list’s source for what philosophy majors study and where they work, so the colleges’ own pages are used instead. A person could open https://www.apaonline.org/page/major and https://www.apaonline.org/page/undergraduates in a browser to compare.",
+    "For Richard: these sources aren’t on the official source list: the National High School Ethics Bowl, OpenStax, MIT OpenCourseWare, California Virtual Campus, the Law School Admission Council, the National Center for Science and Engineering Statistics, the National Center for Education Statistics, MIT Sloan, the American Association of University Professors, and the colleges’ own pages.",
+    "Most facts about courses, class size, declaring and transfer come from one college each. Name the college or say that it varies. Don’t write “most colleges” from them.",
+    "The BLS degree data combines philosophy with religion and covers workers of every age. Say so wherever it’s used.",
+    "bls.gov refuses plain downloads (error 403), so it was read only through the page-reading tool, which gives long sentences in short pieces. They’re joined here and marked “exactText”: false. The degree tables were given in the tool’s own layout. A person should compare them with the page.",
+    "The paralegal page’s sentence before f106 names the technology in an unusual way: “Super Intelligence or SI (also known as artificial intelligence or AI)”. The tool gave it twice. Use “AI” in the guide.",
+    "The day in the life has real times, but both accounts are from students in England. No U.S. account with times was found. It’s a labeled example, so the drafter can use them for the kinds of stops, and f54 and f55 for class size in the U.S. Don’t use the students’ names, and don’t call it a U.S. student’s day.",
+    "For Richard: O*NET’s ratings don’t fit the major’s approved types well. None of the four jobs rates Artistic highest or second, and it’s near the bottom for three of them. Conventional is first for two jobs. The approved types are Investigative and Artistic, and the scores have to keep those two on top, so the scores are a judgment about the major and not the jobs.",
+    "Facts that cut against the major: graduate school is common and some jobs need it (f34, f36), professor jobs are few (f99, f100) and insecure (f101), a doctorate takes about a decade (f97), management analyst often isn’t a first job (f37, f96), about a third of graduates work in jobs that don’t need a bachelor’s degree (f35), and logic can be hard (f30). The guide should include some of them.",
+    "Colleges praise their own majors. Test-score and pay claims on these pages (Purdue, Clark, UCLA, Florida) weren’t saved, because the pages don’t link to the data.",
+    "Florida’s rule in f73 comes from a university catalog, because the state manual’s page needs a browser. The drafter should say “in Florida”.",
+    "Old sources: Trinity (2019), York (2019), the AI study (2023), and the law school webinar (2022).",
+    "f97’s passage is only a row label, because the table puts each value under a column heading. The value in “figureLeftOut” is from the “Philosophy and religious studies” column.",
+    "PLATO’s online philosophy classes for high school students aren’t saved, because they cost money and the style guide puts a free option first. It offers financial help: https://plato-philosophy.org/high-school-students/",
+    "Photo: picked from its Unsplash page and not downloaded. It shows people listening from behind, with no faces. Their ages aren’t stated. Look at the full-size photo before approving.",
+    "Videos: both list English captions added by the channel as well as automatic ones, but nobody has watched them. Each is a college’s own promotion. Check them before use.",
+    "Reviewer’s change, management analyst: f121 backs “one of the more common jobs” and f122 backs “many fields of study”. The share is small, 2%, and the same as four other jobs in the table, so don’t make the line stronger. bls.gov refused the download again (error 403), so both were read twice through the page-reading tool. A person should compare them with the pages."
+  ],
+  "changed": [
+    "f121",
+    "f122"
+  ]
+}

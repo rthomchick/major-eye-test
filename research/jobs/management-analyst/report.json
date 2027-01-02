@@ -1,0 +1,122 @@
+{
+  "id": "management-analyst",
+  "version": "2ed1be117c7d",
+  "rounds": [
+    {
+      "round": 1,
+      "date": "2027-01-01",
+      "results": [
+        {
+          "where": "description a",
+          "claim": "Interviews staff.",
+          "source": "onet-management-analysts",
+          "result": "supported",
+          "why": "Read in the page's own text, and the task matches word for word. The page is for 13-1111.00, this job's code, and says 'Updated 2026'. The record's title, organization and date match.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "description b",
+          "claim": "Studies data.",
+          "source": "onet-management-analysts",
+          "result": "supported",
+          "why": "Read in the page's own text, and the task matches word for word: 'Analyze data gathered and develop solutions or alternative methods of proceeding.'",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "description c",
+          "claim": "Suggests how organizations can run better.",
+          "source": "bls-management-analysts",
+          "result": "supported",
+          "why": "Read in the page's own text, in a browser, and the sentence matches word for word. 'Suggests how organizations can run better' is a fair plain version of 'recommend ways to improve an organization’s efficiency'. The record's title, organization and date (August 27, 2026) match the page.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "description d",
+          "claim": "Often has long hours and tight deadlines.",
+          "source": "bls-management-analysts",
+          "result": "supported",
+          "why": "Read in the page's own text, in a browser, and both sentences match word for word. The text keeps the source's 'often'. 'Long hours' stands for 'many hours', and the next sentence says only 'some' work more than 40 hours per week. The notes give the reviewer that figure.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "howToStart a",
+          "claim": "Usually takes several years of related work.",
+          "source": "bls-management-analysts",
+          "result": "supported",
+          "why": "Read in the page's own text, in a browser, and the sentence matches word for word. 'Usually' fits 'typically'. The same sentence also says at least a bachelor's degree, which this line leaves to the degree figure. That figure isn't in yet. The page's quick facts put the related experience at 'Less than 5 years', which doesn't contradict 'several'.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "howToStart b",
+          "claim": "Some employers prefer a business master’s.",
+          "source": "bls-management-analysts",
+          "result": "supported",
+          "why": "Read in the page's own text, in a browser, and the sentence matches word for word. The text keeps 'some' and 'prefer'. 'A business master’s' is a fair short form of 'master’s degree in business administration (MBA)'.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "license a",
+          "claim": "Usually not needed.",
+          "source": "onet-management-analyst-licenses",
+          "result": "source-problem",
+          "why": "The fact and passage are fine, but the source record's title is wrong. The page's title is 'National Licenses: 13-1111.00 - Management Analysts', and the record leaves out 'National'. Correct the title in data/sources/onet-management-analyst-licenses.json. The passage 'No licenses were found nationwide.' matches word for word, and the sentence doesn't need to change.",
+          "sendTo": "researcher"
+        },
+        {
+          "where": "license b",
+          "claim": "Usually not needed.",
+          "source": "onet-management-analyst-licenses-california",
+          "result": "supported",
+          "why": "The passage matches word for word, and the record matches the page. California alone can't prove 'usually', so I opened the same lookup for all 50 states and D.C. on January 1, 2027: 38 of the 51 showed no license, as the evidence says. The other 13 each list something, and every one is for gambling or horse racing, going by its title, its agency or, for New Hampshire, what the evidence says about its own page, which I didn't open. The reviewer should know that the saved passages show only the nationwide page and one state.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "license",
+          "claim": "Rules vary by state.",
+          "source": "none",
+          "result": "writing-problem",
+          "why": "This sentence can be checked, but it has no marked source. The marker on the next sentence covers only New Jersey. The saved pages do prove it, because California lists no license and New Jersey lists one. Join it to the next sentence so that the marker covers both, as the paralegal job does: 'Rules vary by state, and New Jersey has one for some casino jobs.[c]' The whole line would be 85 characters without markers.",
+          "sendTo": "drafter"
+        },
+        {
+          "where": "license c",
+          "claim": "New Jersey has one for some casino jobs.",
+          "source": "onet-management-analyst-licenses-new-jersey",
+          "result": "supported",
+          "why": "The title, agency and state match the page word for word, and the record matches the page. 'Some casino jobs' is fair for 'Casino key employee'. O*NET's details for this license were last updated February 26, 2020, so I also looked at New Jersey's own rule, N.J. Admin. Code 19:41A-5.1, on Cornell's law site, through a reading tool that summarizes. It still requires this license for listed casino duties, whatever the job title. The reviewer should decide whether the example helps students.",
+          "sendTo": "nobody"
+        }
+      ]
+    },
+    {
+      "round": 2,
+      "date": "2027-01-01",
+      "results": [
+        {
+          "where": "license a",
+          "claim": "Usually not needed.",
+          "source": "onet-management-analyst-licenses",
+          "result": "supported",
+          "why": "Fixed. The source record's title now matches the page's own title, 'National Licenses: 13-1111.00 - Management Analysts'. I opened the page again, and 'No licenses were found nationwide.' still matches word for word. The page has no date, as the record says.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "license c",
+          "claim": "Rules vary by state: New Jersey has a license for some casino jobs.",
+          "source": "onet-management-analyst-licenses-new-jersey",
+          "result": "supported",
+          "why": "Fixed. The two sentences are now one, so the marker covers 'Rules vary by state' too. I opened the page again. It lists one license, 'CASINO KEY EMPLOYEE', from the New Jersey Division of Gaming Enforcement, and the passage and record match. 'A license for some casino jobs' doesn't claim more than that. The reviewer should still decide whether the example helps students.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "license c",
+          "claim": "Rules vary by state: New Jersey has a license for some casino jobs.",
+          "source": "onet-management-analyst-licenses-california",
+          "result": "supported",
+          "why": "This is the other half of 'Rules vary by state', and it's already marked as b in the same line. I opened the page again, and it still says 'No licenses were found in California.' California lists none and New Jersey lists one, so the rules do vary.",
+          "sendTo": "nobody"
+        }
+      ]
+    }
+  ]
+}

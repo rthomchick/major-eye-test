@@ -1,0 +1,90 @@
+{
+  "id": "philosophy-or-religion-professor",
+  "version": "a1d4784d3654",
+  "rounds": [
+    {
+      "round": 1,
+      "date": "2027-01-01",
+      "results": [
+        {
+          "where": "description a",
+          "claim": "Teaches college courses, leads discussions and grades papers.",
+          "source": "onet-philosophy-and-religion-teachers",
+          "result": "supported",
+          "why": "Read in the page's own text, and the passage matches word for word. 'College' comes from the page's title, which says 'Postsecondary'. The record matches the page, which says 'Updated 2026'.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "description b",
+          "claim": "Teaches college courses, leads discussions and grades papers.",
+          "source": "onet-philosophy-and-religion-teachers",
+          "result": "supported",
+          "why": "Read in the page's own text, and the three tasks match word for word. They're the first three on O*NET's list for this job, with 'Related occupations' links between them.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "description c",
+          "claim": "Some do research.",
+          "source": "onet-philosophy-and-religion-teachers",
+          "result": "supported",
+          "why": "Read in the page's own text, and the passage matches word for word. It counts people who mostly teach and people who teach and do research, so 'some' is right. BLS adds that full-time professors, especially those with tenure, are often expected to spend a lot of time on research.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "description d",
+          "claim": "Part-time college teaching is common.",
+          "source": "bls-postsecondary-teachers",
+          "result": "supported",
+          "why": "The page-reading tool quoted the BLS sentence as saved. It covers college teachers of every subject, and 'college teaching' says so. The same sentence says most work full time, which the line leaves out and the job's notes mention. The record matches the page, last changed August 27, 2026.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "howToStart a",
+          "claim": "Community colleges may accept a master’s degree.",
+          "source": "bls-postsecondary-teachers",
+          "result": "supported",
+          "why": "The page-reading tool quoted both BLS sentences as saved. 'May' matches 'may hire', and it leaves room for the next sentence, that some institutions prefer a Ph.D. The line adds to the typical starting degree, whose figure isn't in yet. BLS's education table gives 'Doctoral or professional degree' for 25-1126, so the line should fit once it is.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "howToStart b",
+          "claim": "Full-time jobs will likely be limited.",
+          "source": "bls-postsecondary-teachers",
+          "result": "supported",
+          "why": "The page-reading tool quoted the BLS sentence as saved. It says 'in all disciplines', so it includes philosophy and religion, and it covers full-time jobs with and without tenure. 'Will likely' matches 'is expected to be'. The sentence before it says colleges are likely to hire more part-time teachers, which fits.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "license a",
+          "claim": "Usually not needed.",
+          "source": "onet-philosophy-and-religion-teacher-licenses",
+          "result": "source-problem",
+          "why": "The fact and passage are fine, but the source record's title is wrong. The page's title is 'National Licenses: 25-1126.00 - Philosophy and Religion Teachers, Postsecondary', and the record leaves out 'National'. Correct the title in data/sources/onet-philosophy-and-religion-teacher-licenses.json. The passage 'No licenses were found nationwide.' matches word for word, and the sentence doesn't need to change.",
+          "sendTo": "researcher"
+        },
+        {
+          "where": "license b",
+          "claim": "Usually not needed.",
+          "source": "onet-philosophy-and-religion-teacher-licenses-california",
+          "result": "supported",
+          "why": "Read in the page's own text, and the passage and record match. California alone can't prove 'usually', so I opened the same lookup for all 50 states, D.C. and the five territories on January 1, 2027, and all 56 showed no license, as the evidence says. The reviewer should know that the saved passages show only the nationwide page and one state. BLS says college teachers may need a license if they prepare students for a job that requires one, and 'usually' leaves room for that.",
+          "sendTo": "nobody"
+        }
+      ]
+    },
+    {
+      "round": 2,
+      "date": "2027-01-01",
+      "results": [
+        {
+          "where": "license a",
+          "claim": "Usually not needed.",
+          "source": "onet-philosophy-and-religion-teacher-licenses",
+          "result": "supported",
+          "why": "Fixed. The record's title now matches the page's own title, 'National Licenses: 25-1126.00 - Philosophy and Religion Teachers, Postsecondary'. I opened the page again, and the passage 'No licenses were found nationwide.' still matches word for word. It covers nationwide licenses only, and the state lookups checked in round 1 support the rest of 'usually'.",
+          "sendTo": "nobody"
+        }
+      ]
+    }
+  ]
+}
