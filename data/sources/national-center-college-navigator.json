@@ -1,0 +1,11 @@
+{
+  "title": "College Navigator",
+  "organization": "National Center for Education Statistics",
+  "link": "https://nces.ed.gov/collegenavigator/",
+  "kind": "official",
+  "covers": {
+    "area": "country"
+  },
+  "date": "none",
+  "lastChecked": "2027-01-01"
+}
