@@ -1,0 +1,57 @@
+{
+  "blsCode": "23-2011",
+  "name": "Paralegal",
+  "description": {
+    "text": "Helps lawyers by gathering facts, researching laws and writing legal papers.[a][b] It can be stressful, with tight deadlines.[c]",
+    "proof": {
+      "a": {
+        "source": "bls-paralegals-and-legal-assistants",
+        "passage": "Paralegals and legal assistants support lawyers by performing a variety of tasks, such as maintaining and organizing files, conducting legal research, and drafting documents."
+      },
+      "b": {
+        "source": "bls-paralegals-and-legal-assistants",
+        "passage": "Paralegals and legal assistants typically do the following: / Investigate and gather the facts of a case / Research laws, regulations, and legal articles that are relevant to a case / Gather, organize, and maintain legal documents / Draft correspondence and legal documents, such as confirmation letters and contracts / Obtain affidavits and other formal statements that may be used as evidence in court / Help lawyers during trials with tasks such as handling exhibits, taking notes, or reviewing trial transcripts / File exhibits, briefs, appeals, and other legal documents with the appropriate court, government agency, or opposing counsel / Call clients, witnesses, lawyers, and others to schedule interviews, meetings, and depositions"
+      },
+      "c": {
+        "source": "bls-paralegals-and-legal-assistants",
+        "passage": "Their work may be stressful because it can be fast paced, and they may be required to work on multiple projects simultaneously under tight deadlines."
+      }
+    }
+  },
+  "howToStart": {
+    "text": "A paralegal certificate can work too.[a] Some employers want a bachelor’s (four-year) degree.[b]",
+    "proof": {
+      "a": {
+        "source": "bls-paralegals-and-legal-assistants",
+        "passage": "Paralegals and legal assistants typically need an associate’s degree or certificate in paralegal studies to enter the occupation."
+      },
+      "b": {
+        "source": "bls-paralegals-and-legal-assistants",
+        "passage": "Some employers prefer or require candidates to have a bachelor’s degree."
+      }
+    }
+  },
+  "license": {
+    "text": "Usually not needed.[a][b] Rules vary by state, and California limits who can be a paralegal.[c][d]",
+    "proof": {
+      "a": {
+        "source": "onet-paralegal-licenses",
+        "passage": "No licenses were found nationwide."
+      },
+      "b": {
+        "source": "onet-paralegal-licenses-california",
+        "passage": "No licenses were found in California."
+      },
+      "c": {
+        "source": "california-paralegal-law",
+        "passage": "(c) A paralegal shall possess at least one of the following: / (1) A certificate of completion of a paralegal program approved by the American Bar Association. / (2) A certificate of completion of a paralegal program at, or a degree from, a postsecondary institution that requires the successful completion of a minimum of 24 semester, or equivalent, units in law-related courses and that has been accredited by a national or regional accrediting organization or approved by the Bureau for Private Postsecondary and Vocational Education. / (3) A baccalaureate degree or an advanced degree in any subject, a minimum of one year of law-related experience under the supervision of an attorney who has been an active member of the State Bar of California for at least the preceding three years or who has practiced in the federal courts of this state for at least the preceding three years, and a written declaration from this attorney stating that the person is qualified to perform paralegal tasks."
+      },
+      "d": {
+        "source": "north-carolina-paralegal-certification",
+        "passage": "The program is voluntary. A paralegal may choose not to be certified and still perform substantive legal work under the supervision of a lawyer using the titles “paralegal” and “legal paralegal”. Obtaining certification is not a requirement to be employed as a paralegal/legal paralegal or to call oneself a paralegal in North Carolina."
+      }
+    }
+  },
+  "mostlySelfEmployed": false,
+  "artOrDesign": false
+}

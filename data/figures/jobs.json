@@ -126,6 +126,90 @@
     }
   },
   {
+    "id": "lawyer",
+    "blsCode": "23-1011",
+    "blsName": "Lawyers",
+    "pay": {
+      "per": "year",
+      "median": {
+        "amount": 159670
+      },
+      "low": {
+        "amount": 78360
+      },
+      "high": {
+        "amount": 351600
+      }
+    },
+    "degreeToStart": "Doctoral or professional degree",
+    "growth": 4.7,
+    "openings": 28700,
+    "jobsToday": 863700,
+    "aiRating": "Very high",
+    "whoHires": [
+      {
+        "employer": "Legal services",
+        "share": 52
+      },
+      {
+        "employer": "Local government, excluding education and hospitals",
+        "share": 8
+      },
+      {
+        "employer": "State government, excluding education and hospitals",
+        "share": 7
+      }
+    ],
+    "sources": {
+      "pay": "bls-pay",
+      "outlook": "bls-outlook",
+      "aiRating": "bls-ai",
+      "whoHires": "bls-employers"
+    }
+  },
+  {
+    "id": "management-analyst",
+    "blsCode": "13-1111",
+    "blsName": "Management Analysts",
+    "pay": {
+      "per": "year",
+      "median": {
+        "amount": 101860
+      },
+      "low": {
+        "amount": 60640
+      },
+      "high": {
+        "amount": 171640
+      }
+    },
+    "degreeToStart": "Bachelor's degree",
+    "growth": 10.1,
+    "openings": 94100,
+    "jobsToday": 1077100,
+    "aiRating": "Very high",
+    "whoHires": [
+      {
+        "employer": "Management, scientific, and technical consulting services",
+        "share": 21
+      },
+      {
+        "employer": "Federal government",
+        "share": 8
+      },
+      {
+        "employer": "Insurance carriers and related activities",
+        "share": 7
+      }
+    ],
+    "sources": {
+      "pay": "bls-pay",
+      "outlook": "bls-outlook",
+      "aiRating": "bls-ai",
+      "whoHires": "bls-employers"
+    }
+  },
+  {
     "id": "middle-school-teacher",
     "blsCode": "25-2022",
     "blsName": "Middle School Teachers, Except Special and Career/Technical Education",
@@ -242,6 +326,86 @@
       {
         "employer": "Outpatient care centers",
         "share": 9
+      }
+    ],
+    "sources": {
+      "pay": "bls-pay",
+      "outlook": "bls-outlook",
+      "aiRating": "bls-ai",
+      "whoHires": "bls-employers"
+    }
+  },
+  {
+    "id": "paralegal",
+    "blsCode": "23-2011",
+    "blsName": "Paralegals and Legal Assistants",
+    "pay": {
+      "per": "year",
+      "median": {
+        "amount": 62890
+      },
+      "low": {
+        "amount": 44740
+      },
+      "high": {
+        "amount": 101500
+      }
+    },
+    "degreeToStart": "Associate's degree",
+    "growth": -0.3,
+    "openings": 40800,
+    "jobsToday": 404900,
+    "aiRating": "High",
+    "whoHires": [
+      {
+        "employer": "Legal services",
+        "share": 75
+      },
+      {
+        "employer": "Local government, excluding education and hospitals",
+        "share": 5
+      },
+      {
+        "employer": "Federal government",
+        "share": 4
+      }
+    ],
+    "sources": {
+      "pay": "bls-pay",
+      "outlook": "bls-outlook",
+      "aiRating": "bls-ai",
+      "whoHires": "bls-employers"
+    }
+  },
+  {
+    "id": "philosophy-or-religion-professor",
+    "blsCode": "25-1126",
+    "blsName": "Philosophy and Religion Teachers, Postsecondary",
+    "pay": {
+      "per": "year",
+      "median": {
+        "amount": 80260
+      },
+      "low": {
+        "amount": 49140
+      },
+      "high": {
+        "amount": 139580
+      }
+    },
+    "degreeToStart": "Doctoral or professional degree",
+    "growth": 2,
+    "openings": 1800,
+    "jobsToday": 26800,
+    "aiRating": "Very high",
+    "whoHires": [
+      {
+        "employer": "Junior colleges, colleges, universities, and professional schools; private (6112,3)",
+        "share": 70
+      },
+      {
+        "employer": "Junior colleges, colleges, universities, and professional schools; state and local (6112,3)",
+        "share": 28
       }
     ],
     "sources": {

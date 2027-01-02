@@ -1,0 +1,53 @@
+{
+  "blsCode": "25-1126",
+  "name": "Philosophy or religion professor",
+  "description": {
+    "text": "Teaches college courses, leads discussions and grades papers.[a][b] Some do research.[c] Part-time college teaching is common.[d]",
+    "proof": {
+      "a": {
+        "source": "onet-philosophy-and-religion-teachers",
+        "passage": "Teach courses in philosophy, religion, and theology. Includes both teachers primarily engaged in teaching and those who do a combination of teaching and research."
+      },
+      "b": {
+        "source": "onet-philosophy-and-religion-teachers",
+        "passage": "Evaluate and grade students' class work, assignments, and papers. / Initiate, facilitate, and moderate classroom discussions. / Prepare and deliver lectures to undergraduate or graduate students and the community on topics such as ethics, logic, and contemporary religious thought."
+      },
+      "c": {
+        "source": "onet-philosophy-and-religion-teachers",
+        "passage": "Teach courses in philosophy, religion, and theology. Includes both teachers primarily engaged in teaching and those who do a combination of teaching and research."
+      },
+      "d": {
+        "source": "bls-postsecondary-teachers",
+        "passage": "Most postsecondary teachers work full time, although part-time work is common."
+      }
+    }
+  },
+  "howToStart": {
+    "text": "Community colleges may accept a master’s degree.[a] Full-time jobs will likely be limited.[b]",
+    "proof": {
+      "a": {
+        "source": "bls-postsecondary-teachers",
+        "passage": "Community colleges may hire those with a master’s degree. However, some institutions prefer that applicants have a Ph.D."
+      },
+      "b": {
+        "source": "bls-postsecondary-teachers",
+        "passage": "In all disciplines, there is expected to be a limited number of full-time nontenure and full-time tenure positions."
+      }
+    }
+  },
+  "license": {
+    "text": "Usually not needed.[a][b]",
+    "proof": {
+      "a": {
+        "source": "onet-philosophy-and-religion-teacher-licenses",
+        "passage": "No licenses were found nationwide."
+      },
+      "b": {
+        "source": "onet-philosophy-and-religion-teacher-licenses-california",
+        "passage": "No licenses were found in California."
+      }
+    }
+  },
+  "mostlySelfEmployed": false,
+  "artOrDesign": false
+}
