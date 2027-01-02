@@ -91,6 +91,7 @@ What changed in Major Eye Test, newest first.
 ### Changed
 
 - Two guide skills have rules that Richard approved after the Nursing test. `guide-researcher` never uses a browser's name or any other header to get past a site's refusal, and marks what it reads another way as `exactText: false`. `guide-drafter` rereads the whole field after each fix, so a fix can't drop an explanation, a limit or a source marker.
+- `guide-checker` has the same rule about downloads as `guide-researcher`. When a site refuses one, it says in its report that it read the page another way.
 - How it works now says that Claude, an AI tool, researches, drafts and checks each guide, and that a person reviews it before students see it. Richard approved the sentence on January 1, 2027. `research/README.md` shows the steps that make it true.
 - The note on “A day in the life” in every guide now says “An example day. Real days vary.” Richard approved it on January 1, 2027.
 - The pay note on every guide now says pay “covers employees in each job”, instead of “everyone”. Government pay figures leave out people who work for themselves. Richard approved it on January 1, 2027.
