@@ -4,7 +4,7 @@
   "reviewerNotes": [
     {
       "about": "day in the life",
-      "note": "Facts behind each stop: 9 am, f46 and f47. 10:30 am, f50. 11 am, f49 and f52, with “dense” from f13. 2 pm, f53. 6:30 pm, f51. The 10:30 am time is my choice, because the source gives no time for office hours. The other times are in the evidence. Both students are in England, and the stops are mixed from two different days, so it isn’t one person’s day. No U.S. account with times was found."
+      "note": "Facts behind each stop: 9 am, f46 and f47. 11 am, f49 and f52, with “dense” from f13. 2 pm, f53. 6:30 pm, f51. All the times are in the evidence. The reviewer had the office hours stop removed, because the source gives no time for it (f50). Both students are in England, and the stops are mixed from two different days, so it isn’t one person’s day. No U.S. account with times was found."
     },
     {
       "about": "sliders and interest scores",
@@ -20,7 +20,7 @@
     },
     {
       "about": "careers, management analyst",
-      "note": "The line is one graduate’s own view, chosen by their college to promote the major. The job’s own text already says it usually takes several years of related work."
+      "note": "The reviewer chose this wording, and it replaces one graduate’s own view. “One of the more common jobs” (f121) comes from the government’s list of the ten jobs that employ the most workers with a philosophy or religion degree in 2024. They can’t be split by major. Management analysts are 2% of them. Five jobs on the list have a higher share, and four others have the same share. “Many fields of study” (f122) is about what you study. The source’s next sentence names business, social science and engineering as examples, not philosophy. The job’s own text already says it usually takes several years of related work. bls.gov refused a plain download, so both passages were read through a page-reading tool. Compare them with the pages before signing: https://www.bls.gov/ooh/field-of-degree/philosophy-and-religion/philosophy-and-religion-field-of-degree.htm and https://www.bls.gov/ooh/business-and-financial/management-analysts.htm"
     },
     {
       "about": "careers, professor",
@@ -236,11 +236,6 @@
           "detail": "A small group discusses whether people have free will."
         },
         {
-          "time": "10:30 am",
-          "activity": "Office hours",
-          "detail": "Ask the teacher for help, one-on-one."
-        },
-        {
           "time": "11 am",
           "activity": "Reading",
           "detail": "Work through the dense reading for the next class."
@@ -326,11 +321,15 @@
       {
         "job": "management-analyst",
         "line": {
-          "text": "One University of Wisconsin–Madison graduate in consulting says they use philosophy at work almost all the time.[a]",
+          "text": "It’s one of the more common jobs for workers with a philosophy or religion degree.[a] Many fields of study can lead here.[b]",
           "proof": {
             "a": {
-              "source": "wisconsin-philosophy-careers",
-              "passage": "I can say that I think I use philosophy in my job almost 100% of the time. / To me, philosophy was all about being able to ask the right questions to get at the heart of matters so this is this translates very well."
+              "source": "bls-philosophy-and-religion-degree",
+              "passage": "Top-employing occupations for workers with a philosophy and religion degree / Occupation: Management analysts / Percent degree holders in this field, this occupation, 2024: 2 / Percent of this occupation with an advanced degree, 2024: 35 / Percent growth, projected 2025–35: 10 / Typical entry-level education: Bachelor’s degree"
+            },
+            "b": {
+              "source": "bls-management-analysts",
+              "passage": "Management analysts address a range of topics, and many fields of study provide a suitable educational background."
             }
           }
         }

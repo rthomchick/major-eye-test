@@ -1,6 +1,6 @@
 {
   "id": "philosophy",
-  "version": "f9bf3c383667",
+  "version": "ccfc71c1812f",
   "rounds": [
     {
       "round": 1,
@@ -921,6 +921,60 @@
           "link": "https://kinginstitute.stanford.edu/king-papers/documents/purpose-education",
           "result": "writing-problem",
           "why": "Copied from round 1, because the setup line hasn’t changed. I didn’t open the page again. The words are right, but King goes on to say that thinking isn’t enough without character, and the setup line doesn’t say so."
+        }
+      ]
+    },
+    {
+      "round": 3,
+      "date": "2027-01-01",
+      "results": [
+        {
+          "where": "careers.jobs management-analyst a",
+          "claim": "It’s one of the more common jobs for workers with a philosophy or religion degree.",
+          "source": "bls-philosophy-and-religion-degree",
+          "result": "supported",
+          "why": "Management analysts are one of ten jobs in the page’s “Top-employing occupations” table, with 2%. Five jobs have a higher share and four others also have 2%, so “one of the more common” is as strong as this can get. The data combines philosophy and religion, and the line says so. The page refused a plain download, and the page-reading tool restates tables, so a person should compare it with the page.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "careers.jobs management-analyst b",
+          "claim": "Many fields of study can lead here.",
+          "source": "bls-management-analysts",
+          "result": "supported",
+          "why": "The page-reading tool gave the same sentence, word for word. The next one says fields “may include” business, social science and engineering. It doesn’t name philosophy, and the line doesn’t say it does. The usual need for several years of related work is in the job’s own text. The page refused a plain download, so a person should compare it. Its date, August 27, 2026, matches the source record.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "whatItsLike.dayInTheLife",
+          "claim": "9 am discussion class, 11 am reading and 6:30 pm club practice, after the 10:30 am stop was removed.",
+          "source": "york-philosophy-student-day",
+          "result": "supported",
+          "why": "The office hours stop is gone, and nothing else in the student text mentions it. The page gives 9am and 6:30pm, and says the rest of a morning with a seminar goes to reading for the next ones. The other four stops haven’t changed.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "whatItsLike.dayInTheLife",
+          "claim": "11 am reading and 2 pm part-time job, after the 10:30 am stop was removed.",
+          "source": "manchester-philosophy-student-day",
+          "result": "supported",
+          "why": "The page gives both times: “a little studying” at 11am, and the commute to a tutoring job at 2pm. So the reviewer note is right that all the times left are in the evidence.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "getReady.howYouGetIn",
+          "claim": "Reviewer note “how you get in”: Berkeley’s page gives no GPA for choosing the major.",
+          "source": "uc-berkeley-philosophy-faq",
+          "result": "supported",
+          "why": "Fixed since round 2. The page’s GPA rule for the major is about earning the degree, and the note now says “for choosing the major”.",
+          "sendTo": "nobody"
+        }
+      ],
+      "quotes": [
+        {
+          "words": "The function of education, therefore, is to teach one to think intensively and to think critically.",
+          "link": "https://kinginstitute.stanford.edu/king-papers/documents/purpose-education",
+          "result": "writing-problem",
+          "why": "Copied from round 2, because the setup line still hasn’t changed. I didn’t open the page again. The words are right, but King goes on to say that thinking isn’t enough without character, and the setup line doesn’t say so."
         }
       ]
     }

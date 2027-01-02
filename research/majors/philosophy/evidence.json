@@ -1231,6 +1231,27 @@
       "passage": "Introduction to Philosophy provides an overview of a common range of philosophical topics for a first- or second-year general education philosophy course.",
       "exactText": true,
       "covers": "OpenStax’s own book. Reading it doesn’t give college credit. Using it to fill in topics is advice, not something the page says."
+    },
+    {
+      "id": "f121",
+      "question": "q20",
+      "field": "careers.jobs.line",
+      "fact": "Management analyst is one of the ten jobs that employ the most workers with a philosophy or religion degree.",
+      "source": "bls-philosophy-and-religion-degree",
+      "passage": "Top-employing occupations for workers with a philosophy and religion degree / Occupation: Management analysts / Percent degree holders in this field, this occupation, 2024: 2 / Percent of this occupation with an advanced degree, 2024: 35 / Percent growth, projected 2025–35: 10 / Typical entry-level education: Bachelor’s degree",
+      "exactText": false,
+      "covers": "Workers with a philosophy or religion degree, whole U.S., 2024. The data combines the two and can’t be split. The table lists ten jobs. Five have a higher share, and four others have the same share as management analysts. The reading tool gave the table in its own layout.",
+      "figureLeftOut": "2% of these workers are management analysts"
+    },
+    {
+      "id": "f122",
+      "question": "q20",
+      "field": "careers.jobs.line",
+      "fact": "Management analysts can come from many fields of study.",
+      "source": "bls-management-analysts",
+      "passage": "Management analysts address a range of topics, and many fields of study provide a suitable educational background.",
+      "exactText": false,
+      "covers": "Management analysts, whole U.S. Page last changed August 27, 2026. It’s about the field of study only. The same page says they typically need several years of related work experience (f37, f96), and the next sentence names business, social science and engineering as examples, not philosophy."
     }
   ],
   "gaps": [
@@ -1297,11 +1318,11 @@
     "f97’s passage is only a row label, because the table puts each value under a column heading. The value in “figureLeftOut” is from the “Philosophy and religious studies” column.",
     "PLATO’s online philosophy classes for high school students aren’t saved, because they cost money and the style guide puts a free option first. It offers financial help: https://plato-philosophy.org/high-school-students/",
     "Photo: picked from its Unsplash page and not downloaded. It shows people listening from behind, with no faces. Their ages aren’t stated. Look at the full-size photo before approving.",
-    "Videos: both list English captions added by the channel as well as automatic ones, but nobody has watched them. Each is a college’s own promotion. Check them before use."
+    "Videos: both list English captions added by the channel as well as automatic ones, but nobody has watched them. Each is a college’s own promotion. Check them before use.",
+    "Reviewer’s change, management analyst: f121 backs “one of the more common jobs” and f122 backs “many fields of study”. The share is small, 2%, and the same as four other jobs in the table, so don’t make the line stronger. bls.gov refused the download again (error 403), so both were read twice through the page-reading tool. A person should compare them with the pages."
   ],
   "changed": [
-    "f5",
-    "f75",
-    "f112"
+    "f121",
+    "f122"
   ]
 }
