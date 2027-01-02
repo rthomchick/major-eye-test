@@ -77,6 +77,7 @@ The guide can only show figures that scripts fill in. The marked spots allowed a
 Save one record in `data/sources/` for each page your facts use. The schema has its shape.
 - First look for the same link in `data/sources/` and `data/figures/sources.json`. If it's there, use that ID and don't change the record. If the record looks wrong, flag it.
 - Name a new file after the organization and page, such as `organization-page-topic.json`.
+- Copy the page's whole title.
 
 When you finish, run `node scripts/check.ts`. If it says that two records are the same page and one is your new one, delete yours, whichever one it names, and use the other ID in your evidence. Then confirm that the other record is still there. If another researcher just deleted it, save it again under that ID. A warning that nothing uses your source yet is fine.
 
@@ -84,7 +85,7 @@ When you finish, run `node scripts/check.ts`. If it says that two records are th
 
 Guides only. All three are optional, so never stop for one.
 - **Photo:** pick one that follows the photo rules in `docs/spec.md`, and give a crop center. Save it in `suggestions.json`. Don't download it, because other researchers may be running. The session that called you downloads and crops it afterwards. Don't pick job photos yet: they wait until after the tester round.
-- **Quotes:** up to three. Follow the rules on the Quote page and the limit in `data/character-limits.json`. Open the original source and copy the exact words. Suggest a quote only if the page you opened proves its year. Read the text around it before you write the setup line.
+- **Quotes:** up to three. Follow the rules on the Quote page and the limit in `data/character-limits.json`. Open the original source and copy the exact words. Suggest a quote only if the page you opened proves its year. Read the text around it before you write the setup line. Don't suggest a quote if the text around it changes its meaning.
 - **Videos:** up to three. Say if you couldn't tell whether one has captions. The reviewer checks that.
 
 If a tool you need isn't available, skip that part and flag it.
