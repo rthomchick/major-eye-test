@@ -1,0 +1,277 @@
+{
+  "id": "paralegal",
+  "date": "2027-01-01",
+  "facts": [
+    {
+      "id": "f1",
+      "question": "description",
+      "field": "description",
+      "fact": "Paralegals support lawyers with many tasks, such as keeping files in order, doing legal research and drafting documents.",
+      "source": "bls-paralegals-and-legal-assistants",
+      "passage": "Paralegals and legal assistants support lawyers by performing a variety of tasks, such as maintaining and organizing files, conducting legal research, and drafting documents.",
+      "exactText": false,
+      "covers": "Paralegals and legal assistants, whole U.S. Page last changed November 30, 2026."
+    },
+    {
+      "id": "f2",
+      "question": "description",
+      "field": "description",
+      "fact": "Typical work includes gathering the facts of a case, researching laws, organizing and drafting legal documents, collecting formal statements, helping during trials, filing papers with courts, and calling people to set up interviews and meetings.",
+      "source": "bls-paralegals-and-legal-assistants",
+      "passage": "Paralegals and legal assistants typically do the following: / Investigate and gather the facts of a case / Research laws, regulations, and legal articles that are relevant to a case / Gather, organize, and maintain legal documents / Draft correspondence and legal documents, such as confirmation letters and contracts / Obtain affidavits and other formal statements that may be used as evidence in court / Help lawyers during trials with tasks such as handling exhibits, taking notes, or reviewing trial transcripts / File exhibits, briefs, appeals, and other legal documents with the appropriate court, government agency, or opposing counsel / Call clients, witnesses, lawyers, and others to schedule interviews, meetings, and depositions",
+      "exactText": false,
+      "covers": "Paralegals and legal assistants, whole U.S. Page last changed November 30, 2026. It says “typically”. The slashes separate items in the page’s list."
+    },
+    {
+      "id": "f3",
+      "question": "description",
+      "field": "description",
+      "fact": "Paralegals help lawyers by looking into facts, preparing legal documents or researching past court decisions.",
+      "source": "onet-paralegals",
+      "passage": "Assist lawyers by investigating facts, preparing legal documents, or researching legal precedent. Conduct research to support a legal proceeding, to formulate a defense, or to initiate legal action.",
+      "exactText": true,
+      "covers": "Paralegals and legal assistants, whole U.S. O*NET record updated 2026. The page joins the tasks with “or”, so one paralegal may not do all of them."
+    },
+    {
+      "id": "f4",
+      "question": "description",
+      "field": "description",
+      "fact": "Tasks include preparing and organizing documents, checking public records and other sources for facts, getting exhibits ready for trial, meeting with clients to talk about cases, and managing lawyers’ calendars.",
+      "source": "onet-paralegals",
+      "passage": "Prepare affidavits or other documents, such as legal correspondence, and organize and maintain documents in paper or electronic filing system. / Investigate facts and law of cases and search pertinent sources, such as public records and internet sources, to determine causes of action and to prepare cases. / Prepare for trial by performing tasks such as organizing exhibits. / Meet with clients and other professionals to discuss details of cases. / Manage attorneys' calendars and schedule meetings.",
+      "exactText": true,
+      "covers": "Paralegals and legal assistants, whole U.S. O*NET record updated 2026. The slashes separate items in the page’s task list, and other items sit between some of them."
+    },
+    {
+      "id": "f5",
+      "question": "description",
+      "field": "description",
+      "fact": "The work may depend on the kind of law.",
+      "source": "bls-paralegals-and-legal-assistants",
+      "passage": "Specific duties for paralegals and legal assistants may vary depending on the area, such as bankruptcy or intellectual property, or type of law in which they work.",
+      "exactText": false,
+      "covers": "Paralegals and legal assistants, whole U.S. Page last changed November 30, 2026. It says “may”."
+    },
+    {
+      "id": "f6",
+      "question": "description",
+      "field": "description",
+      "fact": "In small firms, paralegals may work on a whole case. In larger firms, they may work on one part of it.",
+      "source": "bls-paralegals-and-legal-assistants",
+      "passage": "In small firms, for example, they may work on all aspects of a case from beginning to end. / In larger firms, they may work on a particular phase of a case, such as helping to prepare witnesses for deposition or trial.",
+      "exactText": false,
+      "covers": "Paralegals and legal assistants, whole U.S. Page last changed November 30, 2026. Both sentences say “may”."
+    },
+    {
+      "id": "f7",
+      "question": "description",
+      "field": "description",
+      "fact": "Paralegals work mostly in offices, and may sometimes travel, such as to go with lawyers to trials.",
+      "source": "bls-paralegals-and-legal-assistants",
+      "passage": "Paralegals and legal assistants work primarily in offices. / Occasional travel may be required, such as to accompany attorneys to depositions or trials.",
+      "exactText": false,
+      "covers": "Paralegals and legal assistants, whole U.S. Page last changed November 30, 2026."
+    },
+    {
+      "id": "f8",
+      "question": "description",
+      "field": "description",
+      "fact": "The work may be stressful. It can move fast, and paralegals may have several projects at once with tight deadlines.",
+      "source": "bls-paralegals-and-legal-assistants",
+      "passage": "Their work may be stressful because it can be fast paced, and they may be required to work on multiple projects simultaneously under tight deadlines.",
+      "exactText": false,
+      "covers": "Paralegals and legal assistants, whole U.S. Page last changed November 30, 2026. It says “may” and “can”."
+    },
+    {
+      "id": "f9",
+      "question": "description",
+      "field": "description",
+      "fact": "Most paralegals work full time.",
+      "source": "bls-paralegals-and-legal-assistants",
+      "passage": "Most paralegals and legal assistants work full time.",
+      "exactText": false,
+      "covers": "Paralegals and legal assistants, whole U.S. Page last changed November 30, 2026."
+    },
+    {
+      "id": "f10",
+      "question": "description",
+      "field": "description",
+      "fact": "In O*NET’s survey, most paralegals said they sit almost all the time, and most said being exact is extremely important.",
+      "source": "onet-paralegals",
+      "passage": "Importance of Being Exact or Accurate / — 79% responded “Extremely important.” / Spend Time Sitting / — 80% responded “Continually or almost continually.”",
+      "exactText": true,
+      "covers": "Paralegals and legal assistants who answered O*NET’s survey, whole U.S. O*NET record updated 2026. The slashes separate lines on the page.",
+      "figureLeftOut": "79% said being exact is “Extremely important”; 80% sit “Continually or almost continually”"
+    },
+    {
+      "id": "f11",
+      "question": "description",
+      "field": "description",
+      "fact": "In O*NET’s survey, some paralegals said their typical work week is longer than a standard full-time week.",
+      "source": "onet-paralegals",
+      "passage": "Duration of Typical Work Week / — 37% responded “More than 40 hours.”",
+      "exactText": true,
+      "covers": "Paralegals and legal assistants who answered O*NET’s survey, whole U.S. O*NET record updated 2026. The slash separates lines on the page.",
+      "figureLeftOut": "37% responded “More than 40 hours”"
+    },
+    {
+      "id": "f12",
+      "question": "howToStart",
+      "field": "howToStart",
+      "fact": "Paralegals typically need an associate (community college) degree or a certificate in paralegal studies.",
+      "source": "bls-paralegals-and-legal-assistants",
+      "passage": "Paralegals and legal assistants typically need an associate’s degree or certificate in paralegal studies to enter the occupation.",
+      "exactText": false,
+      "covers": "Paralegals and legal assistants, whole U.S. Page last changed November 30, 2026. It says “typically”."
+    },
+    {
+      "id": "f13",
+      "question": "howToStart",
+      "field": "howToStart",
+      "fact": "Some employers prefer a bachelor’s degree. Others may take someone with a high school diploma and experience.",
+      "source": "bls-paralegals-and-legal-assistants",
+      "passage": "Some employers prefer to hire candidates who have a bachelor’s degree; others may consider candidates who have a high school diploma and experience.",
+      "exactText": false,
+      "covers": "Paralegals and legal assistants, whole U.S. Page last changed November 30, 2026. It says “some” and “may”."
+    },
+    {
+      "id": "f14",
+      "question": "howToStart",
+      "field": "howToStart",
+      "fact": "Some employers prefer or require a bachelor’s degree.",
+      "source": "bls-paralegals-and-legal-assistants",
+      "passage": "Some employers prefer or require candidates to have a bachelor’s degree.",
+      "exactText": false,
+      "covers": "Paralegals and legal assistants, whole U.S. Page last changed November 30, 2026. It says “some”."
+    },
+    {
+      "id": "f15",
+      "question": "howToStart",
+      "field": "howToStart",
+      "fact": "Many people who have a bachelor’s degree for this job majored in a subject such as social science or business, and also earned a paralegal certificate.",
+      "source": "bls-paralegals-and-legal-assistants",
+      "passage": "Many of these candidates major in a subject such as social science or business and earn a certificate in paralegal studies.",
+      "exactText": false,
+      "covers": "Paralegals and legal assistants, whole U.S. Page last changed November 30, 2026. “These candidates” are the ones with a bachelor’s degree, from the sentence before it. The majors are examples. The page doesn’t mention philosophy."
+    },
+    {
+      "id": "f16",
+      "question": "howToStart",
+      "field": "howToStart",
+      "fact": "Employers sometimes hire people with no legal experience or schooling and train them on the job.",
+      "source": "bls-paralegals-and-legal-assistants",
+      "passage": "Employers sometimes hire candidates who have no legal experience or legal education and train them on the job.",
+      "exactText": false,
+      "covers": "Paralegals and legal assistants, whole U.S. Page last changed November 30, 2026. It says “sometimes”."
+    },
+    {
+      "id": "f17",
+      "question": "howToStart",
+      "field": "howToStart",
+      "fact": "In O*NET’s survey about new hires, a bachelor’s degree was the most common answer. Smaller shares said an associate degree or a high school diploma.",
+      "source": "onet-paralegals",
+      "passage": "How much education does a new hire need to perform a job in this occupation? Respondents said: / 37% / responded: / Bachelor’s degree required / 20% / responded: / Associate’s degree or other 2-year degree required / 19% / responded: / High school diploma or equivalent required",
+      "exactText": true,
+      "covers": "People who answered O*NET’s survey about this job, whole U.S. O*NET record updated 2026. The page shows only these three answers, and they don’t add up to everyone. The slashes separate lines on the page.",
+      "figureLeftOut": "37% bachelor’s degree, 20% associate’s degree or other 2-year degree, 19% high school diploma or equivalent"
+    },
+    {
+      "id": "f18",
+      "question": "license",
+      "field": "license",
+      "fact": "Certification isn’t required, but some employers prefer or require people to have finished a paralegal certification program.",
+      "source": "bls-paralegals-and-legal-assistants",
+      "passage": "Although not required, some employers prefer or require candidates to have completed a paralegal certification program.",
+      "exactText": false,
+      "covers": "Paralegals and legal assistants, whole U.S. Page last changed November 30, 2026. Certification isn’t the same as a state license. The sentence sits under “Licenses, Certifications, and Registrations”, and that section doesn’t mention a license."
+    },
+    {
+      "id": "f19",
+      "question": "license",
+      "field": "license",
+      "fact": "Getting certified typically means passing an exam.",
+      "source": "bls-paralegals-and-legal-assistants",
+      "passage": "Certification typically requires passage of an examination.",
+      "exactText": false,
+      "covers": "Paralegals and legal assistants, whole U.S. Page last changed November 30, 2026. It says “typically”. This is about certification, which isn’t required."
+    },
+    {
+      "id": "f20",
+      "question": "license",
+      "field": "license",
+      "fact": "O*NET’s license lookup finds no nationwide license for this job.",
+      "source": "onet-paralegal-licenses",
+      "passage": "No licenses were found nationwide.",
+      "exactText": true,
+      "covers": "Nationwide licenses for paralegals and legal assistants. The page has no date. It doesn’t cover licenses from single states, which have their own pages in the same lookup."
+    },
+    {
+      "id": "f21",
+      "question": "license",
+      "field": "license",
+      "fact": "O*NET’s license lookup finds no license for this job in California.",
+      "source": "onet-paralegal-licenses-california",
+      "passage": "No licenses were found in California.",
+      "exactText": true,
+      "covers": "California only, as an example. The page has no date. The same lookup, opened for every state and D.C. on January 1, 2027, gave the same answer for 49 of the 51. The other two, North Carolina and Arizona, are in the last two facts. No license doesn’t mean no rules, as the next fact shows.",
+      "figureLeftOut": "49 of 51 (50 states and D.C.)"
+    },
+    {
+      "id": "f22",
+      "question": "license",
+      "field": "license",
+      "fact": "California law sets who can work as a paralegal. They need at least one thing on a list, such as finishing an approved paralegal program, or having a bachelor’s degree in any subject plus supervised legal experience and a lawyer’s written statement.",
+      "source": "california-paralegal-law",
+      "passage": "(c) A paralegal shall possess at least one of the following: / (1) A certificate of completion of a paralegal program approved by the American Bar Association. / (2) A certificate of completion of a paralegal program at, or a degree from, a postsecondary institution that requires the successful completion of a minimum of 24 semester, or equivalent, units in law-related courses and that has been accredited by a national or regional accrediting organization or approved by the Bureau for Private Postsecondary and Vocational Education. / (3) A baccalaureate degree or an advanced degree in any subject, a minimum of one year of law-related experience under the supervision of an attorney who has been an active member of the State Bar of California for at least the preceding three years or who has practiced in the federal courts of this state for at least the preceding three years, and a written declaration from this attorney stating that the person is qualified to perform paralegal tasks.",
+      "exactText": false,
+      "covers": "California only. The law also lists a fourth way, a high school diploma plus experience, but that experience had to be finished by December 31, 2003. Last changed January 1, 2007. The page says it was checked on December 21, 2026. The slashes separate items in the list.",
+      "figureLeftOut": "24 semester units in law-related courses; or at least 1 year of law-related experience with a bachelor’s degree"
+    },
+    {
+      "id": "f23",
+      "question": "license",
+      "field": "license",
+      "fact": "In California, paralegals can’t give legal advice or represent a client in court.",
+      "source": "california-paralegal-law",
+      "passage": "(b) Notwithstanding subdivision (a), a paralegal shall not do the following: / (1) Provide legal advice. / (2) Represent a client in court.",
+      "exactText": false,
+      "covers": "California only. The law lists more limits after these two. It does let paralegals represent clients before some government agencies when a rule allows it. Last changed January 1, 2007. The slashes separate items in the list."
+    },
+    {
+      "id": "f24",
+      "question": "license",
+      "field": "license",
+      "fact": "North Carolina’s state bar certifies paralegals, but it’s a choice. Paralegals there don’t need it to get hired or to use the name.",
+      "source": "north-carolina-paralegal-certification",
+      "passage": "The program is voluntary. A paralegal may choose not to be certified and still perform substantive legal work under the supervision of a lawyer using the titles “paralegal” and “legal paralegal”. Obtaining certification is not a requirement to be employed as a paralegal/legal paralegal or to call oneself a paralegal in North Carolina.",
+      "exactText": true,
+      "covers": "North Carolina only. The page has no date. This is the one license O*NET’s lookup lists for this job in North Carolina, as “Certified Paralegal”."
+    },
+    {
+      "id": "f25",
+      "question": "license",
+      "field": "license",
+      "fact": "In Arizona, people who prepare legal documents without a lawyer supervising them must be certified.",
+      "source": "arizona-legal-document-preparers",
+      "passage": "All individuals and businesses preparing legal documents without the supervision of an attorney in good standing with the State Bar of Arizona, must be certified pursuant to Rule 31, and Arizona Codes of Judicial Administration § 7-208 and § 7-201.",
+      "exactText": true,
+      "covers": "Arizona only. The page has no date. It covers people who work without a lawyer’s supervision, so it isn’t a rule for paralegals who work for a lawyer. This is the one license O*NET’s lookup lists for this job in Arizona, as “Legal Document Preparer”."
+    }
+  ],
+  "gaps": [],
+  "changed": [],
+  "flags": [
+    "This job has no plan, so “question” holds the field’s name.",
+    "bls.gov refused a plain download (error 403), so its page was read with the page-reading tool, which gives long sentences in short pieces. They’re joined here. None was seen in the page’s own text, so every BLS passage is marked “exactText”: false. Each was asked for twice and matched. A person should compare them with the page.",
+    "No source says in one sentence that this job needs no license. BLS’s license section mentions only certification, which isn’t required (f18). O*NET’s lookup shows no license nationwide (f20) or in most states (f21). The text can say that a license isn’t usually needed and that rules vary by state, but not that no state has rules. California does (f22).",
+    "Certification and a license are different things. Keep them apart in the text (f18, f19, f24).",
+    "The sources differ on the degree. BLS says an associate degree or certificate is typical (f12). In O*NET’s survey, more people said a bachelor’s degree is required than said an associate degree (f17). BLS also says some employers prefer or require a bachelor’s (f14). BLS’s typical degree already shows from data, so how to start should add that some employers want a bachelor’s.",
+    "f21 saves one state page as an example. The count comes from opening all 51 pages, and a reviewer can repeat that from the state menu on the f20 page. Puerto Rico, Guam, the Virgin Islands, American Samoa and the Northern Mariana Islands also showed none.",
+    "California’s own law site (leginfo.legislature.ca.gov) refused the download and the page-reading tool (error 403 both times). california.public.law, a private site that republishes the law, refused the download (error 403) but opened in the page-reading tool, so f22 and f23 use it. The same words were then found in the state’s own 2006 bill that last changed this section: https://leginfo.ca.gov/pub/05-06/bill/asm/ab_2301-2350/ab_2303_bill_20060928_chaptered.html. Its text was downloaded and matches.",
+    "careeronestop.org refused the download (error 403). It’s the official list’s source for licenses by state. O*NET’s lookup says its license data comes from the Analyst Resource Center.",
+    "The official list names O*NET for daily tasks, not licenses. The North Carolina State Bar, the Arizona Supreme Court and California’s law aren’t on the list. The first two run the programs they describe.",
+    "Hard parts are f8, f10 and f11, so that the description isn’t only good news.",
+    "For the guides: BLS names social science and business as example majors for this job (f15), not philosophy. The philosophy guide needs its own source for anything it says about philosophy majors in this job. BLS’s outlook section also discusses AI and this job. It isn’t saved here, because it isn’t part of the job’s text.",
+    "Fix on January 1, 2027, after the checker’s first round: the title in data/sources/onet-paralegal-licenses.json was corrected to “National Licenses: 23-2011.00 - Paralegals and Legal Assistants”, which is the page’s own title. The page was opened again, and the f20 passage still matches word for word. No fact changed, so “changed” is empty and the job’s text can stay as it is."
+  ]
+}

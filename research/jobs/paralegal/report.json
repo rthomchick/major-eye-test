@@ -1,0 +1,98 @@
+{
+  "id": "paralegal",
+  "version": "7501edc69386",
+  "rounds": [
+    {
+      "round": 1,
+      "date": "2027-01-01",
+      "results": [
+        {
+          "where": "description a",
+          "claim": "Helps lawyers by gathering facts, researching laws and writing legal papers.",
+          "source": "bls-paralegals-and-legal-assistants",
+          "result": "supported",
+          "why": "The page-reading tool quoted the BLS sentence in two pieces that join up as saved: paralegals “support lawyers by performing a variety of tasks”, including “conducting legal research, and drafting documents”. It doesn’t mention gathering facts, which passage b covers. The record’s title, organization and date (November 30, 2026) match the page. The tool doesn’t show the page’s own text, so a person should still compare it.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "description b",
+          "claim": "Helps lawyers by gathering facts, researching laws and writing legal papers.",
+          "source": "bls-paralegals-and-legal-assistants",
+          "result": "supported",
+          "why": "The page-reading tool quoted the intro and all eight duties as saved. They include “Investigate and gather the facts of a case”, “Research laws, regulations, and legal articles” and “Draft correspondence and legal documents”. BLS says “typically”, which a short job description can leave out. O*NET’s page, read in its own text, says the same: “investigating facts, preparing legal documents, or researching legal precedent”.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "description c",
+          "claim": "It can be stressful, with tight deadlines.",
+          "source": "bls-paralegals-and-legal-assistants",
+          "result": "supported",
+          "why": "The page-reading tool quoted the BLS sentence in two pieces that join up as saved. “Can be” keeps BLS’s “may be”, and the sentences around it add no limit.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "howToStart a",
+          "claim": "A paralegal certificate can work too.",
+          "source": "bls-paralegals-and-legal-assistants",
+          "result": "supported",
+          "why": "The page-reading tool quoted the BLS sentence in two pieces that join up as saved: “typically need an associate’s degree or certificate in paralegal studies”. “Too” works only beside a starting degree of “Associate degree”. This job’s figures aren’t in yet, but the BLS page lists “Associate’s degree” as the typical entry-level education. Check the line again once the figures are in.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "howToStart b",
+          "claim": "Some employers want a bachelor’s (four-year) degree.",
+          "source": "bls-paralegals-and-legal-assistants",
+          "result": "supported",
+          "why": "The page-reading tool quoted the BLS sentence exactly as saved. “Want” is a fair short form of “prefer or require”, and the text keeps “some”.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "license a",
+          "claim": "Usually not needed.",
+          "source": "onet-paralegal-licenses",
+          "result": "source-problem",
+          "why": "The fact and passage are fine, but the source record’s title is wrong. The page’s title is “National Licenses: 23-2011.00 - Paralegals and Legal Assistants”, and the record leaves out “National”. Correct the title in data/sources/onet-paralegal-licenses.json. The passage “No licenses were found nationwide.” matches word for word in the page’s own text, and the sentence doesn’t need to change.",
+          "sendTo": "researcher"
+        },
+        {
+          "where": "license b",
+          "claim": "Usually not needed.",
+          "source": "onet-paralegal-licenses-california",
+          "result": "supported",
+          "why": "Read in the page’s own text, and the passage and record match. California alone can’t prove “usually”, so I opened the same lookup for all 50 states and D.C. on January 1, 2027: 49 of the 51 showed no license, as the evidence says. The other two are North Carolina’s Certified Paralegal, which is voluntary, and Arizona’s Legal Document Preparer, for people working without a lawyer’s supervision. The reviewer should know that the saved passages show only the nationwide page and one state.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "license c",
+          "claim": "Rules vary by state, and California limits who can be a paralegal.",
+          "source": "california-paralegal-law",
+          "result": "supported",
+          "why": "The law says a paralegal “shall possess at least one of the following”, so California does limit who can be one. The page-reading tool only summarized this page, but the summary matches the passage. I then read the exact words in the text of the state’s 2006 bill (AB 2303), and they match. The page says the section was last updated January 1, 2007 and verified December 21, 2026. California’s own law site returned error 403, so I couldn’t compare the current text there. The saved passage stops before a fourth way in, which closed on December 31, 2003, so the sentence still holds.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "license d",
+          "claim": "Rules vary by state, and California limits who can be a paralegal.",
+          "source": "north-carolina-paralegal-certification",
+          "result": "supported",
+          "why": "Read in the page’s own text, and the passage matches word for word. It proves the first half: North Carolina’s certification is voluntary, while California sets qualifications by law, so the rules differ. The record’s title and organization match, and I saw no publication date in the page text I read. The next sentence on the page reserves the “certified” titles for people who are certified, which doesn’t change the claim.",
+          "sendTo": "nobody"
+        }
+      ]
+    },
+    {
+      "round": 2,
+      "date": "2027-01-01",
+      "results": [
+        {
+          "where": "license a",
+          "claim": "Usually not needed.",
+          "source": "onet-paralegal-licenses",
+          "result": "supported",
+          "why": "Fixed. The record’s title is now “National Licenses: 23-2011.00 - Paralegals and Legal Assistants”, which matches the page’s own title. I opened the page again and read its own text: “No licenses were found nationwide.” still matches word for word, and the organization and link are right. As in round 1, this page covers only nationwide licenses, so “usually” also rests on the state pages.",
+          "sendTo": "nobody"
+        }
+      ]
+    }
+  ]
+}

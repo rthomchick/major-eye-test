@@ -1,0 +1,138 @@
+{
+  "id": "lawyer",
+  "version": "7cd37235d9cc",
+  "rounds": [
+    {
+      "round": 1,
+      "date": "2027-01-01",
+      "results": [
+        {
+          "where": "description a",
+          "claim": "Advises clients, researches laws and writes legal papers.",
+          "source": "bls-lawyers",
+          "result": "supported",
+          "why": "Read in the page's own text, in a browser. All six items in the BLS duties list match the saved passage word for word. They cover advising clients, legal research and preparing legal documents. The record's title, organization and date (August 27, 2026) match the page.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "description b",
+          "claim": "May go to court.",
+          "source": "bls-lawyers",
+          "result": "supported",
+          "why": "Read in the page's own text, and the sentence matches word for word. It names 'court appearances, such as in hearings and trials', and the text keeps the source's 'may'.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "description c",
+          "claim": "Often works long weeks.",
+          "source": "onet-lawyers",
+          "result": "supported",
+          "why": "Read in the page's own text: 'Duration of Typical Work Week — 66% responded “More than 40 hours.”' The page is for 23-1011.00, this job's code, and says 'Updated 2026'. 'Often' fits a typical week for about two-thirds of those who answered. 'Long' here means only more than 40 hours, so the reviewer should decide whether that reads fairly. BLS says that 'some work more than 40 hours per week', which is a looser statement and doesn't contradict this.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "description d",
+          "claim": "It can be stressful.",
+          "source": "bls-lawyers",
+          "result": "supported",
+          "why": "Read in the page's own text, and the sentence matches word for word. 'Can be' matches 'may be', and the sentences around it add no limit.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "howToStart a",
+          "claim": "Usually takes college, then law school.",
+          "source": "bls-lawyers",
+          "result": "supported",
+          "why": "Read in the page's own text, and the sentence matches word for word. The text keeps 'usually' and the order. It leaves out the 7 years of full-time study, because figures can't be typed. The notes tell the reviewer.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "howToStart b",
+          "claim": "Most law schools don’t require a specific major.",
+          "source": "bls-lawyers",
+          "result": "supported",
+          "why": "Read in the page's own text, and the sentence matches word for word. The text keeps 'most'. The rest of the sentence lists common majors, not required ones.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "license a",
+          "claim": "Usually required.",
+          "source": "bls-lawyers",
+          "result": "supported",
+          "why": "Read in the page's own text, and the sentence matches word for word. BLS says lawyers 'typically need a law degree and a state license', and 'usually' fits 'typically'.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "license b",
+          "claim": "You usually have to pass an exam called the bar.",
+          "source": "bls-lawyers",
+          "result": "supported",
+          "why": "Read in the page's own text, and the sentence matches word for word. It says 'most states' require the written bar exam, which fits 'usually'. BLS's name for it is the 'bar exam', and it uses 'the bar' for what licensed lawyers are admitted to. The same sentence also requires a character finding, which has its own result below.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "license c",
+          "claim": "Rules vary by state.",
+          "source": "bls-lawyers",
+          "result": "supported",
+          "why": "Read in the page's own text, and the sentence matches word for word: 'requirements vary by state and jurisdiction'.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "license",
+          "claim": "Left out: a background check is part of getting a law license everywhere in the U.S., and a past felony, cheating in school or a history of substance abuse may keep someone from getting one (facts f21, f25 and f26).",
+          "source": "ncbe-character-and-fitness",
+          "result": "writing-problem",
+          "why": "This is a hard fact in the evidence, and the license line leaves it out. Read in the bar examiners' own page text: 'Background investigations are a part of the admission process for all jurisdictions.' BLS's page, also read in its own text, lists character beside the exam in the sentence used for license b, and says that felony convictions, academic misconduct and substance abuse 'may disqualify an applicant'. As written, a student sees only the exam as the hurdle. Say that there's also a background check, citing f25. It can fit in 90 characters: 'Usually takes a bar exam and always a background check. Rules vary by state.' is 76, but it still has to say that a license is usually required. If the examples don't fit, keep the note asking guides to cover them.",
+          "sendTo": "drafter"
+        }
+      ]
+    },
+    {
+      "round": 2,
+      "date": "2027-01-01",
+      "results": [
+        {
+          "where": "license a",
+          "claim": "Usually required.",
+          "source": "bls-lawyers",
+          "result": "supported",
+          "why": "Read again in the page's own text, in a browser, and the sentence matches word for word. 'Typically need a law degree and a state license' fits 'usually'.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "license b",
+          "claim": "It takes a background check.",
+          "source": "ncbe-character-and-fitness",
+          "result": "supported",
+          "why": "New text since round 1. Read in the page's own text, and the sentence matches word for word: 'Background investigations are a part of the admission process for all jurisdictions.' It covers every place that licenses lawyers, so leaving out 'usually' is right. The next sentence says that not every place uses this group's own investigation service, which doesn't change that. BLS's 'most states' covers a set of three requirements together, so it doesn't contradict this. The record's title and organization match the page, which shows no date.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "license c",
+          "claim": "Usually a bar exam.",
+          "source": "bls-lawyers",
+          "result": "supported",
+          "why": "Reworded since round 1. Read in the page's own text, and the sentence matches word for word. 'Most states require that applicants... pass the written bar exam' fits 'usually'. BLS uses the name 'bar exam' too.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "license d",
+          "claim": "Rules vary by state.",
+          "source": "bls-lawyers",
+          "result": "supported",
+          "why": "Same words as license c in round 1. Read again in the page's own text, and the sentence matches word for word: 'requirements vary by state and jurisdiction'.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "license",
+          "claim": "Round 1 problem: the background check was left out (facts f21, f25 and f26).",
+          "source": "ncbe-character-and-fitness",
+          "result": "supported",
+          "why": "Fixed. The license line now names the background check and cites f25. What can go wrong in it (f26: a past felony, cheating in school or a history of substance abuse) is still not in the text. Round 1 allowed that if it didn't fit, as long as the notes ask the guides to cover it, and notes.json does. BLS's sentence for f26 was read again in the page's own text and matches.",
+          "sendTo": "nobody"
+        }
+      ]
+    }
+  ]
+}

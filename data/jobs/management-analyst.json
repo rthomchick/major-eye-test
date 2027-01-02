@@ -1,0 +1,57 @@
+{
+  "blsCode": "13-1111",
+  "name": "Management analyst",
+  "description": {
+    "text": "Interviews staff, studies data and suggests how organizations can run better.[a][b][c] Often has long hours and tight deadlines.[d]",
+    "proof": {
+      "a": {
+        "source": "onet-management-analysts",
+        "passage": "Interview personnel and conduct on-site observation to ascertain unit functions, work performed, and methods, equipment, and personnel used."
+      },
+      "b": {
+        "source": "onet-management-analysts",
+        "passage": "Analyze data gathered and develop solutions or alternative methods of proceeding."
+      },
+      "c": {
+        "source": "bls-management-analysts",
+        "passage": "Management analysts recommend ways to improve an organization’s efficiency."
+      },
+      "d": {
+        "source": "bls-management-analysts",
+        "passage": "Analysts often work many hours under tight deadlines. Some work more than 40 hours per week."
+      }
+    }
+  },
+  "howToStart": {
+    "text": "Usually takes several years of related work.[a] Some employers prefer a business master’s.[b]",
+    "proof": {
+      "a": {
+        "source": "bls-management-analysts",
+        "passage": "Management analysts typically need at least a bachelor’s degree and several years of related work experience."
+      },
+      "b": {
+        "source": "bls-management-analysts",
+        "passage": "However, some employers prefer to hire candidates who have a master’s degree in business administration (MBA)."
+      }
+    }
+  },
+  "license": {
+    "text": "Usually not needed.[a][b] Rules vary by state: New Jersey has a license for some casino jobs.[c]",
+    "proof": {
+      "a": {
+        "source": "onet-management-analyst-licenses",
+        "passage": "No licenses were found nationwide."
+      },
+      "b": {
+        "source": "onet-management-analyst-licenses-california",
+        "passage": "No licenses were found in California."
+      },
+      "c": {
+        "source": "onet-management-analyst-licenses-new-jersey",
+        "passage": "1 license found in New Jersey / License Title / Agency / State / CASINO KEY EMPLOYEE / New Jersey Division of Gaming Enforcement / New Jersey"
+      }
+    }
+  },
+  "mostlySelfEmployed": false,
+  "artOrDesign": false
+}

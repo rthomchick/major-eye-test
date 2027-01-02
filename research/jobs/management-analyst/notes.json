@@ -1,0 +1,46 @@
+[
+  {
+    "about": "passages to compare",
+    "note": "The researcher couldn’t see the BLS passages in the page’s own text, because bls.gov blocked a direct download. The checker later opened the page in a browser, and description c and d, and howToStart a and b, matched word for word. To compare them yourself before signing, use https://www.bls.gov/ooh/business-and-financial/management-analysts.htm. The checker also matched the other passages to their pages."
+  },
+  {
+    "about": "license",
+    "note": "No source says in one sentence that this job needs no license. “Usually” rests on O*NET’s license lookup. It shows no nationwide license (fact f19). The researcher opened the page for every state and D.C. on January 1, 2027, and 38 of the 51 showed none (fact f20). The passages shown cover only the nationwide page and California, as an example. To repeat the count, use the state menu at https://www.onetonline.org/link/locallicenses/13-1111.00"
+  },
+  {
+    "about": "license",
+    "note": "New Jersey is an example, and its license is called “Casino Key Employee” (fact f21). The researcher found that 13 of the 51 list something, and each is for gambling or horse racing, going by its title or agency. The text names only New Jersey because that’s the page saved as a source. Most students won’t need this detail. It’s there to show what “Rules vary by state” means, so decide whether it helps. O*NET last updated its details for this license on February 26, 2020. The checker also looked at New Jersey’s own rule (N.J. Admin. Code 19:41A-5.1) through a tool that summarizes pages, and it still requires the license for listed casino duties."
+  },
+  {
+    "about": "license",
+    "note": "Left out for space: certification isn’t required, but it may help someone stand out when looking for a job (fact f18). Certification isn’t the same as a state license."
+  },
+  {
+    "about": "howToStart",
+    "note": "New graduates may start in another job, because several years of related work usually come first (facts f12 and f13). Each guide’s line about this job is a good place to say so. Fact f13 says “many” start this way, not all."
+  },
+  {
+    "about": "howToStart",
+    "note": "“A business master’s” is short for a master’s degree in business administration, called an MBA (fact f14). The full name didn’t fit in 90 characters."
+  },
+  {
+    "about": "howToStart",
+    "note": "Left out for space: many college majors can be good preparation (fact f15), and organizations that focus on one field typically look for people with experience in it (fact f16). BLS’s examples of majors are business, social science and engineering. A guide’s line about this job could use either fact."
+  },
+  {
+    "about": "howToStart",
+    "note": "Exact figures left out of the text (fact f17): when O*NET asked what a new hire needs, 57% said a bachelor’s degree, 24% a master’s and 10% some college but no degree. This job’s figures aren’t in yet. BLS says at least a bachelor’s degree is typical (fact f12), so this line needs another look if the figures show a different starting degree."
+  },
+  {
+    "about": "description",
+    "note": "“Long hours” stands for “many hours”. The exact figure left out (fact f11): some of these analysts work more than 40 hours per week."
+  },
+  {
+    "about": "description",
+    "note": "Left out for space: travel and stress. BLS says analysts travel frequently because they spend a lot of time with clients, but its summary says they “may” (fact f9). Analysts who work for the organization they study may not travel to clients. BLS also says the work may be stressful, especially on a tight schedule (fact f10). A guide’s line about this job could mention either."
+  },
+  {
+    "about": "description",
+    "note": "Left out for space: some analysts work for the organization they study, and many are consultants working on contracts (fact f7). O*NET lists “Management Consultant” among this job’s titles, and students may know that name better."
+  }
+]

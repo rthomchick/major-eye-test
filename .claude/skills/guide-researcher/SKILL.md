@@ -61,7 +61,7 @@ The page-reading tool can return a summary instead of the page's own words.
 - Get the page's text and find the passage in it. If you can download the page, search the download.
 - If you can't, ask the tool for the exact words, then ask again separately to confirm them.
 - Set `exactText` to `true` only if you saw the words in the page's own text. Otherwise set it to `false`.
-- Copy whole sentences, from the first word to the last. Never leave out a word that limits the claim, such as "could", "may" or "some". For a list, copy the line that introduces it too. For a table, copy the row and its headings. A row can run over several lines, so copy all of it.
+- Copy whole sentences, from the first word to the last. Never leave out a word that limits the claim, such as "could", "may" or "some". For a list, copy the line that introduces it too. For a table, copy the row and its headings. A row can run over several lines, so copy all of it. If a page has several lists, copy each one's heading. Keep the words that join items, such as "or" and "and".
 - Read the whole page first. Put any limit you find elsewhere on it in `covers`, and use the newest edition.
 - The passage has to be on the page that the source record links to. If it's on another page, save a record for that page.
 - Never identify a download as a browser. If a site refuses it, use the page-reading tool and record the refusal.
