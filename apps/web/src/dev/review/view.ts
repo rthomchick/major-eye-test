@@ -4,7 +4,7 @@ import { link } from '../../../../../schema/shared.ts';
 import { fingerprint, signed } from '../../../../../scripts/fingerprint.ts';
 import { app } from '../../app-words.ts';
 import { spotValue } from '../../major/spots.ts';
-import { current, placeOf, sourcesFor, plain, type Finding, type Place } from './match.ts';
+import { current, hasGap, placeOf, sourcesFor, plain, type Finding, type Place } from './match.ts';
 import { addressOf, type Folders, type Reader } from './read.ts';
 
 /** Text in pieces: plain words, a source letter, a figure the site fills in, or a figure that isn't there yet */
@@ -171,7 +171,7 @@ export function reviewView(kind: 'guide' | 'job', id: string, r: Reader, folders
   // ---------- The checker's results, each beside its text ----------
   const raw = (lines: string[]) => lines.join(lines.length > 1 && lines.every((l) => l.length < 40) ? ', ' : ' ');
   const places: Place[] = [
-    ...parts.map((p) => ({ path: p.path, words: raw(p.lines), sources: proofsOf(p.proof) })),
+    ...parts.map((p) => ({ path: p.path, words: raw(p.lines), items: p.list ? p.lines : undefined, sources: proofsOf(p.proof) })),
     ...sliderList.map((s, i) => ({ path: `whatItsLike.sliders.${i + 1}.${s.pair}`, words: `${s.note} ${s.reason}`, sources: [] })),
     ...scored.map(([t, s]) => ({ path: `whoItFits.interestScores.${t}`, words: `${s.sentence} ${s.reason}`, sources: [] })),
   ];
@@ -180,12 +180,15 @@ export function reviewView(kind: 'guide' | 'job', id: string, r: Reader, folders
   const unplaced: ToDo[] = [];
   const unchecked: ToDo[] = [];
   const problems: ToDo[] = [];
+  const found: { finding: Finding; sources: number[] }[][] = blocks.map(() => []);
   for (const finding of findings) {
     const match = placeOf(finding, places);
     const said: Said = { result: finding.result, why: finding.why, round: finding.round, read: match?.same ? undefined : finding.claim };
     const block = match && blocks[match.place];
     const estimate = match && estimates[match.place - blocks.length];
-    const proofs = block ? sourcesFor(finding, places[match.place]).map((i) => block.proofs[i]) : [];
+    const sources = block ? sourcesFor(finding, places[match.place]) : [];
+    const proofs = block ? sources.map((i) => block.proofs[i]) : [];
+    if (block) found[match.place].push({ finding, sources });
     if (proofs.length) proofs.forEach((p) => p.said.push(said));
     else if (block) block.other.push(said);
     else if (estimate) estimate.said.push(said);
@@ -209,10 +212,16 @@ export function reviewView(kind: 'guide' | 'job', id: string, r: Reader, folders
   const quoteResult = (words: string) => rounds.flatMap((x) => list(x.quotes).map((q) => ({ ...q, round: x.round }))).filter((q) => plain(q.words) === plain(words)).at(-1);
   const onPage = list(r.data('quotes.json')).find((q) => q.id === `major-${id}`);
   const quoteChecked = onPage && quoteResult(onPage.words);
-  if (isGuide && quoteChecked) blocks[parts.findIndex((p) => p.path === 'quote')].proofs[0].said.push({ result: quoteChecked.result, why: quoteChecked.why, round: quoteChecked.round });
+  if (isGuide && quoteChecked) {
+    const at = parts.findIndex((p) => p.path === 'quote');
+    const { result, why, round } = quoteChecked;
+    blocks[at].proofs[0].said.push({ result, why, round });
+    found[at].push({ finding: { where: 'quote', claim: onPage.words, result, why, round }, sources: [0] });
+  }
   const claims = blocks.filter((b) => b.proofs.length);
-  /** Sources the checker has said nothing about, or only about older words */
-  const noResult = report ? claims.filter((b) => b.proofs.some((p) => !p.said.some((s) => s.result !== 'supported' || !s.read))).map((b) => ({ anchor: b.id, label: `${b.section}: ${b.label}` })) : [];
+  const now = fingerprint(written);
+  /** Text or sources that the checker has said nothing about, or only about older words */
+  const noResult = report ? claims.filter((b) => hasGap(places[blocks.indexOf(b)], found[blocks.indexOf(b)], report.version === now)).map((b) => ({ anchor: b.id, label: `${b.section}: ${b.label}` })) : [];
 
   // ---------- Notes ----------
   const allNotes: { about: string; note: string }[] = list(isGuide ? written.reviewerNotes : file('notes'));
@@ -225,7 +234,6 @@ export function reviewView(kind: 'guide' | 'job', id: string, r: Reader, folders
   const videos = list(suggestions?.videos) as { link: string; title: string; madeBy: string; why: string }[];
 
   // ---------- Where it stands ----------
-  const now = fingerprint(written);
   const alerts: { kind: 'error' | 'warning' | 'info'; title: string; text: string }[] = [];
   const alert = (k: 'error' | 'warning' | 'info', title: string, text: string) => alerts.push({ kind: k, title, text });
   if (stopped) alert('error', 'Work on this stopped.', [stopped.problem, `What would fix it: ${stopped.needs}`, `Who can fix it: ${stopped.who}`].map(sentence).join(' '));
