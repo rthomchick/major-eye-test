@@ -48,9 +48,9 @@
       "field": "whatItsLike.overview",
       "fact": "Wisconsin’s major requires logic, the history of ancient philosophy and the history of modern philosophy.",
       "source": "wisconsin-philosophy-major",
-      "passage": "Required Courses / Elementary Logic / Symbolic Logic / History of Ancient Philosophy / History of Modern Philosophy",
+      "passage": "Code / Title / Credits / Required Courses / PHILOS 211 / Elementary Logic / 3-4 / or PHILOS 511 / Symbolic Logic / PHILOS 430 / History of Ancient Philosophy / 3-4 / PHILOS 432 / History of Modern Philosophy / 3-4",
       "exactText": true,
-      "covers": "One college, University of Wisconsin–Madison, 2026-2027 guide. Students take one of the two logic courses. Each line is a separate row of the page’s course table."
+      "covers": "One college, University of Wisconsin–Madison, 2026-2027 guide. Students take one of the two logic courses, because the table joins them with “or”. Both history courses are required. The page’s table also asks for more advanced philosophy courses."
     },
     {
       "id": "f6",
@@ -771,9 +771,9 @@
       "field": "getReady.pathway.communityCollege",
       "fact": "That degree includes an introductory philosophy or ethics course and a logic course.",
       "source": "american-river-college-philosophy",
-      "passage": "A minimum of 3 units from the following: / Introduction to Philosophy (3) / Introduction to Ethics (3) / Logic and Critical Reasoning (3) / Symbolic Logic (3)",
+      "passage": "Required Core: / A minimum of 3 units from the following: / PHIL 300 / Introduction to Philosophy (3) / PHIL 310 / Introduction to Ethics (3) / A minimum of 3 units from the following: / PHIL 320 / Logic and Critical Reasoning (3) / PHIL 324 / Symbolic Logic (3) / or MATH 320 / Symbolic Logic (3)",
       "exactText": true,
-      "covers": "One college, American River College in California, January 2027 catalog. Students take one of the first two and one of the logic courses, then more electives."
+      "covers": "One college, American River College in California, January 2027 catalog. The page has two separate lists, each with its own heading. Students take at least one course from the first list, introductory philosophy or ethics, and at least one from the second, logic. They then take more courses from other lists. Each course for the major needs a “C” or better, or a “P” if it’s taken Pass/No Pass."
     },
     {
       "id": "f76",
@@ -1147,7 +1147,7 @@
       "field": "getReady.tips",
       "fact": "MIT OpenCourseWare has a beginning philosophy course online.",
       "source": "mit-opencourseware-problems-of-philosophy",
-      "passage": "Problems of Philosophy / Undergraduate / Lecture Notes / Written Assignments",
+      "passage": "Problems of Philosophy / Undergraduate / This course is an introduction to the problems of philosophy—in particular, to problems in ethics, metaphysics, theory of knowledge, and philosophy of logic, language, and science. / Learning Resource Types / Lecture Notes / Written Assignments",
       "exactText": true,
       "covers": "One MIT course from fall 2019, for college students. It lists lecture notes and written assignments, not videos."
     },
@@ -1298,5 +1298,10 @@
     "PLATO’s online philosophy classes for high school students aren’t saved, because they cost money and the style guide puts a free option first. It offers financial help: https://plato-philosophy.org/high-school-students/",
     "Photo: picked from its Unsplash page and not downloaded. It shows people listening from behind, with no faces. Their ages aren’t stated. Look at the full-size photo before approving.",
     "Videos: both list English captions added by the channel as well as automatic ones, but nobody has watched them. Each is a college’s own promotion. Check them before use."
+  ],
+  "changed": [
+    "f5",
+    "f75",
+    "f112"
   ]
 }

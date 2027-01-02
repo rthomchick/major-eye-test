@@ -1,5 +1,5 @@
 {
-  "status": "draft",
+  "status": "ready-for-review",
   "lastChecked": "2027-01-01",
   "reviewerNotes": [
     {
@@ -32,7 +32,7 @@
     },
     {
       "about": "how you get in",
-      "note": "The rules come from single colleges, so the text says “some” and “others”. Wisconsin–Madison has no application (f56). The University of Washington asks for 10 philosophy credits and a 2.00 GPA (f58). Berkeley asks for three courses finished or under way (f59). No source counts how many colleges do each."
+      "note": "The rules come from single colleges, so the text says “some” and “others”. Wisconsin–Madison has no application (f56), and Wisconsin–Milwaukee requires no course first (f57). The University of Washington asks for 10 philosophy credits and a 2.00 GPA (f58). Berkeley asks for three courses finished or under way, and its page gives no GPA for choosing the major (f59). That’s why the text says “maybe a GPA”. No source counts how many colleges do each."
     },
     {
       "about": "what colleges look for",
@@ -44,7 +44,7 @@
     },
     {
       "about": "tips",
-      "note": "The ethics bowl’s yearly team fee is $175, or $250 from November 1, 2026 (f83). Only students at California community colleges in the exchange can use it, its classes aren’t free, and it doesn’t promise philosophy (f116)."
+      "note": "The ethics bowl’s yearly team fee is $175, or $250 from November 1, 2026 (f83). Only students at California community colleges in the exchange can use it, its classes aren’t free, and it doesn’t promise philosophy (f116). For space, the tip no longer says to check credits. The community college route already says to ask which credits count."
     },
     {
       "about": "tagline",
@@ -53,6 +53,14 @@
     {
       "about": "overview",
       "note": "“How to reason” is my plain explanation of logic. No passage defines it, but New Mexico’s course is called “Logic, Reasoning, and Critical Thinking” (f71)."
+    },
+    {
+      "about": "passages to compare",
+      "note": "The checker found these supported, but bls.gov refused a plain download, so both skills read it through a page-reading tool. Compare the passages with the pages before signing. Degree tables (f19, f20, f34): https://www.bls.gov/ooh/field-of-degree/philosophy-and-religion/philosophy-and-religion-field-of-degree.htm Paralegals (f93, f94, f95, f106): https://www.bls.gov/ooh/legal/paralegals-and-legal-assistants.htm AI (f102, f103): https://www.bls.gov/opub/mlr/2025/article/incorporating-ai-impacts-in-bls-employment-projections.htm Lawyers (f36): https://www.bls.gov/ooh/legal/lawyers.htm Professors (f99): https://www.bls.gov/ooh/education-training-and-library/postsecondary-teachers.htm"
+    },
+    {
+      "about": "quotes",
+      "note": "The suggested Martin Luther King Jr. quote can’t be used as it stands, and it isn’t in the guide. King goes on to say that thinking isn’t enough without character, and the setup line doesn’t say so. The checker found the other suggestion, from Bertrand Russell, supported."
     }
   ],
   "tagline": {
@@ -86,7 +94,7 @@
         },
         "d": {
           "source": "wisconsin-philosophy-major",
-          "passage": "Required Courses / Elementary Logic / Symbolic Logic / History of Ancient Philosophy / History of Modern Philosophy"
+          "passage": "Code / Title / Credits / Required Courses / PHILOS 211 / Elementary Logic / 3-4 / or PHILOS 511 / Symbolic Logic / PHILOS 430 / History of Ancient Philosophy / 3-4 / PHILOS 432 / History of Modern Philosophy / 3-4"
         }
       }
     },
@@ -414,17 +422,21 @@
   },
   "getReady": {
     "howYouGetIn": {
-      "text": "At some colleges, any student can choose it.[a] Others require classes first.[b][c]",
+      "text": "Some colleges let any student choose it.[a][b] Others require classes and maybe a GPA.[c][d]",
       "proof": {
         "a": {
           "source": "wisconsin-philosophy-major",
           "passage": "No application required. All students who meet the requirements listed below are eligible to declare. / Courses required to get in / None / GPA requirements to get in"
         },
         "b": {
+          "source": "uw-milwaukee-declare-philosophy",
+          "passage": "Ideally, you should declare the major as soon as possible, in order to take advantage of departmental advising in planning the best sequence of upper-level courses. There are no prerequisites you need before declaring."
+        },
+        "c": {
           "source": "university-of-washington-philosophy-majors",
           "passage": "Students who have completed 10 credits of Philosophy and have a 2.00 cumulative GPA may declare the major at anytime."
         },
-        "c": {
+        "d": {
           "source": "uc-berkeley-philosophy-faq",
           "passage": "You you will need to complete or be actively enrolled in all three of these courses prior to declaring: Introduction to Logic (Philosophy 12A); Ancient Philosophy (Philosophy 25A); and Modern Philosophy (25B)."
         }
@@ -450,7 +462,7 @@
           },
           "b": {
             "source": "american-river-college-philosophy",
-            "passage": "A minimum of 3 units from the following: / Introduction to Philosophy (3) / Introduction to Ethics (3) / Logic and Critical Reasoning (3) / Symbolic Logic (3)"
+            "passage": "Required Core: / A minimum of 3 units from the following: / PHIL 300 / Introduction to Philosophy (3) / PHIL 310 / Introduction to Ethics (3) / A minimum of 3 units from the following: / PHIL 320 / Logic and Critical Reasoning (3) / PHIL 324 / Symbolic Logic (3) / or MATH 320 / Symbolic Logic (3)"
           }
         }
       }
@@ -541,7 +553,7 @@
           "items": [
             "Search College Navigator for philosophy majors.",
             "Ask how and when you choose the major.",
-            "Ask which classes the major requires."
+            "Ask about required classes and any minimum GPA."
           ]
         },
         "firstYearOfCollege": {
@@ -556,7 +568,7 @@
         "atCommunityCollege": {
           "title": "Start the major and general classes",
           "items": [
-            "Take introductory philosophy, ethics or logic.",
+            "Take introductory philosophy or ethics, and logic.",
             "Take English composition and math.",
             "Ask about a philosophy degree made for transfer."
           ]
@@ -602,7 +614,7 @@
         "proof": [
           {
             "source": "mit-opencourseware-problems-of-philosophy",
-            "passage": "Problems of Philosophy / Undergraduate / Lecture Notes / Written Assignments"
+            "passage": "Problems of Philosophy / Undergraduate / This course is an introduction to the problems of philosophy—in particular, to problems in ethics, metaphysics, theory of knowledge, and philosophy of logic, language, and science. / Learning Resource Types / Lecture Notes / Written Assignments"
           },
           {
             "source": "mit-opencourseware-about",
@@ -631,7 +643,7 @@
       },
       {
         "question": "Few philosophy classes at your college?",
-        "answer": "Ask about online classes at other colleges. Some California community colleges share theirs. Check costs and credits.",
+        "answer": "Ask other community colleges about online classes and cost. Some in California share classes with each other’s students.",
         "for": "community-college",
         "proof": [
           {

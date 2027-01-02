@@ -1,6 +1,6 @@
 {
   "id": "philosophy",
-  "version": "ca97e892d06a",
+  "version": "f9bf3c383667",
   "rounds": [
     {
       "round": 1,
@@ -827,6 +827,100 @@
           "link": "https://kinginstitute.stanford.edu/king-papers/documents/purpose-education",
           "result": "writing-problem",
           "why": "The words, name, year and newspaper are right. But the next sentence starts with “But”, and warns that education that stops there “may prove the greatest menace to society”. King goes on to say the goal is “Intelligence plus character”. Alone, the quote gives half of King’s point, and the setup line doesn’t say so. Adding that King also called for character would fix it."
+        }
+      ]
+    },
+    {
+      "round": 2,
+      "date": "2027-01-01",
+      "results": [
+        {
+          "where": "getReady.howYouGetIn",
+          "claim": "Reviewer note “how you get in”: Berkeley’s “page gives no GPA”.",
+          "source": "uc-berkeley-philosophy-faq",
+          "result": "writing-problem",
+          "why": "The student text is right, but this note isn’t. The same FAQ page asks “Is there a GPA requirement for the major or minor?” and answers “Yes”: a 2.0 average in the major’s courses to earn the degree. It lists no GPA for choosing the major. Change the note to “its page gives no GPA for choosing the major”.",
+          "sendTo": "drafter"
+        },
+        {
+          "where": "getReady.howYouGetIn a",
+          "claim": "Some colleges let any student choose it. (first college)",
+          "source": "wisconsin-philosophy-major",
+          "result": "supported",
+          "why": "Fixed, because a second college now backs “some”. Word for word on the page. It says no application is required, and lists “None” for courses, GPA and credits.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "getReady.howYouGetIn b",
+          "claim": "Some colleges let any student choose it. (second college)",
+          "source": "uw-milwaukee-declare-philosophy",
+          "result": "supported",
+          "why": "New proof. Word for word on the page, which says there are no prerequisites before declaring. The page’s own date, November 9, 2026, matches the source record.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "getReady.howYouGetIn c",
+          "claim": "Others require classes and maybe a GPA. (first college)",
+          "source": "university-of-washington-philosophy-majors",
+          "result": "supported",
+          "why": "Fixed, because the text now mentions a GPA. Word for word on the page. It asks for both philosophy credits and a minimum GPA.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "getReady.howYouGetIn d",
+          "claim": "Others require classes and maybe a GPA. (second college)",
+          "source": "uc-berkeley-philosophy-faq",
+          "result": "supported",
+          "why": "Word for word on the page. It backs “require classes”. It lists no GPA for choosing the major, and “maybe” allows for that. Students can also be taking the courses when they declare.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "whatItsLike.overview d",
+          "claim": "at the University of Wisconsin–Madison you have to take logic (how to reason) and the history of philosophy.",
+          "source": "wisconsin-philosophy-major",
+          "result": "supported",
+          "why": "Checked again because f5 changed. The new passage matches the page’s course table, including the “or” between the two logic courses. Students take one of those, and both history courses are required.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "getReady.whatToDo.communityCollege b",
+          "claim": "Take introductory philosophy and logic if you can. (second college)",
+          "source": "american-river-college-philosophy",
+          "result": "supported",
+          "why": "Fixed. The passage now keeps both “A minimum of 3 units from the following” headings, as on the page. Students take one course from introductory philosophy or ethics, and one from logic.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "getReady.pathway.communityCollege.atCommunityCollege 1",
+          "claim": "Take introductory philosophy or ethics, and logic.",
+          "source": "american-river-college-philosophy",
+          "result": "supported",
+          "why": "Checked because the wording changed. It now matches the degree’s two required lists: introductory philosophy or ethics, then logic. It’s one college’s degree, and the step is worded as advice.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "getReady.tips 2",
+          "claim": "MIT OpenCourseWare has a free beginning philosophy course with lecture notes.",
+          "source": "mit-opencourseware-problems-of-philosophy",
+          "result": "supported",
+          "why": "Fixed. The passage now has the course description, word for word: “This course is an introduction to the problems of philosophy”. Lecture notes are listed on the same page. “Free” is proved by the tip’s other source.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "getReady.tips 4",
+          "claim": "Ask other community colleges about online classes and cost. Some in California share classes with each other’s students.",
+          "source": "california-virtual-campus-students",
+          "result": "supported",
+          "why": "Fixed. “With each other’s students” now carries the limit. I read the page itself this time, and the passage is word for word. Students must be enrolled at a California community college in the exchange, and the page mentions paying for classes. The page’s date, June 24, 2024, matches the source record.",
+          "sendTo": "nobody"
+        }
+      ],
+      "quotes": [
+        {
+          "words": "The function of education, therefore, is to teach one to think intensively and to think critically.",
+          "link": "https://kinginstitute.stanford.edu/king-papers/documents/purpose-education",
+          "result": "writing-problem",
+          "why": "Copied from round 1, because the setup line hasn’t changed. I didn’t open the page again. The words are right, but King goes on to say that thinking isn’t enough without character, and the setup line doesn’t say so."
         }
       ]
     }
