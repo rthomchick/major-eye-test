@@ -1,0 +1,255 @@
+{
+  "id": "philosophy-or-religion-professor",
+  "date": "2027-01-01",
+  "facts": [
+    {
+      "id": "f1",
+      "question": "description",
+      "field": "description",
+      "fact": "They teach college courses in philosophy, religion and theology. Some also do research.",
+      "source": "onet-philosophy-and-religion-teachers",
+      "passage": "Teach courses in philosophy, religion, and theology. Includes both teachers primarily engaged in teaching and those who do a combination of teaching and research.",
+      "exactText": true,
+      "covers": "Philosophy and religion teachers at colleges, whole U.S. O*NET record updated 2026. It counts people who mostly teach and people who do both, so don’t write that all of them do research."
+    },
+    {
+      "id": "f2",
+      "question": "description",
+      "field": "description",
+      "fact": "Tasks include grading students’ work, leading class discussions, and giving lectures on topics such as ethics, logic and religious thought today.",
+      "source": "onet-philosophy-and-religion-teachers",
+      "passage": "Evaluate and grade students' class work, assignments, and papers. / Initiate, facilitate, and moderate classroom discussions. / Prepare and deliver lectures to undergraduate or graduate students and the community on topics such as ethics, logic, and contemporary religious thought.",
+      "exactText": true,
+      "covers": "Philosophy and religion teachers at colleges, whole U.S. O*NET record updated 2026. The slashes separate items in the page’s task list. These are its first three."
+    },
+    {
+      "id": "f3",
+      "question": "description",
+      "field": "description",
+      "fact": "Tasks also include preparing course materials, and keeping office hours to advise and help students.",
+      "source": "onet-philosophy-and-religion-teachers",
+      "passage": "Prepare course materials, such as syllabi, homework assignments, and handouts. / Maintain regularly scheduled office hours to advise and assist students.",
+      "exactText": true,
+      "covers": "Philosophy and religion teachers at colleges, whole U.S. O*NET record updated 2026. The slashes separate items in the page’s task list, and other items sit between them."
+    },
+    {
+      "id": "f4",
+      "question": "description",
+      "field": "description",
+      "fact": "Tasks also include writing articles and books, and doing research and publishing what they find.",
+      "source": "onet-philosophy-and-religion-teachers",
+      "passage": "Write articles and books. / Conduct research in a particular field of knowledge and publish findings in professional journals, books, or electronic media.",
+      "exactText": true,
+      "covers": "Philosophy and religion teachers at colleges, whole U.S. O*NET record updated 2026. The slashes separate items in the page’s task list, and another item sits between them. Not everyone in the job does research (f1)."
+    },
+    {
+      "id": "f5",
+      "question": "description",
+      "field": "description",
+      "fact": "College teachers typically plan lessons, teach courses in their subject, grade work and advise students about courses.",
+      "source": "bls-postsecondary-teachers",
+      "passage": "Postsecondary teachers typically do the following: / Plan lessons and assignments / Teach courses in their subject area / Assess students’ progress by grading assignments, papers, exams, and other work / Advise students about which courses to take and how to achieve their goals",
+      "exactText": false,
+      "covers": "College teachers of every subject, whole U.S. Page last changed August 27, 2026. The slashes separate items in the page’s list, and another item comes before “Plan lessons”."
+    },
+    {
+      "id": "f6",
+      "question": "description",
+      "field": "description",
+      "fact": "The work depends on the college. At small colleges and community colleges, they may spend most of their time teaching and working with students.",
+      "source": "bls-postsecondary-teachers",
+      "passage": "In small colleges and universities or in community colleges, they may spend most of their time teaching courses and working with students.",
+      "exactText": false,
+      "covers": "College teachers of every subject, whole U.S. Page last changed August 27, 2026. It says “may”. These exact words were read once, and a second reading gave the same meaning in other words."
+    },
+    {
+      "id": "f7",
+      "question": "description",
+      "field": "description",
+      "fact": "Full-time professors, especially those with tenure, are often expected to spend a lot of time on their own research.",
+      "source": "bls-postsecondary-teachers",
+      "passage": "Full-time professors, particularly those who have tenure (that is, they cannot be fired without just cause), often are expected to devote a great deal of time on original research.",
+      "exactText": false,
+      "covers": "College teachers of every subject, whole U.S. Page last changed August 27, 2026. It says “often”."
+    },
+    {
+      "id": "f8",
+      "question": "description",
+      "field": "description",
+      "fact": "The job may be stressful, especially for new teachers trying to move up, who balance teaching with research and publishing.",
+      "source": "bls-postsecondary-teachers",
+      "passage": "However, it may be stressful, especially for beginning teachers seeking advancement, to balance teaching duties with an emphasis on research and publication.",
+      "exactText": false,
+      "covers": "College teachers of every subject, whole U.S. Page last changed August 27, 2026. It says “may be”."
+    },
+    {
+      "id": "f9",
+      "question": "description",
+      "field": "description",
+      "fact": "Most work full time, but part-time work is common.",
+      "source": "bls-postsecondary-teachers",
+      "passage": "Most postsecondary teachers work full time, although part-time work is common.",
+      "exactText": false,
+      "covers": "College teachers of every subject, whole U.S. Page last changed August 27, 2026. The AAUP fact (f19) finds that nearly half are part time, but it counts a different group."
+    },
+    {
+      "id": "f10",
+      "question": "description",
+      "field": "description",
+      "fact": "Part-time teachers may teach at several colleges.",
+      "source": "bls-postsecondary-teachers",
+      "passage": "Postsecondary teachers who work part time may offer instruction at several colleges or universities.",
+      "exactText": false,
+      "covers": "Part-time college teachers of every subject, whole U.S. Page last changed August 27, 2026. It says “may”."
+    },
+    {
+      "id": "f11",
+      "question": "description",
+      "field": "description",
+      "fact": "In O*NET’s survey, most said their typical work week is longer than a standard full-time week.",
+      "source": "onet-philosophy-and-religion-teachers",
+      "passage": "Duration of Typical Work Week / — 69% responded “More than 40 hours.”",
+      "exactText": true,
+      "covers": "Philosophy and religion teachers who answered O*NET’s survey, whole U.S. O*NET record updated 2026. The slash separates lines on the page.",
+      "figureLeftOut": "69% work more than 40 hours"
+    },
+    {
+      "id": "f12",
+      "question": "howToStart",
+      "field": "howToStart",
+      "fact": "College teachers typically need a Ph.D. or another doctoral degree in their field.",
+      "source": "bls-postsecondary-teachers",
+      "passage": "Typically, postsecondary teachers must have a Ph.D. or other doctoral degree in their field.",
+      "exactText": false,
+      "covers": "College teachers of every subject, whole U.S. Page last changed August 27, 2026. It says “typically”. The page’s Education section says the same about teachers at four-year colleges."
+    },
+    {
+      "id": "f13",
+      "question": "howToStart",
+      "field": "howToStart",
+      "fact": "Community colleges may hire people with a master’s degree, but some colleges prefer a Ph.D.",
+      "source": "bls-postsecondary-teachers",
+      "passage": "Community colleges may hire those with a master’s degree. However, some institutions prefer that applicants have a Ph.D.",
+      "exactText": false,
+      "covers": "College teachers of every subject, whole U.S. Page last changed August 27, 2026. It says “may” and “some”."
+    },
+    {
+      "id": "f14",
+      "question": "howToStart",
+      "field": "howToStart",
+      "fact": "For some subjects, or for part-time jobs, colleges may hire people with a master’s degree or people still working on a doctorate.",
+      "source": "bls-postsecondary-teachers",
+      "passage": "For some specialties or for part-time positions, schools may hire those with a master’s degree or who are doctoral degree candidates.",
+      "exactText": false,
+      "covers": "College teachers of every subject, whole U.S. Page last changed August 27, 2026. It says “some” and “may”. It doesn’t say whether philosophy or religion is one of those subjects."
+    },
+    {
+      "id": "f15",
+      "question": "howToStart",
+      "field": "howToStart",
+      "fact": "A doctorate usually takes several years, and students typically need a bachelor’s or master’s degree to start one.",
+      "source": "bls-postsecondary-teachers",
+      "passage": "Doctoral programs usually take several years to complete, and students typically need a bachelor’s or master’s degree to enroll.",
+      "exactText": false,
+      "covers": "College teachers of every subject, whole U.S. Page last changed August 27, 2026. It says “usually” and “typically”."
+    },
+    {
+      "id": "f16",
+      "question": "howToStart",
+      "field": "howToStart",
+      "fact": "Some get teaching experience in graduate school, as graduate teaching assistants.",
+      "source": "bls-postsecondary-teachers",
+      "passage": "Some postsecondary teachers gain teaching experience by working as graduate teaching assistants—students who are enrolled in a graduate program and teach classes at the institution in which they are enrolled.",
+      "exactText": false,
+      "covers": "College teachers of every subject, whole U.S. Page last changed August 27, 2026. It says “some”."
+    },
+    {
+      "id": "f17",
+      "question": "howToStart",
+      "field": "howToStart",
+      "fact": "Full-time jobs are expected to be limited in every subject, both with tenure and without it.",
+      "source": "bls-postsecondary-teachers",
+      "passage": "In all disciplines, there is expected to be a limited number of full-time nontenure and full-time tenure positions.",
+      "exactText": false,
+      "covers": "College teachers of every subject, whole U.S. Page last changed August 27, 2026. This is from the page’s job outlook for 2025 to 2035. It covers every subject, so it includes philosophy and religion, but it gives no count for them."
+    },
+    {
+      "id": "f18",
+      "question": "howToStart",
+      "field": "howToStart",
+      "fact": "Professors with a doctorate often try to earn tenure, which means they can’t be fired without good reason. It can take years, and it depends on their research, teaching and work for the college.",
+      "source": "bls-postsecondary-teachers",
+      "passage": "Postsecondary teachers with a doctoral degree often seek tenure—a guarantee that a professor cannot be fired without just cause. Attaining tenure may take up to 7 years of progressing through the positions by rank: assistant professor, associate professor, and professor. The decision to grant tenure is based on a candidate’s research, contribution to the institution, and teaching.",
+      "exactText": false,
+      "covers": "College teachers of every subject, whole U.S. Page last changed August 27, 2026. It says “often seek” and “may take”.",
+      "figureLeftOut": "up to 7 years"
+    },
+    {
+      "id": "f19",
+      "question": "howToStart",
+      "field": "howToStart",
+      "fact": "Most college teachers have jobs that can’t lead to tenure, and nearly half are part time.",
+      "source": "aaup-tenure-and-contingency-fall-2023",
+      "passage": "About 68 percent of faculty members in US colleges and universities held contingent appointments in fall 2023, compared with about 47 percent in fall 1987. Nearly half (49 percent) of faculty members were employed part time in US colleges and universities in fall 2023, compared with about 33 percent in fall 1987.",
+      "exactText": true,
+      "covers": "Teachers of every subject except medical school teachers, at nonprofit colleges that give degrees, whole U.S., fall 2023. Graduate students who teach are counted separately. The page describes contingent jobs as “ineligible for tenure”. It works from federal data.",
+      "figureLeftOut": "68% not eligible for tenure; 49% part time (fall 2023)"
+    },
+    {
+      "id": "f20",
+      "question": "license",
+      "field": "license",
+      "fact": "O*NET’s license lookup finds no nationwide license for this job.",
+      "source": "onet-philosophy-and-religion-teacher-licenses",
+      "passage": "No licenses were found nationwide.",
+      "exactText": true,
+      "covers": "Nationwide licenses for philosophy and religion teachers at colleges. The page has no date. Single states have their own pages in the same lookup."
+    },
+    {
+      "id": "f21",
+      "question": "license",
+      "field": "license",
+      "fact": "O*NET’s license lookup finds no license for this job in California.",
+      "source": "onet-philosophy-and-religion-teacher-licenses-california",
+      "passage": "No licenses were found in California.",
+      "exactText": true,
+      "covers": "California only, as an example. The page has no date. The same lookup, opened for all 50 states, D.C., Puerto Rico, Guam, the Virgin Islands, American Samoa and the Northern Mariana Islands on January 1, 2027, gave the same answer each time."
+    },
+    {
+      "id": "f22",
+      "question": "license",
+      "field": "license",
+      "fact": "College teachers may need a license when they prepare students for a job that requires one, such as nursing.",
+      "source": "bls-postsecondary-teachers",
+      "passage": "Postsecondary teachers who prepare students for an occupation that requires a license, certification, or registration, may need to have—or may benefit from having—the same credential. For example, a postsecondary nursing teacher might need a nursing license or a postsecondary education teacher might need a teaching license.",
+      "exactText": false,
+      "covers": "College teachers of every subject, whole U.S. Page last changed August 27, 2026. It says “may”. It doesn’t name philosophy or religion. It’s the only license rule the page gives."
+    },
+    {
+      "id": "f23",
+      "question": "license",
+      "field": "license",
+      "fact": "The Catholic Church requires Catholics who teach Catholic theology at a Catholic college to have its approval, called a mandatum. It’s a church rule, not a state license.",
+      "source": "usccb-academic-mandatum-guidelines",
+      "passage": "All Catholics who teach Catholic theological disciplines in a Catholic university are required to have a mandatum (canon 812 and Application: Article 4, 4, e). In accord with canon 812, the mandatum is an obligation of the professor, not of the university.",
+      "exactText": true,
+      "covers": "Catholics teaching Catholic theology at Catholic colleges, U.S. only. The guidelines are from June 15, 2001, and no newer edition was looked for beyond one search. The page defines the mandatum as an “acknowledgment by church authority”. It doesn’t compare it with a state license."
+    }
+  ],
+  "gaps": [],
+  "changed": [],
+  "flags": [
+    "Fix after round 1 of the check: only the title of the source record for f20 changed. It now starts with “National”, as the page’s own title does. No fact or passage changed, so “changed” is empty and the job’s text can stay as it is.",
+    "This job has no plan, so “question” holds the field’s name.",
+    "bls.gov refused a plain download (error 403), so its page was read with the page-reading tool, which gives long sentences in short pieces. They’re joined here. None was seen in the page’s own text, so every BLS passage is marked “exactText”: false. Each was asked for at least twice and matched, except where “covers” says otherwise. A person should compare them with the page.",
+    "The BLS page covers college teachers of every subject. Only the O*NET facts are about philosophy and religion teachers, so don’t write a BLS fact as if it were measured for them alone.",
+    "No source says in one sentence that this job needs no license. O*NET’s lookup shows none nationwide (f20) and none in any state (f21), and BLS gives only the case in f22, which doesn’t fit this subject. The text can say that a license isn’t usually needed. Nothing found shows that the rules vary by state.",
+    "f21 saves one state page as an example. A reviewer can repeat the rest from the state menu on the f20 page.",
+    "f23 is optional. It affects only some theology teachers, and it isn’t a license. Richard may prefer to leave it out.",
+    "Hard parts are f8 to f11 and f17 to f19. Few full-time jobs after years of graduate school matters most to students, so keep it in the description or how to start.",
+    "The time it takes to earn tenure (f18) and the shares in f11 and f19 are numbers the guide can’t show.",
+    "The American Philosophical Association has a page called “The Numbers Game” about how many philosophy Ph.D.s get lasting college jobs. It would be the best source for that, and it’s on the official list, but apaonline.org refused the download and the page-reading tool (error 403 both times), so it isn’t used. A person could open it: https://www.apaonline.org/members/group_content_view.asp?group=110435&id=918649",
+    "careeronestop.org refused the download (error 403). It’s the official list’s source for licenses by state, so O*NET’s lookup is used instead. The official list names O*NET only for daily tasks.",
+    "The American Association of University Professors and the U.S. Conference of Catholic Bishops aren’t on the official source list. The first speaks for professors and argues for more tenure jobs, but its figures come from federal data. Both are marked “association”."
+  ]
+}

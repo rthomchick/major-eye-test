@@ -1,0 +1,50 @@
+[
+  {
+    "about": "passages to compare",
+    "note": "The researcher couldn’t see the BLS passages in the page’s own text, because bls.gov blocked a direct download. Before signing, compare description d, and howToStart a and b, with https://www.bls.gov/ooh/education-training-and-library/postsecondary-teachers.htm. Description a, b and c, and license a and b, come from O*NET and were seen in the page’s own text."
+  },
+  {
+    "about": "howToStart",
+    "note": "This line follows the typical starting degree, which comes from data. This job’s figures aren’t in yet. BLS says college teachers typically need a Ph.D. or another doctoral degree (fact f12), so the text works only if the figures show a doctoral degree. Look at this line again if they show something else."
+  },
+  {
+    "about": "howToStart",
+    "note": "“May” is BLS’s word, and it covers college teachers of every subject (fact f13). BLS adds that some colleges prefer a Ph.D., which was left out for space. It also says colleges may hire people with a master’s degree, or people still working on a doctorate, for some subjects or for part-time jobs (fact f14). It doesn’t say whether philosophy or religion is one of those subjects."
+  },
+  {
+    "about": "howToStart",
+    "note": "“Will likely be limited” is BLS’s forecast for 2025 to 2035. It covers full-time jobs in every subject, with and without tenure (fact f17). BLS gives no count for philosophy or religion. “Limited” stays because it’s BLS’s word."
+  },
+  {
+    "about": "howToStart",
+    "note": "Left out for space: a doctorate usually takes several years, after a bachelor’s or master’s degree (fact f15). Some people get teaching experience as graduate teaching assistants (fact f16). The first one matters to a student, so the guides that use this job should say it."
+  },
+  {
+    "about": "howToStart",
+    "note": "Left out for space: tenure, which means a professor can’t be fired without good reason (fact f18). Earning it may take up to 7 years, a figure the text can’t show. It’s on https://www.bls.gov/ooh/education-training-and-library/postsecondary-teachers.htm. Also left out: 68% of college teachers had jobs that can’t lead to tenure, and 49% were part time, in fall 2023 (fact f19). That count covers every subject except medical school teachers, and is on https://www.aaup.org/academe/issues/spring-2025/data-snapshot-tenure-and-contingency-us-higher-education-fall-2023"
+  },
+  {
+    "about": "description",
+    "note": "“Part-time college teaching is common” covers college teachers of every subject, not only philosophy and religion (fact f9). That’s why it says “college teaching”. The same BLS sentence says most work full time, which was left out for space."
+  },
+  {
+    "about": "description",
+    "note": "“Some do research” comes from O*NET, which counts people who mostly teach and people who teach and do research (fact f1). It doesn’t give a share. The courses are in philosophy, religion and theology. The text leaves that out because the job’s name shows above it."
+  },
+  {
+    "about": "description",
+    "note": "Hard parts left out for space: in O*NET’s survey of this job, 69% said their typical week is more than 40 hours (fact f11). Balancing teaching with research and publishing may be stressful, especially for new teachers trying to move up (fact f8). Part-time teachers may teach at several colleges (fact f10)."
+  },
+  {
+    "about": "license",
+    "note": "The content models say a license line should say that rules vary by state. This one doesn’t, because no source shows that they do. O*NET’s lookup shows no nationwide license (fact f20). The researcher opened it for every state on January 1, 2027, and each showed none (fact f21). The passages cover only the nationwide page and California, as an example. To repeat the check, use the state menu at https://www.onetonline.org/link/locallicenses/25-1126.00"
+  },
+  {
+    "about": "license",
+    "note": "No source says in one sentence that this job needs no license, so “usually” rests on that lookup. BLS says college teachers may need a license when they prepare students for a job that requires one, such as nursing (fact f22). It doesn’t name philosophy or religion."
+  },
+  {
+    "about": "license",
+    "note": "Richard may want to decide on this one: the Catholic Church requires Catholics who teach Catholic theology at a Catholic college to have its approval, called a mandatum (fact f23). It was left out because it’s a church rule, not a license, and it affects only some theology teachers. The guidelines are from 2001."
+  }
+]

@@ -1,0 +1,982 @@
+{
+  "id": "philosophy",
+  "version": "ccfc71c1812f",
+  "rounds": [
+    {
+      "round": 1,
+      "date": "2027-01-01",
+      "results": [
+        {
+          "where": "tagline",
+          "claim": "Ask what’s right, what’s real and what we can know",
+          "source": "umass-why-philosophy",
+          "result": "supported",
+          "why": "Word for word on the page. Ethics, metaphysics and the theory of knowledge are three of its four core fields. The page calls metaphysics “the study of what there is”.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "tagline",
+          "claim": "then test the arguments.",
+          "source": "wisconsin-philosophy-major",
+          "result": "supported",
+          "why": "Word for word on the page. Thinking critically about arguments is one of the program’s goals. One college.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "whatItsLike.overview a",
+          "claim": "Philosophy asks what’s right, what exists and what we can know.",
+          "source": "umass-why-philosophy",
+          "result": "supported",
+          "why": "Word for word on the page. The same core fields as the tagline.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "whatItsLike.overview b",
+          "claim": "Even short readings can take a while",
+          "source": "william-and-mary-philosophy-courses",
+          "result": "supported",
+          "why": "Word for word on the page. It’s about first- and second-year courses at one college, but the sentence is about philosophy readings in general, and both say “can”.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "whatItsLike.overview c",
+          "claim": "the subject takes a lot of discussion.",
+          "source": "duke-philosophy-undergraduate",
+          "result": "supported",
+          "why": "Word for word on the page. Duke says it of the study of philosophy, not only of its own classes.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "whatItsLike.overview d",
+          "claim": "at the University of Wisconsin–Madison you have to take logic (how to reason) and the history of philosophy.",
+          "source": "wisconsin-philosophy-major",
+          "result": "supported",
+          "why": "All the course names are in the required list. The saved passage drops the word “or” between the two logic courses: students take one of them, plus ancient and modern history of philosophy. The guide’s sentence is still right.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "whatItsLike.firstYearCourses",
+          "claim": "Introduction to Philosophy, Ethics, English Composition, Math",
+          "source": "boulder-philosophy-course-map",
+          "result": "supported",
+          "why": "All four are in the first two semesters of the plan, for Colorado community college students.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "whatItsLike.firstYearCourses",
+          "claim": "Introduction to Philosophy, Logic, Ethics",
+          "source": "wisconsin-philosophy-major",
+          "result": "supported",
+          "why": "The first year of the sample plan has PHILOS 101, 211 (Elementary Logic) and 241 (Introductory Ethics). It’s the source for listing logic. The page says it’s “only one way” to finish.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "whatItsLike.firstYearCourses",
+          "claim": "Philosophy or ethics, English Composition",
+          "source": "ashland-philosophy-four-year-guide",
+          "result": "supported",
+          "why": "Both are in Year 1 of the June 2026 guide. Logic is in Year 2 there.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "whatItsLike.firstYearCourses",
+          "claim": "Philosophy, English Composition, Math",
+          "source": "unlv-philosophy-four-year-plan",
+          "result": "supported",
+          "why": "PHIL 101 and 102, ENG 101 and 102, and MATH 120 or 124 are in the first two semesters. The plan gives numbers, not titles.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "whatItsLike.inCollege 1",
+          "claim": "Dense reading",
+          "source": "william-and-mary-philosophy-courses",
+          "result": "supported",
+          "why": "Word for word on the page. It says philosophy readings “tend to be dense”.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "whatItsLike.inCollege 2",
+          "claim": "A lot of discussion",
+          "source": "duke-philosophy-undergraduate",
+          "result": "supported",
+          "why": "Word for word on the page. It says “a great deal of dialogue”.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "whatItsLike.inCollege 3",
+          "claim": "Papers or essay exams",
+          "source": "william-and-mary-philosophy-courses",
+          "result": "supported",
+          "why": "Word for word on the page. It’s about major assignments in first- and second-year courses, and it starts with “It varies”.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "whatItsLike.inCollege 3",
+          "claim": "Papers",
+          "source": "trinity-philosophy-learning-goals",
+          "result": "supported",
+          "why": "Word for word on the page. The page covers three required writing courses, and is from 2019.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "whatItsLike.inCollege 4",
+          "claim": "Logic at some colleges (first college)",
+          "source": "minnesota-philosophy-major",
+          "result": "supported",
+          "why": "Word for word on the page. ",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "whatItsLike.inCollege 4",
+          "claim": "Logic at some colleges (second college)",
+          "source": "trinity-philosophy-learning-goals",
+          "result": "supported",
+          "why": "Word for word on the page. Two colleges back “some colleges”.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "whatItsLike.inCollege 5",
+          "claim": "Some small classes (first college)",
+          "source": "geneseo-philosophy-program",
+          "result": "supported",
+          "why": "The page refused a plain download, and the page-reading tool gave the same words or numbers as the saved passage. The average of 14 is for upper-level classes in 2022-23 only. The same page gives a higher average for 200-level courses, so “some” is right.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "whatItsLike.inCollege 5",
+          "claim": "Some small classes (second college)",
+          "source": "duke-philosophy-undergraduate",
+          "result": "supported",
+          "why": "Word for word on the page. Duke calls its classes small, at 20 to 25 students on average.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "whatItsLike.atWork",
+          "claim": "Research and writing; Building arguments",
+          "source": "onet-lawyers",
+          "result": "supported",
+          "why": "Both tasks are word for word on O*NET’s list. The paralegal and professor tasks back the writing.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "whatItsLike.atWork",
+          "claim": "Solving problems",
+          "source": "onet-management-analysts",
+          "result": "supported",
+          "why": "Both tasks are word for word on O*NET’s list.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "whatItsLike.atWork",
+          "claim": "Research and writing; Organizing documents",
+          "source": "onet-paralegals",
+          "result": "supported",
+          "why": "Both tasks are word for word on O*NET’s list.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "whatItsLike.atWork",
+          "claim": "Leading discussions",
+          "source": "onet-philosophy-and-religion-teachers",
+          "result": "supported",
+          "why": "The tasks are word for word on O*NET’s list.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "whatItsLike.sliders 1",
+          "claim": "Texts can raise more questions than they answer.",
+          "source": "trinity-philosophy-learning-goals",
+          "result": "supported",
+          "why": "Word for word on the page. It says an author’s final position “might” do this, “as is commonly the case”. The note says “can”, and the step of 4 fits its reason.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "whatItsLike.sliders 1",
+          "claim": "Logic has problem sets.",
+          "source": "uc-berkeley-philosophy-faq",
+          "result": "supported",
+          "why": "Word for word on the page. One college.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "whatItsLike.sliders 2",
+          "claim": "Courses can have short assignments, plus papers or essay exams.",
+          "source": "william-and-mary-philosophy-courses",
+          "result": "supported",
+          "why": "Word for word on the page. “Can” fits its “It varies”.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "whatItsLike.sliders 2",
+          "claim": "Reason: Trinity calls all of its courses writing-intensive and assigns long papers.",
+          "source": "trinity-philosophy-learning-goals",
+          "result": "supported",
+          "why": "Word for word on the page. It says they “could be fairly described as” writing-intensive. It supports a 5.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "whatItsLike.sliders 3",
+          "claim": "Some programs need little math (first college)",
+          "source": "unlv-philosophy-four-year-plan",
+          "result": "supported",
+          "why": "The eight-semester plan has one math course.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "whatItsLike.sliders 3",
+          "claim": "Some programs need little math (second college)",
+          "source": "wisconsin-philosophy-major",
+          "result": "supported",
+          "why": "The major’s list has only philosophy courses, and none from a math department is required.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "whatItsLike.sliders 3",
+          "claim": "logic, which can be hard.",
+          "source": "uc-berkeley-philosophy-faq",
+          "result": "supported",
+          "why": "Word for word on the page. It’s in tips for transfer students.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "whatItsLike.sliders 4",
+          "claim": "Lawyers usually need law school.",
+          "source": "bls-lawyers",
+          "result": "supported",
+          "why": "The page-reading tool gave the same words as the saved passage. bls.gov refuses a plain download, so a person should still compare them. The page says “usually”.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "whatItsLike.sliders 4",
+          "claim": "Paralegals can start without it.",
+          "source": "bls-paralegals-and-legal-assistants",
+          "result": "supported",
+          "why": "The page-reading tool gave the same words as the saved passage. bls.gov refuses a plain download, so a person should still compare them. An associate degree or a certificate is typical.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "whatItsLike.sliders 4",
+          "claim": "Reason: more than half of these workers also have a graduate degree, more than for all fields.",
+          "source": "bls-philosophy-and-religion-degree",
+          "result": "supported",
+          "why": "The page-reading tool gave the same figures: 57% and 39%. It restates tables, so a person should compare them with the page.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "whatItsLike.sliders 5",
+          "claim": "Workers with a philosophy or religion degree are in many different fields.",
+          "source": "bls-philosophy-and-religion-degree",
+          "result": "supported",
+          "why": "The page-reading tool gave the same shares. The biggest named group, management, is 16%. A person should compare them with the page.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "whatItsLike.dayInTheLife 9 am",
+          "claim": "A small group discusses whether people have free will.",
+          "source": "york-philosophy-student-day",
+          "result": "supported",
+          "why": "The page has a 9am seminar of about 10 to 15 people on free will.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "whatItsLike.dayInTheLife 10:30 am",
+          "claim": "Ask the teacher for help, one-on-one.",
+          "source": "york-philosophy-student-day",
+          "result": "supported",
+          "why": "The page says office hours are 1:1 and for help. It gives no time for them, as the reviewer note says. The seminar lasts an hour and a half from 9am, so 10:30 is possible.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "whatItsLike.dayInTheLife 11 am",
+          "claim": "Work through the dense reading for the next class.",
+          "source": "york-philosophy-student-day",
+          "result": "supported",
+          "why": "The page says the student spends the rest of a seminar day reading for the next ones. “Dense” comes from William & Mary’s page, as the note says.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "whatItsLike.dayInTheLife 11 am",
+          "claim": "Reading at 11 am",
+          "source": "manchester-philosophy-student-day",
+          "result": "supported",
+          "why": "The page has “a little studying” at 11am, at a café with friends. It backs the time.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "whatItsLike.dayInTheLife 2 pm",
+          "claim": "Part-time job: tutor students in English.",
+          "source": "manchester-philosophy-student-day",
+          "result": "supported",
+          "why": "The page says 2pm is when the student commutes to the job, and calls it a part-time job.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "whatItsLike.dayInTheLife 6:30 pm",
+          "claim": "Train with a student club.",
+          "source": "york-philosophy-student-day",
+          "result": "supported",
+          "why": "The page has cheerleading training from 6:30 to 8:30pm.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "whoItFits.interestScores",
+          "claim": "Lawyers: the ratings used in the six reasons",
+          "source": "onet-lawyer-interests",
+          "result": "supported",
+          "why": "The ratings match the page: E 75, C 60, I 56, S 41, A 23, R 2. The reasons describe their ranks correctly.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "whoItFits.interestScores",
+          "claim": "Management analysts: the ratings used in the six reasons",
+          "source": "onet-management-analyst-interests",
+          "result": "supported",
+          "why": "The ratings match the page: C 84, I 74, E 64, S 30, A 11, R 6. The reasons describe their ranks correctly.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "whoItFits.interestScores",
+          "claim": "Paralegals: the ratings used in the six reasons",
+          "source": "onet-paralegal-interests",
+          "result": "supported",
+          "why": "The ratings match the page: C 71, I 67, E 49, S 35, A 21, R 12. The reasons describe their ranks correctly.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "whoItFits.interestScores",
+          "claim": "Professors: the ratings used in the six reasons",
+          "source": "onet-philosophy-professor-interests",
+          "result": "supported",
+          "why": "The ratings match the page: S 100, I 69, A 46, C 41, E 30, R 24. The reasons describe their ranks correctly.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "whoItFits.interestScores.R",
+          "claim": "None of the jobs in this guide rates high on hands-on work.",
+          "source": "onet-philosophy-professor-interests",
+          "result": "supported",
+          "why": "The highest of the four Realistic ratings is this one, 24 of 100. It supports a 1.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "whoItFits.interestScores.I",
+          "claim": "You study hard questions and test the arguments behind each answer.",
+          "source": "wisconsin-philosophy-major",
+          "result": "supported",
+          "why": "Matches the program’s goal. It supports a 5.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "whoItFits.interestScores.A",
+          "claim": "You put your own ideas into words, in papers and in discussion.",
+          "source": "trinity-philosophy-learning-goals",
+          "result": "supported",
+          "why": "The page has papers, talks and an original paper for every senior. The reason is open about the low job ratings, so the 4 is a judgment for the reviewer.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "whoItFits.interestScores.S and E",
+          "claim": "You talk ideas through with others. You practice presenting your opinions.",
+          "source": "duke-philosophy-undergraduate",
+          "result": "supported",
+          "why": "Word for word on the page. It supports a 3 for each, and the reasons say why not higher.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "whoItFits.interestScores.S",
+          "claim": "teaching is one path.",
+          "source": "onet-philosophy-and-religion-teachers",
+          "result": "supported",
+          "why": "Teaching is the main task of this job.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "whoItFits.interestScores.E",
+          "claim": "Lawyers build arguments too.",
+          "source": "onet-lawyers",
+          "result": "supported",
+          "why": "The task is word for word on O*NET’s list.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "whoItFits.interestScores.C",
+          "claim": "Logic takes steady practice",
+          "source": "uc-berkeley-philosophy-faq",
+          "result": "supported",
+          "why": "Word for word on the page. It says “a little each day”.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "whoItFits.interestScores.C",
+          "claim": "paralegals keep documents organized.",
+          "source": "onet-paralegals",
+          "result": "supported",
+          "why": "The task is word for word on O*NET’s list.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "whoItFits.loveIt 1",
+          "claim": "big questions that may not have one clear answer",
+          "source": "trinity-philosophy-learning-goals",
+          "result": "supported",
+          "why": "Matches the page’s point that texts often leave questions open.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "whoItFits.loveIt 2",
+          "claim": "reading a short, hard text slowly",
+          "source": "william-and-mary-philosophy-courses",
+          "result": "supported",
+          "why": "Matches the page’s words on short, dense readings.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "whoItFits.loveIt 3",
+          "claim": "giving reasons for what you think and hearing why others disagree",
+          "source": "wisconsin-philosophy-major",
+          "result": "supported",
+          "why": "Matches the goal of exchanging reasons about controversial topics respectfully.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "whoItFits.loveIt 4",
+          "claim": "working on logic problems a little each day",
+          "source": "uc-berkeley-philosophy-faq",
+          "result": "supported",
+          "why": "Matches the page’s advice on logic.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "whoItFits.thinkTwice 1",
+          "claim": "dense texts, papers or essay exams",
+          "source": "william-and-mary-philosophy-courses",
+          "result": "supported",
+          "why": "Both are on the page.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "whoItFits.thinkTwice 2",
+          "claim": "Lawyers usually need law school.",
+          "source": "bls-lawyers",
+          "result": "supported",
+          "why": "The page-reading tool gave the same words as the saved passage. bls.gov refuses a plain download, so a person should still compare them. ",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "whoItFits.thinkTwice 3",
+          "claim": "You’re counting on a job as a professor. Full-time jobs are expected to be limited.",
+          "source": "bls-postsecondary-teachers",
+          "result": "supported",
+          "why": "The page-reading tool gave the same words as the saved passage. bls.gov refuses a plain download, so a person should still compare them. It covers all subjects, philosophy included. The sentence before it says colleges are likely to hire more part-time teachers.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "whoItFits.thinkTwice 4",
+          "claim": "Some colleges require logic",
+          "source": "minnesota-philosophy-major",
+          "result": "supported",
+          "why": "Word for word on the page. Trinity, Wisconsin and Berkeley require it too.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "whoItFits.thinkTwice 4",
+          "claim": "and it can be hard.",
+          "source": "uc-berkeley-philosophy-faq",
+          "result": "supported",
+          "why": "Word for word on the page. ",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "whoItFits.thinkTwice 5",
+          "claim": "This one can lead to many.",
+          "source": "bls-philosophy-and-religion-degree",
+          "result": "supported",
+          "why": "The shares by field show workers spread across many kinds of jobs. Read through the page-reading tool.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "careers.jobs 1 a",
+          "claim": "This is the most common job for workers with a philosophy or religion degree.",
+          "source": "bls-philosophy-and-religion-degree",
+          "result": "supported",
+          "why": "Lawyers are first in the page’s table, with 9%, ahead of clergy. Read through the page-reading tool, which restates tables, so a person should compare it with the page.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "careers.jobs 1 b",
+          "claim": "No major is preferred for law school.",
+          "source": "lsac-is-law-school-the-right-fit",
+          "result": "supported",
+          "why": "Word for word on the page. It’s a spoken answer from an LSAC staff member in a 2022 webinar, to a question about science backgrounds. The one limit, patent law, is in the reviewer note. BLS, which ranks higher, only says that “most” law schools don’t require a specific major, and the job’s own text already says that. The American Bar Association’s page on preparing for law school may be a stronger source, but it refused to open.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "careers.jobs 2 a",
+          "claim": "One University of Wisconsin–Madison graduate in consulting says they use philosophy at work almost all the time.",
+          "source": "wisconsin-philosophy-careers",
+          "result": "supported",
+          "why": "Word for word on the page. The graduate says they work at a global management consulting firm, so it fits this job. They add that it may be “more key” to their field, and the guide names the field.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "careers.jobs 3 a",
+          "claim": "Some people major in another subject, then add a paralegal certificate.",
+          "source": "bls-paralegals-and-legal-assistants",
+          "result": "supported",
+          "why": "The page-reading tool gave the same words as the saved passage. bls.gov refuses a plain download, so a person should still compare them. “Many of these candidates” means people with a bachelor’s degree, so “some people” is fair.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "careers.jobs 3 b",
+          "claim": "Employers sometimes train people new to law.",
+          "source": "bls-paralegals-and-legal-assistants",
+          "result": "supported",
+          "why": "The page-reading tool gave the same words as the saved passage. bls.gov refuses a plain download, so a person should still compare them. ",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "careers.jobs 4 a",
+          "claim": "Purdue University tells its philosophy majors this isn’t a likely path for most, because these jobs are so few.",
+          "source": "purdue-philosophy-careers",
+          "result": "supported",
+          "why": "Word for word on the page. The next sentence says some of its majors choose this path, with the department’s support. That doesn’t change the meaning.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "careers.whatAiChanges a",
+          "claim": "AI can sort and summarize legal documents.",
+          "source": "bls-ai-case-studies",
+          "result": "supported",
+          "why": "The page-reading tool gave the same words as the saved passage. bls.gov refuses a plain download, so a person should still compare them. ",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "careers.whatAiChanges b",
+          "claim": "It may lower the need for paralegals.",
+          "source": "bls-paralegals-and-legal-assistants",
+          "result": "supported",
+          "why": "The page-reading tool gave the same words as the saved passage. bls.gov refuses a plain download, so a person should still compare them. It fits “Probably not”, because the job is expected to shrink by only 0.3%, which counts as holding steady.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "careers.whatAiChanges c",
+          "claim": "Lawyers still need to check AI’s work.",
+          "source": "bls-ai-case-studies",
+          "result": "supported",
+          "why": "The page-reading tool gave the same words as the saved passage. bls.gov refuses a plain download, so a person should still compare them. ",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "careers.whatAiChanges d",
+          "claim": "Consultants still need to check AI’s work.",
+          "source": "mit-sloan-ai-consultants-study",
+          "result": "supported",
+          "why": "Word for word on the page. The study covers one consulting firm’s staff using GPT-4 in 2023, as the reviewer note says.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "careers.beforeFirstJob 2 a",
+          "claim": "The University of Florida says a second major, or a minor, may help in the job market.",
+          "source": "university-of-florida-philosophy-planning",
+          "result": "supported",
+          "why": "Word for word on the page. The guide keeps “may”.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "careers.beforeFirstJob 3 a",
+          "claim": "Start planning well before you graduate.",
+          "source": "university-of-florida-philosophy-planning",
+          "result": "supported",
+          "why": "Word for word on the page. ",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "careers.beforeFirstJob 3 b",
+          "claim": "Ask for help with résumés, internships and job searches.",
+          "source": "uconn-philosophy-careers",
+          "result": "supported",
+          "why": "Word for word on the page. One college’s career center. The guide gives it as advice.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "getReady.howYouGetIn a",
+          "claim": "At some colleges, any student can choose it.",
+          "source": "wisconsin-philosophy-major",
+          "result": "writing-problem",
+          "why": "The passage is exact, but it’s one college, and the guide says “some colleges”. The evidence already has a second one: Wisconsin–Milwaukee says “There are no prerequisites you need before declaring” (f57, confirmed on the page). Add it as proof.",
+          "sendTo": "drafter"
+        },
+        {
+          "where": "getReady.howYouGetIn b",
+          "claim": "Others require classes first. (first college)",
+          "source": "university-of-washington-philosophy-majors",
+          "result": "supported",
+          "why": "Word for word on the page. ",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "getReady.howYouGetIn c",
+          "claim": "Others require classes first. (second college)",
+          "source": "uc-berkeley-philosophy-faq",
+          "result": "supported",
+          "why": "Word for word on the page. Students can also be taking the last of the three courses when they declare.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "getReady.howYouGetIn",
+          "claim": "Left out: some colleges also require a minimum GPA to choose the major.",
+          "source": "university-of-washington-philosophy-majors",
+          "result": "writing-problem",
+          "why": "Source says 10 credits “and” a 2.00 GPA, guide says only “classes”. It’s in a reviewer note, but students don’t see those. The community college route says to check each college’s GPA rules, and the high school route doesn’t. Mention a GPA here if it fits in 80 characters, or in a grade 12 step such as “Ask how, when and with what GPA you choose the major.”",
+          "sendTo": "drafter"
+        },
+        {
+          "where": "getReady.whereToCheck",
+          "claim": "Search College Navigator, a federal site, by major.",
+          "source": "national-center-college-navigator",
+          "result": "supported",
+          "why": "The page has a “Programs/Majors” filter, and it’s on a U.S. Department of Education site.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "getReady.whatToDo.highSchool a",
+          "claim": "try a free philosophy textbook online.",
+          "source": "openstax-introduction-to-philosophy",
+          "result": "supported",
+          "why": "Word for word on the page. ",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "getReady.whatToDo.communityCollege a",
+          "claim": "Take introductory philosophy and logic if you can. (first college)",
+          "source": "new-mexico-philosophy-transfer",
+          "result": "supported",
+          "why": "Word for word on the page. Both are in its “highly recommended” list.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "getReady.whatToDo.communityCollege b",
+          "claim": "Take introductory philosophy and logic if you can. (second college)",
+          "source": "american-river-college-philosophy",
+          "result": "source-problem",
+          "why": "The claim is right, but the saved passage misquotes how the page is set up. The page has two lists, each with its own “A minimum of 3 units from the following”: one for introductory philosophy or ethics, and one for logic. The passage joins them under one heading, so it reads as if students pick one of the four and logic is optional. Save both headings.",
+          "sendTo": "researcher"
+        },
+        {
+          "where": "getReady.collegesLookFor.everyone 1",
+          "claim": "In a survey, colleges put high school grades and hard classes first.",
+          "source": "nacac-admission-factors",
+          "result": "supported",
+          "why": "The page refused a plain download, and the page-reading tool gave the same words or numbers as the saved passage. It covers first-year applicants to four-year member colleges for fall 2023, and getting into the college, not the major. I found no newer edition.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "getReady.collegesLookFor.everyone 2",
+          "claim": "An essay or writing sample matters a lot to some colleges.",
+          "source": "nacac-admission-factors",
+          "result": "supported",
+          "why": "The page refused a plain download, and the page-reading tool gave the same words or numbers as the saved passage. 18.9% gave it considerable importance.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "getReady.collegesLookFor.everyone 3",
+          "claim": "Good character matters a lot to some colleges.",
+          "source": "nacac-admission-factors",
+          "result": "supported",
+          "why": "The page refused a plain download, and the page-reading tool gave the same words or numbers as the saved passage. 28.3% gave it considerable importance.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "getReady.collegesLookFor.transfer 1",
+          "claim": "Some colleges set a minimum GPA for transfer students. (first college)",
+          "source": "illinois-state-philosophy-transfer",
+          "result": "supported",
+          "why": "Word for word on the page. ",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "getReady.collegesLookFor.transfer 1",
+          "claim": "Some colleges set a minimum GPA for transfer students. (second college)",
+          "source": "new-mexico-philosophy-transfer",
+          "result": "supported",
+          "why": "Word for word on the page. ",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "getReady.collegesLookFor.transfer 2",
+          "claim": "Some colleges expect certain philosophy classes.",
+          "source": "uc-philosophy-transfer-pathway",
+          "result": "supported",
+          "why": "Word for word on the page. It covers eight University of California campuses.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "getReady.collegesLookFor.transfer 2",
+          "claim": "Some colleges recommend certain philosophy classes.",
+          "source": "illinois-state-philosophy-transfer",
+          "result": "supported",
+          "why": "Word for word on the page. ",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "getReady.pathway.highSchool.grade11 1",
+          "claim": "Discuss real issues on an ethics bowl team.",
+          "source": "high-school-ethics-bowl-start-a-team",
+          "result": "supported",
+          "why": "The page says students in grades 9 to 12 can join. A team needs the school’s approval and an approved adult coach.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "getReady.pathway.highSchool.grade11 2",
+          "claim": "Discuss a free ethics case with friends.",
+          "source": "high-school-ethics-bowl-case-library",
+          "result": "supported",
+          "why": "Word for word on the page. ",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "getReady.pathway.communityCollege.atCommunityCollege 3",
+          "claim": "Ask about a philosophy degree made for transfer.",
+          "source": "american-river-college-philosophy",
+          "result": "supported",
+          "why": "The page offers one. The step says to ask, so it doesn’t promise one everywhere.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "getReady.pathway.communityCollege.beforeTransfer 2",
+          "claim": "Ask how many beginning philosophy credits count.",
+          "source": "portland-state-philosophy-transfer",
+          "result": "supported",
+          "why": "Word for word on the page. It sets a limit of 12 credits.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "getReady.tips 1",
+          "claim": "Read OpenStax’s Introduction to Philosophy. It’s free online",
+          "source": "openstax-introduction-to-philosophy",
+          "result": "supported",
+          "why": "Word for word on the page. ",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "getReady.tips 1",
+          "claim": "written for beginning college students.",
+          "source": "openstax-introduction-to-philosophy",
+          "result": "supported",
+          "why": "Word for word on the page. It says “first- or second-year”.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "getReady.tips 2",
+          "claim": "MIT OpenCourseWare has a free beginning philosophy course with lecture notes.",
+          "source": "mit-opencourseware-problems-of-philosophy",
+          "result": "source-problem",
+          "why": "The claim is right, but the saved passage doesn’t prove “beginning”. It only says “Undergraduate”. The course description on the same page does: “This course is an introduction to the problems of philosophy”. Add that sentence to the passage.",
+          "sendTo": "researcher"
+        },
+        {
+          "where": "getReady.tips 2",
+          "claim": "It’s free, and it doesn’t give college credit.",
+          "source": "mit-opencourseware-about",
+          "result": "supported",
+          "why": "Word for word on the page. ",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "getReady.tips 3",
+          "claim": "Discuss a case from its free online library",
+          "source": "high-school-ethics-bowl-case-library",
+          "result": "supported",
+          "why": "Word for word on the page. ",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "getReady.tips 3",
+          "claim": "with friends.",
+          "source": "high-school-ethics-bowl-start-a-team",
+          "result": "supported",
+          "why": "Word for word on the page. The page suggests talking through a case with friends after school.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "getReady.tips 3",
+          "claim": "Teams pay a yearly fee, and some can get help with it.",
+          "source": "high-school-ethics-bowl-start-a-team",
+          "result": "supported",
+          "why": "Word for word on the page. ",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "getReady.tips 4",
+          "claim": "Ask about online classes at other colleges. Some California community colleges share theirs.",
+          "source": "california-virtual-campus-students",
+          "result": "writing-problem",
+          "why": "Source says you “must currently be enrolled at a California community college” in the exchange. The guide drops that limit, so a student in another state could think these classes are open to them. Say that they share them with each other’s students. The page refused a plain download, and the page-reading tool gave the same words as the saved passage.",
+          "sendTo": "drafter"
+        }
+      ],
+      "quotes": [
+        {
+          "words": "The value of philosophy is, in fact, to be sought largely in its very uncertainty.",
+          "link": "https://www.gutenberg.org/cache/epub/5827/pg5827.txt",
+          "result": "supported",
+          "why": "Word for word in the book, near the end. The preface is dated 1912, and the lines around it make the same point, so the setup line is right."
+        },
+        {
+          "words": "The function of education, therefore, is to teach one to think intensively and to think critically.",
+          "link": "https://kinginstitute.stanford.edu/king-papers/documents/purpose-education",
+          "result": "writing-problem",
+          "why": "The words, name, year and newspaper are right. But the next sentence starts with “But”, and warns that education that stops there “may prove the greatest menace to society”. King goes on to say the goal is “Intelligence plus character”. Alone, the quote gives half of King’s point, and the setup line doesn’t say so. Adding that King also called for character would fix it."
+        }
+      ]
+    },
+    {
+      "round": 2,
+      "date": "2027-01-01",
+      "results": [
+        {
+          "where": "getReady.howYouGetIn",
+          "claim": "Reviewer note “how you get in”: Berkeley’s “page gives no GPA”.",
+          "source": "uc-berkeley-philosophy-faq",
+          "result": "writing-problem",
+          "why": "The student text is right, but this note isn’t. The same FAQ page asks “Is there a GPA requirement for the major or minor?” and answers “Yes”: a 2.0 average in the major’s courses to earn the degree. It lists no GPA for choosing the major. Change the note to “its page gives no GPA for choosing the major”.",
+          "sendTo": "drafter"
+        },
+        {
+          "where": "getReady.howYouGetIn a",
+          "claim": "Some colleges let any student choose it. (first college)",
+          "source": "wisconsin-philosophy-major",
+          "result": "supported",
+          "why": "Fixed, because a second college now backs “some”. Word for word on the page. It says no application is required, and lists “None” for courses, GPA and credits.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "getReady.howYouGetIn b",
+          "claim": "Some colleges let any student choose it. (second college)",
+          "source": "uw-milwaukee-declare-philosophy",
+          "result": "supported",
+          "why": "New proof. Word for word on the page, which says there are no prerequisites before declaring. The page’s own date, November 9, 2026, matches the source record.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "getReady.howYouGetIn c",
+          "claim": "Others require classes and maybe a GPA. (first college)",
+          "source": "university-of-washington-philosophy-majors",
+          "result": "supported",
+          "why": "Fixed, because the text now mentions a GPA. Word for word on the page. It asks for both philosophy credits and a minimum GPA.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "getReady.howYouGetIn d",
+          "claim": "Others require classes and maybe a GPA. (second college)",
+          "source": "uc-berkeley-philosophy-faq",
+          "result": "supported",
+          "why": "Word for word on the page. It backs “require classes”. It lists no GPA for choosing the major, and “maybe” allows for that. Students can also be taking the courses when they declare.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "whatItsLike.overview d",
+          "claim": "at the University of Wisconsin–Madison you have to take logic (how to reason) and the history of philosophy.",
+          "source": "wisconsin-philosophy-major",
+          "result": "supported",
+          "why": "Checked again because f5 changed. The new passage matches the page’s course table, including the “or” between the two logic courses. Students take one of those, and both history courses are required.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "getReady.whatToDo.communityCollege b",
+          "claim": "Take introductory philosophy and logic if you can. (second college)",
+          "source": "american-river-college-philosophy",
+          "result": "supported",
+          "why": "Fixed. The passage now keeps both “A minimum of 3 units from the following” headings, as on the page. Students take one course from introductory philosophy or ethics, and one from logic.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "getReady.pathway.communityCollege.atCommunityCollege 1",
+          "claim": "Take introductory philosophy or ethics, and logic.",
+          "source": "american-river-college-philosophy",
+          "result": "supported",
+          "why": "Checked because the wording changed. It now matches the degree’s two required lists: introductory philosophy or ethics, then logic. It’s one college’s degree, and the step is worded as advice.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "getReady.tips 2",
+          "claim": "MIT OpenCourseWare has a free beginning philosophy course with lecture notes.",
+          "source": "mit-opencourseware-problems-of-philosophy",
+          "result": "supported",
+          "why": "Fixed. The passage now has the course description, word for word: “This course is an introduction to the problems of philosophy”. Lecture notes are listed on the same page. “Free” is proved by the tip’s other source.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "getReady.tips 4",
+          "claim": "Ask other community colleges about online classes and cost. Some in California share classes with each other’s students.",
+          "source": "california-virtual-campus-students",
+          "result": "supported",
+          "why": "Fixed. “With each other’s students” now carries the limit. I read the page itself this time, and the passage is word for word. Students must be enrolled at a California community college in the exchange, and the page mentions paying for classes. The page’s date, June 24, 2024, matches the source record.",
+          "sendTo": "nobody"
+        }
+      ],
+      "quotes": [
+        {
+          "words": "The function of education, therefore, is to teach one to think intensively and to think critically.",
+          "link": "https://kinginstitute.stanford.edu/king-papers/documents/purpose-education",
+          "result": "writing-problem",
+          "why": "Copied from round 1, because the setup line hasn’t changed. I didn’t open the page again. The words are right, but King goes on to say that thinking isn’t enough without character, and the setup line doesn’t say so."
+        }
+      ]
+    },
+    {
+      "round": 3,
+      "date": "2027-01-01",
+      "results": [
+        {
+          "where": "careers.jobs management-analyst a",
+          "claim": "It’s one of the more common jobs for workers with a philosophy or religion degree.",
+          "source": "bls-philosophy-and-religion-degree",
+          "result": "supported",
+          "why": "Management analysts are one of ten jobs in the page’s “Top-employing occupations” table, with 2%. Five jobs have a higher share and four others also have 2%, so “one of the more common” is as strong as this can get. The data combines philosophy and religion, and the line says so. The page refused a plain download, and the page-reading tool restates tables, so a person should compare it with the page.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "careers.jobs management-analyst b",
+          "claim": "Many fields of study can lead here.",
+          "source": "bls-management-analysts",
+          "result": "supported",
+          "why": "The page-reading tool gave the same sentence, word for word. The next one says fields “may include” business, social science and engineering. It doesn’t name philosophy, and the line doesn’t say it does. The usual need for several years of related work is in the job’s own text. The page refused a plain download, so a person should compare it. Its date, August 27, 2026, matches the source record.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "whatItsLike.dayInTheLife",
+          "claim": "9 am discussion class, 11 am reading and 6:30 pm club practice, after the 10:30 am stop was removed.",
+          "source": "york-philosophy-student-day",
+          "result": "supported",
+          "why": "The office hours stop is gone, and nothing else in the student text mentions it. The page gives 9am and 6:30pm, and says the rest of a morning with a seminar goes to reading for the next ones. The other four stops haven’t changed.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "whatItsLike.dayInTheLife",
+          "claim": "11 am reading and 2 pm part-time job, after the 10:30 am stop was removed.",
+          "source": "manchester-philosophy-student-day",
+          "result": "supported",
+          "why": "The page gives both times: “a little studying” at 11am, and the commute to a tutoring job at 2pm. So the reviewer note is right that all the times left are in the evidence.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "getReady.howYouGetIn",
+          "claim": "Reviewer note “how you get in”: Berkeley’s page gives no GPA for choosing the major.",
+          "source": "uc-berkeley-philosophy-faq",
+          "result": "supported",
+          "why": "Fixed since round 2. The page’s GPA rule for the major is about earning the degree, and the note now says “for choosing the major”.",
+          "sendTo": "nobody"
+        }
+      ],
+      "quotes": [
+        {
+          "words": "The function of education, therefore, is to teach one to think intensively and to think critically.",
+          "link": "https://kinginstitute.stanford.edu/king-papers/documents/purpose-education",
+          "result": "writing-problem",
+          "why": "Copied from round 2, because the setup line still hasn’t changed. I didn’t open the page again. The words are right, but King goes on to say that thinking isn’t enough without character, and the setup line doesn’t say so."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "photo": {
+    "page": "https://unsplash.com/photos/people-sitting-on-chair-w1FwDvIreZU",
+    "id": "w1FwDvIreZU",
+    "photographer": "Sam Balye",
+    "profile": "https://unsplash.com/@sambalye",
+    "cropCenter": {
+      "x": 50,
+      "y": 50
+    },
+    "why": "It shows people in a class or talk from behind, listening to a speaker, which fits a major built on listening and discussion. No faces show. It’s landscape, close to 3:2, and under the free Unsplash License."
+  },
+  "quotes": [
+    {
+      "words": "The value of philosophy is, in fact, to be sought largely in its very uncertainty.",
+      "name": "Bertrand Russell",
+      "whoTheyAre": "Philosopher and author of The Problems of Philosophy",
+      "said": "1912",
+      "setup": "From his 1912 book The Problems of Philosophy, on why open questions matter",
+      "link": "https://www.gutenberg.org/cache/epub/5827/pg5827.txt",
+      "passage": "The value of philosophy is, in fact, to be sought largely in its very uncertainty.",
+      "why": "It says plainly that philosophy is about open questions, which is the biggest thing to know before choosing it. The preface gives the year."
+    },
+    {
+      "words": "The function of education, therefore, is to teach one to think intensively and to think critically.",
+      "name": "Martin Luther King Jr.",
+      "whoTheyAre": "Civil rights leader",
+      "said": "1947",
+      "setup": "From a 1947 article in his college newspaper, on what school is for",
+      "link": "https://kinginstitute.stanford.edu/king-papers/documents/purpose-education",
+      "passage": "The function of education, therefore, is to teach one to think intensively and to think critically.",
+      "why": "King wrote it as a college student. It’s about education, not philosophy, so the setup line has to say so. The next lines warn that thinking well isn’t enough without morals."
+    }
+  ],
+  "videos": [
+    {
+      "link": "https://www.youtube.com/watch?v=lRglIoFcrg0",
+      "title": "What is the Philosophy Major?",
+      "madeBy": "ND College of Arts and Letters",
+      "why": "A short look at the questions philosophy majors study, from the University of Notre Dame, January 2019. English captions are listed."
+    },
+    {
+      "link": "https://www.youtube.com/watch?v=Bxs0ic7WyZA",
+      "title": "Why Get a Philosophy Degree?",
+      "madeBy": "Utah Valley University",
+      "why": "A short answer to a common worry about jobs after the major, September 2024. English captions are listed."
+    }
+  ]
+}

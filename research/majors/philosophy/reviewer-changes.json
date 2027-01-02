@@ -1,0 +1,23 @@
+[
+  {
+    "where": "careers.jobs management-analyst",
+    "change": "Use this line, in Richard’s words: “It’s one of the more common jobs for workers with a philosophy or religion degree.[a] Many fields of study can lead here.[b]” Source a: the Management analysts row of the table of top-employing occupations on the BLS field-of-degree page for philosophy and religion. Save it as a new fact. Source b: “Management analysts address a range of topics, and many fields of study provide a suitable educational background.” from the BLS management analysts page.",
+    "sendTo": "researcher",
+    "by": "Richard",
+    "date": "2027-01-01"
+  },
+  {
+    "where": "careers.jobs management-analyst",
+    "change": "Once the researcher has saved the new fact, replace the line with Richard’s wording: “It’s one of the more common jobs for workers with a philosophy or religion degree.[a] Many fields of study can lead here.[b]” Update the reviewer note about the old line.",
+    "sendTo": "drafter",
+    "by": "Richard",
+    "date": "2027-01-01"
+  },
+  {
+    "where": "whatItsLike.dayInTheLife",
+    "change": "Remove the 10:30 am office hours stop, because its time isn’t in the evidence. Keep the other four stops as they are. Update the reviewer note.",
+    "sendTo": "drafter",
+    "by": "Richard",
+    "date": "2027-01-01"
+  }
+]
