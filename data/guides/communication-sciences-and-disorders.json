@@ -1,0 +1,726 @@
+{
+  "status": "ready-for-review",
+  "lastChecked": "2027-01-01",
+  "reviewerNotes": [
+    {
+      "about": "whatItsLike.dayInTheLife",
+      "note": "Facts behind each stop: 9 am is f47, 10:30 am is f48, 2 pm is f49, and 7 pm with the tutoring job is f50. All of them come from one University of Colorado Boulder undergraduate’s post in Her Campus, a student magazine, from 2022. No college page or community college student’s day was found. The post gives “10:30(ish)”. The internship used horses in therapy, so the guide doesn’t describe it. The student calls these internships “few and far between”, and the guide says “rare”."
+    },
+    {
+      "about": "figures left out",
+      "note": "Exact figures behind the words, for checking. Graduate study: a master’s is generally 2 years (f81) and the doctorate 3–4 years (f84). Courses required from other majors: 86.7% of master’s programs and 54.4% of audiology programs (f82). Graduate application minimum: 3.00 GPA (f79). Minimums for the major: 2.00 at Penn State Harrisburg (f52), 2.7 at San José State (f54), 3.2 at Appalachian State (f55), 2.50 at Illinois State (f63) and 3.0 on all college work at Florida State (f64). Time in schools: 21.3 of 37.5 hours a week with students (f31)."
+    },
+    {
+      "about": "getting into graduate school",
+      "note": "The guide says that the average GPA may be much higher than the minimum (f79), but not how many applications succeed. The association’s survey shows that master’s programs approved 46.2% of applications (f83) and audiology programs 51.1% (f85), but it counts applications, not people. The speech-language pathologist job’s own text says admission is “highly competitive”, from the association’s planning page. Please check that you’re happy with that line."
+    },
+    {
+      "about": "getReady.howYouGetIn",
+      "note": "This line used to say that space can be limited. Florida State’s newer page doesn’t say that, and New Hampshire’s covers transfer students only (f66), so it’s now only in the transfer list. “A minimum GPA may not be enough” rests on Florida State (f53), and most students admitted at San José State are above its minimum too (f54)."
+    },
+    {
+      "about": "getReady.collegesLookFor.transfer",
+      "note": "The Florida State item comes from the university’s program guide, which covers every applicant to the major, not only transfer students (f64). It names a biology course, a statistics course, a physics or chemistry course, and a social or behavioral science course. It says that students without all of them won’t be considered. The line has no room for the full list. The page has no date. “Meeting it may not be enough” rests on Florida State (f53), on New Hampshire’s limited space (f66) and on Illinois State’s admitted students, most of whom are well above its minimum (f63)."
+    },
+    {
+      "about": "getReady.collegesLookFor.everyone",
+      "note": "The survey covers four-year colleges that belong to NACAC, for fall 2023 first-year applicants (f59). It’s about getting into the college, not this major. Character (f61) and West Virginia’s early assurance program (f62) were left out."
+    },
+    {
+      "about": "whatItsLike.firstYearCourses",
+      "note": "These come from three colleges and one North Carolina community college transfer guide (f8 to f11). “Communication disorders” is in two of the lists, Grand Valley State’s and New Hampshire’s. UMass Amherst’s first course in the major is an introduction to speech, language, and hearing sciences. The community college list covers a whole associate degree, not one year. “Biology or anatomy” and “Math or statistics” cover what differs between them. UMass Amherst lists biology or kinesiology."
+    },
+    {
+      "about": "whatItsLike.inCollege",
+      "note": "“Anatomy of speech” comes from course lists at New Hampshire, Grand Valley State and Minnesota State Moorhead. “Some clinic observation” means that it varies: required at New Hampshire, an elective at UMass Amherst and possible at Boulder. National certification rules that start in August 2027 make observation hours optional (f14), so the guide doesn’t say students need them."
+    },
+    {
+      "about": "whatItsLike.atWork",
+      "note": "“Audiology: some weekends” leaves out “evenings”, which the source also names (f20), because the tag has to fit one line. School jobs may have a long summer break (f19). That was left out because it’s only true for some jobs."
+    },
+    {
+      "about": "careers.whatAiChanges",
+      "note": "No government source covers how AI may change these two jobs. What AI can do, and that people have to check it, come from the profession’s own association, which has a reason to say so (f87, f89, f90). The hands-on tasks come from O*NET, which doesn’t mention AI (f44, f91)."
+    },
+    {
+      "about": "whoItFits.thinkTwice",
+      "note": "The facts behind these lines are f76 and f77 (graduate school), f33 and f34 (paperwork), f38 (people who may be frustrated), f36 (parents in shock or grief) and f73 (science and statistics). “A lot of paperwork” is ranked as the greatest challenge by speech-language pathologists in schools. “Worn out” is our plain wording for compassion fatigue (f37). The source says it can happen, not how often."
+    },
+    {
+      "about": "whoItFits.loveIt",
+      "note": "The facts behind these lines are f3, f9 and f73 (classes), f91 (muscles), f42 (test results) and f21 (children, in school jobs)."
+    },
+    {
+      "about": "working with a bachelor’s alone",
+      "note": "The guide mentions assistant jobs in one line. Rules differ by state: some ask for a high school diploma, some for a bachelor’s plus graduate hours, and some don’t use or regulate assistants (f86). Washington is the one state whose rule was checked (f67). There’s no job panel for assistants, because the government has no separate figures."
+    },
+    {
+      "about": "getReady.whereToCheck",
+      "note": "caa.asha.org is the accrediting council’s list of graduate programs in both fields (f56). It doesn’t cover bachelor’s programs. This field has no place for a source."
+    },
+    {
+      "about": "careers.beforeFirstJob",
+      "note": "License step: in its first sentence, “Expect” stands for the source’s “typically” (f57, f58). For speech jobs, supervised practice comes both during and after the degree (f57). For audiologists, it’s part of the degree (f99). “Audiology may too” rests on California (f101) and New Jersey (f102), which both require an exam. No source that opened counts the states that do (f100). “In some states” didn’t fit the limit, so the title now says “state license”. Graduate school step: the minimum is a 3.00 GPA, and the source says the average for admission “may be much higher” (f79). Not every program may ask for the GRE, so the title says to ask each one."
+    },
+    {
+      "about": "sources",
+      "note": "The Bureau of Labor Statistics pages refused a plain download, so their passages came through a page-reading tool. The checker got the same words, but through the same kind of tool. Before signing, compare f19, f38, f57 and f76 with https://www.bls.gov/ooh/healthcare/speech-language-pathologists.htm and f20, f58, f77 and f99 with https://www.bls.gov/ooh/healthcare/audiologists.htm"
+    },
+    {
+      "about": "number words",
+      "note": "The check script warns about “four” in “four-year”. It describes a kind of college or degree, and isn’t a figure."
+    }
+  ],
+  "tagline": {
+    "text": "Learn how speech, language, hearing and swallowing work, and what can go wrong.",
+    "proof": [
+      {
+        "source": "penn-state-harrisburg-communication-sciences",
+        "passage": "Undergraduate students acquire a strong foundation in the basic sciences and processes related to typical, delayed and disordered speech, language, cognition, swallowing, and hearing."
+      },
+      {
+        "source": "boulder-speech-language-hearing-major",
+        "passage": "Characteristics, causes, and treatment of disorders affecting speech, language, and hearing (e.g., stuttering, autism, head injury, learning disabilities, and hearing loss). / The biological and physical foundations of communication, including anatomy and physiology of speech and hearing mechanisms, acoustics, and hearing science. / Typical language development, phonetic transcription, and the structural components of language."
+      }
+    ]
+  },
+  "whatItsLike": {
+    "overview": {
+      "text": "Working as a speech-language pathologist or audiologist typically takes graduate school, which is more study after a bachelor’s (four-year) degree.[a][b] Speech-language pathologists treat speech, language and swallowing problems,[c] and audiologists test hearing and fit hearing aids.[d] Programs at some colleges cover how speech, language and hearing usually work, and what can go wrong.[e][f]",
+      "proof": {
+        "a": {
+          "source": "bls-speech-language-pathologists",
+          "passage": "Speech-language pathologists typically need at least a master’s degree in speech-language pathology."
+        },
+        "b": {
+          "source": "bls-audiologists",
+          "passage": "Audiologists typically need a doctor of audiology (Au.D.) degree to enter the occupation. / To enter an Au.D. program, students need a bachelor’s degree."
+        },
+        "c": {
+          "source": "onet-speech-language-pathologists",
+          "passage": "Evaluate hearing or speech and language test results, barium swallow results, or medical or background information to diagnose and plan treatment for speech, language, fluency, voice, or swallowing disorders. / Instruct clients in techniques for more effective communication, such as sign language, lip reading, or voice improvement."
+        },
+        "d": {
+          "source": "onet-audiologists",
+          "passage": "Fit, dispense, and repair assistive devices, such as hearing aids. / Administer hearing tests and examine patients to collect information on type and degree of impairment, using specialized instruments and electronic equipment."
+        },
+        "e": {
+          "source": "penn-state-harrisburg-communication-sciences",
+          "passage": "Undergraduate students acquire a strong foundation in the basic sciences and processes related to typical, delayed and disordered speech, language, cognition, swallowing, and hearing."
+        },
+        "f": {
+          "source": "boulder-speech-language-hearing-major",
+          "passage": "Characteristics, causes, and treatment of disorders affecting speech, language, and hearing (e.g., stuttering, autism, head injury, learning disabilities, and hearing loss). / The biological and physical foundations of communication, including anatomy and physiology of speech and hearing mechanisms, acoustics, and hearing science. / Typical language development, phonetic transcription, and the structural components of language."
+        }
+      }
+    },
+    "firstYearCourses": {
+      "courses": [
+        "Communication disorders",
+        "Psychology",
+        "Biology or anatomy",
+        "Math or statistics"
+      ],
+      "proof": [
+        {
+          "source": "grand-valley-state-communication-sciences",
+          "passage": "Year One / BIO 120 - General Biology I (4 credits) / CSD 100 - Introduction to Communication Disorders (3 credits) / MTH 108 and MTH 109, or MTH 110, or fulfillment of MTH 110 through Math Placement. / PSY 101 - Introductory Psychology (3 credits) / Foundation - Writing"
+        },
+        {
+          "source": "new-hampshire-communication-sciences-major",
+          "passage": "First Year / Fall / Credits / COMM 420 / Survey of Communication Disorders / 4 / PSYC 401 / Introduction to Psychology / 4 / BMS 507 / Human Anatomy and Physiology I / 4 / LING 405 / Introduction to Linguistics / 4 / Credits / 16 / Spring / MATH 420 / Finite Mathematics / 4 / PHYS 409 / or CHEM 411 / Investigating Physics / or Introductory Chemistry for Life Sciences / 4"
+        },
+        {
+          "source": "umass-speech-language-hearing-major-2026-27",
+          "passage": "Freshmen / Fall or Spring / SLHS 100 Introduction to Speech, Language, and Hearing Sciences / SPHHS 150 Great Challenges in Public Health and Health Science / PSYCH 350 Developmental Psychology or HUMANDEV 270 Child Development / Statistics / General Education Requirements, including introductory coursework in Biology or Kinesiology"
+        },
+        {
+          "source": "appalachian-state-communication-sciences-transfer",
+          "passage": "Students are encouraged to build the North Carolina Community College (NCCC) course recommendations below into the associate degree to best prepare for the intended university and major. / MAT 152: Statistical Methods I / CHM 151: General Chemistry I / BIO 111: General Biology I / PSY 241: Developmental Psych / PSY 150: General Psychology"
+        }
+      ]
+    },
+    "inCollege": {
+      "tags": [
+        "Biology and psychology",
+        "Chemistry or physics",
+        "Statistics",
+        "Anatomy of speech",
+        "Some clinic observation"
+      ],
+      "proof": [
+        {
+          "source": "asha-planning-your-education",
+          "passage": "Consider taking classes that will prepare you for the required coursework in an undergraduate or graduate program. Most CSD undergraduate programs will include courses in biological sciences, social/behavioral sciences, physical sciences (i.e., chemistry or physics), and statistics."
+        },
+        {
+          "source": "grand-valley-state-communication-sciences",
+          "passage": "Year One / BIO 120 - General Biology I (4 credits) / CSD 100 - Introduction to Communication Disorders (3 credits) / MTH 108 and MTH 109, or MTH 110, or fulfillment of MTH 110 through Math Placement. / PSY 101 - Introductory Psychology (3 credits) / Foundation - Writing"
+        },
+        {
+          "source": "new-hampshire-communication-sciences-major",
+          "passage": "First Year / Fall / Credits / COMM 420 / Survey of Communication Disorders / 4 / PSYC 401 / Introduction to Psychology / 4 / BMS 507 / Human Anatomy and Physiology I / 4 / LING 405 / Introduction to Linguistics / 4 / Credits / 16 / Spring / MATH 420 / Finite Mathematics / 4 / PHYS 409 / or CHEM 411 / Investigating Physics / or Introductory Chemistry for Life Sciences / 4"
+        },
+        {
+          "source": "umass-speech-language-hearing-major-2026-27",
+          "passage": "Freshmen / Fall or Spring / SLHS 100 Introduction to Speech, Language, and Hearing Sciences / SPHHS 150 Great Challenges in Public Health and Health Science / PSYCH 350 Developmental Psychology or HUMANDEV 270 Child Development / Statistics / General Education Requirements, including introductory coursework in Biology or Kinesiology"
+        },
+        {
+          "source": "appalachian-state-communication-sciences-transfer",
+          "passage": "Students are encouraged to build the North Carolina Community College (NCCC) course recommendations below into the associate degree to best prepare for the intended university and major. / MAT 152: Statistical Methods I / CHM 151: General Chemistry I / BIO 111: General Biology I / PSY 241: Developmental Psych / PSY 150: General Psychology"
+        },
+        {
+          "source": "new-hampshire-communication-sciences-major",
+          "passage": "PHYS 409 / Investigating Physics / 4 / or CHEM 411 / Introductory Chemistry for Life Sciences / BMS 507 / Human Anatomy and Physiology I / 4 / COMM 521 / Anatomy and Physiology of the Speech and Hearing Mechanisms / 4 / COMM 636 / Speech and Hearing Science / 4 / KIN 706 / & KIN 707 / Neurology / and Neurology Lab / 6"
+        },
+        {
+          "source": "grand-valley-state-communication-sciences",
+          "passage": "BIO 120 - General Biology I (4 credits) / CSD 200 - Introduction to Hearing Science (3 credits) / CSD 302 - Anatomy and Physiology of the Speech and Hearing Mechanism (3 credits) / CSD 306 - Speech Science (3 credits) / CSD 401 - Neurological Foundations of Communication Disorders (3 credits) / PHY 200 - Physics for the Life Sciences (4 credits)"
+        },
+        {
+          "source": "minnesota-state-moorhead-assistant-transfer",
+          "passage": "College credits applied = 54 / Gen Ed/ LASC goal areas & credits remaining = 24 / Remaining requirements = 46 / SLPA 1200 Intro to Communication Disorder (3 cr) / SLHS 101 Survey of Speech Language Hearing Disorders / SLPA 1220 Language Development (3 cr) / SLHS 204 Language Development / SLPA 1210 Phonetics for Language (3 cr) / SLHS 201 Linguistic Phonetics / SLPA 1250 Anatomy of Speech/ Language & Hearing (3 cr) / SLHS 202 Anatomy & Physiology of Normal Speech & Hearing"
+        },
+        {
+          "source": "boulder-speech-language-hearing-major",
+          "passage": "During the latter stages of the program, students may participate in clinical observation and service learning experiences. Internships are optional but strongly encouraged. / In addition to classroom learning, students observe graduate clinicians and professionals working with individuals who have speech, language, learning, and hearing differences."
+        },
+        {
+          "source": "new-hampshire-communication-sciences-major",
+          "passage": "COMM 723 / Observation Skills in Speech-Language Pathology (satisfies 25 Observation Hours)"
+        },
+        {
+          "source": "umass-speech-language-hearing-major-2026-27",
+          "passage": "Electives / SLHS 398 Practicum / SLHS 418 Multiculturalism in Speech, Language, and Hearing Sciences / SLHS 490P Public Health Approaches in Speech, Language, and Hearing Sciences / SLHS 420 Clinical Observations"
+        }
+      ]
+    },
+    "atWork": {
+      "tags": [
+        "Schools and health care",
+        "Records and reports",
+        "Counseling families",
+        "Mostly full-time work",
+        "Audiology: some weekends"
+      ],
+      "proof": [
+        {
+          "source": "asha-speech-language-pathologist-settings",
+          "passage": "More than half of SLPs (56%) are employed in educational settings, including 53% in schools and 3% in colleges and universities. / Some 39% of SLPs are employed in health care settings, including 16% in nonresidential health care facilities, 13% in hospitals, and 10% in residential health care facilities."
+        },
+        {
+          "source": "asha-audiologist-settings",
+          "passage": "Nearly three quarters of audiologists (73.5%) are employed in health care settings, including 47.3% in nonresidential health care facilities, 25.1% in hospitals, and 1.1% in residential health care facilities. / Overall, 15.6% are employed in educational settings, including 8.4% in schools and 7.2% in colleges and universities."
+        },
+        {
+          "source": "onet-speech-language-pathologists",
+          "passage": "Write reports and maintain proper documentation of information, such as client Medicaid or billing records or caseload activities, including the initial evaluation, treatment, progress, and discharge of clients."
+        },
+        {
+          "source": "onet-audiologists",
+          "passage": "Maintain patient records at all stages, including initial and subsequent evaluation and treatment activities."
+        },
+        {
+          "source": "asha-counseling",
+          "passage": "It is within the scope of practice of audiologists and of speech-language pathologists (SLPs) to counsel people receiving services and their care partners about communication, cognition, swallowing, hearing, and balance disorders, as well as any thoughts, feelings, and behaviors that arise because of these disorders."
+        },
+        {
+          "source": "bls-speech-language-pathologists",
+          "passage": "Most speech-language pathologists are full time, but part-time work is common. / Those working for schools may have a 2-month break during the summer and a shorter midwinter break."
+        },
+        {
+          "source": "bls-audiologists",
+          "passage": "Most audiologists work full time. Some work weekends and evenings to meet patients’ needs."
+        }
+      ]
+    },
+    "sliders": [
+      {
+        "pair": "job-after-a-bachelors-to-graduate-school",
+        "step": 5,
+        "note": "Speech-language pathologists and audiologists typically need graduate school.",
+        "reason": "Both jobs typically need it: a master’s for speech-language pathologists (f76) and a doctorate for audiologists (f77). A reviewer could argue for 4, because some states let people with a bachelor’s work as assistants (f67, f86), and some graduates move into other fields (f30)."
+      },
+      {
+        "pair": "light-math-to-math-heavy",
+        "step": 3,
+        "note": "Statistics is usual. Some colleges add another math course.",
+        "reason": "The major’s math level is Moderate, which allows only 3. The association says most programs include statistics (f73). New Hampshire and Grand Valley State add a math course (f23, f24), and neither list shows calculus. A reviewer could say that statistics alone is closer to light math."
+      },
+      {
+        "pair": "light-science-to-science-heavy",
+        "step": 4,
+        "note": "Most programs include biology, plus chemistry or physics. Some cover the brain.",
+        "reason": "The association says most programs include biological and physical sciences (f73). New Hampshire and Grand Valley State also require speech anatomy and the brain and nerves (f26, f27). It isn’t a 5, because language and psychology courses take room too (f3, f9). No source gives the share of the degree that is science."
+      },
+      {
+        "pair": "data-and-things-to-people",
+        "step": 4,
+        "note": "In full-time speech jobs at schools, work with students takes the most time.",
+        "reason": "Direct work with students takes 21.3 of 37.5 weekly hours (f31), but records, testing and billing take much of the rest (f32). That covers association-certified, full-time speech-language pathologists in schools only. Nothing similar was found for audiologists, who also work with equipment (f44). A reviewer could argue for 5."
+      },
+      {
+        "pair": "lighter-emotional-load-to-heavier-emotional-load",
+        "step": 4,
+        "note": "You may support parents in shock or grief after a child’s diagnosis.",
+        "reason": "Both jobs include counseling people and families (f35). Parents may feel shock and grief (f36), clients may be frustrated (f38), and clinicians can develop compassion fatigue (f37). It isn’t a 5, because no source says how common this is. A reviewer could argue for 3."
+      }
+    ],
+    "dayInTheLife": {
+      "title": "An example weekday for a student in this major",
+      "stops": [
+        {
+          "time": "9 am",
+          "activity": "Spanish class",
+          "detail": "It’s for a minor, a smaller second area of study."
+        },
+        {
+          "time": "10:30 am",
+          "activity": "Internship",
+          "detail": "Watch and help at therapy sessions. Such spots are rare."
+        },
+        {
+          "time": "2 pm",
+          "activity": "Speech anatomy class",
+          "detail": "There’s a lot to memorize about how people make speech."
+        },
+        {
+          "time": "7 pm",
+          "activity": "Home after work",
+          "detail": "A tutoring job comes between class and home."
+        }
+      ]
+    }
+  },
+  "whoItFits": {
+    "interestScores": {
+      "R": {
+        "score": 2,
+        "sentence": "Audiologists fit and repair hearing aids and use equipment to test hearing.",
+        "reason": "O*NET rates Realistic 50 of 100 for audiologists (f41) but only 27 for speech-language pathologists (f40), and there are far more of those. A reviewer could argue for 3 because of the audiology tasks (f44)."
+      },
+      "I": {
+        "score": 4,
+        "sentence": "You’d use test results to work out what kind of problem someone has.",
+        "reason": "O*NET rates Investigative 76 for speech-language pathologists and 82 for audiologists (f40, f41). The tasks include studying test results to diagnose (f42, f44). It’s the major’s second type. A reviewer could argue for 5, because audiologists score the same on both types."
+      },
+      "A": {
+        "score": 2,
+        "sentence": "Speech-language pathologists may design other ways for people to communicate.",
+        "reason": "O*NET rates Artistic 33 and 20 (f40, f41). One task is designing other ways to communicate (f43). A reviewer could argue for 1."
+      },
+      "S": {
+        "score": 5,
+        "sentence": "You’d teach people ways to communicate, such as sign language or lip reading.",
+        "reason": "O*NET rates Social 85 for speech-language pathologists, their highest, and 82 for audiologists, tied for highest (f40, f41). Teaching clients is a listed task (f42). It’s the major’s first type."
+      },
+      "E": {
+        "score": 1,
+        "sentence": "Business tasks, such as marketing a practice, rank low for audiologists.",
+        "reason": "It’s the lowest rating for both jobs, 7 and 14 of 100 (f40, f41). Business tasks are near the bottom of the audiologist list (f46). A reviewer could argue for 2 for people who run a private practice."
+      },
+      "C": {
+        "score": 3,
+        "sentence": "Both jobs keep careful records, from the first test through treatment.",
+        "reason": "O*NET rates Conventional 51 and 50 (f40, f41). Records are among the most important tasks in both jobs (f34, f45). A reviewer could argue for 4 because of how much paperwork schools have (f33)."
+      }
+    },
+    "loveIt": [
+      "You’d enjoy classes that mix biology, psychology and language.",
+      "You’d like teaching someone to control the muscles they use to speak.",
+      "You like studying test results to work out what’s wrong.",
+      "You’d like working with children one at a time or in small groups."
+    ],
+    "thinkTwice": [
+      "You don’t want to go to graduate school. Speech and hearing careers typically need it.",
+      "You don’t want a job with a lot of paperwork, such as reports and treatment records.",
+      "You don’t want to work with people who may be frustrated, or parents in shock or grief.",
+      "You don’t want work where caring for others can leave you worn out.",
+      "You don’t want to take biology, statistics and either chemistry or physics."
+    ]
+  },
+  "careers": {
+    "jobs": [
+      {
+        "job": "speech-language-pathologist",
+        "line": {
+          "text": "Students in other majors may need more courses before a master’s.[a][b] Some states let you be an assistant with a bachelor’s.[c][d]",
+          "proof": {
+            "a": {
+              "source": "asha-planning-your-education",
+              "passage": "The time-to-degree is generally 2 years of full-time study if the student has an undergraduate degree in communication sciences and disorders (CSD). Additional time may be necessary to complete prerequisites for students without an undergraduate degree in CSD."
+            },
+            "b": {
+              "source": "asha-csd-education-survey-2024-2025",
+              "passage": "More than half (54.4%) of audiology clinical doctoral entry-level programs had prerequisite requirements for non-CSD undergraduates, as did 86.7% of speech-language pathology master’s programs (see Table 1)."
+            },
+            "c": {
+              "source": "asha-become-speech-language-pathology-assistant",
+              "passage": "Not all states utilize and regulate SLPAs—and some states regulate them only for certain settings. / Determine what education or degree your state requires. A state may require one or more of the following: / a high school diploma or equivalent / an associate degree or equivalent in speech-language pathology assisting / a bachelor’s degree or equivalent / a bachelor’s degree or equivalent—plus graduate hours"
+            },
+            "d": {
+              "source": "washington-speech-language-pathology-assistant-certification",
+              "passage": "Applicants for speech-language pathology assistant certification must provide proof of successfully completing a board-approved associate degree, certificate of proficiency, or bachelor's degree from a speech, language, and hearing program."
+            }
+          }
+        }
+      },
+      {
+        "job": "audiologist",
+        "line": {
+          "text": "Students from other majors may have to take certain courses before a doctor of audiology program.[a]",
+          "proof": {
+            "a": {
+              "source": "asha-csd-education-survey-2024-2025",
+              "passage": "More than half (54.4%) of audiology clinical doctoral entry-level programs had prerequisite requirements for non-CSD undergraduates, as did 86.7% of speech-language pathology master’s programs (see Table 1)."
+            }
+          }
+        }
+      }
+    ],
+    "whatAiChanges": {
+      "writtenFor": "probablyNot",
+      "text": "AI may cut time on notes[a] and help make therapy materials,[b] but people must check it.[c] Hands-on work includes training speech muscles[d] and fitting hearing aids.[e]",
+      "proof": {
+        "a": {
+          "source": "asha-ethical-use-of-ai",
+          "passage": "For example, professionals may use AI scribes to reduce the time it takes to produce clinical documentation."
+        },
+        "b": {
+          "source": "asha-ai-considerations",
+          "passage": "Generative AI is a powerful and time-saving tool—but it’s not a substitute for your clinical expertise. It may help you create therapy materials, correspondence, templates, and checklists—and even, under certain circumstances, assist you with documentation."
+        },
+        "c": {
+          "source": "asha-ethical-use-of-ai",
+          "passage": "Although AI can provide information regarding professional practice, it is necessary for audiologists and SLPs to critically evaluate and adjust the output. They must continue to practice competently and make their own professional decisions using independent and evidence-based clinical judgment—without relying solely on AI output."
+        },
+        "d": {
+          "source": "onet-speech-language-pathologists",
+          "passage": "Teach clients to control or strengthen tongue, jaw, face muscles, or breathing mechanisms."
+        },
+        "e": {
+          "source": "onet-audiologists",
+          "passage": "Fit, dispense, and repair assistive devices, such as hearing aids. / Administer hearing tests and examine patients to collect information on type and degree of impairment, using specialized instruments and electronic equipment."
+        }
+      }
+    },
+    "beforeFirstJob": [
+      {
+        "when": "Now",
+        "title": "Watch someone do the job",
+        "text": "Ask to watch a professional at work. Graduate schools don’t require it, but it may help you decide.[a]",
+        "proof": {
+          "a": {
+            "source": "asha-planning-your-education",
+            "passage": "Unlike some other health professions, shadowing a professional is not a requirement for applying to graduate school. Shadowing may help you determine whether you want to pursue a career in the professions, but you should check with the individual graduate program about how they weigh shadowing in the application process."
+          }
+        }
+      },
+      {
+        "when": "In your bachelor’s",
+        "title": "Ask what each graduate program requires",
+        "text": "It’s typically an essay, recommendation letters, the GRE (a test) and a minimum GPA. The average GPA may be much higher.[a]",
+        "proof": {
+          "a": {
+            "source": "asha-planning-your-education",
+            "passage": "Admission to a graduate program in audiology or speech-language pathology typically requires the following: / A minimum 3.00 grade point average (GPA) [average GPA for admission may be much higher] / Graduate Record Examination (GRE) scores (weighting varies across programs) / An essay and/or biosketch / Letters of recommendation"
+          }
+        }
+      },
+      {
+        "when": "Graduate school",
+        "title": "Train for a state license",
+        "text": "Expect an accredited (reviewed) degree[a][b] and supervised practice.[a][c] Speech jobs typically add an exam.[a] Audiology may too.[d][e]",
+        "proof": {
+          "a": {
+            "source": "bls-speech-language-pathologists",
+            "passage": "Licensure typically requires at least a master’s degree from an accredited program, supervised clinical experience gained both during and after completing the program, and passing an exam."
+          },
+          "b": {
+            "source": "bls-audiologists",
+            "passage": "Requirements vary by state but typically include having earned an Au.D. from an accredited program."
+          },
+          "c": {
+            "source": "bls-audiologists",
+            "passage": "Students also complete supervised clinical practice."
+          },
+          "d": {
+            "source": "asha-california-state-information",
+            "passage": "Audiologist / Doctoral degree, including fourth-year externship / Audiologists who dispense hearing aids must obtain a hearing aid dispenser license. / Both / Supervised clinical practicum / National exam"
+          },
+          "e": {
+            "source": "asha-new-jersey-state-information",
+            "passage": "Audiologist and Speech-Language Pathologist / Master’s or doctoral degree / Clinical internship / National exam / Jurisprudence orientation"
+          }
+        }
+      }
+    ]
+  },
+  "getReady": {
+    "howYouGetIn": {
+      "text": "Some colleges make you apply to the major,[a][b] and a minimum GPA may not be enough.[a]",
+      "proof": {
+        "a": {
+          "source": "florida-state-communication-sciences-program-guide",
+          "passage": "Students are admitted into this major for the Spring or Fall term; however, the sequence of major courses begins in the Fall. Admission to the University does not ensure admission to the major, nor does attainment of the minimum grade point average, as this is a Specialized Admission program. Formal application to the department is required of all entering majors."
+        },
+        "b": {
+          "source": "san-jose-state-communicative-disorders-admission",
+          "passage": "You’ll start the program with a cohort of peers once you reach junior standing. / A minimum GPA of 2.7 is required to apply, though most admitted students have a GPA of 3.0 or higher. / The CDS core curriculum is a two-year program that begins each Fall semester."
+        }
+      }
+    },
+    "whereToCheck": "Check each college’s major page. Accredited graduate programs are at caa.asha.org.",
+    "whatToDo": {
+      "highSchool": {
+        "text": "Take biology and statistics if you can.[a] Ask each college whether you apply to the major, and when.",
+        "proof": {
+          "a": {
+            "source": "asha-planning-your-education",
+            "passage": "Consider taking classes that will prepare you for the required coursework in an undergraduate or graduate program. Most CSD undergraduate programs will include courses in biological sciences, social/behavioral sciences, physical sciences (i.e., chemistry or physics), and statistics."
+          }
+        }
+      },
+      "communityCollege": {
+        "text": "Choose transfer colleges early. They ask for different courses,[a][b] so check which count toward the major.",
+        "proof": {
+          "a": {
+            "source": "illinois-state-communication-sciences-transfer",
+            "passage": "Minimum GPA / 2.50 / Middle 50% GPA / 3.31 — 3.75 / Required Courses for Admission / None / Recommended Courses for Admission / The Exceptional Learner (SED 101) / Statistics (MGT 100, ECO 138, MAT 150, or PSY 138) / Lifespan Development (PSY 213) or Child Growth & Development (TCH 210) / An IAI approved Biology course (BSC 101, BSC 170, BSC 196, or BSC 197) / An IAI approved Chemistry course (CHE 102, CHE 140, or CHE 110/112)"
+          },
+          "b": {
+            "source": "florida-state-communication-sciences-program-guide",
+            "passage": "Physical science (3). One course from: PHY XXXX or CHM XXXX / Biological science (3). One course from: BSC XXXX / Statistics (3). STA XXXX / Social/behavioral sciences (3). One course from any of the following: PSY XXXX, CLP XXXX, DEP XXXX, EXP XXXX, SYG XXXX, SYD XXXX, SYO XXXX, SYP XXXX, FYC XXXX or FAD XXXX / Students without all of the above courses will be not considered for admission into the program, as they are required by the accreditation body (ASHA)."
+          }
+        }
+      }
+    },
+    "collegesLookFor": {
+      "everyone": [
+        {
+          "title": "High school grades",
+          "text": "In a survey, four-year colleges put high school grades at the top.",
+          "proof": [
+            {
+              "source": "nacac-admission-factors",
+              "passage": "For the Fall 2023 admission cycle, NACAC member four-year colleges reported that the most important factors in admission decisions were grades in high school courses and strength of the high school curriculum."
+            }
+          ]
+        },
+        {
+          "title": "Challenging classes",
+          "text": "The same colleges put challenging high school classes at the top too.",
+          "proof": [
+            {
+              "source": "nacac-admission-factors",
+              "passage": "For the Fall 2023 admission cycle, NACAC member four-year colleges reported that the most important factors in admission decisions were grades in high school courses and strength of the high school curriculum."
+            }
+          ]
+        },
+        {
+          "title": "College grades",
+          "text": "Some colleges set a minimum GPA for getting into the major itself.",
+          "proof": [
+            {
+              "source": "penn-state-harrisburg-communication-sciences",
+              "passage": "attain at least a C (2.00) cumulative grade-point average for all courses taken at the University; and / have at least third-semester classification."
+            },
+            {
+              "source": "san-jose-state-communicative-disorders-admission",
+              "passage": "You’ll start the program with a cohort of peers once you reach junior standing. / A minimum GPA of 2.7 is required to apply, though most admitted students have a GPA of 3.0 or higher. / The CDS core curriculum is a two-year program that begins each Fall semester."
+            },
+            {
+              "source": "appalachian-state-communication-sciences-transfer",
+              "passage": "Minimum CSD Admission Requirements: / 30 completed semester hours / Completion of RC 1000 / Completion of or currently enrolled in UCO 1200 / Minimum cumulative GPA of 3.2 (and must be maintained through graduation) / Completion of prerequisite courses with a minimum grade of \"B\" or better: CSD 2259 & CSD 2260"
+            }
+          ]
+        }
+      ],
+      "transfer": [
+        {
+          "title": "College grades",
+          "text": "Some colleges set a minimum GPA, and meeting it may not be enough.",
+          "proof": [
+            {
+              "source": "illinois-state-communication-sciences-transfer",
+              "passage": "Minimum GPA / 2.50 / Middle 50% GPA / 3.31 — 3.75 / Required Courses for Admission / None / Recommended Courses for Admission / The Exceptional Learner (SED 101) / Statistics (MGT 100, ECO 138, MAT 150, or PSY 138) / Lifespan Development (PSY 213) or Child Growth & Development (TCH 210) / An IAI approved Biology course (BSC 101, BSC 170, BSC 196, or BSC 197) / An IAI approved Chemistry course (CHE 102, CHE 140, or CHE 110/112)"
+            },
+            {
+              "source": "appalachian-state-communication-sciences-transfer",
+              "passage": "Minimum CSD Admission Requirements: / 30 completed semester hours / Completion of RC 1000 / Completion of or currently enrolled in UCO 1200 / Minimum cumulative GPA of 3.2 (and must be maintained through graduation) / Completion of prerequisite courses with a minimum grade of \"B\" or better: CSD 2259 & CSD 2260"
+            },
+            {
+              "source": "florida-state-communication-sciences-program-guide",
+              "passage": "Students are admitted into this major for the Spring or Fall term; however, the sequence of major courses begins in the Fall. Admission to the University does not ensure admission to the major, nor does attainment of the minimum grade point average, as this is a Specialized Admission program. Formal application to the department is required of all entering majors."
+            },
+            {
+              "source": "new-hampshire-communication-sciences-transfer",
+              "passage": "Acceptance into CSD is dependent upon space and the applicant's academic record."
+            }
+          ]
+        },
+        {
+          "title": "Science and statistics",
+          "text": "Florida State requires both, plus psychology or a social science.",
+          "proof": [
+            {
+              "source": "florida-state-communication-sciences-program-guide",
+              "passage": "Physical science (3). One course from: PHY XXXX or CHM XXXX / Biological science (3). One course from: BSC XXXX / Statistics (3). STA XXXX / Social/behavioral sciences (3). One course from any of the following: PSY XXXX, CLP XXXX, DEP XXXX, EXP XXXX, SYG XXXX, SYD XXXX, SYO XXXX, SYP XXXX, FYC XXXX or FAD XXXX / Students without all of the above courses will be not considered for admission into the program, as they are required by the accreditation body (ASHA)."
+            }
+          ]
+        },
+        {
+          "title": "Space in the major",
+          "text": "New Hampshire takes transfer students only if the major has space.",
+          "proof": [
+            {
+              "source": "new-hampshire-communication-sciences-transfer",
+              "passage": "Acceptance into CSD is dependent upon space and the applicant's academic record."
+            }
+          ]
+        }
+      ]
+    },
+    "pathway": {
+      "highSchool": {
+        "grades9And10": {
+          "title": "Start with science and people",
+          "items": [
+            "Take biology.",
+            "Keep up with math, so you’re ready for statistics.",
+            "Volunteer with children or older adults."
+          ]
+        },
+        "grade11": {
+          "title": "Add psychology and another science",
+          "items": [
+            "Take chemistry or physics.",
+            "Take psychology if it’s offered.",
+            "Ask if a clinic takes volunteers your age."
+          ]
+        },
+        "grade12": {
+          "title": "Compare colleges",
+          "items": [
+            "Take statistics if it’s offered.",
+            "Ask if you’d apply to the major separately.",
+            "Ask how each college helps with graduate school."
+          ]
+        },
+        "firstYearOfCollege": {
+          "title": "Begin the major’s basics",
+          "items": [
+            "Ask an adviser when you can enter the major.",
+            "Check what GPA the major requires."
+          ]
+        }
+      },
+      "communityCollege": {
+        "atCommunityCollege": {
+          "title": "Take the science and math you’ll need",
+          "items": [
+            "Take biology, statistics and psychology.",
+            "Take chemistry or physics.",
+            "Ask which credits count toward the major."
+          ]
+        },
+        "beforeTransfer": {
+          "title": "Check dates, grades and space",
+          "items": [
+            "Ask if the major starts only in fall.",
+            "Ask what GPA the major requires.",
+            "Ask how many semesters you’d still need."
+          ]
+        },
+        "afterTransfer": {
+          "title": "Start the major right away",
+          "items": [
+            "Ask which major courses to take first.",
+            "Ask when you can watch therapy sessions.",
+            "Plan for graduate school with an adviser."
+          ]
+        }
+      }
+    },
+    "tips": [
+      {
+        "question": "No class on speech or hearing?",
+        "answer": "The National Institutes of Health has a video and pages online about voice and speech, plus free publications.",
+        "for": "both",
+        "proof": [
+          {
+            "source": "nidcd-voice-speech-and-language",
+            "passage": "How Does the Human Body Produce Voice and Speech? (Video) / Voice, Speech, and Language: What Are They? (Infographic) / Order free publications."
+          }
+        ]
+      },
+      {
+        "question": "No anatomy class?",
+        "answer": "Read the free online anatomy and physiology textbook from OpenStax. It’s written for a college course.",
+        "for": "high-school",
+        "proof": [
+          {
+            "source": "openstax-anatomy-and-physiology",
+            "passage": "You can access this textbook for free in web view or PDF through OpenStax.org, and for a low-cost in print."
+          }
+        ]
+      },
+      {
+        "question": "No classes in this major?",
+        "answer": "That may be fine. Illinois State doesn’t require any before you transfer. Ask each college what to take instead.",
+        "for": "community-college",
+        "proof": [
+          {
+            "source": "illinois-state-communication-sciences-transfer",
+            "passage": "Required Courses for Admission / None"
+          },
+          {
+            "source": "illinois-state-communication-sciences-transfer",
+            "passage": "Minimum GPA / 2.50 / Middle 50% GPA / 3.31 — 3.75 / Required Courses for Admission / None / Recommended Courses for Admission / The Exceptional Learner (SED 101) / Statistics (MGT 100, ECO 138, MAT 150, or PSY 138) / Lifespan Development (PSY 213) or Child Growth & Development (TCH 210) / An IAI approved Biology course (BSC 101, BSC 170, BSC 196, or BSC 197) / An IAI approved Chemistry course (CHE 102, CHE 140, or CHE 110/112)"
+          }
+        ]
+      },
+      {
+        "question": "Only a speech assistant program nearby?",
+        "answer": "Ask which credits count toward a bachelor’s. In one Minnesota agreement, some count toward the major and some don’t.",
+        "for": "community-college",
+        "proof": [
+          {
+            "source": "minnesota-state-moorhead-assistant-transfer",
+            "passage": "College credits applied = 54 / Gen Ed/ LASC goal areas & credits remaining = 24 / Remaining requirements = 46 / SLPA 1200 Intro to Communication Disorder (3 cr) / SLHS 101 Survey of Speech Language Hearing Disorders / SLPA 1220 Language Development (3 cr) / SLHS 204 Language Development / SLPA 1210 Phonetics for Language (3 cr) / SLHS 201 Linguistic Phonetics / SLPA 1250 Anatomy of Speech/ Language & Hearing (3 cr) / SLHS 202 Anatomy & Physiology of Normal Speech & Hearing"
+          },
+          {
+            "source": "minnesota-state-moorhead-assistant-transfer",
+            "passage": "**COMM 1439, ITEC 1440, & Technical Elective are not applicable to MSUM major."
+          }
+        ]
+      }
+    ]
+  },
+  "relatedMajors": [
+    {
+      "major": "linguistics",
+      "reason": "It also looks at speech, including how children learn to talk."
+    },
+    {
+      "major": "american-sign-language-and-deaf-studies",
+      "reason": "It’s also about communication, with signing every day and Deaf history."
+    },
+    {
+      "major": "special-education",
+      "reason": "It also helps people communicate, with tools like picture boards."
+    },
+    {
+      "major": "neuroscience",
+      "reason": "It looks at the brain, including how it changes after an injury."
+    },
+    {
+      "major": "occupational-science",
+      "reason": "It’s also a health major that students often take before studying therapy."
+    },
+    {
+      "major": "music-therapy",
+      "reason": "It uses music as therapy, and can help patients speak too."
+    }
+  ]
+}

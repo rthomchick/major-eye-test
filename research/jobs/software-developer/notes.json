@@ -1,0 +1,58 @@
+[
+  {
+    "about": "license",
+    "note": "The part about the title rests on two states that differ. Florida’s 2026 law names “software engineer” among the titles people can’t use if they aren’t licensed engineers, with exceptions for some employees (fact f30). California’s board says the word “engineer” by itself isn’t regulated (fact f31), and “software engineer” isn’t on the list of protected titles in its 2026 law (fact f32). The rules are about the title, not about writing software. Nothing found shows that a state requires a license to write software, and the text doesn’t say that one does."
+  },
+  {
+    "about": "license",
+    "note": "Please decide whether the software engineering and computer engineering guides should say more about the title, because “software engineer” is a common name for this job. Breaking the Florida law is a crime (a first-degree misdemeanor), but nothing found shows how often the state enforces it for software titles. Texas also limits who can use “engineer” as a professional title, with two exceptions (fact f28). That source is a letter about network engineers and doesn’t name software engineers, so Texas isn’t used as proof here."
+  },
+  {
+    "about": "license",
+    "note": "No source says in one sentence that this job needs no license, so “usually” rests on O*NET’s lookup. It shows no nationwide license (fact f23). The researcher opened it for every state and D.C. on January 1, 2027. 50 of 51 showed none, and Nebraska was the exception (facts f24 and f25). The five U.S. territories in the lookup showed none either. The passages cover only the nationwide page and California as an example. The lookup isn’t complete: it shows nothing for Texas, where the engineers’ board lists software as a branch of engineering (fact f34). To repeat the check, use the state menu at https://www.onetonline.org/link/locallicenses/15-1252.00"
+  },
+  {
+    "about": "license",
+    "note": "Nebraska was taken out of this line after the first check. O*NET lists a “Software Engineer” license there (fact f25), but it looks like a branch of the professional engineer license, not a license of its own for software developers (facts f26 and f29). No page found says who needs it or whether people can still get it."
+  },
+  {
+    "about": "license",
+    "note": "Left out: a national licensing exam for professional engineers in software engineering was to end after April 2019 (fact f27). It had 81 candidates in five exams. The source doesn’t say whether developers need a license. Also left out: Texas’s engineering law doesn’t apply to a private business’s full-time employees for work that’s only about products the business makes, and it counts software as one of those products (fact f33). It doesn’t say that other software work needs a license."
+  },
+  {
+    "about": "passages to compare",
+    "note": "The researcher couldn’t see the Bureau of Labor Statistics (BLS) passages in the page’s own text, because bls.gov refused a plain download. They came through a page-reading tool, which gave long sentences in pieces. The checker was refused too, and its page-reading tool gave the same words. Before signing, compare description a, c and d, and howToStart a and b, with https://www.bls.gov/ooh/computer-and-information-technology/software-developers.htm. Description b and e, and all the license passages, were seen in the pages’ own text."
+  },
+  {
+    "about": "description a and b",
+    "note": "BLS says software developers “typically” do the tasks on its list (fact f1), and O*NET lists tasks for the whole job (fact f7). One person may not do all of them. “Tests” comes from BLS’s “software maintenance and testing”. O*NET says they develop or direct testing (fact f9), so some lead the testing instead of doing it."
+  },
+  {
+    "about": "description c and d",
+    "note": "Students may expect a job that’s mostly coding. BLS says developers design the program and work closely with programmers, who write the code (fact f2), but that “some developers write code themselves” (fact f3). It doesn’t say how many. The line gives both and doesn’t say that either is more common."
+  },
+  {
+    "about": "description e",
+    "note": "“Sits almost all day” rests on O*NET’s survey of this job. 95% said they spend time sitting “continually or almost continually” (fact f14, on https://www.onetonline.org/link/summary/15-1252.00)."
+  },
+  {
+    "about": "description",
+    "note": "Left out for space: regular strict deadlines. When O*NET asked how often they come up, 40% said “once a week or more but not every day”, 13% said every day and 34% said once a month or more but not every week (fact f15). Sitting was chosen because nearly everyone reported it. Also left out: teamwork (facts f11 and f12), talking with customers (fact f10), full-time hours (fact f13), and the kinds of software, such as games and operating systems (facts f5 and f6). A guide’s line about this job could mention games or operating systems where they fit the major."
+  },
+  {
+    "about": "howToStart",
+    "note": "The page shows the starting degree just before this line. This job’s figures aren’t in yet. BLS says that these workers typically need a bachelor’s degree in computer and information technology or a related field, such as engineering or mathematics (fact f16). That sentence also covers quality assurance analysts and testers. If the figures show a different degree, this line needs another look."
+  },
+  {
+    "about": "howToStart a",
+    "note": "“Know programming well” is plain wording for BLS’s “must have a strong background in computer programming” (fact f18). BLS says they usually get it in school."
+  },
+  {
+    "about": "howToStart b",
+    "note": "BLS says employers may prefer a master’s “for some software developer positions” (fact f17). The text says “some employers” to fit 90 characters. The exact figures left out: when O*NET asked what a new hire needs, 85% said a bachelor’s degree, 5% a master’s and 5% an associate’s or other 2-year degree (fact f21)."
+  },
+  {
+    "about": "howToStart",
+    "note": "Left out for space: having to keep up with new tools and computer languages for a whole career (fact f20), internships during college (fact f19), and approved titles for registered apprenticeships (fact f22). The apprenticeship source doesn’t show that openings exist, or that an apprenticeship replaces a degree."
+  }
+]

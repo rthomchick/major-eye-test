@@ -1,0 +1,106 @@
+{
+  "id": "coach-or-scout",
+  "version": "e4f83110e844",
+  "rounds": [
+    {
+      "round": 1,
+      "date": "2027-01-01",
+      "results": [
+        {
+          "where": "description a",
+          "claim": "Coaches run practices and call plays.",
+          "source": "bls-coaches-and-scouts",
+          "result": "supported",
+          "why": "bls.gov refused a plain download (error 403), so this was read through the page-reading tool, which gave all five list items as saved, including 'Plan, organize, and conduct practice sessions' and 'Call plays and make decisions about strategy'. The list is about coaches only, as the sentence says. The page's title, organization and date (August 27, 2026) match the record.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "description b",
+          "claim": "Scouts look for new players.",
+          "source": "bls-coaches-and-scouts",
+          "result": "supported",
+          "why": "bls.gov refused a plain download (error 403), so this was read through the page-reading tool, which gave the sentence in two pieces that join up as saved. It's about scouts only, as the text says.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "description c",
+          "claim": "Part-time work is common.",
+          "source": "bls-coaches-and-scouts",
+          "result": "supported",
+          "why": "bls.gov refused a plain download (error 403), so this was read through the page-reading tool, which gave the same words as the saved passage. It covers both coaches and scouts.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "description d",
+          "claim": "Hours may include weekends.",
+          "source": "bls-coaches-and-scouts",
+          "result": "supported",
+          "why": "bls.gov refused a plain download (error 403), so this was read through the page-reading tool, which gave the same words as the saved passage. The text keeps the source's 'may'. The source also names evenings and holidays, and notes.json tells the reviewer that they were left out for space.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "howToStart a",
+          "claim": "Some jobs may need no degree.",
+          "source": "bls-coaches-and-scouts",
+          "result": "supported",
+          "why": "bls.gov refused a plain download (error 403), so this was read through the page-reading tool, which gave the two sentences as saved, in pieces. 'May vary from no formal educational credential' supports 'may need no degree'. The same passage says that a bachelor's is typical. The line leaves that out because the page shows the starting degree just before it, so the line depends on that figure, which isn't in data/figures/ yet.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "howToStart b",
+          "claim": "College and pro coaches usually must have played the sport.",
+          "source": "bls-coaches-and-scouts",
+          "result": "supported",
+          "why": "bls.gov refused a plain download (error 403), so this was read through the page-reading tool, which gave the same words as the saved passage. 'Usually must' matches 'typically require', and the text keeps to college and professional coaches. The source adds 'at some level', and notes.json tells the reviewer so.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "license a",
+          "claim": "Public high school coaches may need certification or classes.",
+          "source": "bls-coaches-and-scouts",
+          "result": "supported",
+          "why": "bls.gov refused a plain download (error 403), so this was read through the page-reading tool, which gave the same words as the saved passage. The text keeps the source's 'may' and its limit to public high schools.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "license b",
+          "claim": "Rules vary by state.",
+          "source": "lifesports-school-coach-education-requirements",
+          "result": "source-problem",
+          "why": "The sentence is true and the passage is word for word in the downloaded PDF, but the passage is a weak one. It's from the background section and repeats studies from 2008 and 2019, and the style guide says to go to the original. The report's own results say it better on page 4: 'The governance of training requirements differs', followed by how many states use each kind of governing body. There's also a newer, published version by the same team: 'Mapping school-based coach education requirements in the United States', International Sport Coaching Journal, 2023, volume 10, issue 2, pages 276-288. Its abstract says that governing bodies, training topics and coach-specific training 'varied significantly by state' (read at https://lida.sport-iat.de/twm/Record/4083934?lng=en; the publisher's own page wasn't found). To fix it, use the 2023 article if its own page opens, or a passage from this report's results. The sentence doesn't need to change. The saved link still opens, but it now forwards to a copy under /2025/08/.",
+          "sendTo": "researcher"
+        },
+        {
+          "where": "license c",
+          "claim": "Rules vary by state.",
+          "source": "nysed-coaching",
+          "result": "supported",
+          "why": "Found word for word in the downloaded page's text. It supports the sentence as one state's example: New York has its own coaching license. The page says that people with a New York teacher, school leader or pupil personnel certificate don't need it, and notes.json tells the reviewer so. The title and organization match the record.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "license d",
+          "claim": "Rules vary by state.",
+          "source": "new-jersey-educator-certification-code",
+          "result": "supported",
+          "why": "Found word for word in the downloaded PDF, in section 6A:9B-5.16(b), joined across line breaks. It supports the sentence as a second example, because New Jersey uses a teaching certificate or substitute credential where New York has a coaching license. The title and organization match the record, and no date for the document was found in its text.",
+          "sendTo": "nobody"
+        }
+      ]
+    },
+    {
+      "round": 2,
+      "date": "2027-01-01",
+      "results": [
+        {
+          "where": "license b",
+          "claim": "Rules vary by state.",
+          "source": "lifesports-school-coach-education-requirements",
+          "result": "supported",
+          "why": "Fixed. The passage now comes from the report's own results, not its background section. It was found word for word on page 6 of the downloaded PDF, joined across line breaks. It shows that states differ: some require a yearly sport rules training for all coaches and some only for head coaches, and some require a sport knowledge test while others only recommend it. It covers school coaches in the 50 states and D.C. as of 2021, which fits the sentence. The title, organization and year match the record. The newer 2023 article's own page refused both a plain download and the page-reading tool (error 403), and a web search found no newer nationwide count to use instead. The saved link still opens, but it forwards to a copy under /2025/08/.",
+          "sendTo": "nobody"
+        }
+      ]
+    }
+  ]
+}

@@ -1,5 +1,215 @@
 [
   {
+    "id": "art-drama-or-music-professor",
+    "blsCode": "25-1121",
+    "blsName": "Art, Drama, and Music Teachers, Postsecondary",
+    "pay": {
+      "per": "year",
+      "median": {
+        "amount": 78620
+      },
+      "low": {
+        "amount": 47570
+      },
+      "high": {
+        "amount": 163350
+      }
+    },
+    "degreeToStart": "Master's degree",
+    "growth": 2.2,
+    "openings": 8000,
+    "jobsToday": 116900,
+    "aiRating": "Very high",
+    "whoHires": [
+      {
+        "employer": "Junior colleges, colleges, universities, and professional schools; state and local (6112,3)",
+        "share": 50
+      },
+      {
+        "employer": "Junior colleges, colleges, universities, and professional schools; private (6112,3)",
+        "share": 47
+      },
+      {
+        "employer": "Other educational services; private (6114-7)",
+        "share": 2
+      }
+    ],
+    "sources": {
+      "pay": "bls-pay",
+      "outlook": "bls-outlook",
+      "aiRating": "bls-ai",
+      "whoHires": "bls-employers"
+    }
+  },
+  {
+    "id": "audiologist",
+    "blsCode": "29-1181",
+    "blsName": "Audiologists",
+    "pay": {
+      "per": "year",
+      "median": {
+        "amount": 95780
+      },
+      "low": {
+        "amount": 64610
+      },
+      "high": {
+        "amount": 133120
+      }
+    },
+    "degreeToStart": "Doctoral or professional degree",
+    "growth": 11,
+    "openings": 600,
+    "jobsToday": 14200,
+    "aiRating": "High",
+    "whoHires": [
+      {
+        "employer": "Offices of physicians",
+        "share": 27
+      },
+      {
+        "employer": "Offices of other health practitioners",
+        "share": 26
+      },
+      {
+        "employer": "Hospitals; state, local, and private",
+        "share": 16
+      }
+    ],
+    "sources": {
+      "pay": "bls-pay",
+      "outlook": "bls-outlook",
+      "aiRating": "bls-ai",
+      "whoHires": "bls-employers"
+    }
+  },
+  {
+    "id": "coach-or-scout",
+    "blsCode": "27-2022",
+    "blsName": "Coaches and Scouts",
+    "pay": {
+      "per": "year",
+      "median": {
+        "amount": 47320
+      },
+      "low": {
+        "amount": 28790
+      },
+      "high": {
+        "amount": 98860
+      }
+    },
+    "degreeToStart": "Bachelor's degree",
+    "growth": 6.1,
+    "openings": 36400,
+    "jobsToday": 298800,
+    "aiRating": "Moderate",
+    "whoHires": [
+      {
+        "employer": "Other educational services; private (6114-7)",
+        "share": 21
+      },
+      {
+        "employer": "Amusement, gambling, and recreation industries",
+        "share": 16
+      },
+      {
+        "employer": "Junior colleges, colleges, universities, and professional schools; private (6112,3)",
+        "share": 14
+      }
+    ],
+    "sources": {
+      "pay": "bls-pay",
+      "outlook": "bls-outlook",
+      "aiRating": "bls-ai",
+      "whoHires": "bls-employers"
+    }
+  },
+  {
+    "id": "data-scientist",
+    "blsCode": "15-2051",
+    "blsName": "Data Scientists",
+    "pay": {
+      "per": "year",
+      "median": {
+        "amount": 120230
+      },
+      "low": {
+        "amount": 67240
+      },
+      "high": {
+        "amount": 199130
+      }
+    },
+    "degreeToStart": "Bachelor's degree",
+    "growth": 34.6,
+    "openings": 24800,
+    "jobsToday": 275600,
+    "aiRating": "Very high",
+    "whoHires": [
+      {
+        "employer": "Insurance carriers and related activities",
+        "share": 10
+      },
+      {
+        "employer": "Computer systems design and related services",
+        "share": 10
+      },
+      {
+        "employer": "Management of companies and enterprises",
+        "share": 10
+      }
+    ],
+    "sources": {
+      "pay": "bls-pay",
+      "outlook": "bls-outlook",
+      "aiRating": "bls-ai",
+      "whoHires": "bls-employers"
+    }
+  },
+  {
+    "id": "editor",
+    "blsCode": "27-3041",
+    "blsName": "Editors",
+    "pay": {
+      "per": "year",
+      "median": {
+        "amount": 77920
+      },
+      "low": {
+        "amount": 41250
+      },
+      "high": {
+        "amount": 153700
+      }
+    },
+    "degreeToStart": "Bachelor's degree",
+    "growth": -1.1,
+    "openings": 7900,
+    "jobsToday": 105000,
+    "aiRating": "Very high",
+    "whoHires": [
+      {
+        "employer": "Miscellaneous information services (5131, 516, 519)",
+        "share": 42
+      },
+      {
+        "employer": "Religious, grantmaking, civic, professional, and similar organizations",
+        "share": 8
+      },
+      {
+        "employer": "Motion picture and sound recording industries",
+        "share": 7
+      }
+    ],
+    "sources": {
+      "pay": "bls-pay",
+      "outlook": "bls-outlook",
+      "aiRating": "bls-ai",
+      "whoHires": "bls-employers"
+    }
+  },
+  {
     "id": "elementary-school-teacher",
     "blsCode": "25-2021",
     "blsName": "Elementary School Teachers, Except Special Education",
@@ -32,6 +242,48 @@
       {
         "employer": "Religious, grantmaking, civic, professional, and similar organizations",
         "share": 1
+      }
+    ],
+    "sources": {
+      "pay": "bls-pay",
+      "outlook": "bls-outlook",
+      "aiRating": "bls-ai",
+      "whoHires": "bls-employers"
+    }
+  },
+  {
+    "id": "health-education-specialist",
+    "blsCode": "21-1091",
+    "blsName": "Health Education Specialists",
+    "pay": {
+      "per": "year",
+      "median": {
+        "amount": 64070
+      },
+      "low": {
+        "amount": 42990
+      },
+      "high": {
+        "amount": 118200
+      }
+    },
+    "degreeToStart": "Bachelor's degree",
+    "growth": 5.6,
+    "openings": 6900,
+    "jobsToday": 70400,
+    "aiRating": "Very high",
+    "whoHires": [
+      {
+        "employer": "Hospitals; state, local, and private",
+        "share": 16
+      },
+      {
+        "employer": "Local government, excluding education and hospitals",
+        "share": 11
+      },
+      {
+        "employer": "Junior colleges, colleges, universities, and professional schools; state and local (6112,3)",
+        "share": 11
       }
     ],
     "sources": {
@@ -168,6 +420,48 @@
     }
   },
   {
+    "id": "librarian",
+    "blsCode": "25-4022",
+    "blsName": "Librarians and Media Collections Specialists",
+    "pay": {
+      "per": "year",
+      "median": {
+        "amount": 68270
+      },
+      "low": {
+        "amount": 43660
+      },
+      "high": {
+        "amount": 103990
+      }
+    },
+    "degreeToStart": "Master's degree",
+    "growth": 2.6,
+    "openings": 12600,
+    "jobsToday": 142300,
+    "aiRating": "Very high",
+    "whoHires": [
+      {
+        "employer": "Local government, excluding education and hospitals",
+        "share": 32
+      },
+      {
+        "employer": "Elementary and secondary schools; local",
+        "share": 31
+      },
+      {
+        "employer": "Junior colleges, colleges, universities, and professional schools; state and local (6112,3)",
+        "share": 12
+      }
+    ],
+    "sources": {
+      "pay": "bls-pay",
+      "outlook": "bls-outlook",
+      "aiRating": "bls-ai",
+      "whoHires": "bls-employers"
+    }
+  },
+  {
     "id": "management-analyst",
     "blsCode": "13-1111",
     "blsName": "Management Analysts",
@@ -294,6 +588,44 @@
     }
   },
   {
+    "id": "musician-or-singer",
+    "blsCode": "27-2042",
+    "blsName": "Musicians and Singers",
+    "pay": {
+      "per": "hour",
+      "median": {
+        "amount": 47.8
+      },
+      "low": {
+        "amount": 20.35
+      },
+      "high": {
+        "amount": 132.56
+      }
+    },
+    "degreeToStart": "No formal educational credential",
+    "growth": 0.3,
+    "openings": 17400,
+    "jobsToday": 170400,
+    "aiRating": "Moderate",
+    "whoHires": [
+      {
+        "employer": "Religious, grantmaking, civic, professional, and similar organizations",
+        "share": 35
+      },
+      {
+        "employer": "Performing arts, spectator sports, and related industries",
+        "share": 13
+      }
+    ],
+    "sources": {
+      "pay": "bls-pay",
+      "outlook": "bls-outlook",
+      "aiRating": "bls-ai",
+      "whoHires": "bls-employers"
+    }
+  },
+  {
     "id": "nurse-practitioner",
     "blsCode": "29-1171",
     "blsName": "Nurse Practitioners",
@@ -325,6 +657,48 @@
       },
       {
         "employer": "Outpatient care centers",
+        "share": 9
+      }
+    ],
+    "sources": {
+      "pay": "bls-pay",
+      "outlook": "bls-outlook",
+      "aiRating": "bls-ai",
+      "whoHires": "bls-employers"
+    }
+  },
+  {
+    "id": "operations-research-analyst",
+    "blsCode": "15-2031",
+    "blsName": "Operations Research Analysts",
+    "pay": {
+      "per": "year",
+      "median": {
+        "amount": 88940
+      },
+      "low": {
+        "amount": 57060
+      },
+      "high": {
+        "amount": 159910
+      }
+    },
+    "degreeToStart": "Bachelor's degree",
+    "growth": 11.9,
+    "openings": 7500,
+    "jobsToday": 113100,
+    "aiRating": "Very high",
+    "whoHires": [
+      {
+        "employer": "Insurance carriers and related activities",
+        "share": 12
+      },
+      {
+        "employer": "Monetary authorities - central bank, and credit intermediation and related activities",
+        "share": 12
+      },
+      {
+        "employer": "Management of companies and enterprises",
         "share": 9
       }
     ],
@@ -448,6 +822,132 @@
       {
         "employer": "Home healthcare services",
         "share": 6
+      }
+    ],
+    "sources": {
+      "pay": "bls-pay",
+      "outlook": "bls-outlook",
+      "aiRating": "bls-ai",
+      "whoHires": "bls-employers"
+    }
+  },
+  {
+    "id": "software-developer",
+    "blsCode": "15-1252",
+    "blsName": "Software Developers",
+    "pay": {
+      "per": "year",
+      "median": {
+        "amount": 135980
+      },
+      "low": {
+        "amount": 82460
+      },
+      "high": {
+        "amount": 214670
+      }
+    },
+    "degreeToStart": "Bachelor's degree",
+    "growth": 10.2,
+    "openings": 95300,
+    "jobsToday": 1717800,
+    "aiRating": "Very high",
+    "whoHires": [
+      {
+        "employer": "Computer systems design and related services",
+        "share": 29
+      },
+      {
+        "employer": "Software publishers",
+        "share": 10
+      },
+      {
+        "employer": "Manufacturing",
+        "share": 8
+      }
+    ],
+    "sources": {
+      "pay": "bls-pay",
+      "outlook": "bls-outlook",
+      "aiRating": "bls-ai",
+      "whoHires": "bls-employers"
+    }
+  },
+  {
+    "id": "speech-language-pathologist",
+    "blsCode": "29-1127",
+    "blsName": "Speech-Language Pathologists",
+    "pay": {
+      "per": "year",
+      "median": {
+        "amount": 97870
+      },
+      "low": {
+        "amount": 62900
+      },
+      "high": {
+        "amount": 134160
+      }
+    },
+    "degreeToStart": "Master's degree",
+    "growth": 16.6,
+    "openings": 12500,
+    "jobsToday": 193400,
+    "aiRating": "High",
+    "whoHires": [
+      {
+        "employer": "Elementary and secondary schools; local",
+        "share": 34
+      },
+      {
+        "employer": "Offices of other health practitioners",
+        "share": 26
+      },
+      {
+        "employer": "Hospitals; state, local, and private",
+        "share": 13
+      }
+    ],
+    "sources": {
+      "pay": "bls-pay",
+      "outlook": "bls-outlook",
+      "aiRating": "bls-ai",
+      "whoHires": "bls-employers"
+    }
+  },
+  {
+    "id": "writer-or-author",
+    "blsCode": "27-3043",
+    "blsName": "Writers and Authors",
+    "pay": {
+      "per": "year",
+      "median": {
+        "amount": 76910
+      },
+      "low": {
+        "amount": 44310
+      },
+      "high": {
+        "amount": 139870
+      }
+    },
+    "degreeToStart": "Bachelor's degree",
+    "growth": -0.3,
+    "openings": 11900,
+    "jobsToday": 140300,
+    "aiRating": "Very high",
+    "whoHires": [
+      {
+        "employer": "Miscellaneous information services (5131, 516, 519)",
+        "share": 6
+      },
+      {
+        "employer": "Performing arts, spectator sports, and related industries",
+        "share": 4
+      },
+      {
+        "employer": "Advertising, public relations, and related services",
+        "share": 4
       }
     ],
     "sources": {

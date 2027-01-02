@@ -1,0 +1,53 @@
+{
+  "blsCode": "15-2051",
+  "name": "Data scientist",
+  "description": {
+    "text": "Sorts and studies data,[a] makes predictions with math models[b] and explains the results.[c] Often faces time pressure.[d]",
+    "proof": {
+      "a": {
+        "source": "bls-data-scientists",
+        "passage": "Data scientists typically do the following: / Determine which data are available and useful for the project / Collect, categorize, and analyze data / Create, validate, test, and update algorithms and models / Use data visualization software to present findings / Make business recommendations to stakeholders based on data analysis"
+      },
+      "b": {
+        "source": "bls-data-scientists",
+        "passage": "They use machine learning to classify or categorize data or to make predictions related to the models."
+      },
+      "c": {
+        "source": "onet-data-scientists",
+        "passage": "Deliver oral or written presentations of the results of mathematical modeling and data analysis to management or other end users."
+      },
+      "d": {
+        "source": "onet-data-scientists",
+        "passage": "Time Pressure — 52% responded “Once a week or more but not every day.”"
+      }
+    }
+  },
+  "howToStart": {
+    "text": "Some jobs require a master’s or higher.[a] Some require industry experience or classes.[b]",
+    "proof": {
+      "a": {
+        "source": "bls-data-scientists",
+        "passage": "Data scientists typically need at least a bachelor’s degree, but some jobs require a master’s or doctoral degree."
+      },
+      "b": {
+        "source": "bls-data-scientists",
+        "passage": "Some employers require industry-related experience or education."
+      }
+    }
+  },
+  "license": {
+    "text": "Usually not needed.[a][b]",
+    "proof": {
+      "a": {
+        "source": "onet-data-scientist-licenses",
+        "passage": "No licenses were found nationwide."
+      },
+      "b": {
+        "source": "onet-data-scientist-licenses-california",
+        "passage": "No licenses were found in California."
+      }
+    }
+  },
+  "mostlySelfEmployed": false,
+  "artOrDesign": false
+}

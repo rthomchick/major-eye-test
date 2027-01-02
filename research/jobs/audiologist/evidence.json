@@ -1,0 +1,345 @@
+{
+  "id": "audiologist",
+  "date": "2027-01-01",
+  "facts": [
+    {
+      "id": "f1",
+      "question": "description",
+      "field": "description",
+      "fact": "Audiologists diagnose, manage and treat patients who have hearing, balance or related problems.",
+      "source": "bls-audiologists",
+      "passage": "Audiologists diagnose, manage, and treat patients who have hearing, balance, or related problems.",
+      "exactText": false,
+      "covers": "Audiologists, whole U.S. Page last changed August 27, 2026."
+    },
+    {
+      "id": "f2",
+      "question": "description",
+      "field": "description",
+      "fact": "Daily work includes examining ears, working out what’s wrong, making treatment plans, fitting hearing aids, checking on progress, keeping records, and teaching patients and families ways to listen and communicate.",
+      "source": "bls-audiologists",
+      "passage": "Audiologists typically do the following: / Examine patients who have conditions related to the outer, middle, or inner ear / Assess the results of the examination and diagnose problems / Create treatment plans to meet patients’ goals / Provide care for routine procedures, such as testing / Fit and dispense hearing aids and other assistive listening devices / Counsel patients and their families on ways to listen and communicate, such as by lip reading or through technology / Evaluate patients regularly to monitor their condition and modify treatment plans, as needed / Record patient progress / Research the causes and treatment of hearing and balance disorders / Educate patients on ways to prevent hearing loss",
+      "exactText": false,
+      "covers": "Audiologists, whole U.S. Page last changed August 27, 2026. The slashes separate items in the page’s list. It says “typically”."
+    },
+    {
+      "id": "f3",
+      "question": "description",
+      "field": "description",
+      "fact": "They give hearing tests with special instruments and electronic equipment, to find out what kind of hearing problem someone has and how serious it is.",
+      "source": "onet-audiologists",
+      "passage": "Administer hearing tests and examine patients to collect information on type and degree of impairment, using specialized instruments and electronic equipment.",
+      "exactText": true,
+      "covers": "Audiologists, whole U.S. O*NET record updated 2026."
+    },
+    {
+      "id": "f4",
+      "question": "description",
+      "field": "description",
+      "fact": "Keeping patient records at every stage is part of the job. So is fitting and repairing devices such as hearing aids.",
+      "source": "onet-audiologists",
+      "passage": "Maintain patient records at all stages, including initial and subsequent evaluation and treatment activities. / Fit, dispense, and repair assistive devices, such as hearing aids.",
+      "exactText": true,
+      "covers": "Audiologists, whole U.S. O*NET record updated 2026. The slash separates two items from the page’s task list that don’t sit next to each other."
+    },
+    {
+      "id": "f5",
+      "question": "description",
+      "field": "description",
+      "fact": "They work with people of all ages.",
+      "source": "asha-audiologist-careers",
+      "passage": "Audiologists work with people of all ages.",
+      "exactText": true,
+      "covers": "Audiologists, whole U.S. The page has no date."
+    },
+    {
+      "id": "f6",
+      "question": "description",
+      "field": "description",
+      "fact": "Some patients may be frustrated by their hearing or balance problems.",
+      "source": "bls-audiologists",
+      "passage": "Audiologists should be empathetic and supportive of their patients, who may be frustrated because of their hearing or balance problems.",
+      "exactText": false,
+      "covers": "Audiologists, whole U.S. Page last changed August 27, 2026. It says “may”."
+    },
+    {
+      "id": "f7",
+      "question": "description",
+      "field": "description",
+      "fact": "They may work closely with other health workers, such as doctors, nurses and speech-language pathologists.",
+      "source": "bls-audiologists",
+      "passage": "Audiologists may work closely with other healthcare specialists, including audiology assistants (a type of medical assistant), physicians and surgeons, registered nurses, and speech-language pathologists.",
+      "exactText": false,
+      "covers": "Audiologists, whole U.S. Page last changed August 27, 2026. It says “may”."
+    },
+    {
+      "id": "f8",
+      "question": "description",
+      "field": "description",
+      "fact": "Some travel between places, such as those who work under contract for a school system.",
+      "source": "bls-audiologists",
+      "passage": "Some audiologists, such as those contracted by a school system, travel between multiple facilities.",
+      "exactText": false,
+      "covers": "Audiologists, whole U.S. Page last changed August 27, 2026. Only “some” travel."
+    },
+    {
+      "id": "f9",
+      "question": "description",
+      "field": "description",
+      "fact": "Most work full time. Some work weekends and evenings.",
+      "source": "bls-audiologists",
+      "passage": "Most audiologists work full time. / Some work weekends and evenings to meet patients’ needs.",
+      "exactText": false,
+      "covers": "Audiologists, whole U.S. Page last changed August 27, 2026. The slash separates two sentences that may not sit next to each other."
+    },
+    {
+      "id": "f10",
+      "question": "description",
+      "field": "description",
+      "fact": "Some of the people O*NET surveyed in this job said that they’re exposed to disease or infections every day.",
+      "source": "onet-audiologists",
+      "passage": "Exposed to Disease or Infections — 43% responded “Every day.”",
+      "exactText": true,
+      "covers": "People in this job who answered O*NET’s survey, whole U.S. O*NET record updated 2026.",
+      "figureLeftOut": "43% said every day"
+    },
+    {
+      "id": "f11",
+      "question": "description",
+      "field": "description",
+      "fact": "Audiologists work in clinics and other health care offices, hospitals, schools and colleges.",
+      "source": "asha-audiologist-settings",
+      "passage": "Nearly three quarters of audiologists (73.5%) are employed in health care settings, including 47.3% in nonresidential health care facilities, 25.1% in hospitals, and 1.1% in residential health care facilities. / Overall, 15.6% are employed in educational settings, including 8.4% in schools and 7.2% in colleges and universities.",
+      "exactText": true,
+      "covers": "The page introduces these as settings for “ASHA-certified audiologists”. Whole U.S. The page has no date and doesn’t say where its shares come from. The slash separates sentences from different parts of the page.",
+      "figureLeftOut": "73.5% in health care (25.1% in hospitals), 15.6% in education (8.4% in schools). Use the BLS employer figures that the scripts add, not these"
+    },
+    {
+      "id": "f12",
+      "question": "howToStart",
+      "field": "howToStart",
+      "fact": "People in this job typically need a doctor of audiology degree, called an Au.D.",
+      "source": "bls-audiologists",
+      "passage": "Audiologists typically need a doctor of audiology (Au.D.) degree to enter the occupation.",
+      "exactText": false,
+      "covers": "Audiologists, whole U.S. Page last changed August 27, 2026. It says “typically”."
+    },
+    {
+      "id": "f13",
+      "question": "howToStart",
+      "field": "howToStart",
+      "fact": "A bachelor’s degree comes first, before the doctor of audiology program.",
+      "source": "bls-audiologists",
+      "passage": "To enter an Au.D. program, students need a bachelor’s degree.",
+      "exactText": false,
+      "covers": "Audiologists, whole U.S. Page last changed August 27, 2026."
+    },
+    {
+      "id": "f14",
+      "question": "howToStart",
+      "field": "howToStart",
+      "fact": "The doctor of audiology degree typically takes several years.",
+      "source": "bls-audiologists",
+      "passage": "Audiologists need a doctor of audiology (Au.D.) degree, which typically takes 4 years to complete.",
+      "exactText": false,
+      "covers": "Audiologists, whole U.S. Page last changed August 27, 2026. ASHA gives a range instead (f15).",
+      "figureLeftOut": "typically 4 years"
+    },
+    {
+      "id": "f15",
+      "question": "howToStart",
+      "field": "howToStart",
+      "fact": "ASHA also describes the degree as several years of full-time study.",
+      "source": "asha-planning-your-education",
+      "passage": "The doctoral degree in audiology (i.e., AuD) prepares the student for entry into independent practice as an audiologist. / The time-to-degree is generally 3–4 years of full-time study.",
+      "exactText": true,
+      "covers": "Doctor of audiology programs, U.S. The page has no date. The slash separates lines on the page.",
+      "figureLeftOut": "generally 3–4 years of full-time study"
+    },
+    {
+      "id": "f16",
+      "question": "howToStart",
+      "field": "howToStart",
+      "fact": "Each graduate program decides whether the bachelor’s has to be in communication sciences and disorders, and whether other students need extra courses first.",
+      "source": "asha-planning-your-education",
+      "passage": "A bachelor’s degree is required for admission to graduate programs in either audiology or speech-language pathology. However, each graduate program determines whether applicants must have a bachelor’s degree in CSD—and, if not, whether prerequisite undergraduate courses are required, either before admission or as part of the graduate program.",
+      "exactText": true,
+      "covers": "Graduate programs in audiology and speech-language pathology, U.S. CSD means communication sciences and disorders. The page has no date."
+    },
+    {
+      "id": "f17",
+      "question": "howToStart",
+      "field": "howToStart",
+      "fact": "ASHA tells students that getting into graduate school for this job is highly competitive. Its own newer survey doesn’t clearly back that up for audiology (f28 and f29).",
+      "source": "asha-planning-your-education",
+      "passage": "Be aware that admission to graduate school in both audiology and speech-language pathology is highly competitive.",
+      "exactText": true,
+      "covers": "Graduate programs in audiology and speech-language pathology, U.S. This is the association’s own general statement, with no figures beside it. The page has no date. Don’t use it alone to say that getting in is highly competitive."
+    },
+    {
+      "id": "f18",
+      "question": "howToStart",
+      "field": "howToStart",
+      "fact": "Nearly everyone who answered O*NET’s survey said that a new hire needs a doctoral degree, and the rest said training after the doctorate.",
+      "source": "onet-audiologists",
+      "passage": "How much education does a new hire need to perform a job in this occupation? Respondents said: / 95% / responded: / Doctoral degree required / 5% / responded: / Post-doctoral training required",
+      "exactText": true,
+      "covers": "New hires in this job, whole U.S., from O*NET’s survey. O*NET record updated 2026. The slashes separate lines on the page.",
+      "figureLeftOut": "95% doctoral degree, 5% post-doctoral training"
+    },
+    {
+      "id": "f19",
+      "question": "license",
+      "field": "license",
+      "fact": "Every state licenses audiologists. That doesn’t mean every job needs the license: some states’ laws leave out certain government and school employees (f26 and f27).",
+      "source": "bls-audiologists",
+      "passage": "Audiologists must be licensed in all states.",
+      "exactText": false,
+      "covers": "Audiologists, whole U.S. Page last changed August 27, 2026. It’s a general statement. Don’t use it alone to say that everyone in this job needs the license."
+    },
+    {
+      "id": "f20",
+      "question": "license",
+      "field": "license",
+      "fact": "License rules vary by state, but they typically include a doctor of audiology degree from an accredited program.",
+      "source": "bls-audiologists",
+      "passage": "Requirements vary by state but typically include having earned an Au.D. from an accredited program.",
+      "exactText": false,
+      "covers": "Audiologists, whole U.S. Page last changed August 27, 2026. It says “typically”."
+    },
+    {
+      "id": "f21",
+      "question": "license",
+      "field": "license",
+      "fact": "The state’s licensing board for audiologists has its exact rules.",
+      "source": "bls-audiologists",
+      "passage": "For specific requirements, contact your state’s licensing board for audiologists.",
+      "exactText": false,
+      "covers": "Audiologists, whole U.S. Page last changed August 27, 2026."
+    },
+    {
+      "id": "f22",
+      "question": "license",
+      "field": "license",
+      "fact": "California’s license takes a doctoral degree with an externship in the fourth year, supervised practice and a national exam. Audiologists there who dispense (provide) hearing aids need a second license.",
+      "source": "asha-california-state-information",
+      "passage": "Audiologist / Doctoral degree, including fourth-year externship / Audiologists who dispense hearing aids must obtain a hearing aid dispenser license. / Both / Supervised clinical practicum / National exam",
+      "exactText": true,
+      "covers": "California only. “Both” is the page’s heading for rules that cover audiologists and speech-language pathologists. ASHA collects this from state agencies and says to check with the state, because rules may change. The page has no date. The slashes separate lines on the page."
+    },
+    {
+      "id": "f23",
+      "question": "license",
+      "field": "license",
+      "fact": "In New Jersey, the audiology license is enough to provide hearing aids, and the page lists a master’s or doctoral degree for the license. So the rules differ from California’s.",
+      "source": "asha-new-jersey-state-information",
+      "passage": "Audiologist and Speech-Language Pathologist / Master’s or doctoral degree / Clinical internship / National exam / Jurisprudence orientation / Audiologists may dispense hearing aids under an audiology license.",
+      "exactText": true,
+      "covers": "New Jersey only. The degree line covers audiologists and speech-language pathologists together, so it doesn’t prove that a new audiologist can get licensed with a master’s. ASHA collects this from state agencies and says to check with the state, because rules may change. The page has no date. The slashes separate lines on the page."
+    },
+    {
+      "id": "f24",
+      "question": "license",
+      "field": "license",
+      "fact": "ASHA certification, a national credential, is voluntary. It’s separate from the state license.",
+      "source": "asha-planning-your-education",
+      "passage": "Being “ASHA certified” means holding the Certificate of Clinical Competence (CCC), a nationally recognized professional credential that represents a level of excellence in the profession of Audiology (CCC-A) or Speech-Language Pathology (CCC-SLP). ASHA certification is voluntary.",
+      "exactText": true,
+      "covers": "Audiologists and speech-language pathologists, U.S. ASHA is describing its own credential. The page has no date."
+    },
+    {
+      "id": "f25",
+      "question": "license",
+      "field": "license",
+      "fact": "Some employers may require or prefer a certification or certificate, and in some states it can help meet the license rules.",
+      "source": "bls-audiologists",
+      "passage": "Some employers may require or prefer that candidates have certification or a certificate, and in some states having the credential can help to meet licensure requirements.",
+      "exactText": false,
+      "covers": "Audiologists, whole U.S. Page last changed August 27, 2026. It says “some” and “may”."
+    },
+    {
+      "id": "f26",
+      "question": "license",
+      "field": "license",
+      "fact": "New York’s license law doesn’t stop people employed by a government, a public or private elementary or secondary school, or a college from doing an audiologist’s duties in that job without the state license.",
+      "source": "nysed-speech-language-pathology-law",
+      "passage": "This article shall not be construed as prohibiting: / Any person employed by the federal, state or a local government or by a public or non-public elementary or secondary school or an institution of higher learning from performing the duties of a speech-language pathologist, an audiologist, a teacher of the speech and hearing handicapped, or a teacher of the deaf in the course of such employment.",
+      "exactText": true,
+      "covers": "New York only, section 8207 of its Education Law. It covers only work done as that employer’s employee. Outside the law’s exceptions, section 8204 on the same page says that only a person licensed or otherwise authorized under the law can practice audiology. ASHA’s New York page still lists “State license” for school audiologists, so don’t write that school audiologists there don’t need one. The page has no date. The slash marks where an earlier item in the list is left out."
+    },
+    {
+      "id": "f27",
+      "question": "license",
+      "field": "license",
+      "fact": "Pennsylvania’s license law doesn’t stop audiologists employed by the state or federal government from working in that job without the state license. It also leaves out school employees who have its Department of Education’s credential in speech or hearing.",
+      "source": "pennsylvania-speech-language-pathology-law",
+      "passage": "Exclusions.--Nothing in this act shall be construed as preventing or restricting: / A person who holds a valid credential issued by the Department of Education in the area of speech or hearing and who is employed in public or private elementary and secondary schools or institutions chartered by the Commonwealth, or a person who is employed by the Commonwealth or the Federal Government as a speech-language pathologist or audiologist from engaging in his profession or occupation, or using his professional title if the person performs his services solely within the scope of his employment, or a person performing hearing testing under section 1402 of the act of March 10, 1949 (P.L.30, No.14), known as the Public School Code of 1949.",
+      "exactText": true,
+      "covers": "Pennsylvania only, section 6(b)(2) of its licensure act, last amended July 2, 2014 in this copy. It covers only work done for that employer. Everyone else needs the license, apart from the act’s other exceptions. ASHA’s Pennsylvania page still lists “State license” for school audiologists, so don’t write that school audiologists there don’t need one. The slash marks where an earlier item in the list is left out."
+    },
+    {
+      "id": "f28",
+      "question": "howToStart",
+      "field": "howToStart",
+      "fact": "The doctor of audiology programs that answered ASHA’s survey approved about half of the applications that they got for 2024–2025.",
+      "source": "asha-csd-education-survey-2024-2025",
+      "passage": "A total of 4,671 applications were received by the 77 audiology clinical doctoral entry-level programs that responded to the survey, of which 2,388 were approved for admission, averaging 61 applications and 31 approvals per program (see Tables 3 and 9). / Note that the total number of applications does not represent the number of unique applicants. Prospective students may have applied to more than one program and received multiple admission offers.",
+      "exactText": true,
+      "covers": "Doctor of audiology programs, U.S., 2024–2025 school year. 77 of 81 programs answered. It counts applications, not people, so it isn’t a student’s chance of getting in. The slash marks a sentence left out.",
+      "figureLeftOut": "2,388 of 4,671 applications approved, 51.1%"
+    },
+    {
+      "id": "f29",
+      "question": "howToStart",
+      "field": "howToStart",
+      "fact": "Taken together, the doctor of audiology programs that answered ASHA’s survey didn’t fill all of their first-year places in 2024–2025 or the year before.",
+      "source": "asha-csd-education-survey-2024-2025",
+      "passage": "Audiology clinical doctoral entry-level programs were filled to 78.6% of their first-year enrollment capacity, speech-language pathology master’s programs were filled to 89.1%, and research doctoral programs were filled to 53.2% (see Table 7). By comparison, in the 2023–2024 academic year, audiology clinical doctoral entry-level programs were filled to 86.5% of their first-year enrollment capacity, speech-language pathology master’s programs were filled to 88.8%, and research doctoral programs were filled to 51.0%.",
+      "exactText": true,
+      "covers": "Doctor of audiology programs, U.S., all together. 77 of 81 programs answered for 2024–2025. A single program can still be full, and the report doesn’t say why places were empty. It doesn’t prove that getting in is easy.",
+      "figureLeftOut": "78.6% of first-year places filled in 2024–2025 (792 of 1,007), 86.5% in 2023–2024"
+    },
+    {
+      "id": "f30",
+      "question": "howToStart",
+      "field": "howToStart",
+      "fact": "More than half of the doctor of audiology programs that answered ASHA’s survey have prerequisite (required earlier) courses for students whose bachelor’s isn’t in communication sciences and disorders.",
+      "source": "asha-csd-education-survey-2024-2025",
+      "passage": "More than half (54.4%) of audiology clinical doctoral entry-level programs had prerequisite requirements for non-CSD undergraduates, as did 86.7% of speech-language pathology master’s programs (see Table 1).",
+      "exactText": true,
+      "covers": "Doctor of audiology programs, U.S., 2024–2025 school year. 68 of 81 programs answered this question. CSD means communication sciences and disorders. The report doesn’t name the courses. ASHA’s page (f16) says that some programs let students take them as part of the graduate program.",
+      "figureLeftOut": "54.4%, or 37 of the 68 programs that answered"
+    }
+  ],
+  "gaps": [],
+  "flags": [
+    "This job has no plan, so “question” holds the field’s name.",
+    "bls.gov refused a plain download (error 403). Its page opened in the page-reading tool. The tool gave the longest sentences (f6, f7 and f25) in two pieces, and they’re joined here. No BLS passage was seen in the page’s own text, so all are marked “exactText”: false. Every one was asked for more than once, and the wording matched. A person should compare them all with the page.",
+    "careeronestop.org refused the download and the page-reading tool (error 403), so its state-by-state license list wasn’t checked.",
+    "The other passages were found in the text of pages downloaded from onetonline.org, asha.org, op.nysed.gov and pa.gov.",
+    "BLS says the Au.D. typically takes 4 years (f14). ASHA says generally 3–4 (f15). The text can’t show either number, so this matters only if the wording hints at a length.",
+    "The fact that surprises people most is the doctorate (f12, f13). Typical degree to start comes from the scripts, so howToStart can add that a bachelor’s comes first, and that its major and courses depend on the program (f16, f30).",
+    "f6 and f10 are the hard parts: frustrated patients and contact with illness. They’re there so that the text isn’t only good news, if they fit.",
+    "The BLS license section doesn’t mention an exam. Only the California and New Jersey pages do (f22, f23), so don’t write that every state needs one.",
+    "f16, f17 and f24 cover speech-language pathology too, because the page treats both professions together.",
+    "ASHA is the profession’s own association. It’s on the official source list for licenses and the graduate degree. f5 and f11 use it for what the job involves, which the list doesn’t name.",
+    "ASHA’s careers page says most audiologists work 40–50 hours a week. In O*NET’s survey, 68% said 40 hours. Neither is saved as a fact, because the two don’t match and the text can’t show hours.",
+    "Admission: the line “highly competitive” should go. ASHA’s page says it (f17), but programs approved about half of the applications they got (f28) and left some first-year places empty (f29). Don’t write that it’s easy to get in either, because the survey doesn’t show that. f16 and f30 support a line about courses and majors instead.",
+    "The checker used ASHA’s 2023–2024 report for filled places. ASHA’s survey page now links a 2024–2025 report, so f28 to f30 use that one. Its link has no year in it, so a later edition may replace it at the same address.",
+    "The same “highly competitive” sentence is fact f16 for speech-language pathologist, where the checker passed it. This newer report gives figures for those master’s programs too: 46.2% of applications approved and 89.1% of first-year places filled. Someone should decide whether that job’s line still holds.",
+    "License: BLS says that audiologists must be licensed in all states (f19), but New York’s and Pennsylvania’s laws leave out some employees (f26 and f27). “Usually required” fits all three. We didn’t count states, so don’t write “most states” or “many states” about exceptions.",
+    "School jobs are unsettled for audiologists. The New York and Pennsylvania laws leave out some school employees, but ASHA’s pages for both states list “State license” under school requirements for audiologists (https://www.asha.org/advocacy/state/new-york-state-information/ and https://www.asha.org/advocacy/state/pennsylvania-state-information/). Another state rule could still require it. So the line shouldn’t say that school jobs are exempt. The exception for government employees doesn’t have this conflict.",
+    "Maine’s law, which the checker also named, isn’t used. It leaves out people with a Department of Education credential as a “speech-language or hearing clinician” who work in schools, and audiologists employed by the federal government. ASHA’s Maine page lists “State license” for school audiologists and ties that credential to speech-language pathologists.",
+    "The Pennsylvania law was read in the Department of State’s copy, made in January 2015. The legislature’s own site refused a plain download (error 403), and the page-reading tool got no law text from it, so a later change wasn’t ruled out here.",
+    "op.nysed.gov and pa.gov (f26 and f27) aren’t on the official source list. Both are the states’ own copies of their license laws."
+  ],
+  "changed": [
+    "f17",
+    "f19",
+    "f26",
+    "f27",
+    "f28",
+    "f29",
+    "f30"
+  ]
+}

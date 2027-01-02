@@ -1,0 +1,53 @@
+{
+  "blsCode": "27-3041",
+  "name": "Editor",
+  "description": {
+    "text": "Fixes and rewrites text,[a] checks facts[b] and decides what to publish.[c] Often has tight deadlines, which can be stressful.[d]",
+    "proof": {
+      "a": {
+        "source": "onet-editors",
+        "passage": "Prepare, rewrite and edit copy to improve readability, or supervise others who do this work."
+      },
+      "b": {
+        "source": "onet-editors",
+        "passage": "Verify facts, dates, and statistics, using standard reference sources."
+      },
+      "c": {
+        "source": "bls-editors",
+        "passage": "Editors typically do the following: / Read content and correct spelling, punctuation, and grammatical errors / Rewrite text to make it easier for readers to understand / Verify facts cited in material for publication / Evaluate submissions from writers to decide what to publish / Work with writers to help their ideas and stories succeed / Develop story and content ideas according to the publication’s style and editorial policy / Allocate space for the text, photos, and illustrations that make up a story or content / Approve final versions submitted by staff"
+      },
+      "d": {
+        "source": "bls-editors",
+        "passage": "The work can be stressful because editors often have tight deadlines."
+      }
+    }
+  },
+  "howToStart": {
+    "text": "Usually takes writing and proofreading experience.[a] Many start in another job, like writer.[b]",
+    "proof": {
+      "a": {
+        "source": "bls-editors",
+        "passage": "Editors typically need a bachelor’s degree in communications, journalism, or English, along with writing and proofreading experience."
+      },
+      "b": {
+        "source": "bls-editors",
+        "passage": "Many editors start off as editorial assistants, writers, or reporters."
+      }
+    }
+  },
+  "license": {
+    "text": "Usually not needed.[a][b]",
+    "proof": {
+      "a": {
+        "source": "onet-editor-licenses",
+        "passage": "No licenses were found nationwide."
+      },
+      "b": {
+        "source": "onet-editor-licenses-california",
+        "passage": "No licenses were found in California."
+      }
+    }
+  },
+  "mostlySelfEmployed": false,
+  "artOrDesign": false
+}

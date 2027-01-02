@@ -1,0 +1,1447 @@
+{
+  "id": "data-science",
+  "date": "2027-01-02",
+  "facts": [
+    {
+      "id": "f1",
+      "question": "q1",
+      "field": "tagline",
+      "fact": "At Minnesota, data science covers collecting, storing, picturing and studying data. Compared with statistics, it puts more weight on storing data and on the programming that goes with it.",
+      "source": "minnesota-data-science-faqs",
+      "passage": "Data science includes data collection, storage, visualization, and analysis. / Compared to the statistics major, the data science major places more emphasis on the science of data storage and the associated computer programming.",
+      "exactText": true,
+      "covers": "One college, University of Minnesota Twin Cities. The slash marks sentences left out between the two."
+    },
+    {
+      "id": "f2",
+      "question": "q1",
+      "field": "tagline",
+      "fact": "At Minnesota, computer science prepares students to become software engineers, and data science prepares them to become data scientists.",
+      "source": "minnesota-data-science-faqs",
+      "passage": "The main goal of the computer science B.S. degree is to provide the theoretical and practical background for someone to become a software engineer. / You should choose your program based on which career you are most interested in pursuing—a software engineer or a data scientist.",
+      "exactText": true,
+      "covers": "One college, University of Minnesota Twin Cities. The slash marks sentences left out between the two."
+    },
+    {
+      "id": "f3",
+      "question": "q1",
+      "field": "tagline",
+      "fact": "Rutgers says data science uses data to solve real problems, computer science builds computing systems, and statistics goes into the math behind studying data.",
+      "source": "rutgers-data-science-differences",
+      "passage": "In summary, a Data Science major focuses on extracting and applying insights from data to solve practical business problems, while Computer Science concentrates on building computing systems, ITI on technical training, and Statistics on the mathematical theory behind data analysis.",
+      "exactText": true,
+      "covers": "One college, Rutgers University–New Brunswick. It says “business problems”. ITI is another Rutgers major."
+    },
+    {
+      "id": "f4",
+      "question": "q1",
+      "field": "tagline",
+      "fact": "ABET, which accredits computing programs, says data science programs bring together computing, statistics and math.",
+      "source": "abet-data-science-accreditation",
+      "passage": "ABET accreditation acknowledges the multidisciplinary nature of data science programs, emphasizing the integration of computing, statistics, and mathematics with fundamental data science knowledge.",
+      "exactText": true,
+      "covers": "Programs ABET accredits. Page last changed January 30, 2025."
+    },
+    {
+      "id": "f5",
+      "question": "q2",
+      "field": "whatItsLike.overview",
+      "fact": "Accredited data science programs have to cover the whole path of a data project: getting data, managing it, preparing it, studying it, building models, and showing and explaining what it means.",
+      "source": "abet-computing-criteria-2026-2027",
+      "passage": "At least 45 semester credit hours (or equivalent) of data science course work that must cover: / Fundamental data science lifecycle topics: / Data acquisition and representativeness / Data management / Data preparation and integration / Data analysis / Model development and deployment / Visualization and communication of the knowledge obtained from the data",
+      "exactText": true,
+      "covers": "Only programs that ABET accredits, or that want it to, 2026–2027. Many data science programs may not be accredited, and the page doesn’t say how many are. The slashes separate items in a list.",
+      "figureLeftOut": "At least 45 semester credit hours"
+    },
+    {
+      "id": "f6",
+      "question": "q2",
+      "field": "whatItsLike.overview",
+      "fact": "They also have to cover data ethics, privacy and security.",
+      "source": "abet-computing-criteria-2026-2027",
+      "passage": "Concepts that span and are applied to the data science lifecycle: / Data ethics including legitimate use and algorithmic fairness / Governance including privacy, security, and stewardship",
+      "exactText": true,
+      "covers": "Only programs that ABET accredits, or that want it to, 2026–2027. Many data science programs may not be accredited, and the page doesn’t say how many are. The slashes separate items in a list."
+    },
+    {
+      "id": "f7",
+      "question": "q2",
+      "field": "whatItsLike.overview",
+      "fact": "They have to include statistics, math and computing, plus at least one subject to use the data skills in.",
+      "source": "abet-computing-criteria-2026-2027",
+      "passage": "Applied Statistical and mathematical topics including inference, modeling, linear algebra, probability, and optimization / Computing including data structures and algorithms / Coverage of at least one application area that provides a context for data science activities.",
+      "exactText": true,
+      "covers": "Only programs that ABET accredits, or that want it to, 2026–2027. Many data science programs may not be accredited, and the page doesn’t say how many are. The slashes separate items in a list, and one item between the last two is left out. ABET says the rules “do not prescribe specific courses”."
+    },
+    {
+      "id": "f8",
+      "question": "q2",
+      "field": "whatItsLike.overview",
+      "fact": "At UC San Diego, the major’s classes in the first two years are mostly data science, then math, then classes in a subject to use data in.",
+      "source": "uc-san-diego-data-science-undergraduate-catalog",
+      "passage": "The lower-division curriculum includes calculus and linear algebra courses for sixteen units, data science courses for twenty-eight units, and subject domain courses for eight units. / Students are expected to complete the following fifty-two units by the end of their sophomore year.",
+      "exactText": true,
+      "covers": "One college, UC San Diego. Catalog page with a 2026 copyright, last changed November 4, 2026, according to its server. The Data Science major only, not Business Data Science, which splits its units differently. First two years of the major’s own classes, not general education. It’s the only source found that shows how time is split.",
+      "figureLeftOut": "28 units of data science, 16 of math and 8 in a subject"
+    },
+    {
+      "id": "f9",
+      "question": "q3",
+      "field": "whatItsLike.firstYearCourses.courses",
+      "fact": "In Minnesota’s sample plan, first-year students take Calculus I, Calculus II and an introduction to computing and programming.",
+      "source": "minnesota-data-science-four-year-plan",
+      "passage": "Math 1371 Calculus I (placement or prereq) [4cr] / Math 1372 Calculus II (1371) [4cr] / CSci 1133 Intro to Computing & Programming Concepts [4cr]",
+      "exactText": true,
+      "covers": "One four-year college, University of Minnesota Twin Cities. A sample plan. The first year also has physics and general classes, and no statistics class."
+    },
+    {
+      "id": "f10",
+      "question": "q3",
+      "field": "whatItsLike.firstYearCourses.courses",
+      "fact": "At Michigan Tech, first-year students take calculus, two programming classes, data science with Python, linear algebra and statistics.",
+      "source": "michigan-tech-data-science-four-year-outline",
+      "passage": "MA1160 Calculus with Technology / DATA1000 Explorations in Data Science / CS1121 Intro to Programming I / CS1122 Intro to Programming II / DATA1200 Data Science with Python / MA2320 Elementary Linear Algebra / MA2710 Intro to Statistical Analysis",
+      "exactText": true,
+      "covers": "One four-year college, Michigan Technological University, 2026–2027 outline. The slashes separate rows in the table, and other classes are left out."
+    },
+    {
+      "id": "f11",
+      "question": "q3",
+      "field": "whatItsLike.firstYearCourses.courses",
+      "fact": "At Bowie State, first-year students take a class on computer science and data ideas, probability and statistics, programming for data science, and Calculus I.",
+      "source": "bowie-state-data-science-four-year-plan",
+      "passage": "COSC 111 Fundamentals of / MATH 155 Probability and / COSC 211 Programming for Data / Math 225 Calculus I",
+      "exactText": true,
+      "covers": "One four-year college, Bowie State University. The plan’s file is from April 2024. Names run onto a second line in the plan: “Fundamentals of Computer Science & Data Concepts”, “Probability and Statistics” and “Programming for Data Science”."
+    },
+    {
+      "id": "f12",
+      "question": "q3",
+      "field": "whatItsLike.firstYearCourses.courses",
+      "fact": "Wisconsin’s major requires two calculus classes, two data science modeling classes and data science programming.",
+      "source": "wisconsin-data-science-major",
+      "passage": "Calculus and Analytic Geometry 1 / Calculus and Analytic Geometry 2 / Data Science Modeling I / Data Science Modeling II / Data Science Programming I",
+      "exactText": true,
+      "covers": "One four-year college, University of Wisconsin–Madison, 2026–2027 guide. These are requirements for the major. In its sample plan, the first year has programming and the first calculus class, and the modeling classes come in the second year."
+    },
+    {
+      "id": "f13",
+      "question": "q3",
+      "field": "whatItsLike.firstYearCourses.courses",
+      "fact": "At Montgomery College, a community college, the data science degree includes Calculus I, statistics, an introduction to data science, and a class on showing and explaining data.",
+      "source": "montgomery-college-data-science-degree",
+      "passage": "MATH 181 - Calculus I 4 semester hours / MATH 117 - Elements of Statistics 3 semester hours / DATA 101 - Introduction to Data Science 3 semester hours / DATA 110 - Data Visualization and Communication 3 semester hours",
+      "exactText": true,
+      "covers": "One community college, in Maryland. A suggested two-year plan. Students can choose a different statistics class."
+    },
+    {
+      "id": "f14",
+      "question": "q3",
+      "field": "whatItsLike.firstYearCourses.courses",
+      "fact": "At Skyline College, a community college, the data science degree includes two calculus classes, linear algebra, data science or statistics, and programming.",
+      "source": "skyline-data-science-degree",
+      "passage": "Calculus I: Early Transcendentals / Calculus II: Early Transcendentals / Linear Algebra / Working with Data: Select one course from the following / Introduction to Data Science / Introduction to Statistics / Intro to Computer Programming: Select one course from the following",
+      "exactText": true,
+      "covers": "One community college, in California. These are for the two-year degree, and the page doesn’t put them in order by year."
+    },
+    {
+      "id": "f15",
+      "question": "q4",
+      "field": "whatItsLike.inCollege.tags",
+      "fact": "Accredited programs have to end with, or include, a major project in a subject that uses data.",
+      "source": "abet-computing-criteria-2026-2027",
+      "passage": "A major project that incorporates an application area and requires integration and application of knowledge and skills acquired in earlier course work.",
+      "exactText": true,
+      "covers": "Only programs that ABET accredits, or that want it to, 2026–2027. Many data science programs may not be accredited, and the page doesn’t say how many are. It doesn’t say that the project is in the last year."
+    },
+    {
+      "id": "f16",
+      "question": "q4",
+      "field": "whatItsLike.inCollege.tags",
+      "fact": "UC San Diego requires a senior project.",
+      "source": "uc-san-diego-data-science-undergraduate-catalog",
+      "passage": "All majors will be required to undertake a senior project that will give them an opportunity to creatively synthesize much of what they have learned in the data science courses for addressing problems in chosen domains.",
+      "exactText": true,
+      "covers": "One college, UC San Diego. Catalog page with a 2026 copyright, last changed November 4, 2026, according to its server. The Data Science major. Business Data Science has a one-quarter final project."
+    },
+    {
+      "id": "f17",
+      "question": "q4",
+      "field": "whatItsLike.inCollege.tags",
+      "fact": "A University of Virginia student says all their data science classes that semester were built on projects, and many were group projects.",
+      "source": "virginia-data-science-student-week-2025",
+      "passage": "Collaboration and practice are key components in all of our classes. Because of this, all of our Data Science classes this semester are project based, with many of them being group projects, meaning that during the week I almost always end up back in the Data Science School either studying with other people in the Cohort, or working on a group project!",
+      "exactText": true,
+      "covers": "One student at the University of Virginia, April 2025, on the college’s own site. Don’t name the student."
+    },
+    {
+      "id": "f18",
+      "question": "q4",
+      "field": "whatItsLike.inCollege.tags",
+      "fact": "Preparing data and showing what it means are both required topics in accredited programs.",
+      "source": "abet-computing-criteria-2026-2027",
+      "passage": "Data preparation and integration / Visualization and communication of the knowledge obtained from the data",
+      "exactText": true,
+      "covers": "Only programs that ABET accredits, or that want it to, 2026–2027. Many data science programs may not be accredited, and the page doesn’t say how many are. It doesn’t say how much time each takes."
+    },
+    {
+      "id": "f19",
+      "question": "q4",
+      "field": "whatItsLike.inCollege.tags",
+      "fact": "Wisconsin expects its data science students to learn to speak, write and use visuals to explain their work.",
+      "source": "wisconsin-data-science-major",
+      "passage": "Demonstrate oral, written, and visual communication skills related to data science.",
+      "exactText": true,
+      "covers": "One college, University of Wisconsin–Madison, 2026–2027. A goal for what students learn."
+    },
+    {
+      "id": "f20",
+      "question": "q4",
+      "field": "whatItsLike.inCollege.tags",
+      "fact": "Montgomery College’s two-year degree ends with a final data science project class.",
+      "source": "montgomery-college-data-science-degree",
+      "passage": "DATA 205 - Capstone Experience in Data Science 4 semester hours",
+      "exactText": true,
+      "covers": "One community college, in Maryland. “Capstone” means a final project class."
+    },
+    {
+      "id": "f21",
+      "question": "q5",
+      "field": "whatItsLike.atWork.tags",
+      "fact": "Data scientists clean up data, study it with software, and make charts of what they find.",
+      "source": "onet-data-scientists",
+      "passage": "Clean and manipulate raw data using statistical software. / Analyze, manipulate, or process large sets of data using statistical software. / Create graphs, charts, or other visualizations to convey the results of data analysis using specialized software.",
+      "exactText": true,
+      "covers": "Data scientists, whole U.S. O*NET record updated 2026. Three of the tasks it lists."
+    },
+    {
+      "id": "f22",
+      "question": "q5",
+      "field": "whatItsLike.atWork.tags",
+      "fact": "Operations research analysts build math models of problems, compare plans and present the results.",
+      "source": "onet-operations-research-analysts",
+      "passage": "Formulate mathematical or simulation models of problems, relating constants and variables, restrictions, alternatives, conflicting objectives, and their numerical parameters. / Study and analyze information about alternative courses of action to determine which plan will offer the best outcomes. / Present the results of mathematical modeling and data analysis to management or other end users.",
+      "exactText": true,
+      "covers": "Operations research analysts, whole U.S. O*NET record updated 2026. Three of the tasks it lists."
+    },
+    {
+      "id": "f23",
+      "question": "q5",
+      "field": "whatItsLike.atWork.tags",
+      "fact": "Software developers work out what users need, fix and improve software, and test it.",
+      "source": "onet-software-developers",
+      "passage": "Analyze user needs and software requirements to determine feasibility of design within time and cost constraints. / Modify existing software to correct errors, adapt it to new hardware, or upgrade interfaces and improve performance. / Develop or direct software system testing or validation procedures, programming, or documentation.",
+      "exactText": true,
+      "covers": "Software developers, whole U.S. O*NET record updated 2026. Three of the tasks it lists."
+    },
+    {
+      "id": "f24",
+      "question": "q5",
+      "field": "whatItsLike.atWork.tags",
+      "fact": "Data scientists sit almost all the time, and strict deadlines are a regular part of the job.",
+      "source": "onet-data-scientists",
+      "passage": "Spend Time Sitting — 76% responded “Continually or almost continually.” / Time Pressure — 52% responded “Once a week or more but not every day.”",
+      "exactText": true,
+      "covers": "Data scientists, whole U.S., from O*NET’s survey, 2026. These were the top answers.",
+      "figureLeftOut": "76% and 52%"
+    },
+    {
+      "id": "f25",
+      "question": "q5",
+      "field": "whatItsLike.atWork.tags",
+      "fact": "Most data scientists in O*NET’s survey called their work highly competitive.",
+      "source": "onet-data-scientists",
+      "passage": "Level of Competition — 65% responded “Highly competitive.”",
+      "exactText": true,
+      "covers": "Data scientists, whole U.S., from O*NET’s survey, 2026. It’s about the job, not about getting hired.",
+      "figureLeftOut": "65%"
+    },
+    {
+      "id": "f26",
+      "question": "q5",
+      "field": "whatItsLike.atWork.tags",
+      "fact": "Teamwork is extremely important in software development.",
+      "source": "onet-software-developers",
+      "passage": "Work With or Contribute to a Work Group or Team — 71% responded “Extremely important.”",
+      "exactText": true,
+      "covers": "Software developers, whole U.S., from O*NET’s survey, 2026",
+      "figureLeftOut": "71%"
+    },
+    {
+      "id": "f27",
+      "question": "q5",
+      "field": "whatItsLike.atWork.tags",
+      "fact": "Operations research analysts usually work on teams.",
+      "source": "bls-operations-research-analysts",
+      "passage": "Operations research analysts typically work on teams.",
+      "exactText": false,
+      "covers": "Operations research analysts, whole U.S. Page last changed October 29, 2026."
+    },
+    {
+      "id": "f28",
+      "question": "q6",
+      "field": "whatItsLike.sliders",
+      "fact": "Accredited programs have to cover statistics, probability and linear algebra.",
+      "source": "abet-computing-criteria-2026-2027",
+      "passage": "Applied Statistical and mathematical topics including inference, modeling, linear algebra, probability, and optimization",
+      "exactText": true,
+      "covers": "Only programs that ABET accredits, or that want it to, 2026–2027. Many data science programs may not be accredited, and the page doesn’t say how many are. Calculus isn’t named. It doesn’t explain linear algebra: f128 and f129 do."
+    },
+    {
+      "id": "f29",
+      "question": "q6",
+      "field": "whatItsLike.sliders",
+      "fact": "UC San Diego requires linear algebra and three calculus classes.",
+      "source": "uc-san-diego-data-science-undergraduate-catalog",
+      "passage": "The lower-division curriculum includes calculus and linear algebra courses for sixteen units, data science courses for twenty-eight units, and subject domain courses for eight units. / Mathematics (sixteen units): / MATH 18 or MATH 31AH / MATH 20A / MATH 20B / MATH 20C or MATH 31BH",
+      "exactText": true,
+      "covers": "One college, UC San Diego. Catalog page with a 2026 copyright, last changed November 4, 2026, according to its server. Every Data Science major takes these. The same page names MATH 18 as Linear Algebra, and MATH 20A, 20B and 20C as calculus. MATH 31AH and 31BH are honors versions."
+    },
+    {
+      "id": "f30",
+      "question": "q6",
+      "field": "whatItsLike.sliders",
+      "fact": "UConn requires two semesters of college calculus.",
+      "source": "connecticut-data-science-preparation",
+      "passage": "Our degree options require students to complete two semesters of college calculus (similar to AP Calculus BC).",
+      "exactText": true,
+      "covers": "One college, University of Connecticut, its data science majors in the College of Liberal Arts and Sciences"
+    },
+    {
+      "id": "f31",
+      "question": "q6",
+      "field": "whatItsLike.sliders",
+      "fact": "UConn says math is the base, but the majors aren’t pure math.",
+      "source": "connecticut-data-science-preparation",
+      "passage": "You need a solid math foundation (calculus and statistics are required), but the CLAS data science majors aren't pure math programs.",
+      "exactText": true,
+      "covers": "One college, University of Connecticut, its data science majors in the College of Liberal Arts and Sciences"
+    },
+    {
+      "id": "f32",
+      "question": "q6",
+      "field": "whatItsLike.sliders",
+      "fact": "Bowling Green requires calculus, linear algebra, programming, and probability and statistics.",
+      "source": "bowling-green-data-science",
+      "passage": "Students in the BGSU mathematics bachelor degree program with data science specialization are required to pass courses in calculus, linear algebra, computer programming, probability and statistics, regression analysis, data manipulation and statistical learning.",
+      "exactText": true,
+      "covers": "One college, Bowling Green State University, where data science is a track in the math major"
+    },
+    {
+      "id": "f33",
+      "question": "q7",
+      "field": "whatItsLike.sliders",
+      "fact": "Accredited programs have to teach computing, including how to organize data and write step-by-step methods for solving problems.",
+      "source": "abet-computing-criteria-2026-2027",
+      "passage": "Computing including data structures and algorithms",
+      "exactText": true,
+      "covers": "Only programs that ABET accredits, or that want it to, 2026–2027. Many data science programs may not be accredited, and the page doesn’t say how many are. The rules for data science don’t name a programming language."
+    },
+    {
+      "id": "f34",
+      "question": "q7",
+      "field": "whatItsLike.sliders",
+      "fact": "Michigan Tech’s first year has three coding classes, one of them in Python.",
+      "source": "michigan-tech-data-science-four-year-outline",
+      "passage": "CS1121 Intro to Programming I / CS1122 Intro to Programming II / DATA1200 Data Science with Python",
+      "exactText": true,
+      "covers": "One college, Michigan Technological University, 2026–2027 outline"
+    },
+    {
+      "id": "f35",
+      "question": "q7",
+      "field": "whatItsLike.sliders",
+      "fact": "Wisconsin’s first data science modeling class teaches programming in R.",
+      "source": "wisconsin-data-science-declaring",
+      "passage": "While all of the courses both teach introductory statistics, STAT 240 is a 4 credit course that includes programming in the R language, as well as data management, analysis, and modeling.",
+      "exactText": true,
+      "covers": "One college, University of Wisconsin–Madison"
+    },
+    {
+      "id": "f36",
+      "question": "q7",
+      "field": "whatItsLike.sliders",
+      "fact": "Data scientists have to be able to write code, and students have to learn programming languages made for working with data.",
+      "source": "bls-data-scientists",
+      "passage": "Data scientists must be able to write code, analyze data, develop or improve algorithms, and use data visualization tools. / Students must learn data-oriented programming languages as well as statistical, database, and other software for presenting analyses.",
+      "exactText": false,
+      "covers": "Data scientists, whole U.S. Page last changed November 30, 2026. It doesn’t name the languages in these sentences."
+    },
+    {
+      "id": "f37",
+      "question": "q8",
+      "field": "whatItsLike.sliders",
+      "fact": "Data scientists typically need at least a bachelor’s degree. Some jobs require a master’s or doctorate.",
+      "source": "bls-data-scientists",
+      "passage": "Data scientists typically need at least a bachelor’s degree, but some jobs require a master’s or doctoral degree.",
+      "exactText": false,
+      "covers": "Data scientists, whole U.S. Page last changed November 30, 2026."
+    },
+    {
+      "id": "f38",
+      "question": "q8",
+      "field": "whatItsLike.sliders",
+      "fact": "Operations research analysts typically need at least a bachelor’s degree, but some jobs require a master’s.",
+      "source": "bls-operations-research-analysts",
+      "passage": "Operations research analysts typically need at least a bachelor’s degree, but some jobs require a master’s degree.",
+      "exactText": false,
+      "covers": "Operations research analysts, whole U.S. Page last changed October 29, 2026."
+    },
+    {
+      "id": "f39",
+      "question": "q8",
+      "field": "whatItsLike.sliders",
+      "fact": "When O*NET asked what a new operations research analyst needs, a master’s degree was the most common answer.",
+      "source": "onet-operations-research-analysts",
+      "passage": "How much education does a new hire need to perform a job in this occupation? Respondents said: / 43% / responded: / Master’s degree required / 33% / responded: / Bachelor’s degree required / 14% / responded: / Doctoral degree required",
+      "exactText": true,
+      "covers": "New hires in this job, whole U.S., from O*NET’s survey, 2026",
+      "figureLeftOut": "43% master’s, 33% bachelor’s, 14% doctoral"
+    },
+    {
+      "id": "f40",
+      "question": "q8",
+      "field": "whatItsLike.sliders",
+      "fact": "When O*NET asked what a new software developer needs, a bachelor’s degree was by far the most common answer.",
+      "source": "onet-software-developers",
+      "passage": "How much education does a new hire need to perform a job in this occupation? Respondents said: / 85% / responded: / Bachelor’s degree required",
+      "exactText": true,
+      "covers": "New hires in this job, whole U.S., from O*NET’s survey, 2026",
+      "figureLeftOut": "85% bachelor’s"
+    },
+    {
+      "id": "f41",
+      "question": "q8",
+      "field": "whatItsLike.sliders",
+      "fact": "At William & Mary, most 2025 data science graduates whose plans are known were working full time, and a smaller group went to graduate school.",
+      "source": "william-mary-data-science-outcomes",
+      "passage": "Data Science Major 1 Outcomes / Knowledge Rate: 87.7% (50/57) / Working full time / 31/50 / Attending grad school / 15/50",
+      "exactText": true,
+      "covers": "One college, 50 graduates, Class of 2025. Small numbers. It doesn’t say what jobs they had.",
+      "figureLeftOut": "31 of 50 working full time, 15 of 50 in graduate school"
+    },
+    {
+      "id": "f42",
+      "question": "q9",
+      "field": "whatItsLike.sliders",
+      "fact": "Data scientists explain their results to managers and others, out loud or in writing.",
+      "source": "onet-data-scientists",
+      "passage": "Deliver oral or written presentations of the results of mathematical modeling and data analysis to management or other end users.",
+      "exactText": true,
+      "covers": "Data scientists, whole U.S. O*NET record updated 2026. One of the tasks it lists. It doesn’t say how much time it takes."
+    },
+    {
+      "id": "f43",
+      "question": "q9",
+      "field": "whatItsLike.sliders",
+      "fact": "Data scientists have to explain results to people with and without technical backgrounds.",
+      "source": "bls-data-scientists",
+      "passage": "Data scientists must be able to convey the results of their analysis to technical and nontechnical audiences to make business recommendations.",
+      "exactText": false,
+      "covers": "Data scientists, whole U.S. Page last changed November 30, 2026. The reading tool gave this sentence in two pieces."
+    },
+    {
+      "id": "f44",
+      "question": "q9",
+      "field": "whatItsLike.sliders",
+      "fact": "Operations research analysts have to explain technical information to people who aren’t experts, and persuade managers to act on it.",
+      "source": "bls-operations-research-analysts",
+      "passage": "They must be able to convey technical information in a way that is understandable to nontechnical audiences. / They also need to be able to persuade managers and executives to accept their recommendations.",
+      "exactText": false,
+      "covers": "Operations research analysts, whole U.S. Page last changed October 29, 2026. The slash separates two sentences from different parts of the page."
+    },
+    {
+      "id": "f45",
+      "question": "q9",
+      "field": "whatItsLike.sliders",
+      "fact": "Software developers have to explain how software works to people who aren’t technical.",
+      "source": "bls-software-developers",
+      "passage": "They must also be able to explain to nontechnical users, such as customers, how the software works and answer any questions that arise.",
+      "exactText": false,
+      "covers": "Whole U.S. Page last changed November 30, 2026. The page covers software developers together with quality assurance analysts and testers."
+    },
+    {
+      "id": "f46",
+      "question": "q10",
+      "field": "whoItFits.interestScores",
+      "fact": "Data scientists rate highest by far on Investigative, then Conventional. Artistic, Realistic, Enterprising and Social are all low.",
+      "source": "onet-data-scientist-interests",
+      "passage": "100 / Investigative — Work involves studying and researching non-living objects, living organisms, disease or other forms of impairment, or human behavior. / 73 / Conventional — Work involves following procedures and regulations to organize information or data, typically in a business setting. / 27 / Artistic — Work involves creating original visual artwork, performances, written works, food, or music for a variety of media, or applying artistic principles to the design of various objects and materials. / 20 / Realistic — Work involves designing, building, or repairing of equipment, materials, or structures, engaging in physical activity, or working outdoors. / 12 / Enterprising — Work involves managing, negotiating, marketing, or selling, typically in a business setting, or leading or advising people in political and legal situations. / 11 / Social — Work involves helping, teaching, advising, assisting, or providing service to others.",
+      "exactText": true,
+      "covers": "From O*NET’s ratings of the job, from 0 to 100, whole U.S., 2026. It rates the job, not the major. Only the first sentence of each type’s description is copied.",
+      "figureLeftOut": "I 100, C 73, A 27, R 20, E 12, S 11"
+    },
+    {
+      "id": "f47",
+      "question": "q10",
+      "field": "whoItFits.interestScores",
+      "fact": "Operations research analysts rate highest on Investigative, then Conventional. Enterprising is next, and Artistic, Social and Realistic are low.",
+      "source": "onet-operations-research-analyst-interests",
+      "passage": "88 / Investigative — Work involves studying and researching non-living objects, living organisms, disease or other forms of impairment, or human behavior. / 79 / Conventional — Work involves following procedures and regulations to organize information or data, typically in a business setting. / 36 / Enterprising — Work involves managing, negotiating, marketing, or selling, typically in a business setting, or leading or advising people in political and legal situations. / 20 / Artistic — Work involves creating original visual artwork, performances, written works, food, or music for a variety of media, or applying artistic principles to the design of various objects and materials. / 17 / Social — Work involves helping, teaching, advising, assisting, or providing service to others. / 15 / Realistic — Work involves designing, building, or repairing of equipment, materials, or structures, engaging in physical activity, or working outdoors.",
+      "exactText": true,
+      "covers": "From O*NET’s ratings of the job, from 0 to 100, whole U.S., 2026. It rates the job, not the major. Only the first sentence of each type’s description is copied.",
+      "figureLeftOut": "I 88, C 79, E 36, A 20, S 17, R 15"
+    },
+    {
+      "id": "f48",
+      "question": "q10",
+      "field": "whoItFits.interestScores",
+      "fact": "Software developers rate highest on Investigative, then Conventional. Realistic is in the middle, and Artistic, Enterprising and Social are low.",
+      "source": "onet-software-developer-interests",
+      "passage": "84 / Investigative — Work involves studying and researching non-living objects, living organisms, disease or other forms of impairment, or human behavior. / 77 / Conventional — Work involves following procedures and regulations to organize information or data, typically in a business setting. / 44 / Realistic — Work involves designing, building, or repairing of equipment, materials, or structures, engaging in physical activity, or working outdoors. / 23 / Artistic — Work involves creating original visual artwork, performances, written works, food, or music for a variety of media, or applying artistic principles to the design of various objects and materials. / 15 / Enterprising — Work involves managing, negotiating, marketing, or selling, typically in a business setting, or leading or advising people in political and legal situations. / 14 / Social — Work involves helping, teaching, advising, assisting, or providing service to others.",
+      "exactText": true,
+      "covers": "From O*NET’s ratings of the job, from 0 to 100, whole U.S., 2026. It rates the job, not the major. Only the first sentence of each type’s description is copied.",
+      "figureLeftOut": "I 84, C 77, R 44, A 23, E 15, S 14"
+    },
+    {
+      "id": "f49",
+      "question": "q10",
+      "field": "whoItFits.interestScores",
+      "fact": "Data scientists test and rework models so their predictions are right, which fits Investigative and Conventional work.",
+      "source": "onet-data-scientists",
+      "passage": "Test, validate, and reformulate models to ensure accurate prediction of outcomes of interest.",
+      "exactText": true,
+      "covers": "Data scientists, whole U.S. O*NET record updated 2026. One task. Matching it to the interest types is my judgment."
+    },
+    {
+      "id": "f50",
+      "question": "q11",
+      "field": "whatItsLike.dayInTheLife",
+      "fact": "At 9:30 a.m. there’s a machine learning class, then a math class for data science at 11 a.m.",
+      "source": "virginia-data-science-student-week-2025",
+      "passage": "To start off the day we have two data science classes back to back at 9:30 a.m. and 11 a.m. The first class is Analytics I: Machine Learning I followed by Mathematics for Data Science.",
+      "exactText": true,
+      "covers": "One University of Virginia student’s Tuesday, April 2025, on the college’s own site. Don’t name the student. The student calls it their busiest day."
+    },
+    {
+      "id": "f51",
+      "question": "q11",
+      "field": "whatItsLike.dayInTheLife",
+      "fact": "After a lunch break at home, there’s another class at 2 p.m. It ends around 3:15 p.m., and then there’s time for a walk, more work or a nap.",
+      "source": "virginia-data-science-student-week-2025",
+      "passage": "After morning classes, I have about an hour-and-a-half break before my 2 p.m. class on Main Grounds, so I take that time to run home, grab a quick lunch, and chat with some of my roommates! After class finishes around 3:15 p.m., I generally try to go for a walk, do some more work, or take a nap (depending on how late I stayed up doing work the night before).",
+      "exactText": true,
+      "covers": "One University of Virginia student’s Tuesday, April 2025, on the college’s own site. Don’t name the student. It doesn’t say what the 2 p.m. class is."
+    },
+    {
+      "id": "f52",
+      "question": "q11",
+      "field": "whatItsLike.dayInTheLife",
+      "fact": "At 7 p.m. there’s a meeting of a data science student group.",
+      "source": "virginia-data-science-student-week-2025",
+      "passage": "Then at 7 p.m. I have chapter for Kappa Theta Pi, UVA’s first professional data science fraternity.",
+      "exactText": true,
+      "covers": "One University of Virginia student’s Tuesday, April 2025, on the college’s own site. Don’t name the student."
+    },
+    {
+      "id": "f53",
+      "question": "q11",
+      "field": "whatItsLike.dayInTheLife",
+      "fact": "On Fridays at 3 p.m. there’s a lab where students use code to try out the math they’re learning.",
+      "source": "virginia-data-science-student-week-2025",
+      "passage": "At 3 p.m. I have my Lab section for Math for Data Science, where we are able to put the theory we are learning to practice. It is generally more coding based, and meant to show us how the concepts we are learning are actually applied in the field.",
+      "exactText": true,
+      "covers": "The same student’s Friday, so it can’t be mixed into the Tuesday as if it were one day. Don’t name the student."
+    },
+    {
+      "id": "f54",
+      "question": "q11",
+      "field": "whatItsLike.dayInTheLife",
+      "fact": "Another student’s Monday: a political theory class at 9 a.m., emails or assignments at 11 a.m., and a math lab at 1 p.m., where a table of students works through problems together.",
+      "source": "virginia-data-science-student-week-2026",
+      "passage": "My week starts early on Mondays at 9 a.m. with an Intro to Political Theory class. / I’m typically at the School of Data Science by 11 a.m., which gives me time to catch up on emails or assignments before my 1 p.m. class, DS 3025 - Mathematics for Data Science lab. / We work through problems together, talk out confusing concepts, and celebrate when everything finally clicks.",
+      "exactText": true,
+      "covers": "A different University of Virginia student, March 2026, on the college’s own site. Don’t name the student."
+    },
+    {
+      "id": "f55",
+      "question": "q11",
+      "field": "whatItsLike.dayInTheLife",
+      "fact": "In the afternoon there’s a class on ethics and policy, and then friends finish their work together.",
+      "source": "virginia-data-science-student-week-2026",
+      "passage": "In the afternoon, I head to DS 2024 – Value I: Ethics & Policy in Data Science with Professor Martin. / When class ends, my friends and I often settle into the big red couches in the School of Data Science to finish up work and catch up — some of my favorite in-between moments.",
+      "exactText": true,
+      "covers": "The same student’s Monday, March 2026. It gives no clock times for the afternoon. Don’t name the student or the professor."
+    },
+    {
+      "id": "f56",
+      "question": "q12",
+      "field": "getReady.howYouGetIn",
+      "fact": "At Wisconsin, students don’t have to finish any particular class before they choose data science.",
+      "source": "wisconsin-data-science-declaring",
+      "passage": "No specific coursework must be completed in order to declare Data Science.",
+      "exactText": true,
+      "covers": "One college, University of Wisconsin–Madison. Students still have to attend a session, and grades count if they’ve already taken classes there."
+    },
+    {
+      "id": "f57",
+      "question": "q12",
+      "field": "getReady.howYouGetIn",
+      "fact": "Wisconsin students can choose data science in their first semester, before they have college grades.",
+      "source": "wisconsin-data-science-major",
+      "passage": "Students may declare in their first semester on campus, without an established GPA.",
+      "exactText": true,
+      "covers": "One college, University of Wisconsin–Madison, 2026–2027. If they have finished classes there, they need at least a 2.000 GPA in them."
+    },
+    {
+      "id": "f58",
+      "question": "q12",
+      "field": "getReady.howYouGetIn",
+      "fact": "At Minnesota, students get into the college first, and apply to the data science major later, usually near the end of their second year.",
+      "source": "minnesota-data-science-admissions",
+      "passage": "Students officially enter the data science major once they have successfully applied for upper division status, which is usually near the end of their sophomore year.",
+      "exactText": true,
+      "covers": "One college, University of Minnesota Twin Cities"
+    },
+    {
+      "id": "f59",
+      "question": "q12",
+      "field": "getReady.howYouGetIn",
+      "fact": "At Minnesota, good enough grades in math, statistics and computer science classes guarantee a place. Students with lower grades get in if there’s room.",
+      "source": "minnesota-data-science-admissions",
+      "passage": "Students with a 3.2 or above technical GPA will have guaranteed admission to the major / Students with a 2.0 or above technical GPA will be considered for admission to the major on a space-available basis",
+      "exactText": true,
+      "covers": "One college, University of Minnesota Twin Cities. The page adds that lately everyone who passed the required classes with a GPA above 2.0 got in.",
+      "figureLeftOut": "3.2 and 2.0 GPA"
+    },
+    {
+      "id": "f60",
+      "question": "q12",
+      "field": "getReady.howYouGetIn",
+      "fact": "At Virginia, students apply to the major in the spring of their first year.",
+      "source": "virginia-data-science-admissions",
+      "passage": "The BSDS is a three-year program; students apply to the major as an internal transfer in the spring of their first year.",
+      "exactText": true,
+      "covers": "One college, University of Virginia. The next fact covers high school students."
+    },
+    {
+      "id": "f61",
+      "question": "q12",
+      "field": "getReady.howYouGetIn",
+      "fact": "High school students can’t apply straight into Virginia’s School of Data Science.",
+      "source": "virginia-data-science-faqs",
+      "passage": "I'm in high school. Can I apply straight into the School of Data Science? / No. High school students should refer to the first-year admission process through the Office of Undergraduate Admission.",
+      "exactText": true,
+      "covers": "One college, University of Virginia"
+    },
+    {
+      "id": "f62",
+      "question": "q12",
+      "field": "getReady.howYouGetIn",
+      "fact": "UC San Diego calls data science a “selective” major, because more students want it than it has room for.",
+      "source": "uc-san-diego-data-science-undergraduate-catalog",
+      "passage": "Because of the large number of students interested in data science and the limited resources available to accommodate this demand, the university has declared the data science and business data science majors “selective.”",
+      "exactText": true,
+      "covers": "One college, UC San Diego. Catalog page with a 2026 copyright, last changed November 4, 2026, according to its server. The older catalog page said “capped”. This one says “selective”, so don’t use “capped” for UC San Diego. f132 says outright that space is limited."
+    },
+    {
+      "id": "f63",
+      "question": "q12",
+      "field": "getReady.howYouGetIn",
+      "fact": "UC Davis limits how many students it admits to data science.",
+      "source": "uc-davis-data-science-catalog",
+      "passage": "The Data Science program admissions process is capped.",
+      "exactText": true,
+      "covers": "One college, UC Davis"
+    },
+    {
+      "id": "f64",
+      "question": "q12",
+      "field": "getReady.howYouGetIn",
+      "fact": "UC Berkeley students who apply to the major after they start are reviewed on their classes and on what they’ve done outside class.",
+      "source": "uc-berkeley-data-science-declaring",
+      "passage": "The comprehensive review process for applying to the Data Science major evaluates both academic and non-academic achievements, as well as a student’s potential contributions to the program.",
+      "exactText": true,
+      "covers": "One college, UC Berkeley. It’s for students who weren’t admitted to the major when they applied to Berkeley."
+    },
+    {
+      "id": "f65",
+      "question": "q13",
+      "field": "getReady.whereToCheck",
+      "fact": "At Wisconsin, the Department of Statistics runs the data science major, and the college’s guide lists the classes.",
+      "source": "wisconsin-data-science-major",
+      "passage": "Please see the Data Science major page on the Department of Statistics website for information on how to declare the major and meet with advisors.",
+      "exactText": true,
+      "covers": "One college, University of Wisconsin–Madison, 2026–2027"
+    },
+    {
+      "id": "f66",
+      "question": "q13",
+      "field": "getReady.whereToCheck",
+      "fact": "At Minnesota, data science is in the College of Science and Engineering.",
+      "source": "minnesota-data-science-admissions",
+      "passage": "Students interested in studying data science at the University of Minnesota should apply to the College of Science & Engineering for the Bachelor of Science degree.",
+      "exactText": true,
+      "covers": "One college, University of Minnesota Twin Cities"
+    },
+    {
+      "id": "f67",
+      "question": "q13",
+      "field": "getReady.whereToCheck",
+      "fact": "At Bowling Green, data science is part of the math major.",
+      "source": "bowling-green-data-science",
+      "passage": "Students pursuing this academic track typically declare a mathematics major as entering freshmen.",
+      "exactText": true,
+      "covers": "One college, Bowling Green State University. With f65 and f66, it shows that the department varies."
+    },
+    {
+      "id": "f68",
+      "question": "q13",
+      "field": "getReady.whereToCheck",
+      "fact": "College Navigator, a federal website, lets students search for colleges by program or major.",
+      "source": "national-center-college-navigator",
+      "passage": "Programs/Majors",
+      "exactText": true,
+      "covers": "Colleges across the U.S. The passage is the label of a search filter. It doesn’t show which department runs a major, or its classes."
+    },
+    {
+      "id": "f69",
+      "question": "q14",
+      "field": "getReady.collegesLookFor.everyone",
+      "fact": "High school grades and how challenging the classes are matter most to four-year colleges.",
+      "source": "nacac-admission-factors",
+      "passage": "For the Fall 2023 admission cycle, NACAC member four-year colleges reported that the most important factors in admission decisions were grades in high school courses and strength of the high school curriculum.",
+      "exactText": true,
+      "covers": "Four-year colleges that belong to NACAC and answered its survey, first-year applicants, fall 2023. It’s about getting into the college, not this major."
+    },
+    {
+      "id": "f70",
+      "question": "q14",
+      "field": "getReady.collegesLookFor.everyone",
+      "fact": "The University of California requires several years of college prep math, including algebra and geometry, and strongly recommends one more.",
+      "source": "uc-first-year-subject-requirements",
+      "passage": "Three years of college-preparatory mathematics that include the topics covered in elementary and advanced algebra and two- and three-dimensional geometry; a fourth year of math is strongly recommended.",
+      "exactText": true,
+      "covers": "University of California campuses only, all majors",
+      "figureLeftOut": "Three years required, a fourth recommended"
+    },
+    {
+      "id": "f71",
+      "question": "q14",
+      "field": "getReady.collegesLookFor.everyone",
+      "fact": "California’s public college faculty recommend precalculus for students interested in statistics or data science, and say they’ll need calculus in college.",
+      "source": "california-math-competencies-2025",
+      "passage": "Recommended fourth year course in quantitative reasoning for students interested in statistics and data sciences: precalculus. Students in these majors will be expected to complete single variable and multivariable calculus for their college majors.",
+      "exactText": true,
+      "covers": "California only, 2025. From the faculty groups of the community colleges, California State University and the University of California. It’s advice, not an admission rule."
+    },
+    {
+      "id": "f72",
+      "question": "q14",
+      "field": "getReady.collegesLookFor.everyone",
+      "fact": "After precalculus, they say students should take statistics, calculus, or a data science class with a lot of math.",
+      "source": "california-math-competencies-2025",
+      "passage": "Students who have completed precalculus should take a course in statistics, calculus, or a mathematically rich preview of data science.",
+      "exactText": true,
+      "covers": "California only, 2025. This is the answer on statistics in place of calculus: either is fine after precalculus, but the same page says the major will need calculus. It’s advice, not an admission rule."
+    },
+    {
+      "id": "f73",
+      "question": "q14",
+      "field": "getReady.collegesLookFor.everyone",
+      "fact": "UConn says students who haven’t had precalculus may need more time before they can start the major.",
+      "source": "connecticut-data-science-preparation",
+      "passage": "Students without precalculus may need extra time to reach the prerequisites, delaying entry into the major.",
+      "exactText": true,
+      "covers": "One college, University of Connecticut"
+    },
+    {
+      "id": "f74",
+      "question": "q14",
+      "field": "getReady.collegesLookFor.everyone",
+      "fact": "Virginia doesn’t require calculus to apply to the major, but recommends it in the first year.",
+      "source": "virginia-data-science-admissions",
+      "passage": "While Calculus I is not a prerequisite for admission, we recommend taking MATH 1191 and 1192/1210/1310, etc. as a first year at UVA.",
+      "exactText": true,
+      "covers": "One college, University of Virginia. It’s about first-year college students applying to the major, not high school students. Its FAQ says the major itself requires Calculus I."
+    },
+    {
+      "id": "f75",
+      "question": "q15",
+      "field": "getReady.collegesLookFor.transfer",
+      "fact": "The University of California’s data science transfer list has an introduction to data science or statistics, all of single variable calculus, multivariable calculus, linear algebra and two programming classes.",
+      "source": "uc-data-science-transfer-pathway",
+      "passage": "Introductory data science/statistics / Single variable calculus (full sequence) / Multivariable calculus (one semester course) / Linear algebra (one course) / Computer programming (two courses)",
+      "exactText": true,
+      "covers": "University of California campuses in the pathway only. The page says grades and GPA differ by campus."
+    },
+    {
+      "id": "f76",
+      "question": "q15",
+      "field": "getReady.collegesLookFor.transfer",
+      "fact": "The grades students need can be different at each University of California campus.",
+      "source": "uc-data-science-transfer-pathway",
+      "passage": "As a result, the minimum GPA and grade requirements for particular courses may vary from campus to campus.",
+      "exactText": true,
+      "covers": "University of California campuses only"
+    },
+    {
+      "id": "f77",
+      "question": "q15",
+      "field": "getReady.collegesLookFor.transfer",
+      "fact": "UC Berkeley requires two calculus classes and linear algebra before transfer.",
+      "source": "uc-berkeley-data-science-transfer",
+      "passage": "To be admitted, Data Science transfer students must have completed Calc I/Math 1A or 51, Calc II/Math 1B or 52, and Linear Algebra/Math 54 or Math 56 prior to transfer*.",
+      "exactText": true,
+      "covers": "One college, UC Berkeley. The star points to a note on the page."
+    },
+    {
+      "id": "f78",
+      "question": "q15",
+      "field": "getReady.collegesLookFor.transfer",
+      "fact": "UC San Diego also requires at least one programming class in Java, C, C++ or Python before transfer.",
+      "source": "uc-san-diego-data-science-undergraduate-catalog",
+      "passage": "Prospective transfer students must complete the minimum major preparation course work to be considered for admission into either the data science or business data science major. / Required: / Minimum of one programming course in Java, C, C++, or Python.",
+      "exactText": true,
+      "covers": "One college, UC San Diego. Catalog page with a 2026 copyright, last changed November 4, 2026, according to its server. Transfer students to the Data Science major. It’s on top of linear algebra and three calculus classes."
+    },
+    {
+      "id": "f79",
+      "question": "q15",
+      "field": "getReady.collegesLookFor.transfer",
+      "fact": "UNC Charlotte sets a minimum GPA, and wants a C or higher in the programming class if a student transfers it.",
+      "source": "charlotte-data-science-transfer",
+      "passage": "In addition to meeting general transfer admissions requirements, a minimum GPA of 2.0 is required for admission into the School of Data Science. Additionally, if CSC 151 is transferred, a grade of C or higher in this course is required to progress in the degree.",
+      "exactText": true,
+      "covers": "One college, University of North Carolina at Charlotte. CSC 151 is the North Carolina community colleges’ number for a programming class.",
+      "figureLeftOut": "2.0 GPA"
+    },
+    {
+      "id": "f80",
+      "question": "q16",
+      "field": "getReady.whatToDo.communityCollege",
+      "fact": "At Skyline College, students can finish two calculus classes, linear algebra, statistics or data science, programming and data structures.",
+      "source": "skyline-data-science-degree",
+      "passage": "Calculus I: Early Transcendentals / Calculus II: Early Transcendentals / Linear Algebra / Introduction to Data Science / Introduction to Statistics / Intro to Computer Programming: Select one course from the following / Data Structures: Select one course from the following",
+      "exactText": true,
+      "covers": "One community college, in California. Students pick data science or statistics."
+    },
+    {
+      "id": "f81",
+      "question": "q16",
+      "field": "getReady.whatToDo.communityCollege",
+      "fact": "Bucks County Community College’s data science degree is meant to lead to a bachelor’s in data science.",
+      "source": "bucks-data-science-degree",
+      "passage": "This major prepares students for upper-division course work leading to a bachelor's degree in Data Science.",
+      "exactText": true,
+      "covers": "One community college, in Pennsylvania"
+    },
+    {
+      "id": "f82",
+      "question": "q16",
+      "field": "getReady.whatToDo.communityCollege",
+      "fact": "Montgomery College’s data science degree includes linear algebra and a class on statistics for data science.",
+      "source": "montgomery-college-data-science-degree",
+      "passage": "DATA 201 - Statistical Methods in Data Science 3 semester hours / MATH 264 - Applications in Linear Algebra 4 semester hours",
+      "exactText": true,
+      "covers": "One community college, in Maryland"
+    },
+    {
+      "id": "f83",
+      "question": "q16",
+      "field": "getReady.whatToDo.communityCollege",
+      "fact": "Data science classes at many two-year colleges haven’t kept up with the growing number of four-year data science degrees.",
+      "source": "baumer-horton-data-science-transfer-pathways",
+      "passage": "While the number of four-year colleges offering bachelor's degrees in data science continues to increase, data science instruction at many two-year colleges lags behind.",
+      "exactText": true,
+      "covers": "Public two-year colleges, whole U.S. A paper by two professors, last revised January 2023. It gives no count of two-year data science degrees."
+    },
+    {
+      "id": "f84",
+      "question": "q17",
+      "field": "getReady.pathway.communityCollege",
+      "fact": "In California, a computer science transfer degree guarantees a place at a California State University campus in a similar major.",
+      "source": "pasadena-computer-science-transfer-degree",
+      "passage": "The Associate in Science in Computer Science for Transfer (AS-T) degree provides a clear pathway for transfer students applying to the California State University (CSU) system and ensures transfer students will complete the lower division general education requirements and lower division major requirements for a bachelor’s degree in Computer Science prior to transferring to a CSU to pursue the completion of a baccalaureate degree, with guaranteed admission to a CSU to a similar major with junior standing, and the ability to complete their remaining requirements within 60 semester or 90 quarter units.",
+      "exactText": true,
+      "covers": "California only, as described by Pasadena City College, 2026–2027. It doesn’t say that data science counts as a similar major, or which campus."
+    },
+    {
+      "id": "f85",
+      "question": "q17",
+      "field": "getReady.pathway.communityCollege",
+      "fact": "UNC Charlotte’s data science degree takes graduates of some two-year programs in computer programming, data science and business analytics.",
+      "source": "charlotte-data-science-transfer",
+      "passage": "The School of Data Science has partnered with Central Piedmont Community College (CPCC) and Wake Technical Community College to allow graduates of the following Associate in Applied Science (AAS) Degrees to earn a Bachelor of Science in Data Science at UNC Charlotte: / Computer Programming and Development / Data Science and Programming Support Services / Business Analytics",
+      "exactText": true,
+      "covers": "Two community colleges and one four-year college, in North Carolina, December 2026"
+    },
+    {
+      "id": "f86",
+      "question": "q17",
+      "field": "getReady.pathway.communityCollege",
+      "fact": "Each four-year college decides which classes transfer, so students should talk to their transfer office early.",
+      "source": "bucks-data-science-degree",
+      "passage": "Decisions on the transferability of courses are made by the four-year colleges and differ from school to school. Students enrolled in this major should contact the Transfer Services Office early in their academic program to determine which courses will transfer to the college of their choice.",
+      "exactText": true,
+      "covers": "One community college, in Pennsylvania"
+    },
+    {
+      "id": "f87",
+      "question": "q17",
+      "field": "getReady.pathway.communityCollege",
+      "fact": "Some electives in the degree don’t transfer everywhere, so students should ask before they pick one.",
+      "source": "montgomery-college-data-science-degree",
+      "passage": "Not all program elective options transfer to all institutions. Please consult a data science program advisor or the transfer institution before selecting program elective courses.",
+      "exactText": true,
+      "covers": "One community college, in Maryland"
+    },
+    {
+      "id": "f88",
+      "question": "q17",
+      "field": "getReady.pathway.communityCollege",
+      "fact": "The full set of math classes can take two to four terms, so students should start early.",
+      "source": "uc-data-science-transfer-pathway",
+      "passage": "Full sequences can take two to four terms to complete (depending on whether your institution is on semesters or quarters), so you'll want to start them early.",
+      "exactText": true,
+      "covers": "Students who plan to transfer to the University of California. “Full sequences” means the calculus classes that go together."
+    },
+    {
+      "id": "f89",
+      "question": "q17",
+      "field": "getReady.pathway.communityCollege",
+      "fact": "In California, a website called ASSIST shows which community college classes count at each University of California campus.",
+      "source": "uc-data-science-transfer-pathway",
+      "passage": "Use ASSIST to find the specific classes offered at your community college that will satisfy the expected coursework at a particular UC campus.",
+      "exactText": true,
+      "covers": "California only"
+    },
+    {
+      "id": "f90",
+      "question": "q18",
+      "field": "getReady.pathway.highSchool",
+      "fact": "High school students who want to be data scientists should take classes such as linear algebra, calculus, and probability and statistics.",
+      "source": "bls-data-scientists",
+      "passage": "High school students interested in becoming data scientists should take classes in subjects such as linear algebra, calculus, and probability and statistics.",
+      "exactText": false,
+      "covers": "Data scientists, whole U.S. Page last changed November 30, 2026. It doesn’t say that high schools offer all of these."
+    },
+    {
+      "id": "f91",
+      "question": "q18",
+      "field": "getReady.pathway.highSchool",
+      "fact": "UConn suggests precalculus and calculus in high school, and says to consider AP Statistics.",
+      "source": "connecticut-data-science-preparation",
+      "passage": "Continue through precalculus and calculus in high school. / Consider AP or ECE Statistics. / Be comfortable with quantitative reasoning.",
+      "exactText": true,
+      "covers": "One college, University of Connecticut. ECE looks like UConn’s own name for college classes taken in high school. The page doesn’t explain it here."
+    },
+    {
+      "id": "f92",
+      "question": "q18",
+      "field": "getReady.pathway.highSchool",
+      "fact": "UConn says students don’t need to have coded before.",
+      "source": "connecticut-data-science-preparation",
+      "passage": "No. While you will learn programming skills in your classes in both the BA in Applied Data Analysis and BS in Statistical Data Science, you do not need previous programming experience to excel in these majors.",
+      "exactText": true,
+      "covers": "One college, University of Connecticut, two of its majors"
+    },
+    {
+      "id": "f93",
+      "question": "q18",
+      "field": "getReady.pathway.highSchool",
+      "fact": "Students at high schools with few math classes may be able to take one at a community college or through a state university’s program.",
+      "source": "california-math-competencies-2025",
+      "passage": "Some high schools are limited in their ability to offer a variety of fourth-year mathematics courses. The courses developed by CSU or UC programs, such as the CSU Mathematics Bridge Courses and UC Scout, can provide opportunities for students at under-resourced schools. Students may also consider taking courses at a local community college, although the availability of precalculus, trigonometry, and algebra courses at community colleges is more limited now due to AB 1705 and the guidance for implementing it provided by the California Community Colleges Chancellor’s office.",
+      "exactText": true,
+      "covers": "California only, 2025. It warns that community colleges there now offer fewer of these classes. The page breaks “trigonometry” across two lines."
+    },
+    {
+      "id": "f94",
+      "question": "q18",
+      "field": "getReady.pathway.highSchool",
+      "fact": "The Wharton School runs a free data science competition for high school teams. It’s about sports, and students don’t need experience.",
+      "source": "wharton-data-science-competition-faq",
+      "passage": "Students do not need any data science or sports experience to participate; however, they must have an advisor (see Rules) to help them, if needed, navigate the Online Modules so they can learn data science through sports. It is recommended that participants have completed an Algebra I course prior to the competition. / No, the competition is free for all participants, and there is no registration fee.",
+      "exactText": true,
+      "covers": "High school teams of three to five from the same school, with a teacher as advisor, who has to sign them up. Registration for 2027 closes January 26, 2027."
+    },
+    {
+      "id": "f95",
+      "question": "q19",
+      "field": "careers.beforeFirstJob",
+      "fact": "DataFest is an event where teams of college students work around the clock to find meaning in a large set of data.",
+      "source": "asa-datafest",
+      "passage": "The American Statistical Association (ASA) DataFest is a celebration of data in which teams of undergraduates work around the clock to find and share meaning in a large, rich, and complex data set.",
+      "exactText": true,
+      "covers": "Whole U.S., the American Statistical Association’s own event. Not every college hosts one, so students may have to travel."
+    },
+    {
+      "id": "f96",
+      "question": "q19",
+      "field": "careers.beforeFirstJob",
+      "fact": "At Duke’s DataFest, any college student working on a bachelor’s can take part.",
+      "source": "duke-datafest-2026",
+      "passage": "Unlike research opportunities or internships, which often have barriers to entry, any undergraduate can participate.",
+      "exactText": true,
+      "covers": "One event, at Duke University, 2026. Students came from other colleges too."
+    },
+    {
+      "id": "f97",
+      "question": "q19",
+      "field": "careers.beforeFirstJob",
+      "fact": "Students may get software experience through an internship in college.",
+      "source": "bls-software-developers",
+      "passage": "Students may gain experience in software development by completing an internship, such as at a software company, while in college.",
+      "exactText": false,
+      "covers": "Whole U.S. Page last changed November 30, 2026. It says “may”."
+    },
+    {
+      "id": "f98",
+      "question": "q19",
+      "field": "careers.beforeFirstJob",
+      "fact": "Some employers want data scientists to have experience or classes in their industry.",
+      "source": "bls-data-scientists",
+      "passage": "Some employers require industry-related experience or education.",
+      "exactText": false,
+      "covers": "Data scientists, whole U.S. Page last changed November 30, 2026."
+    },
+    {
+      "id": "f99",
+      "question": "q19",
+      "field": "careers.beforeFirstJob",
+      "fact": "Portland State says students may need an internship or related part-time job before they can find work.",
+      "source": "portland-state-data-science-careers",
+      "passage": "Internships or relevant part-time jobs may be a prerequisite to finding employment.",
+      "exactText": true,
+      "covers": "One college, Portland State University. It says “may”."
+    },
+    {
+      "id": "f100",
+      "question": "q19",
+      "field": "careers.beforeFirstJob",
+      "fact": "Data.gov, a U.S. government site, has government data and tools for doing research and making charts.",
+      "source": "data-gov-home",
+      "passage": "Here you will find data, tools, and resources to conduct research, develop web and mobile applications, design data visualizations, and more.",
+      "exactText": true,
+      "covers": "U.S. government’s own site. The page doesn’t mention students or jobs."
+    },
+    {
+      "id": "f101",
+      "question": "q20",
+      "field": "careers.jobs.line",
+      "fact": "When O*NET asked what a new data scientist needs, a bachelor’s degree was the most common answer, with a master’s close behind.",
+      "source": "onet-data-scientists",
+      "passage": "How much education does a new hire need to perform a job in this occupation? Respondents said: / 48% / responded: / Bachelor’s degree required / 44% / responded: / Master’s degree required",
+      "exactText": true,
+      "covers": "New hires in this job, whole U.S., from O*NET’s survey, 2026",
+      "figureLeftOut": "48% bachelor’s, 44% master’s"
+    },
+    {
+      "id": "f102",
+      "question": "q20",
+      "field": "careers.jobs.line",
+      "fact": "Jobs that want a bachelor’s in data science have titles such as data analyst, business analyst and data scientist.",
+      "source": "portland-state-data-science-careers",
+      "passage": "The jobs listed here either require or prefer a bachelor’s degree in data science. / Capital One–Business Analyst, Data Analyst / City of Portland–Data Analyst / IBM–Data Analyst, DataScientist",
+      "exactText": true,
+      "covers": "A list of examples made by one college, Portland State University, from job boards, LinkedIn and surveys of graduates. It doesn’t show how common each title is, or that they’re all first jobs."
+    },
+    {
+      "id": "f103",
+      "question": "q20",
+      "field": "careers.jobs.line",
+      "fact": "Skyline College names junior data analyst as an entry-level job.",
+      "source": "skyline-data-science-degree",
+      "passage": "This degree will provide students with foundational knowledge and skills required for careers such as data analyst, data scientist, machine learning engineer, business analyst, and marketing analyst and entry-level jobs like junior data analyst.",
+      "exactText": true,
+      "covers": "One community college, in California, about its two-year degree"
+    },
+    {
+      "id": "f104",
+      "question": "q21",
+      "field": "careers.jobs.line",
+      "fact": "Operations research analysts need a lot of math classes, and computer science classes help too.",
+      "source": "bls-operations-research-analysts",
+      "passage": "Because operations research is based on quantitative analysis, students need extensive coursework in mathematics. / Coursework in computer science is important because analysts rely on statistical and database software to assess and model data.",
+      "exactText": false,
+      "covers": "Operations research analysts, whole U.S. Page last changed October 29, 2026. Data science isn’t on its list of degrees, which doesn’t claim to be complete."
+    },
+    {
+      "id": "f105",
+      "question": "q21",
+      "field": "careers.jobs.line",
+      "fact": "Federal operations research jobs need a degree in the field, or a set number of college classes in math, statistics, science and similar subjects, including some calculus.",
+      "source": "opm-operations-research-series-1515",
+      "passage": "Degree: in operations research; or at least 24 semester hours in a combination of operations research, mathematics, probability, statistics, mathematical logic, science, or subject-matter courses requiring substantial competence in college-level mathematics or statistics. At least 3 of the 24 semester hours must have been in calculus.",
+      "exactText": false,
+      "covers": "Federal government jobs in the Operations Research series (1515) only. The page has no date. Data science isn’t named.",
+      "figureLeftOut": "At least 24 semester hours, with at least 3 in calculus"
+    },
+    {
+      "id": "f106",
+      "question": "q22",
+      "field": "careers.jobs.line",
+      "fact": "Software developers need a strong background in programming, and usually get it in school.",
+      "source": "bls-software-developers",
+      "passage": "Although writing code is not their primary responsibility, developers must have a strong background in computer programming. They usually gain this experience in school.",
+      "exactText": false,
+      "covers": "Whole U.S. Page last changed November 30, 2026."
+    },
+    {
+      "id": "f107",
+      "question": "q22",
+      "field": "careers.jobs.line",
+      "fact": "At Minnesota, computer science is the major built for software engineers. Data science is built for data scientists.",
+      "source": "minnesota-data-science-faqs",
+      "passage": "You should choose your program based on which career you are most interested in pursuing—a software engineer or a data scientist.",
+      "exactText": true,
+      "covers": "One college, University of Minnesota Twin Cities. It doesn’t list which extra classes a data science student would need."
+    },
+    {
+      "id": "f108",
+      "question": "q23",
+      "field": "careers.whatAiChanges",
+      "fact": "Software developers can use AI to write, test and explain code.",
+      "source": "bls-ai-case-studies",
+      "passage": "Software developers can use GenAI to develop, test, and document code; improve data quality; and build user stories that articulate how a software feature will provide value.",
+      "exactText": false,
+      "covers": "Software developers, whole U.S. A BLS article from February 2025 about its 2023 to 2033 outlook. It doesn’t mention data scientists or operations research analysts."
+    },
+    {
+      "id": "f109",
+      "question": "q23",
+      "field": "careers.whatAiChanges",
+      "fact": "AI may also mean more software developers are needed, to build and look after AI systems.",
+      "source": "bls-ai-case-studies",
+      "passage": "In addition, AI itself may lead to increased demand for software developers, who may be needed to develop AI-based business solutions and maintain AI systems.",
+      "exactText": false,
+      "covers": "Software developers, whole U.S. A BLS article from February 2025. It says “may”."
+    },
+    {
+      "id": "f110",
+      "question": "q23",
+      "field": "careers.whatAiChanges",
+      "fact": "Companies are expected to keep adding AI to their work, and to need data scientists to help them use it.",
+      "source": "bls-data-scientists",
+      "passage": "Moreover, firms are expected to continue to integrate Super Intelligence or SI (also known as artificial intelligence or AI)-based systems into their workflows. / Data scientists will be needed to help businesses leverage SI and other technologies to enhance their business processes, to make informed decisions, to design and develop new products, and to better market their products.",
+      "exactText": false,
+      "covers": "Data scientists, whole U.S. Page last changed November 30, 2026. The page writes “SI” for AI. Write “AI” in the guide."
+    },
+    {
+      "id": "f111",
+      "question": "q23",
+      "field": "careers.whatAiChanges",
+      "fact": "Better software has made operations research cheaper and useful in more places.",
+      "source": "bls-operations-research-analysts",
+      "passage": "In addition, improvements in analytical software have made operations research more affordable and applicable to a wider range of areas.",
+      "exactText": false,
+      "covers": "Operations research analysts, whole U.S. Page last changed October 29, 2026. The page never mentions AI, so don’t say it does."
+    },
+    {
+      "id": "f112",
+      "question": "q23",
+      "field": "careers.whatAiChanges",
+      "fact": "Demand for software developers is expected to be strong, partly because more AI software is being built.",
+      "source": "bls-software-developers",
+      "passage": "Demand for software developers, software quality assurance analysts, and testers is projected to be strong due to the continued expansion of software development for Super Intelligence or SI (also known as artificial intelligence or AI), Internet of Things (IoT), robotics, and other automation applications.",
+      "exactText": false,
+      "covers": "Whole U.S. Page last changed November 30, 2026. The sentence also covers quality assurance analysts and testers. Write “AI” in the guide."
+    },
+    {
+      "id": "f113",
+      "question": "q23",
+      "field": "careers.whatAiChanges",
+      "fact": "The American Statistical Association says people who work with statistics shouldn’t trust AI blindly.",
+      "source": "asa-ethical-ai-statement",
+      "passage": "Statistical practitioners should not rely blindly on AI and become lax in their statistical practice.",
+      "exactText": true,
+      "covers": "People who do statistical work, October 2024. It’s guidance on what they should do, not a forecast, and it doesn’t name the three jobs."
+    },
+    {
+      "id": "f114",
+      "question": "q23",
+      "field": "careers.whatAiChanges",
+      "fact": "It also says people need to understand how AI gets its answers so they can judge decisions based on them.",
+      "source": "asa-ethical-ai-statement",
+      "passage": "Understanding how AI generates output is important for evaluating decisions based on AI and supporting accountability.",
+      "exactText": true,
+      "covers": "People who do statistical work, October 2024. Guidance, not a forecast."
+    },
+    {
+      "id": "f115",
+      "question": "q23",
+      "field": "careers.whatAiChanges",
+      "fact": "BLS says a job that AI could affect a lot isn’t sure to lose jobs.",
+      "source": "bls-ai",
+      "passage": "Exposure does not imply job loss, productivity gains, automation probability, or wage effects.",
+      "exactText": false,
+      "covers": "All jobs, whole U.S. It explains the AI ratings, which are in the figures files."
+    },
+    {
+      "id": "f116",
+      "question": "q23",
+      "field": "careers.whatAiChanges",
+      "fact": "BLS says AI is changing fast, and it’s very uncertain what that will mean for jobs.",
+      "source": "bls-ai-impacts-factsheet",
+      "passage": "Developments in SI are proceeding rapidly, and the uncertainty about potential impacts remains very high.",
+      "exactText": false,
+      "covers": "All jobs, whole U.S., November 30, 2026. The page writes “SI” for AI. It says changes are concentrated in a few groups, including computer and math jobs."
+    },
+    {
+      "id": "f117",
+      "question": "q23",
+      "field": "careers.whatAiChanges",
+      "fact": "In jobs that AI could affect a lot, young workers’ employment has fallen behind that of young workers in other jobs, mostly because fewer are being hired.",
+      "source": "stanford-canaries-in-the-coal-mine",
+      "passage": "However, employment of young workers (ages 22–25) in AI-exposed occupations now stands 19% below where it would be had it kept pace with that of their less-exposed peers; experienced workers show no comparable gap. / It operates primarily through reduced hiring of young workers rather than increased separations.",
+      "exactText": true,
+      "covers": "Workers at companies that use ADP for payroll, whole U.S., through June 2026. The page names none of the three jobs, and says the results are early and don’t prove AI is the cause.",
+      "figureLeftOut": "19% below"
+    },
+    {
+      "id": "f118",
+      "question": "q24",
+      "field": "getReady.tips",
+      "fact": "CODAP is a free website where students can explore data and make charts.",
+      "source": "codap-home",
+      "passage": "CODAP is a free, web-based app for learning and doing data science, used by students, curriculum developers, and education researchers. / Easily transform data, create graphs, and generate maps through simple drag-and-drop actions.",
+      "exactText": true,
+      "covers": "Anyone with a web browser. The page says it’s designed for grades 5–14. It doesn’t say whether an account is needed. This also covers the step “Make charts from real data with CODAP” in the high school route."
+    },
+    {
+      "id": "f119",
+      "question": "q24",
+      "field": "getReady.tips",
+      "fact": "The Census Bureau has free activities that use its data, and some can be done at home.",
+      "source": "census-statistics-in-schools",
+      "passage": "Statistics in Schools is a free Census Bureau program that uses the data to create resources for K-12 students in a variety of subjects. / Interact with your students with monthly-themed activities and resources that spotlight Census Bureau data and can be used in the classroom or at home.",
+      "exactText": true,
+      "covers": "Whole U.S., grades K–12. It’s written for teachers. The second sentence is about its monthly activities."
+    },
+    {
+      "id": "f120",
+      "question": "q24",
+      "field": "getReady.tips",
+      "fact": "Data.gov is the U.S. government’s site for open data, with a huge number of data sets.",
+      "source": "data-gov-home",
+      "passage": "The Home of the U.S. Government's Open Data / 526,431 datasets available",
+      "exactText": true,
+      "covers": "U.S. government’s own site, January 2, 2027. Many sets may be hard for a beginner, which the page doesn’t say.",
+      "figureLeftOut": "526,431 datasets"
+    },
+    {
+      "id": "f121",
+      "question": "q24",
+      "field": "getReady.tips",
+      "fact": "Anyone can take Harvard’s beginning Python class online for free.",
+      "source": "harvard-cs50-python",
+      "passage": "Even if you are not a student at Harvard, you are welcome to “take” this course for free via this OpenCourseWare by working your way through the course’s ten weeks of material.",
+      "exactText": true,
+      "covers": "One online class. Turning in work for feedback needs an edX account, and the page doesn’t give an age rule, so a student under 18 should check first."
+    },
+    {
+      "id": "f122",
+      "question": "q24",
+      "field": "getReady.tips",
+      "fact": "“What’s Going On in This Graph?” is a free weekly activity where students study a New York Times graph.",
+      "source": "asa-k12-statistics-resources",
+      "passage": "What’s Going On in This Graph? is a free, weekly online feature of the ASA and New York Times Learning Network. New York Times graphs of different types and context act as a springboard for middle- and high-school students in any course (college also welcome) to think critically about graphs.",
+      "exactText": true,
+      "covers": "Whole U.S., middle and high school students. New graphs come out on most Wednesdays from September to April."
+    },
+    {
+      "id": "f123",
+      "question": "q25",
+      "field": "getReady.tips",
+      "fact": "Students at California community colleges in the exchange can take an online class from another community college when theirs doesn’t offer it.",
+      "source": "california-virtual-campus-students",
+      "passage": "Search for online courses offered at other California Community Colleges when you can't find what you need at your own college. / To enroll in a course offered through the CVC, you must currently be enrolled at a California community college that is part of the CVC Exchange.",
+      "exactText": true,
+      "covers": "California community college students only, page last changed June 2024. It doesn’t promise that linear algebra or data science is offered, or that the class is free."
+    },
+    {
+      "id": "f124",
+      "question": "q25",
+      "field": "getReady.tips",
+      "fact": "MIT has a full linear algebra class online.",
+      "source": "mit-opencourseware-linear-algebra",
+      "passage": "Linear Algebra",
+      "exactText": true,
+      "covers": "One class, taught in spring 2010. The passage is the title of the page. f125 shows that it’s free and gives no credit."
+    },
+    {
+      "id": "f125",
+      "question": "q25",
+      "field": "getReady.tips",
+      "fact": "MIT OpenCourseWare is free, and nobody has to enroll. It doesn’t give college credit.",
+      "source": "mit-opencourseware-about",
+      "passage": "No enrollment and always available. Freely browse and use OCW materials at your own pace. / MIT does not offer credit or certification to users of OCW.",
+      "exactText": true,
+      "covers": "All MIT OpenCourseWare classes. The page says nothing about transfer."
+    },
+    {
+      "id": "f126",
+      "question": "q25",
+      "field": "getReady.tips",
+      "fact": "UC Berkeley suggests that new transfer students think about taking its beginning data science class the summer before they start. Only some community colleges have a matching class.",
+      "source": "uc-berkeley-data-science-transfer",
+      "passage": "You may want to consider taking Data 8 during the summer before you start in the fall. Data 8 is available at a limited number of California Community Colleges.",
+      "exactText": true,
+      "covers": "One college, UC Berkeley, for students it has admitted. The page doesn’t say what the summer class costs."
+    },
+    {
+      "id": "f127",
+      "question": "q25",
+      "field": "getReady.tips",
+      "fact": "Portland State requires a math class that none of the five community colleges in its transfer table offer.",
+      "source": "portland-state-data-science-transfer",
+      "passage": "Students are required to complete both MTH 271 and CS 161. / MTH 2711 / Not Offered",
+      "exactText": true,
+      "covers": "One college, Portland State University, and five community colleges near it. In the table, the last “1” in “MTH 2711” is a footnote mark, and “Not Offered” shows for all five. The page doesn’t name the class or say when to take it."
+    },
+    {
+      "id": "f128",
+      "question": "q6",
+      "field": "whatItsLike.overview",
+      "fact": "MIT describes its linear algebra class as being about matrix theory and linear algebra.",
+      "source": "mit-opencourseware-linear-algebra",
+      "passage": "This is a basic subject on matrix theory and linear algebra.",
+      "exactText": true,
+      "covers": "One MIT class, taught in spring 2010. It links linear algebra to matrices. f129 says what a matrix is."
+    },
+    {
+      "id": "f129",
+      "question": "q6",
+      "field": "whatItsLike.overview",
+      "fact": "A matrix is a grid of numbers, set out in rows and columns.",
+      "source": "openstax-college-algebra-matrices",
+      "passage": "To solve a problem like the one described for the soccer teams, we can use a matrix, which is a rectangular array of numbers. A row in a matrix is a set of numbers that are aligned horizontally. A column in a matrix is a set of numbers that are aligned vertically.",
+      "exactText": true,
+      "covers": "A math definition, so it’s true anywhere. “Grid” is our plain word for “rectangular array”. With f128, it supports “math with grids of numbers”."
+    },
+    {
+      "id": "f130",
+      "question": "q5",
+      "field": "whatItsLike.atWork.tags",
+      "fact": "When O*NET asked data scientists how important it is to work with a team, “very important” was the most common answer.",
+      "source": "onet-data-scientists",
+      "passage": "Work With or Contribute to a Work Group or Team — 35% responded “Very important.”",
+      "exactText": true,
+      "covers": "Data scientists, whole U.S. O*NET record updated 2026. It isn’t a majority on its own. O*NET’s details page for the same job shows that 30% said “Extremely important” and 22% said “Important”.",
+      "figureLeftOut": "35%"
+    },
+    {
+      "id": "f131",
+      "question": "q5",
+      "field": "whatItsLike.atWork.tags",
+      "fact": "Minnesota says a typical entry-level data scientist works on a team that builds models from data.",
+      "source": "minnesota-data-science-faqs",
+      "passage": "The typical job entry-level data scientist works as part of a team to build models from data that can be used to understand a phenomenon, and potentially take advantage of this understanding in various ways.",
+      "exactText": true,
+      "covers": "One college’s description of the job, University of Minnesota Twin Cities. The wording “typical job entry-level” is the page’s own."
+    },
+    {
+      "id": "f132",
+      "question": "q12",
+      "field": "getReady.howYouGetIn",
+      "fact": "UC San Diego says space in the data science major is limited, and students who ask to switch into it aren’t sure to get in.",
+      "source": "uc-san-diego-data-science-selective-major",
+      "passage": "Please note that space within the Data Science (DSC-BS-001) and Business Data Science (DSC-BS-002) majors is limited, and admission is not guaranteed.",
+      "exactText": true,
+      "covers": "One college, UC San Diego. The page is for students already there who started as first-years and want to switch in. It covers fall 2026."
+    },
+    {
+      "id": "f133",
+      "question": "q17",
+      "field": "getReady.pathway.communityCollege",
+      "fact": "Transfer students who want data science at UC San Diego have to say so on their University of California application. Those admitted in fall 2025 or later can’t use the yearly summer application to switch into the major afterward.",
+      "source": "uc-san-diego-data-science-undergraduate-catalog",
+      "passage": "All potential transfer students must indicate on the UC application if they wish to major in data science or business data science. Transfer students admitted to UC San Diego in fall 2025 or later will no longer be allowed to apply to selective majors in the summer application cycle after their first year.",
+      "exactText": true,
+      "covers": "One college, UC San Diego. Catalog page with a 2026 copyright, last changed November 4, 2026, according to its server. Transfer students only. f134 is the department’s plainer version."
+    },
+    {
+      "id": "f134",
+      "question": "q17",
+      "field": "getReady.pathway.communityCollege",
+      "fact": "UC San Diego’s data science department says transfer students can no longer apply to the major after they arrive.",
+      "source": "uc-san-diego-data-science-selective-major",
+      "passage": "Note: As of Fall 2025, transfer students are no longer eligible to apply to the Data Science (DSC-BS-001) or Business Data Science Major (DSC-BS-002) majors.",
+      "exactText": true,
+      "covers": "One college, UC San Diego. It’s about switching in after starting there, not about choosing data science on the transfer application. The university’s selective major guidance page agrees: only two other majors take transfer students who switch."
+    },
+    {
+      "id": "f135",
+      "question": "q17",
+      "field": "getReady.pathway.communityCollege",
+      "fact": "UC Berkeley tells transfer students to choose data science on their application. Those who don’t may get a chance to apply to the major later, but it isn’t promised.",
+      "source": "uc-berkeley-data-science-transfer",
+      "passage": "You must choose Data Science on your UC Berkeley application. / Transfer students who do not select the Data Science major on their application may have the opportunity to apply to change majors or add a major through our comprehensive review process.",
+      "exactText": true,
+      "covers": "One college, UC Berkeley, transfer students. Students admitted from fall 2024 on who chose data science go straight into the major."
+    }
+  ],
+  "gaps": [
+    {
+      "question": "q16",
+      "field": "getReady.whatToDo.communityCollege",
+      "required": true,
+      "tried": [
+        "bucks.edu, skylinecollege.edu and montgomerycollege.edu catalogs",
+        "arxiv.org/abs/2210.12528v2 (no count)",
+        "American Association of Community Colleges and ASA two-year college pages",
+        "Florida’s Common Prerequisites Manual (a web app that wouldn’t load)",
+        "calstate.edu (error 403)"
+      ],
+      "needs": "A national count of two-year data science degrees. The guide can still be written: say that some community colleges have one, and don’t say how many."
+    },
+    {
+      "question": "q4",
+      "field": "whatItsLike.inCollege.tags",
+      "required": true,
+      "tried": [
+        "ABET’s 2026–2027 criteria",
+        "catalogs at UC San Diego, Wisconsin, Michigan Tech, Bowie State and UC Davis",
+        "University of Virginia student pages"
+      ],
+      "needs": "How much of the time goes to coding, cleaning data or presenting. Sources show that each is part of the major, not how much."
+    },
+    {
+      "question": "q22",
+      "field": "careers.jobs.line",
+      "required": false,
+      "tried": [
+        "BLS software developers page",
+        "O*NET software developers page",
+        "University of Minnesota data science FAQ"
+      ],
+      "needs": "A source that lists the extra computing classes a data science graduate needs to become a software developer"
+    }
+  ],
+  "flags": [
+    "AI answer: “probablyNot”. The guide’s text on what AI changes has to match it: “Probably not. AI will change some of the work, but these jobs are expected to hold steady or grow.”",
+    "For Richard: I treated data science as having no figures for what graduates earn and do. The New York Fed doesn’t cover it, and the approved list in research/majors/outcome-groups.md marks it as “not published”, but data/figures/outcome-groups.json has no College Scorecard figure to confirm that.",
+    "The text for all three jobs is still waiting for Richard’s sign-off, so the check script says each “isn’t approved yet”. That doesn’t stop the draft.",
+    "BLS now writes “Super Intelligence or SI” for artificial intelligence. Write “AI” in the guide.",
+    "Hard parts the guide should show: calculus, linear algebra and coding classes, colleges that limit the major or make students apply to it later, many data scientist jobs that ask for a master’s, and community colleges whose data science classes lag behind.",
+    "Most facts about classes, getting in and transfer come from one college each. Name the college or say that it varies. Don’t write “most colleges” from them.",
+    "The employers in q21 come from data/figures/jobs.json, so no fact here repeats them.",
+    "Day in the life: use the Tuesday in the 2025 page, which has five clock times (9:30, 11, 2, 3:15 and 7). The 2026 page has only three. Don’t name either student. The page titles in data/sources/ include their names, because the titles have to be copied whole.",
+    "For Richard: these sources aren’t on the official source list: the Intersegmental Committee of the Academic Senates (California), CODAP, the Census Bureau, Data.gov, CS50, the Wharton competition, California Virtual Campus, MIT OpenCourseWare, arXiv, Stanford Digital Economy Lab, and the colleges’ own pages.",
+    "bls.gov refused the download (error 403), so its pages were read with the page-reading tool and marked as not exact text. acm.org, magazine.amstat.org and calstate.edu also refused and weren’t used, so the overview rests on ABET and not on the Association for Computing Machinery. opm.gov refused the download too, and was read the same way.",
+    "CS50 and the Wharton competition have sign-up steps. A teacher has to sign up a Wharton team, and the 2027 deadline is January 26, 2027, so a guide published later shouldn’t give the date.",
+    "The photo has small chart titles that can be read up close, such as “Total sales by region”, and the photo rules say no text. Every photo found with charts or screens had some. suggestions.json names a backup.",
+    "Fix round, January 2, 2027: the old UC San Diego catalog page is replaced by uc-san-diego-data-science-undergraduate-catalog. The guide still points to uc-san-diego-data-science-catalog in three places: the overview, how you get in, and the transfer programming class. Once the drafter changes those, nothing uses the old record, and someone should delete it.",
+    "For the drafter, a step before transfer: choose data science on the transfer application, because some colleges won’t let you switch in later (f133, f134, f135). Colleges differ. UC San Diego doesn’t allow it, and UC Berkeley may. The step after transfer, “Ask if you still have to apply to the major”, comes too late for UC San Diego.",
+    "For the drafter: teamwork now has support for all three jobs (f26, f27, f130, f131), so the slider’s reason and note no longer need to leave out data scientists. The reviewer note that no source explains linear algebra is out of date too (f128, f129).",
+    "For Richard: OpenStax, a free textbook publisher at Rice University, isn’t on the official source list. It backs only the meaning of “matrix”. None of the seven source kinds fits a textbook, so it’s saved as “research”, the closest one."
+  ],
+  "changed": [
+    "f8",
+    "f16",
+    "f28",
+    "f29",
+    "f62",
+    "f78",
+    "f118",
+    "f128",
+    "f129",
+    "f130",
+    "f131",
+    "f132",
+    "f133",
+    "f134",
+    "f135"
+  ]
+}

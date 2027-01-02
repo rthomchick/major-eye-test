@@ -1,0 +1,54 @@
+[
+  {
+    "about": "passages to compare",
+    "note": "The researcher couldn’t see the Bureau of Labor Statistics passages in the page’s own text, because the site refused a plain download. Before signing, compare description c and howToStart b with https://www.bls.gov/ooh/education-training-and-library/postsecondary-teachers.htm. The other passages were seen in the sources’ own text."
+  },
+  {
+    "about": "howToStart",
+    "note": "This line follows the typical starting degree, which comes from data. This job’s figures aren’t in yet. The approved job list says the Bureau of Labor Statistics gives a master’s, and the line is written to follow that. If the figures show a doctorate, it needs a rewrite."
+  },
+  {
+    "about": "howToStart a",
+    "note": "“Some jobs” rests on O*NET’s survey about what a new hire needs: 51% said a master’s, 32% a doctorate and 14% a bachelor’s (f14). That’s what people who answered the survey said, not a count of job ads or of the degrees teachers have. The figures are on https://www.onetonline.org/link/summary/25-1121.00"
+  },
+  {
+    "about": "howToStart a",
+    "note": "“Above a master’s” explains the word doctorate. It’s our plain wording, and no saved passage defines the word. The line doesn’t call a doctorate the highest degree, because that isn’t true for every subject. The art and theater accreditors treat a Master of Fine Arts as the highest degree that teachers of studio art and theater performance need (f15, f16). For art history, theory and teaching methods, the art accreditor says it’s “in general” a doctorate (f18). There was no room to say which subjects."
+  },
+  {
+    "about": "howToStart b",
+    "note": "This is the Bureau of Labor Statistics’ forecast for 2025 to 2035. It covers full-time jobs in every college subject, with and without tenure (f24). It gives no count for art, drama and music. Tenure, which means a professor can’t be fired without just cause, was left out for space."
+  },
+  {
+    "about": "howToStart",
+    "note": "Left out because of the limit of 90 characters, and worth saying in the guides that use this job: teachers of studio art, music performance and composition have normally worked as artists or musicians in what they teach (f19, f20). Some have no degree, if their experience is at least equal to a master’s (f15, f16, f17). These are guidelines for accredited programs, not rules at every college. Art and theater name a Master of Fine Arts, but the music handbook doesn’t and mentions doctorates, so don’t write one degree rule for all three."
+  },
+  {
+    "about": "howToStart",
+    "note": "Left out because it’s a number: a Master of Fine Arts takes at least two years of full-time study in art and design, and normally three in theater (f21). The art figure is on page 156 of https://nasad.arts-accredit.org/wp-content/uploads/sites/3/2026/10/AD-2026-27-Handbook-Final-10-27-2026.pdf"
+  },
+  {
+    "about": "description c",
+    "note": "This covers college teachers of every subject, so the text says “college teaching”. The same sentence says most work full time (f11), which was left out for space. A second source found that 49% of college teachers were part time and 68% had jobs that can’t lead to tenure, in fall 2023 (f25). It also covers every subject, except medical school teachers: https://www.aaup.org/academe/issues/spring-2025/data-snapshot-tenure-and-contingency-us-higher-education-fall-2023"
+  },
+  {
+    "about": "description b",
+    "note": "“Projects or performances” uses “or” because the source lists tasks for art, drama and music teachers together. It doesn’t say who does which. They also grade class work, assignments and papers (f2)."
+  },
+  {
+    "about": "description",
+    "note": "Left out because of the limit of 120 characters: some also do research (f1, f6), and some show students’ work in galleries, lead rehearsals or direct plays (f5). They also lead discussions, give lectures, prepare course materials and keep office hours (f3, f4). At small colleges and community colleges, they may spend most of their time teaching (f8)."
+  },
+  {
+    "about": "description",
+    "note": "Hard parts left out for space: in O*NET’s survey of this job, 48% said their typical week is more than 40 hours (f13). Balancing teaching with research and publishing may be stressful, especially for new teachers trying to move up (f10). Part-time teachers may teach at several colleges (f12)."
+  },
+  {
+    "about": "license",
+    "note": "The content models say a license line should say that rules vary by state. This one doesn’t, because no source found shows that they do. O*NET’s lookup shows no nationwide license (f26). The researcher opened it for every state on January 1, 2027, and each showed none (f27). The passages cover only the nationwide page and California, as an example. To repeat the check, use the state menu at https://www.onetonline.org/link/locallicenses/25-1121.00"
+  },
+  {
+    "about": "license",
+    "note": "No source says in one sentence that this job needs no license, so “usually” rests on that lookup. The Bureau of Labor Statistics says college teachers may need a license when they prepare students for a job that requires one, such as teaching (f28). It doesn’t name art, drama or music, but it could matter for professors who train music or art teachers. It’s on https://www.bls.gov/ooh/education-training-and-library/postsecondary-teachers.htm"
+  }
+]

@@ -1,0 +1,304 @@
+{
+  "id": "art-drama-or-music-professor",
+  "date": "2027-01-01",
+  "facts": [
+    {
+      "id": "f1",
+      "question": "description",
+      "field": "description",
+      "fact": "They teach college courses in drama, music and the arts, such as painting, sculpture, design and crafts. Some also do research.",
+      "source": "onet-art-drama-and-music-teachers",
+      "passage": "Teach courses in drama, music, and the arts including fine and applied art, such as painting and sculpture, or design and crafts. Includes both teachers primarily engaged in teaching and those who do a combination of teaching and research.",
+      "exactText": true,
+      "covers": "Art, drama and music teachers at colleges, whole U.S. O*NET record updated 2026. It counts people who mostly teach and people who do both, so don’t write that all of them do research."
+    },
+    {
+      "id": "f2",
+      "question": "description",
+      "field": "description",
+      "fact": "Tasks include showing artistic techniques, grading students’ work and performances, and getting students ready for performances and exams.",
+      "source": "onet-art-drama-and-music-teachers",
+      "passage": "Explain and demonstrate artistic techniques. / Evaluate and grade students' class work, performances, projects, assignments, and papers. / Prepare students for performances, exams, or assessments.",
+      "exactText": true,
+      "covers": "Art, drama and music teachers at colleges, whole U.S. O*NET record updated 2026. The slashes separate items in the page’s task list. These are its first three, in order of importance."
+    },
+    {
+      "id": "f3",
+      "question": "description",
+      "field": "description",
+      "fact": "Tasks also include leading class discussions, and giving lectures on topics such as acting, the basics of music and art history.",
+      "source": "onet-art-drama-and-music-teachers",
+      "passage": "Initiate, facilitate, and moderate classroom discussions. / Prepare and deliver lectures to undergraduate or graduate students on topics such as acting techniques, fundamentals of music, and art history.",
+      "exactText": true,
+      "covers": "Art, drama and music teachers at colleges, whole U.S. O*NET record updated 2026. The slashes separate items in the page’s task list."
+    },
+    {
+      "id": "f4",
+      "question": "description",
+      "field": "description",
+      "fact": "Tasks also include preparing course materials, and keeping office hours to advise and help students.",
+      "source": "onet-art-drama-and-music-teachers",
+      "passage": "Prepare course materials, such as syllabi, homework assignments, and handouts. / Maintain regularly scheduled office hours to advise and assist students.",
+      "exactText": true,
+      "covers": "Art, drama and music teachers at colleges, whole U.S. O*NET record updated 2026. The slashes separate items in the page’s task list, and other items sit between them."
+    },
+    {
+      "id": "f5",
+      "question": "description",
+      "field": "description",
+      "fact": "Some tasks depend on the subject, such as showing students’ work in galleries, directing rehearsals or directing plays.",
+      "source": "onet-art-drama-and-music-teachers",
+      "passage": "Display students' work in schools, galleries, and exhibitions. / Organize performance groups and direct their rehearsals. / Direct theater productions.",
+      "exactText": true,
+      "covers": "Art, drama and music teachers at colleges, whole U.S. O*NET record updated 2026. The slashes separate items in the page’s task list, and other items sit between them. O*NET marks the first as a core task and the second as supplemental. The third is new and has no rating yet. “Depend on the subject” is our reading: the page lists them for the whole group and doesn’t say who does which."
+    },
+    {
+      "id": "f6",
+      "question": "description",
+      "field": "description",
+      "fact": "Tasks can include doing research and publishing what they find.",
+      "source": "onet-art-drama-and-music-teachers",
+      "passage": "Conduct research in a particular field of knowledge and publish findings in professional journals, books, or electronic media.",
+      "exactText": true,
+      "covers": "Art, drama and music teachers at colleges, whole U.S. O*NET record updated 2026. O*NET marks it as a supplemental task, not a core one. Not everyone in the job does research (f1)."
+    },
+    {
+      "id": "f7",
+      "question": "description",
+      "field": "description",
+      "fact": "College teachers typically plan lessons, teach courses in their subject, grade work and advise students about courses.",
+      "source": "bls-postsecondary-teachers",
+      "passage": "Postsecondary teachers typically do the following: / Plan lessons and assignments / Teach courses in their subject area / Assess students’ progress by grading assignments, papers, exams, and other work / Advise students about which courses to take and how to achieve their goals",
+      "exactText": false,
+      "covers": "College teachers of every subject, whole U.S. Page last changed August 27, 2026. The slashes separate items in the page’s list, and another item comes before “Plan lessons”."
+    },
+    {
+      "id": "f8",
+      "question": "description",
+      "field": "description",
+      "fact": "The work depends on the college. At small colleges and community colleges, they may spend most of their time teaching and working with students.",
+      "source": "bls-postsecondary-teachers",
+      "passage": "In small colleges and universities or in community colleges, they may spend most of their time teaching courses and working with students.",
+      "exactText": false,
+      "covers": "College teachers of every subject, whole U.S. Page last changed August 27, 2026. It says “may”."
+    },
+    {
+      "id": "f9",
+      "question": "description",
+      "field": "description",
+      "fact": "Full-time professors, especially those with tenure, are often expected to spend a lot of time on their own research.",
+      "source": "bls-postsecondary-teachers",
+      "passage": "Full-time professors, particularly those who have tenure (that is, they cannot be fired without just cause), often are expected to devote a great deal of time on original research.",
+      "exactText": false,
+      "covers": "College teachers of every subject, whole U.S. Page last changed August 27, 2026. It says “often”. It doesn’t say how this works for artists or performers."
+    },
+    {
+      "id": "f10",
+      "question": "description",
+      "field": "description",
+      "fact": "The job may be stressful, especially for new teachers trying to move up, who balance teaching with research and publishing.",
+      "source": "bls-postsecondary-teachers",
+      "passage": "However, it may be stressful, especially for beginning teachers seeking advancement, to balance teaching duties with an emphasis on research and publication.",
+      "exactText": false,
+      "covers": "College teachers of every subject, whole U.S. Page last changed August 27, 2026. It says “may be”."
+    },
+    {
+      "id": "f11",
+      "question": "description",
+      "field": "description",
+      "fact": "Most work full time, but part-time work is common.",
+      "source": "bls-postsecondary-teachers",
+      "passage": "Most postsecondary teachers work full time, although part-time work is common.",
+      "exactText": false,
+      "covers": "College teachers of every subject, whole U.S. Page last changed August 27, 2026. It gives no share for art, drama and music. The AAUP fact (f25) finds that nearly half are part time, but it counts a different group."
+    },
+    {
+      "id": "f12",
+      "question": "description",
+      "field": "description",
+      "fact": "Part-time teachers may teach at several colleges.",
+      "source": "bls-postsecondary-teachers",
+      "passage": "Postsecondary teachers who work part time may offer instruction at several colleges or universities.",
+      "exactText": false,
+      "covers": "College teachers of every subject, whole U.S. Page last changed August 27, 2026. Part-time teachers only. It says “may”."
+    },
+    {
+      "id": "f13",
+      "question": "description",
+      "field": "description",
+      "fact": "In O*NET’s survey, nearly half said their typical work week is longer than a standard full-time week.",
+      "source": "onet-art-drama-and-music-teachers",
+      "passage": "Duration of Typical Work Week — 48% responded “More than 40 hours.”",
+      "exactText": true,
+      "covers": "Art, drama and music teachers at colleges who answered O*NET’s survey, whole U.S. O*NET record updated 2026.",
+      "figureLeftOut": "48% work more than 40 hours"
+    },
+    {
+      "id": "f14",
+      "question": "howToStart",
+      "field": "howToStart",
+      "fact": "In O*NET’s survey, about half said a new hire needs a master’s degree, and about a third said a doctorate.",
+      "source": "onet-art-drama-and-music-teachers",
+      "passage": "How much education does a new hire need to perform a job in this occupation? Respondents said: / 51% responded: Master’s degree required / 32% responded: Doctoral degree required / 14% responded: Bachelor’s degree required",
+      "exactText": true,
+      "covers": "People who answered O*NET’s survey about art, drama and music teachers at colleges, whole U.S. O*NET record updated 2026. The slashes separate rows. It’s what they said a new hire needs, not a count of the degrees teachers have.",
+      "figureLeftOut": "51% master’s, 32% doctorate, 14% bachelor’s"
+    },
+    {
+      "id": "f15",
+      "question": "howToStart",
+      "field": "howToStart",
+      "fact": "For teachers of studio art, the group that accredits art programs treats a Master of Fine Arts as the highest degree they need. Some have another degree or none, if their experience is at least equal to it.",
+      "source": "nasad-handbook-2026-27",
+      "passage": "NASAD recognizes the Master of Fine Arts as the appropriate terminal degree for studio faculty. At the same time, the Association recognizes that some highly qualified artist-teachers may hold other academic degrees; others may not hold any academic degrees. In such cases, the institution should base appointments on experience, training, and expertise at least equivalent to those required for the Master of Fine Arts degree in the appropriate field.",
+      "exactText": true,
+      "covers": "Studio art and design teachers. Applies to art and design programs that this group accredits, not to every college. It’s a guideline, in section II.E.1.b(3), page 71 of the 2026–27 handbook. “Terminal degree” is the handbook’s term, and “highest degree they need” is our plain wording."
+    },
+    {
+      "id": "f16",
+      "question": "howToStart",
+      "field": "howToStart",
+      "fact": "For teachers of acting, theater design and playwriting, the group that accredits theater programs also treats a Master of Fine Arts as the highest degree they need. Some have another degree or none, if their experience is at least equal to a master’s.",
+      "source": "nast-handbook-2026-27",
+      "passage": "NAST recognizes the Master of Fine Arts as the appropriate terminal degree for performance, design/technology, and playwriting faculty. At the same time, the Association recognizes that some highly qualified artist-teachers may hold other academic degrees; others may not hold any academic degrees. In such cases, the institution should base appointments on experience, training, and expertise at least equivalent to those required for the master’s degree in the appropriate field.",
+      "exactText": true,
+      "covers": "Teachers of theater performance, design and technology, and playwriting. Applies to theater programs that this group accredits, not to every college. It’s a guideline, in section II.E.1.b(3), page 65 of the 2026–27 handbook."
+    },
+    {
+      "id": "f17",
+      "question": "howToStart",
+      "field": "howToStart",
+      "fact": "In music, doctorates exist for performers and composers who teach. Some teachers have another degree or none, if their experience is at least equal to a master’s.",
+      "source": "nasm-handbook-2025-26",
+      "passage": "NASM recognizes the availability of doctorates for specialists in performance, composition, and some other applied disciplines. At the same time, the Association recognizes that some highly qualified practitioners may hold other academic degrees; others may not hold any academic degrees. In such cases, the institution should base appointments on experience, education, and expertise at least equivalent to those required for the master’s degree in music or another appropriate field.",
+      "exactText": true,
+      "covers": "Teachers of music performance, composition and other applied subjects. Applies to music programs that this group accredits, not to every college. It’s a guideline, in section II.E.1.b(3), page 72 of the 2025–26 handbook, the newest one on the site. Unlike art and theater, it doesn’t name a master’s as the highest degree needed."
+    },
+    {
+      "id": "f18",
+      "question": "howToStart",
+      "field": "howToStart",
+      "fact": "For teaching subjects such as art history or theory, the group that accredits art programs generally treats a doctorate as the highest degree needed.",
+      "source": "nasad-handbook-2026-27",
+      "passage": "Academic degrees are a pertinent indicator of the teacher’s qualifications for instructing in theoretical, historical, and pedagogical subjects. In general, the Doctor of Philosophy and comparable doctorates are the appropriate terminal degrees in these fields; however, creative work, research, and publication are indicators of a teacher’s qualifications, productivity, professional awareness, and contribution to various aspects of art/design and art/design-related fields.",
+      "exactText": true,
+      "covers": "Teachers of theory, history and teaching methods. Applies to art and design programs that this group accredits, not to every college. It says “in general”. Section II.E.1.b(4), page 71 of the 2026–27 handbook. The theater handbook says nearly the same (section II.E.1.b(4), page 65)."
+    },
+    {
+      "id": "f19",
+      "question": "howToStart",
+      "field": "howToStart",
+      "fact": "Teachers of studio art have normally worked as artists or designers in what they teach.",
+      "source": "nasad-handbook-2026-27",
+      "passage": "Teachers of any studio subject normally are or have been deeply involved as practicing artists or designers in the particular disciplines or specializations they are teaching.",
+      "exactText": true,
+      "covers": "Studio art and design teachers. Applies to art and design programs that this group accredits, not to every college. It says “normally”. Section II.E.1.b(2), page 71 of the 2026–27 handbook."
+    },
+    {
+      "id": "f20",
+      "question": "howToStart",
+      "field": "howToStart",
+      "fact": "Teachers of music performance and composition have normally worked as musicians or composers in what they teach.",
+      "source": "nasm-handbook-2025-26",
+      "passage": "Teachers of performance, composition, and other applied subjects normally are, or have been, deeply involved as practicing artists in the specific disciplines or specializations they are teaching.",
+      "exactText": true,
+      "covers": "Teachers of music performance, composition and other applied subjects. Applies to music programs that this group accredits, not to every college. It says “normally”. Section II.E.1.b(2), page 72 of the 2025–26 handbook. The theater handbook says nearly the same (section II.E.1.b(2), page 65)."
+    },
+    {
+      "id": "f21",
+      "question": "howToStart",
+      "field": "howToStart",
+      "fact": "A Master of Fine Arts in art or design takes years of full-time study after a bachelor’s degree.",
+      "source": "nasad-handbook-2026-27",
+      "passage": "A Master of Fine Arts program requires the equivalent of at least two years of full-time graduate study, with a minimum of 60 semester hours or 90 quarter hours.",
+      "exactText": true,
+      "covers": "Applies to art and design programs that this group accredits, not to every college. Section XVII.A.2, page 156 of the 2026–27 handbook. The theater handbook says its version normally requires three years (section XV.A.2). “After a bachelor’s degree” comes from “graduate study”.",
+      "figureLeftOut": "at least two years of full-time study in art and design; normally three years in theater"
+    },
+    {
+      "id": "f22",
+      "question": "howToStart",
+      "field": "howToStart",
+      "fact": "In some fields, including art, hands-on work experience is especially important for college teachers.",
+      "source": "bls-postsecondary-teachers",
+      "passage": "In some fields, such as health specialties, art, law, and education, hands-on work experience is especially important.",
+      "exactText": false,
+      "covers": "College teachers of every subject, whole U.S. Page last changed August 27, 2026. It names art. It doesn’t name drama or music."
+    },
+    {
+      "id": "f23",
+      "question": "howToStart",
+      "field": "howToStart",
+      "fact": "BLS says college teachers typically need a doctorate, but a master’s degree may be enough for some at community colleges.",
+      "source": "bls-postsecondary-teachers",
+      "passage": "Typically, postsecondary teachers must have a Ph.D. or other doctoral degree in their field. However, a master’s degree may be enough for some postsecondary teachers at community colleges.",
+      "exactText": false,
+      "covers": "College teachers of every subject, whole U.S. Page last changed August 27, 2026. It says “typically”, “may” and “some”. It’s about every subject together. For art, drama and music, use f14 to f18, which are about these subjects."
+    },
+    {
+      "id": "f24",
+      "question": "howToStart",
+      "field": "howToStart",
+      "fact": "Full-time jobs are expected to be limited in every subject, both with tenure and without it.",
+      "source": "bls-postsecondary-teachers",
+      "passage": "In all disciplines, there is expected to be a limited number of full-time nontenure and full-time tenure positions.",
+      "exactText": false,
+      "covers": "College teachers of every subject, whole U.S. Page last changed August 27, 2026. This is from the page’s job outlook for 2025 to 2035. It covers every subject, so it includes art, drama and music, but it gives no count for them."
+    },
+    {
+      "id": "f25",
+      "question": "howToStart",
+      "field": "howToStart",
+      "fact": "Most college teachers have jobs that can’t lead to tenure, and nearly half are part time.",
+      "source": "aaup-tenure-and-contingency-fall-2023",
+      "passage": "About 68 percent of faculty members in US colleges and universities held contingent appointments in fall 2023, compared with about 47 percent in fall 1987. Nearly half (49 percent) of faculty members were employed part time in US colleges and universities in fall 2023, compared with about 33 percent in fall 1987.",
+      "exactText": true,
+      "covers": "Teachers of every subject except medical school teachers, at nonprofit colleges that give degrees, whole U.S., fall 2023. Graduate students who teach are counted separately. The page describes contingent jobs as “ineligible for tenure”. It works from federal data.",
+      "figureLeftOut": "68% not eligible for tenure; 49% part time (fall 2023)"
+    },
+    {
+      "id": "f26",
+      "question": "license",
+      "field": "license",
+      "fact": "O*NET’s license lookup finds no nationwide license for this job.",
+      "source": "onet-art-drama-and-music-teacher-licenses",
+      "passage": "No licenses were found nationwide.",
+      "exactText": true,
+      "covers": "Nationwide licenses for art, drama and music teachers at colleges. The page has no date. Single states have their own pages in the same lookup."
+    },
+    {
+      "id": "f27",
+      "question": "license",
+      "field": "license",
+      "fact": "O*NET’s license lookup finds no license for this job in California.",
+      "source": "onet-art-drama-and-music-teacher-licenses-california",
+      "passage": "No licenses were found in California.",
+      "exactText": true,
+      "covers": "California only, as an example. The page has no date. The same lookup, opened for all 50 states, D.C., Puerto Rico, Guam, the Virgin Islands, American Samoa and the Northern Mariana Islands on January 1, 2027, gave the same answer each time."
+    },
+    {
+      "id": "f28",
+      "question": "license",
+      "field": "license",
+      "fact": "College teachers may need a license when they prepare students for a job that requires one, such as teaching.",
+      "source": "bls-postsecondary-teachers",
+      "passage": "Postsecondary teachers who prepare students for an occupation that requires a license, certification, or registration, may need to have—or may benefit from having—the same credential. For example, a postsecondary nursing teacher might need a nursing license or a postsecondary education teacher might need a teaching license.",
+      "exactText": false,
+      "covers": "College teachers of every subject, whole U.S. Page last changed August 27, 2026. It says “may” and “might”. It doesn’t name art, drama or music."
+    }
+  ],
+  "gaps": [],
+  "flags": [
+    "This job has no plan, so “question” holds the field’s name.",
+    "bls.gov refused a plain download (error 403), so its page was read with the page-reading tool, which gives long sentences in short pieces. They’re joined here. None was seen in the page’s own text, so every BLS passage is marked “exactText”: false. A person should compare them with the page.",
+    "The BLS page covers college teachers of every subject. Only the O*NET facts and the three handbooks are about art, drama and music, so don’t write a BLS fact as if it were measured for them alone.",
+    "BLS’s general line says a doctorate is typical (f23), but research/new-jobs.json says the BLS data lists a master’s for this job. O*NET’s survey (f14) and the art and theater handbooks (f15, f16) also point to a master’s. They don’t conflict, because BLS’s line covers every subject. This job’s figures aren’t in yet, so check that “how to start” still reads correctly beside the degree they show.",
+    "Art, drama and music differ. The art and theater handbooks name a Master of Fine Arts for studio and performance teachers. The music handbook doesn’t, and mentions doctorates (f17). Don’t write one degree rule for all of them.",
+    "No source says in one sentence that this job needs no license. O*NET’s lookup shows none nationwide (f26) and none in any state (f27), and BLS gives only the case in f28. The text can say that a license isn’t usually needed. Nothing found shows that the rules vary by state.",
+    "f27 saves one state page as an example. A reviewer can repeat the rest from the state menu on the f26 page.",
+    "Hard parts are f10 to f13, f24 and f25. Few full-time jobs after graduate school matters most to students, so keep it in the description or how to start. No source found counts part-time or tenure jobs for art, drama and music alone.",
+    "The length of a Master of Fine Arts (f21) and the shares in f13, f14 and f25 are numbers the text can’t show.",
+    "The National Association of Schools of Theatre and the American Association of University Professors aren’t on the official source list. The first accredits theater programs and shares an office address with the art and music accreditors, which are listed. It’s marked “official”, as they are. The second speaks for professors, but its figures come from federal data.",
+    "The official list names the art and music accreditors only for what programs cover, and O*NET only for daily tasks. They’re used here for more: faculty degrees, and licenses. CareerOneStop, the list’s source for licenses by state, refused the download (error 403), so O*NET’s lookup is used instead."
+  ]
+}

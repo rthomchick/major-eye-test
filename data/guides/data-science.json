@@ -1,0 +1,690 @@
+{
+  "status": "ready-for-review",
+  "lastChecked": "2027-01-01",
+  "reviewerNotes": [
+    {
+      "about": "Switching into the major after you transfer",
+      "note": "The community college line in “What to do” now says that UC San Diego transfer students can’t switch into the major later (f134). Colleges differ: UC Berkeley says there may be a later chance (f135), and Minnesota and Virginia have students apply after they enroll. So the line says to ask when to choose the major. To make room, I cut “The full series can take several terms” (f88) and “Ask which classes count toward the major.” The steps still say to start calculus early and ask which classes count. The first step after transfer no longer sounds as if there’s always a second chance."
+    },
+    {
+      "about": "The tip “No data science class?”",
+      "note": "The tip now names California Virtual Campus, because a student’s own college has to be part of its exchange (f123). The exchange’s page doesn’t promise a data science class or a free one, so the tip says to look for one. The checker also found that students have to be at least 18 and have taken, or be taking, a class at their own college: https://www.cvc.edu/students/student-eligibility/. That page isn’t in the saved evidence, so the tip leaves it out."
+    },
+    {
+      "about": "Day in the life",
+      "note": "Every stop comes from one University of Virginia student’s Tuesday, April 2025, which the student calls their busiest day. 9:30 am: f50. 11 am: f50. 2 pm: f51. 3:15 pm: f51. 7 pm: f52. All five times are in the source. The first class is a machine learning class. I called it a data science class, because the evidence has nothing that explains machine learning. The group at 7 pm is a data science fraternity."
+    },
+    {
+      "about": "Tagline, overview and “In college” tags",
+      "note": "Several of these facts come from ABET’s rules, which cover only programs it accredits or that want it to (f4, f5, f6, f15, f18, f28). The overview says “accredited programs”. The tagline and tags have no room to say it. The evidence doesn’t show how many programs are accredited."
+    },
+    {
+      "about": "“At work” tags",
+      "note": "Each tag is true for at least one of the jobs, not all of them. Cleaning up data, presenting results, time pressure and mostly sitting: data scientists (f21, f42, f24). Building math models: operations research analysts (f22). Fixing software: software developers (f23)."
+    },
+    {
+      "about": "Time split",
+      "note": "No source shows how much time goes to coding, cleaning data or presenting, so the guide doesn’t say. At UC San Diego, the first two years have 28 units of data science, 16 of math and 8 in a subject to use data in (f8)."
+    },
+    {
+      "about": "How you get in",
+      "note": "The line covers colleges that limit spots (UC San Diego and UC Davis) or have students apply after they enroll (Minnesota and Virginia). Wisconsin is more open: no class has to be finished first (f56), but students need at least a 2.000 GPA in classes they’ve finished there (f57). That was the only open example in the evidence, so the line leaves it out. UC San Diego’s current catalog calls the major “selective” (f62). The proof here is its department page, which says space is limited (f132). That page is for students already there who want to switch in."
+    },
+    {
+      "about": "What colleges look for",
+      "note": "Figures left out. The University of California requires three years of math and recommends a fourth (f70). Minnesota guarantees a place with a 3.2 technical GPA and considers a 2.0 if there’s room. It adds that lately everyone above 2.0 who passed the required classes got in (f59). UNC Charlotte’s minimum GPA for transfer students is 2.0 (f79). In the Minnesota line, “technical grades” means grades in math, statistics and computer science classes (f59). The guide doesn’t explain that."
+    },
+    {
+      "about": "Data scientist line",
+      "note": "The exact shares are 48% for a bachelor’s and 44% for a master’s, from O*NET’s 2026 survey about new hires (f101). The data analyst sentence rests on one college’s list of example jobs (f102)."
+    },
+    {
+      "about": "Operations research analyst line",
+      "note": "The federal rule is at least 24 semester hours in math, statistics, science and similar subjects, with at least 3 in calculus (f105). It covers federal jobs only, and the page has no date. In O*NET’s survey, a master’s was the most common answer for this job: 43%, against 33% for a bachelor’s (f39). The job’s own text covers that."
+    },
+    {
+      "about": "Software developer line",
+      "note": "The evidence has no list of the extra computing classes a data science graduate needs for this job, so the line says to ask. Minnesota’s page says “software engineer”."
+    },
+    {
+      "about": "What AI changes",
+      "note": "The data gives “probablyNot”. The code sentence comes from a February 2025 government article about software developers only (f108). The last sentence is about all jobs, from a government page dated November 30, 2026, which lists computer and math jobs among those most affected (f116). To make room for it, I cut a warning from the American Statistical Association not to trust AI blindly (f113). One study found that hiring of young workers has fallen behind in jobs AI could affect a lot (f117). It names none of these jobs and isn’t proof, so it’s left out."
+    },
+    {
+      "about": "Community colleges",
+      "note": "The evidence has no national count of two-year data science degrees, so the guide doesn’t say how common they are. To make room in the tip “No data science class?”, I cut “Not all community colleges have one.” A paper last revised in January 2023 says data science classes at many two-year colleges lag behind (f83)."
+    },
+    {
+      "about": "Career outlook",
+      "note": "For Richard: the researcher treated data science as having no published figures for what graduates earn and do, and asked you to confirm it."
+    }
+  ],
+  "tagline": {
+    "text": "Combine coding, statistics and math to learn from data, then explain what you found.",
+    "proof": [
+      {
+        "source": "abet-data-science-accreditation",
+        "passage": "ABET accreditation acknowledges the multidisciplinary nature of data science programs, emphasizing the integration of computing, statistics, and mathematics with fundamental data science knowledge."
+      },
+      {
+        "source": "abet-computing-criteria-2026-2027",
+        "passage": "At least 45 semester credit hours (or equivalent) of data science course work that must cover: / Fundamental data science lifecycle topics: / Data acquisition and representativeness / Data management / Data preparation and integration / Data analysis / Model development and deployment / Visualization and communication of the knowledge obtained from the data"
+      },
+      {
+        "source": "bls-data-scientists",
+        "passage": "Data scientists must be able to write code, analyze data, develop or improve algorithms, and use data visualization tools. / Students must learn data-oriented programming languages as well as statistical, database, and other software for presenting analyses."
+      }
+    ]
+  },
+  "whatItsLike": {
+    "overview": {
+      "text": "Data science mixes computing, statistics and math.[a] In accredited programs, which an outside group has checked, you get data, prepare it, study it and explain what it shows.[b] At UC San Diego[c] and Michigan Tech,[d] you take calculus and linear algebra, which is math with grids of numbers.[e][f]",
+      "proof": {
+        "a": {
+          "source": "abet-data-science-accreditation",
+          "passage": "ABET accreditation acknowledges the multidisciplinary nature of data science programs, emphasizing the integration of computing, statistics, and mathematics with fundamental data science knowledge."
+        },
+        "b": {
+          "source": "abet-computing-criteria-2026-2027",
+          "passage": "At least 45 semester credit hours (or equivalent) of data science course work that must cover: / Fundamental data science lifecycle topics: / Data acquisition and representativeness / Data management / Data preparation and integration / Data analysis / Model development and deployment / Visualization and communication of the knowledge obtained from the data"
+        },
+        "c": {
+          "source": "uc-san-diego-data-science-undergraduate-catalog",
+          "passage": "The lower-division curriculum includes calculus and linear algebra courses for sixteen units, data science courses for twenty-eight units, and subject domain courses for eight units. / Mathematics (sixteen units): / MATH 18 or MATH 31AH / MATH 20A / MATH 20B / MATH 20C or MATH 31BH"
+        },
+        "d": {
+          "source": "michigan-tech-data-science-four-year-outline",
+          "passage": "MA1160 Calculus with Technology / DATA1000 Explorations in Data Science / CS1121 Intro to Programming I / CS1122 Intro to Programming II / DATA1200 Data Science with Python / MA2320 Elementary Linear Algebra / MA2710 Intro to Statistical Analysis"
+        },
+        "e": {
+          "source": "mit-opencourseware-linear-algebra",
+          "passage": "This is a basic subject on matrix theory and linear algebra."
+        },
+        "f": {
+          "source": "openstax-college-algebra-matrices",
+          "passage": "To solve a problem like the one described for the soccer teams, we can use a matrix, which is a rectangular array of numbers. A row in a matrix is a set of numbers that are aligned horizontally. A column in a matrix is a set of numbers that are aligned vertically."
+        }
+      }
+    },
+    "firstYearCourses": {
+      "courses": [
+        "Calculus I",
+        "Introduction to programming",
+        "Introduction to statistics",
+        "Introduction to data science"
+      ],
+      "proof": [
+        {
+          "source": "minnesota-data-science-four-year-plan",
+          "passage": "Math 1371 Calculus I (placement or prereq) [4cr] / Math 1372 Calculus II (1371) [4cr] / CSci 1133 Intro to Computing & Programming Concepts [4cr]"
+        },
+        {
+          "source": "michigan-tech-data-science-four-year-outline",
+          "passage": "MA1160 Calculus with Technology / DATA1000 Explorations in Data Science / CS1121 Intro to Programming I / CS1122 Intro to Programming II / DATA1200 Data Science with Python / MA2320 Elementary Linear Algebra / MA2710 Intro to Statistical Analysis"
+        },
+        {
+          "source": "bowie-state-data-science-four-year-plan",
+          "passage": "COSC 111 Fundamentals of / MATH 155 Probability and / COSC 211 Programming for Data / Math 225 Calculus I"
+        },
+        {
+          "source": "montgomery-college-data-science-degree",
+          "passage": "MATH 181 - Calculus I 4 semester hours / MATH 117 - Elements of Statistics 3 semester hours / DATA 101 - Introduction to Data Science 3 semester hours / DATA 110 - Data Visualization and Communication 3 semester hours"
+        }
+      ]
+    },
+    "inCollege": {
+      "tags": [
+        "Writing code",
+        "Applied statistics",
+        "Linear algebra",
+        "Getting data ready",
+        "Data ethics and privacy",
+        "A big project"
+      ],
+      "proof": [
+        {
+          "source": "bls-data-scientists",
+          "passage": "Data scientists must be able to write code, analyze data, develop or improve algorithms, and use data visualization tools. / Students must learn data-oriented programming languages as well as statistical, database, and other software for presenting analyses."
+        },
+        {
+          "source": "abet-computing-criteria-2026-2027",
+          "passage": "Applied Statistical and mathematical topics including inference, modeling, linear algebra, probability, and optimization"
+        },
+        {
+          "source": "abet-computing-criteria-2026-2027",
+          "passage": "Data preparation and integration / Visualization and communication of the knowledge obtained from the data"
+        },
+        {
+          "source": "abet-computing-criteria-2026-2027",
+          "passage": "Concepts that span and are applied to the data science lifecycle: / Data ethics including legitimate use and algorithmic fairness / Governance including privacy, security, and stewardship"
+        },
+        {
+          "source": "abet-computing-criteria-2026-2027",
+          "passage": "A major project that incorporates an application area and requires integration and application of knowledge and skills acquired in earlier course work."
+        }
+      ]
+    },
+    "atWork": {
+      "tags": [
+        "Cleaning up data",
+        "Building math models",
+        "Presenting results",
+        "Fixing software",
+        "Time pressure",
+        "Mostly sitting"
+      ],
+      "proof": [
+        {
+          "source": "onet-data-scientists",
+          "passage": "Clean and manipulate raw data using statistical software. / Analyze, manipulate, or process large sets of data using statistical software. / Create graphs, charts, or other visualizations to convey the results of data analysis using specialized software."
+        },
+        {
+          "source": "onet-operations-research-analysts",
+          "passage": "Formulate mathematical or simulation models of problems, relating constants and variables, restrictions, alternatives, conflicting objectives, and their numerical parameters. / Study and analyze information about alternative courses of action to determine which plan will offer the best outcomes. / Present the results of mathematical modeling and data analysis to management or other end users."
+        },
+        {
+          "source": "onet-data-scientists",
+          "passage": "Deliver oral or written presentations of the results of mathematical modeling and data analysis to management or other end users."
+        },
+        {
+          "source": "onet-software-developers",
+          "passage": "Analyze user needs and software requirements to determine feasibility of design within time and cost constraints. / Modify existing software to correct errors, adapt it to new hardware, or upgrade interfaces and improve performance. / Develop or direct software system testing or validation procedures, programming, or documentation."
+        },
+        {
+          "source": "onet-data-scientists",
+          "passage": "Spend Time Sitting — 76% responded “Continually or almost continually.” / Time Pressure — 52% responded “Once a week or more but not every day.”"
+        }
+      ]
+    },
+    "sliders": [
+      {
+        "pair": "light-math-to-math-heavy",
+        "step": 4,
+        "note": "Classes can include calculus, linear algebra and probability.",
+        "reason": "Accredited programs have to cover statistics, probability and linear algebra (f28), and UC San Diego adds a series of calculus classes (f29). It isn’t a 5, because UConn says its data science majors aren’t pure math programs (f31)."
+      },
+      {
+        "pair": "light-coding-to-coding-heavy",
+        "step": 4,
+        "note": "Students learn coding languages for data, and data scientists write code.",
+        "reason": "BLS says data scientists must write code and students must learn programming languages (f36). Michigan Tech’s first year has several coding classes (f34). It isn’t a 5, because statistics and math take a share of the classes too. Someone could argue for 5."
+      },
+      {
+        "pair": "data-and-things-to-people",
+        "step": 2,
+        "note": "You work mostly with data, then explain the results to other people.",
+        "reason": "The tasks O*NET lists are mainly about data and models (f21, f49), and Social is the lowest interest rating for data scientists (f46). It isn’t a 1, because they have to explain results to people who aren’t technical (f43)."
+      },
+      {
+        "pair": "solo-work-to-team-work",
+        "step": 4,
+        "note": "Working on a team matters in all of these jobs.",
+        "reason": "Operations research analysts typically work on teams (f27), and teamwork is rated extremely important for software developers (f26). For data scientists, “very important” was the most common answer (f130), and Minnesota says a typical entry-level data scientist works on a team (f131). It isn’t a 5, because “very important” was the top answer for data scientists but not a majority. The evidence about group projects in class comes from one Virginia student (f17), so a 3 is possible."
+      },
+      {
+        "pair": "job-after-a-bachelors-to-graduate-school",
+        "step": 3,
+        "note": "A bachelor’s (four-year) degree can be enough. Some jobs require more school.",
+        "reason": "For data scientists, a bachelor’s and a master’s are nearly tied in O*NET’s survey (f101). A master’s leads for operations research analysts (f39), and a bachelor’s leads by far for software developers (f40). That averages out near the middle."
+      }
+    ],
+    "dayInTheLife": {
+      "title": "A busy Tuesday for a data science student",
+      "stops": [
+        {
+          "time": "9:30 am",
+          "activity": "Data science class",
+          "detail": "The first of back-to-back data science classes"
+        },
+        {
+          "time": "11 am",
+          "activity": "Math class",
+          "detail": "A math class made for data science"
+        },
+        {
+          "time": "2 pm",
+          "activity": "Afternoon class",
+          "detail": "Back to class after a quick lunch at home"
+        },
+        {
+          "time": "3:15 pm",
+          "activity": "Free time",
+          "detail": "A walk, more work or a nap"
+        },
+        {
+          "time": "7 pm",
+          "activity": "Student group meeting",
+          "detail": "A chapter meeting of a data science student group"
+        }
+      ]
+    }
+  },
+  "whoItFits": {
+    "interestScores": {
+      "R": {
+        "score": 2,
+        "sentence": "You work with software more than with tools or machines.",
+        "reason": "O*NET rates Realistic low for data scientists and operations research analysts, and in the middle for software developers (f46, f47, f48). A 1 is possible if data scientist counts most."
+      },
+      "I": {
+        "score": 5,
+        "sentence": "You look for patterns in data and test whether your predictions are right.",
+        "reason": "Investigative is the highest rating for all of these jobs (f46, f47, f48), and testing models is a listed task (f49)."
+      },
+      "A": {
+        "score": 2,
+        "sentence": "You make charts to show results, but artistic work is a small part.",
+        "reason": "O*NET rates Artistic low for all of these jobs (f46, f47, f48). It’s a 2 and not a 1 because making charts is a listed task (f21)."
+      },
+      "S": {
+        "score": 1,
+        "sentence": "You explain results to people, but helping or teaching isn’t the focus.",
+        "reason": "Social is at or near the bottom for all of these jobs (f46, f47, f48). Explaining results to other people (f43) could support a 2."
+      },
+      "E": {
+        "score": 2,
+        "sentence": "Some jobs involve persuading managers to act on what you found.",
+        "reason": "Operations research analysts need to persuade managers (f44), and Enterprising is their third-highest rating (f47). It’s low for the other jobs (f46, f48)."
+      },
+      "C": {
+        "score": 4,
+        "sentence": "You clean up data, keep it organized and check that models are accurate.",
+        "reason": "Conventional is the second-highest rating for all of these jobs (f46, f47, f48), and cleaning data is a listed task (f21). It’s a step below Investigative because the ratings are lower too."
+      }
+    },
+    "loveIt": [
+      "You like finding patterns and testing whether they hold up.",
+      "You like solving problems with math and code.",
+      "You enjoy cleaning up messy information until it makes sense.",
+      "You like turning numbers into charts other people can understand."
+    ],
+    "thinkTwice": [
+      "You don’t want to take advanced math, such as calculus and linear algebra.",
+      "You don’t want to write code in class and at work.",
+      "You don’t want to sit for almost all of the workday.",
+      "You don’t want to get a master’s (graduate) degree. Some data scientist jobs require one."
+    ]
+  },
+  "careers": {
+    "jobs": [
+      {
+        "job": "data-scientist",
+        "line": {
+          "text": "New hires most often need a bachelor’s, with a master’s close behind.[a] Some data analyst jobs want this major too.[b]",
+          "proof": {
+            "a": {
+              "source": "onet-data-scientists",
+              "passage": "How much education does a new hire need to perform a job in this occupation? Respondents said: / 48% / responded: / Bachelor’s degree required / 44% / responded: / Master’s degree required"
+            },
+            "b": {
+              "source": "portland-state-data-science-careers",
+              "passage": "The jobs listed here either require or prefer a bachelor’s degree in data science. / Capital One–Business Analyst, Data Analyst / City of Portland–Data Analyst / IBM–Data Analyst, DataScientist"
+            }
+          }
+        }
+      },
+      {
+        "job": "operations-research-analyst",
+        "line": {
+          "text": "For federal jobs, enough math and statistics classes, including calculus, can replace an operations research degree.[a]",
+          "proof": {
+            "a": {
+              "source": "opm-operations-research-series-1515",
+              "passage": "Degree: in operations research; or at least 24 semester hours in a combination of operations research, mathematics, probability, statistics, mathematical logic, science, or subject-matter courses requiring substantial competence in college-level mathematics or statistics. At least 3 of the 24 semester hours must have been in calculus."
+            }
+          }
+        }
+      },
+      {
+        "job": "software-developer",
+        "line": {
+          "text": "The University of Minnesota points students who want this job to computer science.[a] Ask about extra coding classes.",
+          "proof": {
+            "a": {
+              "source": "minnesota-data-science-faqs",
+              "passage": "The main goal of the computer science B.S. degree is to provide the theoretical and practical background for someone to become a software engineer. / You should choose your program based on which career you are most interested in pursuing—a software engineer or a data scientist."
+            }
+          }
+        }
+      }
+    ],
+    "whatAiChanges": {
+      "writtenFor": "probablyNot",
+      "text": "Software developers can use AI to write and test code.[a] Data scientists still have to explain their results to people.[b] AI’s effect on jobs is very uncertain.[c]",
+      "proof": {
+        "a": {
+          "source": "bls-ai-case-studies",
+          "passage": "Software developers can use GenAI to develop, test, and document code; improve data quality; and build user stories that articulate how a software feature will provide value."
+        },
+        "b": {
+          "source": "bls-data-scientists",
+          "passage": "Data scientists must be able to convey the results of their analysis to technical and nontechnical audiences to make business recommendations."
+        },
+        "c": {
+          "source": "bls-ai-impacts-factsheet",
+          "passage": "Developments in SI are proceeding rapidly, and the uncertainty about potential impacts remains very high."
+        }
+      }
+    },
+    "beforeFirstJob": [
+      {
+        "when": "Now",
+        "title": "Practice with real data",
+        "text": "Look through free U.S. government data on Data.gov,[a] or make charts with CODAP, a free website.[b]",
+        "proof": {
+          "a": {
+            "source": "data-gov-home",
+            "passage": "Here you will find data, tools, and resources to conduct research, develop web and mobile applications, design data visualizations, and more."
+          },
+          "b": {
+            "source": "codap-home",
+            "passage": "CODAP is a free, web-based app for learning and doing data science, used by students, curriculum developers, and education researchers. / Easily transform data, create graphs, and generate maps through simple drag-and-drop actions."
+          }
+        }
+      },
+      {
+        "when": "During college",
+        "title": "Join a data event",
+        "text": "At DataFest, teams of college students work around the clock on a large set of data.[a] Ask if a college near you hosts it.",
+        "proof": {
+          "a": {
+            "source": "asa-datafest",
+            "passage": "The American Statistical Association (ASA) DataFest is a celebration of data in which teams of undergraduates work around the clock to find and share meaning in a large, rich, and complex data set."
+          }
+        }
+      },
+      {
+        "when": "Before you graduate",
+        "title": "Look for an internship or related job",
+        "text": "Portland State says you may need an internship or related part-time job to find work.[a] Ask about paid ones.",
+        "proof": {
+          "a": {
+            "source": "portland-state-data-science-careers",
+            "passage": "Internships or relevant part-time jobs may be a prerequisite to finding employment."
+          }
+        }
+      }
+    ]
+  },
+  "getReady": {
+    "howYouGetIn": {
+      "text": "Some colleges limit spots[a][b] or make you apply to the major after you enroll.[c][d]",
+      "proof": {
+        "a": {
+          "source": "uc-san-diego-data-science-selective-major",
+          "passage": "Please note that space within the Data Science (DSC-BS-001) and Business Data Science (DSC-BS-002) majors is limited, and admission is not guaranteed."
+        },
+        "b": {
+          "source": "uc-davis-data-science-catalog",
+          "passage": "The Data Science program admissions process is capped."
+        },
+        "c": {
+          "source": "minnesota-data-science-admissions",
+          "passage": "Students officially enter the data science major once they have successfully applied for upper division status, which is usually near the end of their sophomore year."
+        },
+        "d": {
+          "source": "virginia-data-science-admissions",
+          "passage": "The BSDS is a three-year program; students apply to the major as an internal transfer in the spring of their first year."
+        }
+      }
+    },
+    "whereToCheck": "Check the college’s catalog page for data science, and ask which department runs it.",
+    "whatToDo": {
+      "highSchool": {
+        "text": "Take math every year, through precalculus if you can.[a][b] Add statistics or coding if your high school offers it.",
+        "proof": {
+          "a": {
+            "source": "california-math-competencies-2025",
+            "passage": "Recommended fourth year course in quantitative reasoning for students interested in statistics and data sciences: precalculus. Students in these majors will be expected to complete single variable and multivariable calculus for their college majors."
+          },
+          "b": {
+            "source": "connecticut-data-science-preparation",
+            "passage": "Continue through precalculus and calculus in high school. / Consider AP or ECE Statistics. / Be comfortable with quantitative reasoning."
+          }
+        }
+      },
+      "communityCollege": {
+        "text": "Start calculus early. Ask when to choose the major. UC San Diego transfer students can’t switch into it later.[a]",
+        "proof": {
+          "a": {
+            "source": "uc-san-diego-data-science-selective-major",
+            "passage": "Note: As of Fall 2025, transfer students are no longer eligible to apply to the Data Science (DSC-BS-001) or Business Data Science Major (DSC-BS-002) majors."
+          }
+        }
+      }
+    },
+    "collegesLookFor": {
+      "everyone": [
+        {
+          "title": "Grades and hard classes",
+          "text": "Colleges in a national survey put these first for first-year students.",
+          "proof": [
+            {
+              "source": "nacac-admission-factors",
+              "passage": "For the Fall 2023 admission cycle, NACAC member four-year colleges reported that the most important factors in admission decisions were grades in high school courses and strength of the high school curriculum."
+            }
+          ]
+        },
+        {
+          "title": "College prep math",
+          "text": "The University of California requires several years of it.",
+          "proof": [
+            {
+              "source": "uc-first-year-subject-requirements",
+              "passage": "Three years of college-preparatory mathematics that include the topics covered in elementary and advanced algebra and two- and three-dimensional geometry; a fourth year of math is strongly recommended."
+            }
+          ]
+        },
+        {
+          "title": "Early college grades",
+          "text": "For the major, the University of Minnesota looks at technical grades.",
+          "proof": [
+            {
+              "source": "minnesota-data-science-admissions",
+              "passage": "Students with a 3.2 or above technical GPA will have guaranteed admission to the major / Students with a 2.0 or above technical GPA will be considered for admission to the major on a space-available basis"
+            }
+          ]
+        },
+        {
+          "title": "What you do outside class",
+          "text": "UC Berkeley weighs this when enrolled students apply to the major.",
+          "proof": [
+            {
+              "source": "uc-berkeley-data-science-declaring",
+              "passage": "The comprehensive review process for applying to the Data Science major evaluates both academic and non-academic achievements, as well as a student’s potential contributions to the program."
+            }
+          ]
+        }
+      ],
+      "transfer": [
+        {
+          "title": "Calculus, linear algebra",
+          "text": "UC Berkeley requires both before you transfer.",
+          "proof": [
+            {
+              "source": "uc-berkeley-data-science-transfer",
+              "passage": "To be admitted, Data Science transfer students must have completed Calc I/Math 1A or 51, Calc II/Math 1B or 52, and Linear Algebra/Math 54 or Math 56 prior to transfer*."
+            }
+          ]
+        },
+        {
+          "title": "Programming",
+          "text": "UC San Diego asks for a class in Java, C, C++ or Python.",
+          "proof": [
+            {
+              "source": "uc-san-diego-data-science-undergraduate-catalog",
+              "passage": "Prospective transfer students must complete the minimum major preparation course work to be considered for admission into either the data science or business data science major. / Required: / Minimum of one programming course in Java, C, C++, or Python."
+            }
+          ]
+        },
+        {
+          "title": "Data or statistics class",
+          "text": "It’s on the University of California’s list of transfer classes.",
+          "proof": [
+            {
+              "source": "uc-data-science-transfer-pathway",
+              "passage": "Introductory data science/statistics / Single variable calculus (full sequence) / Multivariable calculus (one semester course) / Linear algebra (one course) / Computer programming (two courses)"
+            }
+          ]
+        },
+        {
+          "title": "College grades",
+          "text": "UNC Charlotte sets a minimum GPA. At UC campuses, it can vary.",
+          "proof": [
+            {
+              "source": "charlotte-data-science-transfer",
+              "passage": "In addition to meeting general transfer admissions requirements, a minimum GPA of 2.0 is required for admission into the School of Data Science. Additionally, if CSC 151 is transferred, a grade of C or higher in this course is required to progress in the degree."
+            },
+            {
+              "source": "uc-data-science-transfer-pathway",
+              "passage": "As a result, the minimum GPA and grade requirements for particular courses may vary from campus to campus."
+            }
+          ]
+        }
+      ]
+    },
+    "pathway": {
+      "highSchool": {
+        "grades9And10": {
+          "title": "Build your math base",
+          "items": [
+            "Take algebra and geometry.",
+            "Make charts from real data with CODAP, for free."
+          ]
+        },
+        "grade11": {
+          "title": "Keep going in math",
+          "items": [
+            "Take precalculus, or the next math class offered.",
+            "Take statistics or computing if it’s offered."
+          ]
+        },
+        "grade12": {
+          "title": "Take more math and compare colleges",
+          "items": [
+            "Take calculus or statistics if it’s offered.",
+            "Ask if each college limits spots in the major.",
+            "Ask when you’d apply to the major itself."
+          ]
+        },
+        "firstYearOfCollege": {
+          "title": "Start the core classes",
+          "items": ["Ask which classes you need to enter the major."]
+        }
+      },
+      "communityCollege": {
+        "atCommunityCollege": {
+          "title": "Start math and coding",
+          "items": [
+            "Ask if your college has a data science degree.",
+            "Start the calculus series as early as you can.",
+            "Take programming, and statistics if it’s offered."
+          ]
+        },
+        "beforeTransfer": {
+          "title": "Check credits and choose your major",
+          "items": [
+            "Ask which classes count and what grades you need.",
+            "Take linear algebra if your college offers it.",
+            "Choose the major when you apply, if you can."
+          ]
+        },
+        "afterTransfer": {
+          "title": "Move into the major",
+          "items": [
+            "Ask if you can apply to the major, if you haven’t.",
+            "Finish any math you couldn’t take before.",
+            "Ask about internships and project classes."
+          ]
+        }
+      }
+    },
+    "tips": [
+      {
+        "question": "No statistics or data class?",
+        "answer": "Try “What’s Going On in This Graph?” It’s a free weekly activity that uses New York Times graphs.",
+        "for": "high-school",
+        "proof": [
+          {
+            "source": "asa-k12-statistics-resources",
+            "passage": "What’s Going On in This Graph? is a free, weekly online feature of the ASA and New York Times Learning Network. New York Times graphs of different types and context act as a springboard for middle- and high-school students in any course (college also welcome) to think critically about graphs."
+          }
+        ]
+      },
+      {
+        "question": "No precalculus class?",
+        "answer": "Ask about a free community college class. These are limited in California, but state university programs may help.",
+        "for": "high-school",
+        "proof": [
+          {
+            "source": "california-math-competencies-2025",
+            "passage": "Some high schools are limited in their ability to offer a variety of fourth-year mathematics courses. The courses developed by CSU or UC programs, such as the CSU Mathematics Bridge Courses and UC Scout, can provide opportunities for students at under-resourced schools. Students may also consider taking courses at a local community college, although the availability of precalculus, trigonometry, and algebra courses at community colleges is more limited now due to AB 1705 and the guidance for implementing it provided by the California Community Colleges Chancellor’s office."
+          }
+        ]
+      },
+      {
+        "question": "No coding class?",
+        "answer": "Harvard’s free online class teaches Python, a coding language. Check the age rules before you make an account.",
+        "for": "both",
+        "proof": [
+          {
+            "source": "harvard-cs50-python",
+            "passage": "Even if you are not a student at Harvard, you are welcome to “take” this course for free via this OpenCourseWare by working your way through the course’s ten weeks of material."
+          }
+        ]
+      },
+      {
+        "question": "No linear algebra class?",
+        "answer": "Study with MIT’s free online class. It gives no credit, so ask your next college when to take one that counts.",
+        "for": "community-college",
+        "proof": [
+          {
+            "source": "mit-opencourseware-linear-algebra",
+            "passage": "Linear Algebra"
+          },
+          {
+            "source": "mit-opencourseware-about",
+            "passage": "No enrollment and always available. Freely browse and use OCW materials at your own pace. / MIT does not offer credit or certification to users of OCW."
+          }
+        ]
+      },
+      {
+        "question": "No data science class?",
+        "answer": "Ask your next college what to take. If your college is in California Virtual Campus, look for one online at another.",
+        "for": "community-college",
+        "proof": [
+          {
+            "source": "california-virtual-campus-students",
+            "passage": "Search for online courses offered at other California Community Colleges when you can't find what you need at your own college. / To enroll in a course offered through the CVC, you must currently be enrolled at a California community college that is part of the CVC Exchange."
+          }
+        ]
+      }
+    ]
+  },
+  "relatedMajors": [
+    {
+      "major": "statistics",
+      "reason": "Also makes predictions from data, with more on surveys and experiments."
+    },
+    {
+      "major": "computer-science",
+      "reason": "Also writes code, with more on how software and computers work."
+    },
+    {
+      "major": "business-analytics",
+      "reason": "Also finds patterns in data, to help companies decide what to do."
+    },
+    {
+      "major": "operations-research",
+      "reason": "Also builds models, to plan things like airline routes and deliveries."
+    },
+    {
+      "major": "artificial-intelligence",
+      "reason": "Also uses code and data, to write programs that learn from examples."
+    },
+    {
+      "major": "computational-biology-and-bioinformatics",
+      "reason": "Also uses code to find patterns, in DNA and disease."
+    }
+  ]
+}

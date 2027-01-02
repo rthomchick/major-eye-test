@@ -1,0 +1,50 @@
+[
+  {
+    "about": "passages to compare",
+    "note": "Neither the researcher nor the checker could see the Bureau of Labor Statistics passages in the page’s own text, because the site refused a plain download. Both read them through a page-reading tool, which gave some long sentences in pieces. The wording matched both times. Before signing, compare description c and d, and howToStart a and b, with https://www.bls.gov/ooh/media-and-communication/editors.htm. Description a and b, and both license passages, were seen in the pages’ own text."
+  },
+  {
+    "about": "description a, b and c",
+    "note": "Both sources list tasks for the whole job, and the Bureau of Labor Statistics says editors “typically” do them (fact f3), so one editor may not do all of them. Copy editors, for example, check text for mistakes, readability and style (fact f5). “Fixes” covers correcting spelling, punctuation and grammar (facts f3 and f7)."
+  },
+  {
+    "about": "description",
+    "note": "Work left out because of the limit of 120 characters: helping writers with their ideas and stories, developing story ideas, making room for text and pictures, and approving final versions (facts f3, f4 and f9). Also left out: what they work on, such as books, newspapers, magazines and websites (fact f2), and that most work in an office, either at their employer’s or from somewhere else (fact f15). A guide’s line about this job could say which kind of editing fits that major."
+  },
+  {
+    "about": "description d",
+    "note": "“Often” goes with the deadlines and “can be” goes with the stress, as in the source (fact f10). In O*NET’s survey, 57% of the people who answered said that they face time pressure every day (fact f14). It’s on https://www.onetonline.org/link/summary/27-3041.00"
+  },
+  {
+    "about": "description",
+    "note": "Hard parts left out for space: editors often work many hours, especially just before a deadline (fact f11), and many handle several projects at once, which may lead to stress or fatigue (fact f12). Self-employed editors also have to keep finding work (fact f13). They’re 9% of editors, so the text doesn’t mention them."
+  },
+  {
+    "about": "howToStart",
+    "note": "The page shows the starting degree just before this line, so the line adds only what comes with it. This job’s figures aren’t in yet. The Bureau of Labor Statistics says that editors typically need a bachelor’s degree in English or a related field, such as communications or journalism (fact f16). If the figures show a different degree, this line needs another look."
+  },
+  {
+    "about": "howToStart b",
+    "note": "The source names three starting jobs: editorial assistant, writer or reporter (fact f19). Only “writer” fit in 90 characters, and “like” shows that it’s an example. The source doesn’t give a share for each one. A guide’s line about this job could name the one that fits its major."
+  },
+  {
+    "about": "howToStart",
+    "note": "Left out for space: people with other backgrounds may also find jobs as editors if they can show strong writing skills (fact f18). The source doesn’t say whether that means another major or no degree. Also left out: high school and college newspapers are one way to get experience (fact f20), which a guide could use, and editors who cover one subject may need work experience in it (fact f21)."
+  },
+  {
+    "about": "howToStart",
+    "note": "Exact figures left out (fact f22): when O*NET asked what a new hire needs, 69% said a bachelor’s degree, 16% some college but no degree, and 12% an associate degree or another two-year degree. They’re on https://www.onetonline.org/link/summary/27-3041.00"
+  },
+  {
+    "about": "license",
+    "note": "No source says in one sentence that this job needs no license, so “usually” rests on O*NET’s license lookup. It shows no nationwide license (fact f23). The researcher opened it for every state and D.C. on January 1, 2027, and each showed none: 51 of 51 (fact f24). The passages cover only the nationwide page and California, as an example. To repeat the check, use the state menu at https://www.onetonline.org/link/locallicenses/27-3041.00"
+  },
+  {
+    "about": "license",
+    "note": "The content models say a license line should say that rules vary by state. This one doesn’t, because the lookup shows no state with a license for this job."
+  },
+  {
+    "about": "guides that use this job",
+    "note": "The researcher read on the Bureau of Labor Statistics page that it expects fewer editing jobs at print newspapers and magazines. It isn’t a saved fact yet, so it’s not in this text. The growth figure will show the overall change. A guide that wants to explain it, such as Journalism, should have it researched first: https://www.bls.gov/ooh/media-and-communication/editors.htm"
+  }
+]

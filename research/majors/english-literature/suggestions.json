@@ -1,0 +1,65 @@
+{
+  "photo": {
+    "page": "https://unsplash.com/photos/people-reading-and-writing-at-table-omeaHbEFlN4",
+    "id": "omeaHbEFlN4",
+    "photographer": "Alexis Brown",
+    "profile": "https://unsplash.com/@alexisrbrown",
+    "cropCenter": {
+      "x": 55,
+      "y": 50
+    },
+    "why": "It shows people reading, taking notes and marking up a book at the same table, which is most of what the major is. It’s landscape, already 3:2, and under the free Unsplash License. Faces are partly cropped and looking down, there’s no logo, and the book pages are too small to read."
+  },
+  "quotes": [
+    {
+      "words": "We die. That may be the meaning of life. But we do language. That may be the measure of our lives.",
+      "name": "Toni Morrison",
+      "whoTheyAre": "Winner of the Nobel Prize in Literature",
+      "said": "1993",
+      "setup": "From a 1993 Nobel lecture on why language matters",
+      "link": "https://www.nobelprize.org/prizes/literature/1993/morrison/lecture/",
+      "passage": "We die. That may be the meaning of life. But we do language. That may be the measure of our lives.",
+      "why": "It gives a reason to care about words, and words are what the major studies. The lecture is about what language can do and how it can be misused. It starts with death, so Richard may want a lighter one."
+    },
+    {
+      "words": "But in the end, stories are about one person saying to another: This is the way it feels to me.",
+      "name": "Kazuo Ishiguro",
+      "whoTheyAre": "Winner of the Nobel Prize in Literature",
+      "said": "2017",
+      "setup": "From a 2017 Nobel lecture, on what stories are for",
+      "link": "https://www.nobelprize.org/prizes/literature/2017/ishiguro/lecture/",
+      "passage": "But in the end, stories are about one person saying to another: This is the way it feels to me.",
+      "why": "It’s plain, and it says why people read stories at all. The next lines ask the reader, “Can you understand what I’m saying? Does it also feel this way to you?”, so the meaning holds."
+    },
+    {
+      "words": "Like writing, reading is a protest against the insufficiencies of life.",
+      "name": "Mario Vargas Llosa",
+      "whoTheyAre": "Winner of the Nobel Prize in Literature",
+      "said": "2010",
+      "setup": "From a 2010 Nobel lecture on reading and fiction",
+      "link": "https://www.nobelprize.org/prizes/literature/2010/vargas_llosa/lecture/",
+      "passage": "Like writing, reading is a protest against the insufficiencies of life.",
+      "why": "It’s about reading itself. The lines around it say that fiction shows us life could be better. “Insufficiencies” is a hard word for some students. The English is Edith Grossman’s translation."
+    }
+  ],
+  "videos": [
+    {
+      "link": "https://www.youtube.com/watch?v=6ZQe19ixVxk",
+      "title": "What is the English Major?",
+      "madeBy": "ND College of Arts and Letters",
+      "why": "Under three minutes, from the University of Notre Dame, December 2019. Its description covers small classes that read, analyze and discuss literature. English captions are listed. Not watched."
+    },
+    {
+      "link": "https://www.youtube.com/watch?v=h4ssZqUdYSg",
+      "title": "SHSU English Department",
+      "madeBy": "SHSU College of Humanities and Social Sciences",
+      "why": "About three minutes, from Sam Houston State University, May 2026. Its description covers courses and careers, at a public college. English captions are listed. Not watched."
+    },
+    {
+      "link": "https://www.youtube.com/watch?v=7LMl0AmRN1Q",
+      "title": "What is an English major? | How to college",
+      "madeBy": "Denison University",
+      "why": "Just over a minute, April 2025. It answers the basic question quickly. Only automatic captions are listed, so the captions need checking. Not watched."
+    }
+  ]
+}

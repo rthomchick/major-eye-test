@@ -1,0 +1,61 @@
+{
+  "blsCode": "27-2022",
+  "name": "Coach or scout",
+  "description": {
+    "text": "Coaches run practices and call plays.[a] Scouts look for new players.[b] Part-time work is common.[c] Hours may include weekends.[d]",
+    "proof": {
+      "a": {
+        "source": "bls-coaches-and-scouts",
+        "passage": "Coaches typically do the following: / Plan, organize, and conduct practice sessions / Analyze the strengths and weaknesses of individual athletes and opposing teams / Plan strategies and choose team members for each competition / Direct, encourage, and motivate athletes to prepare them for competitions / Call plays and make decisions about strategy and athlete substitutions during competitions"
+      },
+      "b": {
+        "source": "bls-coaches-and-scouts",
+        "passage": "Scouts look for new players, evaluating their skills and likelihood for success at the amateur, college, or professional level."
+      },
+      "c": {
+        "source": "bls-coaches-and-scouts",
+        "passage": "Part-time work is common for coaches and scouts."
+      },
+      "d": {
+        "source": "bls-coaches-and-scouts",
+        "passage": "Their work schedules vary and may involve irregular hours, including evenings, weekends, and holidays."
+      }
+    }
+  },
+  "howToStart": {
+    "text": "Some jobs may need no degree.[a] College and pro coaches usually must have played the sport.[b]",
+    "proof": {
+      "a": {
+        "source": "bls-coaches-and-scouts",
+        "passage": "Coaches and scouts typically need a bachelor’s degree. However, educational requirements for coaches and scouts may vary from no formal educational credential to a bachelor’s or higher degree."
+      },
+      "b": {
+        "source": "bls-coaches-and-scouts",
+        "passage": "College and professional coaching jobs typically require experience playing the sport at some level."
+      }
+    }
+  },
+  "license": {
+    "text": "Public high school coaches may need certification or classes.[a] Rules vary by state.[b][c][d]",
+    "proof": {
+      "a": {
+        "source": "bls-coaches-and-scouts",
+        "passage": "Public high school coaches may need to be certified or complete mandatory education courses."
+      },
+      "b": {
+        "source": "lifesports-school-coach-education-requirements",
+        "passage": "An annual sport rules training is required for coaches in 30 states (59%) but in two states (4%) only head coaches must complete this training. Fifteen states (29%) require coaches to complete a sport knowledge test while five states (10%) recommend this training."
+      },
+      "c": {
+        "source": "nysed-coaching",
+        "passage": "An individual who has never held a New York State coaching license must apply and meet the requirements for a Temporary Coaching License."
+      },
+      "d": {
+        "source": "new-jersey-educator-certification-code",
+        "passage": "School districts may employ any holder of either a New Jersey teaching certificate or a substitute credential, pursuant to N.J.A.C. 6A:9B-7, to work in the interscholastic athletic program, provided the position has been advertised."
+      }
+    }
+  },
+  "mostlySelfEmployed": false,
+  "artOrDesign": false
+}

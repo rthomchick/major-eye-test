@@ -1,0 +1,341 @@
+{
+  "id": "health-education-specialist",
+  "date": "2027-01-01",
+  "facts": [
+    {
+      "id": "f1",
+      "question": "description",
+      "field": "description",
+      "fact": "Health education specialists teach people about behaviors that promote wellness, and tell them what healthcare services are available.",
+      "source": "bls-health-education-specialists",
+      "passage": "Health education specialists inform people about the availability of healthcare services. Health education specialists teach people about behaviors that promote wellness.",
+      "exactText": false,
+      "covers": "Health education specialists, whole U.S. Page last changed August 27, 2026."
+    },
+    {
+      "id": "f2",
+      "question": "description",
+      "field": "description",
+      "fact": "Daily work includes finding out what health needs people and communities have, making programs, materials and events that teach health topics, checking how well they work, helping people find services, training other health workers, supervising staff, studying data and speaking up for better health policies.",
+      "source": "bls-health-education-specialists",
+      "passage": "Health education specialists typically do the following: / Assess the health needs of individuals and communities / Develop programs, materials, and events to teach people about health topics, such as managing existing conditions / Evaluate the effectiveness of programs and educational materials / Help people find health services or information / Provide training programs for community health workers or other healthcare providers / Supervise staff who implement health education programs / Collect and analyze data to learn about a particular community and improve programs and services / Advocate for improved health resources and policies that promote health",
+      "exactText": false,
+      "covers": "Health education specialists, whole U.S. Page last changed August 27, 2026. The slashes separate items in the page’s list. “Typically”, so not every person does all of it."
+    },
+    {
+      "id": "f3",
+      "question": "description",
+      "field": "description",
+      "fact": "In healthcare facilities, they may work one-on-one with patients or families, teaching them about their diagnoses and treatment options.",
+      "source": "bls-health-education-specialists",
+      "passage": "In healthcare facilities, health education specialists may work one-on-one with patients or their families. They teach patients about their diagnoses and treatment options.",
+      "exactText": false,
+      "covers": "Health education specialists in healthcare facilities only, whole U.S. Page last changed August 27, 2026."
+    },
+    {
+      "id": "f4",
+      "question": "description",
+      "field": "description",
+      "fact": "In public health departments, they make campaigns on topics such as being ready for emergencies, vaccines or eating well.",
+      "source": "bls-health-education-specialists",
+      "passage": "In public health departments, health education specialists develop public health campaigns on topics such as emergency preparedness, immunizations, or proper nutrition.",
+      "exactText": false,
+      "covers": "Health education specialists in public health departments only, whole U.S. Page last changed August 27, 2026."
+    },
+    {
+      "id": "f5",
+      "question": "description",
+      "field": "description",
+      "fact": "In nonprofits, they make programs and materials about health issues in the community they serve.",
+      "source": "bls-health-education-specialists",
+      "passage": "In nonprofits, health education specialists create programs and materials about health issues in the community they serve.",
+      "exactText": false,
+      "covers": "Health education specialists in nonprofits only, whole U.S. Page last changed August 27, 2026."
+    },
+    {
+      "id": "f6",
+      "question": "description",
+      "field": "description",
+      "fact": "O*NET’s tasks include making and giving health education programs, such as workshops, conferences, and talks at schools or in the community.",
+      "source": "onet-health-education-specialists",
+      "passage": "Develop and present health education and promotion programs, such as training workshops, conferences, and school or community presentations.",
+      "exactText": true,
+      "covers": "Health education specialists, whole U.S. O*NET record updated 2026."
+    },
+    {
+      "id": "f7",
+      "question": "description",
+      "field": "description",
+      "fact": "O*NET’s first listed task is preparing and handing out health education materials, on topics such as smoking and vaccines.",
+      "source": "onet-health-education-specialists",
+      "passage": "Prepare and distribute health education materials, such as reports, bulletins, and visual aids, to address smoking, vaccines, and other public health concerns.",
+      "exactText": true,
+      "covers": "Health education specialists, whole U.S. O*NET record updated 2026."
+    },
+    {
+      "id": "f8",
+      "question": "description",
+      "field": "description",
+      "fact": "The job includes paperwork: keeping databases and mailing lists, and recording what was done and how many people were helped.",
+      "source": "onet-health-education-specialists",
+      "passage": "Maintain databases, mailing lists, telephone networks, and other information to facilitate the functioning of health education programs. / Document activities and record information, such as the numbers of applications completed, presentations conducted, and persons assisted.",
+      "exactText": true,
+      "covers": "Health education specialists, whole U.S. O*NET record updated 2026. The slash separates two items that sit next to each other in the page’s task list."
+    },
+    {
+      "id": "f9",
+      "question": "description",
+      "field": "description",
+      "fact": "They write and manage grant applications to get money for their programs.",
+      "source": "onet-health-education-specialists",
+      "passage": "Develop, prepare, and coordinate grant applications and grant-related activities to obtain funding for health education programs and related work.",
+      "exactText": true,
+      "covers": "Health education specialists, whole U.S. O*NET record updated 2026. It’s one of 16 listed tasks, so not everyone may do it."
+    },
+    {
+      "id": "f10",
+      "question": "description",
+      "field": "description",
+      "fact": "Most work in offices, but they may spend a lot of time away from their desks, running programs or going to meetings.",
+      "source": "bls-health-education-specialists",
+      "passage": "Although most health education specialists work in offices, they may spend a lot of time away from their desks to carry out programs or attend meetings.",
+      "exactText": false,
+      "covers": "Health education specialists, whole U.S. Page last changed August 27, 2026."
+    },
+    {
+      "id": "f11",
+      "question": "description",
+      "field": "description",
+      "fact": "Most work full time. They may need to work nights and weekends for programs or meetings.",
+      "source": "bls-health-education-specialists",
+      "passage": "Most health education specialists are employed full time. They may need to work nights and weekends to attend programs or meetings.",
+      "exactText": false,
+      "covers": "Health education specialists, whole U.S. Page last changed August 27, 2026. It says “may”, so not everyone does."
+    },
+    {
+      "id": "f12",
+      "question": "description",
+      "field": "description",
+      "fact": "A hard part: they may run into tight budgets, or a community that resists the program.",
+      "source": "bls-health-education-specialists",
+      "passage": "In addition, they may need to solve problems that arise in planning programs, such as budget constraints or resistance from the community they are serving.",
+      "exactText": false,
+      "covers": "Health education specialists, whole U.S. Page last changed August 27, 2026. The sentence is under “Problem-solving skills”. It says “may”."
+    },
+    {
+      "id": "f13",
+      "question": "description",
+      "field": "description",
+      "fact": "Speaking in public is a regular part of the job. Half of the people surveyed said they do it at least weekly but not daily.",
+      "source": "onet-health-education-specialists",
+      "passage": "Public Speaking — 50% responded “Once a week or more but not every day.”",
+      "exactText": true,
+      "covers": "Health education specialists, whole U.S. O*NET record updated 2026. From O*NET’s survey, which asked people about this job. The page shows only the most common answer.",
+      "figureLeftOut": "50%"
+    },
+    {
+      "id": "f14",
+      "question": "description",
+      "field": "description",
+      "fact": "A hard part: time pressure and conflict are common. In each case, the most common answer was at least weekly but not daily.",
+      "source": "onet-health-education-specialists",
+      "passage": "Time Pressure — 61% responded “Once a week or more but not every day.” / Conflict Situations — 52% responded “Once a week or more but not every day.”",
+      "exactText": true,
+      "covers": "Health education specialists, whole U.S. O*NET record updated 2026. From O*NET’s survey, which asked people about this job. The page shows only the most common answer for each. The slash separates two rows that aren’t next to each other.",
+      "figureLeftOut": "61% for time pressure, 52% for conflict"
+    },
+    {
+      "id": "f15",
+      "question": "howToStart",
+      "field": "howToStart",
+      "fact": "People typically need at least a bachelor’s degree in health education or health promotion.",
+      "source": "bls-health-education-specialists",
+      "passage": "Health education specialists typically need at least a bachelor’s degree in health education or health promotion.",
+      "exactText": false,
+      "covers": "Health education specialists, whole U.S. Page last changed August 27, 2026."
+    },
+    {
+      "id": "f16",
+      "question": "howToStart",
+      "field": "howToStart",
+      "fact": "Employers may accept many other majors, including business, social science, and healthcare and related fields.",
+      "source": "bls-health-education-specialists",
+      "passage": "Employers may accept a variety of other majors, including business, social science, and healthcare and related fields.",
+      "exactText": false,
+      "covers": "Health education specialists, whole U.S. Page last changed August 27, 2026. It says “may”, so it isn’t true of every employer."
+    },
+    {
+      "id": "f17",
+      "question": "howToStart",
+      "field": "howToStart",
+      "fact": "Some employers require or prefer people who are certified.",
+      "source": "bls-health-education-specialists",
+      "passage": "Some employers require or prefer that health education specialists be certified.",
+      "exactText": false,
+      "covers": "Health education specialists, whole U.S. Page last changed August 27, 2026."
+    },
+    {
+      "id": "f18",
+      "question": "howToStart",
+      "field": "howToStart",
+      "fact": "Some jobs require a master’s or doctoral degree.",
+      "source": "bls-health-education-specialists",
+      "passage": "Some health education specialist positions require candidates to have a master’s or doctoral degree.",
+      "exactText": false,
+      "covers": "Health education specialists, whole U.S. Page last changed August 27, 2026."
+    },
+    {
+      "id": "f19",
+      "question": "howToStart",
+      "field": "howToStart",
+      "fact": "An internship may add knowledge and skills.",
+      "source": "bls-health-education-specialists",
+      "passage": "Students may gain additional knowledge and skills through an internship.",
+      "exactText": false,
+      "covers": "Health education specialists, whole U.S. Page last changed August 27, 2026."
+    },
+    {
+      "id": "f20",
+      "question": "howToStart",
+      "field": "howToStart",
+      "fact": "To take the exam for the national credential, Certified Health Education Specialist (CHES), a person needs a bachelor’s degree or higher, plus either a health education major or enough courses in the subject.",
+      "source": "nchec-ches-exam-eligibility",
+      "passage": "Applicants must possess a bachelor’s, master’s or doctoral degree from an accredited institution of higher education AND one of the following: / an official transcript (including course titles) that clearly shows a major in health education / an official transcript that reflects at least 25 semester credits or 37 quarter hours of course work (with a grade “c” or better) with specific preparation addressing the Nine Areas of Responsibility and Competency for Health Education Specialists.",
+      "exactText": false,
+      "covers": "People applying for the CHES exam, whole U.S. The page has no date beyond “© 2026”. The slashes separate the options. It also says that the major has to be explicitly in health education, and that students can apply if they graduate within 90 days of an exam date.",
+      "figureLeftOut": "25 semester credits or 37 quarter hours; 90 days"
+    },
+    {
+      "id": "f21",
+      "question": "howToStart",
+      "field": "howToStart",
+      "fact": "O*NET’s survey differs from BLS. When asked what a new hire needs, the most common answer was a two-year degree, followed by a bachelor’s.",
+      "source": "onet-health-education-specialists",
+      "passage": "How much education does a new hire need to perform a job in this occupation? Respondents said: / 62% responded: Associate’s degree or other 2-year degree required / 31% responded: Bachelor’s degree required / 3% responded: High school diploma or equivalent required",
+      "exactText": true,
+      "covers": "New hires in this job, whole U.S., from O*NET’s survey. The slashes separate items in the page’s list. The same page puts the job in Job Zone Four and says “Most of these occupations require a four-year bachelor’s degree, but some do not.”",
+      "figureLeftOut": "62% associate’s or other two-year degree, 31% bachelor’s, 3% high school diploma"
+    },
+    {
+      "id": "f22",
+      "question": "license",
+      "field": "license",
+      "fact": "O*NET’s license lookup finds no nationwide license for this job.",
+      "source": "onet-health-education-specialist-licenses",
+      "passage": "No licenses were found nationwide.",
+      "exactText": true,
+      "covers": "Nationwide licenses only. The page has no date. Licenses from single states have their own pages in the same lookup."
+    },
+    {
+      "id": "f23",
+      "question": "license",
+      "field": "license",
+      "fact": "O*NET’s license lookup finds no license for this job in California.",
+      "source": "onet-health-education-specialist-licenses-california",
+      "passage": "No licenses were found in California.",
+      "exactText": true,
+      "covers": "California only, as an example. The page has no date. The same lookup, opened for every state and D.C. on January 1, 2027, gave the same answer for 47 of the 51. Kentucky, Maryland, New Mexico and Rhode Island list something (see “flags”). Of the five U.S. territories in the lookup, only Puerto Rico lists something (f28).",
+      "figureLeftOut": "47 of 51 (50 states and D.C.)"
+    },
+    {
+      "id": "f24",
+      "question": "license",
+      "field": "license",
+      "fact": "Certification is under the license heading on the BLS page. Employers may require or prefer it.",
+      "source": "bls-health-education-specialists",
+      "passage": "Employers may require or prefer that health education specialists obtain certification.",
+      "exactText": false,
+      "covers": "Health education specialists, whole U.S. Page last changed August 27, 2026. The sentence is under “Licenses, Certifications, and Registrations”. Certification isn’t the same as a state license, and that section doesn’t mention a license."
+    },
+    {
+      "id": "f25",
+      "question": "license",
+      "field": "license",
+      "fact": "The national certification is voluntary, and the profession uses certification as its way to credential people.",
+      "source": "nchec-health-education-profession",
+      "passage": "NCHEC’s voluntary professional certification program establishes a national standard for individual health education practitioners. / The health education profession has chosen certification as the method of individual credentialing for the profession.",
+      "exactText": false,
+      "covers": "Health education specialists, whole U.S., as described by the group that runs the certification. The page has no date beyond “© 2026”. The slash separates two sentences that may not be next to each other. Voluntary doesn’t mean that no employer or state rule asks for it."
+    },
+    {
+      "id": "f26",
+      "question": "license",
+      "field": "license",
+      "fact": "Not a license rule. In New Jersey, a state hiring rule sets requirements for health educators in local public health: a related bachelor’s degree, experience, and the CHES certification or, for registered nurses with a bachelor’s, a nursing one.",
+      "source": "new-jersey-public-health-staffing-rule",
+      "passage": "Each health educator shall have the following qualifications: / 1. Hold a baccalaureate degree in a related field, including, but not limited to, health education, community health, nursing and/or public health from an accredited college or university; / 2. Meet national credentialing standards of the profession as a Certified Health Education Specialist (CHES), or if a baccalaureate degree registered nurse, meet national credentialing standards of the American Nurses Credentialing Center (ANCC) as a Community Health Nurse. Specifically exempted from this requirement is any individual who holds this position prior to February 18, 2003; and / 3. Have a minimum of two years of relevant experience in health education.",
+      "exactText": true,
+      "covers": "Health educators under New Jersey’s standards for local boards of health only, not hospitals, nonprofits or other employers. It’s a job requirement, not a license, and O*NET’s lookup shows no license for this job in New Jersey. So it can’t prove that license rules vary by state. It can show that some government jobs require certification. The page doesn’t date the text. New Jersey readopted the chapter on June 13, 2022, and it expires June 13, 2029.",
+      "figureLeftOut": "two years of experience"
+    },
+    {
+      "id": "f27",
+      "question": "license",
+      "field": "license",
+      "fact": "In Kentucky, people need a license or permit to practice diabetes education, one kind of health teaching. People licensed in other health jobs, such as nurses and dietitians, are left out of the rule.",
+      "source": "kentucky-diabetes-educator-law",
+      "passage": "A person shall use the title \"master licensed diabetes educator,\" \"licensed diabetes educator,\" or \"apprentice diabetes educator\" or hold himself or herself out as a \"master licensed diabetes educator,\" \"licensed diabetes educator,\" or \"apprentice diabetes educator\" or a title substantially similar, or engage in the practice of diabetes education, display a sign or in any other way advertise or present himself or herself as a person who practices diabetes education only if he or she holds a current, unsuspended and unrevoked license or permit issued by the board pursuant to KRS 309.325 to 309.339.",
+      "exactText": true,
+      "covers": "Diabetes education in Kentucky only, not health education in general. In effect since July 1, 2014. Subsection (2) leaves out people licensed, certified or registered under other Kentucky laws, including nurses, pharmacists and dietitians. O*NET’s lookup lists this license under health education specialists."
+    },
+    {
+      "id": "f28",
+      "question": "license",
+      "field": "license",
+      "fact": "O*NET’s license lookup lists two licenses for this job in Puerto Rico: Health Educator and Community Health Educator.",
+      "source": "onet-health-education-specialist-licenses-puerto-rico",
+      "passage": "2 licenses found in Puerto Rico / License Title, Agency, State / Community Health Educator, Puerto Rico Department of Health, Puerto Rico / Health Educator, Puerto Rico Department of Health, Puerto Rico",
+      "exactText": true,
+      "covers": "Puerto Rico only. The page has no date. The passage is a table: slashes separate its rows, and commas separate its columns. The lookup shows none for Guam, the U.S. Virgin Islands, American Samoa or the Northern Mariana Islands."
+    },
+    {
+      "id": "f29",
+      "question": "license",
+      "field": "license",
+      "fact": "Puerto Rico requires a license for the whole job. Only people with a license from its board may work as a health educator or community health educator, or use the title.",
+      "source": "puerto-rico-health-educator-law",
+      "passage": "A partir de la fecha de vigencia de esta ley solamente las personas que posean una licencia expedida por la Junta tendrán derecho a ejercer la profesión de educador en salud o de educador en salud comunal en Puerto Rico y usar el título correspondiente.",
+      "exactText": true,
+      "covers": "Puerto Rico only. In Spanish. Article 9 of Law 148 of 1975, in a copy revised April 26, 2021. In English: from the day this law takes effect, only people with a license issued by the Board have the right to practice as a health educator or community health educator in Puerto Rico and use the title. Article 2 says that a health educator has graduate study in health education, and a community health educator has studied for a bachelor’s in it. Article 11 makes working without a license a misdemeanor, with a fine, jail or both.",
+      "figureLeftOut": "a fine of up to $500, up to six months in jail, or both"
+    },
+    {
+      "id": "f30",
+      "question": "license",
+      "field": "license",
+      "fact": "To get Puerto Rico’s license, people need a degree in health education, a passing score on the board’s exam, and a year of public service in a health facility, along with other requirements. So another major isn’t enough there.",
+      "source": "puerto-rico-health-educator-law",
+      "passage": "Requisitos para obtener licencia / a) Ser mayor de edad y haber residido ininterrumpidamente en Puerto Rico por un término de seis (6) meses inmediatamente antes de hacer la solicitud, excluyendo salidas esporádicas del país con fines médicos, de negocios, de estudios o de placer. / b) Poseer el grado de bachillerato, maestría o doctorado en educación en salud de una universidad o colegio acreditado según sea el caso. / c) Haber aprobado el examen que ofrezca la Junta en las materias que se especifiquen por reglamento. / d) Haber cumplido con el año de servicio público en una facilidad de salud donde el Secretario de Salud estime que sus servicios son más necesarios. / e) Radicar ante la Junta un certificado de antecedentes penales.",
+      "exactText": true,
+      "covers": "Puerto Rico only. In Spanish. Article 8 of Law 148 of 1975, in a copy revised April 26, 2021. The slashes separate the items in its list. In English: be an adult who has lived in Puerto Rico without a break for the six months before applying, with some trips allowed; have a bachelor’s, master’s or doctorate in health education from an accredited college, as the case requires; pass the board’s exam; complete the year of public service; and file a criminal record certificate. Article 10 lets the board license some people from other places without the exam. A 2025 law added another way for people with a license or experience from a state (see “flags”).",
+      "figureLeftOut": "six months of living in Puerto Rico, one year of public service"
+    }
+  ],
+  "gaps": [],
+  "flags": [
+    "This job has no plan, so “question” holds the field’s name.",
+    "bls.gov refused a plain download (error 403), so its page was read with the page-reading tool, which gives long sentences in short pieces. They’re joined here. None was seen in the page’s own text, so every BLS passage is marked “exactText”: false. A person should compare them with the page. f3 and the full sentence in f12 were read word for word only once or in parts. f2’s list and the first two sentences (f1) matched in two readings.",
+    "The opening line of BLS’s “How to become” section came back once as “need at least a bachelor’s degree” and twice as “typically need at least bachelor’s degree”. f15 uses the fuller sentence from “Education”, which came back the same twice.",
+    "BLS and O*NET differ on the starting degree. BLS says at least a bachelor’s (f15). O*NET’s survey has a two-year degree as the most common answer (f21), though O*NET also places the job with those that mostly need a bachelor’s. The page shows BLS’s typical starting degree. Don’t write that a two-year degree is enough. The reviewer should know about the difference.",
+    "No source says in one sentence that this job needs no license. BLS’s license section mentions only certification (f24), and O*NET’s lookup shows none nationwide (f22) and none in most states (f23). The text can say that a license isn’t usually needed and that rules vary by state (f23 and f27), but not that no place ever requires one, because Puerto Rico does (f29).",
+    "The four states where O*NET’s lookup lists something: Kentucky has four diabetes educator licenses or permits, New Mexico has “Lactation Care Provider” and Rhode Island has “Lactation Consultant”. Maryland has “HEALTH EDUCATOR” from the State Department of Education, marked “Registry” and last updated in 2022. What Maryland’s covers wasn’t confirmed, so don’t write about Maryland. Of the five territories in the lookup, only Puerto Rico lists any (f28).",
+    "New Jersey’s own PDF of the chapter (https://nj.gov/health/lh/documents/chapter_52.pdf) is an old edition that says it expires in 2015, so f26 uses Cornell Law School’s copy. The wording of this rule is the same in both. The state’s 2022 readoption notice (https://nj.gov/health/legal/documents/adoption/8_52%20Notice%20of%20Readoption.pdf) says that a rewrite of the chapter is being developed, so recheck the rule before signing.",
+    "careeronestop.org refused the download (error 403). It’s the official list’s source for licenses by state. O*NET’s lookup was used instead, and it says its license data comes from the Analyst Resource Center. The official list names O*NET for daily tasks, not licenses.",
+    "nchec.org refused plain downloads (error 429, twice), so its two pages were read with the page-reading tool and are marked “exactText”: false.",
+    "Not on the official source list: the National Commission for Health Education Credentialing, which runs the CHES certification, Cornell Law School’s copy of New Jersey’s rule, and Kentucky’s legislature. The Commission benefits when people get certified, so it’s used only for who can take its exam and for certification being voluntary.",
+    "Hard parts are f11, f12 and f14, so that the description isn’t only good news.",
+    "Health teachers in middle and high schools have their own BLS pages, so this job’s text shouldn’t describe classroom teachers.",
+    "For the drafter: take New Jersey’s rule (f26) off “Rules vary by state”, because it’s a hiring rule, not a license. Kentucky (f27) proves that sentence by itself. Puerto Rico isn’t a state, so don’t use it as the proof for “by state”. If there’s room, “Puerto Rico requires one” rests on f29. If not, put it in the notes.",
+    "For the drafter: “Employers may accept majors other than health education” is BLS’s line for the whole country. It doesn’t hold in Puerto Rico, where the license needs a health education degree (f30). Put that in the notes at least.",
+    "Puerto Rico’s law was checked for a newer copy on January 1, 2027. The 2021 copy is the newest found. The government’s law library (bvirtualogp.pr.gov) wouldn’t connect, so a later change can’t be ruled out. Signs that the license is still required: the health department’s page for this board (https://www.salud.pr.gov/CMS/335), dated September 3, 2026, still has the license application and renewal rules, and two government lists of new laws, for August 2025 to January 2026 and for January to June 2026, don’t mention Law 148 of 1975. Recheck it before signing.",
+    "Puerto Rico’s Law 102 of 2025 and the health department’s Regulation 9746, approved February 25, 2026, let people with a license from a state ask for a matching Puerto Rico license (https://www.salud.pr.gov/CMS/DOWNLOAD/10722). The December 2025 draft also covered people with work experience from a state that doesn’t license the job (https://www.salud.pr.gov/CMS/DOWNLOAD/10182). This changes how someone can get the license, not whether they need one. The law’s own copy is a scan and wasn’t read in full.",
+    "The Puerto Rico law is in Spanish. The English in f29 and f30 is the researcher’s own translation, so someone who reads Spanish should compare them. Neither the law nor its publisher is on the official source list."
+  ],
+  "changed": [
+    "f23",
+    "f26",
+    "f28",
+    "f29",
+    "f30"
+  ]
+}

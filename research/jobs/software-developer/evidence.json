@@ -1,0 +1,391 @@
+{
+  "id": "software-developer",
+  "date": "2027-01-01",
+  "facts": [
+    {
+      "id": "f1",
+      "question": "description",
+      "field": "description",
+      "fact": "Typical work includes finding out what users need, designing and building software to meet those needs, recommending upgrades, planning how the pieces fit together, making models and diagrams for programmers, keeping programs working through maintenance and testing, and writing down how everything works.",
+      "source": "bls-software-developers",
+      "passage": "Software developers typically do the following: / Analyze users’ needs and then design and develop software to meet those needs / Recommend software upgrades for customers’ existing programs and systems / Design each piece of an application or system and plan how the pieces will work together / Create a variety of models and diagrams showing programmers the software code needed for an application / Ensure that a program continues to function normally through software maintenance and testing / Document every aspect of an application or system as a reference for future maintenance and upgrades",
+      "exactText": false,
+      "covers": "Whole U.S. Page last changed November 30, 2026. This list is for software developers only. It says “typically”. The slashes separate items in the page’s list."
+    },
+    {
+      "id": "f2",
+      "question": "description",
+      "field": "description",
+      "fact": "They design the program, then work closely with programmers, who write the code.",
+      "source": "bls-software-developers",
+      "passage": "They design the program and then work closely with programmers, who write computer code.",
+      "exactText": false,
+      "covers": "Whole U.S. Page last changed November 30, 2026. The sentence is about software developers. The next sentence on the page limits it: some developers write code themselves (f3)."
+    },
+    {
+      "id": "f3",
+      "question": "description",
+      "field": "description",
+      "fact": "Some developers write code themselves instead of giving instructions to programmers.",
+      "source": "bls-software-developers",
+      "passage": "However, some developers write code themselves instead of giving instructions to programmers.",
+      "exactText": false,
+      "covers": "Whole U.S. Page last changed November 30, 2026. The sentence is about software developers. It says “some”."
+    },
+    {
+      "id": "f4",
+      "question": "description",
+      "field": "description",
+      "fact": "They may upgrade and maintain a program after it’s released.",
+      "source": "bls-software-developers",
+      "passage": "After the program is released to the customer, a developer may perform upgrades and maintenance.",
+      "exactText": false,
+      "covers": "Whole U.S. Page last changed November 30, 2026. The sentence is about software developers. It says “may”."
+    },
+    {
+      "id": "f5",
+      "question": "description",
+      "field": "description",
+      "fact": "Some design apps for the public, such as games.",
+      "source": "bls-software-developers",
+      "passage": "Applications software developers design computer applications, such as games, for consumers.",
+      "exactText": false,
+      "covers": "Whole U.S. Page last changed November 30, 2026. Applications software developers only, one of the types the page describes."
+    },
+    {
+      "id": "f6",
+      "question": "description",
+      "field": "description",
+      "fact": "Some create operating systems, which keep computers running and control most consumer electronics, including those in phones and cars.",
+      "source": "bls-software-developers",
+      "passage": "Systems software developers create the operating systems for the public or specifically for an organization. These operating systems keep computers functioning and control most of the consumer electronics in use today, including those in cell phones and cars.",
+      "exactText": false,
+      "covers": "Whole U.S. Page last changed November 30, 2026. Systems software developers only, one of the types the page describes."
+    },
+    {
+      "id": "f7",
+      "question": "description",
+      "field": "description",
+      "fact": "They change existing software to fix errors, make it work on new hardware or make it run better.",
+      "source": "onet-software-developers",
+      "passage": "Modify existing software to correct errors, adapt it to new hardware, or upgrade interfaces and improve performance.",
+      "exactText": true,
+      "covers": "Software developers, whole U.S. O*NET record updated 2026. From O*NET’s list of tasks. One person may not do all of them."
+    },
+    {
+      "id": "f8",
+      "question": "description",
+      "field": "description",
+      "fact": "They study what users need and what the software has to do, to work out whether a design is possible with the time and money available.",
+      "source": "onet-software-developers",
+      "passage": "Analyze user needs and software requirements to determine feasibility of design within time and cost constraints.",
+      "exactText": true,
+      "covers": "Software developers, whole U.S. O*NET record updated 2026. From O*NET’s list of tasks."
+    },
+    {
+      "id": "f9",
+      "question": "description",
+      "field": "description",
+      "fact": "They run or direct software testing.",
+      "source": "onet-software-developers",
+      "passage": "Develop or direct software system testing or validation procedures, programming, or documentation.",
+      "exactText": true,
+      "covers": "Software developers, whole U.S. O*NET record updated 2026. From O*NET’s list of tasks."
+    },
+    {
+      "id": "f10",
+      "question": "description",
+      "field": "description",
+      "fact": "They talk with customers or other departments about a project’s status, proposals or technical problems.",
+      "source": "onet-software-developers",
+      "passage": "Consult with customers or other departments on project status, proposals, or technical issues, such as software system design or maintenance.",
+      "exactText": true,
+      "covers": "Software developers, whole U.S. O*NET record updated 2026. From O*NET’s list of tasks."
+    },
+    {
+      "id": "f11",
+      "question": "description",
+      "field": "description",
+      "fact": "They often work in offices, on teams with other developers, quality assurance analysts and testers.",
+      "source": "bls-software-developers",
+      "passage": "They often work in offices and on teams with other software developers or quality assurance analysts and testers.",
+      "exactText": false,
+      "covers": "Whole U.S. Page last changed November 30, 2026. The page covers software developers together with quality assurance analysts and testers, and this sentence is about all of them. It says “often”."
+    },
+    {
+      "id": "f12",
+      "question": "description",
+      "field": "description",
+      "fact": "Making software is usually done with other people.",
+      "source": "bls-software-developers",
+      "passage": "Developing software is usually a collaborative process.",
+      "exactText": false,
+      "covers": "Whole U.S. Page last changed November 30, 2026. It says “usually”."
+    },
+    {
+      "id": "f13",
+      "question": "description",
+      "field": "description",
+      "fact": "Most work full time.",
+      "source": "bls-software-developers",
+      "passage": "Most software developers, quality assurance analysts, and testers work full time.",
+      "exactText": false,
+      "covers": "Whole U.S. Page last changed November 30, 2026. The page covers software developers together with quality assurance analysts and testers, and this sentence is about all of them."
+    },
+    {
+      "id": "f14",
+      "question": "description",
+      "field": "description",
+      "fact": "The job involves sitting almost all the time.",
+      "source": "onet-software-developers",
+      "passage": "Spend Time Sitting — 95% responded “Continually or almost continually.”",
+      "exactText": true,
+      "covers": "Software developers, whole U.S. O*NET record updated 2026. From O*NET’s survey about this job.",
+      "figureLeftOut": "95%"
+    },
+    {
+      "id": "f15",
+      "question": "description",
+      "field": "description",
+      "fact": "Strict deadlines are a regular part of the job. “Once a week or more but not every day” was the most common answer when O*NET asked how often they come up.",
+      "source": "onet-software-developers",
+      "passage": "Time Pressure — 40% responded “Once a week or more but not every day.”",
+      "exactText": true,
+      "covers": "Software developers, whole U.S. O*NET record updated 2026. From O*NET’s survey about this job. O*NET’s details page (https://www.onetonline.org/link/details/15-1252.00) words the question as “How often does this job require the worker to meet strict deadlines?” and also shows 13% “Every day” and 34% “Once a month or more but not every week”.",
+      "figureLeftOut": "40%"
+    },
+    {
+      "id": "f16",
+      "question": "howToStart",
+      "field": "howToStart",
+      "fact": "They typically need a bachelor’s degree in computer and information technology or a related field, such as engineering or mathematics.",
+      "source": "bls-software-developers",
+      "passage": "Software developers, quality assurance analysts, and testers typically need a bachelor’s degree in computer and information technology or a related field, such as engineering or mathematics.",
+      "exactText": false,
+      "covers": "Whole U.S. Page last changed November 30, 2026. The page covers software developers together with quality assurance analysts and testers, and this sentence is about all of them. It says “typically”. “Such as” means the list of related fields isn’t complete."
+    },
+    {
+      "id": "f17",
+      "question": "howToStart",
+      "field": "howToStart",
+      "fact": "For some jobs, employers may prefer a master’s degree.",
+      "source": "bls-software-developers",
+      "passage": "For some software developer positions, employers may prefer that applicants have a master’s degree.",
+      "exactText": false,
+      "covers": "Whole U.S. Page last changed November 30, 2026. The sentence is about software developers. It says “some” and “may prefer”, not “require”."
+    },
+    {
+      "id": "f18",
+      "question": "howToStart",
+      "field": "howToStart",
+      "fact": "They need a strong background in programming, even though writing code isn’t their main duty. They usually get it in school.",
+      "source": "bls-software-developers",
+      "passage": "Although writing code is not their primary responsibility, developers must have a strong background in computer programming. They usually gain this experience in school.",
+      "exactText": false,
+      "covers": "Whole U.S. Page last changed November 30, 2026. The sentence is about software developers."
+    },
+    {
+      "id": "f19",
+      "question": "howToStart",
+      "field": "howToStart",
+      "fact": "Students may get experience through an internship during college, such as at a software company.",
+      "source": "bls-software-developers",
+      "passage": "Students may gain experience in software development by completing an internship, such as at a software company, while in college.",
+      "exactText": false,
+      "covers": "Whole U.S. Page last changed November 30, 2026. It says “may”. It doesn’t say that an internship is required."
+    },
+    {
+      "id": "f20",
+      "question": "howToStart",
+      "field": "howToStart",
+      "fact": "They have to keep learning new tools and computer languages for their whole career.",
+      "source": "bls-software-developers",
+      "passage": "Throughout their career, developers must keep up to date on new tools and computer languages.",
+      "exactText": false,
+      "covers": "Whole U.S. Page last changed November 30, 2026. The sentence is about software developers."
+    },
+    {
+      "id": "f21",
+      "question": "howToStart",
+      "field": "howToStart",
+      "fact": "When O*NET asked what a new hire needs, a bachelor’s degree was by far the most common answer.",
+      "source": "onet-software-developers",
+      "passage": "How much education does a new hire need to perform a job in this occupation? Respondents said: / 85% / responded: / Bachelor’s degree required / 5% / responded: / Associate’s degree or other 2-year degree required / 5% / responded: / Master’s degree required",
+      "exactText": true,
+      "covers": "New hires in this job, whole U.S., from O*NET’s survey. The slashes separate lines on the page.",
+      "figureLeftOut": "85% bachelor’s, 5% associate’s or other 2-year degree, 5% master’s"
+    },
+    {
+      "id": "f22",
+      "question": "howToStart",
+      "field": "howToStart",
+      "fact": "“Application Developer” and “Software Developer” are approved titles for registered apprenticeships in the U.S.",
+      "source": "onet-software-developers",
+      "passage": "Example apprenticeship titles for this occupation: / Application Developer / Commercial Drone Software Developer / Devops Engineer (Nof) / Software Developer (Nof) / Specific title(s) listed above are vetted by industry and approved by the U.S. Department of Labor for use in a Registered Apprenticeship Program.",
+      "exactText": true,
+      "covers": "Software developers, whole U.S. O*NET record updated 2026. The slashes separate lines on the page. It shows that the titles are approved, not that openings exist, how common they are, or that an apprenticeship replaces a degree."
+    },
+    {
+      "id": "f23",
+      "question": "license",
+      "field": "license",
+      "fact": "O*NET’s license lookup finds no nationwide license for this job.",
+      "source": "onet-software-developer-licenses",
+      "passage": "No licenses were found nationwide.",
+      "exactText": true,
+      "covers": "Nationwide licenses for software developers. The page has no date. It doesn’t cover licenses from single states, which have their own pages in the same lookup."
+    },
+    {
+      "id": "f24",
+      "question": "license",
+      "field": "license",
+      "fact": "O*NET’s license lookup finds no license for this job in California.",
+      "source": "onet-software-developer-licenses-california",
+      "passage": "No licenses were found in California.",
+      "exactText": true,
+      "covers": "California only, as an example. The page has no date. The same lookup, opened for all 50 states, D.C. and five U.S. territories on January 1, 2027, gave the same answer everywhere except Nebraska (f25).",
+      "figureLeftOut": "50 of 51 (50 states and D.C.)"
+    },
+    {
+      "id": "f25",
+      "question": "license",
+      "field": "license",
+      "fact": "O*NET’s license lookup lists a “Software Engineer” license in Nebraska, from the state’s board of engineers and architects. Nebraska is the only state where the lookup lists anything for this job.",
+      "source": "onet-software-developer-licenses-nebraska",
+      "passage": "1 license found in Nebraska / License Title / Agency / State / Software Engineer / Nebraska Board of Engineers & Architects / Nebraska",
+      "exactText": true,
+      "covers": "Nebraska only. The page has no date. The slashes separate lines on the page. It’s a one-line listing. It looks like a branch of the professional engineer license (f26, f29), not a license of its own for software developers. It doesn’t say who needs it or whether someone can still get it, so it’s too weak to name Nebraska in the text. The lookup isn’t complete either: it shows nothing for Texas, whose board lists software as a branch of engineering (f34).",
+      "figureLeftOut": "1 of 51 (50 states and D.C.)"
+    },
+    {
+      "id": "f26",
+      "question": "license",
+      "field": "license",
+      "fact": "Nebraska’s “Software Engineer” license follows the same requirements as its professional engineer license.",
+      "source": "onet-nebraska-software-engineer-license",
+      "passage": "Licensure Requirements See ‘Engineer, Professional’",
+      "exactText": true,
+      "covers": "Nebraska only. The page says its license information was updated September 6, 2024. It gives no requirements of its own. Joined from a heading and the line under it, and the page shows leftover web code between them."
+    },
+    {
+      "id": "f27",
+      "question": "license",
+      "field": "license",
+      "fact": "There used to be a national licensing exam for professional engineers in software engineering. The group that runs the exam ended it after April 2019.",
+      "source": "ncees-software-engineering-exam-ending",
+      "passage": "NCEES will discontinue the Principles and Practice of Engineering (PE) Software Engineering exam after the April 2019 exam administration. Since the original offering in 2013, the exam has been administered five times, with a total population of 81 candidates.",
+      "exactText": true,
+      "covers": "Whole U.S. A news post from March 13, 2018, written before the exam ended. It’s about one exam for the professional engineer license, not about whether developers need a license. The rest of the post says the low number of candidates was part of why it ended.",
+      "figureLeftOut": "81 candidates in five exams from 2013 on"
+    },
+    {
+      "id": "f28",
+      "question": "license",
+      "field": "license",
+      "fact": "In Texas, people can’t use “engineer” as a professional title unless they have a professional engineer’s license. There are two exceptions.",
+      "source": "texas-engineers-board-network-engineer-title",
+      "passage": "Specifically, Section 1001.301(b) of the Act states that a person may not use the term “engineer” as a professional title in Texas unless that person holds a professional engineer’s license issued by the Board. Please note, there are two exceptions to this statutory provision.",
+      "exactText": true,
+      "covers": "Texas only, as of May 16, 2024. It’s about the title, not about doing software work. The letter answers a question about “Network Engineer” jobs in local government, and doesn’t mention software engineers. One exception lets regular employees of some businesses use the title on business cards and letters if they don’t offer engineering services to the public. The other is for graduates of accredited engineering programs who work under a licensed engineer at a registered firm."
+    },
+    {
+      "id": "f29",
+      "question": "license",
+      "field": "license",
+      "fact": "Nebraska’s engineers’ board names an engineer’s branch after the professional engineer exam they passed.",
+      "source": "nebraska-engineers-and-architects-act-handbook",
+      "passage": "Discipline of practice is the discipline of the PE Examination upon which the license is issued.",
+      "exactText": true,
+      "covers": "Nebraska only. Rule 2.6.2 in the board’s 2026 handbook (rules last updated November 25, 2025). “PE” means professional engineer. So “Software Engineer” in O*NET’s listing (f25) looks like a branch of the professional engineer license, and the national software exam was to end after April 2019 (f27). The handbook never mentions software, and rule 2.4.3.1 lets the board examine in areas the national group doesn’t offer, so it doesn’t prove that nobody can get the software branch now."
+    },
+    {
+      "id": "f30",
+      "question": "license",
+      "field": "license",
+      "fact": "In Florida, people can’t use the title “software engineer” in a way that suggests they’re a licensed engineer, unless they have an engineer’s license. There are exceptions for some employees.",
+      "source": "florida-engineering-title-law",
+      "passage": "(1) A person may not: / (b)1. Except as provided in subparagraph 2. or subparagraph 3., use the name or title “professional engineer” or any other title, designation, words, letters, abbreviations, or device tending to indicate that such person holds an active license as an engineer when the person is not licensed under this chapter, including, but not limited to, the following titles: “agricultural engineer,” “air-conditioning engineer,” “architectural engineer,” “building engineer,” “chemical engineer,” “civil engineer,” “control systems engineer,” “electrical engineer,” “environmental engineer,” “fire protection engineer,” “industrial engineer,” “manufacturing engineer,” “mechanical engineer,” “metallurgical engineer,” “mining engineer,” “minerals engineer,” “marine engineer,” “nuclear engineer,” “petroleum engineer,” “plumbing engineer,” “structural engineer,” “transportation engineer,” “software engineer,” “computer hardware engineer,” or “systems engineer.”",
+      "exactText": true,
+      "covers": "Florida only, 2026 law. It’s about the job title, not about writing software, and it doesn’t name “software developer”. The same page has exceptions. Some employees who don’t need a license may use “engineer” in their title: people doing defense, space or aerospace work, and, if they graduated from an approved engineering program of four years or more, full-time employees who work only on their company’s manufactured products and people who work under a licensed engineer (sections 471.031(1)(b)2 and 3, and 471.003(2)(c), (e) and (j)). The law doesn’t say whether software counts as a manufactured product. The slash marks where the lead-in line joins paragraph (b)1."
+    },
+    {
+      "id": "f31",
+      "question": "license",
+      "field": "license",
+      "fact": "In California, the word “engineer” by itself isn’t regulated, but some titles that include it are for licensed engineers only. “Software engineer” isn’t on the list.",
+      "source": "california-engineers-board-local-officials-guide",
+      "passage": "Can an unlicensed person use the title “engineer”? / The word “engineer” by itself is considered generic and is not regulated. However, it is unlawful for anyone to use the title “Professional Engineer,” “Licensed Engineer,” “Registered Engineer,” or “Consulting Engineer,” or any of the following titles, or any combination of such words and phrases or abbreviations unless licensed in the respective branch or authority of engineering. / Civil Engineer / Electrical Engineer / Mechanical Engineer / Structural Engineer / Geotechnical Engineer or Soil Engineer or Soils Engineer / Agricultural Engineer / Chemical Engineer / Control System Engineer / Fire Protection Engineer / Industrial Engineer / Metallurgical Engineer / Nuclear Engineer / Petroleum Engineer / Traffic Engineer",
+      "exactText": true,
+      "covers": "California only. Page 6 of the board’s guide, which shows no date. Its file was last changed in October 2020, and the 2026 law still lists no software title (f32). The slashes separate the question, the answer and the items in the list. The guide never mentions software. It also says that an unlicensed person can’t use “engineer” in a way that suggests a license or the right to practice civil, electrical or mechanical engineering."
+    },
+    {
+      "id": "f32",
+      "question": "license",
+      "field": "license",
+      "fact": "California’s 2026 law lists the engineer titles that need a license. “Software engineer” isn’t one of them.",
+      "source": "california-professional-engineers-act-2026",
+      "passage": "It is unlawful for anyone other than a professional engineer licensed under this chapter to stamp or seal any plans, specifications, plats, reports, or other documents with the seal or stamp of a professional engineer, or in any manner, use the title “professional engineer,” “licensed engineer,” “registered engineer,” or “consulting engineer,” or any of the following branch titles: “agricultural engineer,” “chemical engineer,” “civil engineer,” “control system engineer,” “electrical engineer,” “fire protection engineer,” “industrial engineer,” “mechanical engineer,” “metallurgical engineer,” “nuclear engineer,” “petroleum engineer,” or “traffic engineer,” or any combination of these words and phrases or abbreviations thereof unless licensed under this chapter.",
+      "exactText": true,
+      "covers": "California only, 2026. Section 6732, which runs from page 9 to page 10 of the board’s copy of the law, so the page footer between them is left out. The whole document was searched and never mentions software. Two other sections (6736 and 6736.1) limit the structural and soil engineer titles."
+    },
+    {
+      "id": "f33",
+      "question": "license",
+      "field": "license",
+      "fact": "Texas’s engineering law doesn’t apply to a private business’s full-time employees for work that’s only about products the business makes. The law counts computer software as one of those products.",
+      "source": "texas-engineers-board-laws-and-rules",
+      "passage": "(a) This chapter shall not be construed to apply to the activities of a private corporation or other business entity, or the activities of the full-time employees or other personnel under the direct supervision and control of the business entity, on or in connection with: / (1) reasonable modifications to existing buildings, facilities, or other fixtures to real property not accessible to the general public and which are owned, leased, or otherwise occupied by the entity; or / (2) activities related only to the research, development, design, fabrication, production, assembly, integration, or service of products manufactured by the entity. / (d) For purposes of this section, “products manufactured by the entity” also includes computer software, firmware, hardware, semiconductor devices, and the production, exploration, and transportation of oil and gas and related products.",
+      "exactText": true,
+      "covers": "Texas only. Section 1001.057, in the board’s law and rule book effective December 10, 2026. The slashes separate paragraphs, and (b) and (c) are left out. Section 1001.051 limits it to people who don’t offer engineering services to the public, and paragraph (c) lets the board require a licensed engineer for certain products. It doesn’t say that other software work needs a license."
+    },
+    {
+      "id": "f34",
+      "question": "license",
+      "field": "license",
+      "fact": "Texas’s engineers’ board lists software as one of the branches of engineering it recognizes when it looks at license applicants.",
+      "source": "texas-engineers-board-laws-and-rules",
+      "passage": "The board recognizes the following list of disciplines to assist in determining an applicant's competency. / (24) Software;",
+      "exactText": true,
+      "covers": "Texas only. Rule 133.13, in the board’s law and rule book effective December 10, 2026. Item 24 of 28. Branches with a national exam are marked “(NCEES)”, and software isn’t marked. It’s about people who apply for a professional engineer license, not about who needs one. O*NET’s lookup shows no license for this job in Texas."
+    }
+  ],
+  "gaps": [
+    {
+      "question": "license",
+      "field": "license",
+      "required": false,
+      "tried": [
+        "O*NET’s Nebraska listing and its detail page (f25, f26)",
+        "The Nebraska board’s 2026 handbook, searched for “software” (f29)",
+        "Nebraska statutes 81-3421 and 81-3453",
+        "The national exam group’s notice that the software exam was ending (f27)"
+      ],
+      "needs": "A page from Nebraska’s board that says who needs the software engineer branch of its license, and whether people can still get it. The license line doesn’t depend on this."
+    }
+  ],
+  "flags": [
+    "This job has no plan, so “question” holds the field’s name.",
+    "bls.gov refused a plain download (error 403, with a notice against automated retrieval), so its page was read with the page-reading tool, which gives long sentences in short pieces. They’re joined here. None was seen in the page’s own text, so every BLS passage is marked “exactText”: false. Each was asked for at least twice and matched. A person should compare them with the page.",
+    "The BLS page covers software developers together with quality assurance analysts and testers. This job is software developers only, so “covers” says which group each sentence is about.",
+    "BLS says that writing code isn’t a developer’s main duty, and that programmers write the code (f2, f18). It also says some developers write code themselves (f3). Students may expect a coding job, so don’t write that developers mostly code, or that they don’t code.",
+    "No source says in one sentence that this job needs no license. O*NET’s lookup shows none nationwide (f23), and none in any state, D.C. or the five territories except Nebraska (f24, f25). When asked, the page-reading tool found no license or certification requirement on the BLS page. The text can say that a license isn’t usually needed and that rules vary by state, but not that no state ever requires one.",
+    "O*NET’s state license pages may be incomplete: the research for coach or scout found a state license that they leave out. So “none found” for one state is weak proof alone.",
+    "Don’t name Nebraska in the license line. O*NET’s listing (f25) looks like a branch of the professional engineer license (f26, f29), and no page found says which software work needs it or whether people can still get it.",
+    "The Texas letter (f28) is about the word “engineer” in a title, and doesn’t name software engineers. The law itself (section 1001.301) is now confirmed in the board’s law and rule book, effective December 10, 2026.",
+    "The engineers’ boards of Texas, California and Nebraska, and the Florida Senate’s copy of the state’s laws, aren’t on the official source list. They’re state licensing boards and state law, which rank first in the style guide.",
+    "careeronestop.org refused the download and the page-reading tool (error 403 both times). It’s the official list’s source for licenses by state. The official list names O*NET for daily tasks, not licenses, so O*NET’s lookup is used for licenses only because CareerOneStop wouldn’t open. The lookup says its license data comes from the Analyst Resource Center.",
+    "The hard parts found are long sitting (f14), regular deadlines (f15) and having to keep learning new tools (f20). The page-reading tool found no mention of stress or overtime on the BLS page, and it mentions deadlines only for project managers. So the text shouldn’t say that BLS reports them.",
+    "For license c: Florida and California are the clearest proof that “Rules vary by state”. Florida’s law names “software engineer” as a title for licensed engineers, with exceptions (f30). California’s doesn’t list it (f31, f32). Cite both states, because one state alone can’t prove that rules vary. If the line says what varies, it’s who can use the title “engineer”. None of these sources shows that a state requires a license to write software, so don’t write that one does.",
+    "The Florida law matters to students because “software engineer” is a common title for this job. Breaking this section is a crime in Florida (a first-degree misdemeanor), but nothing found shows how often the state enforces it for software titles. The reviewer should decide whether the guides for software or computer engineering need to say more.",
+    "The Florida source link is the 2026 edition of the law. At the yearly check, open the newest edition."
+  ],
+  "changed": [
+    "f25",
+    "f29",
+    "f30",
+    "f31",
+    "f32",
+    "f33",
+    "f34"
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "blsCode": "21-1091",
+  "name": "Health education specialist",
+  "description": {
+    "text": "Creates programs that teach people about health topics.[a] Helps them find health services.[b] May work nights and weekends.[c]",
+    "proof": {
+      "a": {
+        "source": "bls-health-education-specialists",
+        "passage": "Health education specialists typically do the following: / Assess the health needs of individuals and communities / Develop programs, materials, and events to teach people about health topics, such as managing existing conditions / Evaluate the effectiveness of programs and educational materials / Help people find health services or information / Provide training programs for community health workers or other healthcare providers / Supervise staff who implement health education programs / Collect and analyze data to learn about a particular community and improve programs and services / Advocate for improved health resources and policies that promote health"
+      },
+      "b": {
+        "source": "bls-health-education-specialists",
+        "passage": "Health education specialists typically do the following: / Assess the health needs of individuals and communities / Develop programs, materials, and events to teach people about health topics, such as managing existing conditions / Evaluate the effectiveness of programs and educational materials / Help people find health services or information / Provide training programs for community health workers or other healthcare providers / Supervise staff who implement health education programs / Collect and analyze data to learn about a particular community and improve programs and services / Advocate for improved health resources and policies that promote health"
+      },
+      "c": {
+        "source": "bls-health-education-specialists",
+        "passage": "Most health education specialists are employed full time. They may need to work nights and weekends to attend programs or meetings."
+      }
+    }
+  },
+  "howToStart": {
+    "text": "Employers may accept majors other than health education.[a][b] Some jobs need a graduate degree.[c]",
+    "proof": {
+      "a": {
+        "source": "bls-health-education-specialists",
+        "passage": "Health education specialists typically need at least a bachelor’s degree in health education or health promotion."
+      },
+      "b": {
+        "source": "bls-health-education-specialists",
+        "passage": "Employers may accept a variety of other majors, including business, social science, and healthcare and related fields."
+      },
+      "c": {
+        "source": "bls-health-education-specialists",
+        "passage": "Some health education specialist positions require candidates to have a master’s or doctoral degree."
+      }
+    }
+  },
+  "license": {
+    "text": "Usually not needed.[a][b] Rules vary by state.[c] Some employers require or prefer certification.[d]",
+    "proof": {
+      "a": {
+        "source": "onet-health-education-specialist-licenses",
+        "passage": "No licenses were found nationwide."
+      },
+      "b": {
+        "source": "onet-health-education-specialist-licenses-california",
+        "passage": "No licenses were found in California."
+      },
+      "c": {
+        "source": "kentucky-diabetes-educator-law",
+        "passage": "A person shall use the title \"master licensed diabetes educator,\" \"licensed diabetes educator,\" or \"apprentice diabetes educator\" or hold himself or herself out as a \"master licensed diabetes educator,\" \"licensed diabetes educator,\" or \"apprentice diabetes educator\" or a title substantially similar, or engage in the practice of diabetes education, display a sign or in any other way advertise or present himself or herself as a person who practices diabetes education only if he or she holds a current, unsuspended and unrevoked license or permit issued by the board pursuant to KRS 309.325 to 309.339."
+      },
+      "d": {
+        "source": "bls-health-education-specialists",
+        "passage": "Some employers require or prefer that health education specialists be certified."
+      }
+    }
+  },
+  "mostlySelfEmployed": false,
+  "artOrDesign": false
+}

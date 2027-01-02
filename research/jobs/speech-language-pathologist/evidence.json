@@ -1,0 +1,326 @@
+{
+  "id": "speech-language-pathologist",
+  "date": "2027-01-01",
+  "facts": [
+    {
+      "id": "f1",
+      "question": "description",
+      "field": "description",
+      "fact": "Speech-language pathologists, sometimes called speech therapists, assess and treat people with speech, language, voice and fluency disorders.",
+      "source": "bls-speech-language-pathologists",
+      "passage": "Speech-language pathologists (sometimes called speech therapists) assess and treat people who have speech, language, voice, and fluency disorders.",
+      "exactText": false,
+      "covers": "Speech-language pathologists, whole U.S. Page last changed August 27, 2026."
+    },
+    {
+      "id": "f2",
+      "question": "description",
+      "field": "description",
+      "fact": "Daily work includes checking how hard it is for someone to speak, use language or swallow, making a treatment plan, teaching people to make sounds, strengthening the muscles used to swallow, and counseling clients and families.",
+      "source": "bls-speech-language-pathologists",
+      "passage": "Speech-language pathologists typically do the following: / Evaluate levels of speech, language, or swallowing difficulty / Identify clients’ goals for treatment / Create and carry out an individualized treatment plan that addresses specific functional needs / Teach clients how to make sounds, improve their voices, and maintain fluency / Help clients improve vocabulary and sentence structure / Work with clients to develop and strengthen the muscles used to swallow / Counsel clients and their families on how to cope with communication and swallowing disorders",
+      "exactText": false,
+      "covers": "Speech-language pathologists, whole U.S. Page last changed August 27, 2026. The slashes separate items in the page’s list."
+    },
+    {
+      "id": "f3",
+      "question": "description",
+      "field": "description",
+      "fact": "They work with both children and adults, on speech, language, social communication, thinking skills used in communication, and swallowing.",
+      "source": "asha-speech-language-pathologist-careers",
+      "passage": "Speech-language pathologists (SLPs) work to prevent, assess, diagnose, and treat speech, language, social communication, cognitive-communication, and swallowing disorders in children and adults.",
+      "exactText": true,
+      "covers": "Speech-language pathologists, whole U.S. The page has no date."
+    },
+    {
+      "id": "f4",
+      "question": "description",
+      "field": "description",
+      "fact": "Writing reports and keeping records of each client’s evaluation, treatment and progress is part of the job. So is checking progress and changing the treatment.",
+      "source": "onet-speech-language-pathologists",
+      "passage": "Write reports and maintain proper documentation of information, such as client Medicaid or billing records or caseload activities, including the initial evaluation, treatment, progress, and discharge of clients. / Monitor patients' progress and adjust treatments accordingly.",
+      "exactText": true,
+      "covers": "Speech-language pathologists, whole U.S. O*NET record updated 2026. The slash separates two items that sit next to each other in the page’s task list."
+    },
+    {
+      "id": "f5",
+      "question": "description",
+      "field": "description",
+      "fact": "They typically work as part of a team, and some travel between schools or facilities.",
+      "source": "bls-speech-language-pathologists",
+      "passage": "Speech-language pathologists typically work as part of a team. / Some travel between different schools or facilities.",
+      "exactText": false,
+      "covers": "Speech-language pathologists, whole U.S. Page last changed August 27, 2026. The slash separates two sentences that may not sit next to each other. Only “some” travel."
+    },
+    {
+      "id": "f6",
+      "question": "description",
+      "field": "description",
+      "fact": "Some clients are frustrated by how hard it is for them to communicate.",
+      "source": "bls-speech-language-pathologists",
+      "passage": "Speech-language pathologists may work with people who are frustrated by their communication difficulties.",
+      "exactText": false,
+      "covers": "Speech-language pathologists, whole U.S. Page last changed August 27, 2026. It says “may”."
+    },
+    {
+      "id": "f7",
+      "question": "description",
+      "field": "description",
+      "fact": "More than half of the people O*NET surveyed in this job said that they face time pressure every day.",
+      "source": "onet-speech-language-pathologists",
+      "passage": "Time Pressure — 59% responded “Every day.”",
+      "exactText": true,
+      "covers": "People in this job who answered O*NET’s survey, whole U.S. O*NET record updated 2026.",
+      "figureLeftOut": "59% said every day"
+    },
+    {
+      "id": "f8",
+      "question": "description",
+      "field": "description",
+      "fact": "Most work full time, but part-time work is common.",
+      "source": "bls-speech-language-pathologists",
+      "passage": "Most speech-language pathologists are full time, but part-time work is common.",
+      "exactText": false,
+      "covers": "Speech-language pathologists, whole U.S. Page last changed August 27, 2026."
+    },
+    {
+      "id": "f9",
+      "question": "description",
+      "field": "description",
+      "fact": "Those who work for schools may have a long summer break and a shorter winter one.",
+      "source": "bls-speech-language-pathologists",
+      "passage": "Those working for schools may have a 2-month break during the summer and a shorter midwinter break.",
+      "exactText": false,
+      "covers": "Speech-language pathologists, whole U.S. Page last changed August 27, 2026. Only those who work for schools, and it says “may”.",
+      "figureLeftOut": "2-month summer break"
+    },
+    {
+      "id": "f10",
+      "question": "description",
+      "field": "description",
+      "fact": "Hospitals, nursing facilities, clinics, clients’ homes and schools are all places where they work.",
+      "source": "asha-speech-language-pathologist-settings",
+      "passage": "SLPs perform screenings and assessments and deliver treatment in skilled nursing facilities and other types of residential facilities, such as assisted living facilities. / SLPs treat clients/patients of all ages in their homes or in free-standing outpatient settings, such as speech and hearing clinics or doctors' offices. / More than half of SLPs (56%) are employed in educational settings, including 53% in schools and 3% in colleges and universities. / Some 39% of SLPs are employed in health care settings, including 16% in nonresidential health care facilities, 13% in hospitals, and 10% in residential health care facilities.",
+      "exactText": true,
+      "covers": "The page introduces these as settings for “ASHA-certified SLPs”. Whole U.S. The page has no date and doesn’t say where its shares come from. The slashes separate sentences from different parts of the page.",
+      "figureLeftOut": "56% in education (53% in schools), 39% in health care. Use the BLS employer figures that the scripts add, not these"
+    },
+    {
+      "id": "f11",
+      "question": "howToStart",
+      "field": "howToStart",
+      "fact": "People in this job typically need at least a master’s degree in speech-language pathology.",
+      "source": "bls-speech-language-pathologists",
+      "passage": "Speech-language pathologists typically need at least a master’s degree in speech-language pathology.",
+      "exactText": false,
+      "covers": "Speech-language pathologists, whole U.S. Page last changed August 27, 2026. It says “typically”."
+    },
+    {
+      "id": "f12",
+      "question": "howToStart",
+      "field": "howToStart",
+      "fact": "Master’s programs may not require one particular bachelor’s degree, but they often ask for courses in biology, social science, or certain health fields.",
+      "source": "bls-speech-language-pathologists",
+      "passage": "Although master’s degree programs may not require a particular bachelor’s degree for admission, they frequently require applicants to have completed coursework in biology, social science, or certain healthcare and related fields.",
+      "exactText": false,
+      "covers": "Speech-language pathologists, whole U.S. Page last changed August 27, 2026. The page adds that requirements vary by program."
+    },
+    {
+      "id": "f13",
+      "question": "howToStart",
+      "field": "howToStart",
+      "fact": "Every graduate program needs a bachelor’s degree first. Each one decides whether it has to be in communication sciences and disorders, and whether other students need extra courses first.",
+      "source": "asha-planning-your-education",
+      "passage": "A bachelor’s degree is required for admission to graduate programs in either audiology or speech-language pathology. However, each graduate program determines whether applicants must have a bachelor’s degree in CSD—and, if not, whether prerequisite undergraduate courses are required, either before admission or as part of the graduate program.",
+      "exactText": true,
+      "covers": "Graduate programs in audiology and speech-language pathology, U.S. CSD means communication sciences and disorders. The page has no date."
+    },
+    {
+      "id": "f14",
+      "question": "howToStart",
+      "field": "howToStart",
+      "fact": "A bachelor’s in communication sciences and disorders is the most common way into these graduate programs, but not every college has the major.",
+      "source": "asha-planning-your-education",
+      "passage": "An undergraduate degree in CSD is the most common pathway into audiology and speech-language pathology graduate programs. Although there are more than 270 CSD undergraduate programs in the United States, not all institutions have an undergraduate major in CSD, so be sure to check the institution’s program offerings.",
+      "exactText": true,
+      "covers": "Graduate programs in audiology and speech-language pathology, U.S. CSD means communication sciences and disorders. The page has no date.",
+      "figureLeftOut": "more than 270 undergraduate programs"
+    },
+    {
+      "id": "f15",
+      "question": "howToStart",
+      "field": "howToStart",
+      "fact": "Students with another major may need more time to finish the master’s than students with a bachelor’s in communication sciences and disorders, because they may have courses to take first.",
+      "source": "asha-planning-your-education",
+      "passage": "The time-to-degree is generally 2 years of full-time study if the student has an undergraduate degree in communication sciences and disorders (CSD). Additional time may be necessary to complete prerequisites for students without an undergraduate degree in CSD.",
+      "exactText": true,
+      "covers": "Master’s programs in speech-language pathology, U.S. The page has no date.",
+      "figureLeftOut": "generally 2 years of full-time study"
+    },
+    {
+      "id": "f16",
+      "question": "howToStart",
+      "field": "howToStart",
+      "fact": "Getting into graduate school for this job is highly competitive.",
+      "source": "asha-planning-your-education",
+      "passage": "Be aware that admission to graduate school in both audiology and speech-language pathology is highly competitive.",
+      "exactText": true,
+      "covers": "Graduate programs in audiology and speech-language pathology, U.S. This is the association’s own statement, with no figures beside it. The page has no date."
+    },
+    {
+      "id": "f17",
+      "question": "howToStart",
+      "field": "howToStart",
+      "fact": "Everyone who answered O*NET’s survey said that a new hire needs at least a master’s degree.",
+      "source": "onet-speech-language-pathologists",
+      "passage": "How much education does a new hire need to perform a job in this occupation? Respondents said: / 89% / responded: Master’s degree required / 11% / responded: Post-master’s certificate required",
+      "exactText": true,
+      "covers": "New hires in this job, whole U.S., from O*NET’s survey. O*NET record updated 2026. The slashes separate lines on the page.",
+      "figureLeftOut": "89% master’s degree, 11% post-master’s certificate"
+    },
+    {
+      "id": "f18",
+      "question": "license",
+      "field": "license",
+      "fact": "Every state licenses speech-language pathologists. That doesn’t mean every job needs the license: some states’ laws leave out people who work in schools (f26 and f27).",
+      "source": "bls-speech-language-pathologists",
+      "passage": "All states require that speech-language pathologists be licensed.",
+      "exactText": false,
+      "covers": "Speech-language pathologists, whole U.S. Page last changed August 27, 2026. It’s a general statement, and the page doesn’t mention exceptions for schools. Don’t use it alone to say that everyone in this job needs the license."
+    },
+    {
+      "id": "f19",
+      "question": "license",
+      "field": "license",
+      "fact": "The license typically takes a master’s degree from an accredited program, supervised work with clients during and after the program, and an exam.",
+      "source": "bls-speech-language-pathologists",
+      "passage": "Licensure typically requires at least a master’s degree from an accredited program, supervised clinical experience gained both during and after completing the program, and passing an exam.",
+      "exactText": false,
+      "covers": "Speech-language pathologists, whole U.S. Page last changed August 27, 2026. It says “typically”."
+    },
+    {
+      "id": "f20",
+      "question": "license",
+      "field": "license",
+      "fact": "License rules vary by state.",
+      "source": "bls-speech-language-pathologists",
+      "passage": "Requirements for licensure vary by state.",
+      "exactText": false,
+      "covers": "Speech-language pathologists, whole U.S. Page last changed August 27, 2026."
+    },
+    {
+      "id": "f21",
+      "question": "license",
+      "field": "license",
+      "fact": "The state’s medical or health licensing board has its exact rules.",
+      "source": "bls-speech-language-pathologists",
+      "passage": "For specific requirements, contact your state’s medical or health licensure board.",
+      "exactText": false,
+      "covers": "Speech-language pathologists, whole U.S. Page last changed August 27, 2026."
+    },
+    {
+      "id": "f22",
+      "question": "license",
+      "field": "license",
+      "fact": "Those who work in schools may also need a teaching certification.",
+      "source": "bls-speech-language-pathologists",
+      "passage": "Speech-language pathologists who work in schools may need a teaching certification.",
+      "exactText": false,
+      "covers": "Speech-language pathologists, whole U.S. Page last changed August 27, 2026. Only those who work in schools, and it says “may”."
+    },
+    {
+      "id": "f23",
+      "question": "license",
+      "field": "license",
+      "fact": "ASHA certification, a national credential, is voluntary. It’s separate from the state license.",
+      "source": "asha-planning-your-education",
+      "passage": "Being “ASHA certified” means holding the Certificate of Clinical Competence (CCC), a nationally recognized professional credential that represents a level of excellence in the profession of Audiology (CCC-A) or Speech-Language Pathology (CCC-SLP). ASHA certification is voluntary.",
+      "exactText": true,
+      "covers": "Audiologists and speech-language pathologists, U.S. ASHA is describing its own credential. BLS adds that some employers may require certification. The page has no date."
+    },
+    {
+      "id": "f24",
+      "question": "license",
+      "field": "license",
+      "fact": "California’s license takes a master’s degree and supervised work after it under a temporary license, plus supervised practice and a national exam.",
+      "source": "asha-california-state-information",
+      "passage": "Speech-Language Pathologist / Master’s degree / Supervised postgraduate professional experience under a temporary license / Both / Supervised clinical practicum / National exam",
+      "exactText": true,
+      "covers": "California only. “Both” is the page’s heading for rules that cover audiologists and speech-language pathologists. ASHA collects this from state agencies and says to check with the state, because rules may change. The page has no date. The slashes separate lines on the page."
+    },
+    {
+      "id": "f25",
+      "question": "license",
+      "field": "license",
+      "fact": "New Jersey has a school certificate that people can get while they’re still in a master’s program, so school rules can differ from the state license.",
+      "source": "asha-new-jersey-state-information",
+      "passage": "Speech-Language Pathologist: Speech-Language Specialist Certificate of Eligibility / Option 1 / Bachelor’s degree in speech-language pathology / Currently in a master’s program / 18 graduate hours / Graduate clinical practicum / Option 2 / Bachelor’s degree in another area / Currently in a master’s program / 24 graduate hours / Graduate clinical practicum",
+      "exactText": true,
+      "covers": "School jobs in New Jersey only, listed under “School-Based License Requirements”. New Jersey’s state license needs a master’s or doctoral degree. ASHA collects this from state agencies and says to check with the state, because rules may change. The page has no date. The slashes separate lines on the page.",
+      "figureLeftOut": "18 or 24 graduate hours"
+    },
+    {
+      "id": "f26",
+      "question": "license",
+      "field": "license",
+      "fact": "New York’s license law doesn’t stop people employed by a public or private elementary or secondary school from doing this job there without the state license.",
+      "source": "nysed-speech-language-pathology-law",
+      "passage": "This article shall not be construed as prohibiting: / Any person employed by the federal, state or a local government or by a public or non-public elementary or secondary school or an institution of higher learning from performing the duties of a speech-language pathologist, an audiologist, a teacher of the speech and hearing handicapped, or a teacher of the deaf in the course of such employment.",
+      "exactText": true,
+      "covers": "New York only, section 8207 of its Education Law. It covers only work done as an employee of the school, and it also covers government and college employees. Outside these exceptions, section 8202 on the same page says that only a person licensed or otherwise authorized under the law can do this work. The page has no date. The slash marks where an earlier item in the list is left out."
+    },
+    {
+      "id": "f27",
+      "question": "license",
+      "field": "license",
+      "fact": "Pennsylvania’s license law doesn’t stop people who have its Department of Education’s credential in speech or hearing, and work in public or private elementary and secondary schools, from doing this job there without the state license.",
+      "source": "pennsylvania-speech-language-pathology-law",
+      "passage": "Exclusions.--Nothing in this act shall be construed as preventing or restricting: / A person who holds a valid credential issued by the Department of Education in the area of speech or hearing and who is employed in public or private elementary and secondary schools or institutions chartered by the Commonwealth, or a person who is employed by the Commonwealth or the Federal Government as a speech-language pathologist or audiologist from engaging in his profession or occupation, or using his professional title if the person performs his services solely within the scope of his employment, or a person performing hearing testing under section 1402 of the act of March 10, 1949 (P.L.30, No.14), known as the Public School Code of 1949.",
+      "exactText": true,
+      "covers": "Pennsylvania only, section 6(b)(2) of its licensure act, last amended July 2, 2014. School employees need the Department of Education credential instead, and it covers only work done for that employer. Everyone else needs the license, apart from the act’s other exceptions. The slash marks where an earlier item in the list is left out."
+    },
+    {
+      "id": "f28",
+      "question": "license",
+      "field": "license",
+      "fact": "Michigan requires the state license to work in its schools.",
+      "source": "asha-michigan-state-information",
+      "passage": "School-Based License Requirements / A state license is required to work in Michigan schools.",
+      "exactText": true,
+      "covers": "School jobs in Michigan only. The page covers audiologists and speech-language pathologists. ASHA collects this from state agencies and says to check with the state, because rules may change. The page has no date. The slash separates the heading from the line under it."
+    },
+    {
+      "id": "f29",
+      "question": "license",
+      "field": "license",
+      "fact": "People who want to work in a school can ask the state’s department of education, the school district or the private school what it requires.",
+      "source": "bls-speech-language-pathologists",
+      "passage": "Speech-language pathologists who work in schools may need a teaching certification. / For specific requirements, contact your state’s department of education or the school district or private institution in which you are interested.",
+      "exactText": false,
+      "covers": "School jobs, whole U.S. Page last changed August 27, 2026. The slash separates two sentences that sit next to each other on the page."
+    }
+  ],
+  "gaps": [],
+  "flags": [
+    "This job has no plan, so “question” holds the field’s name.",
+    "bls.gov refused a plain download (error 403). Its page opened in the page-reading tool, and every BLS passage was asked for more than once. The tool gave long sentences and lists in pieces, and they’re joined here. None was seen in the page’s own text, so all are marked “exactText”: false. A person should compare them with the page.",
+    "careeronestop.org refused the download and the page-reading tool (error 403), so its state-by-state license list wasn’t checked. BLS covers the license rule without it. O*NET’s license page lists no nationwide license for this job.",
+    "The other passages were found in the text of pages downloaded from onetonline.org, asha.org, op.nysed.gov and pa.gov.",
+    "BLS says that all states require a license (f18), but New York’s and Pennsylvania’s laws leave out some people who work in schools (f26 and f27), and Michigan requires the license in schools (f28). So school rules differ by state. We didn’t count how many states do each, so don’t write “most states” or “many states” about schools.",
+    "New Jersey’s school certificate (f25) shows that schools there have their own rules. The page doesn’t say whether a school job there also needs the state license, so don’t write that it doesn’t.",
+    "Being left out of the license law doesn’t mean that a school job has no requirements. Pennsylvania’s law asks for an education credential instead, and ASHA’s New York page (https://www.asha.org/advocacy/state/new-york-state-information/) lists school certification pathways.",
+    "The checker’s report says that Virginia requires the state license in schools. ASHA’s page does say so, but Virginia’s law (§ 54.1-2601, https://law.lis.virginia.gov/vacode/title54.1/chapter26/section54.1-2601/) says that the license chapter doesn’t stop a speech therapist employed by an educational institution from doing their regular duties. Another state rule could still require it. The two weren’t settled, so Virginia isn’t used.",
+    "New York’s exception was compared with the State Senate’s copy, which shows a last revision of September 22, 2014. Pennsylvania’s was compared with the legislature’s copy, and section 6(a) and (b)(1) and (2) match. The legislature’s site refused a plain download (error 403), so its copy came through the page-reading tool.",
+    "Michigan’s own law (MCL 333.17607) requires a license and lists its exceptions, and none of them names schools. It doesn’t mention schools at all, so f28 uses ASHA’s page, which does. An ASHA Leader article on school licensing refused both the download and the page-reading tool (error 403), so it isn’t used.",
+    "f6, f7 and f16 are the hard parts: frustrated clients, daily time pressure and competitive graduate admission. They’re there so that the text isn’t only good news, if they fit.",
+    "f13 to f16 and f23 cover audiology too, because the page treats both professions together.",
+    "ASHA is the profession’s own association. It’s on the official source list for licenses and the graduate degree. f3 and f10 use it for what the job involves, which the list doesn’t name. BLS (f1, f2) covers most of f3."
+  ],
+  "changed": [
+    "f18",
+    "f26",
+    "f27",
+    "f28",
+    "f29"
+  ]
+}

@@ -1,0 +1,940 @@
+{
+  "id": "physical-and-health-education",
+  "version": "b636d8a2a1ae",
+  "rounds": [
+    {
+      "round": 1,
+      "date": "2027-01-01",
+      "results": [
+        {
+          "where": "tagline",
+          "claim": "Learn the science of movement and how to teach it, from preschool to high school.",
+          "source": "shape-america-physical-education-teacher-standards",
+          "result": "supported",
+          "why": "Standard 1 covers the scientific foundations for a preK-12 PE program, and component 1.c names movement. The quote leaves out a footnote number.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "tagline",
+          "claim": "Learn the science of movement",
+          "source": "northern-iowa-physical-education-catalog",
+          "result": "supported",
+          "why": "The 2026-27 catalog lists all three movement courses, with the same numbers and credits.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "whatItsLike.overview a",
+          "claim": "This major prepares you to teach physical education (PE),",
+          "source": "shape-america-physical-education-teacher-standards",
+          "result": "supported",
+          "why": "The standards are for programs that prepare new PE teachers. They’re still the 2017 version. SHAPE America plans to publish new ones in spring 2028.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "whatItsLike.overview b",
+          "claim": "and at some colleges, health too.",
+          "source": "grand-valley-state-physical-education",
+          "result": "supported",
+          "why": "The quote is exact, in the 2026-27 catalog.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "whatItsLike.overview c",
+          "claim": "and at some colleges, health too.",
+          "source": "george-mason-physical-education",
+          "result": "supported",
+          "why": "The quote is exact. The degree meets Virginia’s license requirements in health and PE.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "whatItsLike.overview d",
+          "claim": "Programs aim to build your skill in areas such as sports and dance,",
+          "source": "shape-america-physical-education-teacher-standards",
+          "result": "supported",
+          "why": "Component 2.a is exact, and it names both. “Aim to” fits a goal.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "whatItsLike.overview e",
+          "claim": "and to teach you to plan lessons for all students.",
+          "source": "shape-america-physical-education-teacher-standards",
+          "result": "supported",
+          "why": "Component 3.b matches, apart from a lost hyphen: the page says “long-term”, not “longterm”.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "whatItsLike.overview f",
+          "claim": "Most states require little or no PE time in elementary schools.",
+          "source": "cdc-states-and-youth-fitness-test",
+          "result": "supported",
+          "why": "The quote is exact. The paper’s table agrees: 5 states with no requirement, 6 that only recommend time and 26 that require up to 60 minutes a week make 37 of 50.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "whatItsLike.firstYearCourses",
+          "claim": "Anatomy and physiology",
+          "source": "rhode-island-physical-education-plan",
+          "result": "source-problem",
+          "why": "The passage is misquoted. Rhode Island’s plan lists EDC 220 and KIN 122 (anatomy and physiology) in Year Two. Only EDC 230 is in Year One. Grand Valley State and Chattanooga also place anatomy in the second year, so no cited source shows it as a first-year course. Northern Iowa’s sample plan, in a catalog page already in the evidence, lists KINES 2050, Anatomy and Physiology of Human Movement, in freshman spring. Correct f11, and add that plan or drop the course.",
+          "sendTo": "researcher"
+        },
+        {
+          "where": "whatItsLike.firstYearCourses",
+          "claim": "Individual and team sports",
+          "source": "rhode-island-physical-education-plan",
+          "result": "supported",
+          "why": "EDC 230 is in Year One, spring. The rest of the passage is wrong; see the anatomy result.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "whatItsLike.firstYearCourses",
+          "claim": "Introduction to education",
+          "source": "rhode-island-physical-education-plan",
+          "result": "supported",
+          "why": "EDC 102, Introduction to American Education, is in Year One. The saved passage doesn’t include it.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "whatItsLike.firstYearCourses",
+          "claim": "Personal health; Introduction to education; Teaching dance",
+          "source": "grand-valley-state-physical-education",
+          "result": "supported",
+          "why": "HPE 207, EDF 115 and HPE 200 are all under Year One in the suggested order.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "whatItsLike.firstYearCourses",
+          "claim": "Personal health",
+          "source": "chattanooga-physical-education-plan",
+          "result": "supported",
+          "why": "HHP 1000, Personal Health, is in the first-year spring term of the 2026-27 plan.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "whatItsLike.inCollege.tags",
+          "claim": "Sports and dance",
+          "source": "shape-america-physical-education-teacher-standards",
+          "result": "supported",
+          "why": "Component 2.a names games and sports, and dance.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "whatItsLike.inCollege.tags",
+          "claim": "How bodies move",
+          "source": "northern-iowa-physical-education-catalog",
+          "result": "supported",
+          "why": "Anatomy, biomechanics and exercise physiology are in the required core.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "whatItsLike.inCollege.tags",
+          "claim": "How bodies move; First aid training",
+          "source": "bemidji-state-physical-education",
+          "result": "supported",
+          "why": "All the courses quoted are required, including HLTH 2100 First Aid and CPR/AED. The record’s title is wrong; see the source record result.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "whatItsLike.inCollege.tags",
+          "claim": "Planning lessons",
+          "source": "shape-america-physical-education-teacher-standards",
+          "result": "supported",
+          "why": "Standard 3 is about planning lessons.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "whatItsLike.inCollege.tags",
+          "claim": "First aid training",
+          "source": "northern-iowa-physical-education-catalog",
+          "result": "supported",
+          "why": "The quote on first aid and CPR certificates before student teaching is exact.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "whatItsLike.inCollege.tags",
+          "claim": "Practice teaching",
+          "source": "bls-high-school-teachers",
+          "result": "supported",
+          "why": "The page lists a student-teaching program. The site refused a download, so the page was read with the page-reading tool, which returned these words.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "whatItsLike.atWork.tags",
+          "claim": "Leading games",
+          "source": "onet-middle-school-teachers",
+          "result": "supported",
+          "why": "The task is listed, word for word.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "whatItsLike.atWork.tags",
+          "claim": "Speaking to groups; Keeping order; Planning and records",
+          "source": "onet-secondary-school-teachers",
+          "result": "supported",
+          "why": "The 72% rating and all three tasks are on the page, which was updated in 2026.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "whatItsLike.atWork.tags",
+          "claim": "Running team practices",
+          "source": "onet-coaches-and-scouts",
+          "result": "supported",
+          "why": "The task is listed, word for word.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "whatItsLike.atWork.tags",
+          "claim": "Health workshops",
+          "source": "onet-health-education-specialists",
+          "result": "supported",
+          "why": "The task is listed, word for word.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "whatItsLike.sliders at-a-desk-to-on-your-feet",
+          "claim": "PE job descriptions in Kansas and Texas list a lot of standing and walking.",
+          "source": "blue-valley-schools-physical-education-teacher",
+          "result": "supported",
+          "why": "The Kansas document says 30% walking and 50% standing.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "whatItsLike.sliders at-a-desk-to-on-your-feet",
+          "claim": "PE job descriptions in Kansas and Texas list a lot of standing and walking.",
+          "source": "austin-schools-physical-education-teacher",
+          "result": "supported",
+          "why": "Austin’s January 2026 description says “Prolonged standing” and “Frequent walking”.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "whatItsLike.sliders behind-the-scenes-to-out-front",
+          "claim": "Most school teachers say they speak in front of a group every day.",
+          "source": "onet-secondary-school-teachers",
+          "result": "supported",
+          "why": "72% of high school teachers said every day.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "whatItsLike.sliders behind-the-scenes-to-out-front",
+          "claim": "Most school teachers say they speak in front of a group every day.",
+          "source": "onet-elementary-school-teachers",
+          "result": "supported",
+          "why": "85% of elementary school teachers said every day.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "whatItsLike.sliders behind-the-scenes-to-out-front",
+          "claim": "Most school teachers say they speak in front of a group every day.",
+          "source": "onet-middle-school-teachers",
+          "result": "supported",
+          "why": "70% of middle school teachers said every day.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "whatItsLike.sliders regular-hours-to-nights-and-weekends",
+          "claim": "Teachers often plan on evenings and weekends.",
+          "source": "bls-high-school-teachers",
+          "result": "supported",
+          "why": "The page says high school teachers often spend evenings and weekends grading and preparing lessons. The site refused a download, so the page was read with the page-reading tool, which returned these words.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "whatItsLike.sliders regular-hours-to-nights-and-weekends",
+          "claim": "Coaches may work them too.",
+          "source": "bls-coaches-and-scouts",
+          "result": "supported",
+          "why": "The page says coaches’ hours may include evenings, weekends and holidays. The site refused a download, so the page was read with the page-reading tool, which returned these words.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "whatItsLike.sliders light-science-to-science-heavy",
+          "claim": "Some colleges require anatomy (how the body is built) and how it moves.",
+          "source": "bemidji-state-physical-education",
+          "result": "supported",
+          "why": "Anatomy, biomechanics and exercise physiology are required courses.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "whatItsLike.sliders light-science-to-science-heavy",
+          "claim": "Some colleges require anatomy (how the body is built) and how it moves.",
+          "source": "northern-iowa-physical-education-catalog",
+          "result": "supported",
+          "why": "Anatomy, biomechanics and exercise physiology are required courses.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "whatItsLike.sliders light-math-to-math-heavy",
+          "claim": "One college requires statistics.",
+          "source": "grand-valley-state-physical-education",
+          "result": "supported",
+          "why": "STA 215 is a required course.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "whatItsLike.sliders light-math-to-math-heavy",
+          "claim": "Another recommends a general math course.",
+          "source": "george-mason-physical-education",
+          "result": "source-problem",
+          "why": "George Mason requires 3 credits of Quantitative Reasoning. Only the choice of course, MATH 106, is “recommended”. The saved passage (f27) leaves out the requirement, so the note makes required math sound optional. Fix f27, then the note and the slider’s reason.",
+          "sendTo": "researcher"
+        },
+        {
+          "where": "whatItsLike.dayInTheLife 9 am",
+          "claim": "Learn how physical education is taught in schools.",
+          "source": "brighton-physical-education-student-week",
+          "result": "supported",
+          "why": "The blog gives Monday at 9am for a class on PE “taught in a school setting”.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "whatItsLike.dayInTheLife 11 am",
+          "claim": "Learn ideas by playing games and trying other activities.",
+          "source": "brighton-physical-education-student-week",
+          "result": "supported",
+          "why": "The blog gives Tuesday “around 11am”, learning “through games and alternative activities”.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "whatItsLike.dayInTheLife 1 pm",
+          "claim": "Study how the body is built, works and moves in sports.",
+          "source": "brighton-physical-education-student-week",
+          "result": "supported",
+          "why": "The class and its topics are in the blog, on Thursday. The blog gives no time for it. The reviewer note says that 1 pm is the drafter’s choice.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "whatItsLike.dayInTheLife 3 pm",
+          "claim": "Do the reading for class and work on assignments.",
+          "source": "brighton-physical-education-student-week",
+          "result": "supported",
+          "why": "The library visit is in the blog, on Tuesday. The blog gives no time for it. The reviewer note says that 3 pm is the drafter’s choice.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "whoItFits.interestScores R",
+          "claim": "You learn sports and dance.",
+          "source": "shape-america-physical-education-teacher-standards",
+          "result": "supported",
+          "why": "Component 2.a names both.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "whoItFits.interestScores R",
+          "claim": "Coaches show people how to move.",
+          "source": "onet-coaches-and-scouts",
+          "result": "supported",
+          "why": "The task names “specific ways of moving the body”. The ratings in the reason match O*NET.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "whoItFits.interestScores I",
+          "claim": "You study how bodies move.",
+          "source": "bemidji-state-physical-education",
+          "result": "supported",
+          "why": "Biomechanics and exercise physiology are required.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "whoItFits.interestScores I",
+          "claim": "Health jobs look into what a community needs.",
+          "source": "onet-health-education-specialists",
+          "result": "supported",
+          "why": "O*NET lists health needs assessments as a task. The ratings in the reason match O*NET.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "whoItFits.interestScores A",
+          "claim": "You may learn to teach dance.",
+          "source": "grand-valley-state-physical-education",
+          "result": "supported",
+          "why": "HPE 200, Methods of Teaching Dance, is required.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "whoItFits.interestScores A",
+          "claim": "Teachers also adapt lessons to fit students.",
+          "source": "onet-elementary-school-teachers",
+          "result": "supported",
+          "why": "The task is listed. The ratings in the reason match O*NET.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "whoItFits.interestScores S",
+          "claim": "Teachers help students learn, adapt lessons and watch how each one does.",
+          "source": "onet-elementary-school-teachers",
+          "result": "supported",
+          "why": "Both tasks are listed. Social is the highest rating for all five jobs.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "whoItFits.interestScores E",
+          "claim": "Teachers set rules and keep order.",
+          "source": "onet-secondary-school-teachers",
+          "result": "supported",
+          "why": "The task is listed.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "whoItFits.interestScores E",
+          "claim": "Coaches pick teams and plan strategy.",
+          "source": "onet-coaches-and-scouts",
+          "result": "supported",
+          "why": "The task is listed. The ratings in the reason match O*NET.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "whoItFits.interestScores C",
+          "claim": "Teachers keep accurate records and follow state and school guidelines.",
+          "source": "onet-secondary-school-teachers",
+          "result": "supported",
+          "why": "Both tasks are listed. The five jobs are rated from 41 to 49, as the reason says.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "whoItFits.loveIt 1-4",
+          "claim": "Team sports and dance; explaining another way; how the body moves; preschool to high school",
+          "source": "shape-america-physical-education-teacher-standards",
+          "result": "supported",
+          "why": "The standards cover each of these: 2.a, 4.c, 1.c and preK-12.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "whoItFits.thinkTwice 1",
+          "claim": "Learning to teach is the center of this major.",
+          "source": "shape-america-physical-education-teacher-standards",
+          "result": "supported",
+          "why": "Most of the six standards are about planning, teaching and assessing.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "whoItFits.thinkTwice 2",
+          "claim": "A group of Alabama PE teachers says classes are often very large.",
+          "source": "alabama-physical-education-class-size",
+          "result": "supported",
+          "why": "The 2020 statement says that they’re “often required to teach classes of 75 students or more”.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "whoItFits.thinkTwice 3",
+          "claim": "Coaching and lesson planning can take some of them.",
+          "source": "bls-high-school-teachers",
+          "result": "supported",
+          "why": "The page says teachers often prepare lessons on evenings and weekends. The site refused a download, so the page was read with the page-reading tool, which returned these words.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "whoItFits.thinkTwice 3",
+          "claim": "Coaching and lesson planning can take some of them.",
+          "source": "bls-coaches-and-scouts",
+          "result": "supported",
+          "why": "The page says coaches’ hours may include evenings and weekends. The site refused a download, so the page was read with the page-reading tool, which returned these words.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "whoItFits.thinkTwice 4",
+          "claim": "Teaching may be stressful,",
+          "source": "bls-high-school-teachers",
+          "result": "supported",
+          "why": "The page says “teaching may be stressful”. The site refused a download, so the page was read with the page-reading tool, which returned these words.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "whoItFits.thinkTwice 4",
+          "claim": "and keeping order is part of it.",
+          "source": "onet-secondary-school-teachers",
+          "result": "supported",
+          "why": "The task is listed.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "whoItFits.thinkTwice 5",
+          "claim": "Programs aim for you to keep it up.",
+          "source": "shape-america-physical-education-teacher-standards",
+          "result": "supported",
+          "why": "Component 2.b says to achieve and maintain a healthy level of fitness throughout the program.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "careers.jobs high-school-teacher a",
+          "claim": "Some high school teachers specialize in PE.",
+          "source": "bls-high-school-teachers",
+          "result": "supported",
+          "why": "The page says others specialize in electives “such as art, music, or physical education”. The site refused a download, so the page was read with the page-reading tool, which returned these words.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "careers.jobs elementary-school-teacher a",
+          "claim": "Nearly all states require a licensed PE teacher for elementary PE.",
+          "source": "cdc-states-and-youth-fitness-test",
+          "result": "supported",
+          "why": "The quote is exact: 48 states, 96%. The reviewer note covers the older report that disagrees.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "careers.jobs middle-school-teacher a",
+          "claim": "The grades that a teaching license covers vary by state.",
+          "source": "eau-claire-physical-education",
+          "result": "source-problem",
+          "why": "The quote is exact, but it’s one college describing every state’s rules. The style guide allows a college’s page for that college only. The evidence already has state rules that differ: Iowa splits PE into K-8 and 5-12 (f101), and New Jersey’s license covers all public schools (f103). Use state or federal sources.",
+          "sendTo": "researcher"
+        },
+        {
+          "where": "careers.jobs coach-or-scout a",
+          "claim": "High schools typically hire their own staff to coach.",
+          "source": "bls-coaches-and-scouts",
+          "result": "supported",
+          "why": "The page says that they typically hire teachers or administrators at the school for most coaching jobs. The site refused a download, so the page was read with the page-reading tool, which returned these words.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "careers.jobs coach-or-scout b",
+          "claim": "In one Texas district, high school PE teachers must coach.",
+          "source": "judson-schools-physical-education-teacher",
+          "result": "supported",
+          "why": "The quote is exact, in a description revised May 13, 2025.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "careers.jobs health-education-specialist a",
+          "claim": "Typically takes a degree in health education or promotion.",
+          "source": "bls-health-education-specialists",
+          "result": "writing-problem",
+          "why": "The next sentence on the page says that employers may accept other majors, including business, social science, and healthcare and related fields (f120). The guide leaves that out, so the job looks more closed to PE majors than the source says. Add it. The site refused a download, so the page was read with the page-reading tool, which returned these words.",
+          "sendTo": "drafter"
+        },
+        {
+          "where": "careers.jobs health-education-specialist b",
+          "claim": "A PE-only degree may not qualify you for certification.",
+          "source": "nchec-ches-exam-eligibility",
+          "result": "supported",
+          "why": "The rule asks for a major in health education, or at least 25 semester credits or 37 quarter hours in it. “May not” fits. The site refused a download (too many requests), so the page was read with the page-reading tool.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "careers.whatAiChanges a",
+          "claim": "AI can help with lesson plans, tests",
+          "source": "colorado-physical-education-ai-presentation",
+          "result": "supported",
+          "why": "The slide on how AI can support teachers lists lesson plans and assessments.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "careers.whatAiChanges b",
+          "claim": "and emails to parents.",
+          "source": "nfhs-ai-in-athletic-departments",
+          "result": "supported",
+          "why": "The quote is exact. The article is about coaches and athletic directors, which fits this guide’s jobs.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "careers.whatAiChanges c",
+          "claim": "Speakers at a Colorado PE meeting say it can’t replace movement or relationships with students.",
+          "source": "colorado-physical-education-ai-presentation",
+          "result": "supported",
+          "why": "Both are on the slide “What AI Cannot Replace”. The guide credits the speakers, as it should. The text fits “Probably not”.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "careers.beforeFirstJob 1 a",
+          "claim": "Help at a camp, coach a youth team or babysit.",
+          "source": "hofstra-physical-education-careers",
+          "result": "supported",
+          "why": "The page suggests all three. It’s undated advice, and a reviewer note says so.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "careers.beforeFirstJob 1 b",
+          "claim": "James Madison University asks for proof of work like this.",
+          "source": "james-madison-physical-education-admission",
+          "result": "supported",
+          "why": "The page asks for at least 50 hours of documented work with children or young adults.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "careers.beforeFirstJob 2 a",
+          "claim": "For public schools, states generally require a background check, tests and student teaching (practice in a school).",
+          "source": "bls-high-school-teachers",
+          "result": "supported",
+          "why": "All three are in the page’s list, and “generally” is the page’s word. The site refused a download, so the page was read with the page-reading tool, which returned these words.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "careers.beforeFirstJob 3 a",
+          "claim": "Iowa asks PE teachers for a certificate in CPR, care for a stopped heart.",
+          "source": "iowa-teacher-endorsement-rule",
+          "result": "supported",
+          "why": "The rule asks for it in both PE endorsements, K-8 and 5-12.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "careers.beforeFirstJob 3 b",
+          "claim": "Teaching health takes separate approval.",
+          "source": "iowa-teacher-endorsement-rule",
+          "result": "writing-problem",
+          "why": "This is Iowa’s rule, but the sentence reads as if it’s true everywhere. New Jersey has one license for both (f103), and George Mason’s and Grand Valley State’s programs lead to both. Say “In Iowa”.",
+          "sendTo": "drafter"
+        },
+        {
+          "where": "getReady.howYouGetIn a",
+          "claim": "At some colleges, you apply to the teaching program after you start college.",
+          "source": "northern-iowa-physical-education-transfer-plan",
+          "result": "supported",
+          "why": "The checklist for the teacher program asks for a college GPA, a teaching course and an application.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "getReady.howYouGetIn b",
+          "claim": "At some colleges, you apply to the teaching program after you start college.",
+          "source": "grand-valley-state-physical-education",
+          "result": "supported",
+          "why": "The catalog calls it “Secondary admission to the College of Education”.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "getReady.whatToDo.highSchool a",
+          "claim": "Take biology, health and PE if you can.",
+          "source": "bemidji-state-physical-education-high-school-courses",
+          "result": "supported",
+          "why": "All three are on the recommended list. The link opens the first 2026-2027 catalog. The updated one has the same list.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "getReady.whatToDo.highSchool b",
+          "claim": "Help with a camp, youth team or other group of children.",
+          "source": "hofstra-physical-education-careers",
+          "result": "supported",
+          "why": "The page suggests work with children, including camps and youth teams.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "getReady.whatToDo.communityCollege a",
+          "claim": "Ask which anatomy, health and teaching classes count toward the major, not only which ones transfer.",
+          "source": "northern-iowa-physical-education-transfer-plan",
+          "result": "supported",
+          "why": "The plan matches anatomy and teaching classes to the major, and lists health classes for a health minor.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "getReady.collegesLookFor.everyone 1",
+          "claim": "Four-year colleges in one survey ranked grades and hard classes first.",
+          "source": "nacac-admission-factors",
+          "result": "supported",
+          "why": "The quote is exact. It covers NACAC member colleges, fall 2023.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "getReady.collegesLookFor.everyone 2",
+          "claim": "Some teaching programs set one.",
+          "source": "wisconsin-physical-education-admission",
+          "result": "supported",
+          "why": "The page sets a minimum of 2.75 to declare the major.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "getReady.collegesLookFor.everyone 2",
+          "claim": "Some teaching programs set one.",
+          "source": "grand-valley-state-physical-education",
+          "result": "supported",
+          "why": "The catalog sets a minimum of 2.7.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "getReady.collegesLookFor.everyone 3",
+          "claim": "James Madison University asks for proof of it by junior year.",
+          "source": "james-madison-physical-education-admission",
+          "result": "supported",
+          "why": "The page says by the end of fall semester of junior year.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "getReady.collegesLookFor.everyone 4",
+          "claim": "One Alabama college checks your background, fitness and basic skills.",
+          "source": "alabama-huntsville-physical-education-steps",
+          "result": "supported",
+          "why": "All three are in the steps for getting into the teacher program.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "getReady.collegesLookFor.transfer 1",
+          "claim": "One Virginia college expects one from in-state transfer students.",
+          "source": "james-madison-physical-education-transfer",
+          "result": "source-problem",
+          "why": "The passage is under “I am not planning to earn a transferrable associate degree for this major.” It doesn’t cover everyone transferring from a Virginia community college. It also says what makes a student “competitive”, not what’s required. Add that condition to f77, then limit the sentence to students without a transferable degree.",
+          "sendTo": "researcher"
+        },
+        {
+          "where": "getReady.collegesLookFor.transfer 2",
+          "claim": "That college looks for English, math, social science and lab science.",
+          "source": "james-madison-physical-education-transfer",
+          "result": "source-problem",
+          "why": "This is the same passage, with the same missing condition: it’s for students who aren’t earning a transferable associate degree.",
+          "sendTo": "researcher"
+        },
+        {
+          "where": "getReady.collegesLookFor.transfer 3",
+          "claim": "With too few, one Wisconsin college may make you wait for the major.",
+          "source": "wisconsin-physical-education-admission",
+          "result": "supported",
+          "why": "Declaring takes second-year standing, and transfer students who don’t meet the rules may start as pre-PE. A low GPA can cause the same wait.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "getReady.collegesLookFor.transfer 4",
+          "claim": "One Iowa college asks for one, plus an introductory teaching class.",
+          "source": "northern-iowa-physical-education-transfer-plan",
+          "result": "supported",
+          "why": "The checklist asks for both.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "getReady.tips 1",
+          "claim": "An Austin, Texas YMCA trains volunteers with no experience.",
+          "source": "austin-ymca-volunteer-coaches",
+          "result": "supported",
+          "why": "The quote is exact. The page gives no minimum age, so “Ask about age rules” is needed.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "getReady.tips 2",
+          "claim": "Find the transfer guide at the college you want. Ask its transfer advisor which classes to take where you are.",
+          "source": "james-madison-physical-education-transfer",
+          "result": "supported",
+          "why": "The quote is exact, and it points to both a guide and an advisor.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "getReady.tips 3",
+          "claim": "OpenStax has a free anatomy textbook online. It’s for college classes.",
+          "source": "openstax-anatomy-and-physiology",
+          "result": "supported",
+          "why": "The page says it’s free in web view or PDF, and that it follows most two-semester courses.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "getReady.tips 4",
+          "claim": "U.S. goals for PE programs encourage other ways to show skill and fitness.",
+          "source": "shape-america-physical-education-teacher-standards",
+          "result": "supported",
+          "why": "Footnote 2 says programs are “allowed and encouraged” to do this.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "source record",
+          "claim": "Physical Education, B.S. (Teacher Licensure), Updated 2026-2027 Undergraduate Catalog",
+          "source": "bemidji-state-physical-education",
+          "result": "source-problem",
+          "why": "The title doesn’t match the link. The link opens the first 2026-2027 catalog (20273). The updated one, marked current, is at the same address with 20275. Both list the same courses that the guide uses. Link to the current one, or correct the title.",
+          "sendTo": "researcher"
+        },
+        {
+          "where": "getReady",
+          "claim": "Left out: some PE teaching programs take a fifth year.",
+          "source": "grand-valley-state-physical-education",
+          "result": "writing-problem",
+          "why": "Grand Valley State puts the teaching internship in Year Five (f95), and James Madison’s program goes on to a fifth year. That changes time and cost, and the guide and its notes don’t say it. Add it, such as to the step on comparing programs, or explain in a note.",
+          "sendTo": "drafter"
+        },
+        {
+          "where": "getReady",
+          "claim": "Left out: a background check can stop a student from finishing.",
+          "source": "wisconsin-physical-education-admission",
+          "result": "writing-problem",
+          "why": "Wisconsin-Madison says that a student ruled out of time in schools by a background check may not be able to complete the degree or certification (f67). The guide says only that checks are required. Add the consequence, or explain in a note.",
+          "sendTo": "drafter"
+        }
+      ],
+      "quotes": []
+    },
+    {
+      "round": 2,
+      "date": "2027-01-01",
+      "results": [
+        {
+          "where": "whatItsLike.firstYearCourses",
+          "claim": "Individual and team sports; Introduction to education",
+          "source": "rhode-island-physical-education-plan",
+          "result": "supported",
+          "why": "Fixed. Anatomy and physiology is gone from the list. The new passage matches the plan: EDC 102 and EDC 230 are in Year One, and KIN 122 is in Year Two.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "whatItsLike.firstYearCourses",
+          "claim": "Personal health; Introduction to education; Teaching dance",
+          "source": "grand-valley-state-physical-education",
+          "result": "supported",
+          "why": "Checked again because the list changed. All three are still under Year One.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "whatItsLike.firstYearCourses",
+          "claim": "Personal health",
+          "source": "chattanooga-physical-education-plan",
+          "result": "supported",
+          "why": "Checked again because the list changed. HHP 1000, Personal Health, is in the first-year spring term.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "whatItsLike.inCollege.tags",
+          "claim": "How bodies move; First aid training",
+          "source": "bemidji-state-physical-education",
+          "result": "supported",
+          "why": "The new passage matches the page. One of two biology courses is required, and so are anatomy, biomechanics, exercise physiology, and first aid and CPR.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "whatItsLike.sliders light-science-to-science-heavy",
+          "claim": "Some colleges require anatomy (how the body is built) and how it moves.",
+          "source": "bemidji-state-physical-education",
+          "result": "supported",
+          "why": "Checked again with the new link and passage. All three courses are required.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "whatItsLike.sliders light-science-to-science-heavy",
+          "claim": "Some colleges require anatomy (how the body is built) and how it moves.",
+          "source": "northern-iowa-physical-education-catalog",
+          "result": "supported",
+          "why": "The reason now says that both colleges require the three courses, and the catalog lists them in the required core.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "whatItsLike.sliders light-math-to-math-heavy",
+          "claim": "Another requires a general math course.",
+          "source": "george-mason-physical-education",
+          "result": "supported",
+          "why": "Fixed. The degree requires 3 credits of Quantitative Reasoning. Only the choice of MATH 106 is a recommendation. The reason matches too.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "whatItsLike.sliders light-math-to-math-heavy",
+          "claim": "One college requires statistics.",
+          "source": "grand-valley-state-physical-education",
+          "result": "supported",
+          "why": "Checked again because the note changed. STA 215 is a required course.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "whoItFits.interestScores I",
+          "claim": "You study how bodies move.",
+          "source": "bemidji-state-physical-education",
+          "result": "supported",
+          "why": "Checked again with the new link. Biomechanics and exercise physiology are required.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "careers.jobs middle-school-teacher a",
+          "claim": "The grades that a PE license covers vary by state.",
+          "source": "iowa-teacher-endorsement-rule",
+          "result": "supported",
+          "why": "Fixed. The rule has one PE endorsement for K-8 and another for 5-12. It proves the sentence together with Minnesota’s rule.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "careers.jobs middle-school-teacher b",
+          "claim": "The grades that a PE license covers vary by state.",
+          "source": "minnesota-physical-education-teacher-rule",
+          "result": "supported",
+          "why": "Fixed. The quote is exact: one license covers prekindergarten through grade 12. The title, date and organization in the record match the page.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "careers.jobs health-education-specialist a",
+          "claim": "Usually takes a health education or promotion degree.",
+          "source": "bls-health-education-specialists",
+          "result": "supported",
+          "why": "The page says “typically need at least a bachelor’s degree in health education or health promotion”. The site refused a download, so the page was read with the page-reading tool, which confirmed these words.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "careers.jobs health-education-specialist b",
+          "claim": "Employers may accept others.",
+          "source": "bls-health-education-specialists",
+          "result": "supported",
+          "why": "Fixed. The guide now includes the page’s next sentence, and keeps “may”. The site refused a download, so the page was read with the page-reading tool, which confirmed these words.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "careers.jobs health-education-specialist c",
+          "claim": "PE alone may not earn certification.",
+          "source": "nchec-ches-exam-eligibility",
+          "result": "supported",
+          "why": "The rule asks for a major in health education, or at least 25 semester credits or 37 quarter hours in it. “May not” fits. The site refused a download (too many requests), so the page was read with the page-reading tool.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "careers.beforeFirstJob 2 a",
+          "claim": "States usually require tests, practice teaching and a background check.",
+          "source": "bls-high-school-teachers",
+          "result": "supported",
+          "why": "The page says requirements “generally involve” all three. The step’s title keeps the limit to public schools. The site refused a download, so the page was read with the page-reading tool, which confirmed these words.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "careers.beforeFirstJob 2 b",
+          "claim": "At one college, the check may block a degree.",
+          "source": "wisconsin-physical-education-admission",
+          "result": "supported",
+          "why": "Fixed. The quote is exact. Someone whose background check rules them out of field experiences “may not be able to complete the requirements for their degree or certification”.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "careers.beforeFirstJob 3 a",
+          "claim": "Iowa asks PE teachers for a certificate in CPR, care for a stopped heart.",
+          "source": "iowa-teacher-endorsement-rule",
+          "result": "supported",
+          "why": "The rule asks for it in both PE endorsements, K-8 and 5-12.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "careers.beforeFirstJob 3 b",
+          "claim": "Iowa approves health teachers separately.",
+          "source": "iowa-teacher-endorsement-rule",
+          "result": "supported",
+          "why": "Fixed. The sentence now names Iowa, and the rule lists health as its own endorsement.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "getReady.collegesLookFor.transfer 1",
+          "claim": "One Iowa college sets one for its teaching program.",
+          "source": "northern-iowa-physical-education-transfer-plan",
+          "result": "supported",
+          "why": "Fixed. This replaces the James Madison item. The checklist for Northern Iowa’s teacher program asks for a cumulative GPA of 2.5 or higher.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "getReady.collegesLookFor.transfer",
+          "claim": "Cut: what James Madison looks for in transfer students",
+          "source": "james-madison-physical-education-transfer",
+          "result": "supported",
+          "why": "Fixed. Both James Madison items are gone. The saved fact now gives the right condition and “competitive”, and the reviewer note explains the cut.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "getReady.pathway.highSchool.grade12 1; communityCollege.beforeTransfer 3",
+          "claim": "Ask if the teaching program takes an extra year; Check GPA and class rules, and any extra year",
+          "source": "grand-valley-state-physical-education",
+          "result": "supported",
+          "why": "Fixed. The teaching internship is in Year Five. Both routes now mention the extra year.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "getReady.pathway.highSchool.grade12 1; communityCollege.beforeTransfer 3",
+          "claim": "Ask if the teaching program takes an extra year; Check GPA and class rules, and any extra year",
+          "source": "james-madison-physical-education-admission",
+          "result": "supported",
+          "why": "The page lists rules for being admitted to a fifth year in the graduate program.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "source record",
+          "claim": "Physical Education, B.S. (Teacher Licensure), Updated 2026-2027 Undergraduate Catalog",
+          "source": "bemidji-state-physical-education",
+          "result": "supported",
+          "why": "Fixed. The link now opens the updated catalog (20275), which the page marks as current, and the title matches.",
+          "sendTo": "nobody"
+        }
+      ],
+      "quotes": []
+    }
+  ]
+}

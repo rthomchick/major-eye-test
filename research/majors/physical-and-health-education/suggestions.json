@@ -1,0 +1,27 @@
+{
+  "photo": {
+    "page": "https://unsplash.com/photos/group-of-people-running-on-stadium-atSaEOeE8Nk",
+    "id": "atSaEOeE8Nk",
+    "photographer": "Steven Lelham",
+    "profile": "https://unsplash.com/@slelham",
+    "cropCenter": {
+      "x": 70,
+      "y": 50
+    },
+    "why": "Runners and their long shadows on a red track, seen from above. It shows movement without showing a face, a body type or a logo. Free under the Unsplash License. The runners are right of center, so the crop sits there."
+  },
+  "videos": [
+    {
+      "link": "https://www.youtube.com/watch?v=UnWcpTTdzBQ",
+      "title": "Discover Physical Education Teaching at UNI",
+      "madeBy": "University of Northern Iowa",
+      "why": "Under two minutes, from January 2025, about this exact major. It lists captions that someone added. Not watched; it’s a college promotion."
+    },
+    {
+      "link": "https://www.youtube.com/watch?v=qhzt8vK4_e0",
+      "title": "Move. Teach. Lead.",
+      "madeBy": "SUNY Potsdam",
+      "why": "About 30 seconds, from December 2025, about a PE teaching degree. It lists captions beyond the automatic ones. Not watched; it’s a college promotion."
+    }
+  ]
+}

@@ -1,0 +1,1398 @@
+{
+  "id": "music-performance",
+  "version": "15f1a7a1b9fd",
+  "rounds": [
+    {
+      "round": 1,
+      "date": "2027-01-01",
+      "results": [
+        {
+          "where": "tagline",
+          "claim": "Get music ready at a very high level",
+          "source": "nasm-handbook-2025-26",
+          "result": "supported",
+          "why": "Word for word, in the section on the Bachelor of Music in Performance. It covers accredited programs, as the reviewer note says. I found no 2026-27 handbook, so this is the newest.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "tagline",
+          "claim": "then perform it alone and in groups.",
+          "source": "nasm-handbook-2025-26",
+          "result": "supported",
+          "why": "Word for word in the same section.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "whatItsLike.overview a",
+          "claim": "At music programs that meet national standards, this degree is normally split about evenly: performing, other music courses and general courses.",
+          "source": "nasm-handbook-2025-26",
+          "result": "supported",
+          "why": "The page gives 25–35% for each of the three, in the performance section. The next sentence says performing and other music courses together are normally at least 65%, which fits.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "whatItsLike.overview b",
+          "claim": "Their last year includes a recital, a concert you give.",
+          "source": "nasm-handbook-2025-26",
+          "result": "supported",
+          "why": "The handbook calls a senior recital “essential” for this degree.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "whatItsLike.overview c",
+          "claim": "Performers usually don’t need a degree to start,",
+          "source": "bls-musicians-and-singers",
+          "result": "supported",
+          "why": "The page-reading tool gave the same words as the saved passage. bls.gov refused the download, so a person should still compare them.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "whatItsLike.overview d",
+          "claim": "and many find only part-time or on-and-off work.",
+          "source": "bls-musicians-and-singers",
+          "result": "supported",
+          "why": "The page-reading tool gave the same words as the saved passage. bls.gov refused the download, so a person should still compare them.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "whatItsLike.overview e",
+          "claim": "By main job, more music graduates work in education or library jobs than as artists.",
+          "source": "nea-what-artists-study-2026",
+          "result": "writing-problem",
+          "why": "The figures are right (23% and 14%), but the sentence softens the main point. Only 14% worked as artists and 3% in other cultural jobs, so most music majors’ main job isn’t in the arts. The evidence flags ask the guide to say that plainly. Say it in words, such as “Most people who majored in music have a main job outside the arts.” Keep the education jobs if there’s room.",
+          "sendTo": "drafter"
+        },
+        {
+          "where": "whatItsLike.firstYearCourses",
+          "claim": "Private lessons",
+          "source": "florida-state-music-performance-winds-plan",
+          "result": "supported",
+          "why": "The plan has applied lessons in both first-year terms.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "whatItsLike.firstYearCourses",
+          "claim": "Music Theory I, Ear training",
+          "source": "florida-state-music-performance-winds-plan",
+          "result": "supported",
+          "why": "Both are in the first fall of the plan. The page calls the second one Sight Singing & Ear Training I.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "whatItsLike.firstYearCourses",
+          "claim": "Class piano",
+          "source": "florida-state-music-performance-winds-plan",
+          "result": "supported",
+          "why": "The sequence starts with Class Piano IA in a fall term, unless a student tests out. The term-by-term map doesn’t show class piano, so the first year is a fair reading and not a stated rule.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "whatItsLike.firstYearCourses",
+          "claim": "Private lessons, Music Theory I, ear training, chamber music",
+          "source": "alaska-anchorage-piano-performance-plan",
+          "result": "supported",
+          "why": "All are in Year 1, fall. The page calls ear training Aural Skills.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "whatItsLike.firstYearCourses",
+          "claim": "Ensemble (a music group)",
+          "source": "nasm-handbook-2025-26",
+          "result": "supported",
+          "why": "The handbook says ensembles “normally” continue through the whole degree, so that includes the first year.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "whatItsLike.inCollege 1",
+          "claim": "Private lessons",
+          "source": "florida-state-music-performance-winds-plan",
+          "result": "supported",
+          "why": "Word for word on the page, and nothing around it changes the meaning. The handbook also says professional programs normally require an hour of individual instruction a week, so this isn’t only one college’s rule.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "whatItsLike.inCollege 1",
+          "claim": "Private lessons",
+          "source": "alaska-anchorage-piano-performance-plan",
+          "result": "supported",
+          "why": "Private Lessons Piano is in the plan.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "whatItsLike.inCollege 2",
+          "claim": "Hours of practice",
+          "source": "western-connecticut-applied-lessons",
+          "result": "supported",
+          "why": "The page expects at least 9 hours a week from performance majors, on top of the lesson. One college, and the tag gives no number.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "whatItsLike.inCollege 2",
+          "claim": "Hours of practice",
+          "source": "north-greenville-music-practice",
+          "result": "supported",
+          "why": "The page recommends 18 hours a week for performance majors. One college, and teachers may set their own rules.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "whatItsLike.inCollege 3",
+          "claim": "Group rehearsals",
+          "source": "nasm-handbook-2025-26",
+          "result": "supported",
+          "why": "The handbook says ensembles normally continue through the whole degree.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "whatItsLike.inCollege 3",
+          "claim": "Group rehearsals",
+          "source": "cedarville-violin-performance-day",
+          "result": "supported",
+          "why": "One student’s Tuesday has an octet rehearsal and an orchestra rehearsal. That day the orchestra split up by instrument.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "whatItsLike.inCollege 4",
+          "claim": "Music theory",
+          "source": "wisconsin-music-performance-degree",
+          "result": "supported",
+          "why": "The page lists music theory in the performance curriculum.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "whatItsLike.inCollege 4",
+          "claim": "Music theory",
+          "source": "florida-state-music-performance-winds-plan",
+          "result": "supported",
+          "why": "The plan requires Music Theory I to IV.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "whatItsLike.inCollege 5",
+          "claim": "Final-year recital",
+          "source": "nasm-handbook-2025-26",
+          "result": "supported",
+          "why": "The handbook calls a senior recital “essential”.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "whatItsLike.atWork 1",
+          "claim": "Performing live",
+          "source": "onet-musician-interests",
+          "result": "supported",
+          "why": "Word for word on the page, and nothing around it changes the meaning.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "whatItsLike.atWork 2",
+          "claim": "Practice and rehearsals",
+          "source": "onet-musician-interests",
+          "result": "supported",
+          "why": "Word for word on the page, and nothing around it changes the meaning.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "whatItsLike.atWork 3",
+          "claim": "Learning new music",
+          "source": "onet-musician-interests",
+          "result": "supported",
+          "why": "Word for word on the page, and nothing around it changes the meaning.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "whatItsLike.atWork 4",
+          "claim": "Evening and weekend shows",
+          "source": "bls-musicians-and-singers",
+          "result": "supported",
+          "why": "The page-reading tool gave the same words as the saved passage. bls.gov refused the download, so a person should still compare them.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "whatItsLike.atWork 4",
+          "claim": "Evening and weekend shows",
+          "source": "bls-music-directors-and-composers",
+          "result": "supported",
+          "why": "The page-reading tool gave the same words as the saved passage. bls.gov refused the download, so a person should still compare them.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "whatItsLike.atWork 5",
+          "claim": "On-and-off work for many",
+          "source": "bls-musicians-and-singers",
+          "result": "supported",
+          "why": "The page-reading tool gave the same words as the saved passage. bls.gov refused the download, so a person should still compare them.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "whatItsLike.atWork 6",
+          "claim": "Teaching others",
+          "source": "bls-musicians-and-singers",
+          "result": "supported",
+          "why": "The page-reading tool gave the same words as the saved passage. bls.gov refused the download, so a person should still compare them. It says “some” musicians give lessons.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "whatItsLike.atWork 6",
+          "claim": "Teaching others",
+          "source": "onet-art-drama-and-music-teacher-interests",
+          "result": "supported",
+          "why": "All three tasks are on the page, for college teachers of art, drama and music.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "whatItsLike.sliders 1",
+          "claim": "You practice alone for hours each week, and you also rehearse with groups.",
+          "source": "western-connecticut-applied-lessons",
+          "result": "supported",
+          "why": "At least 9 hours a week for performance majors, as the reason says.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "whatItsLike.sliders 1",
+          "claim": "You practice alone for hours each week, and you also rehearse with groups.",
+          "source": "north-greenville-music-practice",
+          "result": "supported",
+          "why": "18 hours a week is recommended, as the reason says.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "whatItsLike.sliders 1",
+          "claim": "You practice alone for hours each week, and you also rehearse with groups.",
+          "source": "nasm-handbook-2025-26",
+          "result": "supported",
+          "why": "Ensembles normally run through the whole degree. Together these support a 3, and the reason says why a 2 is arguable.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "whatItsLike.sliders 1",
+          "claim": "You practice alone for hours each week, and you also rehearse with groups.",
+          "source": "onet-musician-interests",
+          "result": "supported",
+          "why": "The 77% in the reason matches the page.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "whatItsLike.sliders 2",
+          "claim": "Rehearsals and shows can be on any day or night, weekends included.",
+          "source": "bls-musicians-and-singers",
+          "result": "supported",
+          "why": "The page-reading tool gave the same words as the saved passage. bls.gov refused the download, so a person should still compare them. It supports a 4.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "whatItsLike.sliders 2",
+          "claim": "Rehearsals and shows can be on any day or night, weekends included.",
+          "source": "bls-music-directors-and-composers",
+          "result": "supported",
+          "why": "The page-reading tool gave the same words as the saved passage. bls.gov refused the download, so a person should still compare them.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "whatItsLike.sliders 2",
+          "claim": "Rehearsals and shows can be on any day or night, weekends included.",
+          "source": "onet-musician-interests",
+          "result": "supported",
+          "why": "The reason’s “half have a regular schedule” matches the 50% on the page.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "whatItsLike.sliders 3",
+          "claim": "Many performers find only part-time or on-and-off work.",
+          "source": "bls-musicians-and-singers",
+          "result": "supported",
+          "why": "The page-reading tool gave the same words as the saved passage. bls.gov refused the download, so a person should still compare them. The 48% who work for themselves is on the page too. It supports a 4.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "whatItsLike.sliders 3",
+          "claim": "Many performers find only part-time or on-and-off work.",
+          "source": "bls-postsecondary-teachers",
+          "result": "supported",
+          "why": "This backs the reason, which says most college teachers work full time. The page-reading tool gave the same words as the saved passage. bls.gov refused the download, so a person should still compare them.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "whatItsLike.sliders 4",
+          "claim": "Usually, performing takes no degree and college teaching takes graduate school.",
+          "source": "bls-musicians-and-singers",
+          "result": "supported",
+          "why": "The page-reading tool gave the same words as the saved passage. bls.gov refused the download, so a person should still compare them.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "whatItsLike.sliders 4",
+          "claim": "Usually, performing takes no degree and college teaching takes graduate school.",
+          "source": "bls-postsecondary-teachers",
+          "result": "supported",
+          "why": "The page-reading tool gave the same words as the saved passage. bls.gov refused the download, so a person should still compare them.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "whatItsLike.sliders 4",
+          "claim": "Usually, performing takes no degree and college teaching takes graduate school.",
+          "source": "onet-art-drama-and-music-teacher-interests",
+          "result": "supported",
+          "why": "51% said a master’s and 32% a doctorate, which supports the second half.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "whatItsLike.sliders 4",
+          "claim": "Usually, performing takes no degree and college teaching takes graduate school.",
+          "source": "usc-thornton-career-planning",
+          "result": "supported",
+          "why": "This backs the reason: the page says an orchestral musician will “most likely” need a master’s. The three together support a 3.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "whatItsLike.sliders 5",
+          "claim": "At some colleges, you take general math classes outside your music courses.",
+          "source": "florida-state-music-performance-winds-plan",
+          "result": "supported",
+          "why": "The plan has two math courses in general studies. A 1 agrees with the major’s math level.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "whatItsLike.sliders 5",
+          "claim": "At some colleges, you take general math classes outside your music courses.",
+          "source": "wisconsin-music-performance-degree",
+          "result": "supported",
+          "why": "The university asks for 6 credits of math or quantitative reasoning.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "whatItsLike.sliders 5",
+          "claim": "At some colleges, you take general math classes outside your music courses.",
+          "source": "west-florida-music-degrees",
+          "result": "supported",
+          "why": "The catalog advises Mathematical Thinking and Mathematics in Context.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "whatItsLike.dayInTheLife 1",
+          "claim": "9 am. Practice",
+          "source": "eastman-student-two-days",
+          "result": "supported",
+          "why": "Same time and activity on the page. The source is one student’s Wednesday in November 2013, and that student had two majors. The reviewer note says so.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "whatItsLike.dayInTheLife 1",
+          "claim": "Short sessions can be easier to fit in than one long one.",
+          "source": "cedarville-violin-performance-day",
+          "result": "supported",
+          "why": "The student says short, frequent practice is “a lot easier” than doing it all at once. One student, and the guide says “can be”.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "whatItsLike.dayInTheLife 2",
+          "claim": "10 am. Part-time campus job. A shift in the college’s admissions office.",
+          "source": "eastman-student-two-days",
+          "result": "supported",
+          "why": "Same time and job on the page.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "whatItsLike.dayInTheLife 3",
+          "claim": "1:30 pm. Piano class. You learn piano along with your main instrument.",
+          "source": "eastman-student-two-days",
+          "result": "supported",
+          "why": "Same time on the page. It says all students take a piano placement test, and how much piano class they take depends on instrument and major.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "whatItsLike.dayInTheLife 4",
+          "claim": "3:45 pm. Orchestra rehearsal",
+          "source": "eastman-student-two-days",
+          "result": "supported",
+          "why": "Same time on the page, for one of the school’s two orchestras.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "whatItsLike.dayInTheLife 4",
+          "claim": "Playing in groups usually lasts through the whole degree.",
+          "source": "nasm-handbook-2025-26",
+          "result": "supported",
+          "why": "The handbook says “normally”.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "whatItsLike.dayInTheLife 5",
+          "claim": "5:30 pm. Dinner and homework. There’s time for more practice too.",
+          "source": "eastman-student-two-days",
+          "result": "supported",
+          "why": "Same time on the page. The student usually gets about 3 hours of practice that night.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "whoItFits.interestScores.R",
+          "claim": "You use your hands or voice as you practice and perform.",
+          "source": "onet-musician-interests",
+          "result": "supported",
+          "why": "The rating in the reason matches the page: 31 of 100 for musicians and singers. The three ratings support a 2.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "whoItFits.interestScores.R",
+          "claim": "You use your hands or voice as you practice and perform.",
+          "source": "onet-music-director-interests",
+          "result": "supported",
+          "why": "The rating in the reason matches the page: 18 of 100 for music directors and composers.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "whoItFits.interestScores.R",
+          "claim": "You use your hands or voice as you practice and perform.",
+          "source": "onet-art-drama-and-music-teacher-interests",
+          "result": "supported",
+          "why": "The rating in the reason matches the page: 34 of 100 for college teachers of art, drama and music.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "whoItFits.interestScores.I",
+          "claim": "You study how music works in theory and history classes.",
+          "source": "onet-musician-interests",
+          "result": "supported",
+          "why": "The rating in the reason matches the page: 9 of 100 for musicians and singers. The three ratings support a 2, and Wisconsin’s page confirms theory and history.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "whoItFits.interestScores.I",
+          "claim": "You study how music works in theory and history classes.",
+          "source": "onet-music-director-interests",
+          "result": "supported",
+          "why": "The rating in the reason matches the page: 21 of 100 for music directors and composers.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "whoItFits.interestScores.I",
+          "claim": "You study how music works in theory and history classes.",
+          "source": "onet-art-drama-and-music-teacher-interests",
+          "result": "supported",
+          "why": "The rating in the reason matches the page: 52 of 100 for college teachers of art, drama and music.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "whoItFits.interestScores.A",
+          "claim": "You learn new music, decide how it should sound and perform it live.",
+          "source": "onet-musician-interests",
+          "result": "supported",
+          "why": "The rating in the reason matches the page: 94 of 100 for musicians and singers. The three ratings support a 5.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "whoItFits.interestScores.A",
+          "claim": "You learn new music, decide how it should sound and perform it live.",
+          "source": "onet-music-director-interests",
+          "result": "supported",
+          "why": "The rating in the reason matches the page: 100 of 100 for music directors and composers.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "whoItFits.interestScores.A",
+          "claim": "You learn new music, decide how it should sound and perform it live.",
+          "source": "onet-art-drama-and-music-teacher-interests",
+          "result": "supported",
+          "why": "The rating in the reason matches the page: 79 of 100 for college teachers of art, drama and music.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "whoItFits.interestScores.S",
+          "claim": "You rehearse with others, and you may teach lessons too.",
+          "source": "onet-musician-interests",
+          "result": "supported",
+          "why": "The rating in the reason matches the page: 40 of 100 for musicians and singers. The ratings support a 3 or a 4, as the reason says. The reviewer note explains why it can’t go above Enterprising.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "whoItFits.interestScores.S",
+          "claim": "You rehearse with others, and you may teach lessons too.",
+          "source": "onet-music-director-interests",
+          "result": "supported",
+          "why": "The rating in the reason matches the page: 34 of 100 for music directors and composers.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "whoItFits.interestScores.S",
+          "claim": "You rehearse with others, and you may teach lessons too.",
+          "source": "onet-art-drama-and-music-teacher-interests",
+          "result": "supported",
+          "why": "The rating in the reason matches the page: 100 of 100 for college teachers of art, drama and music.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "whoItFits.interestScores.E",
+          "claim": "You audition, promote your own music and may work for yourself.",
+          "source": "onet-musician-interests",
+          "result": "supported",
+          "why": "The rating in the reason matches the page: 40 of 100 for musicians and singers. The three ratings support a 3. Auditions and self-employment are on the BLS page, and promoting music is an O*NET task.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "whoItFits.interestScores.E",
+          "claim": "You audition, promote your own music and may work for yourself.",
+          "source": "onet-music-director-interests",
+          "result": "supported",
+          "why": "The rating in the reason matches the page: 64 of 100 for music directors and composers.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "whoItFits.interestScores.E",
+          "claim": "You audition, promote your own music and may work for yourself.",
+          "source": "onet-art-drama-and-music-teacher-interests",
+          "result": "supported",
+          "why": "The rating in the reason matches the page: 19 of 100 for college teachers of art, drama and music.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "whoItFits.interestScores.C",
+          "claim": "Little of this work is organizing records or data.",
+          "source": "onet-musician-interests",
+          "result": "supported",
+          "why": "The rating in the reason matches the page: 20 of 100 for musicians and singers. The average is the lowest of the six, as the reason says. That supports a 1.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "whoItFits.interestScores.C",
+          "claim": "Little of this work is organizing records or data.",
+          "source": "onet-music-director-interests",
+          "result": "supported",
+          "why": "The rating in the reason matches the page: 27 of 100 for music directors and composers.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "whoItFits.interestScores.C",
+          "claim": "Little of this work is organizing records or data.",
+          "source": "onet-art-drama-and-music-teacher-interests",
+          "result": "supported",
+          "why": "The rating in the reason matches the page: 27 of 100 for college teachers of art, drama and music.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "whoItFits.loveIt 1",
+          "claim": "You like performing for a live audience, alone and with groups.",
+          "source": "nasm-handbook-2025-26",
+          "result": "supported",
+          "why": "The handbook asks for both solo and group performances.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "whoItFits.loveIt 2",
+          "claim": "You like working on a piece again and again until you’ve mastered it.",
+          "source": "onet-musician-interests",
+          "result": "supported",
+          "why": "Matches the task of practicing “to master individual pieces of music”.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "whoItFits.loveIt 3",
+          "claim": "You like getting comments on your playing or singing from teachers and other students.",
+          "source": "eastman-student-two-days",
+          "result": "supported",
+          "why": "The page describes a weekly class where other students comment first, then the teacher. It’s about string majors at one school.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "whoItFits.loveIt 4",
+          "claim": "You like playing or singing in groups of different sizes.",
+          "source": "nasm-handbook-2025-26",
+          "result": "supported",
+          "why": "The handbook says ensembles should vary “both in size and nature”.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "whoItFits.thinkTwice 1",
+          "claim": "Many performers find only part-time or on-and-off work.",
+          "source": "bls-musicians-and-singers",
+          "result": "supported",
+          "why": "The page-reading tool gave the same words as the saved passage. bls.gov refused the download, so a person should still compare them.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "whoItFits.thinkTwice 2",
+          "claim": "Performers often work nights and weekends.",
+          "source": "bls-musicians-and-singers",
+          "result": "supported",
+          "why": "The page-reading tool gave the same words as the saved passage. bls.gov refused the download, so a person should still compare them.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "whoItFits.thinkTwice 3",
+          "claim": "You don’t want to practice for hours each week on top of your classes.",
+          "source": "western-connecticut-applied-lessons",
+          "result": "supported",
+          "why": "The page counts practice hours on top of the lesson.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "whoItFits.thinkTwice 3",
+          "claim": "You don’t want to practice for hours each week on top of your classes.",
+          "source": "north-greenville-music-practice",
+          "result": "supported",
+          "why": "18 hours a week is recommended for performance majors.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "whoItFits.thinkTwice 4",
+          "claim": "You don’t want your place in the major to depend on how well you perform.",
+          "source": "wisconsin-music-performance-degree",
+          "result": "supported",
+          "why": "Students have to pass a playing exam at least once a year. One who doesn’t gets a warning and a term to improve.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "whoItFits.thinkTwice 4",
+          "claim": "You don’t want your place in the major to depend on how well you perform.",
+          "source": "florida-state-music-performance-winds-plan",
+          "result": "supported",
+          "why": "A student who doesn’t move up a level after 3 semesters has to leave the music school.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "whoItFits.thinkTwice 4",
+          "claim": "You don’t want your place in the major to depend on how well you perform.",
+          "source": "nasm-students-and-parents",
+          "result": "supported",
+          "why": "The page says some programs test students later to decide who “may continue as a music major”.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "whoItFits.thinkTwice 5",
+          "claim": "It may take many auditions to get hired.",
+          "source": "bls-musicians-and-singers",
+          "result": "supported",
+          "why": "The page-reading tool gave the same words as the saved passage. bls.gov refused the download, so a person should still compare them.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "careers.jobs 1 a",
+          "claim": "For classical music or opera, this degree is one way to train.",
+          "source": "bls-musicians-and-singers",
+          "result": "supported",
+          "why": "The page-reading tool gave the same words as the saved passage. bls.gov refused the download, so a person should still compare them.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "careers.jobs 1 b",
+          "claim": "Usually only big-budget orchestras hire full time.",
+          "source": "league-of-american-orchestras-2023-methodology",
+          "result": "supported",
+          "why": "Word for word: “only larger budget orchestras are typically able to provide full-time musician employment”.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "careers.jobs 2 a",
+          "claim": "Directors may perform in a group before leading one.",
+          "source": "bls-music-directors-and-composers",
+          "result": "supported",
+          "why": "The page-reading tool gave the same words as the saved passage. bls.gov refused the download, so a person should still compare them. The page says “may work”.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "careers.jobs 2 b",
+          "claim": "Some employers may prefer a master’s, a degree after a bachelor’s.",
+          "source": "bls-music-directors-and-composers",
+          "result": "supported",
+          "why": "The page-reading tool gave the same words as the saved passage. bls.gov refused the download, so a person should still compare them.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "careers.jobs 3 a",
+          "claim": "After this major, this path usually takes graduate school.",
+          "source": "onet-art-drama-and-music-teacher-interests",
+          "result": "supported",
+          "why": "51% said a master’s is required and 32% a doctorate. The survey covers art, drama and music teachers together.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "careers.jobs 3 b",
+          "claim": "Doctoral programs usually take several years.",
+          "source": "bls-postsecondary-teachers",
+          "result": "supported",
+          "why": "The page-reading tool gave the same words as the saved passage. bls.gov refused the download, so a person should still compare them. It’s about all subjects.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "careers.whatAiChanges a",
+          "claim": "Some worry that AI in recordings could replace people’s work.",
+          "source": "copyright-office-ai-digital-replicas",
+          "result": "supported",
+          "why": "Word for word. The report says “concerns have been raised”, and the guide keeps it as a worry.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "careers.whatAiChanges b",
+          "claim": "Performing live stays hands-on.",
+          "source": "onet-musician-interests",
+          "result": "writing-problem",
+          "why": "The source only proves that performing live is a core task, rated 97 of 100 for importance. It doesn’t mention AI, say the work is hands-on or say what will stay the same. The reviewer note admits that this is the drafter’s own reading. Say only what the page shows, such as “Performing live is still a core part of a musician’s job.”",
+          "sendTo": "drafter"
+        },
+        {
+          "where": "careers.whatAiChanges c",
+          "claim": "Interest in live music is expected to help demand.",
+          "source": "bls-musicians-and-singers",
+          "result": "writing-problem",
+          "why": "The sentence is right, but it’s only the good half. The very next BLS sentence starts with “However” and says fewer people at classical concerts and in church activities may slow job growth for musicians and singers (f143). The reviewer note says this was cut for space. Classical music is a main path for this major, so put both halves in, or cut this one. bls.gov refused the download, so I used the page-reading tool. It gave the first sentence and the start of the second word for word, and summed up the rest of the second.",
+          "sendTo": "drafter"
+        },
+        {
+          "where": "careers.beforeFirstJob 1 a",
+          "claim": "Start a band, work with local artists",
+          "source": "usc-thornton-career-planning",
+          "result": "supported",
+          "why": "Word for word. It’s advice to college students, from 2017 and updated in March 2025.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "careers.beforeFirstJob 1 b",
+          "claim": "or volunteer with a local arts group.",
+          "source": "moorhead-music-performance-career-map",
+          "result": "supported",
+          "why": "The page suggests this in the first year, with local groups as examples.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "careers.beforeFirstJob 2 a",
+          "claim": "Use it to show your work.",
+          "source": "moorhead-music-performance-career-map",
+          "result": "supported",
+          "why": "Word for word. The page suggests it in the second year.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "careers.beforeFirstJob 2 b",
+          "claim": "In the arts, getting work depends more on auditions and portfolios than on degrees.",
+          "source": "nasm-students-and-parents",
+          "result": "supported",
+          "why": "Word for word on the page, and nothing around it changes the meaning.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "careers.beforeFirstJob 3 a",
+          "claim": "It may take many auditions to get hired.",
+          "source": "bls-musicians-and-singers",
+          "result": "supported",
+          "why": "The page-reading tool gave the same words as the saved passage. bls.gov refused the download, so a person should still compare them.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "careers.beforeFirstJob 3 b",
+          "claim": "Teaching lessons or writing music can add income.",
+          "source": "usc-thornton-career-planning",
+          "result": "supported",
+          "why": "The page lists both as ways to “supplement a performance career”.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "getReady.howYouGetIn a",
+          "claim": "Most music programs require an audition, to get in or to set your level.",
+          "source": "nasm-students-and-parents",
+          "result": "supported",
+          "why": "Word for word on the page, and nothing around it changes the meaning.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "getReady.howYouGetIn",
+          "claim": "Left out: you may have to apply to the music program as well as the college.",
+          "source": "carnegie-mellon-music-admission",
+          "result": "writing-problem",
+          "why": "The plan asked about this (q13) and the evidence answers it. Carnegie Mellon needs two applications (f74), and Wisconsin says a student has to be admitted by both the university and the music school (f73). Ohio State’s tips page also says the two are “often” separate. Nothing in the guide says so, and a student who sends only one could miss out. A grade 12 step could say “Ask if the music program has its own application”.",
+          "sendTo": "drafter"
+        },
+        {
+          "where": "getReady.whereToCheck",
+          "claim": "Check each college’s site for audition music and dates.",
+          "source": "ohio-state-music-audition-tips",
+          "result": "supported",
+          "why": "The page says audition requirements are “probably on their website”.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "getReady.whereToCheck",
+          "claim": "Some want recordings first.",
+          "source": "carnegie-mellon-music-admission",
+          "result": "supported",
+          "why": "The page lists the instruments that need a recording first.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "getReady.whereToCheck",
+          "claim": "Some want recordings first.",
+          "source": "florida-state-music-admissions",
+          "result": "supported",
+          "why": "The page requires prescreening recordings for some instruments and programs.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "getReady.whatToDo.highSchool a",
+          "claim": "Take lessons if you can,",
+          "source": "ohio-state-music-audition-tips",
+          "result": "supported",
+          "why": "Word for word on the page, and nothing around it changes the meaning.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "getReady.whatToDo.highSchool b",
+          "claim": "perform often",
+          "source": "ohio-state-music-audition-tips",
+          "result": "supported",
+          "why": "Word for word on the page, and nothing around it changes the meaning.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "getReady.whatToDo.highSchool c",
+          "claim": "and take music theory if your high school offers it.",
+          "source": "ohio-state-music-audition-tips",
+          "result": "supported",
+          "why": "Word for word on the page, and nothing around it changes the meaning.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "getReady.whatToDo.communityCollege a",
+          "claim": "Keep up lessons and music groups, though they may not count later.",
+          "source": "usc-thornton-transfer",
+          "result": "supported",
+          "why": "Word for word. One college, and the guide says “may not”.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "getReady.whatToDo.communityCollege b",
+          "claim": "Keep up lessons and music groups, though they may not count later.",
+          "source": "university-of-washington-music-transfer",
+          "result": "supported",
+          "why": "The page says up to two years of these “MAY transfer”, after the audition.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "getReady.whatToDo.communityCollege c",
+          "claim": "Ask which credits count toward the major.",
+          "source": "usc-thornton-transfer",
+          "result": "supported",
+          "why": "The page explains the difference between credit toward the degree’s units and credit for a required course.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "getReady.collegesLookFor.everyone 1",
+          "claim": "Quality counts more than how hard the piece is, Ohio State says.",
+          "source": "ohio-state-music-audition-tips",
+          "result": "supported",
+          "why": "Word for word on the page, and nothing around it changes the meaning.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "getReady.collegesLookFor.everyone 1",
+          "claim": "How well you perform",
+          "source": "nasm-handbook-2025-26",
+          "result": "supported",
+          "why": "Word for word on the page, and nothing around it changes the meaning.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "getReady.collegesLookFor.everyone 2",
+          "claim": "Pepperdine looks for good players who can grow as professionals.",
+          "source": "pepperdine-music-audition-tips",
+          "result": "supported",
+          "why": "Word for word on the page, and nothing around it changes the meaning.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "getReady.collegesLookFor.everyone 3",
+          "claim": "Ohio State says to be ready for scales and reading music on sight.",
+          "source": "ohio-state-music-audition-tips",
+          "result": "supported",
+          "why": "The page says to be prepared for scales, and that you “may” be asked to sight-read.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "getReady.collegesLookFor.everyone 4",
+          "claim": "In one survey, colleges said grades and hard courses matter most.",
+          "source": "nacac-admission-factors",
+          "result": "supported",
+          "why": "Word for word, for fall 2023. I found no newer survey. The title says it’s about the college, not the music program.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "getReady.collegesLookFor.transfer 1",
+          "claim": "Central Washington requires one, even from former music majors.",
+          "source": "central-washington-music-transfer",
+          "result": "supported",
+          "why": "Word for word on the page, and nothing around it changes the meaning.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "getReady.collegesLookFor.transfer 2",
+          "claim": "UC Santa Barbara suggests theory, piano, music history and lessons.",
+          "source": "uc-santa-barbara-music-transfer",
+          "result": "supported",
+          "why": "Word for word. It’s for the Bachelor of Music, which is the right degree. The page also suggests ensembles, and languages for some students.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "getReady.pathway.highSchool.grades9And10 1",
+          "claim": "Join a band, choir, orchestra or small group",
+          "source": "ohio-state-music-audition-tips",
+          "result": "supported",
+          "why": "The page suggests honor ensembles and chamber groups. It doesn’t name a grade, and the reviewer note says so.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "getReady.pathway.highSchool.grades9And10 1",
+          "claim": "Join a band, choir, orchestra or small group",
+          "source": "nasm-students-and-parents",
+          "result": "supported",
+          "why": "The page says to seek “ensemble experiences of all kinds”.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "getReady.pathway.highSchool.grades9And10 2",
+          "claim": "Learn some piano if you can",
+          "source": "nasm-students-and-parents",
+          "result": "supported",
+          "why": "The page says students with keyboard skills have “a head start”.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "getReady.pathway.highSchool.grades9And10 3",
+          "claim": "Listen to recordings and go to live concerts",
+          "source": "ohio-state-music-audition-tips",
+          "result": "supported",
+          "why": "Word for word, under “start years in advance”.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "getReady.pathway.highSchool.grade11 1",
+          "claim": "Read the audition rules for each college",
+          "source": "ohio-state-music-audition-tips",
+          "result": "supported",
+          "why": "Word for word on the page, and nothing around it changes the meaning.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "getReady.pathway.highSchool.grade11 2",
+          "claim": "Find pieces that more than one college accepts",
+          "source": "eastman-junior-checklist",
+          "result": "supported",
+          "why": "Word for word, in a checklist for high school juniors. It’s from May 2013, but the advice doesn’t depend on the date.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "getReady.pathway.highSchool.grade11 3",
+          "claim": "Study music theory in a class or on your own",
+          "source": "eastman-junior-checklist",
+          "result": "supported",
+          "why": "The page suggests it for the summer after 11th grade and for 12th grade.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "getReady.pathway.highSchool.grade12 1",
+          "claim": "In the fall, ask each program about auditions",
+          "source": "west-florida-music-degrees",
+          "result": "supported",
+          "why": "Word for word: “in the fall semester of their senior year”. Some deadlines come early, such as December 1 at Florida State and Carnegie Mellon, so “early in the fall” would be safer.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "getReady.pathway.highSchool.grade12 2",
+          "claim": "Check when audition recordings are due",
+          "source": "florida-state-music-admissions",
+          "result": "supported",
+          "why": "The page has a due date for these recordings.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "getReady.pathway.highSchool.grade12 2",
+          "claim": "Check when audition recordings are due",
+          "source": "carnegie-mellon-music-admission",
+          "result": "supported",
+          "why": "The page has a due date for all music materials.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "getReady.pathway.highSchool.grade12 3",
+          "claim": "Apply to several colleges so you have a choice",
+          "source": "ohio-state-music-audition-tips",
+          "result": "supported",
+          "why": "The page says “more than two schools so you will have a choice”.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "getReady.pathway.highSchool.firstYearOfCollege 1",
+          "claim": "Ask what you have to pass to stay in the major",
+          "source": "wisconsin-music-performance-degree",
+          "result": "supported",
+          "why": "The page has a playing exam at least once a year.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "getReady.pathway.highSchool.firstYearOfCollege 1",
+          "claim": "Ask what you have to pass to stay in the major",
+          "source": "florida-state-music-performance-winds-plan",
+          "result": "supported",
+          "why": "The plan limits how long a student can stay at one level.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "getReady.pathway.highSchool.firstYearOfCollege 1",
+          "claim": "Ask what you have to pass to stay in the major",
+          "source": "nasm-students-and-parents",
+          "result": "supported",
+          "why": "The page says some programs test students later.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "getReady.pathway.highSchool.firstYearOfCollege 2",
+          "claim": "Try short practice sessions through the day",
+          "source": "cedarville-violin-performance-day",
+          "result": "supported",
+          "why": "One first-year student’s advice, given as something to try.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "getReady.pathway.communityCollege.atCommunityCollege 1",
+          "claim": "Ask about transfer rules in your first term",
+          "source": "nasm-students-and-parents",
+          "result": "supported",
+          "why": "The page says “at the beginning of the freshman year”.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "getReady.pathway.communityCollege.atCommunityCollege 2",
+          "claim": "Take theory, piano, lessons and a music group",
+          "source": "uc-santa-barbara-music-transfer",
+          "result": "supported",
+          "why": "All four are on the page.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "getReady.pathway.communityCollege.atCommunityCollege 2",
+          "claim": "Take theory, piano, lessons and a music group",
+          "source": "nasm-handbook-2025-26",
+          "result": "supported",
+          "why": "The handbook’s two-year transfer program has lessons and a music group throughout, plus keyboard skills.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "getReady.pathway.communityCollege.atCommunityCollege 3",
+          "claim": "Finish the whole theory series if you can",
+          "source": "bowling-green-music-placement",
+          "result": "writing-problem",
+          "why": "The guide turns one state’s exception into advice for everyone. Bowling Green accepts the full series only from “an Ohio school covered by the state’s transfer assurance policies”. Its usual rule is that theory credits don’t count. Two other sources point the other way: the University of Washington says “the sooner you can transfer” the better (f106), and USC gives no course credit for theory (f99). Swap it for a question, such as “Ask if your theory classes will count”.",
+          "sendTo": "drafter"
+        },
+        {
+          "where": "getReady.pathway.communityCollege.beforeTransfer 1",
+          "claim": "Apply early so you don’t miss an audition date",
+          "source": "university-of-washington-music-transfer",
+          "result": "supported",
+          "why": "Word for word on the page, and nothing around it changes the meaning.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "getReady.pathway.communityCollege.beforeTransfer 2",
+          "claim": "Ask how many more years the degree will take",
+          "source": "university-of-washington-music-transfer",
+          "result": "writing-problem",
+          "why": "This softens a hard fact into a question. The page says most of its music programs take “at least 3, but more typically, 4 years” after transfer, even with an associate degree (f87). Other pages in the evidence agree that transfer can cost time: USC says 3 or more years, and Southern Miss says students can lose “quite a bit of time” (f90). A community college student may plan on two. Say it plainly and name the college, such as “At the University of Washington, most music programs take several more years after transfer, even with an associate degree.” Then tell students to ask.",
+          "sendTo": "drafter"
+        },
+        {
+          "where": "getReady.pathway.communityCollege.beforeTransfer 3",
+          "claim": "Save each class plan (syllabus) and final exam",
+          "source": "university-of-washington-music-transfer",
+          "result": "supported",
+          "why": "Word for word on the page, and nothing around it changes the meaning.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "getReady.pathway.communityCollege.afterTransfer 1",
+          "claim": "Take any theory and piano placement tests",
+          "source": "southern-mississippi-music-transfer",
+          "result": "supported",
+          "why": "The page has both tests. It recommends taking the theory one in the spring, before starting.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "getReady.pathway.communityCollege.afterTransfer 1",
+          "claim": "Take any theory and piano placement tests",
+          "source": "uc-santa-barbara-music-transfer",
+          "result": "supported",
+          "why": "The page has a theory and musicianship placement exam at the start of fall.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "getReady.pathway.communityCollege.afterTransfer 2",
+          "claim": "Check that your credits were counted correctly",
+          "source": "southern-mississippi-music-transfer",
+          "result": "supported",
+          "why": "The page says to check in the first semester that “everything looks correct”.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "getReady.pathway.communityCollege.afterTransfer 3",
+          "claim": "Ask which level of lessons you start in",
+          "source": "usc-thornton-transfer",
+          "result": "supported",
+          "why": "The page says the audition decides the level of lessons.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "getReady.tips 1",
+          "claim": "Use the free lessons at musictheory.net",
+          "source": "musictheory-net-faq",
+          "result": "supported",
+          "why": "Word for word. The site is free and has no ads, but it does sell apps.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "getReady.tips 1",
+          "claim": "or the free online textbook Open Music Theory.",
+          "source": "open-music-theory-introduction",
+          "result": "supported",
+          "why": "Word for word on the page, and nothing around it changes the meaning.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "getReady.tips 2",
+          "claim": "Ask if a public library lends them. Nashville’s and Brooklyn’s do, but only to adults with a library card.",
+          "source": "nashville-library-of-things",
+          "result": "source-problem",
+          "why": "The passage is exact and the guide is honest about the rule. But the tip is only for high school students, and the page lends only to people 18 and older, so most of them can’t use it. Find a source for instruments that students under 18 can borrow, such as through a school district or a youth program. If there isn’t one, the drafter could mark this tip for both routes, because many community college students are 18 or older.",
+          "sendTo": "researcher"
+        },
+        {
+          "where": "getReady.tips 2",
+          "claim": "Ask if a public library lends them. Nashville’s and Brooklyn’s do, but only to adults with a library card.",
+          "source": "brooklyn-library-instrument-lending",
+          "result": "source-problem",
+          "why": "Same problem. The page lends only to an “adult patron (18+)”, and only the cardholder can pick the instrument up.",
+          "sendTo": "researcher"
+        },
+        {
+          "where": "getReady.tips 3",
+          "claim": "You may not need one. Northwestern doesn’t require a professional studio. Ask each college what it accepts.",
+          "source": "northwestern-music-auditions",
+          "result": "writing-problem",
+          "why": "The passage is exact, but the guide leaves out the condition in the next sentence. It says “the most important aspect is that the sound quality of your recording is excellent, so find a good microphone”. Without it, a student might send a poor recording. Add that the sound has to be excellent.",
+          "sendTo": "drafter"
+        },
+        {
+          "where": "getReady.tips 4",
+          "claim": "Santa Rosa Junior College has practice rooms for music students",
+          "source": "santa-rosa-junior-college-music-resources",
+          "result": "supported",
+          "why": "Word for word, for anyone in a music course. A key needs a $20 deposit that’s paid back.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "getReady.tips 4",
+          "claim": "and lends some instruments to its groups.",
+          "source": "santa-rosa-junior-college-music-resources",
+          "result": "supported",
+          "why": "Word for word, for students in an approved performance group.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "getReady.tips 5",
+          "claim": "The Association of Concert Bands has a list you can search by city or distance.",
+          "source": "concert-bands-find-a-band",
+          "result": "supported",
+          "why": "Word for word. It lists only member bands that chose to take part. If the page asks for a login, it says to select “cancel”.",
+          "sendTo": "nobody"
+        }
+      ],
+      "quotes": [
+        {
+          "words": "The reason I play music is actually to figure out who did it and why.",
+          "link": "https://www.brown.edu/news/2026-05-01/yo-yo-ma-brown",
+          "result": "supported",
+          "why": "Word for word on Brown’s own page, which gives it as an excerpt from Yo-Yo Ma’s talk there on April 30, 2026. It’s from a part about favorite college subjects, and nothing around it changes the meaning."
+        },
+        {
+          "words": "this guesswork is the lifelong task of all performing musicians",
+          "link": "https://leonardbernstein.com/lectures/television-scripts/young-peoples-concerts/sound-of-an-orchestra",
+          "result": "supported",
+          "why": "Word for word in the script by Leonard Bernstein, first broadcast on December 14, 1965. “Guesswork” is about the sound Haydn wanted, as the setup line says. It’s part of a longer sentence that goes on to name study and research."
+        }
+      ]
+    },
+    {
+      "round": 2,
+      "date": "2027-01-01",
+      "results": [
+        {
+          "where": "whatItsLike.overview e",
+          "claim": "By main job, far more music graduates work outside the arts than in them.",
+          "source": "nea-what-artists-study-2026",
+          "result": "writing-problem",
+          "why": "The hard fact is now there, and the figures are right (14% artists, 3% other cultural jobs). But “outside the arts” isn’t what the report counted. Its note 13 says people whose main job is teaching, “including arts-related subjects”, go with education jobs and not with artists. So music teachers are in the larger group, and this guide lists college music teaching as one of its jobs. Round 1’s suggested wording had the same flaw. Say what was counted, such as “By main job, far more music graduates teach or work in other fields than work as artists.” That fits the limit.",
+          "sendTo": "drafter"
+        },
+        {
+          "where": "careers.whatAiChanges b",
+          "claim": "Performing live is a core part of a musician’s job.",
+          "source": "onet-musician-interests",
+          "result": "supported",
+          "why": "The page marks this task “Core” and rates it 97 for importance. The sentence no longer says anything about AI or what will stay the same. The line about interest in live music was cut, so round 1’s other problem here is gone too.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "getReady.whereToCheck",
+          "claim": "Check each college’s site for audition rules.",
+          "source": "ohio-state-music-audition-tips",
+          "result": "supported",
+          "why": "The page says to use the school’s audition requirements, “Probably on their website.”",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "getReady.whereToCheck",
+          "claim": "Some have a separate music application.",
+          "source": "carnegie-mellon-music-admission",
+          "result": "supported",
+          "why": "The page says applicants must apply to the university on the Common App and to the School of Music on Acceptd. This fixes what round 1 said was left out.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "getReady.whereToCheck",
+          "claim": "Some have a separate music application.",
+          "source": "wisconsin-music-performance-degree",
+          "result": "supported",
+          "why": "The page says students must apply to and be admitted by both the university and the music school, and must also complete an application and pass an audition.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "getReady.whatToDo.communityCollege a",
+          "claim": "Keep up lessons and music groups.",
+          "source": "usc-thornton-transfer",
+          "result": "writing-problem",
+          "why": "The advice matches the page, but the fix dropped the warning that was here in round 1. The same passage goes on to say these courses “may not directly transfer for credit”, and the University of Washington says lessons and ensembles “don’t typically transfer”. Now no line says this, and the step that asks what will count names lessons and theory but not music groups. A student could pay for classes that don’t count. One wording that fits the limit: “Keep up lessons and music groups. At some colleges they may not count, and the degree can still take years.”",
+          "sendTo": "drafter"
+        },
+        {
+          "where": "getReady.whatToDo.communityCollege b",
+          "claim": "Most University of Washington music degrees still take years after transfer.",
+          "source": "university-of-washington-music-transfer",
+          "result": "supported",
+          "why": "The page says most programs take at least 3 years, more typically 4, even with an associate degree. The guide now states this and names the college. “Years” is less exact than the page, because the guide can’t type the figure. The reviewer note gives it.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "getReady.pathway.communityCollege.atCommunityCollege 3",
+          "claim": "Ask if lessons and theory count toward the major",
+          "source": "bowling-green-music-placement",
+          "result": "supported",
+          "why": "The page says theory credits from other colleges typically don’t meet the degree’s requirements, except a full series from certain Ohio schools. Asking is the right advice, and the old step is gone.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "getReady.pathway.communityCollege.atCommunityCollege 3",
+          "claim": "Ask if lessons and theory count toward the major",
+          "source": "usc-thornton-transfer",
+          "result": "supported",
+          "why": "The page says the music school gives no subject credit for private lessons or music theory, though USC may count the units.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "getReady.pathway.communityCollege.beforeTransfer 2",
+          "claim": "Ask how many more years the degree will take",
+          "source": "university-of-washington-music-transfer",
+          "result": "supported",
+          "why": "The step hasn’t changed, but the hard fact behind it is now stated in the advice at the top of this route. That settles round 1’s problem.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "getReady.tips 2",
+          "claim": "Vermont Folklife lends stringed ones free.",
+          "source": "vermont-folklife-instrument-loans",
+          "result": "supported",
+          "why": "The page says it lends “mostly stringed” instruments at no cost to people 25 and under, so high school students can use it. It’s one program in Vermont. The page doesn’t say whether borrowers have to live there, and the reviewer note says so.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "getReady.tips 2",
+          "claim": "A parent or caregiver pays for damage.",
+          "source": "vermont-folklife-instrument-loans",
+          "result": "supported",
+          "why": "For anyone 18 or younger, the parent or primary caregiver signs. The signer agrees to pay for repair or replacement if the instrument is damaged, lost, stolen or not returned.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "getReady.tips 3",
+          "claim": "Northwestern doesn’t require a professional studio",
+          "source": "northwestern-music-auditions",
+          "result": "supported",
+          "why": "Word for word on the page.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "getReady.tips 3",
+          "claim": "but the sound has to be excellent.",
+          "source": "northwestern-music-auditions",
+          "result": "source-problem",
+          "why": "The sentence is true and fixes round 1’s problem, but the saved passage doesn’t prove it. Add the page’s next sentence to the passage for f148 and in the guide: “The most important aspect is that the sound quality of your recording is excellent, so find a good microphone and play your recording for multiple people before you submit it.”",
+          "sendTo": "researcher"
+        }
+      ]
+    },
+    {
+      "round": 3,
+      "date": "2027-01-02",
+      "results": [
+        {
+          "where": "whatItsLike.overview e",
+          "claim": "By main job, far more music graduates teach or work in other fields than work as artists.",
+          "source": "nea-what-artists-study-2026",
+          "result": "supported",
+          "why": "Fixed. The report says 14% of workers who majored in music were artists, so the rest, teachers included, are the far larger group. Its note 13 counts people who mainly teach, “including arts-related subjects”, with education jobs, and the sentence now matches that. It covers workers with a bachelor’s or higher in any music major, not performance alone, and the reviewer note says so.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "getReady.whatToDo.communityCollege a",
+          "claim": "Keep up lessons and music groups.",
+          "source": "usc-thornton-transfer",
+          "result": "supported",
+          "why": "Fixed. The warning is back, right after this advice. The page encourages both for all performance majors, and says “it is important for students to continue investing in their musical development in these ways”.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "getReady.whatToDo.communityCollege a",
+          "claim": "They may not count toward the degree,",
+          "source": "usc-thornton-transfer",
+          "result": "supported",
+          "why": "The same passage says these courses “may not directly transfer for credit in their programs at USC”. The page adds that lessons may count as units but not in place of a required course, and that some music groups may meet a requirement, so “may not” is right. It’s one college, and the University of Washington’s page says much the same.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "getReady.whatToDo.communityCollege b",
+          "claim": "which can take years after transfer.",
+          "source": "university-of-washington-music-transfer",
+          "result": "supported",
+          "why": "The page says most programs take “at least 3, but more typically, 4 years” after transfer, even with an associate degree. “Can” is fair without the college’s name, and USC’s page also says “3 or more years”. It’s less pointed than round 2’s line, because it no longer says “most” or names the college. The reviewer note gives the figures and the reason.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "getReady.pathway.communityCollege.beforeTransfer 2",
+          "claim": "Ask how many more years the degree will take",
+          "source": "university-of-washington-music-transfer",
+          "result": "supported",
+          "why": "The step hasn’t changed, but it relies on the advice at the top of this route, which did. That advice still says the degree can take years after transfer, so the step still has the fact behind it.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "getReady.tips 3",
+          "claim": "Northwestern doesn’t require a professional studio",
+          "source": "northwestern-music-auditions",
+          "result": "supported",
+          "why": "Word for word on the page, for both prescreening and final audition recordings. The page also asks students to audition on campus if their program requires an audition, and considers virtual auditions case by case. The tip tells students to ask each college what it accepts, and the reviewer note covers the rest.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "getReady.tips 3",
+          "claim": "but the sound has to be excellent.",
+          "source": "northwestern-music-auditions",
+          "result": "supported",
+          "why": "Fixed. The saved passage now includes the next sentence, in both the evidence (f148) and the guide. It matches the page word for word: “The most important aspect is that the sound quality of your recording is excellent”.",
+          "sendTo": "nobody"
+        }
+      ]
+    }
+  ]
+}

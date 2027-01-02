@@ -1,0 +1,74 @@
+[
+  {
+    "about": "passages to compare",
+    "note": "The researcher couldn’t see the Bureau of Labor Statistics passages in the page’s own text, because the site refused a plain download. They came through a page-reading tool, which gave long sentences in pieces. Before signing, compare description a to c, howToStart a to c, and license d with https://www.bls.gov/ooh/community-and-social-service/health-educators.htm"
+  },
+  {
+    "about": "description",
+    "note": "Every line comes from the Bureau of Labor Statistics page. Its list says “typically”, so not every person does all of it (f2). The text doesn’t describe classroom teachers, because health teachers in middle and high schools are separate jobs."
+  },
+  {
+    "about": "description c",
+    "note": "The source says they “may need to work nights and weekends to attend programs or meetings” (f11), so the text keeps “may”. Most work full time."
+  },
+  {
+    "about": "description",
+    "note": "Hard parts left out because of the limit of 120 characters: tight budgets or a community that resists the program (f12), and time pressure and conflict. In O*NET’s survey, the most common answer for both was “once a week or more but not every day”: 61% for time pressure and 52% for conflict (f14). A guide could say any of these in its own text."
+  },
+  {
+    "about": "description",
+    "note": "Work left out for space: finding out what health needs a community has, checking how well programs work, studying data and training other health workers (the rest of f2), teaching patients one-on-one in healthcare facilities (f3), campaigns in public health departments (f4), programs in nonprofits (f5), talks and workshops (f6), handouts and other materials (f7), record keeping (f8), grant applications (f9), time away from the desk (f10), and public speaking, which 50% in O*NET’s survey said they do once a week or more but not every day (f13)."
+  },
+  {
+    "about": "howToStart",
+    "note": "The page shows the starting degree just before this line, so the line doesn’t repeat it. This job’s figures aren’t in yet. The Bureau of Labor Statistics page says that people typically need at least a bachelor’s in health education or health promotion (f15). If the figures show something else, this line needs another look."
+  },
+  {
+    "about": "howToStart",
+    "note": "The two sources differ on the starting degree. The Bureau of Labor Statistics says at least a bachelor’s (f15). In O*NET’s survey about what a new hire needs, 62% said an associate’s or other two-year degree, 31% a bachelor’s and 3% a high school diploma (f21). O*NET also groups this job with those that mostly need a bachelor’s. The text doesn’t say that a two-year degree is enough."
+  },
+  {
+    "about": "howToStart a and b",
+    "note": "The source names business, social science, and healthcare and related fields as other majors that employers may accept (f16). It names health promotion along with health education as the usual degrees (f15). There was no room for either list."
+  },
+  {
+    "about": "howToStart a and b",
+    "note": "“Employers may accept majors other than health education” is the Bureau of Labor Statistics’ line for the whole country. It doesn’t hold in Puerto Rico, where the license takes a degree in health education, along with an exam, a year of public service and other requirements (f30). There was no room to say so."
+  },
+  {
+    "about": "howToStart c",
+    "note": "“Graduate degree” stands for the source’s “master’s or doctoral degree” (f18). There was no room to explain it: it’s a degree you earn after a bachelor’s."
+  },
+  {
+    "about": "howToStart",
+    "note": "Left out because of the limit, and useful in guides: who can take the exam for the national certification, Certified Health Education Specialist (CHES). It takes a bachelor’s or higher, plus either a major in health education or at least 25 semester credits or 37 quarter hours of courses in the subject, with a C or better. Students can apply if they graduate within 90 days of an exam date (f20). This matters to students in other majors. Also left out: an internship may add skills (f19)."
+  },
+  {
+    "about": "license, Puerto Rico",
+    "note": "Decide this before signing. Puerto Rico requires a license for the whole job (f28, f29), and the line doesn’t say so. Working without one can bring a fine of up to $500, up to six months in jail, or both. “Usually not needed” is still true, but a student in Puerto Rico could be misled, and the app lists colleges there. The limit is 90 characters, and the line uses 88. Adding Puerto Rico would mean cutting the sentence about certification, which applies across the country. If you’d rather have Puerto Rico, this fits: “Usually not needed, but required in Puerto Rico. Rules vary by state.” It would need a drafter fix and a recheck. Otherwise, a guide could say it in its own text."
+  },
+  {
+    "about": "license, Puerto Rico",
+    "note": "Before any text uses the Puerto Rico law, recheck it. The newest copy found was revised April 26, 2021, and a later change can’t be ruled out. It’s in Spanish, and the English in f29 and f30 is the researcher’s own translation, so someone who reads Spanish should compare them: https://www.salud.pr.gov/menuInst/download/839. Rules approved in February 2026 also let people with a license from a state ask for a matching one."
+  },
+  {
+    "about": "license a and b",
+    "note": "No source says in one sentence that this job needs no license. “Usually not needed” rests on O*NET’s license lookup, which shows none nationwide (f22). California is the example of a state with none (f23). The researcher opened the lookup for all 50 states and D.C. on January 1, 2027, and 47 of the 51 showed none. Of the five U.S. territories in the lookup, only Puerto Rico lists a license (f28). The Bureau of Labor Statistics page mentions only certification under its license heading (f24)."
+  },
+  {
+    "about": "license c",
+    "note": "“Rules vary by state” rests on Kentucky, which requires a license or permit for diabetes education, one kind of health teaching (f27). It isn’t a license for health education in general, and it leaves out people licensed in other health jobs, such as nurses and dietitians."
+  },
+  {
+    "about": "license",
+    "note": "New Jersey was taken off “Rules vary by state” after the checker’s first round, because its rule is about hiring and isn’t a license. It still matters to students there. To work as a health educator under the state’s standards for local boards of health, people need a related bachelor’s, at least two years of experience, and CHES certification or, for registered nurses with a bachelor’s, a nursing one. People who held the job before February 18, 2003 don’t need the certification (f26). If a guide uses this, recheck the rule first. The state’s 2022 notice says that a rewrite is being developed, and the chapter expires June 13, 2029: https://www.law.cornell.edu/regulations/new-jersey/N-J-A-C-8-52-4-2"
+  },
+  {
+    "about": "license",
+    "note": "O*NET’s lookup also lists something for three other states. New Mexico and Rhode Island list lactation care jobs. Maryland lists “HEALTH EDUCATOR” from its State Department of Education, marked “Registry”. The researcher couldn’t confirm what Maryland’s covers, so the text doesn’t use it."
+  },
+  {
+    "about": "license d",
+    "note": "Certification isn’t a state license. The group that runs the national certification calls it voluntary (f25), but some employers require it (f17). There was no room to explain the word or name the certification."
+  }
+]

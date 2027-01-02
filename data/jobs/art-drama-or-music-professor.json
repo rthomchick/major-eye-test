@@ -1,0 +1,49 @@
+{
+  "blsCode": "25-1121",
+  "name": "Art, drama or music professor",
+  "description": {
+    "text": "Teaches college classes, shows techniques and grades projects or performances.[a][b] Part-time college teaching is common.[c]",
+    "proof": {
+      "a": {
+        "source": "onet-art-drama-and-music-teachers",
+        "passage": "Teach courses in drama, music, and the arts including fine and applied art, such as painting and sculpture, or design and crafts. Includes both teachers primarily engaged in teaching and those who do a combination of teaching and research."
+      },
+      "b": {
+        "source": "onet-art-drama-and-music-teachers",
+        "passage": "Explain and demonstrate artistic techniques. / Evaluate and grade students' class work, performances, projects, assignments, and papers. / Prepare students for performances, exams, or assessments."
+      },
+      "c": {
+        "source": "bls-postsecondary-teachers",
+        "passage": "Most postsecondary teachers work full time, although part-time work is common."
+      }
+    }
+  },
+  "howToStart": {
+    "text": "Some jobs need a doctorate (above a master’s).[a] Full-time jobs are expected to be limited.[b]",
+    "proof": {
+      "a": {
+        "source": "onet-art-drama-and-music-teachers",
+        "passage": "How much education does a new hire need to perform a job in this occupation? Respondents said: / 51% responded: Master’s degree required / 32% responded: Doctoral degree required / 14% responded: Bachelor’s degree required"
+      },
+      "b": {
+        "source": "bls-postsecondary-teachers",
+        "passage": "In all disciplines, there is expected to be a limited number of full-time nontenure and full-time tenure positions."
+      }
+    }
+  },
+  "license": {
+    "text": "Usually not needed to teach these subjects at a college.[a][b]",
+    "proof": {
+      "a": {
+        "source": "onet-art-drama-and-music-teacher-licenses",
+        "passage": "No licenses were found nationwide."
+      },
+      "b": {
+        "source": "onet-art-drama-and-music-teacher-licenses-california",
+        "passage": "No licenses were found in California."
+      }
+    }
+  },
+  "mostlySelfEmployed": false,
+  "artOrDesign": false
+}

@@ -1,0 +1,49 @@
+{
+  "blsCode": "25-4022",
+  "name": "Librarian",
+  "description": {
+    "text": "Helps with research, chooses books and teaches classes.[a] Public and college librarians often work evenings and weekends.[b]",
+    "proof": {
+      "a": {
+        "source": "bls-librarians",
+        "passage": "Librarians and library media specialists typically do the following: / Create and use databases of library materials / Organize library materials so they are easy to find / Help library patrons to conduct research to evaluate search results and reference materials / Research new books and materials by reading book reviews, publishers’ announcements, and catalogs / Maintain existing collections and choose new books, videos, and other materials for purchase / Plan programs for different audiences, such as story time for children / Teach classes about information resources / Research computers and other equipment for purchase, as needed / Train and supervise library technicians, assistants, other support staff, and volunteers / Prepare library budgets"
+      },
+      "b": {
+        "source": "bls-librarians",
+        "passage": "Public and academic librarians often work on weekends and evenings and may work holidays."
+      }
+    }
+  },
+  "howToStart": {
+    "text": "Usually takes a four-year degree in any major,[a] then a master’s in library science.[b]",
+    "proof": {
+      "a": {
+        "source": "bls-librarians",
+        "passage": "Students need a bachelor’s degree in any major to enter MLS or similar programs."
+      },
+      "b": {
+        "source": "bls-librarians",
+        "passage": "Librarians typically need a master’s degree in library science (MLS)."
+      }
+    }
+  },
+  "license": {
+    "text": "Usually needed in public schools,[a] sometimes in public libraries.[b] Rules vary by state.[c]",
+    "proof": {
+      "a": {
+        "source": "bls-librarians",
+        "passage": "Public school librarians and library media specialists typically need a teacher’s certification."
+      },
+      "b": {
+        "source": "bls-librarians",
+        "passage": "Some states also require certification for librarians in public libraries."
+      },
+      "c": {
+        "source": "bls-librarians",
+        "passage": "School librarians and library media specialists typically need a bachelor’s or master’s degree in a related field, along with a teaching certificate; requirements vary by state."
+      }
+    }
+  },
+  "mostlySelfEmployed": false,
+  "artOrDesign": false
+}

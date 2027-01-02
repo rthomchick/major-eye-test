@@ -1,0 +1,98 @@
+{
+  "id": "art-drama-or-music-professor",
+  "version": "12017e9831bc",
+  "rounds": [
+    {
+      "round": 1,
+      "date": "2027-01-01",
+      "results": [
+        {
+          "where": "description a",
+          "claim": "Teaches college classes,",
+          "source": "onet-art-drama-and-music-teachers",
+          "result": "supported",
+          "why": "Found word for word in the downloaded page's text. 'College' comes from the page's title, which says 'Postsecondary'. The page is for 25-1121.00, this job's code, and says 'Updated 2026'. The title and organization match the record.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "description b",
+          "claim": "shows techniques and grades projects or performances.",
+          "source": "onet-art-drama-and-music-teachers",
+          "result": "supported",
+          "why": "All three saved tasks are word for word in the downloaded page's text, and they're the first three on its list. 'Or' fits, because the page lists tasks for art, drama and music teachers together.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "description c",
+          "claim": "Part-time college teaching is common.",
+          "source": "bls-postsecondary-teachers",
+          "result": "supported",
+          "why": "bls.gov refused a plain download (error 403), so this was read through the page-reading tool. It gave the sentence as saved. It covers college teachers of every subject, and 'college teaching' says so. The same sentence says most work full time, which the line leaves out and notes.json mentions. The title, organization and date (August 27, 2026) match the record.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "howToStart a",
+          "claim": "Some jobs need a doctorate,",
+          "source": "onet-art-drama-and-music-teachers",
+          "result": "supported",
+          "why": "The question and all three rows are word for word in the downloaded page's text. 32% of the people surveyed said a new hire needs a doctorate, and 51% said a master's, so 'some' is fair. It's what they said, not a count of jobs, and notes.json says so. The line adds to the typical starting degree: BLS's education table for 2025, read through the page-reading tool, gives 'Master's degree' for 25-1121.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "howToStart b",
+          "claim": "Some jobs need a doctorate, the highest degree.",
+          "source": "nasad-handbook-2026-27",
+          "result": "writing-problem",
+          "why": "The passage is word for word in the downloaded PDF (page 71), and the record matches, but it doesn't prove this sentence. First, it's under 'Guidelines, Recommendation, and Comment' and says that doctorates are 'in general' the 'appropriate terminal degrees' for teachers of theory, history and teaching methods. It doesn't say that a job needs one. Second, 'the highest degree' has no limit, but the item just before it names the Master of Fine Arts as the 'terminal degree for studio faculty', and the theater handbook does the same for performance (facts f15 and f16). A student who wants to teach painting or acting could think that a doctorate is the degree to aim for. The simplest fix is to cut 'the highest degree' and marker b: 'Some jobs need a doctorate. Full-time jobs are expected to be limited.' That's 70 characters, and sources a and c prove it. If the word needs explaining, say only that it's a degree above a master's, and don't call it the highest.",
+          "sendTo": "drafter"
+        },
+        {
+          "where": "howToStart c",
+          "claim": "Full-time jobs are expected to be limited.",
+          "source": "bls-postsecondary-teachers",
+          "result": "supported",
+          "why": "bls.gov refused a plain download (error 403), so this was read through the page-reading tool. It gave the sentence as saved. It says 'in all disciplines', so it includes art, drama and music, and it covers full-time jobs with and without tenure. The sentence before it says colleges are likely to hire more part-time teachers, which fits.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "license a",
+          "claim": "Usually not needed to teach these subjects at a college.",
+          "source": "onet-art-drama-and-music-teacher-licenses",
+          "result": "supported",
+          "why": "Found word for word in the downloaded page's text, and the title, with 'National', matches the record. It covers only nationwide licenses, so 'usually' also rests on the state pages. It shows what the lookup found, not that no license exists. BLS says college teachers may need a license if they prepare students for a job that requires one, and 'usually' leaves room for that. CareerOneStop, the official list's source for state licenses, refused a plain download (error 403).",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "license b",
+          "claim": "Usually not needed to teach these subjects at a college.",
+          "source": "onet-art-drama-and-music-teacher-licenses-california",
+          "result": "supported",
+          "why": "Found word for word in the downloaded page's text, and the title matches the record. California alone can't prove 'usually', so I downloaded the same lookup for all 50 states, D.C. and the five territories on January 1, 2027. All 56 showed no license, as the evidence says. The lookup does list licenses for other jobs, such as audiologist in California, so it was working. The reviewer should know that the saved passages show only the nationwide page and one state. No source found shows that rules vary by state, so leaving that out is right.",
+          "sendTo": "nobody"
+        }
+      ]
+    },
+    {
+      "round": 2,
+      "date": "2027-01-01",
+      "results": [
+        {
+          "where": "howToStart a",
+          "claim": "Some jobs need a doctorate (above a master’s).",
+          "source": "onet-art-drama-and-music-teachers",
+          "result": "supported",
+          "why": "This fixes the problem from round 1: 'the highest degree' and its handbook source are gone. The survey question and all three rows are word for word in a new download of the page: 32% said a new hire needs a doctorate and 51% said a master's, so 'some' is fair. 'Above a master's' only explains the word. The O*NET passage doesn't say which degree is higher, but BLS's page on college teachers treats a doctorate as the higher one: it's typical, and a master's 'may be enough' for some community college jobs (f23). The words don't rank it above a Master of Fine Arts as the degree to aim for, and notes.json explains that to the reviewer. BLS's education table for 2025, read through the page-reading tool, still gives 'Master's degree' for 25-1121, so the line adds to the typical degree.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "howToStart b",
+          "claim": "Full-time jobs are expected to be limited.",
+          "source": "bls-postsecondary-teachers",
+          "result": "supported",
+          "why": "These are the same words as round 1, where the marker was c. The marker now points to the right source and passage. bls.gov refused a plain download again (error 403), so this was read through the page-reading tool, which gave the sentence as saved. It covers 'all disciplines' and full-time jobs with and without tenure, for 2025 to 2035. The title, organization and date (August 27, 2026) match the record.",
+          "sendTo": "nobody"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,69 @@
+{
+  "blsCode": "15-1252",
+  "name": "Software developer",
+  "description": {
+    "text": "Designs, tests and fixes software to meet users’ needs.[a][b] Works with programmers[c] or writes the code.[d] Sits almost all day.[e]",
+    "proof": {
+      "a": {
+        "source": "bls-software-developers",
+        "passage": "Software developers typically do the following: / Analyze users’ needs and then design and develop software to meet those needs / Recommend software upgrades for customers’ existing programs and systems / Design each piece of an application or system and plan how the pieces will work together / Create a variety of models and diagrams showing programmers the software code needed for an application / Ensure that a program continues to function normally through software maintenance and testing / Document every aspect of an application or system as a reference for future maintenance and upgrades"
+      },
+      "b": {
+        "source": "onet-software-developers",
+        "passage": "Modify existing software to correct errors, adapt it to new hardware, or upgrade interfaces and improve performance."
+      },
+      "c": {
+        "source": "bls-software-developers",
+        "passage": "They design the program and then work closely with programmers, who write computer code."
+      },
+      "d": {
+        "source": "bls-software-developers",
+        "passage": "However, some developers write code themselves instead of giving instructions to programmers."
+      },
+      "e": {
+        "source": "onet-software-developers",
+        "passage": "Spend Time Sitting — 95% responded “Continually or almost continually.”"
+      }
+    }
+  },
+  "howToStart": {
+    "text": "You need to know programming well.[a] Some employers may prefer a master’s (graduate) degree.[b]",
+    "proof": {
+      "a": {
+        "source": "bls-software-developers",
+        "passage": "Although writing code is not their primary responsibility, developers must have a strong background in computer programming. They usually gain this experience in school."
+      },
+      "b": {
+        "source": "bls-software-developers",
+        "passage": "For some software developer positions, employers may prefer that applicants have a master’s degree."
+      }
+    }
+  },
+  "license": {
+    "text": "Usually not needed.[a][b] Rules vary by state on who can use the title “software engineer”.[c][d][e]",
+    "proof": {
+      "a": {
+        "source": "onet-software-developer-licenses",
+        "passage": "No licenses were found nationwide."
+      },
+      "b": {
+        "source": "onet-software-developer-licenses-california",
+        "passage": "No licenses were found in California."
+      },
+      "c": {
+        "source": "florida-engineering-title-law",
+        "passage": "(1) A person may not: / (b)1. Except as provided in subparagraph 2. or subparagraph 3., use the name or title “professional engineer” or any other title, designation, words, letters, abbreviations, or device tending to indicate that such person holds an active license as an engineer when the person is not licensed under this chapter, including, but not limited to, the following titles: “agricultural engineer,” “air-conditioning engineer,” “architectural engineer,” “building engineer,” “chemical engineer,” “civil engineer,” “control systems engineer,” “electrical engineer,” “environmental engineer,” “fire protection engineer,” “industrial engineer,” “manufacturing engineer,” “mechanical engineer,” “metallurgical engineer,” “mining engineer,” “minerals engineer,” “marine engineer,” “nuclear engineer,” “petroleum engineer,” “plumbing engineer,” “structural engineer,” “transportation engineer,” “software engineer,” “computer hardware engineer,” or “systems engineer.”"
+      },
+      "d": {
+        "source": "california-engineers-board-local-officials-guide",
+        "passage": "Can an unlicensed person use the title “engineer”? / The word “engineer” by itself is considered generic and is not regulated. However, it is unlawful for anyone to use the title “Professional Engineer,” “Licensed Engineer,” “Registered Engineer,” or “Consulting Engineer,” or any of the following titles, or any combination of such words and phrases or abbreviations unless licensed in the respective branch or authority of engineering. / Civil Engineer / Electrical Engineer / Mechanical Engineer / Structural Engineer / Geotechnical Engineer or Soil Engineer or Soils Engineer / Agricultural Engineer / Chemical Engineer / Control System Engineer / Fire Protection Engineer / Industrial Engineer / Metallurgical Engineer / Nuclear Engineer / Petroleum Engineer / Traffic Engineer"
+      },
+      "e": {
+        "source": "california-professional-engineers-act-2026",
+        "passage": "It is unlawful for anyone other than a professional engineer licensed under this chapter to stamp or seal any plans, specifications, plats, reports, or other documents with the seal or stamp of a professional engineer, or in any manner, use the title “professional engineer,” “licensed engineer,” “registered engineer,” or “consulting engineer,” or any of the following branch titles: “agricultural engineer,” “chemical engineer,” “civil engineer,” “control system engineer,” “electrical engineer,” “fire protection engineer,” “industrial engineer,” “mechanical engineer,” “metallurgical engineer,” “nuclear engineer,” “petroleum engineer,” or “traffic engineer,” or any combination of these words and phrases or abbreviations thereof unless licensed under this chapter."
+      }
+    }
+  },
+  "mostlySelfEmployed": false,
+  "artOrDesign": false
+}

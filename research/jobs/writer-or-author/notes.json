@@ -1,0 +1,62 @@
+[
+  {
+    "about": "passages to compare",
+    "note": "The researcher couldn’t see the Bureau of Labor Statistics (BLS) passages in the page’s own text, because bls.gov refused a plain download. They came through a page-reading tool, which gave long sentences in pieces. Before signing, compare description e and f, and howToStart a and b, with https://www.bls.gov/ooh/media-and-communication/writers-and-authors.htm. Take extra care with description f, which was joined from pieces. Description a to d, and both license passages, were seen in the pages’ own text."
+  },
+  {
+    "about": "description a to e",
+    "note": "Both sources list tasks for the whole job, so one writer may not do all of them (facts f3, f9, f10, f11 and f12). That’s why the list ends with “or”. “Novels” and “articles” stand for a longer list that also names short stories, biographies and essays."
+  },
+  {
+    "about": "description f",
+    "note": "“May” is the source’s word, and the sentence covers only self-employed and freelance writers (fact f17). The same sentence says that they may have to juggle several projects. There was no room for that."
+  },
+  {
+    "about": "description",
+    "note": "Most people in this job work for themselves, and the text doesn’t say so, because “most” depends on a figure that scripts don’t fill in. The exact share is 65% on the BLS page, and 64.8% in the BLS data file for 2025 (fact f15). It’s in the table of largest employers on https://www.bls.gov/ooh/media-and-communication/writers-and-authors.htm. The Creative Writing guide should make this clear if it can, because it matters to a student."
+  },
+  {
+    "about": "description",
+    "note": "Hard parts left out for space: strict deadlines (fact f22), and some evening and weekend work (fact f20). In O*NET’s survey, 63% of the writers and authors who answered said that they face time pressure every day. It’s on https://www.onetonline.org/link/summary/27-3043.00. For creative writers it was 18%."
+  },
+  {
+    "about": "description",
+    "note": "Left out for space: showing drafts to editors and clients (facts f6 and f7), choosing subjects (fact f2), setting their own hours (fact f19), working from anywhere with a computer (fact f21) and part-time work (fact f18)."
+  },
+  {
+    "about": "description",
+    "note": "Left out because it’s true for only some writers: working out plots and characters (fact f13), book launches and readings (fact f14), how competitive creative writing is (fact f23), and what authors earn from books (facts f24 and f25). The Creative Writing guide can use these in its own text."
+  },
+  {
+    "about": "howToStart",
+    "note": "The page shows the starting degree just before this line. This job’s figures aren’t in yet. BLS says that writers and authors typically need a bachelor’s degree in English or a related field, such as communications or journalism (fact f28). If the figures show a different degree, this line needs another look."
+  },
+  {
+    "about": "howToStart a",
+    "note": "“Generally” is the source’s word, and the sentence covers full-time jobs only (fact f29). BLS names the degree as English, communications or journalism. There was no room for that, so a guide’s line about this job should say it if it can."
+  },
+  {
+    "about": "howToStart b",
+    "note": "“Help” is about gaining experience. BLS says that experience from internships “or any writing that improves skill, such as blogging” is beneficial (fact f30). Many magazines and newspapers have internships for students, but BLS doesn’t say whether they’re paid (fact f32)."
+  },
+  {
+    "about": "howToStart",
+    "note": "Left out for space: some writing, such as a blog, may lead to paid assignments whatever your education (facts f33 and f34). The first draft said this and left out that full-time jobs generally require a degree, so the checker asked for the change. A guide’s line about this job can add it, but it should say “paid assignments”, not “jobs”."
+  },
+  {
+    "about": "howToStart",
+    "note": "Exact figures left out: when O*NET asked what a new hire needs, 74% said a bachelor’s degree (fact f38, on https://www.onetonline.org/link/summary/27-3043.00). For creative writers only, 32% said a bachelor’s degree, 27% some college but no degree, and 14% less than a high school diploma (fact f39, on https://www.onetonline.org/link/summary/27-3043.05)."
+  },
+  {
+    "about": "license",
+    "note": "No source says in one sentence that this job needs no license, so “usually” rests on O*NET’s license lookup. It shows no nationwide license (fact f40). The researcher opened it for every state and D.C. on January 1, 2027, and each showed none: 51 of 51 (fact f41). The passages cover only the nationwide page and California, as an example. To repeat the check, use the state menu at https://www.onetonline.org/link/locallicenses/27-3043.00"
+  },
+  {
+    "about": "license",
+    "note": "The content models say a license line should say that rules vary by state. This one doesn’t, because the lookup shows no state with a license for this job."
+  },
+  {
+    "about": "guides that use this job",
+    "note": "BLS expects growing use of AI for writing to lower demand for these workers, though they’ll still be needed for online media and advertising (facts f26 and f27, for 2025 to 2035). The job’s text leaves this out, because the growth figure and AI rating will show on the page. A guide’s “What AI changes” can use both facts together."
+  }
+]

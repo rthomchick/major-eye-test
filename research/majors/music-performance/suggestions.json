@@ -1,0 +1,49 @@
+{
+  "photo": {
+    "page": "https://unsplash.com/photos/person-in-brown-leather-jacket-playing-brown-and-black-drum-set-lWHP55X-biA",
+    "id": "lWHP55X-biA",
+    "photographer": "Rob Simmons",
+    "profile": "https://unsplash.com/@rsimmons_broadcast",
+    "cropCenter": {
+      "x": 45,
+      "y": 50
+    },
+    "why": "It shows a cellist’s hands while playing, next to a music stand, with no faces, words or logos that I could see. It’s landscape, 3:2, and a free photo on Unsplash, not Unsplash+. Unsplash’s own link text wrongly calls it a drum set, so don’t use that for the photo’s description."
+  },
+  "quotes": [
+    {
+      "words": "The reason I play music is actually to figure out who did it and why.",
+      "name": "Yo-Yo Ma",
+      "whoTheyAre": "Cellist",
+      "said": "2026",
+      "setup": "From a 2026 talk at Brown University",
+      "link": "https://www.brown.edu/news/2026-05-01/yo-yo-ma-brown",
+      "passage": "Why do we do what we do? The reason I play music is actually to figure out who did it and why.",
+      "why": "It shows that playing music takes curiosity as well as practice. It comes from an answer about favorite college courses, such as anthropology. Brown published it as excerpts from the talk."
+    },
+    {
+      "words": "this guesswork is the lifelong task of all performing musicians",
+      "name": "Leonard Bernstein",
+      "whoTheyAre": "Conductor and composer",
+      "said": "1965",
+      "setup": "From a 1965 TV concert, on guessing what Haydn wanted",
+      "link": "https://leonardbernstein.com/lectures/television-scripts/young-peoples-concerts/sound-of-an-orchestra",
+      "passage": "And this guesswork is the lifelong task of all performing musicians—orchestral, soloist, conductor, singers; constant study, research, and rethinking of music again and again, in order to recreate the sound of a composer.",
+      "why": "It’s about what performers do for a whole career, and it was said to young people. The words are part of a longer sentence, so they start with a small letter. “Guesswork” needs the setup line to make sense."
+    }
+  ],
+  "videos": [
+    {
+      "link": "https://www.youtube.com/watch?v=p3snMc0dNAw",
+      "title": "UC Berkeley Music: Our Commitment to Our Students",
+      "madeBy": "UC Berkeley Music",
+      "why": "About five minutes, from December 2025, on one music major’s lessons, orchestra and instrument. The music department made it to ask for donations, and the major isn’t called performance. Automatic captions only. Not watched."
+    },
+    {
+      "link": "https://www.youtube.com/watch?v=U5bA6M9E5W0",
+      "title": "Now What? You have your music degree? What can you do?",
+      "madeBy": "Illinois Wesleyan University School of Music",
+      "why": "From February 2024, on work after a music degree. It’s long, about 44 minutes. English captions are listed. Not watched."
+    }
+  ]
+}

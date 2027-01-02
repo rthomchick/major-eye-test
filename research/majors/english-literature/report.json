@@ -1,0 +1,846 @@
+{
+  "id": "english-literature",
+  "version": "ce3af5e58eab",
+  "rounds": [
+    {
+      "round": 1,
+      "date": "2027-01-01",
+      "results": [
+        {
+          "where": "tagline",
+          "claim": "Read other writers’ work",
+          "source": "nyu-guide-to-writing-majors",
+          "result": "supported",
+          "why": "Word for word on the page. It’s about NYU’s literary studies track, compared with its creative writing track.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "tagline",
+          "claim": "Read closely",
+          "source": "mla-changing-english-major-2018",
+          "result": "supported",
+          "why": "Word for word in the report. It says departments advertise the major as training in close reading.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "tagline",
+          "claim": "then make a case for what it means.",
+          "source": "caltech-writing-about-literature",
+          "result": "supported",
+          "why": "Word for word in the guide, which says an argument makes a claim about the text’s meaning. One college.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "whatItsLike.overview a",
+          "claim": "The major usually starts with close reading",
+          "source": "mla-changing-english-major-2018",
+          "result": "supported",
+          "why": "Word for word in the report. It calls this the “typical structure” of the major, so “usually” fits.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "whatItsLike.overview a",
+          "claim": "close reading, which means looking hard at the words of a text.",
+          "source": "mla-changing-english-major-2018",
+          "result": "source-problem",
+          "why": "The cited passage names close reading but doesn’t define it, so nothing saved proves the definition. Caltech’s guide, already a source here, does: close reading “allows you to examine in detail how a text’s language, structure, and context come together to produce meaning”. Save that passage for this sentence.",
+          "sendTo": "researcher"
+        },
+        {
+          "where": "whatItsLike.overview b",
+          "claim": "Then come literary history, classes you choose and a final seminar (discussion class) or project.",
+          "source": "mla-changing-english-major-2018",
+          "result": "supported",
+          "why": "Word for word in the report, in the same order.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "whatItsLike.overview c",
+          "claim": "What you read varies. At the University of Colorado Boulder, it runs from Chaucer and Shakespeare to comic books.",
+          "source": "boulder-english-course-map",
+          "result": "supported",
+          "why": "Word for word on the page. It describes the literature track, which is the one this guide covers.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "whatItsLike.overview d",
+          "claim": "At New York University, most English classes are discussions of what you read for homework.",
+          "source": "nyu-guide-to-writing-majors",
+          "result": "supported",
+          "why": "Word for word on the page, in the section on the English major. Published April 14, 2023.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "whatItsLike.firstYearCourses",
+          "claim": "English Composition, World Literature, Math",
+          "source": "boulder-english-course-map",
+          "result": "supported",
+          "why": "All three are in the first semester of the plan, for Colorado community college students. It’s the only first-year source for World Literature.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "whatItsLike.firstYearCourses",
+          "claim": "English Composition (Writing I and II), American Literature, Math",
+          "source": "fitchburg-state-literature-plan",
+          "result": "supported",
+          "why": "All are in the first year of the plan, revised May 2026. World literature comes in the second year there.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "whatItsLike.firstYearCourses",
+          "claim": "English Composition, Math, Foreign Language",
+          "source": "new-paltz-english-plan",
+          "result": "supported",
+          "why": "All are in Year 1 of the plan. The file was printed in June 2019, so it may be out of date.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "whatItsLike.firstYearCourses",
+          "claim": "Foreign Language, Math",
+          "source": "wisconsin-english-major",
+          "result": "supported",
+          "why": "Both are in the first year of the sample plan, which says “Foreign Language (if required)” and that it’s only one way to finish.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "whatItsLike.inCollege 1, 4 and 5",
+          "claim": "Close reading, Literary history, Final seminar or project",
+          "source": "mla-changing-english-major-2018",
+          "result": "supported",
+          "why": "All three are in the report’s description of the typical major.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "whatItsLike.inCollege 2",
+          "claim": "Class discussions",
+          "source": "nyu-guide-to-writing-majors",
+          "result": "supported",
+          "why": "Word for word on the page. One college.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "whatItsLike.inCollege 2",
+          "claim": "Class discussions",
+          "source": "mit-opencourseware-introduction-to-fiction",
+          "result": "supported",
+          "why": "Word for word on the page. One course, from 2003.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "whatItsLike.inCollege 3",
+          "claim": "Analytical papers",
+          "source": "open-yale-american-novel",
+          "result": "supported",
+          "why": "Word for word on the page. Two papers, each a literary analysis of one text. One course, from 2008.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "whatItsLike.inCollege 3",
+          "claim": "Analytical papers",
+          "source": "northwestern-literature-major-faq",
+          "result": "supported",
+          "why": "Word for word on the page. One college.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "whatItsLike.atWork 1",
+          "claim": "Leading discussions",
+          "source": "onet-secondary-school-teachers",
+          "result": "supported",
+          "why": "Word for word in the task list. Teachers of every subject.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "whatItsLike.atWork 2",
+          "claim": "Fixing and editing text",
+          "source": "onet-editors",
+          "result": "supported",
+          "why": "All three tasks are word for word in the list.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "whatItsLike.atWork 3",
+          "claim": "Writing and revising",
+          "source": "onet-writers-and-authors",
+          "result": "supported",
+          "why": "All three tasks are word for word in the list.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "whatItsLike.atWork 4",
+          "claim": "Building arguments",
+          "source": "onet-lawyers",
+          "result": "supported",
+          "why": "Word for word in the task list, which says “develop strategies and arguments”.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "whatItsLike.atWork 5",
+          "claim": "Helping with research",
+          "source": "onet-librarians",
+          "result": "supported",
+          "why": "Word for word in the task list. It’s about helping people find information.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "whatItsLike.sliders 1",
+          "claim": "Most advanced literature classes at Northwestern University need a paper.",
+          "source": "northwestern-literature-major-faq",
+          "result": "supported",
+          "why": "The page says an analytical paper is “required for most 300-level literature classes”. The figures in the reason also match the MIT and Yale pages.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "whatItsLike.sliders 2",
+          "claim": "A text can have meanings people argue about, but not every answer holds up.",
+          "source": "unc-writing-center-literature",
+          "result": "supported",
+          "why": "Both sentences are on the page, and the text around them agrees. The site refused a plain download, so the page-reading tool was used.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "whatItsLike.sliders 3",
+          "claim": "Reading is homework. Class may be a discussion",
+          "source": "nyu-guide-to-writing-majors",
+          "result": "supported",
+          "why": "The page says students read for homework, then discuss in class.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "whatItsLike.sliders 3",
+          "claim": "or a lecture.",
+          "source": "open-yale-american-novel",
+          "result": "supported",
+          "why": "The course requires students to “attend all lectures”. The 5% for discussion sections in the reason also matches.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "whatItsLike.sliders 3",
+          "claim": "advanced courses ask for more reading before class (in the reason)",
+          "source": "washu-english-major-faq",
+          "result": "supported",
+          "why": "Word for word on the page, comparing 400-level with 300-level courses. One college, and it says “generally”.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "whatItsLike.sliders 4",
+          "claim": "Some colleges’ English plans have a single math course.",
+          "source": "fitchburg-state-literature-plan",
+          "result": "supported",
+          "why": "Math in Society is the only math course named in the plan.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "whatItsLike.sliders 4",
+          "claim": "Some colleges’ English plans have a single math course.",
+          "source": "boulder-english-course-map",
+          "result": "supported",
+          "why": "Mathematics for the Liberal Arts is the only math course named in the community college part of the plan.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "whatItsLike.sliders 4",
+          "claim": "Wisconsin–Madison asks for two with math or statistics (in the reason)",
+          "source": "wisconsin-english-major",
+          "result": "supported",
+          "why": "The page lists Part A and Part B under Quantitative Reasoning. A placement score can meet Part A.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "whatItsLike.sliders 5",
+          "claim": "Editors typically need a college degree.",
+          "source": "bls-editors",
+          "result": "supported",
+          "why": "Word for word on the page. Read with the page-reading tool, because bls.gov refuses plain downloads.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "whatItsLike.sliders 5",
+          "claim": "Lawyers usually need law school too.",
+          "source": "bls-lawyers",
+          "result": "supported",
+          "why": "The page says becoming a lawyer “usually” takes college, then law school. Read with the page-reading tool, because bls.gov refuses plain downloads.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "whatItsLike.sliders 5",
+          "claim": "Close to half of workers with an English degree also have a graduate degree (in the reason)",
+          "source": "bls-english-degree",
+          "result": "supported",
+          "why": "The page says 47%, compared with 39% for all fields, in 2024. Read with the page-reading tool, because bls.gov refuses plain downloads.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "whatItsLike.dayInTheLife 1 to 5",
+          "claim": "8:30 am head to campus, 10 am lecture, 11 am library and lunch, 3 pm discussion class, 7:30 pm home",
+          "source": "birmingham-english-student-day",
+          "result": "supported",
+          "why": "Every time and detail matches the page. It’s one second-year student’s day in England, which students can’t see but the reviewer notes say. The page also has a 1:30 pm department social and a 5 pm film screening, which the guide leaves out.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "whoItFits.interestScores",
+          "claim": "Job ratings for high school teachers, used in the reasons",
+          "source": "onet-high-school-interests",
+          "result": "supported",
+          "why": "All six ratings match the page. Social is highest at 100 and Realistic is lowest, as the reasons say.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "whoItFits.interestScores",
+          "claim": "Job ratings for editors, used in the reasons",
+          "source": "onet-editor-interests",
+          "result": "supported",
+          "why": "All six ratings match the page. Artistic is highest, Conventional is second, and Social and Realistic are low, as the reasons say.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "whoItFits.interestScores",
+          "claim": "Job ratings for writers, used in the reasons",
+          "source": "onet-writer-interests",
+          "result": "supported",
+          "why": "All six ratings match the page. Artistic is highest and Realistic is lowest, as the reasons say.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "whoItFits.interestScores",
+          "claim": "Job ratings for lawyers, used in the reasons",
+          "source": "onet-lawyer-interests",
+          "result": "supported",
+          "why": "All six ratings match the page. Enterprising is highest, Conventional is second and Realistic is lowest, as the reasons say.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "whoItFits.interestScores",
+          "claim": "Job ratings for librarians, used in the reasons",
+          "source": "onet-librarian-interests",
+          "result": "supported",
+          "why": "All six ratings match the page. Conventional is highest, Social is second and Realistic is lowest, as the reasons say.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "whoItFits.thinkTwice 1",
+          "claim": "Some courses assign several novels",
+          "source": "northwestern-literature-major-faq",
+          "result": "supported",
+          "why": "The page says equivalent courses “generally assign at least five novels” or a comparable amount of other reading.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "whoItFits.thinkTwice 1",
+          "claim": "and essays.",
+          "source": "mit-opencourseware-major-english-novels",
+          "result": "supported",
+          "why": "The course had a list of novels and two essays. One course, from 2009.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "whoItFits.thinkTwice 2",
+          "claim": "At some colleges, this major doesn’t license you.",
+          "source": "central-arkansas-english-licensure",
+          "result": "supported",
+          "why": "The page says an English major without licensure “does not prepare or license you to teach English in schools”.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "whoItFits.thinkTwice 2",
+          "claim": "At some colleges, this major doesn’t license you.",
+          "source": "wisconsin-english-major",
+          "result": "supported",
+          "why": "The page says to finish the major, then apply for a certificate or graduate program.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "whoItFits.thinkTwice 3",
+          "claim": "English graduates typically earn less than graduates overall.",
+          "source": "bls-english-degree",
+          "result": "supported",
+          "why": "The page gives medians of $65,000 for English and $73,000 for all fields, for workers of every age in 2024. Read with the page-reading tool, because bls.gov refuses plain downloads.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "whoItFits.thinkTwice 4",
+          "claim": "Meanings in literature are open to argument.",
+          "source": "unc-writing-center-literature",
+          "result": "supported",
+          "why": "The page says the texts “have meanings that are arguable and complicated”. Read with the page-reading tool.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "careers.jobs high-school-teacher a",
+          "claim": "One of the more common jobs for English graduates.",
+          "source": "bls-english-degree",
+          "result": "supported",
+          "why": "It’s in the page’s list of ten top-employing jobs, at 4% of workers with an English degree. Teachers of every subject. Read with the page-reading tool, because bls.gov refuses plain downloads.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "careers.jobs high-school-teacher b",
+          "claim": "Some English programs don’t include a teaching license.",
+          "source": "central-arkansas-english-licensure",
+          "result": "supported",
+          "why": "Word for word on the page.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "careers.jobs high-school-teacher c",
+          "claim": "Some English programs don’t include a teaching license.",
+          "source": "wisconsin-english-major",
+          "result": "supported",
+          "why": "Word for word on the page.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "careers.jobs editor a",
+          "claim": "English is one of the typical degrees for editors.",
+          "source": "bls-editors",
+          "result": "supported",
+          "why": "Word for word on the page. Read with the page-reading tool, because bls.gov refuses plain downloads.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "careers.jobs editor b",
+          "claim": "Working as an editorial assistant is one way to start.",
+          "source": "bls-editors",
+          "result": "supported",
+          "why": "Word for word on the page, which says “many editors” start this way. Read with the page-reading tool, because bls.gov refuses plain downloads.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "careers.jobs writer-or-author a",
+          "claim": "English is a usual degree for full-time writers.",
+          "source": "bls-writers-and-authors",
+          "result": "supported",
+          "why": "The Summary tab has this exact sentence. The How to Become One tab says “salaried” where this says “full-time”. Read with the page-reading tool, because bls.gov refuses plain downloads.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "careers.jobs writer-or-author b",
+          "claim": "more English graduates work as lawyers",
+          "source": "bls-english-degree",
+          "result": "supported",
+          "why": "Lawyers are 5% of workers with an English degree. Read with the page-reading tool, because bls.gov refuses plain downloads.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "careers.jobs writer-or-author c",
+          "claim": "than as writers.",
+          "source": "bls-english-degree",
+          "result": "supported",
+          "why": "Writers and authors are 2% of them. Read with the page-reading tool, because bls.gov refuses plain downloads.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "careers.jobs lawyer a",
+          "claim": "One of the most common jobs for English graduates.",
+          "source": "bls-english-degree",
+          "result": "supported",
+          "why": "It’s second in the list at 5%. Only elementary school teachers are higher, at 6%. Read with the page-reading tool, because bls.gov refuses plain downloads.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "careers.jobs lawyer b",
+          "claim": "Other majors, such as history, are common before law school.",
+          "source": "bls-lawyers",
+          "result": "supported",
+          "why": "Word for word on the page. Read with the page-reading tool, because bls.gov refuses plain downloads.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "careers.jobs librarian a",
+          "claim": "One of the more common jobs for English graduates.",
+          "source": "bls-english-degree",
+          "result": "supported",
+          "why": "It’s in the list of ten, at 2%. Read with the page-reading tool, because bls.gov refuses plain downloads.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "careers.jobs librarian b",
+          "claim": "School librarians have to meet their state’s teaching rules.",
+          "source": "ala-become-a-librarian",
+          "result": "source-problem",
+          "why": "The association’s page does say this, but the government’s page covers it, ranks higher and is more careful: “Public school librarians and library media specialists typically need a teacher’s certification.” The job’s own license line already uses that page and says “Usually needed in public schools”, so the two lines on one card don’t match. Use bls-librarians (f110), then limit the sentence to public schools and “usually”.",
+          "sendTo": "researcher"
+        },
+        {
+          "where": "careers.whatAiChanges a",
+          "claim": "AI is expected to hold down demand for writers.",
+          "source": "bls-writers-and-authors",
+          "result": "supported",
+          "why": "The page says AI “is projected to dampen demand for these workers”. It also says they’ll still be needed for online media and advertising. Read with the page-reading tool, because bls.gov refuses plain downloads.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "careers.whatAiChanges b",
+          "claim": "It can sort and summarize documents for lawyers,",
+          "source": "bls-ai-case-studies",
+          "result": "supported",
+          "why": "Word for word in the article, from February 2025. Read with the page-reading tool, because bls.gov refuses plain downloads.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "careers.whatAiChanges c",
+          "claim": "but they still have to check its work for errors.",
+          "source": "bls-ai-case-studies",
+          "result": "supported",
+          "why": "Word for word in the article. It says the output “may contain errors or biases”. Read with the page-reading tool, because bls.gov refuses plain downloads.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "careers.beforeFirstJob 1",
+          "claim": "Writing that builds your skill helps with writing jobs.",
+          "source": "bls-writers-and-authors",
+          "result": "supported",
+          "why": "Word for word on the page. Read with the page-reading tool, because bls.gov refuses plain downloads.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "careers.beforeFirstJob 2 a",
+          "claim": "Ohio State University says an internship (a short trial job) helps.",
+          "source": "ohio-state-english-careers",
+          "result": "supported",
+          "why": "Word for word on the page.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "careers.beforeFirstJob 2 b",
+          "claim": "It also suggests part-time work or volunteering.",
+          "source": "ohio-state-english-careers",
+          "result": "supported",
+          "why": "Word for word on the page, which offers these to students who can’t get an internship.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "careers.beforeFirstJob 3",
+          "claim": "They can be a way to find an internship or a first job.",
+          "source": "mla-english-majors-careers-2024",
+          "result": "supported",
+          "why": "Word for word in the report. Both say “can”.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "getReady.howYouGetIn a",
+          "claim": "Some colleges don’t make you apply to the major.",
+          "source": "wisconsin-english-major",
+          "result": "supported",
+          "why": "The page says “No application required” and lists no courses, GPA or credits to get in.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "getReady.howYouGetIn b",
+          "claim": "Some colleges don’t make you apply to the major.",
+          "source": "umass-english-advising-faq",
+          "result": "supported",
+          "why": "Word for word on the page.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "getReady.howYouGetIn c",
+          "claim": "Ask if there’s a minimum GPA.",
+          "source": "appalachian-state-declare-english",
+          "result": "supported",
+          "why": "The page asks for a 2.0 GPA and 30 credit hours. It was last changed in April 2020, which is fine for a question to ask.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "getReady.collegesLookFor.everyone 1",
+          "claim": "A top factor for getting into the college, in a survey of colleges.",
+          "source": "nacac-admission-factors",
+          "result": "supported",
+          "why": "The page says so, and 76.8% gave grades in college prep courses considerable importance. Four-year member colleges, fall 2023.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "getReady.collegesLookFor.everyone 2",
+          "claim": "Also a top factor.",
+          "source": "nacac-admission-factors",
+          "result": "supported",
+          "why": "The page names strength of the high school curriculum as one of the two most important factors.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "getReady.collegesLookFor.everyone 2",
+          "claim": "Some colleges don’t make you apply to English.",
+          "source": "wisconsin-english-major",
+          "result": "supported",
+          "why": "The page says “No application required”.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "getReady.collegesLookFor.everyone 2",
+          "claim": "Some colleges don’t make you apply to English.",
+          "source": "umass-english-advising-faq",
+          "result": "supported",
+          "why": "Word for word on the page.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "getReady.collegesLookFor.everyone 3",
+          "claim": "Some colleges in the survey gave essays a lot of weight.",
+          "source": "nacac-admission-factors",
+          "result": "supported",
+          "why": "18.9% gave essays considerable importance. More colleges, 28.3%, said that about character, which the guide doesn’t list.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "getReady.collegesLookFor.transfer 1",
+          "claim": "UCLA asks for composition, plus critical reading and writing.",
+          "source": "ucla-english-transfer-preparation",
+          "result": "supported",
+          "why": "Both are under “Required courses” on the page.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "getReady.collegesLookFor.transfer 2",
+          "claim": "Some University of California campuses ask for these overview classes.",
+          "source": "uc-english-transfer-pathway",
+          "result": "supported",
+          "why": "Two surveys are in the course expectations for English or literature majors at eight campuses.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "getReady.collegesLookFor.transfer 3",
+          "claim": "UCLA asks for this",
+          "source": "ucla-english-transfer-preparation",
+          "result": "source-problem",
+          "why": "The page lists the two years of a language under “Strongly recommended courses”, not “Required courses”. The saved passage (f74) leaves out that heading and runs both lists together, so “asks for” says too much. Fix the passage and fact. The University of California pathway page (f73) does expect one to two years of a language, so it could support a line about its campuses. The reviewer note on “what colleges look for” repeats the mistake.",
+          "sendTo": "researcher"
+        },
+        {
+          "where": "getReady.collegesLookFor.transfer 3",
+          "claim": "and high school classes don’t count toward it.",
+          "source": "ucla-english-transfer-preparation",
+          "result": "supported",
+          "why": "Word for word on the page, just below the language line.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "getReady.collegesLookFor.transfer",
+          "claim": "Left out: demand for UCLA’s English major is greater than its space",
+          "source": "ucla-english-transfer-preparation",
+          "result": "writing-problem",
+          "why": "The page says “Demand for this major significantly exceeds space available” (f63). The guide uses this page for transfer students but never says it’s competitive. That’s a hard fact about getting in, and it’s only in a reviewer note, which says there was no room. The transfer list has three items and can hold four.",
+          "sendTo": "drafter"
+        },
+        {
+          "where": "getReady.pathway.highSchool",
+          "claim": "Read fiction, nonfiction, poetry and plays. Visit your public library. Keep a journal or write for a school paper. Take a literature class. Practice speaking in a club.",
+          "source": "andrews-english-preparation",
+          "result": "supported",
+          "why": "All of it is on the page, as one college’s advice. The guide gives it as advice and makes no claim about other colleges.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "getReady.pathway.communityCollege",
+          "claim": "Ask if there’s an English degree made to transfer. Finish any language classes you need.",
+          "source": "oregon-english-transfer-map",
+          "result": "supported",
+          "why": "Oregon has one, and its plan says to finish language requirements before transferring. The guide asks instead of promising one.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "getReady.pathway.communityCollege",
+          "claim": "Ask if there’s a limit on how many count.",
+          "source": "umass-english-advising-faq",
+          "result": "supported",
+          "why": "The page lets transfer students apply 4 courses to the 10 in the major, starting January 1, 2027.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "getReady.pathway.communityCollege",
+          "claim": "Start a second language early if you need one.",
+          "source": "uc-english-transfer-pathway",
+          "result": "supported",
+          "why": "The page says to start full sequences early, because they can take two to four terms.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "getReady.tips 1",
+          "claim": "free ebooks from Project Gutenberg",
+          "source": "gutenberg-about",
+          "result": "supported",
+          "why": "Word for word on the page.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "getReady.tips 1",
+          "claim": "free audiobooks from LibriVox. Some audiobooks may have offensive language.",
+          "source": "librivox-about",
+          "result": "supported",
+          "why": "Word for word on the page.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "getReady.tips 2",
+          "claim": "The Library of Congress has a free library service for people with conditions such as dyslexia. You have to qualify.",
+          "source": "library-of-congress-print-disabilities",
+          "result": "supported",
+          "why": "Word for word on the page, changed September 29, 2026.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "getReady.tips 3",
+          "claim": "Poetry Out Loud is a contest where you recite poems.",
+          "source": "poetry-out-loud-faq",
+          "result": "supported",
+          "why": "Word for word on the page.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "getReady.tips 3",
+          "claim": "If your high school isn’t in it, ask your state’s coordinator.",
+          "source": "poetry-out-loud-rules",
+          "result": "supported",
+          "why": "Word for word on the page. It’s for grades 9 to 12, and the tip shows only to high school students.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "getReady.tips 4",
+          "claim": "Open Yale Courses also has a recorded class on American novels.",
+          "source": "open-yale-american-novel",
+          "result": "supported",
+          "why": "Word for word on the page.",
+          "sendTo": "nobody"
+        }
+      ],
+      "quotes": [
+        {
+          "words": "We die. That may be the meaning of life. But we do language. That may be the measure of our lives.",
+          "link": "https://www.nobelprize.org/prizes/literature/1993/morrison/lecture/",
+          "result": "supported",
+          "why": "Word for word in Morrison’s Nobel lecture of December 7, 1993. It comes inside a story about a wise old woman, just after lines about what she thinks, so it’s partly her voice. The lecture is about language, so the meaning holds."
+        },
+        {
+          "words": "But in the end, stories are about one person saying to another: This is the way it feels to me.",
+          "link": "https://www.nobelprize.org/prizes/literature/2017/ishiguro/lecture/",
+          "result": "supported",
+          "why": "Word for word in Ishiguro’s Nobel lecture of December 7, 2017. The lines before it are about why stories matter, so the setup fits."
+        },
+        {
+          "words": "Like writing, reading is a protest against the insufficiencies of life.",
+          "link": "https://www.nobelprize.org/prizes/literature/2010/vargas_llosa/lecture/",
+          "result": "supported",
+          "why": "Word for word in the English text of Vargas Llosa’s Nobel lecture of December 7, 2010. The page credits the translation to Edith Grossman, so these are a translator’s words. The lines around it are about what books give people."
+        }
+      ]
+    },
+    {
+      "round": 2,
+      "date": "2027-01-02",
+      "results": [
+        {
+          "where": "whatItsLike.overview a",
+          "claim": "The major usually starts with close reading",
+          "source": "mla-changing-english-major-2018",
+          "result": "supported",
+          "why": "Word for word in the report: “The typical structure of the English major involves an introductory course or courses in literary study emphasizing close reading”.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "whatItsLike.overview b",
+          "claim": "close reading: studying in detail how a text’s words, structure and context create meaning.",
+          "source": "caltech-writing-about-literature",
+          "result": "supported",
+          "why": "Fixed since round 1. Word for word in the guide’s “Close Reading” section, which says it lets you examine in detail how “language, structure, and context come together to produce meaning”. It’s a general definition, not a rule for Caltech’s courses only.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "whatItsLike.overview c",
+          "claim": "Then come literary history, classes you choose and a final seminar (discussion class) or project.",
+          "source": "mla-changing-english-major-2018",
+          "result": "supported",
+          "why": "The words didn’t change, only the letter of the marked spot. The report lists literary history, electives, and a seminar “or other capstone experience or project”.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "whatItsLike.overview d",
+          "claim": "At the University of Colorado Boulder, readings run from Chaucer and Shakespeare to comic books.",
+          "source": "boulder-english-course-map",
+          "result": "supported",
+          "why": "Reworded since round 1. Word for word on the page, about the college’s Literature and Cultural Studies track, which fits this major.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "whatItsLike.overview e",
+          "claim": "At New York University, most English classes discuss what you read for homework.",
+          "source": "nyu-guide-to-writing-majors",
+          "result": "supported",
+          "why": "Reworded since round 1. The page says “Most courses are seminar style”, with reading for homework and an open discussion in class. It’s in the section on the English major.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "whatItsLike.sliders 5",
+          "claim": "most librarian jobs take more than a bachelor’s (in the reason)",
+          "source": "ala-become-a-librarian",
+          "result": "supported",
+          "why": "Checked because the saved fact (f108) changed. The page says a master’s “is necessary for most librarian positions in most public, academic, and special libraries”.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "careers.jobs librarian b",
+          "claim": "Public school librarians usually need a teaching certificate.",
+          "source": "bls-librarians",
+          "result": "supported",
+          "why": "Fixed since round 1. The page says they “typically need a teacher’s certification”. The line now covers public schools only and matches the job’s own license line. The site refused a plain download, so this was read through the page-reading tool.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "getReady.collegesLookFor.transfer 1",
+          "claim": "UCLA requires composition, plus critical reading and writing.",
+          "source": "ucla-english-transfer-preparation",
+          "result": "supported",
+          "why": "Both are listed under “Required courses”, and the saved passage now includes that heading.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "getReady.collegesLookFor.transfer 2",
+          "claim": "Some University of California campuses ask for these overview classes.",
+          "source": "uc-english-transfer-pathway",
+          "result": "supported",
+          "why": "The page lists two surveys under “Course expectations”, for majors at eight campuses.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "getReady.collegesLookFor.transfer 2",
+          "claim": "Some University of California campuses ask for these overview classes.",
+          "source": "ucla-english-transfer-preparation",
+          "result": "supported",
+          "why": "Source added since round 1. “One year of survey of literature in English” is under “Required courses”, and UCLA is one of the campuses.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "getReady.collegesLookFor.transfer 3",
+          "claim": "The University of California expects it.",
+          "source": "uc-english-transfer-pathway",
+          "result": "supported",
+          "why": "Fixed since round 1. The page says “what UC expects” includes “1–2 years of a language other than English”. It covers eight campuses, not Merced, and the reviewer note says so.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "getReady.collegesLookFor.transfer 3",
+          "claim": "UCLA strongly recommends it.",
+          "source": "ucla-english-transfer-preparation",
+          "result": "supported",
+          "why": "Fixed since round 1. It’s under “Strongly recommended courses”: two years of one language, or a mix of language classes and foreign literature in translation.",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "getReady.collegesLookFor.transfer 4",
+          "claim": "Far more transfer students want English than the college has room for.",
+          "source": "ucla-english-transfer-preparation",
+          "result": "supported",
+          "why": "Added since round 1, when this was left out. The page for transfer students says “Demand for this major significantly exceeds space available.”",
+          "sendTo": "nobody"
+        },
+        {
+          "where": "getReady.pathway.communityCollege",
+          "claim": "Start a second language early if you need one.",
+          "source": "uc-english-transfer-pathway",
+          "result": "supported",
+          "why": "Checked because the saved fact (f73) changed. The page says course sequences take two to four terms, “so you’ll want to start them early”.",
+          "sendTo": "nobody"
+        }
+      ]
+    }
+  ]
+}
