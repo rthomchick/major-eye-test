@@ -62,6 +62,8 @@ For a guide, the only things that may still be unwritten are a job's sign-off, o
 
 Work only on the items marked `drafter` in the newest round of `report.json`, plus any text that uses a fact listed in `changed` in the evidence. If the caller says the changes came from the reviewer, use `reviewer-changes.json` instead. Set a guide's status back to `draft`. If you disagree with an item, leave the text alone and add a reviewer note that says why. Then repeat step 3, and remove any note that no longer applies.
 
+After each fix, reread the whole field against the style guide. A fix must not drop an explanation of a term, a limit from `covers`, or a source marker.
+
 If the reviewer picked a video and confirmed its captions, add it now.
 
 ## If you were asked to update

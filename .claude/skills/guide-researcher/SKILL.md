@@ -64,7 +64,7 @@ The page-reading tool can return a summary instead of the page's own words.
 - Copy whole sentences, from the first word to the last. Never leave out a word that limits the claim, such as "could", "may" or "some". For a list, copy the line that introduces it too. For a table, copy the row and its headings. A row can run over several lines, so copy all of it. If a page has several lists, copy each one's heading. Keep the words that join items, such as "or" and "and".
 - Read the whole page first. Put any limit you find elsewhere on it in `covers`, and use the newest edition.
 - The passage has to be on the page that the source record links to. If it's on another page, save a record for that page.
-- Never identify a download as a browser. If a site refuses it, use the page-reading tool and record the refusal.
+- Downloads say honestly what they are. Never set a browser's name or any other header to get past a refusal. If a site refuses, use the page-reading tool, mark the passage `exactText: false`, and record the refusal.
 - Before you write that a page doesn't say something, search the whole page for it.
 - Write each fact using only what its passage proves. Don't add a word such as "free" because it seems true.
 
